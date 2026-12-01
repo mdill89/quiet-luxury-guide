@@ -1,0 +1,12 @@
+{
+  // Cloudflare Worker for the guide's "Ask the guide" assistant.
+  // The API key is NOT here: add it in the Cloudflare dashboard as a Secret named ANTHROPIC_API_KEY.
+  "name": "quiet-luxury-assistant",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-30",
+  "vars": {
+    "MODEL": "claude-sonnet-5-5",
+    "SITE": "https://mdill89.github.io/quiet-luxury-guide/",
+    "ALLOWED_ORIGINS": "https://mdill89.github.io"
+  }
+}
