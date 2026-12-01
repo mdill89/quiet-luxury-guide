@@ -74,7 +74,7 @@ select{font-size:inherit}.dot:focus{outline:3px solid var(--ink);outline-offset:
 .prow{display:grid;grid-template-columns:minmax(7em,12em) minmax(0,1fr) 9.5em;gap:12px;align-items:center;background:none;border:0;border-bottom:1px solid var(--line);padding:8px 0;text-align:left;cursor:pointer;min-height:44px}
 .prow:hover{background:var(--tag)}.prow:focus-visible{outline:3px solid var(--bar);outline-offset:2px}
 .pb{font:600 1.05rem "Bodoni Moda",serif}
-.pbar{display:flex;height:14px;gap:2px}.pf{background:var(--bar);border-radius:4px 0 0 4px}.pp{background:color-mix(in srgb,var(--bar) 30%,var(--bg));border-radius:0 4px 4px 0}
+.pbar{display:flex;height:14px;gap:2px}.pf{background:color-mix(in srgb,var(--soft) 45%,var(--bg));border-radius:4px 0 0 4px}.pp{background:var(--bar);border-radius:0 4px 4px 0}.pv small{display:block}
 .pv{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.pv small{display:block;color:var(--soft)}
 .feed{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:14px;margin-top:16px}
 .feed .card span{display:block;color:var(--soft);font-size:.85rem;margin-bottom:4px}
@@ -488,14 +488,24 @@ function drawFrontier(c){const fig=$("#fig2"),svg=$("#svg2"),tip=$("#tip2");if(!
  new ResizeObserver(draw).observe(fig);
  bindDots(svg,fig,tip,b=>{const r=rs.find(z=>z.b===b),v=pet?ptV(c,r):null;return`<b>${esc(r.b)}</b><br>About ${money(r.price)} · ranked ${r.rank}${rkShort(r)?` (${rkShort(r)})`:""}<br>${FS.has(r.b)?"Nothing cheaper ranks higher":"A cheaper house ranks at least as high"}${v?`<br>At ${hlab()}: ${PTL[v].toLowerCase()}`:""}`},b=>open(b))}
 
+// What the name costs (restored Dec 1, fixed): each house is compared only with the same kind of piece (a wool coat with
+// wool coats, never a cotton trench; heels by height band; ankle boots with ankle boots), and the cheaper house must be
+// made at least as well and backed by owner reports, so "the rest is the name" holds up.
+function pieceKind(c,r){const p=r.pieces[0]||{},n=(p.n||"").toLowerCase();
+ if(c.id==="coats")return/trench/.test(n)?"trench":/puffer|down|parka|quilt/.test(n)?"puffer":"coat";
+ if(c.id==="heels")return p.hb||"any";
+ if(c.id==="boots")return/over-the-knee/.test(n)?"otk":/ankle|chelsea|bootie|combat/.test(n)?"ankle":/knee|tall|riding|western/.test(n)?"tall":"other";
+ return"any"}
+const KINDN={trench:"trenches",puffer:"puffers",coat:"wool and cashmere coats",low:"low heels",mid:"mid heels",high:"high heels",ankle:"ankle boots",tall:"tall boots",otk:"over-the-knee boots",other:"boots"};
 function premiums(c){const rs=c.rows.filter(r=>r.price&&r.q!=null&&r.ev!=="reputation");
- // The cheaper alternative must be at least as well made and backed by owner reports, so the claim holds up.
- return rs.map(r=>{const alt=rs.filter(x=>x===r||(x.q>=r.q&&x.ev==="documented")).sort((a,b)=>a.price-b.price)[0];return{r,alt,fair:alt.price,prem:Math.max(0,r.price-alt.price)}}).sort((a,b)=>b.prem-a.prem)}
-function premiumSection(c){const P=premiums(c);if(P.length<4)return"";const top=P.filter(p=>p.prem>0).slice(0,10);if(!top.length)return"";const zero=P.filter(p=>p.prem===0).map(p=>p.r.b);const mx=top[0].r.price;
+ return rs.map(r=>{const k=pieceKind(c,r),alt=rs.filter(x=>x!==r&&x.ev==="documented"&&x.q>=r.q&&x.price<r.price&&pieceKind(c,x)===k).sort((a,b)=>a.price-b.price)[0];
+  return alt?{r,alt,fair:alt.price,prem:r.price-alt.price}:{r,alt:null,fair:r.price,prem:0}}).sort((a,b)=>b.prem-a.prem)}
+function premiumSection(c){if(BAGS.includes(c.id))return"";// bags: the locked list mixes canvas and leather, so "made as well" does not hold up
+ const P=premiums(c);if(P.length<4)return"";const top=P.filter(p=>p.prem>0).slice(0,10);if(!top.length)return"";const zero=P.filter(p=>p.prem===0).map(p=>p.r.b);const mx=Math.max(...top.map(p=>p.r.price));
  const t=top[0];
- return`<section class="sect"><h2>What the name costs</h2><p class="pn">For each house, the dark part of the bar is what you would pay for a piece made at least as well elsewhere in this category; the light part is what you pay on top. The biggest gap here is ${esc(t.r.b)}: ${money(t.prem)} more than ${esc(t.alt.b)}, which is made at least as well.</p>
- <div class="prem">${top.map(p=>`<button class="prow" data-cell="${esc(c.id)}|${esc(p.r.b)}"><span class="pb">${esc(p.r.b)}</span><span class="pbar"><span class="pf" style="width:${(p.fair/mx*100).toFixed(1)}%"></span><span class="pp" style="width:${(p.prem/mx*100).toFixed(1)}%"></span></span><span class="pv">${money(p.r.price)}<small>${money(p.prem)} for the name</small></span></button>`).join("")}</div>
- ${zero.length?`<p class="pn" style="margin-top:12px">Nothing extra for the name: ${esc(zero.join(", "))}. Nobody in this category makes a piece as well for less.</p>`:""}</section>`}
+ return`<section class="sect"><h2>What the name costs</h2><p class="pn">Each house's price, split in two: the grey part is what a house made at least as well charges for the same kind of piece, and the coloured part is what you pay on top for the name. The biggest gap here is ${esc(t.r.b)}: ${money(t.prem)} more than ${esc(t.alt.b)}, which owners report is made at least as well.</p>
+ <div class="prem">${top.map(p=>`<button class="prow" data-cell="${esc(c.id)}|${esc(p.r.b)}"><span class="pb">${esc(p.r.b)}</span><span class="pbar"><span class="pf" style="width:${(p.fair/mx*100).toFixed(1)}%"></span><span class="pp" style="width:${(p.prem/mx*100).toFixed(1)}%"></span></span><span class="pv">${money(p.r.price)}<small>${money(p.prem)} for the name</small><small>${esc(p.alt.b)} is made as well for ${money(p.alt.price)}</small></span></button>`).join("")}</div>
+ ${zero.length?`<p class="pn" style="margin-top:12px">Nothing extra for the name: ${esc(zero.join(", "))}. No house with owner reports makes the same kind of piece as well for less.</p>`:""}</section>`}
 function renderMap(){const c=C();catNav();if(c.table){$("#main").innerHTML=`<section class="head"><div><h2>${esc(c.name)}</h2><p>${esc(NOTE.tees_and_tops)} Choose another category to see its map.</p></div></section>`;return}
  const R0=c.rows.filter(r=>r.des!=null&&r.q!=null);const mq=med(R0.map(r=>r.q))-.15,md=med(R0.map(r=>r.des));
  const BB=budgets(c),bb=BB.find(x=>x[0]===mapPrice)||BB[0],MP=[bb[2],bb[3]];const R=R0.filter(r=>(!r.price||(r.price>=MP[0]&&r.price<MP[1]))&&(mapMat==="any"||mainMat(c,r)===mapMat));
@@ -508,6 +518,7 @@ function renderMap(){const c=C();catNav();if(c.table){$("#main").innerHTML=`<sec
  <div class="qlist">${["hh","hl","lh","ll"].map(k=>`<h3>${QN[k][0]}</h3><p>${esc(QN[k][1])}</p><p class="qnames">${by(k).length?by(k).map(r=>`<button class="qn" data-cell="${esc(c.id)}|${esc(r.b)}">${esc(r.b)}</button>`).join(""):"<b>None</b>"}</p>`).join("")}<p style="margin-top:14px">Hollow dots rest on expert reputation rather than owner evidence. ${c.rows.length-R0.length?`${c.rows.length-R0.length} houses lack enough data to place.`:""}</p></div></div>
 
  ${(()=>{const T=twins(c);return T.length?`<section class="sect"><h2>Same quality, less money</h2><div class="cards">${T.map(t=>`<button class="card story" data-cell="${esc(c.id)}|${esc(t.C.b)}" style="text-align:left">${twinLine(t)}</button>`).join("")}</div></section>`:""})()}
+ ${premiumSection(c)}
  <section class="sect"><h3>The same houses as a table</h3><div class="ctable"><table class="stack"><thead><tr><th>House</th><th>How well made</th><th>How admired</th><th>Where it sits</th><th>Typical price</th></tr></thead><tbody>${R.slice().sort((a,b)=>b.score-a.score).map(r=>`<tr class="trc" tabindex="0" role="button" data-cell="${esc(c.id)}|${esc(r.b)}"><td><b>${esc(r.b)}</b>${fstrip(r.pieces[0])}</td><td class="num" data-l="How well made">${r.q.toFixed(1)}</td><td class="num" data-l="How admired">${r.des.toFixed(1)}</td><td data-l="Where it sits">${QN[qd(r)][0]}</td><td class="num" data-l="Typical price">${r.price?money(r.price):"–"}</td></tr>`).join("")}</tbody></table></div></section>`;
  const svg=$("#svg"),tip=$("#tip"),fig=$("#fig");
  const draw=()=>{if(!R.length){svg.innerHTML="";return}const W=fig.clientWidth,H=fig.clientHeight,m={l:20,r:20,t:30,b:40};const xs=R.map(r=>r.q),ys=R.map(r=>r.des);
