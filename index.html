@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiet Luxury Buying Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, calm and exact: a trusted personal shopper, not a dashboard
+   IDEA the printed edit a department-store personal shopper hands a client: picks first, the full rail behind it
+   PICTURE three large garment-tag pick cards; behind them the ranked rail as plain bars
+   COLOUR camel band (dominant), charcoal ink (support), bordeaux only for "before you buy" warnings
+   TYPE Bodoni Moda for names and titles, Jost for everything read; body 18px for older eyes
+   LAYOUT camel band with title and category chooser; questions left, picks right; one column on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16130f);--ink:light-dark(#1d1a16,#f1ebe2);--soft:light-dark(#5d554b,#bfb4a6);--camel:light-dark(#b88a57,#6e5233);--camelink:light-dark(#1d1a16,#fbf3e8);--tag:light-dark(#faf5ee,#221d17);--line:light-dark(#e3d9cc,#3a3229);--bar:light-dark(#8a6236,#d4a873);--warn:light-dark(#7d1f2c,#f0a3ad);--warnbg:light-dark(#f8ecee,#2c1a1d);--ok:light-dark(#2d4a3e,#a8d0bd);--nat:light-dark(#3d7a3a,#2f9a6e);--semi:light-dark(#c0862a,#c58a2c);--syn:light-dark(#615c56,#6b665f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{font-size:18px}html.big{font-size:21px}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 Jost,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.serif{font-family:"Bodoni Moda",Didot,"Times New Roman",serif;font-weight:600;letter-spacing:-.01em;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(1.9rem,4.2vw,2.8rem)}h2{font-size:clamp(1.5rem,3vw,2rem)}h3{font-size:1.25rem}
+a{color:inherit}button{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.band{background:var(--camel);color:var(--camelink);padding:28px 0 22px}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
+.top p{margin:6px 0 0;max-width:60ch}
+.size{display:flex;gap:6px}
+.chip{border:1.5px solid currentColor;background:transparent;border-radius:999px;padding:9px 16px;min-height:44px;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.band .chip[aria-pressed=true]{background:var(--camelink);color:var(--camel);border-color:var(--camelink)}
+.chip:focus-visible,.btn:focus-visible,.row:focus-visible,select:focus-visible{outline:3px solid var(--bar);outline-offset:2px}
+.views{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:20px;border-bottom:1.5px solid color-mix(in srgb,var(--camelink) 35%,transparent)}
+.vt{background:none;border:0;border-bottom:3px solid transparent;padding:10px 0 9px;min-height:44px;cursor:pointer;font-size:1.05rem;font-weight:500;color:var(--camelink);margin-bottom:-1.5px}
+.vt[aria-current=true]{border-bottom-color:var(--camelink)}
+.vt:focus-visible{outline:3px solid var(--camelink);outline-offset:2px}
+.cats{margin-top:16px;display:grid;gap:10px}
+.cats[hidden]{display:none}
+.mapwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);gap:24px;padding:20px 0}
+.fig{position:relative;height:min(68vh,620px);min-height:380px}.fig.fig2{height:min(56vh,460px);min-height:320px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg text{font:14px Jost,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.fig .ql{font:600 15px "Bodoni Moda",serif;fill:var(--soft)}
+.fig .dot{cursor:pointer}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);padding:8px 12px;border-radius:8px;font-size:.9rem;max-width:260px;opacity:0;transition:opacity .12s}
+.tip.on{opacity:1}.tip.pin{pointer-events:auto}.tipgo{margin-top:8px;background:var(--bg);color:var(--ink);min-height:36px}
+.qlist h3{font-size:1.1rem;margin:14px 0 4px}.qlist p{margin:0;color:var(--soft);font-size:.92rem}
+.grid{overflow-x:auto;margin-top:14px}
+.grid table{font-size:.9rem;min-width:760px}
+.grid td.cell{text-align:center;font-variant-numeric:tabular-nums;min-width:3.6em;cursor:pointer;border:2px solid var(--bg);border-radius:6px}
+.grid th.rot{font-weight:500;font-size:.85rem;white-space:nowrap}
+.hp{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:14px;margin-top:16px}
+.cover{padding:30px 0 10px}.ch{font-size:clamp(1.9rem,4vw,2.8rem)}
+.stories{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:0;margin-top:16px;border-top:1.5px solid var(--ink)}
+.minimap{max-width:760px}.minimap svg{width:100%;height:auto;display:block;font:13px Jost,sans-serif;fill:var(--ink,#1c1a17)}.minimap .ql{fill:var(--soft);font-size:12px}
+.petpanel{background:var(--bg);color:var(--ink);border-radius:12px;padding:14px 16px;margin:12px 0;display:grid;gap:10px}.petpanel b{display:block;margin-bottom:4px}.petpanel .opts{display:flex;flex-wrap:wrap;gap:6px}
+.ptrows{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;margin:8px 0 4px}.ptrows dt{font-weight:600;white-space:nowrap}.ptrows dd{margin:0}.pts{display:inline-block;width:1.2em;text-align:center;margin-right:4px;font-weight:700}.pts.ok{color:#2d5e2b}.pts.care{color:#7a5313}.pts.tailor{color:#7a5313}.pts.hard{color:#7d2c21}.pts.unknown{color:var(--soft)}
+.ptv.care{border-color:#c0862a;color:#7a5313}
+.cmpt{overflow-x:auto;padding:16px 0}.cmpt table{border-collapse:collapse;width:100%;font-size:.95rem}.cmpt th,.cmpt td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}.cmpt thead th{vertical-align:bottom}.cmpt thead th .pn{display:block;font-weight:400;margin:4px 0 8px}.cmpt tbody th{white-space:nowrap;color:var(--soft);font-weight:500}.cmpc{display:none}
+@media (max-width:640px){.cmpt{display:none}.cmpc{display:grid;gap:14px;padding:16px 0}}
+.qnames{display:flex;flex-wrap:wrap;gap:6px}.qn{font:600 .95rem Jost,sans-serif;background:none;border:1px solid var(--line);border-radius:999px;padding:4px 10px;cursor:pointer;color:inherit;min-height:36px}.qn:hover,.qn:focus-visible{border-color:var(--ink)}.trc{cursor:pointer}.trc:hover td{background:color-mix(in srgb,var(--bar) 8%,transparent)}
+.dcb{display:grid;gap:12px;margin:8px 0 6px;max-width:560px}.dcr{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:baseline}.dcl{font-weight:600}.dcr .sbar{grid-column:1/3;margin:2px 0}.dcv{font-variant-numeric:tabular-nums;text-align:right}.dcx{grid-column:1/3;font-size:.85rem}
+select{font-size:inherit}.dot:focus{outline:3px solid var(--ink);outline-offset:2px}
+@media (max-width:640px){.dh{padding:12px 14px}.dh span{font-size:.85rem}.dh h2{font-size:1.4rem}}
+.tools{display:flex;flex-direction:column;gap:8px;align-items:flex-end}.ptbox{border-left:3px solid var(--bar);background:var(--card,#f7f2ec);padding:10px 12px;margin:10px 0;font-size:.95rem}.ptbox ul{margin:6px 0 0;padding-left:18px}.ptv{display:inline-block;font-size:.78rem;padding:1px 8px;border-radius:999px;border:1px solid var(--line);margin-left:6px;vertical-align:middle;font-family:Jost,sans-serif;font-weight:500}.ptv.works{border-color:#3d7a3a;color:#2d5e2b}.ptv.tailor{border-color:#c0862a;color:#7a5313}.ptv.hard{border-color:#9b3b2e;color:#7d2c21}
+.story{display:flex;flex-direction:column;justify-content:flex-start;gap:2px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:16px 14px 18px 0;cursor:pointer;min-height:44px}
+.story:hover .sn{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.story:focus-visible{outline:3px solid var(--bar);outline-offset:2px}
+.sn{font:600 1.55rem/1.08 "Bodoni Moda",serif}.big .sn{font-size:clamp(1.7rem,2.6vw,2.2rem)}
+.sp{color:var(--soft);font-size:.92rem}
+.ico{width:52px;height:52px;color:var(--bar);flex:none;margin-bottom:6px}
+.hwrap{display:flex;gap:16px;align-items:center}.hwrap .ico{width:64px;height:64px;margin:0}
+.prem{display:grid;gap:4px;margin-top:14px}
+.prow{display:grid;grid-template-columns:minmax(7em,12em) minmax(0,1fr) 9.5em;gap:12px;align-items:center;background:none;border:0;border-bottom:1px solid var(--line);padding:8px 0;text-align:left;cursor:pointer;min-height:44px}
+.prow:hover{background:var(--tag)}.prow:focus-visible{outline:3px solid var(--bar);outline-offset:2px}
+.pb{font:600 1.05rem "Bodoni Moda",serif}
+.pbar{display:flex;height:14px;gap:2px}.pf{background:var(--bar);border-radius:4px 0 0 4px}.pp{background:color-mix(in srgb,var(--bar) 30%,var(--bg));border-radius:0 4px 4px 0}
+.pv{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.pv small{display:block;color:var(--soft)}
+.feed{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:14px;margin-top:16px}
+.feed .card span{display:block;color:var(--soft);font-size:.85rem;margin-bottom:4px}
+.cg{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.cg b{font-weight:500;width:8.5em;opacity:.85}
+.head{padding:26px 0 8px;display:flex;flex-wrap:wrap;gap:10px 30px;align-items:end;justify-content:space-between}
+.head p{margin:6px 0 0;color:var(--soft);max-width:70ch}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;padding:10px 0 18px;border-bottom:1px solid var(--line)}
+.btn{border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:8px;padding:10px 16px;min-height:44px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink)}
+.advise{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px;padding:24px 0}
+.q{margin-bottom:20px}.q h3{font-family:Jost,sans-serif;font-weight:600;font-size:1rem;margin-bottom:8px}
+.q .opts{display:flex;flex-wrap:wrap;gap:8px}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+.tagc{background:var(--tag);border:1px solid var(--line);border-radius:14px;padding:20px 18px 18px;position:relative;display:flex;flex-direction:column;gap:10px}
+.tagc::before{content:"";position:absolute;top:14px;right:16px;width:14px;height:14px;border-radius:50%;border:2px solid var(--line);background:var(--bg)}
+.kind{font-weight:600;color:var(--bar)}.refine>summary{display:none}.refine{margin:0}details.more{margin:10px 0}details.more>summary{cursor:pointer;font-weight:600;padding:6px 0;min-height:36px}@media (max-width:640px){.refine{border:1px solid var(--line);border-radius:12px;padding:0 12px;margin-bottom:14px}.refine>summary{display:flex;gap:10px;align-items:baseline;padding:12px 0;cursor:pointer;list-style:none;min-height:44px}.refine>summary::-webkit-details-marker{display:none}.rfl{font-weight:600;flex:none}.rfl::after{content:" ▾";color:var(--soft)}.refine[open] .rfl::after{content:" ▴"}.rfv{color:var(--soft);font-size:.92rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}.tabs>*{flex:none;white-space:nowrap}}.ptbox.hasfig{display:flow-root}.ptfig{float:right;margin:0 0 6px 14px;width:150px;text-align:center}.ptfig svg{width:150px;height:auto;display:block}.ptfig figcaption{font-size:.8rem;color:var(--soft);line-height:1.25}@media (max-width:640px){.ptfig{float:none;margin:6px auto 10px}}.rks{display:block;color:var(--soft);font-size:.8rem}
+.tagc h3{font-size:1.55rem}
+.piece{color:var(--soft)}
+.price{font-size:1.2rem;font-weight:500;white-space:nowrap}.price small{white-space:normal;font-size:.85rem;font-weight:400;line-height:1.4;margin-top:4px}
+.tagc ul{margin:0;padding-left:1.1em}.tagc li{margin:3px 0}
+.warnbox{background:var(--warnbg);color:var(--ink);border-radius:10px;padding:10px 12px;font-size:.92rem}
+.warnbox b{color:var(--warn)}
+.card p b{display:inline;font:inherit;font-weight:600;margin:0}
+.arr{margin:8px 0;font-size:.92rem}.arr summary{cursor:pointer;font-weight:600;min-height:32px}.arr ul{margin:6px 0 0;padding-left:1.1em}
+a.btn{text-decoration:none;display:inline-flex;align-items:center}
+.fwrap{display:block;margin-top:6px}.fstrip{display:flex;height:6px;gap:2px;max-width:240px;border-radius:4px;overflow:hidden}
+.fwrap.big .fstrip{height:12px;max-width:none}
+.fs{display:inline-block;height:100%;min-width:3px}.legend .fs{width:22px;height:10px;border-radius:2px;vertical-align:middle;margin:0 2px 0 8px}
+.fs.nat{background:var(--nat)}.fs.semi{background:var(--semi)}.fs.oth{background:color-mix(in srgb,var(--soft) 35%,var(--bg))}
+.fs.syn{background:repeating-linear-gradient(135deg,var(--syn) 0 3px,color-mix(in srgb,var(--syn) 35%,var(--bg)) 3px 6px)}
+.ftxt{display:block;font-size:.82rem;color:var(--soft);margin-top:3px}.fx{white-space:nowrap}
+.deal s{font-size:.9rem}.off{font-weight:600;color:var(--nat)}
+.salebox{border:1.5px dashed var(--bar);border-radius:10px;padding:10px 12px;font-size:.92rem;margin:10px 0}
+.lede{font-size:1.1rem}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.empty{padding:24px;border:1px dashed var(--line);border-radius:12px;color:var(--soft)}
+.filters{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:18px 0 8px}
+select{font:inherit;font-size:16px;padding:9px 10px;min-height:44px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.list{display:grid;gap:2px;padding-bottom:10px}
+.row{display:grid;grid-template-columns:2.4em minmax(0,1.3fr) minmax(0,1.4fr) 6.5em 9.5em;gap:14px;align-items:center;padding:14px 8px;border-bottom:1px solid var(--line);cursor:pointer;border-radius:8px;background:transparent;text-align:left;width:100%;border-left:0;border-right:0;border-top:0}
+.row:hover{background:var(--tag)}
+.rk{font-family:"Bodoni Moda",serif;font-size:1.3rem;text-align:right}
+.bn{font-family:"Bodoni Moda",serif;font-size:1.2rem;font-weight:600}
+.pn{color:var(--soft);font-size:.9rem;display:block}
+.track{height:12px;background:var(--line);border-radius:6px;overflow:hidden}.fill{height:100%;background:var(--bar);border-radius:6px}
+.sc{font-size:.9rem;color:var(--soft);display:flex;justify-content:space-between;margin-top:4px}
+.pr{text-align:right;white-space:nowrap}.pr small{display:block;color:var(--soft)}
+.badge{display:inline-block;font-size:.8rem;border-radius:999px;padding:2px 9px;border:1px solid var(--line);white-space:nowrap}
+.badge.rep{border-style:dashed}
+.cmp{width:24px;height:24px;accent-color:var(--bar)}
+.sect{padding:34px 0 10px;border-top:1px solid var(--line)}
+.cards.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:640px){.cards.two{grid-template-columns:minmax(0,1fr)}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:14px;margin-top:14px}
+.card{background:var(--tag);border-radius:12px;padding:16px;border:1px solid var(--line)}
+.card b{font-family:"Bodoni Moda",serif;font-size:1.1rem;display:block;margin-bottom:4px}
+.ladder{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:14px;margin-top:14px}
+.step{border:0;border-top:4px solid var(--bar);padding:10px 0 0;background:none;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:4px;font:inherit;color:inherit}.step:hover b{text-decoration:underline}.sbar{display:block;height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:4px 0}.sbar span{display:block;height:100%;background:var(--bar)}
+.step .amt{font-family:"Bodoni Moda",serif;font-size:1.6rem}
+.bench{color:var(--soft)}
+.ctable{overflow-x:auto;margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:.92rem}th,td{text-align:left;padding:8px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600}
+td.num{text-align:right;white-space:nowrap}
+dialog{border:0;border-radius:16px;padding:0;width:min(860px,94vw);max-height:90vh;background:var(--bg);color:var(--ink);box-shadow:0 10px 40px rgba(0,0,0,.25)}
+dialog::backdrop{background:rgba(20,15,10,.45)}
+.dh{background:var(--camel);color:var(--camelink);padding:20px 22px;display:flex;justify-content:space-between;gap:14px;align-items:start;position:sticky;top:0}
+.db{padding:18px 22px 26px}
+.db h4{font-size:1.05rem;margin:18px 0 6px}
+.kv{display:grid;grid-template-columns:minmax(8em,12em) minmax(0,1fr);gap:4px 14px;font-size:.95rem}.kv dt{color:var(--soft)}.kv dd{margin:0;overflow-wrap:anywhere}.tagc .kv{grid-template-columns:minmax(0,1fr);gap:0 0}.tagc .kv dd{margin-bottom:6px}
+.pc{border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:12px}
+.crit{display:grid;grid-template-columns:minmax(9em,13em) 3.5em minmax(0,1fr);gap:4px 12px;font-size:.9rem;margin-top:8px}
+.src a{display:block;font-size:.85rem;overflow-wrap:anywhere;color:var(--soft)}
+.cmpgrid{display:grid;grid-template-columns:repeat(var(--n),minmax(14rem,1fr));gap:14px;overflow-x:auto;padding:20px 0}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+.foot{padding:30px 0 50px;color:var(--soft);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+@media (max-width:900px){.mapwrap{grid-template-columns:minmax(0,1fr)}.picks{grid-template-columns:minmax(0,1fr)}.advise{grid-template-columns:minmax(0,1fr)}}
+#x{white-space:nowrap;flex:none}
+@media (max-width:640px){h1{font-size:1.55rem}.views{flex-wrap:nowrap;overflow-x:auto;gap:4px 18px;margin-top:10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.views::-webkit-scrollbar{display:none}.views button{white-space:nowrap;flex:none}.tools{flex-direction:row;flex-wrap:wrap;gap:6px;align-items:center}.tools .size{gap:4px}.tools .size .chip{padding:4px 10px;min-height:38px;font-size:.85rem}.top{gap:8px}}
+@media (max-width:640px){.tools{align-items:flex-start}.prow{grid-template-columns:minmax(0,1fr) auto}.pv small{white-space:normal}.prow .pbar{grid-column:1/3;grid-row:2}.stories{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}.sn,.big .sn{font-size:1.2rem}.story .ico{width:40px;height:40px}.band{padding:18px 0 14px}.top p{display:none}.size .chip{padding:6px 12px;min-height:40px}.cats{display:flex;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:6px;margin-top:12px}.cg{flex-wrap:nowrap;flex:none}.cg .chip{flex:none}.cg b{display:none}.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--soft);text-align:left}.stack td:first-child{text-align:left}.stack td:first-child::before{content:none}.cg .chip{scroll-snap-align:start}.row{grid-template-columns:2em minmax(0,1fr) 5.5em;gap:10px}.row .bars{grid-column:2/4}.row .badgecell{display:none}.kv{grid-template-columns:minmax(0,1fr)}.crit{grid-template-columns:minmax(0,1fr) 3em}.crit span:nth-child(3n){grid-column:1/3;color:var(--soft)}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h1>Quiet Luxury Buying Guide</h1>
+    <p>Which houses are worth it, what is really in the clothes, and what to check before you pay.</p>
+   </div>
+   <div class="tools"><div class="size" role="group" aria-label="Text size">
+    <button class="chip" id="sz-n" aria-pressed="true">Standard text</button>
+    <button class="chip" id="sz-b" aria-pressed="false">Larger text</button>
+   </div>
+   <div class="size" role="group" aria-label="Fit"><button class="chip" id="pet" aria-pressed="false" aria-expanded="false">Petite fit</button></div></div>
+  </div>
+  <div id="petpanel"></div>
+  <nav class="views" id="views" aria-label="Views"></nav>
+  <nav class="cats" id="cats" aria-label="Categories"></nav>
+ </div>
+</header>
+<main class="wrap" id="main"><p class="empty" id="loading">Loading the guide…</p></main>
+<dialog id="dlg" aria-labelledby="dlg-t"></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+{
+const LABELS={
+handbags:[["Louis Vuitton","Full-grain leather with a leather lining, but corners wear and a used bag resells for about 36% of retail. The Row's bags resell above retail."],["Hermès","The Picotin is unlined: part of what you pay is not in the materials. It still resells above retail because supply is limited."],["Gucci","A 1990s or earlier bamboo top-handle bag costs about one-seventh of today's retail on the resale market."]],
+cashmere_knit:[["N.Peal","Its classic sweater is single-ply, which is lighter and wears thinner than the two-ply most luxury houses use."],["Malo","An 18-gauge knit: fine and slightly sheer, so it reads more like a top than a sweater."],["Khaite","The Mae runs large. Owners size down."]],
+coats:[["Max Mara 101801","Made to the same pattern since 1981. Across 46 owner and resale reports, none mention pilling, and 1990s coats still resell in very good condition."],["Brunello Cucinelli","An $8,600 herringbone coat is 11% polyester. Read the label at every price."],["Joseph","Its \"double face cashmere\" coats are 80% wool."],["Burberry Kensington","Cotton gabardine woven at Burberry's own Yorkshire mill and sewn in Castleford. Several owners received new coats with loose stitches, so check the seams in the store."]],
+trousers:[["The Row Gala","The $1,090 Gala is 69% triacetate and 31% polyester and has no pockets. The wool-cashmere Gala at $1,250 is the one to buy."],["Brunello Cucinelli","The $3,000 wide-leg is about half viscose with an elastic waist. Its all-wool flannel trouser costs less."],["Toteme","The core suit trousers are 55% polyester at about $540."],["Weekend Max Mara","The Hateley is 99% virgin wool for $395. The saving is in the elastic waist, not the cloth."]],
+denim:[["Loro Piana","$1,650 jeans that are 41% cashmere. Lovely to touch, less hard-wearing than cotton denim."],["Re/Done","The same style name was sold as 65% polyester at one store and 100% cotton at another. Check the label, not the name."],["Khaite Kerrie","Sold as mid-rise, but two editors found it sits low."],["Levi's Made in Japan","Rigid Japanese selvedge denim for $250, the best-documented jean in the set."]],
+dresses_day:[["Ulla Johnson","The best real-world proof here: renters in their 50s and 60s say the cotton Ottilie fits true to size and pulls on over the head."],["Brunello Cucinelli","A $3,900 day dress in viscose and linen. Beautiful, but the price is not in the fibre."],["Victoria Beckham","Runs small and close; half of renters over 50 found the T-shirt dress tight."]],
+dresses_evening:[["Khaite","Crepe gowns around €3,000 that are 100% polyester."],["Carolina Herrera","The Kennedy gown is silk faille, silk-lined and made in New York, with a side zip you can do yourself. The Diana is 67% polyester and itched for 8 of 21 renters."],["Oscar de la Renta","Runs small: up to half of renters said so. Rent first to test the size."]],
+tees_and_tops:[["Bottega Veneta","Tees at $750 to $950 that are dry clean only."],["Max Mara","A $325 tee made in China."],["Toteme","Its permanent tees are now two-thirds lyocell."]],
+heels:[["Christian Louboutin","The 85mm Kate costs the same as the 120mm So Kate. Owners report thinner heel tips on recent pairs, and the house does not repair them."],["Stuart Weitzman","Its classic 85mm pump, the best single shoe we found in this half of heels, now sells mainly through the brand's outlet."],["Chanel","The two-tone slingback sits at about 66mm with a roomy cap toe: the most wearable icon here."]],
+loafers:[["Tod's Gommino","Comfortable from the first wear, but the pebble sole cannot be resoled. When it wears through, the shoe is done."],["Gucci","The 1953 Horsebit now has a textile lining and a thin sole. For walking, owners rate the Jordaan higher."],["Hermès Oran","A backless slide with no arch support: lovely, and a fall risk on stairs."]],
+ballet_flats:[["Ferragamo Varina","Comes in a wider C width at Nordstrom; the standard width pinches many feet."],["Repetto","The honest value at $425, made in France and resolable, but a quarter of owners mention no arch support. Choose the rubber-sole version."],["Most ballet flats","Have no cushioning or arch support. Owners add a slim insert and a rubber half-sole."]],
+boots:[["Prada Monolith","Among the priciest lug boots here, $1,650 to $1,990, with a glued sole that cannot be replaced."],["Celine Margaret","Side zip, welted, rubber sole and a 35mm heel: on paper the best all-round boot for easy wear."],["Hermès Jumping","Pull-on with a narrow shaft; owners need help or a trick to take them off."],["Stuart Weitzman 5050","The stretch back tore in about 6% of the reviews we read."]]};
+const NOTE={tees_and_tops:"Luxury tees are judged by touch and almost never reviewed, so a fair ranking is not possible. Instead, here is what is actually in each one, side by side."};
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money=n=>n==null?"price not published":"$"+Math.round(n).toLocaleString("en-US");
+const EV={documented:"Owner reports",some:"Specs and expert reviews",reputation:"Rests on reputation"};
+let DEALS=null,dealCat="all",mapMat="any",mapFib="any",mapPrice="any",view="edit",house="The Row",D=null,cat=null,tab="advise",ans={budget:"any",prio:"overall",sub:"any",mat:"any"},cmp=[],short=[];
+try{short=JSON.parse(localStorage.getItem("qlg-short")||"[]")}catch(e){short=[]}
+let PS={on:false,h:152,us:2,eu:36};
+try{const o=JSON.parse(localStorage.getItem("qlg-ps")||"null");if(o)PS=Object.assign(PS,o);else if(localStorage.getItem("qlg-pet"))PS.on=true}catch(e){}
+let pet=PS.on,petOpen=false;
+const savePS=()=>{try{localStorage.setItem("qlg-ps",JSON.stringify(PS))}catch(e){}};
+const HT=[[147,"4'10\""],[150,"4'11\""],[152,"5'0\""],[155,"5'1\""],[157,"5'2\""],[160,"5'3\""]];
+const hlab=()=>(HT.find(x=>x[0]===PS.h)||[0,PS.h+" cm"])[1];
+const LANDS=["on the floor","at the ankle","low on the calf","mid-calf","below the knee","at the knee","above the knee"];
+// Where a hem lands, from body proportions at her height (shares of height from adult women's measurements).
+function landAt(hem,H){const K=H*.26,C=H*.19,A=H*.04;return hem>K+6?"above the knee":hem>K-5?"at the knee":hem>C+3?"below the knee":hem>C-6?"mid-calf":hem>A+4?"low on the calf":hem>-2?"at the ankle":"on the floor"}
+const PTL={works:"Works as sold",care:"Try it on first",tailor:"Needs a hem",hard:"Hard to make work",none:"Not fully measured"};
+const SHOES=["heels","loafers","ballet_flats","boots"],BAGS=["handbags","handbags_under"];
+function ptEval(c,r,p){p=p||r.pieces[0];const t=p.pt||(p===r.pieces[0]?r.pt:null);if(!t)return null;const R=t.raw||{},H=PS.h,id=c.id,rows=[];let v="works";
+ const sev={works:0,care:1,tailor:2,hard:3},up=x=>{if(sev[x]>sev[v])v=x},add=(k,tx,st)=>{rows.push([k,tx,st]);if(st!=="unknown")up(st==="ok"?"works":st)};
+ const nm=p.n||"";
+ if(["coats","dresses_day","dresses_evening"].includes(id)){let l=null;
+  let est=false;if(R.L)l=landAt(H*R.lf-R.L+R.ls,H);else if(R.wl&&LANDS.includes(R.wl)){est=true;const POS=[-4,7,20,33,41,45.5,54],i=LANDS.indexOf(R.wl);l=landAt(POS[i]-(R.lf||.85)*(175-H),H)}
+  if(!l)add("Length","No length published. Check the size guide.","unknown");
+  else if(est)add("Length",`No length published; from the description, roughly ${l} on you. Check the size guide.`,"unknown");
+  else{let st="ok",tx=`Lands ${l} on you (from a ${Math.round(R.L)} cm length).`;
+   if(id==="coats"&&(l==="at the ankle"||l==="on the floor")){st="tailor";tx+=" Long enough to swamp you; a tailor can take up most coat hems."}
+   if(id==="dresses_day"&&l==="on the floor"){st="tailor";tx+=" Too long as sold."}
+   if(id==="dresses_day"&&l==="at the ankle")tx+=" Fine as a maxi; for the midi look, have it taken up.";
+   if(id==="dresses_evening"&&["at the ankle","on the floor","low on the calf"].includes(l)){
+    if(/petite (length|\d)|petite \d+ ?in/i.test(R.peti||"")&&!/no petite/i.test(R.peti||""))tx+=" Order the Petite length, cut for women under about 5'2\".";
+    else{const hd=/hard|not advised/i.test(R.alte||"");st=hd?"hard":"tailor";tx+=hd?" The hem is specialist work to shorten.":" Plan on a hem, measured with her shoes."}}
+   add("Length",tx,st)}}
+ if(["trousers","denim"].includes(id)){const fl=H*.45/2.54-.8;
+  if(R.ins&&R.ins.length){const m=R.ins[0],d=Math.round(m-fl);let st,tx=`Shortest inseam ${m} in; you need about ${Math.round(fl)} in with flats.`;
+   if(/unhem|unfinished/i.test(R.hem||"")){st="tailor";tx="Sold unhemmed, so a tailor sets the length: normal for this kind of trouser."}
+   else if(d<=0){st="ok";tx+=" Wear it as sold."}else if(d<=2){st="ok";tx+=` Right with a heel; about ${d} in off for flats.`}
+   else{st="tailor";tx+=` Take up about ${d} in${/flare|boot/i.test(R.leg||"")?"; a flare narrows when shortened, so use a denim specialist":""}.`}
+   add("Length",tx,st)}
+  else add("Length",id==="trousers"?`Inseam not published. Designer trousers we could measure came at 30 to 34.5 in, so expect a hem of about ${Math.max(3,Math.round(30-fl))} in or more at your height.`:"Inseam not published.","unknown");
+  if(R.rise){const hi=R.rise>=11.5*H/152;add("Rise",`${R.rise} in rise${hi?": it will sit above your natural waist.":", in proportion for you."}`,hi?"care":"ok")}}
+ if(id==="boots"){const lim=34*H/152,adj=Math.max(0,38.5-PS.eu)*.6;
+  if(/over-the-knee/i.test(nm))add("Shaft","Over the knee: it sits higher up your thigh than on the model.","ok");
+  else if(R.shaft&&!(/ankle|chelsea|bootie|combat/i.test(nm)&&R.shaft>25)){const e=R.shaft-adj;add("Shaft",`${e>lim?`The ${R.shaft} cm shaft (about ${Math.round(e)} cm in EU ${PS.eu}) will catch behind your knee when you sit.`:e>lim-4?`The ${R.shaft} cm shaft (about ${Math.round(e)} cm in EU ${PS.eu}) sits just under your knee; check it seated.`:`The ${R.shaft} cm shaft clears your knee.`}`,e>lim?"hard":e>lim-4?"care":"ok")}
+  else if(/knee|tall|riding|western/i.test(nm))add("Shaft",`No shaft height published. Knee boots taller than about ${Math.round(lim)} cm from the arch catch behind your knee.`,"unknown");
+  else add("Shaft","Ankle height: no fit problem at your height.","ok")}
+ if(BAGS.includes(id)&&R.w){const w=R.w,k=H/152;let st="ok",tx=`${w} cm wide.`;
+  if(w>45*k){st="hard";tx+=" Oversized on your frame: it will look like luggage."}else if(w>38*k){st="care";tx+=" A big tote on you: fine for work and travel."}else if(w>33*k){st="care";tx+=" A large bag on you: carry it by hand or in the crook of the arm."}else tx+=` In proportion: up to about ${Math.round(33*k)} cm wide reads right on your frame.`;
+  if(R.smaller&&w>33*k)tx+=` Smaller size: ${R.smaller}.`;add("Scale",tx,st)}
+ if(R.kl&&["cashmere_knit","tees_and_tops"].includes(id)){const hip=H*.38,x=Math.round(R.kl-hip);
+  add("Length",x<=3?`${R.kl} cm long: ends at your hip.`:x<=8?`${R.kl} cm long: a few cm below your hip; fine untucked, or half-tuck it.`:`${R.kl} cm long: about ${x} cm below your hip, so it reads long on you; size down or tuck.`,x<=8?"ok":"care")}
+ if(R.sleeve&&R.sleeve>=40&&["coats","dresses_day","dresses_evening","cashmere_knit"].includes(id)){const arm=(R.sf==="ua"?H*.28:H*.335)+(R.sf==="cb"?18:0)+(R.roomy?-3:0),x=Math.round(R.sleeve-arm);
+  if(x<-8)add("Sleeves",`${R.sleeve} cm sleeve, measured from a point the page does not give; check against your own arm.`,"unknown");else add("Sleeves",x<=2?`${R.sleeve} cm sleeve: about right on you.`:x<=6?`${R.sleeve} cm sleeve: about ${x} cm long on you; turn back the cuff or shorten.`:`${R.sleeve} cm sleeve: about ${x} cm too long on you; plan to shorten.`,x<=2?"ok":x<=6?"care":"tailor")}
+ if(R.roomy)add("Proportion",`${R.roomy==="dropped"?"Dropped shoulders":"Cut "+R.roomy}: it reads bigger on a small frame. Take the smallest size and try it on.`,"care");
+ if(SHOES.includes(id)){if(R.eu!=null){const ok=R.eu<=PS.eu;add("Sizes",`Made from EU ${R.eu}${ok?", so your size is made.":`; your EU ${PS.eu} is not made.`}`,ok?"ok":"hard")}else if(t.small)add("Sizes",`Smallest size: ${t.small}.`,"unknown")}
+ else if(!BAGS.includes(id)){if(R.us!=null){const ok=R.us<=PS.us;add("Sizes",`Made down to US ${R.us}${ok?", so your size is made.":`; your US ${PS.us} is not made.`}`,ok?"ok":"hard")}else if(t.small)add("Sizes",`Smallest size: ${t.small}.`,"unknown")}
+ const prim=["Length","Shaft","Scale"],need=!["heels","loafers","ballet_flats","cashmere_knit","tees_and_tops"].includes(id);
+ const primKnown=!need||rows.some(x=>prim.includes(x[0])&&x[2]!=="unknown");
+ const tips=[];if(R.altn&&(v==="tailor"||v==="hard")&&!rows.some(x=>prim.includes(x[0])&&x[2]!=="unknown")&&!/5'0|5 ft/.test(R.altn))tips.push(R.altn);
+ if(R.peti&&!/no petite|multiple bag/i.test(R.peti))tips.push(`Also sold as: ${R.peti}.`);
+ let fv=rows.some(x=>x[2]!=="unknown")?v:null;if(fv==="works"&&!primKnown)fv=null;
+ return{v:fv,rows,tips}}
+// "Where it lands on you" (viz review, Dec 1): a figure at her height, drawn to scale in cm, with the piece on it.
+// Landmarks match ptEval: shoulder .82H, waist .62H, hip .44H, crotch .45H, knee .26H, mid-calf .19H, ankle .04H.
+function ptFig(c,r,p){const t=p.pt||(p===r.pieces[0]?r.pt:null);if(!t)return"";const R=t.raw||{},H=PS.h,id=c.id;
+ const pts=a=>a.map(([x,y])=>`${(x*H).toFixed(1)},${(H+8-y*H).toFixed(1)}`).join(" "),Y=y=>(H+8-y).toFixed(1),X=x=>(x*H).toFixed(1);
+ const half=[[-.03,.84],[-.115,.815],[-.095,.70],[-.075,.62],[-.095,.53],[-.10,.47],[-.085,.35],[-.06,.26],[-.055,.17],[-.045,.045],[-.065,0],[-.012,0],[-.014,.045],[-.02,.17],[-.025,.26],[-.008,.44],[0,.45]];
+ const body=half.concat(half.slice(0,-1).reverse().map(([x,y])=>[-x,y])),arm=s=>[[.115,.815],[.135,.70],[.14,.58],[.132,.49],[.117,.49],[.116,.58],[.10,.70]].map(([x,y])=>[s*x,y]);
+ let g="",lab="",est=false,extra="",right=.42*H;const marks=[["Knee",.26],["Mid-calf",.19],["Ankle",.04]];
+ const G=(d,dash)=>`<polygon points="${d}" fill="var(--bar)" fill-opacity=".55" stroke="var(--bar)" stroke-width="1"${dash?' stroke-dasharray="3 2"':""}/>`;
+ if(["coats","dresses_day","dresses_evening"].includes(id)){let hem=null;
+  if(R.L)hem=H*R.lf-R.L+R.ls;else if(R.wl&&LANDS.includes(R.wl)){est=true;hem=[-4,7,20,33,41,45.5,54][LANDS.indexOf(R.wl)]-(R.lf||.85)*(175-H)}
+  if(hem==null)return"";const hy=Math.max(0,hem)/H,hw=id==="coats"?.13:.115;
+  g=G(pts([[-.03,.845],[-.12,.82],[-.125,.62],[-hw,hy],[hw,hy],[.125,.62],[.12,.82],[.03,.845]]),est);
+  lab=hem<-1?`Pools on the floor, about ${Math.round(-hem)} cm extra`:`Hem ${Math.round(hem)} cm off the floor`;marks.push(["Hip",.44])}
+ else if(["trousers","denim"].includes(id)){if(!(R.ins&&R.ins.length))return"";const hem=.45*H-2-R.ins[0]*2.54,top=R.rise?.45*H+R.rise*2.54:.58*H,hy=Math.max(0,hem);
+  const leg=s=>[[s*.004,(.45*H-2)/H],[s*.105,top/H],[s*.008,top/H]].concat([[s*.075,hy/H],[s*.012,hy/H]]);
+  g=G(pts([[-.105,top/H],[.105,top/H],[.085,(.45*H)/H],[.075,hy/H],[.012,hy/H],[.006,(.45*H-2)/H],[-.006,(.45*H-2)/H],[-.012,hy/H],[-.075,hy/H],[-.085,(.45*H)/H]]));
+  lab=hem<0?`About ${Math.round(-hem/2.54)} in too long in flats`:`Hem ${Math.round(hem/2.54)} in above the floor`;marks.push(["Waist",.62])}
+ else if(id==="boots"){if(!R.shaft||/over-the-knee/i.test(p.n||"")||(/ankle|chelsea|bootie|combat/i.test(p.n||"")&&R.shaft>25))return"";
+  const e=R.shaft-Math.max(0,38.5-PS.eu)*.6+2,b=s=>pts([[s*.075,0],[s*.005,0],[s*.008,e/H],[s*.07,e/H]]);g=G(b(-1))+G(b(1));lab=`Shaft top ${Math.round(e)} cm; knee ${Math.round(.26*H)} cm`}
+ else if(BAGS.includes(id)){if(!R.w)return"";const w=R.w,h=w*.72,x0=.125*H-w/2+6;right=Math.max(right,x0+w+4);
+  g=`<rect x="${x0.toFixed(1)}" y="${Y(.5*H)}" width="${w}" height="${h.toFixed(1)}" rx="3" fill="var(--bar)" fill-opacity=".55" stroke="var(--bar)"/><line x1="${X(.125)}" y1="${Y(.5*H)}" x2="${(x0+w*.3).toFixed(1)}" y2="${Y(.5*H)}" stroke="var(--bar)"/>`;
+  lab=`${w} cm wide; the figure is ${Math.round(.2*H)} cm across the hips`;marks.length=0;marks.push(["Hip",.44])}
+ else if(R.kl&&["cashmere_knit","tees_and_tops"].includes(id)){const hy=(.82*H-R.kl)/H;g=G(pts([[-.03,.845],[-.125,.815],[-.11,.62],[-.11,hy],[.11,hy],[.11,.62],[.125,.815],[.03,.845]]));lab=`Ends ${Math.round(.38*H-R.kl)>0?Math.round(.38*H-R.kl)+" cm above":Math.round(R.kl-.38*H)+" cm below"} the hip`;marks.length=0;marks.push(["Hip",.44],["Waist",.62])}
+ else return"";
+ const left=-.42*H,W=right-left,lines=marks.map(([n,y])=>`<line x1="${(left+2).toFixed(1)}" x2="${(.16*H).toFixed(1)}" y1="${Y(y*H)}" y2="${Y(y*H)}" stroke="var(--soft)" stroke-width=".5" stroke-dasharray="2 2"/><text x="${(left+2).toFixed(1)}" y="${(+Y(y*H)-1.5).toFixed(1)}" font-size="7" fill="var(--soft)">${n}</text>`).join("");
+ return`<figure class="ptfig"><svg viewBox="${left.toFixed(1)} 0 ${W.toFixed(1)} ${H+14}" role="img" aria-label="${esc(lab)} at ${hlab()}"><circle cx="0" cy="${Y(.935*H)}" r="${(.06*H).toFixed(1)}" fill="var(--line)"/><polygon points="${pts(body)}" fill="var(--line)"/><polygon points="${pts(arm(1))}" fill="var(--line)"/><polygon points="${pts(arm(-1))}" fill="var(--line)"/>${lines}${g}<line x1="${left.toFixed(1)}" x2="${right.toFixed(1)}" y1="${H+8}" y2="${H+8}" stroke="var(--soft)" stroke-width=".8"/></svg><figcaption>${esc(lab)}${est?" (estimate)":""}</figcaption></figure>`}
+const SEVN={works:0,care:1,tailor:2,hard:3};
+// The best-fitting piece in the house for her: houses are judged on two or three pieces, and the headline is not always the one that fits.
+function ptBest(c,r){let best=null;(r.pieces||[]).forEach(p=>{const e=ptEval(c,r,p);if(e&&e.v&&(!best||SEVN[e.v]<SEVN[best.e.v]))best={p,e}});return best}
+const ptV=(c,r)=>{const b=ptBest(c,r);return b&&b.e.v};
+const ptBadge=(c,r)=>{if(!pet)return"";const v=ptV(c,r);return v?`<span class="ptv ${v}">${PTL[v]}</span>`:""};
+const PST={ok:"✓",care:"!",tailor:"✂",hard:"✕",unknown:"?"};
+const ptBox=(c,r,p)=>{if(!pet)return"";p=p||r.pieces[0];const e=ptEval(c,r,p),bb=ptBest(c,r),alt=bb&&bb.p!==p&&(!e||!e.v||SEVN[bb.e.v]<SEVN[e.v])?`<p class="pn"><b>Better for you in this house:</b> ${esc(bb.p.n)}${bb.p.p?` (${money(bb.p.p)})`:""}: ${PTL[bb.e.v].toLowerCase()}.</p>`:"";
+ if(!e||!e.rows.length)return`<div class="ptbox"><b>At ${hlab()}.</b> We could not find measurements for this piece; check the size guide before ordering.${alt}</div>`;
+ const fg=ptFig(c,r,p);return`<div class="ptbox${fg?" hasfig":""}">${fg}<b>At ${hlab()}: ${(e.v?PTL[e.v]:"not fully measured").toLowerCase()}.</b><dl class="ptrows">${e.rows.map(x=>`<dt><span class="pts ${x[2]}" aria-hidden="true">${PST[x[2]]}</span>${esc(x[0])}</dt><dd>${esc(x[1])}</dd>`).join("")}</dl>${e.tips.length?`<p class="pn">${e.tips.map(esc).join(" ")}</p>`:""}${alt}</div>`};
+const petPanel=()=>`<div class="petpanel" role="group" aria-label="Petite fit settings"><div><b>Your height</b><div class="opts">${HT.map(x=>`<button class="chip" data-ph="${x[0]}" aria-pressed="${PS.h===x[0]}">${x[1]}</button>`).join("")}</div></div>
+ <div><b>Usual size</b><div class="opts">${[0,2,4,6].map(x=>`<button class="chip" data-pu="${x}" aria-pressed="${PS.us===x}">US ${x}</button>`).join("")}</div></div>
+ <div><b>Shoe size</b><div class="opts">${[34,35,36,37,38].map(x=>`<button class="chip" data-pe="${x}" aria-pressed="${PS.eu===x}">EU ${x}</button>`).join("")}</div></div>
+ <p class="pn">Every piece gets a fit read for her: where the hem lands, rise and shaft height, how roomy the cut is, and whether your size is made. Rankings do not change.</p>
+ <div class="acts"><button class="btn" data-pdone="1">Done</button><button class="btn ghost" data-poff="1">Turn petite fit off</button></div></div>`;
+const save=()=>{try{localStorage.setItem("qlg-short",JSON.stringify(short))}catch(e){}};
+const toast=t=>{const el=$("#toast");el.textContent=t;el.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove("on"),1800)};
+const HIDE=new Set(["handbags_under"]),PARENT={handbags_under:"handbags"};let openCat=null;
+const C=()=>D.categories.find(c=>c.id===(PARENT[cat]||cat));
+const g=(p,k)=>{const x=(p.g||[]).find(e=>e[0].toLowerCase().startsWith(k));return x?x[1]:null};
+const comfortRaw=r=>{const v=r.pieces.flatMap(p=>p.crit.filter(c=>/^comfort/i.test(c[0])&&c[1]!=null).map(c=>+c[1]));return v.length?v.reduce((a,b)=>a+b,0)/v.length:null};
+// Comfort is shrunk toward the category average by how many owners reported it (k=10): three happy owners should not
+// outrank sixty-two (data science review, Dec 1). _cm is set per row when the data loads.
+const COMFORT_K=10;
+const comfort=r=>{const v=comfortRaw(r);if(v==null)return null;const n=r.owners||0,m=r._cm??v;return (n*v+COMFORT_K*m)/(n+COMFORT_K)};
+function bands(c){const ps=c.rows.map(r=>r.price).filter(x=>x).sort((a,b)=>a-b);const q=f=>ps[Math.floor(f*(ps.length-1))];return [q(.25),q(.5),q(.75)]}
+const band=(c,p)=>{if(!p)return"";const b=bands(c);return"$".repeat(1+(p>b[0])+(p>b[1])+(p>b[2]))};
+const NICE=[100,150,200,250,300,400,500,600,750,1000,1250,1500,2000,2500,3000,4000,5000,6000,7500,10000,15000];
+const nice=v=>NICE.reduce((a,b)=>Math.abs(b-v)<Math.abs(a-v)?b:a);
+const kfmt=v=>"$"+v.toLocaleString("en-US");
+function budgets(c){const ps=(c.table?c.table.map(t=>t.p):c.rows.map(r=>r.price)).filter(x=>x).sort((a,b)=>a-b);if(ps.length<4)return[["any","Any budget",0,1e9]];
+ const q=f=>ps[Math.floor(f*(ps.length-1))];let a=nice(q(1/3)),b=nice(q(2/3));if(b<=a)b=NICE[NICE.indexOf(a)+1]||a*2;
+ return[["any","Any budget",0,1e9],["lo","Under "+kfmt(a),0,a],["mid",kfmt(a)+" to "+kfmt(b),a,b],["hi","Over "+kfmt(b),b,1e9]]}
+function prios(c){const p=[["overall","Our overall pick"],["made","Best made"],["coveted","Most admired"],["value","Best value"]];if(c.shoe)p.splice(1,0,["comfort","Comfort first"]);return p}
+function subs(c){if(c.id==="heels")return[["any","Any height"],["low","Low, 40 to 59mm"],["mid","Mid, 60 to 84mm"],["high","High, 85mm and up"]];return null}
+function pool(c){const b=budgets(c).find(x=>x[0]===ans.budget)||budgets(c)[0];return c.rows.filter(r=>(!r.price||(r.price>=b[2]&&r.price<b[3]))&&(ans.sub==="any"||r.pieces.some(p=>p.hb===ans.sub))&&(ans.mat==="any"||mainMat(c,r)===ans.mat))}
+function key(r){return ans.prio==="made"?r.q:ans.prio==="coveted"?(r.des??0):ans.prio==="value"?(r.value??-9):ans.prio==="comfort"?(comfort(r)!=null?.6*r.score+.4*comfort(r)*2:r.score-1):r.score}
+function bestPiece(r){let ps=r.pieces;if(ans.sub!=="any"){const f=ps.filter(p=>p.hb===ans.sub);if(f.length)ps=f}return ps.find(p=>p.scored)||ps[0]}
+const pmed=c=>med(c.rows.filter(r=>r.price).map(r=>r.price));
+// Value gaps under 0.2 points are inside the measurement noise: if a better-ranked house is that close on value
+// and costs no more than 30% extra, it is the better buy (user, Dec 1: Le Monde Béryl vs Repetto).
+function bestVal(A){if(!A.length)return null;const t=A.slice().sort((a,b)=>b.value-a.value)[0];return A.filter(r=>r.value>=t.value-.2&&r.price<=t.price*1.3).sort((a,b)=>a.rank-b.rank)[0]}
+// Rank confidence (data science review, Dec 1). Houses within 0.2 points of the first house in their group are shown
+// as tied, the same noise band the value pick uses. rk_lo/rk_hi/p3 come from build_ranks.py (300 re-runs with noise).
+const TIES=new Map();
+function tieLab(c,r){if(!TIES.has(c)){const m=new Map();let head=null;c.rows.slice().sort((a,b)=>a.rank-b.rank).forEach(x=>{if(!head||x.ev==="reputation"||head.ev==="reputation"||head.score-x.score>=.2)head=x;m.set(x,head)});TIES.set(c,m)}
+ const h=TIES.get(c).get(r);if(!h)return String(r.rank);const tied=c.rows.some(x=>x!==r&&TIES.get(c).get(x)===h);return tied?"="+h.rank:String(r.rank)}
+function rkSure(r){if(r.rk_lo==null)return"";if(r.rk_lo===r.rk_hi)return`A firm #${r.rk_lo}: it held that place in at least 8 of 10 re-runs with scoring noise.`;
+ return`Likely anywhere from #${r.rk_lo} to #${r.rk_hi}${r.p3>=.05?`; top 3 in ${Math.round(r.p3*100)}% of re-runs`:" in re-runs"} with scoring noise.`}
+const rkShort=r=>r.rk_lo==null||r.rk_lo===r.rk_hi?"":`likely #${r.rk_lo} to #${r.rk_hi}`;
+let refOpen=false;document.addEventListener("toggle",e=>{if(e.target.classList&&e.target.classList.contains("refine")&&innerWidth<640)refOpen=e.target.open},true);
+const PSEV={works:0,care:1,tailor:2};
+// Petite fit is a soft penalty, not a hard sort: a fit gap of one step costs 0.6 points, so a far lower-ranked house
+// cannot jump to the top on fit alone (viz review, Dec 1). A cotton trench is a season coat and never leads Coats.
+function pkey(c,r){return key(r)-(pet?.6*(PSEV[ptV(c,r)]??1):0)-(c.id==="coats"&&/trench/i.test((r.pieces[0]||{}).n||"")?1:0)}
+function picks(c){const P=pool(c).filter(r=>!(pet&&ptV(c,r)==="hard")).slice().sort((a,b)=>pkey(c,b)-pkey(c,a));if(!P.length)return[];
+ const pm=pmed(c),hv=Math.ceil(c.rows.length/2),valOf=A=>{const vv=A.filter(r=>r.value!=null&&!r.mens&&r.rank<=hv&&!(c.id==="coats"&&/trench/i.test(r.pieces[0].n)));return bestVal(vv.filter(r=>r.price&&r.price<=pm).length?vv.filter(r=>r.price&&r.price<=pm):vv)};
+ const PL={overall:"Our pick",made:"Best made",coveted:"Most admired",value:"Best value",comfort:"Most comfortable"};
+ const first=ans.prio==="value"?(valOf(P)||P[0]):P[0];const out=[[(PL[ans.prio]||"Our pick")+(pet&&ans.prio==="overall"?` at ${hlab()}`:""),first]];const rest=P.filter(r=>r!==first);
+ let v=null;if(ans.prio==="value"){v=P.slice().sort((a,b)=>b.score-a.score).find(r=>r!==first);if(v)out.push(["Our overall pick",v])}
+ else if(ans.prio!=="overall"){v=P.slice().sort((a,b)=>b.score-a.score).find(r=>r!==first);if(v)out.push(["Our overall pick",v])}
+ else{v=valOf(rest);if(v)out.push(["Best value",v])}
+ const half=Math.ceil(c.rows.length/2),left=rest.filter(r=>r!==v&&r.rank<=half&&!r.mens);let third=null,lab="Also excellent";
+ if(c.shoe){third=left.filter(r=>comfort(r)!=null&&r.ev!=="reputation"&&(r.owners||0)>=10).sort((a,b)=>comfort(b)-comfort(a))[0];lab="Easiest to wear"}
+ else{third=left.filter(r=>r.resale!=null&&r.resale>=90).sort((a,b)=>b.resale-a.resale)[0];lab="Holds its value"}
+ if(!third){third=left[0];lab="Also excellent"}if(third)out.push([lab,third]);return out}
+function reasons(c,r,kind){const n=c.rows.length,o=[];o.push(`Ranked ${tieLab(c,r).replace("=","tied ")} of ${n} in ${c.name.toLowerCase()}.${rkSure(r)?" "+rkSure(r):""}`);
+ if(kind==="Best value")o.push("The most quality for the money among houses at or below the typical price in this category.");
+ if(/trench/i.test((r.pieces[0]||{}).n||""))o.push("A cotton trench: a spring and autumn coat, not a winter one.");
+ if(kind==="Best made")o.push(`Highest score here for how it is made (${r.q.toFixed(1)} of 10).`);
+ if(kind==="Most admired"&&r.des!=null)o.push(`The most admired house here among your choices (${r.des.toFixed(1)} of 10).`);
+ if(kind==="Our overall pick")o.push("The best balance of make and admiration among your choices.");
+ if(kind==="Holds its value"&&r.resale)o.push(r.resale>=100?"Typically resells at or above what you paid.":`Typically resells for about ${Math.round(r.resale)}% of retail.`);
+ if(kind==="Easiest to wear")o.push("Owners report the most comfort in this category.");
+ if(r.plain||r.note)o.push(r.plain||r.note);if(r.ev==="reputation")o.push("Ranked on expert reputation: few owners have written about it.");return o}
+function catNav(){const gs={};D.categories.filter(c=>!HIDE.has(c.id)).forEach(c=>(gs[c.group]=gs[c.group]||[]).push(c));
+ $("#cats").innerHTML=Object.entries(gs).map(([k,cs])=>`<div class="cg"><b>${esc(k)}</b>${cs.map(c=>`<button class="chip" data-cat="${esc(c.id)}" aria-pressed="${c.id===cat}">${esc(c.name)}</button>`).join("")}</div>`).join("")}
+function chips(name,opts,val){return`<div class="opts">${opts.map(o=>`<button class="chip" data-q="${name}" data-v="${esc(o[0])}" aria-pressed="${o[0]===val}">${esc(o[1])}</button>`).join("")}</div>`}
+
+const host=u=>{try{return new URL(u).hostname.replace(/^www\.|^us\./,"")}catch(e){return""}};
+function arrival(r,p){const out=[];const fit=r.fit||g(p,"fit")||g(p,"sizing"),w=r.pwatch||g(p,"caveat"),ret=g(p,"return");
+ if(p.mat)out.push(`Check the label: it should read ${p.mat.length>110?p.mat.slice(0,110).replace(/\s\S*$/,"")+"…":p.mat}.`);
+ if(fit)out.push(`Fit: ${fit}`);if(w)out.push(`Look for: ${w}`);if(ret)out.push(`Returns: ${ret}`);return out}
+// Weekly link check (links.json): swaps in a confirmed replacement, or falls back to a search when a page has gone.
+let LINKCHK={};
+const liveUrl=p=>{const L=p.url&&LINKCHK[p.url];if(!L)return{url:p.url,sold:p.sold_out};if(L.replacement)return{url:L.replacement,sold:false};
+ if(L.status==="sold_out")return{url:p.url,sold:true};if(["dead","not_product","wrong_product","non_us"].includes(L.status))return{url:null,sold:false};return{url:p.url,sold:p.sold_out}};
+const findUrl=(r,p)=>"https://www.google.com/search?q="+encodeURIComponent(`${r.b} ${(p.n||"").split("(")[0].split(",")[0]}`);
+function shopBtn(p,r){const dl=p===r.pieces[0]&&DEALS&&DEALS.deals.find(d=>d.b===r.b&&(d.cat===cat||PARENT[d.cat]===cat)&&d.url);
+ if(dl)return`<a class="btn" href="${esc(dl.url)}" target="_blank" rel="noopener">On sale: ${money(dl.now)} at ${esc(dl.store||host(dl.url))}</a><span class="pn" style="display:block;margin-top:4px">${dl.off}% off ${money(dl.full)}${dl.final?", final sale":""}.${p.url?` Full price at <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(host(p.url))}</a>.`:""}</span>`;
+ const LU=liveUrl(p);p=Object.assign({},p,{url:LU.url,sold_out:LU.sold});
+ if(!p.url)return`<a class="btn ghost" href="${esc(findUrl(r,p))}" target="_blank" rel="noopener">Find it online</a><span class="pn" style="display:block;margin-top:4px">We could not confirm a live US product page, so this searches for it.</span>`;
+ if(p.sold_out)return`<a class="btn ghost" href="${esc(p.url)}" target="_blank" rel="noopener">Sold out at ${esc(host(p.url))}</a> <a class="btn ghost" href="${esc(findUrl(r,p))}" target="_blank" rel="noopener">Find it elsewhere</a>`;const fs=/final sale/i.test(r.sale||"");return `<a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">Shop it at ${esc(host(p.url))}</a>${fs?`<span class="pn" style="display:block;margin-top:4px">Markdowns at some stores are final sale: buy at full price if you may return it.</span>`:""}`}
+function arrivalBox(r,p){const a=arrival(r,p);return a.length?`<details class="arr"><summary>When it arrives: what to check</summary><ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>`:""}
+
+const FG={nat:"Natural",semi:"Semi-synthetic",syn:"Synthetic",oth:"Other textile"};
+function fstrip(p,big){if(!p||!p.fib)return"";const segs=p.fib.map(x=>`<span class="fs ${x.g}" style="width:${x.p}%" title="${esc(Math.round(x.p)+"% "+x.f)}"></span>`).join("");
+ const txt=p.fib.map(x=>`${Math.round(x.p)}% ${x.f}`).join(" · ");const extra=[p.lin?`${p.lin} lining`:"",p.sole?`${p.sole} sole`:""].filter(Boolean).join(" · ");
+ return `<span class="fwrap${big?" big":""}"><span class="fstrip" role="img" aria-label="${esc(txt)}">${segs}</span><span class="ftxt">${esc(txt)}${extra?` <span class="fx">· ${esc(extra)}</span>`:""}</span></span>`}
+const isNat=r=>{const f=r.pieces[0].fib;return f&&f.every(x=>x.g==="nat")};
+const hasSyn=r=>{const f=r.pieces[0].fib;return f&&f.some(x=>x.g==="syn"&&x.p>=5)};
+
+const MBASE=[["cashmere","Cashmere"],["wool","Wool"],["silk","Silk"],["linen","Linen"],["cotton","Cotton"],["viscose|acetate|lyocell|rayon|cupro|modal","Viscose or acetate"],["polyester|polyamide|nylon|acrylic|elastane","Synthetic"]];
+function mainMat(c,r){const f=r.pieces[0].fib;if(!f)return null;
+ if(c.id==="denim")return f.some(x=>/elastane|spandex|polyurethane|lycra|polyester/.test(x.f))?"Stretch":"Rigid 100% cotton";
+ const top=f.slice().sort((a,b)=>b.p-a.p)[0];for(const[rx,l]of MBASE){if(new RegExp(rx).test(top.f)){
+  if(l==="Cashmere")return top.p>=90?"Cashmere":"Cashmere blend";if(l==="Wool"&&f.some(x=>/cashmere/.test(x.f)))return"Wool and cashmere";return l}}return null}
+function matOpts(c){if(c.shoe||c.id==="handbags"||c.id==="cashmere_knit"||c.table)return null;const n={};c.rows.forEach(r=>{const m=mainMat(c,r);if(m)n[m]=(n[m]||0)+1});
+ const o=Object.entries(n).filter(e=>e[1]>=2).sort((a,b)=>b[1]-a[1]);return o.length>=2?[["any","Any"],...o.map(e=>[e[0],`${e[0]} (${e[1]})`])]:null}
+function houseSyn(r){const ps=r.pieces.filter(p=>p.fib);const bad=ps.filter(p=>p.fib.some(x=>x.g==="syn"&&x.p>=5)||p.fib.some(x=>x.g==="semi"&&x.p>=40));return ps.length>1&&bad.length?`${bad.length} of ${ps.length} pieces we checked ${bad.length>1?"are":"is"} mostly or partly synthetic: ${bad.map(p=>p.n).join("; ")}.`:""}
+function tagCard(c,kind,r){const p=bestPiece(r);const cav=g(p,"caveat"),fit=g(p,"fit"),care=g(p,"care"),tr=g(p,"where"),ret=g(p,"return");
+ const heel=p.heel?` · ${p.heel}mm heel`:"";
+ return`<article class="tagc"><span class="kind">${esc(kind)}</span><h3>${esc(r.b)}</h3><div class="piece">${esc(p.n)}${esc(heel)}</div>${fstrip(p)}
+ <div class="price">${money(p.p||r.price)}${p.conv?' <small class="pn">converted from euros or pounds: the US price may differ</small>':""}${r.icon?`<small class="pn" style="display:block">${esc(r.icon.n.split(" in ")[0])}: ${money(r.icon.p)}, sold by invitation only</small>`:""}</div>
+ ${ptBox(c,r)}<ul>${reasons(c,r,kind).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+ ${(r.pwatch||cav)?`<div class="warnbox"><b>Before you buy.</b> ${esc(r.pwatch||cav)}</div>`:""}
+ <details class="more"><summary>Fit, sales, care, returns and what to check</summary>${(r.fit||fit)?`<p class="pn"><b>Fit.</b> ${esc(r.fit||fit)}</p>`:""}
+ ${r.sale?`<div class="salebox"><b>On sale recently.</b> ${esc(r.sale)}</div>`:""}
+ ${(care||tr||ret)?`<dl class="kv">${care?`<dt>Care</dt><dd>${esc(care)}</dd>`:""}${tr?`<dt>Where to try</dt><dd>${esc(tr)}</dd>`:""}${ret?`<dt>Returns</dt><dd>${esc(ret)}</dd>`:""}</dl>`:""}
+ ${arrivalBox(r,p)}</details>
+ <div class="acts">${shopBtn(p,r)}<button class="btn ghost" data-open="${esc(r.b)}">See details</button><button class="btn ghost" data-short="${esc(r.b)}">${short.some(s=>s.c===cat&&s.b===r.b)?"On your shortlist":"Add to shortlist"}</button></div></article>`}
+function rowHtml(c,r){const p=r.pieces[0],cs=cmp.includes(r.b);return`<div class="row" role="button" tabindex="0" data-open="${esc(r.b)}">
+ <span class="rk" title="${esc(rkSure(r))}">${tieLab(c,r)}</span><span><span class="bn">${esc(r.b)}</span>${ptBadge(c,r)}${r.mens?'<span class="ptv">Men\'s sizing</span>':""}<span class="pn">${esc(r.pieces[0].n)}</span>${fstrip(r.pieces[0])}</span>
+ <span class="bars"><div class="track" aria-hidden="true"><div class="fill" style="width:${Math.max(2,Math.min(100,r.score*10))}%;${r.ev==="reputation"?"opacity:.45":""}"></div></div><span class="sc"><span>${r.ev==="reputation"?`Expert tier: ${esc(r.tier||"unrated")}`:`Overall ${r.score.toFixed(1)} of 10`}${rkShort(r)?`<small class="rks">${rkShort(r)}</small>`:""}</span><label><input type="checkbox" class="cmp" data-cmp="${esc(r.b)}" ${cs?"checked":""}> Compare</label></span></span>
+ <span class="badgecell"><span class="badge ${r.ev==="reputation"?"rep":""}">${EV[r.ev]}</span></span>
+ <span class="pr">${esc(band(c,r.price))}<small>${r.price?"about "+money(r.price):"price not published"}</small>${r.icon?`<small>${esc(r.icon.n.split(" in ")[0])} ${money(r.icon.p)}</small>`:""}</span></div>`}
+function teesTable(c){return`<p>${esc(NOTE.tees_and_tops)}</p><div class="ctable"><table class="stack"><thead><tr><th>Brand and tee</th><th>Price</th><th>Fibre</th><th>Weight</th><th>Made in</th><th>White see-through?</th><th>After washing</th></tr></thead><tbody>${c.table.sort((a,b)=>(b.p||0)-(a.p||0)).map(t=>`<tr><td><b>${esc(t.b)}</b><br>${esc(t.n)}${t.ranked?' <span class="badge">Owner evidence</span>':""}</td><td class="num" data-l="Price">${t.p?money(t.p):"–"}</td><td data-l="Fibre">${esc(t.fiber||t.yarn||"–")}</td><td data-l="Weight">${esc(t.gsm||"not published")}</td><td data-l="Made in">${esc(t.made||"–")}</td><td data-l="White see-through?">${esc(t.opac||"–")}</td><td data-l="After washing">${esc(t.wash||"–")}</td></tr>`).join("")}</tbody></table></div>`}
+// Price steps: walking up from the cheapest well-ranked house, each step is the next house that ranks higher.
+// Every house not on the list is outranked by a cheaper one. Starts in the top half so the first step is worth buying.
+function priceSteps(c){const half=Math.ceil(c.rows.length/2);const R=c.rows.filter(r=>r.price&&r.score!=null&&r.rank<=half).sort((a,b)=>a.price-b.price||a.rank-b.rank);
+ const out=[];let best=1e9;R.forEach(r=>{if(r.rank<best){out.push(r);best=r.rank}});return out}
+function ladder(c){const F=priceSteps(c);if(F.length<2)return"";const mx=F[F.length-1].price;
+ return F.map((r,i)=>{const prev=F[i-1];return`<button class="step" data-cell="${esc(c.id)}|${esc(r.b)}"><div class="amt">${money(r.price)}</div><span class="pn">${i?`+${money(r.price-prev.price)} for a house ranked ${prev.rank-r.rank} place${prev.rank-r.rank>1?"s":""} higher`:"The entry point"}</span><span class="sbar"><span style="width:${Math.max(4,r.price/mx*100).toFixed(1)}%"></span></span><b class="serif">${esc(r.b)}</b><div class="pn">Ranked ${r.rank} of ${c.rows.length} · ${esc(r.pieces[0].n)}</div></button>`}).join("")}
+
+
+const IC={handbags_under:'<rect x="12" y="24" width="40" height="24" rx="3"/><path d="M12 27l20 12 20-12"/><rect x="29.5" y="37" width="5" height="5" rx="1"/>',handbags:'<path d="M14 26h36l-3 28H17z"/><path d="M24 26c0-9 16-9 16 0"/><path d="M14 26l18 10 18-10"/><circle cx="32" cy="38" r="1.6"/>',
+cashmere_knit:'<path d="M22 12l-12 8 4 10 6-3v29h24V27l6 3 4-10-12-8c-2 4-6 6-10 6s-8-2-10-6z"/><path d="M20 50h24M24 50v6M28 50v6M32 50v6M36 50v6M40 50v6"/>',
+coats:'<path d="M24 8l-12 8-2 40h14l2-30 6 6 6-6 2 30h14l-2-40-12-8"/><path d="M24 8l8 14 8-14"/><circle cx="29" cy="32" r="1.4"/><circle cx="35" cy="32" r="1.4"/><circle cx="29" cy="40" r="1.4"/><circle cx="35" cy="40" r="1.4"/>',
+trousers:'<path d="M18 8h28l4 48H38l-6-34-6 34H14z"/><path d="M18 14h28M32 14v8"/>',
+denim:'<path d="M18 8h28l4 48H38l-6-34-6 34H14z"/><path d="M18 14h28M20 14c2 6 6 8 10 8M44 14c-2 6-6 8-10 8"/><circle cx="22" cy="17" r="1"/><circle cx="42" cy="17" r="1"/>',
+dresses_day:'<path d="M26 8c2 4 10 4 12 0l8 4-4 10-4-2 6 36H20l6-36-4 2-4-10z"/><path d="M32 12v26M24 30h16"/>',
+dresses_evening:'<path d="M27 8h10M27 8l-1 12c0 5 3 8 3 8L14 58h36L35 28s3-3 3-8l-1-12"/><path d="M24 50c4-2 12-2 16 0"/>',
+tees_and_tops:'<path d="M22 12l-12 6 4 9 6-3v30h24V24l6 3 4-9-12-6c-2 3-6 5-10 5s-8-2-10-5z"/>',
+heels:'<path d="M6 46c8-1 16-10 26-10 8 0 14 4 20 6l4 2v4H38c-6 0-10-6-18-6-5 0-8 4-14 4z"/><path d="M48 48l-1 10h3l2-10"/>',
+loafers:'<path d="M6 44c0-6 6-10 14-10h16c10 0 20 4 22 10v4H6z"/><path d="M6 48h52M22 36h14M26 36v4M34 36v4"/>',
+ballet_flats:'<path d="M6 46c2-6 10-8 20-8 6 0 12 2 18 2 8 0 14 2 14 6v2H6z"/><path d="M22 40c-3-3-7 0-3 2 3 1 3-1 3-2zm0 0c3-3 7 0 3 2-3 1-3-1-3-2z"/>',
+boots:'<path d="M22 6h14v30c6 2 16 4 20 10v6H18V6"/><path d="M18 52h38M22 6v40"/>'};
+const ico=id=>IC[id]?`<svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">${IC[id]}</svg>`:"";
+const VIEWS=[["edit","The edit"],["shop","Shop"],["deals","Deals"],["map","Made vs. admired"],["houses","House by house"],["labels","Read the label"],["method","How we rank"]];
+const SHORT={handbags:"Bags",cashmere_knit:"Cashmere",coats:"Coats",trousers:"Trousers",denim:"Jeans",dresses_day:"Day dresses",dresses_evening:"Evening",tees_and_tops:"Tees",heels:"Heels",loafers:"Loafers",ballet_flats:"Ballet flats",boots:"Boots"};
+function viewNav(){$("#views").innerHTML=VIEWS.map(v=>`<button class="vt" data-view="${v[0]}" aria-current="${v[0]===view}">${esc(v[1])}</button>`).join("");$("#cats").hidden=!(view==="shop"||view==="map")}
+function med(a){const b=a.slice().sort((x,y)=>x-y);return b[Math.floor((b.length-1)/2)]}
+const QN={hh:["Worth the hype","Beautifully made and widely admired."],lh:["Admired more than made","More admired than its making explains. Only a problem if you are paying a top price for it."],hl:["Better made than famous","Made as well as the famous names, with far less attention."],ll:["Neither stands out","Neither among the best made nor the most admired here."]};
+// Price-aware names for one house: "paying for the name" only applies when the price is at or above the category's typical price.
+const qname=(c,r,k)=>{const pm=pmed(c),dear=r.price&&r.price>=pm;return k==="lh"&&dear?"Paying for the name":k==="ll"&&dear?"Hard to justify":QN[k][0]};
+
+function frac(x){return x<=.28?"about a quarter of":x<=.4?"about a third of":x<=.55?"about half":`${Math.round((1-x)*100)}% less than`}
+function twins(c,n=4){const rs=c.rows.filter(r=>r.price&&r.q!=null&&r.ev!=="reputation");const pm=med(rs.map(r=>r.price)),qm=med(rs.map(r=>r.q));const out=[],usedC=new Set(),usedP=new Set();
+ const cand=[];rs.filter(P=>P.price>=pm&&P.q>=qm).forEach(P=>rs.forEach(C=>{if(C!==P&&C.q>=qm&&C.q>=P.q-.15&&C.price<=.6*P.price)cand.push({P,C,x:C.price/P.price})}));
+ cand.sort((a,b)=>a.x-b.x).forEach(t=>{if(out.length<n&&!usedC.has(t.C.b)&&!usedP.has(t.P.b)){usedC.add(t.C.b);usedP.add(t.P.b);out.push(t)}});return out}
+function twinLine(t){return `<b>${esc(t.C.b)}</b> is made as well as <b>${esc(t.P.b)}</b> (${t.C.q.toFixed(1)} against ${t.P.q.toFixed(1)}) for ${frac(t.x)} the price: ${money(t.C.price)} against ${money(t.P.price)}.`.replace("% less than the price","% less")}
+
+function frontier(rs){const s=rs.slice().sort((a,b)=>a.price-b.price);const f=[];let best=-1;s.forEach(r=>{if(r.q>best+1e-9){f.push(r);best=r.q}});return f}
+function frontTitle(c){const rs=c.rows.filter(r=>r.price&&r.q!=null&&r.ev!=="reputation");if(rs.length<4)return"What the money buys";const f=frontier(rs);const top=f[f.length-1];
+ return `Above ${money(top.price)}, ${c.name.toLowerCase()} stop getting better made`}
+// Shared dot behaviour for both charts (viz review, Dec 1): hover or keyboard focus shows the tooltip; on a phone the
+// first tap shows a preview with a "See details" button instead of jumping straight into the drawer.
+function bindDots(svg,fig,tip,html,go){let pinned=null;const touch=()=>matchMedia("(hover: none)").matches||innerWidth<640;
+ const place=(x,y)=>{const fr=fig.getBoundingClientRect();tip.style.left=Math.max(0,Math.min(x-fr.left+14,fr.width-272))+"px";tip.style.top=Math.max(0,Math.min(y-fr.top+14,fr.height-120))+"px"};
+ const show=(b,x,y,pin)=>{tip.innerHTML=html(b)+(pin?`<br><button class="btn tipgo" data-go="${esc(b)}">See details</button>`:"");place(x,y);tip.classList.add("on");tip.classList.toggle("pin",!!pin);pinned=pin?b:null};
+ const hide=()=>{tip.classList.remove("on","pin");pinned=null};
+ svg.addEventListener("mousemove",e=>{if(touch()||pinned)return;const d=e.target.closest(".dot");if(!d){hide();return}show(d.dataset.b,e.clientX,e.clientY,false)});
+ svg.addEventListener("mouseleave",()=>{if(!pinned)hide()});
+ svg.addEventListener("focusin",e=>{const d=e.target.closest(".dot");if(d){const r=d.getBoundingClientRect();show(d.dataset.b,r.right,r.top,false)}});
+ svg.addEventListener("focusout",()=>{if(!pinned)hide()});
+ svg.addEventListener("keydown",e=>{const d=e.target.closest(".dot");if(d&&(e.key==="Enter"||e.key===" ")){e.preventDefault();go(d.dataset.b)}});
+ svg.addEventListener("click",e=>{const d=e.target.closest(".dot");if(!d){hide();return}if(touch()&&pinned!==d.dataset.b){const r=d.getBoundingClientRect();show(d.dataset.b,r.left,r.bottom,true);return}hide();go(d.dataset.b)});
+ tip.addEventListener("click",e=>{const b=e.target.closest(".tipgo");if(b){hide();go(b.dataset.go)}})}
+// Price against our ranking (viz review, Dec 1): the chart that answers "which should I buy?". The line steps up
+// through every house that ranks higher than anything cheaper; her budget is shaded; with petite on, dots carry her fit.
+function drawFrontier(c){const fig=$("#fig2"),svg=$("#svg2"),tip=$("#tip2");if(!fig)return;const rs=c.rows.filter(r=>r.price&&r.score!=null);if(rs.length<4)return;
+ const s0=rs.slice().sort((a,b)=>a.price-b.price),F=[];let best=-1;s0.forEach(r=>{if(r.score>best+1e-9){F.push(r);best=r.score}});const FS=new Set(F.map(r=>r.b));
+ const bud=(budgets(c).find(x=>x[0]===ans.budget)||[])[2]!=null?budgets(c).find(x=>x[0]===ans.budget):null;
+ const draw=()=>{const W=fig.clientWidth,H=fig.clientHeight,nar=W<600,m={l:nar?30:40,r:16,t:22,b:40};const lp=v=>Math.log10(v),p0=lp(Math.min(...rs.map(r=>r.price))*.8),p1=lp(Math.max(...rs.map(r=>r.price))*1.15),q0=Math.floor(Math.min(...rs.map(r=>r.score))*2)/2-.2,q1=Math.max(...rs.map(r=>r.score))+.25;
+  const X=v=>m.l+(lp(v)-p0)/(p1-p0)*(W-m.l-m.r),Y=v=>H-m.b-(v-q0)/(q1-q0)*(H-m.t-m.b);let g="";
+  if(bud&&bud[0]!=="any"){const a=Math.max(10**p0,bud[2]||10**p0),b=Math.min(10**p1,bud[3]);if(b>a)g+=`<rect x="${X(a)}" y="${m.t}" width="${X(b)-X(a)}" height="${H-m.t-m.b}" fill="var(--tag)"/><text x="${X(a)+4}" y="${m.t+12}" style="fill:var(--soft);font-size:12px">Your budget</text>`}
+  const ticks=[100,200,300,500,1000,2000,3000,5000,10000,20000,30000,50000].filter(v=>lp(v)>=p0&&lp(v)<=p1);(nar?ticks.filter(v=>[100,300,1000,3000,10000,30000].includes(v)):ticks).forEach(v=>{g+=`<line x1="${X(v)}" x2="${X(v)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--line)"/><text x="${X(v)}" y="${H-m.b+18}" text-anchor="middle" style="fill:var(--soft);font-size:12px">${money(v)}</text>`});
+  for(let v=Math.ceil(q0);v<=q1;v++)g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${m.l-6}" y="${Y(v)+4}" text-anchor="end" style="fill:var(--soft);font-size:12px">${v}</text>`;
+  g+=`<text x="${W-m.r}" y="${H-6}" text-anchor="end" style="fill:var(--soft);font-size:12px">Price, log scale →</text><text x="${m.l}" y="${m.t-8}" style="fill:var(--soft);font-size:12px">Our overall score ↑</text>`;
+  let d="";F.forEach((r,i)=>{d+=(i?` H${X(r.price)} V${Y(r.score)}`:`M${X(r.price)} ${Y(r.score)}`)});d+=` H${X(10**p1)}`;g+=`<path d="${d}" fill="none" stroke="var(--bar)" stroke-width="2"/>`;
+  const R=nar?9:7;rs.forEach(r=>{const on=FS.has(r.b),rep=r.ev==="reputation",v=pet?ptV(c,r):null,hard=v==="hard";
+   g+=`<g class="dot" tabindex="0" role="button" aria-label="${esc(r.b)}, ${money(r.price)}, ranked ${r.rank}${v?", "+PTL[v].toLowerCase():""}" data-b="${esc(r.b)}" style="${hard?"opacity:.3":""}"><circle cx="${X(r.price)}" cy="${Y(r.score)}" r="${R+5}" fill="transparent"/>${pet&&v&&v!=="hard"?`<circle cx="${X(r.price)}" cy="${Y(r.score)}" r="${R+3}" fill="none" stroke="var(--ink)" stroke-width="1.5"${v==="works"?"":' stroke-dasharray="3 2"'}/>`:""}<circle cx="${X(r.price)}" cy="${Y(r.score)}" r="${on?R:R-2}" fill="${rep?"var(--bg)":on?"var(--bar)":"var(--line)"}" stroke="${rep||!on?"var(--soft)":"var(--bg)"}" stroke-width="1.5"/></g>`});
+  const boxes=[],want=F.concat(rs.filter(r=>r.rank<=3&&!FS.has(r.b)));want.forEach(r=>{const t=`${r.b} ${money(r.price)}`,w=t.length*6.6+6,cx=X(r.price),cy=Y(r.score);const tries=[[cx+11,cy-9],[cx-11-w,cy-9],[cx+11,cy+18],[cx-11-w,cy+18]];
+   for(const[lx,ly]of tries){const bx={x:lx,y:ly-13,w,h:17};if(lx<m.l||lx+w>W-m.r||ly<m.t+12||ly>H-m.b-4)continue;if(!boxes.some(o=>bx.x<o.x+o.w&&bx.x+bx.w>o.x&&bx.y<o.y+o.h&&bx.y+bx.h>o.y)){boxes.push(bx);g+=`<text x="${lx}" y="${ly}" style="font-size:12.5px">${esc(r.b)} <tspan style="fill:var(--soft)">${money(r.price)}</tspan></text>`;break}}});
+  svg.innerHTML=g};
+ new ResizeObserver(draw).observe(fig);
+ bindDots(svg,fig,tip,b=>{const r=rs.find(z=>z.b===b),v=pet?ptV(c,r):null;return`<b>${esc(r.b)}</b><br>About ${money(r.price)} · ranked ${tieLab(c,r).replace("=","tied ")}${rkShort(r)?` (${rkShort(r)})`:""}<br>${FS.has(r.b)?"Nothing cheaper ranks higher":"A cheaper house ranks at least as high"}${v?`<br>At ${hlab()}: ${PTL[v].toLowerCase()}`:""}`},b=>open(b))}
+
+function premiums(c){const rs=c.rows.filter(r=>r.price&&r.q!=null&&r.ev!=="reputation");
+ // The cheaper alternative must be at least as well made and backed by owner reports, so the claim holds up.
+ return rs.map(r=>{const alt=rs.filter(x=>x===r||(x.q>=r.q&&x.ev==="documented")).sort((a,b)=>a.price-b.price)[0];return{r,alt,fair:alt.price,prem:Math.max(0,r.price-alt.price)}}).sort((a,b)=>b.prem-a.prem)}
+function premiumSection(c){const P=premiums(c);if(P.length<4)return"";const top=P.filter(p=>p.prem>0).slice(0,10);if(!top.length)return"";const zero=P.filter(p=>p.prem===0).map(p=>p.r.b);const mx=top[0].r.price;
+ const t=top[0];
+ return`<section class="sect"><h2>What the name costs</h2><p class="pn">For each house, the dark part of the bar is what you would pay for a piece made at least as well elsewhere in this category; the light part is what you pay on top. The biggest gap here is ${esc(t.r.b)}: ${money(t.prem)} more than ${esc(t.alt.b)}, which is made at least as well.</p>
+ <div class="prem">${top.map(p=>`<button class="prow" data-cell="${esc(c.id)}|${esc(p.r.b)}"><span class="pb">${esc(p.r.b)}</span><span class="pbar"><span class="pf" style="width:${(p.fair/mx*100).toFixed(1)}%"></span><span class="pp" style="width:${(p.prem/mx*100).toFixed(1)}%"></span></span><span class="pv">${money(p.r.price)}<small>${money(p.prem)} for the name</small></span></button>`).join("")}</div>
+ ${zero.length?`<p class="pn" style="margin-top:12px">Nothing extra for the name: ${esc(zero.join(", "))}. Nobody in this category makes a piece as well for less.</p>`:""}</section>`}
+function renderMap(){const c=C();catNav();if(c.table){$("#main").innerHTML=`<section class="head"><div><h2>${esc(c.name)}</h2><p>${esc(NOTE.tees_and_tops)} Choose another category to see its map.</p></div></section>`;return}
+ const R0=c.rows.filter(r=>r.des!=null&&r.q!=null);const mq=med(R0.map(r=>r.q))-.15,md=med(R0.map(r=>r.des));
+ const BB=budgets(c),bb=BB.find(x=>x[0]===mapPrice)||BB[0],MP=[bb[2],bb[3]];const R=R0.filter(r=>(!r.price||(r.price>=MP[0]&&r.price<MP[1]))&&(mapMat==="any"||mainMat(c,r)===mapMat));
+ const qd=r=>(r.q>=mq?"h":"l")+(r.des>=md?"h":"l");const by=k=>R.filter(r=>qd(r)===k).sort((a,b)=>b.score-a.score);
+ const hh=by("hh").slice(0,3).map(r=>r.b),hl=by("hl").slice(0,2).map(r=>r.b);
+ $("#main").innerHTML=`<section class="head"><div><h2>${esc(c.name)}: made well, or just admired?</h2><p>${hh.length?`Worth the hype: ${esc(hh.join(", "))}.`:""} ${hl.length?`Better made than famous: ${esc(hl.join(", "))}.`:""} Each dot is a house: right means better made, up means more admired. Price is on the Shop page, against our ranking. Tap a dot for the details.</p></div></section>
+ <div class="filters"><span>Price</span>${BB.map(o=>`<button class="chip" data-mp="${o[0]}" aria-pressed="${o[0]===bb[0]}">${esc(o[0]==="any"?"Any price":o[1])}</button>`).join("")}</div>
+ ${(()=>{const MO=matOpts(c);return MO?`<div class="filters" style="padding-top:0"><span>Material</span>${MO.map(o=>`<button class="chip" data-mm="${esc(o[0])}" aria-pressed="${o[0]===mapMat}">${esc(o[1])}</button>`).join("")}</div>`:""})()}
+ ${R.length?"":`<p class="empty">No houses in this category match those filters.</p>`}<div class="mapwrap"><div class="fig" id="fig"><svg id="svg" role="img" aria-label="${esc(c.name)} houses by how well made and how admired"></svg><div class="tip" id="tip"></div></div>
+ <div class="qlist">${["hh","hl","lh","ll"].map(k=>`<h3>${QN[k][0]}</h3><p>${esc(QN[k][1])}</p><p class="qnames">${by(k).length?by(k).map(r=>`<button class="qn" data-cell="${esc(c.id)}|${esc(r.b)}">${esc(r.b)}</button>`).join(""):"<b>None</b>"}</p>`).join("")}<p style="margin-top:14px">Hollow dots rest on expert reputation rather than owner evidence. ${c.rows.length-R0.length?`${c.rows.length-R0.length} houses lack enough data to place.`:""}</p></div></div>
+
+ ${(()=>{const T=twins(c);return T.length?`<section class="sect"><h2>Same quality, less money</h2><div class="cards">${T.map(t=>`<button class="card story" data-cell="${esc(c.id)}|${esc(t.C.b)}" style="text-align:left">${twinLine(t)}</button>`).join("")}</div></section>`:""})()}
+ <section class="sect"><h3>The same houses as a table</h3><div class="ctable"><table class="stack"><thead><tr><th>House</th><th>How well made</th><th>How admired</th><th>Where it sits</th><th>Typical price</th></tr></thead><tbody>${R.slice().sort((a,b)=>b.score-a.score).map(r=>`<tr class="trc" tabindex="0" role="button" data-cell="${esc(c.id)}|${esc(r.b)}"><td><b>${esc(r.b)}</b>${fstrip(r.pieces[0])}</td><td class="num" data-l="How well made">${r.q.toFixed(1)}</td><td class="num" data-l="How admired">${r.des.toFixed(1)}</td><td data-l="Where it sits">${QN[qd(r)][0]}</td><td class="num" data-l="Typical price">${r.price?money(r.price):"–"}</td></tr>`).join("")}</tbody></table></div></section>`;
+ const svg=$("#svg"),tip=$("#tip"),fig=$("#fig");
+ const draw=()=>{if(!R.length){svg.innerHTML="";return}const W=fig.clientWidth,H=fig.clientHeight,m={l:20,r:20,t:30,b:40};const xs=R.map(r=>r.q),ys=R.map(r=>r.des);
+  const x0=Math.min(...xs)-.15,x1=Math.max(...xs)+.15,y0=Math.min(...ys)-.3,y1=Math.max(...ys)+.3;
+  const X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>H-m.b-(v-y0)/(y1-y0)*(H-m.t-m.b);
+  let g=`<line x1="${X(mq)}" x2="${X(mq)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--line)" stroke-width="1.5"/><line x1="${m.l}" x2="${W-m.r}" y1="${Y(md)}" y2="${Y(md)}" stroke="var(--line)" stroke-width="1.5"/>`;
+  g+=`<text class="ql" x="${W-m.r}" y="${m.t-8}" text-anchor="end">Worth the hype</text><text class="ql" x="${m.l}" y="${m.t-8}">Admired more than made</text><text class="ql" x="${W-m.r}" y="${H-m.b-8}" text-anchor="end">Better made than famous</text><text class="ql" x="${m.l}" y="${H-m.b-8}">Neither stands out</text>`;
+  g+=`<text x="${W/2}" y="${H-10}" text-anchor="middle" style="fill:var(--soft)">Better made →</text><text x="${m.l}" y="${(H)/2}" transform="rotate(-90 ${m.l+4} ${H/2})" text-anchor="middle" style="fill:var(--soft)">More admired →</text>`;
+  const nar=W<520,boxes=[];const ord=R.slice().sort((a,b)=>b.score-a.score);const lim=nar?8:14;const rad=r=>nar?9:8;const dots=R.map(r=>{const k=rad(r);return{x:X(r.q)-k,y:Y(r.des)-k,w:2*k,h:2*k}});dots.forEach(d=>boxes.push(d));
+  // Label order: the top three, then each extreme (most admired, best made, least of each), then by rank.
+  const ext=[R.reduce((a,b)=>b.des>a.des?b:a),R.reduce((a,b)=>b.q>a.q?b:a),R.reduce((a,b)=>b.des<a.des?b:a),R.reduce((a,b)=>b.q<a.q?b:a)];
+  const lab=[...new Set(ord.slice(0,3).concat(ext,ord.slice(3)))].slice(0,lim),LS=new Set(lab);
+  ord.forEach(r=>{const cx=X(r.q),cy=Y(r.des);const rep=r.ev==="reputation";
+   g+=`<g class="dot" tabindex="0" role="button" aria-label="${esc(r.b)}, made ${r.q.toFixed(1)}, admired ${r.des.toFixed(1)}" data-b="${esc(r.b)}"><circle cx="${cx}" cy="${cy}" r="16" fill="transparent"/><circle cx="${cx}" cy="${cy}" r="${rad(r).toFixed(1)}" fill="${rep?"var(--bg)":"var(--bar)"}" stroke="${rep?"var(--bar)":"var(--bg)"}" stroke-width="2"/></g>`});
+  lab.forEach(r=>{const cx=X(r.q),cy=Y(r.des);{const txt=nar?(HA[r.b]||r.b):r.b,off=rad(r)+5,w=txt.length*(nar?6.9:7.4)+6,h=18;
+    const cl=v=>Math.max(m.l,Math.min(v,W-m.r-w)),tries=[[cx+off,cy+5],[cx-off-w,cy+5],[cl(cx-w/2),cy-off-4],[cl(cx-w/2),cy+off+14],[cx-off-w,cy-off-2],[cx-off-w,cy+off+12],[cx+off,cy-off-2],[cx+off,cy+off+12]];
+    for(const[lx,ly]of tries){const bx={x:lx,y:ly-14,w,h};if(lx<m.l||lx+w>W-m.r||ly<m.t+14||ly>H-m.b)continue;
+     if(!boxes.some(o=>bx.x<o.x+o.w&&bx.x+bx.w>o.x&&bx.y<o.y+o.h&&bx.y+bx.h>o.y)){boxes.push(bx);g+=`<text x="${lx}" y="${ly}" style="pointer-events:none">${esc(txt)}</text>`;break}}}});
+  svg.innerHTML=g};
+ const ro=new ResizeObserver(draw);ro.observe(fig);
+ bindDots(svg,fig,tip,b=>{const r=R.find(x=>x.b===b);return`<b>${esc(r.b)}</b><br>${r.price?"About "+money(r.price):"Price not published"} · ranked ${tieLab(c,r).replace("=","tied ")}<br>Made ${r.q.toFixed(1)} · admired ${r.des.toFixed(1)}<br>${qname(c,r,qd(r))}`},b=>open(b));}
+const HA={"Valentino Garavani":"Valentino","Ralph Lauren Collection":"Ralph Lauren","ML Monique Lhuillier":"Monique Lhuillier"};
+function houseIndex(){const H={};D.categories.forEach(c=>{if(c.table||HIDE.has(c.id))return;c.rows.forEach(r=>{const k=HA[r.b]||r.b;(H[k]=H[k]||[]).push({c,r})})});return H}
+function pct(e){const n=e.c.rows.length;return n>1?1-(e.r.rank-1)/(n-1):1}
+function renderHouses(){const H=houseIndex();const names=Object.keys(H).filter(b=>H[b].length>=2).sort((a,b)=>H[b].length-H[a].length||a.localeCompare(b));if(!H[house])house=names[0];
+ const cats=D.categories.filter(c=>!c.table&&!HIDE.has(c.id));const tops=new Set(cats.map(c=>c.rows[0]&&(HA[c.rows[0].b]||c.rows[0].b)));const big=names.filter(b=>H[b].length>=4||(tops.has(b)&&H[b].length>=2)).sort((a,b)=>{const m=x=>H[x].reduce((s,e)=>s+pct(e),0)/H[x].length;return m(b)-m(a)});
+ const E=H[house].slice().sort((a,b)=>a.r.rank-b.r.rank);const best=E[0],worst=E[E.length-1];
+ $("#main").innerHTML=`<section class="head"><div><h2>Where each house is truly best</h2><p>The big houses do not lead everywhere. Each cell is a house's rank in that category; darker means nearer the top, and a boxed number is a top three. Tap a cell to see why.</p></div></section>
+ <div class="grid"><table><thead><tr><th>House</th>${cats.map(c=>`<th class="rot">${esc(SHORT[c.id]||c.name)}</th>`).join("")}</tr></thead><tbody>${big.map(b=>`<tr><td><b>${esc(b)}</b></td>${cats.map(c=>{const e=H[b].find(x=>x.c===c);if(!e)return`<td class="cell" style="cursor:default;color:var(--soft)">·</td>`;const p=pct(e);return`<td class="cell" tabindex="0" role="button" data-cell="${esc(c.id)}|${esc(e.r.b)}" style="background:color-mix(in srgb,var(--bar) ${Math.round(6+p*44)}%,var(--bg));color:var(--ink);${e.r.rank<=3?"font-weight:700;box-shadow:inset 0 0 0 2px var(--ink);":""}" title="${esc(b)}: ${e.r.rank} of ${c.rows.length} in ${esc(c.name)}">${e.r.rank}</td>`}).join("")}</tr>`).join("")}</tbody></table></div>
+ <section class="sect"><div class="filters" style="padding-top:0"><label>Look closer at <select id="house">${names.map(n=>`<option ${n===house?"selected":""}>${esc(n)}</option>`).join("")}</select></label></div>
+ <h2>${esc(house)}</h2><p>Best at <b>${esc(best.c.name.toLowerCase())}</b> (ranked ${best.r.rank} of ${best.c.rows.length})${E.length>1?`; weakest in <b>${esc(worst.c.name.toLowerCase())}</b> (${worst.r.rank} of ${worst.c.rows.length})`:""}.</p>
+ <div class="hp">${E.map(e=>`<div class="card"><span class="pn">${esc(e.c.name)}</span><b>Ranked ${e.r.rank} of ${e.c.rows.length}</b><div class="track" aria-hidden="true"><div class="fill" style="width:${Math.round(6+pct(e)*94)}%"></div></div><p>${esc(e.r.plain||e.r.note||"")}</p><button class="btn ghost" data-cell="${esc(e.c.id)}|${esc(house)}">See details</button></div>`).join("")}</div></section>`}
+function renderLabels(){const all=[];D.categories.forEach(c=>(LABELS[c.id]||[]).forEach(x=>all.push({c,t:x[0],s:x[1]})));
+ $("#main").innerHTML=`<section class="head"><div><h2>Read the label</h2><p>The fibre, origin and fit surprises we found across ${D.categories.length} categories. A famous name does not guarantee what is inside.</p></div></section>
+ <div class="feed">${all.map(a=>`<div class="card"><span>${esc(a.c.name)}</span><b>${esc(a.t)}</b>${esc(a.s)}</div>`).join("")}</div>`}
+
+function quads(c){const R=c.rows.filter(r=>r.des!=null&&r.q!=null);const mq=med(R.map(r=>r.q))-.15,md=med(R.map(r=>r.des));return{R,qd:r=>(r.q>=mq?"h":"l")+(r.des>=md?"h":"l")}}
+// A house whose own label note is a warning (thinner yarn, mostly wool) is not held up as "as well made as" anyone.
+const labelWarn=(c,r)=>(LABELS[c.id]||[]).some(x=>x[0].startsWith(r.b)&&/thinner|mostly|only \d|actually|not |polyester|synthetic|wool,|80%|glued|fused|coated/i.test(x[1]));
+function famPeer(c,r){return c.rows.filter(x=>x!==r&&x.ev!=="reputation"&&x.des!=null&&x.q<=r.q+.05&&x.des>=r.des+1&&x.price&&r.price<x.price*.9).sort((a,b)=>b.des-a.des)[0]}
+function secretLine(c,r){const R=c.rows.filter(x=>x.ev!=="reputation"&&x.des!=null);
+ const fam=famPeer(c,r);
+ const byQ=c.rows.filter(x=>x.ev!=="reputation").slice().sort((a,b)=>b.q-a.q),qr=byQ.indexOf(r)+1;
+ const byD=R.slice().sort((a,b)=>b.des-a.des),dr=byD.indexOf(r)+1;
+ let s=`${r.pieces[0].n}, about ${money(r.price)}. `;
+ if(fam&&fam.price&&r.price&&r.price<fam.price*.9)s+=`Rates as well made as ${fam.b}, for ${Math.round((1-r.price/fam.price)*100)}% less.`;
+ else if(fam)s+=`Rates as well made as ${fam.b}, with a fraction of the attention.`;
+ else s+=`Number ${qr} for how it is made, number ${dr} for how admired.`;
+ return s}
+function miniMap(c){const{R,qd}=quads(c);if(R.length<6)return"";const nar=window.innerWidth<600,W=nar?360:640,H=nar?300:330,m={l:24,r:24,t:30,b:34};
+ const xs=R.map(r=>r.q),ys=R.map(r=>r.des),x0=Math.min(...xs)-.15,x1=Math.max(...xs)+.15,y0=Math.min(...ys)-.3,y1=Math.max(...ys)+.3;
+ const mq=med(xs)-.15,md=med(ys),X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>H-m.b-(v-y0)/(y1-y0)*(H-m.t-m.b);
+ let g=`<line x1="${X(mq)}" x2="${X(mq)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--line)" stroke-width="1.5"/><line x1="${m.l}" x2="${W-m.r}" y1="${Y(md)}" y2="${Y(md)}" stroke="var(--line)" stroke-width="1.5"/>`;
+ g+=`<text class="ql" x="${W-m.r}" y="${m.t-10}" text-anchor="end">Worth the hype</text><text class="ql" x="${m.l}" y="${m.t-10}">Admired more than made</text><text class="ql" x="${W-m.r}" y="${H-m.b-8}" text-anchor="end">Better made than famous</text><text class="ql" x="${m.l}" y="${H-m.b-8}">Neither stands out</text><text x="${W/2}" y="${H-8}" text-anchor="middle" style="fill:var(--soft)">Better made →</text>`;
+ const boxes=R.map(r=>({x:X(r.q)-7,y:Y(r.des)-7,w:14,h:14}));
+ const pick=[...new Set([...R.slice().sort((a,b)=>b.des-a.des).slice(0,3),...R.slice().sort((a,b)=>b.q-a.q).slice(0,3),...R.filter(r=>qd(r)==="hl").sort((a,b)=>b.q-a.q).slice(0,2),...R.filter(r=>qd(r)==="lh").sort((a,b)=>b.des-a.des).slice(0,2)])].slice(0,nar?5:10);
+ R.forEach(r=>{const rep=r.ev==="reputation";g+=`<circle class="dot" tabindex="0" role="button" aria-label="${esc(r.b)}" data-cell="${esc(c.id)}|${esc(r.b)}" cx="${X(r.q)}" cy="${Y(r.des)}" r="7" fill="${rep?"var(--bg)":"var(--bar)"}" stroke="${rep?"var(--bar)":"var(--bg)"}" stroke-width="2" style="cursor:pointer"><title>${esc(r.b)}</title></circle>`});
+ pick.forEach(r=>{const cx=X(r.q),cy=Y(r.des),w=r.b.length*7+4;for(const[lx,anc]of[[cx+11,"start"],[cx-11,"end"]]){const x=anc==="end"?lx-w:lx,ly=cy+5,bx={x,y:ly-13,w,h:16};if(x<m.l||x+w>W-m.r||ly<m.t+14||ly>H-m.b)continue;if(!boxes.some(o=>bx.x<o.x+o.w&&bx.x+bx.w>o.x&&bx.y<o.y+o.h&&bx.y+bx.h>o.y)){boxes.push(bx);g+=`<text x="${lx}" y="${ly}" text-anchor="${anc}">${esc(r.b)}</text>`;break}}});
+ return`<section class="sect"><h2>Made well, or just admired?</h2><p class="pn">Every handbag house on two scores: how well the bag is made (left to right) and how admired the house is (bottom to top). Top right earns its reputation; top left is admired more than its making explains. Tap a dot for the house.</p><div class="minimap"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Handbag houses by how well made and how admired">${g}</svg></div><p><button class="btn ghost" data-view="map" data-setcat="${esc(c.id)}">See the full chart for every category</button></p></section>`}
+function renderCover(){const cs=D.categories.filter(c=>!c.table);
+ const tops=cs.map(c=>({c,r:c.rows[0]}));
+ const csx=cs.filter(c=>!HIDE.has(c.id));const secrets=csx.map(c=>{const{R,qd}=quads(c);let best=null;R.filter(x=>qd(x)==="hl"&&x.ev!=="reputation"&&x.price&&!labelWarn(c,x)).forEach(r=>{const f=famPeer(c,r);if(f){const sv=1-r.price/f.price;if(!best||sv>best.sv)best={c,r,sv}}});return best}).filter(Boolean).sort((a,b)=>b.sv-a.sv).slice(0,6);
+ const names=csx.map(c=>{const{R,qd}=quads(c);const pm=med(c.rows.filter(x=>x.price).map(x=>x.price));const r=R.filter(x=>qd(x)==="lh"&&x.ev!=="reputation"&&x.price>=pm).sort((a,b)=>(b.des-b.q)-(a.des-a.q))[0];return r?{c,r}:null}).filter(Boolean).slice(0,4);
+ const val=csx.map(c=>{const pm=pmed(c);const r=bestVal(c.rows.filter(x=>x.value!=null&&x.ev!=="reputation"&&x.price&&x.price<=pm&&!x.mens&&x.rank<=Math.ceil(c.rows.length/2)&&!(c.id==="coats"&&/trench/i.test(x.pieces[0].n))));return r?{c,r}:null}).filter(Boolean).slice(0,6);
+ const vin=D.categories.flatMap(c=>c.rows.filter(r=>r.vintage&&r.rank<=12).map(r=>({c,r}))).slice(0,9);
+ const L=[];D.categories.forEach(c=>(LABELS[c.id]||[]).forEach(x=>L.push({c,t:x[0],s:x[1]})));const lab=[L[3],L[12],L[23]].filter(Boolean);
+ const tile=(e,sub,ic)=>`<button class="story" data-cell="${esc(e.c.id)}|${esc(e.r.b)}">${ic?ico(e.c.id):""}<span class="pn">${esc(e.c.name)}</span><span class="sn">${esc(e.r.b)}</span><span class="sp">${esc(sub(e))}</span></button>`;
+ $("#main").innerHTML=`<section class="cover"><h2 class="ch">Number one in every category</h2><p class="pn">Ranked on how each piece is made, what owners report, and how the people who buy at this level rate the house.</p>
+ <div class="stories big">${tops.map(e=>tile(e,e=>e.r.pieces[0].n,1)).join("")}</div></section>
+ ${pet?(()=>{const pk=cs.map(c=>{const r=c.rows.find(x=>ptV(c,x)==="works");if(r)r._bp=ptBest(c,r).p;return r?{c,r}:null}).filter(Boolean);return pk.length?`<section class="sect"><h2>Best at ${hlab()}</h2><p class="pn">The highest-ranked piece in each category that works at your height and size as sold: measured, no hem, no roomy cut, made in your size.</p><div class="stories">${pk.map(e=>tile(e,e=>`${(e.r._bp||e.r.pieces[0]).n}${e.r.rank>1?` · ranked ${e.r.rank}`:""}`)).join("")}</div></section>`:""})():""}
+ ${miniMap(D.categories.find(x=>x.id==="handbags"))}
+ <section class="sect"><h2>Better made than they are famous</h2><p class="pn">Houses that match or beat a household name on how the piece is made, but get far less attention from editors and buyers. The name you skip is usually the money you save.</p><div class="stories">${secrets.map(e=>tile(e,e=>secretLine(e.c,e.r))).join("")}</div></section>
+ <section class="sect"><h2>Paying for the name</h2><p class="pn">Admired more than their making explains. Not bad buys; just know what the premium is for.</p><div class="stories">${names.map(e=>tile(e,e=>`${e.r.pieces[0].n} · about ${money(e.r.price)}`)).join("")}</div></section>
+ <section class="sect"><h2>The smartest money</h2><p class="pn">The most quality per dollar in each category, among houses priced at or below the category's typical price.</p><div class="stories">${val.map(e=>tile(e,e=>`${e.r.pieces[0].n} · about ${money(e.r.price)}`)).join("")}</div></section>
+ <section class="sect"><h2>Same quality, less money</h2><p class="pn">Houses that measure as well as a pricier name in the same category.</p><div class="cards">${cs.map(c=>{const t=twins(c,1)[0];return t?`<button class="card story" data-cell="${esc(c.id)}|${esc(t.C.b)}" style="text-align:left"><span class="pn">${esc(c.name)}</span><span>${twinLine(t)}</span></button>`:""}).join("")}</div></section>
+ <section class="sect"><h2>When to buy vintage</h2><p class="pn">Where the older pieces are the better buy, and which years to look for.</p><div class="stories">${vin.map(e=>tile(e,e=>`${e.r.vintage.era}`)).join("")}</div></section>
+ <section class="sect"><h2>Read the label</h2><div class="feed">${lab.map(a=>`<div class="card"><span>${esc(a.c.name)}</span><b>${esc(a.t)}</b>${esc(a.s)}</div>`).join("")}</div><p><button class="btn ghost" data-view="labels">Every label surprise</button></p></section>`}
+
+const WTS={handbags:[["Leather",35],["Construction",30],["Durability",20],["Finishing",15]],cashmere_knit:[["Fibre",35],["Yarn and knit",25],["Durability",25],["Finishing",15]],coats:[["Cloth",30],["Construction",25],["Cut and drape",20],["Durability",15],["Finishing",10]],trousers:[["Cloth",30],["Cut and drape",25],["Construction",20],["Durability",15],["Finishing",10]],denim:[["Fabric",30],["Fit and cut",25],["Durability",20],["Construction",15],["Finishing",10]],dresses_day:[["Fabric",30],["Fit and cut",25],["Durability",20],["Construction",15],["Finishing",10]],dresses_evening:[["Cut and drape",30],["Construction",25],["Fabric",20],["Finishing",15],["Durability",10]],heels:[["Comfort and fit",25],["Finishing and line",25],["Construction",20],["Upper leather",15],["Durability",15]],loafers:[["Comfort",30],["Construction",25],["Upper leather",20],["Durability",15],["Finishing",10]],ballet_flats:[["Comfort",30],["Construction",25],["Upper leather",20],["Durability",15],["Finishing",10]],boots:[["Construction",30],["Upper leather",20],["Comfort",20],["Durability",20],["Finishing",10]]};
+const DW={handbags:70,cashmere_knit:30,coats:40,trousers:20,denim:15,dresses_day:25,dresses_evening:45,heels:45,loafers:40,ballet_flats:40,boots:45};
+function renderMethod(){
+ $("#main").innerHTML=`<section class="head"><div><h2>How we rank</h2><p>Every ranking combines two things: how well the pieces are made, and how admired the house is by people who buy at this level. Here is what goes into each, and what we refuse to count.</p></div></section>
+ <section class="sect"><div class="cards two">
+ <div class="card"><b>1. We score real pieces</b>Each house is judged on two or three of its core pieces in that category, not on its name. A house can lead in trousers and trail in cashmere.</div>
+ <div class="card"><b>How sure each rank is</b>Every score carries some error. We re-run the whole ranking 300 times, nudging each score by a realistic amount, and show the range of places each house lands in. Houses within 0.2 points of each other are shown as tied (=3). The noise levels are our estimate and will be tuned as more owner reports come in. Bags are not re-run: that list is fixed.</div><div class="card"><b>2. Make counts most, except in bags</b>Fibre and leather, construction, fit, comfort and how it wears over years, weighted differently for each category (below). In clothing, make is 55 to 85% of the score. In handbags it is 30%: a bag's value is mostly in how admired and resaleable the house is, and the handbag list keeps the earlier version of this method.</div>
+ <div class="card"><b>3. Experts set the starting point</b>Published views of stylists, editors, resale specialists and cobblers place each house in a tier for the category. Evidence on its pieces then moves it up or down, by how far its make score sits from the category's typical house and by how much of the score that evidence covers.</div>
+ <div class="card"><b>4. Admired, within the category</b>How often editors name the house in that category's lists, resale prices, whether it holds full price, and whether it is a classic or a trend. Fame in one category does not carry into another.</div>
+ </div></section>
+ <section class="sect"><h2>What counts as evidence</h2><p>Strongest first: hands-on tests by experts, retailer fit data, owners reporting after months of wear, published specifications, then photos. If fewer than half of a house's score can be backed by evidence, or a must-have measure is missing (comfort for shoes, cut for clothes), the house is placed on its expert tier alone, a little below evidenced houses in the same tier.</p>
+ <h3 style="margin-top:18px">Rules that keep it fair</h3><ul>
+ <li><b>Complaints are rates, not counts.</b> A popular house with 300 reviews is not penalised for having more complaints than a niche house with 4.</li>
+ <li><b>Small samples count for less,</b> whether praise or complaint.</li>
+ <li><b>A complaint counts only against the piece it is about.</b></li>
+ <li><b>Brand claims alone can't earn a top score.</b> "Hand finished" in a product description is not proof.</li>
+ <li><b>A mostly synthetic main fabric caps the fabric score,</b> at any price.</li>
+ <li><b>Men's wear tests don't count toward a women's comfort score.</b></li>
+ <li><b>Missing evidence is never scored as bad.</b> It is shown as missing.</li>
+</ul></section>
+ <section class="sect"><h2>The labels you will see</h2><ul>
+ <li><b>Owner reports:</b> five or more owners have reported on how the pieces wear, on top of specifications and expert reviews.</li>
+ <li><b>Specs and expert reviews:</b> scored from published specifications, retailer fit data and editor or expert reviews, with fewer than five owner reports.</li>
+ <li><b>Rests on reputation / Expert tier:</b> not enough evidence on the pieces to score them, so the house is placed by expert consensus. Common for boutique-only houses and for luxury shoes, which are rarely reviewed.</li>
+ <li><b>On sale recently:</b> a markdown we saw in late November 2026, with final-sale terms where they applied.</li>
+ <li><b>Converted:</b> the price was listed only in euros or pounds.</li>
+ <li><b>The fabric strip:</b> what the main material is made of, from the label. Solid is natural fibre, the lighter tint semi-synthetic (viscose, acetate), hatched grey synthetic (polyester, nylon, elastane). For shoes and bags it also shows whether the lining and sole are leather.</li></ul>
+ <p>T-shirts are shown as a fabric table, not a ranking: luxury tees are judged by touch and almost never reviewed, so a fair ranking is not possible.</p></section>
+ <section class="sect"><h2>What matters in each category</h2><p class="pn">How much each part of make counts, and how much "admired" counts next to make.</p><div class="ctable"><table class="stack"><thead><tr><th>Category</th><th>How well it is made (in order of weight)</th><th>Admired</th></tr></thead><tbody>${D.categories.filter(c=>WTS[c.id]).map(c=>`<tr><td><b>${esc(c.name)}</b></td><td data-l="Make">${WTS[c.id].map(w=>`${esc(w[0])} ${w[1]}%`).join(", ")}</td><td class="num" data-l="Admired">${DW[c.id]}%</td></tr>`).join("")}</tbody></table></div></section>
+ <section class="sect"><h2>Best value</h2><p>Value is how well a piece is made, discounted for its price: every tenfold jump in price costs a house 0.75 points of its 10-point quality score, measured against the typical price of the pieces we judged it on (not just its headline piece). 0.75 is how much better made pieces get per tenfold price in our own data. "Best value" and "The smartest money" pick the highest value among houses in the top half of the ranking and priced at or below the typical price in the category, so a near-top piece at a top price never wins on value alone. When two houses are within a hair on value (0.2 points) and the better-ranked one costs no more than 30% extra, the better-ranked one gets the pick.</p></section>
+ <section class="sect"><h2>Petite fit</h2><p>The Petite fit switch, at the top of every page, asks your height (4'10" to 5'3"), usual size and shoe size, then reads each headline piece for you. It never changes a ranking. It adds a note on where a coat or dress hem lands on you, how much a trouser needs taking up, whether a knee boot catches behind your knee, how big a bag looks on you, and the smallest size made. Landings come from published lengths, inseams and shaft heights, set against typical body proportions at your height, and carry a few centimetres either way. Where nothing was published, we say so instead of guessing. Each piece gets four checks: length (or shaft height or bag scale), proportion (a roomy or dropped-shoulder cut reads bigger on a small frame), sizes (whether your size is made) and what a tailor would need to do. "Works as sold" passes all four; "Try it on first" fits but is roomy or high-rise; "Needs a hem" is a routine alteration; "Hard to make work" is a specialist hem, a boot that hits the knee, a bag far too big for your frame, or a size that is not made. Help me choose leaves out the hard ones while the switch is on.</p></section>
+ <section class="sect"><h2>Limits</h2><p>Prices are US full retail checked in late November 2026, during holiday sales, so some markdowns were deeper than usual. Boots and loafers lean on expert reputation more than other categories. Day-dress and evening admiration rest on fewer editor lists. Hermès's Birkin and Kelly are shown as icon prices because they are not on open sale. The handbag ranking keeps the earlier version of this method, which weighed one core bag per house; the other bags we scored appear in each house's details.</p></section>`}
+
+const fdate=d=>{try{return new Date(d+"T12:00:00").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})}catch(e){return d}};
+function renderDeals(){if(!DEALS){$("#main").innerHTML=`<p class="empty" style="margin:24px 0">Deals have not been checked yet.</p>`;return}
+ const all=DEALS.deals,pc=d=>PARENT[d.cat]||d.cat,cats=[...new Set(all.map(pc))];const L=all.filter(d=>dealCat==="all"||pc(d)===dealCat);const groups=["Worth it","Only if you know your size","Fair","Skip"];
+ const st=DEALS.status||{};const blocked=(st.blocked||0)+(st.not_found||0);
+ $("#main").innerHTML=`<section class="head"><div><h2>Markdowns, judged</h2><p>Every headline piece in the guide, checked at its store on ${esc(fdate(DEALS.checked))}. A discount only counts if the piece is worth owning: each one is judged on how well it is made, its fabric, and whether you can send it back.</p><p class="pn">${DEALS.pieces_checked} pieces checked across ${DEALS.store_pages||DEALS.pieces_checked} store pages. ${all.length} on sale. ${blocked} could not be checked because the store blocked automated visits or the page was gone. Prices change daily; confirm at the store.</p></div></section>
+ ${cats.length?`<div class="filters">${[["all","All categories"],...cats.map(c=>[c,(D.categories.find(x=>x.id===c)||{}).name||c])].map(o=>`<button class="chip" data-dc="${esc(o[0])}" aria-pressed="${o[0]===dealCat}">${esc(o[1])}</button>`).join("")}</div>`:""}
+ ${L.length?groups.map(gr=>{const G=L.filter(d=>d.verdict===gr);return G.length?`<section class="sect"><h2>${esc(gr)}</h2><div class="cards">${G.map(d=>`<div class="card deal"><span class="pn">${esc(PARENT[d.cat]?"Handbags":d.cn)}</span><b>${esc(d.b)}</b><span>${esc(d.n||"")}</span>${pet?`<span class="pn" style="display:block">Sizes left vary by store; check yours before buying.</span>`:""}
+  <div class="price">${money(d.now)} <s class="pn">${money(d.full)}</s> <span class="off">${d.off}% off</span>${d.store?`<small class="pn" style="display:block">at ${esc(d.store)}</small>`:""}</div>${d.final?`<p class="pn"><b>Final sale.</b> No returns.</p>`:""}<p>${esc(d.final?d.why.replace(/\s*Final sale\.?/gi,"").replace(/, but this markdown is final sale\./," and is a final-sale markdown."):d.why)}</p>${d.note?`<p class="pn">${esc(d.final?d.note.replace(/;?\s*(final sale|no returns or exchanges|no returns)/gi,"").replace(/^[;,\s]+/,""):d.note)}</p>`:""}${(d.elsewhere||[]).length?`<p class="pn"><b>Elsewhere:</b> ${d.elsewhere.map(o=>`${esc(o.store)} ${money(o.price)}${o.sale?" (sale"+(o.final?", final":"")+")":""}`).join(" · ")}</p>`:""}
+  <div class="acts">${d.url?`<a class="btn" href="${esc(d.url)}" target="_blank" rel="noopener">Shop it at ${esc(host(d.url))}</a>`:""}<button class="btn ghost" data-cell="${esc(d.cat)}|${esc(d.b)}">See details</button></div></div>`).join("")}</div></section>`:""}).join(""):`<p class="empty" style="margin:20px 0">Nothing in this category is marked down right now.</p>`}`}
+function render(){viewNav();if(view==="deals"){renderDeals();return}if(view==="method"){renderMethod();return}if(view==="edit"){renderCover();return}if(view==="map"){renderMap();return}if(view==="houses"){renderHouses();return}if(view==="labels"){renderLabels();return}const c=C();if(!c)return;catNav();const top=c.rows.slice(0,3).map(r=>r.b);
+ let h=`<section class="head"><div class="hwrap">${ico(c.id)}<div><h2>${esc(c.name)}</h2><p>${c.table?`${c.table.length} tees compared by what is in them.`:`${c.rows.length} houses compared. Our top three: ${esc(top.join(", "))}.`}</p></div></div></section>
+ <div class="tabs" role="tablist">${(c.table?[["advise","Fabric table"],["short",`My shortlist (${short.length})`]]:[["advise","Help me choose"],["rank","Full ranking"],["compare",`Compare (${cmp.length})`],["short",`My shortlist (${short.length})`]]).map(t=>`<button class="chip" role="tab" data-tab="${t[0]}" aria-pressed="${tab===t[0]}">${esc(t[1])}</button>`).join("")}</div>`;
+ if(c.table&&(tab==="advise"||tab==="rank"))h+=teesTable(c);
+ else if(tab==="advise"){const sb=subs(c);const P=picks(c);
+  const lb=(o,v)=>(o.find(x=>x[0]===v)||o[0])[1],MO0=matOpts(c),sumTxt=[lb(budgets(c),ans.budget),lb(prios(c),ans.prio)].concat(sb?[lb(sb,ans.sub)]:[]).concat(MO0?[ans.mat==="any"?"any material":lb(MO0,ans.mat).replace(/ \(\d+\)$/,"")]:[]).join(" · ");
+  h+=`<section class="advise"><details class="refine" ${innerWidth>=640||refOpen?"open":""}><summary><span class="rfl">Refine</span><span class="rfv">${esc(sumTxt)}</span></summary><div class="q"><h3>What would you like to spend?</h3>${chips("budget",budgets(c),ans.budget)}</div><div class="q"><h3>What matters most?</h3>${chips("prio",prios(c),ans.prio)}</div>${sb?`<div class="q"><h3>Heel height</h3>${chips("sub",sb,ans.sub)}</div>`:""}${(()=>{const MO=matOpts(c);return MO?`<div class="q"><h3>Material</h3>${chips("mat",MO,ans.mat)}</div>`:""})()}<p class="pn">Prices are typical full prices in US dollars, checked in late November 2026.</p></details>
+  <div class="picks">${P.length?P.map(([k,r])=>tagCard(c,k,r)).join(""):`<p class="empty">Nothing in this category fits those choices. Try a wider budget.</p>`}</div></section>`}
+ else if(tab==="rank"){h+=`<div class="filters"><label>Sort by <select id="sort"><option value="score">Our overall score</option><option value="q">How well it is made</option><option value="des">How admired it is</option><option value="value">Value for money</option><option value="plo">Price, low to high</option><option value="natp">Most natural fibre</option></select></label><label>Show <select id="evf"><option value="all">Every house</option><option value="documented">Backed by owner reports</option>${pet?'<option value="ptworks">Works at your height as sold</option><option value="ptok">Works, or needs only a hem</option>':""}</select></label>${(()=>{const MO=matOpts(c);return MO?`<label>Material <select id="fbf">${MO.map(o=>`<option value="${esc(o[0]==="any"?"all":o[0])}">${esc(o[1])}</option>`).join("")}</select></label>`:""})()}</div>
+  <p class="pn legend"><span class="fs nat"></span> natural <span class="fs semi"></span> semi-synthetic (viscose, acetate) <span class="fs syn"></span> synthetic (polyester, nylon, elastane) <span class="fs oth"></span> other textile</p><div class="list" id="list"></div>
+  <p class="pn">"Rests on reputation" means few owners have written about this house, so its place comes from the consensus of stylists, editors and resale specialists.</p>`}
+ else if(tab==="compare"){const rs=cmp.map(b=>c.rows.find(r=>r.b===b)).filter(Boolean);
+  if(!rs.length)h+=`<p class="empty" style="margin:20px 0">Tick "Compare" on up to three houses in the full ranking to see them side by side.</p>`;
+  else{const F=[["Price",r=>money(r.price)+(r.icon?` (${r.icon.n.split(" in ")[0]} ${money(r.icon.p)})`:"")],["Ranked",r=>`${tieLab(c,r).replace("=","tied ")} of ${c.rows.length}${rkShort(r)?` (${rkShort(r)})`:""}`],
+   ["Overall",r=>r.ev==="reputation"?`Expert tier: ${r.tier||"unrated"}`:r.score.toFixed(1)+" of 10"],["How well made",r=>r.q!=null?r.q.toFixed(1):"–"],["How admired",r=>r.des!=null?r.des.toFixed(1):"–"],
+   ...(pet?[[`At ${hlab()}`,r=>{const e=ptEval(c,r);if(!e)return"Not measured";const bad=e.rows.filter(x=>x[2]!=="ok").map(x=>x[1]).join(" ");return (e.v?PTL[e.v]:"Not fully measured")+(bad?". "+bad:".")}]]:[]),
+   ["Made of",r=>r.pieces[0].mat||"not published"],["Made in",r=>r.pieces[0].made||"not stated"],["Fit",r=>r.fit||g(r.pieces[0],"fit")||"–"],
+   ["Returns",r=>g(r.pieces[0],"return")||"–"],["Resale",r=>r.resale?`About ${Math.round(r.resale)}% of retail`:"–"],["Watch for",r=>r.pwatch||g(r.pieces[0],"caveat")||"–"],["Evidence",r=>EV[r.ev]]];
+   h+=`<div class="cmpt"><table><thead><tr><th></th>${rs.map(r=>`<th><b>${esc(r.b)}</b><span class="pn">${esc(r.pieces[0].n)}</span><button class="btn ghost" data-uncmp="${esc(r.b)}">Remove</button></th>`).join("")}</tr></thead><tbody>${F.map(f=>`<tr><th scope="row">${esc(f[0])}</th>${rs.map(r=>`<td>${esc(f[1](r))}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
+   <div class="cmpc">${rs.map(r=>`<div class="tagc"><h3>${esc(r.b)}</h3><div class="piece">${esc(r.pieces[0].n)}</div><dl class="kv">${F.map(f=>`<dt>${esc(f[0])}</dt><dd>${esc(f[1](r))}</dd>`).join("")}</dl><div class="acts"><button class="btn ghost" data-uncmp="${esc(r.b)}">Remove</button></div></div>`).join("")}</div>`}}
+ else if(tab==="short"){const onSale=DEALS?short.map(x=>DEALS.deals.find(d=>d.cat===x.c&&d.b===x.b)).filter(Boolean):[];
+ if(onSale.length)h+=`<div class="salebox" style="margin-top:16px"><b>On sale now from your list.</b> ${onSale.map(d=>`${esc(d.b)} ${esc(d.n||"")}: ${money(d.now)}, ${d.off}% off (${esc(d.verdict.toLowerCase())}${d.final?", final sale":""})`).join("; ")}.</div>`;
+ h+=short.length?`<section style="padding-top:16px"><h2>Your order plan</h2><p class="pn">Order online, check each piece the day it arrives, and send back anything that fails before its return window closes.</p><div class="list" style="padding-top:10px">${short.map((s,i)=>`<div class="card"><b>${esc(s.b)}</b>${esc(s.cn)}: ${esc(s.n)}, ${(()=>{const dl=DEALS&&DEALS.deals.find(d=>d.cat===s.c&&d.b===s.b);return dl?`${money(dl.now)} on sale (was ${money(dl.full)})`:money(s.p)})()}${s.fit?`<p class="pn"><b>Size:</b> ${esc(s.fit)}</p>`:""}${s.ret?`<p class="pn"><b>Returns:</b> ${esc(s.ret)}</p>`:""}${(s.chk||[]).length?`<details class="arr"><summary>When it arrives: what to check</summary><ul>${s.chk.filter(x=>!/^Fit:|^Returns:/.test(x)).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>`:""}<div class="acts" style="margin-top:8px">${(()=>{const dl=DEALS&&DEALS.deals.find(d=>d.cat===s.c&&d.b===s.b&&d.url);return dl?`<a class="btn" href="${esc(dl.url)}" target="_blank" rel="noopener">On sale: ${money(dl.now)} at ${esc(dl.store||host(dl.url))}</a>`:s.url?`<a class="btn" href="${esc(s.url)}" target="_blank" rel="noopener">Shop it at ${esc(host(s.url))}</a>`:""})()}<button class="btn ghost" data-rm="${i}">Remove</button></div></div>`).join("")}</div><div class="acts" style="margin:16px 0"><button class="btn" id="copy">Copy my order plan</button></div></section>`:`<p class="empty" style="margin:20px 0">Your shortlist is empty. Use "Add to shortlist" on any pick or brand. It stays in this browser.</p>`}
+ if(c.id==="handbags"){const U=D.categories.find(x=>x.id==="handbags_under");if(U&&U.rows.length)h+=`<section class="sect"><h2>The best bags under $2,500</h2><p class="pn">Every house with a core bag at $2,500 or less, judged only on that bag. Ranked separately from the list above, which judges each house on its signature bag.</p><div class="stories">${U.rows.slice(0,8).map(r=>`<button class="story" data-cell="handbags_under|${esc(r.b)}"><span class="pn">${r.rank}${ptBadge(U,r)}</span><span class="sn">${esc(r.b)}</span><span class="sp">${esc(r.pieces[0].n)} · ${money(r.pieces[0].p||r.price)}</span></button>`).join("")}</div></section>`}
+ if(!c.table&&(tab==="advise"||tab==="rank")){const LD=ladder(c);h+=`<section class="sect"><h2>Our ranking against price</h2><p class="pn">Each dot is a house: further right costs more, higher ranks better. The line steps up through every house that ranks higher than anything cheaper; a dot below the line is outranked by a cheaper house.${pet?` Ringed dots fit you at ${hlab()} (dashed: try it on or plan a hem); faded dots are hard to make work.`:""} Tap a dot for the details.</p><div class="fig fig2" id="fig2"><svg id="svg2" role="img" aria-label="${esc(c.name)} houses by price and our overall score"></svg><div class="tip" id="tip2"></div></div>${LD?`<h3 style="margin-top:18px">Walking up the price steps</h3><p class="pn">Start with the cheapest house in the top half of our ranking: each step is the next house that ranks higher, and what the move costs.</p><div class="ladder">${LD}</div>`:""}</section>`}
+ const L=LABELS[c.id]||[];if(L.length)h+=`<section class="sect"><h2>What the label doesn't tell you</h2><div class="cards">${L.map(x=>`<div class="card"><b>${esc(x[0])}</b>${esc(x[1])}</div>`).join("")}</div></section>`;
+
+ if((c.unrated||[]).length)h+=`<section class="sect"><h3>Looked at, not ranked yet</h3><p class="bench">${esc(c.unrated.join(", "))}. We found the pieces and their materials but no owner, editor or tailor evidence on how they wear, and the experts we checked had no settled view. We would rather leave a famous name out than guess.</p></section>`;
+ if(c.bench.length)h+=`<section class="sect"><h3>Compared against, not ranked</h3><p class="bench">${esc(c.bench.join(", "))}. These everyday brands set the baseline: we checked them so you can see what the extra money buys, but they are not in the ranking.</p></section>`;
+ h+=`<footer class="foot">Every piece was researched from published specifications, retailer fit data, owner reviews and editor wear tests, then checked against the consensus of stylists, editors and resale specialists. Complaints count as a share of reviews, never as a raw count, so popular houses are not penalised for being popular. Late-November prices fell during holiday sales; we used full prices.</footer>`;
+ $("#main").innerHTML=h;if(tab==="rank"&&!c.table)drawList();drawFrontier(c);}
+function drawList(){const c=C(),s=$("#sort").value,f=$("#evf").value,fb=$("#fbf")?$("#fbf").value:"all";let rs=c.rows.filter(r=>(f==="all"||(f==="ptworks"?ptV(c,r)==="works":f==="ptok"?["works","care","tailor"].includes(ptV(c,r)):r.ev===f))&&(fb==="all"||mainMat(c,r)===fb));
+ const np=r=>{const f=r.pieces[0].fib;return f?f.filter(x=>x.g==="nat").reduce((t,x)=>t+x.p,0):-1};
+ rs=rs.slice().sort((a,b)=>s==="plo"?(a.price||9e9)-(b.price||9e9):s==="natp"?(np(b)-np(a))||(b.score-a.score):s==="score"?b.score-a.score:((b[s]??-9)-(a[s]??-9)));$("#list").innerHTML=rs.map(r=>rowHtml(c,r)).join("")}
+function own(r){if(r.resale==null||!r.price)return"";const keep=r.price*(1-Math.min(r.resale,100)/100);
+ return r.resale>=100?`<p>Used pieces from this house typically resell at or above retail (about ${Math.round(r.resale)}%), so owning one costs little beyond care, if you sell it later.</p>`:`<p>Used pieces typically resell for about ${Math.round(r.resale)}% of retail. On a ${money(r.price)} purchase, owning it costs about ${money(keep)} if you sell it later, or about ${money(keep/10)} a year over ten years.</p>`}
+const DCL=[["demand","Demand","how often editors name it in this category, and bestseller lists"],["insider","Insiders","what stylists, editors and resale specialists think of it"],["resale","Resale","how much of its price a used piece fetches"],["fullprice","Full-price discipline","how rarely it is discounted"],["staying","Staying power","a long-running classic or a passing trend"],["taste","Quiet taste","restraint: no loud logos or gimmicks"]];
+function admiredBox(c,r){const d=r.dc;if(!d||r.des==null)return"";const have=DCL.filter(x=>d[x[0]]!=null);if(have.length<3)return"";
+ const hi=have.slice().sort((a,b)=>d[b[0]]-d[a[0]])[0],lo=have.slice().sort((a,b)=>d[a[0]]-d[b[0]])[0];
+ const note=c.id==="handbags"?" The handbag list uses an earlier admired score; these parts are from the current method.":"";
+ return`<h4>Why it is admired, or not (${r.des.toFixed(1)} of 10)</h4><p class="pn">Strongest on ${hi[1].toLowerCase()}, weakest on ${lo[1].toLowerCase()}.${note}</p><div class="dcb">${DCL.map(x=>{const v=d[x[0]];return`<div class="dcr"><span class="dcl">${x[1]}</span><span class="dcv">${v==null?"no figure":v.toFixed(1)}</span><span class="sbar" title="${esc(x[2])}"><span style="width:${v==null?0:v*10}%"></span></span><span class="pn dcx">${esc(x[2])}</span></div>`}).join("")}</div>`}
+function open(b,cid){const c=cid?D.categories.find(x=>x.id===cid):C(),r=c.rows.find(x=>x.b===b);openCat=c;if(!r)return;const d=$("#dlg");
+ d.innerHTML=`<div class="dh"><div><span>Ranked ${tieLab(c,r).replace("=","tied ")} of ${c.rows.length}${PARENT[c.id]?" "+esc(c.name.toLowerCase()):""} · ${EV[r.ev]}</span><h2 id="dlg-t">${esc(r.b)}</h2><span>${r.ev==="reputation"?`Ranked on expert reputation (${esc(r.tier||"unrated")} tier); owners have not reported enough to score it`:`Overall ${r.score.toFixed(1)} of 10`} · ${r.icon?`from ${money(r.price)} · ${esc(r.icon.n.split(" in ")[0])} ${money(r.icon.p)}`:`typical price ${money(r.price)}`}</span></div><button class="btn ghost" id="x" style="border-color:currentColor;color:inherit">Close</button></div>
+ <div class="db">${r.plain?`<p class="lede">${esc(r.plain)}</p>`:""}${rkSure(r)?`<p class="pn"><b>How sure is this rank?</b> ${esc(rkSure(r))}</p>`:""}${ptBox(c,r)}${r.sale?`<div class="salebox"><b>On sale recently.</b> ${esc(r.sale)}</div>`:""}${r.fit?`<p><b>Fit.</b> ${esc(r.fit)}</p>`:""}${r.pwatch?`<div class="warnbox"><b>Before you buy.</b> ${esc(r.pwatch)}</div>`:""}${r.note&&r.note!==r.plain?`<h4>Our notes</h4><p>${esc(r.note)}</p>`:""}${r.good?`<h4>What holds up</h4><p>${esc(r.good)}</p>`:""}${r.watch?`<div class="warnbox"><b>Worth knowing.</b> ${esc(r.watch)}</div>`:""}${houseSyn(r)?`<div class="warnbox"><b>Read the label.</b> ${esc(houseSyn(r))}</div>`:""}
+ ${r.icon?`<h4>The icons</h4><p>${esc(r.icon.note)} <a href="${esc(r.icon.src)}" target="_blank" rel="noopener">Source</a></p>`:""}${admiredBox(c,r)}${own(r)?`<h4>Cost of owning it</h4>${own(r)}`:""}${r.vintage?`<h4>Buying vintage</h4><p><b>${esc(r.vintage.era)}.</b> ${esc(r.vintage.why||"")}</p>`:""}
+ <h4>The pieces we looked at</h4>${r.pieces.map((p,pi)=>`<div class="pc"><h3>${esc(p.n)}</h3>${fstrip(p,1)}${pi?ptBox(c,r,p).replace(/<p class="pn"><b>Better for you in this house:[\s\S]*?<\/p>/,""):""}<div class="price">${money(p.p)}${p.conv?' <small class="pn">converted from euros or pounds: the US price may differ</small>':""}</div>${p.why?`<p>${esc(p.why)}</p>`:""}<div class="acts" style="margin:8px 0">${shopBtn(p,r)}</div>${arrivalBox(r,p)}
+  <dl class="kv">${p.mat?`<dt>Made of</dt><dd>${esc(p.mat)}</dd>`:""}${p.made?`<dt>Made in</dt><dd>${esc(p.made)}</dd>`:""}${p.cons?`<dt>How it is made</dt><dd>${esc(p.cons)}</dd>`:""}${p.g.map(e=>`<dt>${esc(e[0])}</dt><dd>${esc(e[1])}</dd>`).join("")}</dl>
+  ${p.crit.length?`<details><summary>How we scored it</summary><div class="crit">${p.crit.map(k=>`<span>${esc(k[0])}</span><span>${k[1]==null?"–":esc(k[1])+" / 5"}</span><span>${esc(k[2]||"No evidence found, so not scored.")}</span>`).join("")}</div></details>`:""}</div>`).join("")}
+ ${r.src.length?`<h4>Sources</h4><div class="src">${r.src.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a>`).join("")}</div>`:""}
+ <div class="acts" style="margin-top:16px"><button class="btn" data-short="${esc(r.b)}">Add to shortlist</button></div></div>`;
+ d.showModal();d.querySelector("#x").focus()}
+function addShort(b){const c=($("#dlg").open&&openCat&&openCat.rows.some(x=>x.b===b))?openCat:C(),r=c.rows.find(x=>x.b===b);if(!r)return;if(short.some(s=>s.c===c.id&&s.b===b)){toast("Already on your shortlist");return}
+ const p=bestPiece(r);short.push({c:c.id,cn:c.name,b:r.b,n:p.n,p:p.p||r.price,cav:r.pwatch||g(p,"caveat"),url:p.url||null,fit:r.fit||g(p,"fit")||null,ret:g(p,"return")||null,chk:arrival(r,p)});save();toast("Added to your shortlist");render()}
+document.addEventListener("click",e=>{if(e.target.closest("label")&&e.target.tagName!=="INPUT")return;const t=e.target.closest("button,[data-open],input,[data-cell]");if(!t)return;
+ if(t.dataset.mp){mapPrice=t.dataset.mp;render();return}
+ if(t.dataset.dc){dealCat=t.dataset.dc;render();return}
+ if(t.dataset.mm){mapMat=t.dataset.mm;render();return}
+ if(t.dataset.view){if(t.dataset.setcat)cat=t.dataset.setcat;view=t.dataset.view;location.hash=view==="shop"?cat:view;render();window.scrollTo(0,0);return}
+ if(t.dataset.cell){const[cc,bb]=t.dataset.cell.split("|");open(bb,cc);return}
+ if(t.dataset.cat){cat=t.dataset.cat;ans.sub="any";ans.mat="any";mapMat="any";if(!C().shoe&&ans.prio==="comfort")ans.prio="overall";cmp=[];if(view!=="map")location.hash=cat;render();return}
+ if(t.dataset.tab){tab=t.dataset.tab;render();return}
+ if(t.dataset.q){ans[t.dataset.q]=t.dataset.v;render();return}
+ if(t.dataset.short){addShort(t.dataset.short);return}
+ if(t.dataset.cmp!==undefined&&t.type==="checkbox"){const b=t.dataset.cmp;if(t.checked){if(cmp.length>=3){t.checked=false;toast("Compare up to three at a time");return}cmp.push(b)}else cmp=cmp.filter(x=>x!==b);$("#main .tabs [data-tab=compare]").textContent=`Compare (${cmp.length})`;return}
+ if(t.dataset.uncmp){cmp=cmp.filter(x=>x!==t.dataset.uncmp);render();return}
+ if(t.dataset.rm){short.splice(+t.dataset.rm,1);save();render();return}
+ if(t.id==="copy"){const txt=short.map(s=>[`${s.cn}: ${s.b}, ${s.n}, ${money(s.p)}`,s.url?`Shop: ${s.url}`:"",s.fit?`Size: ${s.fit}`:"",s.ret?`Returns: ${s.ret}`:"",...(s.chk||[]).filter(x=>!/^Fit:|^Returns:/.test(x)).map(x=>"Check: "+x)].filter(Boolean).join("\n")).join("\n\n");navigator.clipboard.writeText(txt).then(()=>toast("Shortlist copied")).catch(()=>toast("Copy was blocked by the browser"));return}
+ if(t.id==="x"){$("#dlg").close();return}
+ if(t.dataset.open){open(t.dataset.open);return}});
+document.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.classList?.contains("row")){e.preventDefault();open(e.target.dataset.open)}else if((e.key==="Enter"||e.key===" ")&&e.target.classList?.contains("dot")){e.preventDefault();const d=e.target;if(d.dataset.cell){const[cc,bb]=d.dataset.cell.split("|");open(bb,cc)}else if(d.dataset.b)open(d.dataset.b)}
+ else if((e.key==="Enter"||e.key===" ")&&(e.target.classList?.contains("cell")||e.target.classList?.contains("trc"))&&e.target.dataset.cell){e.preventDefault();e.target.click()}});
+document.addEventListener("change",e=>{if(e.target.id==="house"){house=e.target.value;render();return}if(e.target.id==="sort"||e.target.id==="evf"||e.target.id==="fbf")drawList()});
+$("#dlg").addEventListener("click",e=>{if(e.target.id==="dlg")e.target.close()});
+const sz=b=>{document.documentElement.classList.toggle("big",b);$("#sz-b").setAttribute("aria-pressed",b);$("#sz-n").setAttribute("aria-pressed",!b);try{localStorage.setItem("qlg-big",b?"1":"")}catch(e){}};
+const setPet=b=>{pet=PS.on=b;savePS();const el=$("#pet");el.setAttribute("aria-pressed",b);el.textContent=b?`Petite fit: ${hlab()}`:"Petite fit";el.setAttribute("aria-expanded",petOpen);const pp=$("#petpanel");if(pp)pp.innerHTML=petOpen?petPanel():""};
+setPet(pet);$("#pet").onclick=()=>{if(!pet){petOpen=true;setPet(true)}else{petOpen=!petOpen;setPet(true)}render()};
+document.addEventListener("click",e=>{const t=e.target.closest("[data-ph],[data-pu],[data-pe],[data-pdone],[data-poff]");if(!t)return;
+ if(t.dataset.ph)PS.h=+t.dataset.ph;if(t.dataset.pu)PS.us=+t.dataset.pu;if(t.dataset.pe)PS.eu=+t.dataset.pe;
+ if(t.dataset.pdone)petOpen=false;if(t.dataset.poff){petOpen=false;setPet(false)}else setPet(true);
+ if(t.dataset.pdone||t.dataset.poff){render();$("#pet").focus()}else{const k=Object.keys(t.dataset)[0],n=$(`#petpanel [data-${k.replace(/^p/,"p")}="${t.dataset[k]}"]`);if(n)n.focus()}});
+$("#sz-n").onclick=()=>sz(false);$("#sz-b").onclick=()=>sz(true);try{if(localStorage.getItem("qlg-big"))sz(true)}catch(e){}
+const route=()=>{const h=location.hash.slice(1);if(VIEWS.some(v=>v[0]===h&&h!=="shop")){view=h}else if(h==="shop"){view="shop"}else if(D.categories.some(c=>c.id===h)){if(view!=="map")view="shop";cat=PARENT[h]||h}};
+window.addEventListener("hashchange",()=>{if(!D)return;const pv=view,pc=cat;route();if(pv!==view||pc!==cat)render()});
+fetch("links.json").then(r=>r.ok?r.json():null).then(d=>{if(d&&d.links)LINKCHK=d.links;if(D)render()}).catch(()=>{});
+fetch("deals.json").then(r=>r.ok?r.json():null).then(d=>{DEALS=d;if(D&&view==="deals")render()}).catch(()=>{});
+fetch("data.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{D=d;D.categories.forEach(c=>{const v=c.rows.map(comfortRaw).filter(x=>x!=null);const m=v.length?v.reduce((a,b)=>a+b,0)/v.length:null;c.rows.forEach(r=>r._cm=m)});cat="handbags";route();render()}).catch(e=>{console.error(e);$("#loading").textContent="The guide's data could not be loaded. Please reload the page."});
+}
+</script>
+</body>
+</html>
