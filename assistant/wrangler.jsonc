@@ -3,6 +3,8 @@
   // The API key is NOT here: add it in the Cloudflare dashboard as a Secret named ANTHROPIC_API_KEY.
   "name": "quiet-luxury-guide",
   "workers_dev": true,
+  // Keep variables set in the Cloudflare dashboard when this file redeploys.
+  "keep_vars": true,
   "main": "src/index.js",
   "compatibility_date": "2026-11-30",
   "vars": {
