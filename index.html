@@ -337,7 +337,9 @@ let refOpen=false;document.addEventListener("toggle",e=>{if(e.target.classList&&
 const PSEV={works:0,care:1,tailor:2};
 // Petite fit is a soft penalty, not a hard sort; a piece with no published size or length data is not penalised (user, Dec 1): a fit gap of one step costs 0.6 points, so a far lower-ranked house
 // cannot jump to the top on fit alone (viz review, Dec 1). A cotton trench is a season coat and never leads Coats.
-function pkey(c,r){return key(r)-(pet?.6*(PSEV[ptV(c,r)]??0):0)-(c.id==="coats"&&/trench/i.test((r.pieces[0]||{}).n||"")?1:0)}
+// Trousers and evening gowns: every one we could measure needed a hem at 5'0", so an unpublished length counts as one (user, Dec 1).
+const LEN_ASSUME=["trousers","dresses_evening"];
+function pkey(c,r){return key(r)-(pet?.6*(PSEV[ptV(c,r)]??(LEN_ASSUME.includes(c.id)?PSEV.tailor:0)):0)-(c.id==="coats"&&/trench/i.test((r.pieces[0]||{}).n||"")?1:0)}
 function picks(c){const P=pool(c).filter(r=>!(pet&&ptV(c,r)==="hard")).slice().sort((a,b)=>pkey(c,b)-pkey(c,a));if(!P.length)return[];
  const pm=pmed(c),hv=Math.ceil(c.rows.length/2),valOf=A=>{const vv=A.filter(r=>r.value!=null&&!r.mens&&r.rank<=hv&&!(c.id==="coats"&&/trench/i.test(r.pieces[0].n)));return bestVal(vv.filter(r=>r.price&&r.price<=pm).length?vv.filter(r=>r.price&&r.price<=pm):vv)};
  const PL={overall:"Our pick",made:"Best made",coveted:"Most admired",value:"Best value",comfort:"Most comfortable"};
