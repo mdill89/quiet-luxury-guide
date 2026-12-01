@@ -95,14 +95,16 @@ export default {
       headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
       body: JSON.stringify({
         model: env.MODEL || "claude-sonnet-5-5",
-        max_tokens: 700,
+        max_tokens: 2000,
         system: SYSTEM,
         messages: [{ role: "user", content: `Guide data (categories in detail where relevant, top six elsewhere):\n\n${ctx}${pt}\n\nQuestion: ${q}` }],
       }),
     });
     if (!r.ok) return Response.json({ error: "The assistant is busy. Try again in a minute." }, { status: 502, headers: H });
     const out = await r.json();
-    const answer = (out.content || []).filter(b => b.type === "text").map(b => b.text).join("\n").replace(/—/g, ",");
+    let answer = (out.content || []).filter(b => b.type === "text").map(b => b.text).join("\n").replace(/—/g, ",");
+    // If the model ran out of room, end on the last full sentence rather than mid-word.
+    if (out.stop_reason === "max_tokens") { const k = answer.lastIndexOf(". "); if (k > 40) answer = answer.slice(0, k + 1); }
     return Response.json({ answer }, { headers: H });
   },
 };
