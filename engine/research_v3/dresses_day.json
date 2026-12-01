@@ -1,0 +1,4094 @@
+{
+ "category": "dresses_day",
+ "job": "dresses_day",
+ "checked_date": "2026-12-01",
+ "method_notes": "rubric_v3 dresses_day weights Fabric 30, Fit and cut 25 (required), Construction 15, Durability 20, Finishing and consistency 10. Raw scores with n recorded; no pre-shrinkage (pipeline shrinks outcome criteria). Complaints as rates against the piece they concern. Fit and cut only from a retailer fit bar/fit note or 2+ independent owner or editor observations. Durability only from wear or wash reports; Rent the Runway rental-pool reviews are treated as wear evidence (garments worn and cleaned repeatedly) but a silent pool is not a rave. Brand copy alone caps at 3.5. Mill disclosure never moves a score. RTR note: RTR 'size worn' for UK/IT-sized labels is often recorded in the label's own numbering, so apparent 'sized up 4' can be a unit artefact. Desirability: luxury buyers only, no resale; fullprice checks fell in the Black Friday/Cyber Week holiday sale window. quality_preview is a raw weighted mean over evidenced criteria, for convenience only.",
+ "brands": [
+  {
+   "brand": "The Row",
+   "pieces": [
+    {
+     "name": "Vadira bonded-wool midi sheath (belted, silk lined)",
+     "why_core": "The Row's day-dress archetype: a plain, sculpted wool sheath with silk lining, the kind of dress the house repeats in wool or wool-silk each season (Vadira, Reeta, Lilibet, Janita). What a buyer of The Row actually shortlists for daytime.",
+     "price_usd": null,
+     "price_source": "USD price not shown on Mytheresa US page at fetch; sibling Reeta wool-silk midi listed at $5,500 on Moda Operandi (https://www.modaoperandi.com/women/p/the-row/reeta-dress/570915)",
+     "spec_sheet": {
+      "composition": "100% bonded wool; lining 100% silk",
+      "lined": "Yes, silk",
+      "sheer": "No",
+      "mill": null,
+      "made_in": "Italy",
+      "closure": "Side zip (she can zip it alone); short vent; detachable belt",
+      "construction": "Sculpted non-stretch sheath, cinched waist, silk lining",
+      "disclosure": null,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/the-row-vadira-wool-midi-dress-beige-p01115431"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Bonded wool with full silk lining: dense, opaque, holds shape. Not higher: weight and mill not stated, no hand-feel report. Dry clean only.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/the-row-vadira-wool-midi-dress-beige-p01115431"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "retailer fit bar",
+       "evidence": "Mytheresa fit note: runs large, size down; cinched waist, no stretch. That is sizing guidance, not proof of a superior cut; no try-on or owner report found.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/the-row-vadira-wool-midi-dress-beige-p01115431"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand/retailer copy (cap 3.5)",
+       "evidence": "Silk lined, side zip, vent, detachable belt. Seam allowances and internal finishing undisclosed.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/the-row-vadira-wool-midi-dress-beige-p01115431"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear or wash reports found for this or a sibling Row sheath.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/the-row-vadira-wool-midi-dress-beige-p01115431"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "No owner reviews found; The Row does not run on Rent the Runway."
+     },
+     "guidance": {
+      "fit_notes": "Runs large: Mytheresa advises one size down. Cinched waist, no stretch, so fit the waist and hips first.",
+      "sleeve_and_length": "Midi; sleeve not stated on retailer page. One length.",
+      "care": "Dry clean only.",
+      "lined_or_slip": "Fully lined in silk; no slip needed.",
+      "closure": "Side zip: manageable alone, unlike a long back zip.",
+      "alteration": "Plain sheath with a vent: hem can be taken up; seam allowance unknown, so letting out is uncertain.",
+      "packability": "Bonded wool resists creasing better than crepe; packs folded with tissue (inference from cloth type, not tested).",
+      "weight_or_warmth": "Mid-weight wool; three-season.",
+      "repair": "A good tailor; no brand repair service published.",
+      "where_to_try": "The Row boutique, Madison Ave NYC; Bergdorf Goodman carries The Row (stock of this style not verified).",
+      "returns": "Mytheresa US: returns accepted on full-price items (standard policy, not re-read this pass); sale items at NAP are final sale.",
+      "caveat": "Beautiful plain wool, but you pay for the label and cloth; there is no independent proof of how it wears."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/the-row-vadira-wool-midi-dress-beige-p01115431",
+      "https://www.modaoperandi.com/women/p/the-row/reeta-dress/570915"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.71,
+      "evidenced_weight_pct": 70,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Ribbed wool knit maxi dress (Danielas / ribbed-knit maxi family)",
+     "why_core": "The Row's other signature day dress: a long, heavy rib-knit wool column, sold most seasons with a matching cardigan.",
+     "price_usd": 2890,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/the-row/danielas-ribbed-wool-blend-maxi-dress/1647597317180980 (list $2,890, seen at $867, 70% off final sale, 2026-12-01)",
+     "spec_sheet": {
+      "composition": "98% wool, 2% polyamide (Mytheresa ribbed-knit maxi P00855044); Danielas listed as wool blend",
+      "lined": "Not stated (knit; typically unlined)",
+      "sheer": "No",
+      "mill": null,
+      "made_in": "Italy",
+      "closure": "Pull-on (no closure stated)",
+      "construction": "Heavy chunky rib; dropped shoulder; long cuffs; pooled maxi hem",
+      "disclosure": null,
+      "sources": [
+       "https://www.mytheresa.com/nl/en/women/the-row-ribbed-knit-wool-maxi-dress-grey-p00855044",
+       "https://www.net-a-porter.com/en-us/shop/product/the-row/danielas-ribbed-wool-blend-maxi-dress/1647597317180980"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Near-pure wool heavy rib: warm, opaque, drapes well per NAP editors. Not higher: yarn weight and source unstated; dry clean.",
+       "sources": [
+        "https://www.mytheresa.com/nl/en/women/the-row-ribbed-knit-wool-maxi-dress-grey-p00855044",
+        "https://www.net-a-porter.com/en-us/shop/product/the-row/danielas-ribbed-wool-blend-maxi-dress/1647597317180980"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "retailer fit bar",
+       "evidence": "Mytheresa: runs large, size down; loose with dropped shoulders; hem pools on a 5'10\" model, so it will be long on most women.",
+       "sources": [
+        "https://www.mytheresa.com/nl/en/women/the-row-ribbed-knit-wool-maxi-dress-grey-p00855044"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No seam, linking or finishing details beyond copy.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No pilling or wear reports found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/nl/en/women/the-row-ribbed-knit-wool-maxi-dress-grey-p00855044",
+       "https://www.net-a-porter.com/en-us/shop/product/the-row/danielas-ribbed-wool-blend-maxi-dress/1647597317180980"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "No owner reviews found."
+     },
+     "guidance": {
+      "fit_notes": "Runs large; size down. Relaxed column with dropped shoulders.",
+      "sleeve_and_length": "Long sleeves with long cuffs; maxi that pools on a tall model, so expect it to drag on a woman under 5'8\".",
+      "care": "Dry clean.",
+      "lined_or_slip": "Opaque heavy knit; no slip needed.",
+      "closure": "Pull-on: no zip to reach.",
+      "alteration": "Knits are hard to shorten cleanly; a knit specialist is needed to take up a pooled hem.",
+      "packability": "Bulky; rolls without creasing but takes suitcase space.",
+      "weight_or_warmth": "Heavy and warm; a winter dress.",
+      "repair": "Knit repair specialist for snags.",
+      "where_to_try": "The Row Madison Ave NYC; Bergdorf Goodman.",
+      "returns": "NAP sale price is final sale; full-price returns per retailer.",
+      "caveat": "Lovely in a cold city, but the pooled length is a trip hazard on stairs unless shortened by a knit specialist."
+     },
+     "sources": [
+      "https://www.mytheresa.com/nl/en/women/the-row-ribbed-knit-wool-maxi-dress-grey-p00855044",
+      "https://www.net-a-porter.com/en-us/shop/product/the-row/danielas-ribbed-wool-blend-maxi-dress/1647597317180980"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.77,
+      "evidenced_weight_pct": 55,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "Strong, plain cloth (wool, silk lining, Italian make) with clear sizing guidance (runs large), but no owner or editor wear evidence for dresses; the brand is not on Rent the Runway. Buy the lined sheath over the knit maxi if she wants something that alters and travels.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 8,
+    "insider_score": 10,
+    "fullprice_score": 5,
+    "staying_power": 7,
+    "since_year": 2006,
+    "taste_score": 10,
+    "evidence": {
+     "demand": {
+      "note": "Carried from trousers_a/tees: core Row lines sell through at Bergdorf, NAP, Mytheresa; high insider demand. Lyst Index Q3 2026: ranked 14th hottest brand.",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_a.json",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Defining quiet-luxury house (carried).",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_a.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Dresses discount more than Row trousers: Danielas knit maxi 70% off final sale at NAP US and Reeta wool-silk midi 70% off at Moda Operandi (2026-12-01, Black Friday/Cyber week window). Lowered from 7 to 5.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/the-row/danielas-ribbed-wool-blend-maxi-dress/1647597317180980",
+       "https://www.modaoperandi.com/women/p/the-row/reeta-dress/570915"
+      ]
+     },
+     "staying_power": {
+      "note": "House since 2006; wool sheath and rib-knit maxi recur every season.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No exterior branding on either dress.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/the-row-vadira-wool-midi-dress-beige-p01115431",
+       "https://www.mytheresa.com/nl/en/women/the-row-ribbed-knit-wool-maxi-dress-grey-p00855044"
+      ]
+     },
+     "resale": {
+      "note": "No resale component for day dresses (rubric_v3 addendum).",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_preview": 8.06,
+    "score_note": "Weighted mean of present components, resale excluded for dresses_day; taste penalty only if taste <= 5."
+   },
+   "red_team": "Zero independent wear or durability data at $2,900 to $5,500 list. Both pieces run large and the knit pools on the floor. 70% markdowns on dresses show list price is not what the market pays.",
+   "positive_evidence": "Full composition and Italian origin on retailer pages; silk-lined sheath with a side zip she can do up alone.",
+   "confidence": "low",
+   "status": "ranked",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.71,
+     3.77
+    ],
+    "spread": 0.06
+   }
+  },
+  {
+   "brand": "Khaite",
+   "pieces": [
+    {
+     "name": "Pleated Mariella cotton poplin midi dress",
+     "why_core": "Khaite's best-known day dress, rented and bought for years in several colours; the full pleated cotton poplin shape is what the house is known for in daywear.",
+     "price_usd": null,
+     "price_source": "Retail not listed on RTR page; current khaite.com price not verified",
+     "spec_sheet": {
+      "composition": "100% cotton poplin",
+      "lined": "Not stated",
+      "sheer": "No (heavy poplin per reviewers)",
+      "mill": null,
+      "made_in": "Not stated",
+      "closure": "Hidden back zip with hook-and-eye",
+      "construction": "Pleated full skirt, ruched bodice detail; 46 in shoulder to hem, one length",
+      "disclosure": null,
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/khaite/pleated_mariella_dress",
+       "https://www.renttherunway.com/product_reviews/KHT6"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec + owner reports",
+       "evidence": "Heavy, substantial cotton poplin; 6 of 38 renters (16%) found it too thick or hot for summer. Good opacity. Not higher: plain cotton, origin unstated.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/KHT6",
+        "https://www.renttherunway.com/shop/designers/khaite/pleated_mariella_dress"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "RTR fit tags + reviews (n=38)",
+       "evidence": "15 of 19 fit tags true to size (79%), 2 small, 2 large. Several 50+ renters (54, 56, 59) found it elegant and well proportioned; but 6 of 38 (16%) said the volume overwhelmed hips or bodice and 4 found it bulky.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/KHT6"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only RTR spec (hidden zip, hook-and-eye); no internal finishing reports.",
+       "sources": []
+      },
+      "Durability": {
+       "score": 3.5,
+       "basis": "rental-pool wear (n=38)",
+       "evidence": "Rental pool survived repeated wear and cleaning with one stretched elastic and one unfinished hem mention (about 3% each); no pilling, seam or zip failures.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/KHT6"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "RTR reviews (n=38)",
+       "evidence": "Sizing consistent across renters; 1 of 38 noted an unfinished hem (may be a design raw edge).",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/KHT6"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/KHT6"
+      ],
+      "n": 38,
+      "defect_mentions": {
+       "too heavy or hot": 6,
+       "unflattering proportions": 6,
+       "bulky": 4,
+       "unfinished hem": 1,
+       "stretched elastic": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "RTR 4.5 stars. Reviewers aged 53 to 59 positive on length and elegance."
+     },
+     "guidance": {
+      "fit_notes": "True to size for most; generous pleated skirt adds volume at the hip. Petite renters found the length right.",
+      "sleeve_and_length": "Midi, 46 in shoulder to hem; one length. Sleeve style varies by season.",
+      "care": "Not stated on RTR; cotton poplin usually washable but pleats need pressing (verify label).",
+      "lined_or_slip": "Opaque heavy poplin; slip not needed.",
+      "closure": "Hidden back zip with hook-and-eye: likely needs help to fasten.",
+      "alteration": "Full pleated hem is awkward to shorten; bodice can be taken in.",
+      "packability": "Poplin creases; one renter noted wrinkling.",
+      "weight_or_warmth": "Heavy cotton; warm for high summer.",
+      "repair": "Any good tailor.",
+      "where_to_try": "Khaite store, NYC (SoHo); Bergdorf Goodman, Saks; Rent the Runway to test the fit first.",
+      "returns": "Retailer-dependent; Khaite sale items often final sale.",
+      "caveat": "Lovely and opaque, but heavy for hot days and the back zip needs a helper."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/KHT6",
+      "https://www.renttherunway.com/shop/designers/khaite/pleated_mariella_dress"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.5,
+      "evidenced_weight_pct": 85,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Carlina cotton puff-sleeve dress",
+     "why_core": "A repeat Khaite cotton day dress with front buttons and the house's volume sleeve; one of the few Khaite day dresses with a real owner sample.",
+     "price_usd": null,
+     "price_source": "Retail not listed on the RTR review page",
+     "spec_sheet": {
+      "composition": "Cotton (reviewers; % not stated)",
+      "lined": "Not stated",
+      "sheer": "Not reported sheer",
+      "mill": null,
+      "made_in": "Not stated",
+      "closure": "Front buttons; one renter reports a side zip",
+      "construction": "Puff sleeves, button front",
+      "disclosure": null,
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/KHT2"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "owner reports",
+       "evidence": "Light cotton, comfortable in summer; no fabric complaints in 21 reviews. Composition not published.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/KHT2"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "RTR fit tags + reviews (n=21)",
+       "evidence": "12 of 13 tags true to size. 5 of 21 (24%) disliked oversized puff sleeves, including 2 of 6 reviewers aged 50+ (one compared the shoulders to a linebacker's).",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/KHT2"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "owner report",
+       "evidence": "One renter praised the construction; one found buttons hard to fasten.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/KHT2"
+       ]
+      },
+      "Durability": {
+       "score": 3.5,
+       "basis": "rental-pool wear (n=21)",
+       "evidence": "No defect mentions across 21 rentals.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/KHT2"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Sample too thin beyond the above.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/KHT2"
+      ],
+      "n": 21,
+      "defect_mentions": {
+       "sleeves too big": 5,
+       "buttons hard to fasten": 1,
+       "runs large": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Ages 22 to 62; 6 reviewers 50+."
+     },
+     "guidance": {
+      "fit_notes": "True to size; several sized down. Sleeves are big.",
+      "sleeve_and_length": "Puff sleeve; length not stated.",
+      "care": "Not stated.",
+      "lined_or_slip": "No sheerness reported.",
+      "closure": "Front buttons (one renter says side zip): easy to dress alone, though buttons are fiddly.",
+      "alteration": "Sleeve volume can be reduced by a tailor at some cost.",
+      "packability": "Light cotton; creases.",
+      "weight_or_warmth": "Light summer cotton.",
+      "repair": "Any tailor.",
+      "where_to_try": "Khaite SoHo; Rent the Runway.",
+      "returns": "Retailer-dependent.",
+      "caveat": "The puff sleeve is the risk: try it, because older renters were split on it."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/KHT2"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.5,
+      "evidenced_weight_pct": 90,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Margo merino wool maxi dress",
+     "why_core": "Represents Khaite's knit dresses, the house's other daywear pillar (fine merino columns sold alongside its cashmere knitwear).",
+     "price_usd": 2800,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/khaite/clothing/maxi-dresses/margo-merino-wool-maxi-dress/46376663162958306 (list $2,800; seen at $1,120, 60% off, 2026-12-01)",
+     "spec_sheet": {
+      "composition": "Merino wool (% not listed)",
+      "lined": "Not stated",
+      "sheer": "Not stated",
+      "mill": null,
+      "made_in": "Not stated",
+      "closure": "Not stated (high neck, likely pull-on)",
+      "construction": "Body-skimming column, flared hem, roomy armholes",
+      "disclosure": null,
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/khaite/clothing/maxi-dresses/margo-merino-wool-maxi-dress/46376663162958306"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "retailer copy",
+       "evidence": "Merino wool knit, no percentages or gauge published.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/khaite/clothing/maxi-dresses/margo-merino-wool-maxi-dress/46376663162958306"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only editors' copy (body-skimming, flares at hem); no fit bar shown, no try-on.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/khaite/clothing/maxi-dresses/margo-merino-wool-maxi-dress/46376663162958306"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No details.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No pilling or wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/khaite/clothing/maxi-dresses/margo-merino-wool-maxi-dress/46376663162958306"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "fit_notes": "Body-skimming per NAP editors; roomy armholes (watch bra visibility).",
+      "sleeve_and_length": "Sleeveless maxi.",
+      "care": "Not listed; merino knits are usually hand wash or dry clean.",
+      "lined_or_slip": "Not stated; a fine knit may need a slip.",
+      "closure": "Likely pull-on.",
+      "alteration": "Knit hem is hard to shorten.",
+      "packability": "Rolls well.",
+      "weight_or_warmth": "Light wool; layer in winter.",
+      "repair": null,
+      "where_to_try": "Khaite SoHo; Bergdorf.",
+      "returns": "NAP sale items final sale.",
+      "caveat": "Pretty, but sleeveless with big armholes; not an obvious choice for a 70-year-old."
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/khaite/clothing/maxi-dresses/margo-merino-wool-maxi-dress/46376663162958306"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.5,
+      "evidenced_weight_pct": 30,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "Khaite's cotton day dresses have real rental samples: true to size, opaque, and no failures across about 60 rentals. Fit splits on volume (pleats, puff sleeves) rather than on quality. Mariella is the one to try; the merino maxi has no evidence.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 8,
+    "fullprice_score": 3,
+    "staying_power": 4,
+    "since_year": 2016,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "Carried from trousers_a/tees: strong luxury-retail presence (Bergdorf, NAP, Mytheresa); Lyst-visible. Lyst Index Q3 2026: ranked 20th hottest brand.",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_a.json",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Carried: editor and insider favourite.",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_a.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Margo dress 60% off at NAP US 2026-12-01; NAP sale had about 400 Khaite items (carried). Holiday sale window.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/khaite/clothing/maxi-dresses/margo-merino-wool-maxi-dress/46376663162958306"
+      ]
+     },
+     "staying_power": {
+      "note": "Founded 2016; Mariella poplin shape repeated across seasons on RTR.",
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/KHT6"
+      ]
+     },
+     "taste": {
+      "note": "No logos on dresses.",
+      "sources": []
+     },
+     "resale": {
+      "note": "No resale component for day dresses (rubric_v3 addendum).",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_preview": 6.06,
+    "score_note": "Weighted mean of present components, resale excluded for dresses_day; taste penalty only if taste <= 5."
+   },
+   "red_team": "Volume cuts are divisive for older women (24% disliked Carlina's sleeves, 16% found Mariella proportions off). Back zip on Mariella. Prices unverified for the cotton styles; knit dresses discount 60%.",
+   "positive_evidence": "Low defect rates over about 60 RTR rentals; consistent true-to-size tags; reviewers in their 50s report the Mariella as elegant.",
+   "confidence": "medium",
+   "status": "ranked",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.5,
+     3.5,
+     3.5
+    ],
+    "spread": 0.0
+   }
+  },
+  {
+   "brand": "Loro Piana",
+   "pieces": [
+    {
+     "name": "Nevis silk shirt dress (with separate silk slip)",
+     "why_core": "Loro Piana's day dress archetype is the belted shirt dress in silk or cashmere-silk (Nevis, Naran); the brand repeats it each season.",
+     "price_usd": null,
+     "price_source": "Mytheresa ME lists EUR 4,310 incl. duties; USD not shown (https://www.mytheresa.com/me/en/women/loro-piana-nevis-silk-shirt-dress-beige-p01069289)",
+     "spec_sheet": {
+      "composition": "100% silk; separate 100% silk slip",
+      "lined": "Yes, separate silk slip",
+      "sheer": "Shell likely sheer without slip (slip supplied)",
+      "mill": null,
+      "made_in": "Italy",
+      "closure": "Partial button front plus self-tie belt; elasticated waist",
+      "construction": "Dropped shoulder shirt dress, cinched elastic waist",
+      "disclosure": null,
+      "sources": [
+       "https://www.mytheresa.com/me/en/women/loro-piana-nevis-silk-shirt-dress-beige-p01069289"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Pure silk with its own silk slip. Not higher: weight unstated; dry clean only.",
+       "sources": [
+        "https://www.mytheresa.com/me/en/women/loro-piana-nevis-silk-shirt-dress-beige-p01069289"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, non-stretch, elastic waist and dropped shoulders (forgiving). No try-on or owner report.",
+       "sources": [
+        "https://www.mytheresa.com/me/en/women/loro-piana-nevis-silk-shirt-dress-beige-p01069289"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "retailer copy (cap 3.5)",
+       "evidence": "Separate slip, button front, self belt. Internals undisclosed.",
+       "sources": [
+        "https://www.mytheresa.com/me/en/women/loro-piana-nevis-silk-shirt-dress-beige-p01069289"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/me/en/women/loro-piana-nevis-silk-shirt-dress-beige-p01069289"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "fit_notes": "True to size; elastic waist and dropped shoulder make it forgiving through the middle.",
+      "sleeve_and_length": "Shirt sleeve; length not stated (model 5'10\" in IT 40).",
+      "care": "Dry clean only.",
+      "lined_or_slip": "Comes with its own silk slip.",
+      "closure": "Front buttons: easy alone.",
+      "alteration": "Shirt dress hems shorten easily; elastic waist limits taking in.",
+      "packability": "Silk creases but steams out; light to pack.",
+      "weight_or_warmth": "Light; spring to autumn.",
+      "repair": "Brand boutiques; any good tailor.",
+      "where_to_try": "Loro Piana boutiques (NYC Madison Ave); Bergdorf Goodman for some RTW.",
+      "returns": "Free returns within 30 days on us.loropiana.com (carried from trousers_a).",
+      "caveat": "The easiest LP dress to wear, but EUR 4,000-plus for a silk shirt dress with no wear evidence."
+     },
+     "sources": [
+      "https://www.mytheresa.com/me/en/women/loro-piana-nevis-silk-shirt-dress-beige-p01069289"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.71,
+      "evidenced_weight_pct": 70,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Manon boucle belted day dress",
+     "why_core": "Represents LP's tailored wool day dresses: knee-length, fully lined, button front, in house boucle.",
+     "price_usd": 5840,
+     "price_source": "https://us.loropiana.com/en/woman/dresses/manon-dress-FAP7706_402F_38.html",
+     "spec_sheet": {
+      "composition": "59% alpaca, 27% wool, 6% microfibre, 3% linen, 3% silk, 2% cashmere boucle",
+      "lined": "Fully lined",
+      "sheer": "No",
+      "mill": null,
+      "made_in": "Italy",
+      "closure": "Thread-covered button front; slim fabric belt",
+      "construction": "Cinched waist, round collar, flap chest pockets; page says slim fit (meta says regular)",
+      "disclosure": null,
+      "sources": [
+       "https://us.loropiana.com/en/woman/dresses/manon-dress-FAP7706_402F_38.html"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Alpaca-wool boucle from LP; fully lined. 6% microfibre for stability. Not higher: boucle can snag; no wear proof.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/dresses/manon-dress-FAP7706_402F_38.html"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand copy contradicts itself (slim vs regular); no fit bar or owner reports.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/dresses/manon-dress-FAP7706_402F_38.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand copy (cap 3.5)",
+       "evidence": "Fully lined, thread-covered buttons, covered belt.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/dresses/manon-dress-FAP7706_402F_38.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "5/5 star badge with no count or text.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/dresses/manon-dress-FAP7706_402F_38.html"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://us.loropiana.com/en/woman/dresses/manon-dress-FAP7706_402F_38.html"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Brand page shows 5/5 with no review count."
+     },
+     "guidance": {
+      "fit_notes": "Unclear: page says slim fit in one place, regular in another. Try on.",
+      "sleeve_and_length": "Long sleeves; knee length.",
+      "care": "Professional cleaning; brand asks you not to wear two days running; store with cedar.",
+      "lined_or_slip": "Fully lined.",
+      "closure": "Button front: easy alone.",
+      "alteration": "Lined knee-length dress: hem and side seams alterable by a good tailor.",
+      "packability": "Boucle resists creasing but can snag on jewellery.",
+      "weight_or_warmth": "Warm; autumn and winter.",
+      "repair": "Brand boutiques.",
+      "where_to_try": "Loro Piana Madison Ave NYC.",
+      "returns": "Free 30-day returns on us.loropiana.com (carried).",
+      "caveat": "Sold out at check; boucle snags on rings and bag hardware."
+     },
+     "sources": [
+      "https://us.loropiana.com/en/woman/dresses/manon-dress-FAP7706_402F_38.html"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.83,
+      "evidenced_weight_pct": 45,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "Superb disclosed materials (pure silk with slip, alpaca boucle, fully lined) and buttoned fronts she can manage alone, but no owner or editor wear evidence for any LP dress, and very few dresses on offer. Ranked on spec; low confidence.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 10,
+    "fullprice_score": 8,
+    "staying_power": 7,
+    "since_year": 1924,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "Carried from trousers_a (controlled production, strong luxury demand).",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_a.json"
+      ]
+     },
+     "insider": {
+      "note": "Defining quiet-luxury house (carried).",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_a.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Brand-level carried (no public sales, not on The Outnet). No LP dress seen discounted; Mytheresa US LP dress page did not render, so dress-level check incomplete. Holiday window.",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_a.json"
+      ]
+     },
+     "staying_power": {
+      "note": "Since 1924; shirt-dress and lined wool dress forms recur.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos.",
+      "sources": [
+       "https://us.loropiana.com/en/woman/dresses/manon-dress-FAP7706_402F_38.html",
+       "https://www.mytheresa.com/me/en/women/loro-piana-nevis-silk-shirt-dress-beige-p01069289"
+      ]
+     },
+     "resale": {
+      "note": "No resale component for day dresses (rubric_v3 addendum).",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_preview": 7.88,
+    "score_note": "Weighted mean of present components, resale excluded for dresses_day; taste penalty only if taste <= 5."
+   },
+   "red_team": "Price ($4,700 to $5,840) buys cloth and name; no fit, wear or wash evidence exists. July 2025 Milan court placed LP under judicial administration over unauthorised subcontractors (carried from trousers_a): Made in Italy does not prove in-house make. Also offers a cashmere knit dress (Mijoux, $5,650) not assessed.",
+   "positive_evidence": "Full composition, lining and origin published; button fronts; free 30-day returns; no sales culture.",
+   "confidence": "low",
+   "status": "ranked",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.71,
+     3.83
+    ],
+    "spread": 0.12
+   }
+  },
+  {
+   "brand": "Brunello Cucinelli",
+   "pieces": [
+    {
+     "name": "Monili-trim viscose-linen midi dress (lined)",
+     "why_core": "Cucinelli's day dresses are built around the Monili bead trim on a relaxed, belted or cinched midi; this lined midi is the current form of that recurring idea.",
+     "price_usd": 3900,
+     "price_source": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-midi-dress-beige-p01143584 (list $3,900; seen $2,730, 30% off final sale, 2026-12-01)",
+     "spec_sheet": {
+      "composition": "72% viscose, 28% linen; lining 74% acetate, 26% silk",
+      "lined": "Yes (acetate-silk)",
+      "sheer": "No (lined)",
+      "mill": null,
+      "made_in": "Italy",
+      "closure": "Not listed",
+      "construction": "Dolman sleeves, V-neck, ruched cinched waist, Monili beads on shoulder seams",
+      "disclosure": null,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-midi-dress-beige-p01143584"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Viscose-linen with acetate-silk lining: drapey, cool, opaque. Linen creases and viscose is a modest fibre at $3,900. Dry clean.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-midi-dress-beige-p01143584"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "retailer fit bar",
+       "evidence": "Mytheresa: true to size, non-stretch, cinched waist; dolman sleeves and relaxed body are forgiving. No try-on or owner report.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-midi-dress-beige-p01143584"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "retailer copy (cap 3.5)",
+       "evidence": "Fully lined; bead trim set into shoulder seams. Internals undisclosed.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-midi-dress-beige-p01143584"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports; bead trim on shoulders is a known snag point for bag straps (not evidenced for this piece).",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-midi-dress-beige-p01143584"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "fit_notes": "True to size; relaxed with a cinched waist. Dolman sleeves hide upper arms.",
+      "sleeve_and_length": "Dolman sleeve (elbow-ish); midi.",
+      "care": "Dry clean.",
+      "lined_or_slip": "Lined; no slip needed.",
+      "closure": "Not listed; check in store.",
+      "alteration": "Hem easy to adjust on a lined midi; beadwork at shoulders makes shoulder alterations costly.",
+      "packability": "Linen blend creases; steam on arrival.",
+      "weight_or_warmth": "Light; spring and summer.",
+      "repair": "Cucinelli boutiques can advise on bead repair.",
+      "where_to_try": "Brunello Cucinelli boutiques (NYC Madison Ave, SoHo); Bergdorf Goodman; Neiman Marcus; Saks.",
+      "returns": "Mytheresa sale item is final sale; full-price returns standard.",
+      "caveat": "Pretty and easy, but a shoulder bag will rub the bead trim."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-midi-dress-beige-p01143584"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.5,
+      "evidenced_weight_pct": 70,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Belted Monili-neck cotton poplin maxi dress",
+     "why_core": "Cucinelli's summer staple: loose cotton poplin with Monili beading at the neck and a raffia belt, offered most spring seasons.",
+     "price_usd": null,
+     "price_source": "NAP UK list GBP 2,750, seen GBP 1,100 (60% off), 2026-12-01; USD not checked (https://www.net-a-porter.com/en-gb/shop/product/brunello-cucinelli/clothing/maxi-dresses/belted-embellished-cotton-poplin-maxi-dress/1647597337392689)",
+     "spec_sheet": {
+      "composition": "100% cotton poplin",
+      "lined": "Not specified",
+      "sheer": "Not stated (lightweight poplin)",
+      "mill": null,
+      "made_in": "Not specified",
+      "closure": "Slip on",
+      "construction": "Loose cut, raffia belt, beaded neckline",
+      "disclosure": null,
+      "sources": [
+       "https://www.net-a-porter.com/en-gb/shop/product/brunello-cucinelli/clothing/maxi-dresses/belted-embellished-cotton-poplin-maxi-dress/1647597337392689"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Pure cotton poplin, lightweight; dry clean per NAP (cotton could be washable but beads complicate it).",
+       "sources": [
+        "https://www.net-a-porter.com/en-gb/shop/product/brunello-cucinelli/clothing/maxi-dresses/belted-embellished-cotton-poplin-maxi-dress/1647597337392689"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "retailer fit bar",
+       "evidence": "NAP: true to size, loose fit cinched by belt, non-stretch; model measurements given.",
+       "sources": [
+        "https://www.net-a-porter.com/en-gb/shop/product/brunello-cucinelli/clothing/maxi-dresses/belted-embellished-cotton-poplin-maxi-dress/1647597337392689"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No detail beyond slip-on and beads.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.net-a-porter.com/en-gb/shop/product/brunello-cucinelli/clothing/maxi-dresses/belted-embellished-cotton-poplin-maxi-dress/1647597337392689"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "fit_notes": "True to size; loose, belt makes the waist.",
+      "sleeve_and_length": "Maxi; sleeve not specified.",
+      "care": "Dry clean.",
+      "lined_or_slip": "Lightweight poplin; lining not stated, check for sheerness in white or pale colours.",
+      "closure": "Slip on: nothing to reach.",
+      "alteration": "Maxi hem shortens easily.",
+      "packability": "Cotton creases.",
+      "weight_or_warmth": "Light summer weight.",
+      "repair": "Boutique for beads.",
+      "where_to_try": "Cucinelli boutiques; Bergdorf; Neiman.",
+      "returns": "NAP sale final sale.",
+      "caveat": "Maxi in light poplin creases fast and the beads stop it going in a washing machine."
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-gb/shop/product/brunello-cucinelli/clothing/maxi-dresses/belted-embellished-cotton-poplin-maxi-dress/1647597337392689"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.5,
+      "evidenced_weight_pct": 55,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "Clear, honest specs (Italian make, lined midi, true-to-size fit notes) but no owner or editor wear evidence, and the fabrics (viscose-linen, cotton poplin) are modest for $2,750 to $3,900 list. The lined midi is the better buy.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 9,
+    "fullprice_score": 3,
+    "staying_power": 7,
+    "since_year": 1978,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "Carried from trousers_a.",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_a.json"
+      ]
+     },
+     "insider": {
+      "note": "Carried.",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_a.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Monili midi 30% off final sale at Mytheresa US; poplin maxi 60% off at NAP UK (2026-12-01, holiday window); on The Outnet (carried). Lowered from 4 to 3 for dresses.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-midi-dress-beige-p01143584",
+       "https://www.net-a-porter.com/en-gb/shop/product/brunello-cucinelli/clothing/maxi-dresses/belted-embellished-cotton-poplin-maxi-dress/1647597337392689"
+      ]
+     },
+     "staying_power": {
+      "note": "Since 1978; Monili trim recurs every season.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Monili beading is a recognisable house signature but not a logo.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-midi-dress-beige-p01143584"
+      ]
+     },
+     "resale": {
+      "note": "No resale component for day dresses (rubric_v3 addendum).",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_preview": 6.69,
+    "score_note": "Weighted mean of present components, resale excluded for dresses_day; taste penalty only if taste <= 5."
+   },
+   "red_team": "Prices are high for viscose-linen and cotton; 30 to 60% markdowns show list is soft. Bead trim complicates care and snags. No wear data.",
+   "positive_evidence": "Composition, lining and origin all published; consistent true-to-size guidance at two retailers.",
+   "confidence": "low",
+   "status": "ranked",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.5,
+     3.5
+    ],
+    "spread": 0.0
+   }
+  },
+  {
+   "brand": "Max Mara",
+   "pieces": [
+    {
+     "name": "Vieste wrap-front jersey midi dress (fully lined)",
+     "why_core": "Max Mara's dresses are a side line to coats, but its lined triacetate jersey wrap dresses recur every season and are the dress a Max Mara customer typically buys.",
+     "price_usd": null,
+     "price_source": "Price not shown on Selfridges page; USD not verified",
+     "spec_sheet": {
+      "composition": "65% triacetate, 35% polyester jersey",
+      "lined": "Fully lined",
+      "sheer": "No",
+      "mill": null,
+      "made_in": "Not stated",
+      "closure": "Concealed back zip and hook-and-eye",
+      "construction": "Wrap front, elasticated waist, A-line, long sleeves; 49 in length on UK 8",
+      "disclosure": null,
+      "sources": [
+       "https://www.selfridges.com/AE/en/cat/max-mara-vieste-wrap-stretch-jersey-midi-dress_168-82052654-VIESTE/"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Triacetate-polyester jersey: crease resistant and travels well, but a synthetic at luxury price; dry clean.",
+       "sources": [
+        "https://www.selfridges.com/AE/en/cat/max-mara-vieste-wrap-stretch-jersey-midi-dress_168-82052654-VIESTE/"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Selfridges: true to size, A-line with elasticated waist (forgiving). No owner reports.",
+       "sources": [
+        "https://www.selfridges.com/AE/en/cat/max-mara-vieste-wrap-stretch-jersey-midi-dress_168-82052654-VIESTE/"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "retailer copy (cap 3.5)",
+       "evidence": "Fully lined, concealed zip and hook. Internals undisclosed.",
+       "sources": [
+        "https://www.selfridges.com/AE/en/cat/max-mara-vieste-wrap-stretch-jersey-midi-dress_168-82052654-VIESTE/"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.selfridges.com/AE/en/cat/max-mara-vieste-wrap-stretch-jersey-midi-dress_168-82052654-VIESTE/"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "fit_notes": "True to size; elastic waist and wrap front give room.",
+      "sleeve_and_length": "Long sleeves; midi, 49 in on UK 8.",
+      "care": "Dry clean.",
+      "lined_or_slip": "Fully lined.",
+      "closure": "Back zip with hook: may need help.",
+      "alteration": "Lined A-line hem is straightforward to shorten.",
+      "packability": "Triacetate jersey packs with almost no creasing: the best traveller here (cloth-type inference).",
+      "weight_or_warmth": "Light to mid; year-round.",
+      "repair": "Any tailor.",
+      "where_to_try": "Max Mara boutiques (Madison Ave NYC); Nordstrom, Saks, Neiman.",
+      "returns": "Retailer-dependent.",
+      "caveat": "Practical and packable, but you are paying luxury prices for synthetic jersey."
+     },
+     "sources": [
+      "https://www.selfridges.com/AE/en/cat/max-mara-vieste-wrap-stretch-jersey-midi-dress_168-82052654-VIESTE/"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.29,
+      "evidenced_weight_pct": 70,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Doppia gathered jersey maxi dress",
+     "why_core": "Represents Max Mara's viscose-jersey long-sleeve dresses, the softer counterpart to the wrap.",
+     "price_usd": null,
+     "price_source": "Mytheresa UK GBP 695, seen GBP 347 (50% off), 2026-12-01; USD not verified",
+     "spec_sheet": {
+      "composition": "96% viscose, 4% elastane; partial lining same",
+      "lined": "Partially lined",
+      "sheer": "No",
+      "mill": null,
+      "made_in": "Italy",
+      "closure": "Back zip with drawstring",
+      "construction": "Gathered details, cinched waist, long sleeves",
+      "disclosure": null,
+      "sources": [
+       "https://www.mytheresa.com/gb/en/women/max-mara-doppia-gathered-maxi-dress-black-p01090702"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Viscose-elastane jersey: soft drape, hand wash; modest fibre.",
+       "sources": [
+        "https://www.mytheresa.com/gb/en/women/max-mara-doppia-gathered-maxi-dress-black-p01090702"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3,
+       "basis": "retailer fit bar",
+       "evidence": "Mytheresa: runs small, size up; cinched waist, some stretch.",
+       "sources": [
+        "https://www.mytheresa.com/gb/en/women/max-mara-doppia-gathered-maxi-dress-black-p01090702"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "retailer copy",
+       "evidence": "Partially lined; back zip.",
+       "sources": [
+        "https://www.mytheresa.com/gb/en/women/max-mara-doppia-gathered-maxi-dress-black-p01090702"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/gb/en/women/max-mara-doppia-gathered-maxi-dress-black-p01090702"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "fit_notes": "Runs small: size up.",
+      "sleeve_and_length": "Long sleeves; maxi.",
+      "care": "Hand wash.",
+      "lined_or_slip": "Partially lined.",
+      "closure": "Back zip: may need help.",
+      "alteration": "Jersey hems can be shortened by a tailor with a coverstitch.",
+      "packability": "Rolls well.",
+      "weight_or_warmth": "Light.",
+      "repair": null,
+      "where_to_try": "Max Mara boutiques; Nordstrom; Saks.",
+      "returns": "Mytheresa sale items final sale where marked.",
+      "caveat": "Size up, and check whether this sits in a diffusion line (label shows 'Doppia')."
+     },
+     "sources": [
+      "https://www.mytheresa.com/gb/en/women/max-mara-doppia-gathered-maxi-dress-black-p01090702"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.0,
+      "evidenced_weight_pct": 70,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "Practical, lined jersey dresses with clear fit notes, but synthetic or viscose fabrics and no wear evidence. Max Mara is a coat house; its dresses are fine but not where its quality reputation comes from.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 5,
+    "insider_score": 7,
+    "fullprice_score": 4,
+    "staying_power": 8,
+    "since_year": 1951,
+    "taste_score": 8,
+    "evidence": {
+     "demand": {
+      "note": "Carried from trousers_a; dresses are a minor category for a coat-led house.",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_a.json"
+      ]
+     },
+     "insider": {
+      "note": "Carried; insider status is about coats, less about dresses.",
+      "sources": [
+       "/home/claude/w/research_v3/coats_a.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Doppia 50% off at Mytheresa UK 2026-12-01; NAP sale had about 270 Max Mara items mostly 30% off (carried). Holiday window.",
+      "sources": [
+       "https://www.mytheresa.com/gb/en/women/max-mara-doppia-gathered-maxi-dress-black-p01090702"
+      ]
+     },
+     "staying_power": {
+      "note": "Since 1951; lined jersey dresses recur.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos.",
+      "sources": []
+     },
+     "resale": {
+      "note": "No resale component for day dresses (rubric_v3 addendum).",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_preview": 6.06,
+    "score_note": "Weighted mean of present components, resale excluded for dresses_day; taste penalty only if taste <= 5."
+   },
+   "red_team": "Fabrics are triacetate/polyester and viscose at luxury prices; one style runs small; USD prices not verified; no owner reviews found.",
+   "positive_evidence": "Fully lined wrap dress, true-to-size note, packs well; Italian-made jersey maxi is hand-washable.",
+   "confidence": "low",
+   "status": "ranked",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.29,
+     3.0
+    ],
+    "spread": 0.29
+   }
+  },
+  {
+   "brand": "Gabriela Hearst",
+   "pieces": [
+    {
+     "name": "Amor / Ardor ribbed cashmere-silk polo midi dress",
+     "why_core": "Gabriela Hearst's signature day dress: the ribbed cashmere-silk polo knit, sold for several seasons as Amor and now Ardor (NAP calls Ardor nearly identical to the popular Amor).",
+     "price_usd": null,
+     "price_source": "NAP UK GBP 1,350 full price; Mytheresa EUR 1,430 full price (2026-12-01); USD not verified",
+     "spec_sheet": {
+      "composition": "Cashmere and silk blend (percentages not shown on NAP/Mytheresa; sibling Eyot is 70% cashmere, 30% silk)",
+      "lined": "Not stated",
+      "sheer": "Not stated",
+      "mill": null,
+      "made_in": "Not stated",
+      "closure": "Polo placket (buttons)",
+      "construction": "Rib knit, polo collar, midi",
+      "disclosure": null,
+      "sources": [
+       "https://www.net-a-porter.com/en-gb/shop/product/gabriela-hearst/clothing/midi-dresses/ardor-ribbed-cashmere-and-silk-blend-midi-dress/1647597337192128",
+       "https://www.mytheresa.com/int/en/women/designers/gabriela-hearst/clothing/knitwear/dresses",
+       "https://www.modaoperandi.com/women/p/gabriela-hearst/eyot-dress/680732"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4,
+       "basis": "spec (sibling composition)",
+       "evidence": "Cashmere-silk rib; sibling Eyot is 70/30 cashmere-silk. Exact Ardor percentages unpublished. Dry clean.",
+       "sources": [
+        "https://www.net-a-porter.com/en-gb/shop/product/gabriela-hearst/clothing/midi-dresses/ardor-ribbed-cashmere-and-silk-blend-midi-dress/1647597337192128",
+        "https://www.modaoperandi.com/women/p/gabriela-hearst/eyot-dress/680732"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Retailer pages give no fit bar; only copy (drapes, slim then flare). No owner or editor try-on found. Required criterion missing.",
+       "sources": [
+        "https://www.net-a-porter.com/en-gb/shop/product/gabriela-hearst/clothing/midi-dresses/ardor-ribbed-cashmere-and-silk-blend-midi-dress/1647597337192128",
+        "https://www.modaoperandi.com/women/p/gabriela-hearst/eyot-dress/680732"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No details.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No pilling or wear reports found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.net-a-porter.com/en-gb/shop/product/gabriela-hearst/clothing/midi-dresses/ardor-ribbed-cashmere-and-silk-blend-midi-dress/1647597337192128"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "fit_notes": "Slim through body with an easy flare per retailer copy; no fit bar.",
+      "sleeve_and_length": "Ardor has long sleeves (Amor shorter); midi. Eyot is a short-sleeve maxi.",
+      "care": "Dry clean (Eyot sibling).",
+      "lined_or_slip": "Not stated; rib knits in cashmere-silk can cling, so a slip may help.",
+      "closure": "Polo button placket; pulls on.",
+      "alteration": "Knit hem is hard to shorten.",
+      "packability": "Rolls well; cashmere-silk resists creasing.",
+      "weight_or_warmth": "Midweight; autumn to spring.",
+      "repair": "Knit specialist.",
+      "where_to_try": "Gabriela Hearst Madison Ave NYC; Bergdorf Goodman.",
+      "returns": "Retailer-dependent.",
+      "caveat": "Lovely yarn, but no one has reported how it pills or fits; try before paying full price."
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-gb/shop/product/gabriela-hearst/clothing/midi-dresses/ardor-ribbed-cashmere-and-silk-blend-midi-dress/1647597337192128",
+      "https://www.mytheresa.com/int/en/women/designers/gabriela-hearst/clothing/knitwear/dresses",
+      "https://www.modaoperandi.com/women/p/gabriela-hearst/eyot-dress/680732",
+      "https://shop.simon.com/products/gabriela-hearst-eyot-wool-womens-dress"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 4.0,
+      "evidenced_weight_pct": 30,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Bradley wool, silk and cashmere polo midi dress",
+     "why_core": "A second recurring GH polo-collar day dress, close bodice and A-line skirt.",
+     "price_usd": 1790,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/midi-dresses/bradley-wool-silk-and-cashmere-blend-midi-dress/46376663162950634 (list $1,790; seen $895, 50% off, 2026-12-01)",
+     "spec_sheet": {
+      "composition": "Wool, silk and cashmere blend (percentages not shown)",
+      "lined": "Not listed",
+      "sheer": "Not listed",
+      "mill": null,
+      "made_in": "Not listed",
+      "closure": "Not listed",
+      "construction": "Polo collar, elbow sleeves, fitted bodice, A-line skirt",
+      "disclosure": null,
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/midi-dresses/bradley-wool-silk-and-cashmere-blend-midi-dress/46376663162950634"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "retailer copy",
+       "evidence": "Wool-silk-cashmere blend, no percentages.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/midi-dresses/bradley-wool-silk-and-cashmere-blend-midi-dress/46376663162950634"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only editors' copy.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/midi-dresses/bradley-wool-silk-and-cashmere-blend-midi-dress/46376663162950634"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/midi-dresses/bradley-wool-silk-and-cashmere-blend-midi-dress/46376663162950634"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "fit_notes": "Close bodice, A-line skirt per NAP copy.",
+      "sleeve_and_length": "Elbow sleeves; midi.",
+      "care": null,
+      "lined_or_slip": null,
+      "closure": null,
+      "alteration": null,
+      "packability": null,
+      "weight_or_warmth": "Midweight wool blend.",
+      "repair": null,
+      "where_to_try": "GH Madison Ave NYC; Bergdorf.",
+      "returns": "NAP sale items final sale.",
+      "caveat": "Too little information to judge."
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/midi-dresses/bradley-wool-silk-and-cashmere-blend-midi-dress/46376663162950634"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.5,
+      "evidenced_weight_pct": 30,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "The cashmere-silk polo knit dress is a genuine house signature with good disclosed yarn, but no fit bar, try-on, owner review or wear report exists for any GH dress found. Required Fit and cut is missing; under half the quality weight is evidenced.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 3,
+    "insider_score": 5,
+    "fullprice_score": 2,
+    "staying_power": 4,
+    "since_year": 2015,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "Carried from trousers_a.",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_a.json"
+      ]
+     },
+     "insider": {
+      "note": "Carried.",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_a.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Eyot 70% off at Moda Operandi, Bradley and Imagene 50% off at NAP US; Ardor itself full price (2026-12-01, holiday window).",
+      "sources": [
+       "https://www.modaoperandi.com/women/p/gabriela-hearst/eyot-dress/680732",
+       "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/midi-dresses/bradley-wool-silk-and-cashmere-blend-midi-dress/46376663162950634",
+       "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/midi-dresses/imagene-belted-ribbed-pointelle-knit-wool-midi-dress/1647597349677022"
+      ]
+     },
+     "staying_power": {
+      "note": "Founded 2015; Amor to Ardor shows the polo knit dress repeating.",
+      "sources": [
+       "https://www.net-a-porter.com/en-gb/shop/product/gabriela-hearst/clothing/midi-dresses/ardor-ribbed-cashmere-and-silk-blend-midi-dress/1647597337192128"
+      ]
+     },
+     "taste": {
+      "note": "No logos.",
+      "sources": []
+     },
+     "resale": {
+      "note": "No resale component for day dresses (rubric_v3 addendum).",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_preview": 4.19,
+    "score_note": "Weighted mean of present components, resale excluded for dresses_day; taste penalty only if taste <= 5."
+   },
+   "red_team": "Deep markdowns (50 to 70%) on most GH dresses; compositions often unpublished at retail; no reviews. Does not run on RTR.",
+   "positive_evidence": "Cashmere-silk 70/30 on the Eyot sibling; buttoned polo plackets are easy to dress.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "quality_spread": {
+    "piece_raw_scores": [
+     4.0,
+     3.5
+    ],
+    "spread": 0.5
+   }
+  },
+  {
+   "brand": "Toteme",
+   "pieces": [
+    {
+     "name": "Ribbed-knit maxi shirt dress (poplin trim)",
+     "why_core": "Toteme's day dresses are minimal shirt dresses; the rib-knit shirt dress with poplin collar and placket has run in several colours (black, brown) and is what a Toteme buyer shortlists.",
+     "price_usd": null,
+     "price_source": "Mytheresa CA CA$850, seen CA$595 (30% off final sale), 2026-12-01; USD not verified",
+     "spec_sheet": {
+      "composition": "82% acetate, 18% polyamide rib knit; trim 100% cotton",
+      "lined": "Not listed",
+      "sheer": "Not stated",
+      "mill": null,
+      "made_in": "China",
+      "closure": "Buttoned front",
+      "construction": "Cinched waist, poplin collar, placket, cuffs and pocket flaps; maxi",
+      "disclosure": null,
+      "sources": [
+       "https://www.mytheresa.com/ca/en/women/toteme-ribbed-knit-shirt-dress-black-p01040551"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Acetate-polyamide rib: drapes and hand-washes, but a semi-synthetic, not wool or cotton. Made in China.",
+       "sources": [
+        "https://www.mytheresa.com/ca/en/women/toteme-ribbed-knit-shirt-dress-black-p01040551"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "retailer fit bar",
+       "evidence": "Mytheresa: true to size, stretchy, cinched waist. No owner reports.",
+       "sources": [
+        "https://www.mytheresa.com/ca/en/women/toteme-ribbed-knit-shirt-dress-black-p01040551"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "retailer copy",
+       "evidence": "Contrast poplin trim on collar, placket and cuffs. Nothing on seams.",
+       "sources": [
+        "https://www.mytheresa.com/ca/en/women/toteme-ribbed-knit-shirt-dress-black-p01040551"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear or wash reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/ca/en/women/toteme-ribbed-knit-shirt-dress-black-p01040551"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "fit_notes": "True to size; stretchy rib with a cinched waist.",
+      "sleeve_and_length": "Long sleeves; maxi.",
+      "care": "Hand wash.",
+      "lined_or_slip": "Not listed; rib knit is opaque in black.",
+      "closure": "Button front: easy alone.",
+      "alteration": "Knit maxi hem needs a knit-capable tailor.",
+      "packability": "Acetate knit rolls without creasing.",
+      "weight_or_warmth": "Light to mid.",
+      "repair": null,
+      "where_to_try": "Toteme store NYC (SoHo); Nordstrom, Saks.",
+      "returns": "Mytheresa sale items final sale.",
+      "caveat": "Smart but mostly acetate; check the price against what you are getting."
+     },
+     "sources": [
+      "https://www.mytheresa.com/ca/en/women/toteme-ribbed-knit-shirt-dress-black-p01040551"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.18,
+      "evidenced_weight_pct": 70,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Cotton jersey shirt dress",
+     "why_core": "Toteme's washable everyday shirt dress, repeated in white and black.",
+     "price_usd": null,
+     "price_source": "Mytheresa FR EUR 430 (2026-12-01); USD not verified",
+     "spec_sheet": {
+      "composition": "100% cotton jersey",
+      "lined": "Not listed",
+      "sheer": "Not stated (white may show underwear)",
+      "mill": null,
+      "made_in": "Portugal",
+      "closure": "Full button front",
+      "construction": "Loose shirt dress, straight-point collar, small embroidered chest logo",
+      "disclosure": null,
+      "sources": [
+       "https://www.mytheresa.com/fr/en/women/toteme-cotton-jersey-shirt-dress-white-p01192871"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Pure cotton jersey, machine washable at 30C, made in Portugal. Opacity in white not stated.",
+       "sources": [
+        "https://www.mytheresa.com/fr/en/women/toteme-cotton-jersey-shirt-dress-white-p01192871"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "retailer fit bar",
+       "evidence": "Mytheresa: true to size, loose, slight stretch.",
+       "sources": [
+        "https://www.mytheresa.com/fr/en/women/toteme-cotton-jersey-shirt-dress-white-p01192871"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No details.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wash reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/fr/en/women/toteme-cotton-jersey-shirt-dress-white-p01192871"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "fit_notes": "True to size; loose.",
+      "sleeve_and_length": "Length not listed.",
+      "care": "Machine wash 30C.",
+      "lined_or_slip": "Unlined; in white a nude slip is wise.",
+      "closure": "Full button front: easiest of all to dress.",
+      "alteration": "Easy to hem.",
+      "packability": "Jersey packs well.",
+      "weight_or_warmth": "Light.",
+      "repair": null,
+      "where_to_try": "Toteme SoHo NYC; Nordstrom.",
+      "returns": "Standard Mytheresa returns at full price.",
+      "caveat": "Has a small embroidered logo on the chest, unusual for this quiet label."
+     },
+     "sources": [
+      "https://www.mytheresa.com/fr/en/women/toteme-cotton-jersey-shirt-dress-white-p01192871"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.5,
+      "evidenced_weight_pct": 55,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Pretoria lyocell-cotton shift (past season, RTR)",
+     "why_core": "Included because it is the only Toteme dress with an owner fit sample; a sleeveless shift typical of the label's minimal daywear.",
+     "price_usd": null,
+     "price_source": "Retail not listed on RTR",
+     "spec_sheet": {
+      "composition": "68% lyocell, 32% cotton",
+      "lined": "Not mentioned",
+      "sheer": "Not stated",
+      "mill": null,
+      "made_in": "Not stated",
+      "closure": "Centre-back neck hook-and-eye (pull-on)",
+      "construction": "Sleeveless crew-neck shift, 49 in",
+      "disclosure": null,
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/toteme/pretoria_dress"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Lyocell-cotton; RTR notes it needs steaming.",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/toteme/pretoria_dress"
+       ]
+      },
+      "Fit and cut": {
+       "score": 2.5,
+       "basis": "RTR fit tags (n=7 tags, 12 reviews)",
+       "evidence": "5 of 7 fit tags say runs large; overall rating 2.5 of 5 from 12 reviews (text not visible).",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/toteme/pretoria_dress"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No data.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No data.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Low rating but reason not visible.",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/toteme/pretoria_dress"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/toteme/pretoria_dress"
+      ],
+      "n": 12,
+      "defect_mentions": {
+       "runs large (tags)": 5
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Rating 2.5 of 5; written reviews not rendered."
+     },
+     "guidance": {
+      "fit_notes": "Runs large per renters.",
+      "sleeve_and_length": "Sleeveless; 49 in.",
+      "care": "Needs steaming.",
+      "lined_or_slip": null,
+      "closure": "Neck hook-and-eye: fiddly behind the neck.",
+      "alteration": null,
+      "packability": "Creases.",
+      "weight_or_warmth": "Light.",
+      "repair": null,
+      "where_to_try": "No longer stocked.",
+      "returns": null,
+      "caveat": "Past season; shown for the fit signal only."
+     },
+     "sources": [
+      "https://www.renttherunway.com/shop/designers/toteme/pretoria_dress"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 2.77,
+      "evidenced_weight_pct": 55,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "Practical, easy-care shirt dresses (hand wash or machine wash, button fronts) with true-to-size notes, but fabrics are mid-market (acetate, cotton jersey, lyocell) and the one rental sample rates poorly and runs large.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 8,
+    "fullprice_score": 3,
+    "staying_power": 6,
+    "since_year": 2014,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "Carried from trousers_a.",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_a.json"
+      ]
+     },
+     "insider": {
+      "note": "Carried.",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_a.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Rib-knit shirt dress 30% off final sale at Mytheresa CA 2026-12-01; brand routinely 40 to 60% off in sales (carried). Holiday window.",
+      "sources": [
+       "https://www.mytheresa.com/ca/en/women/toteme-ribbed-knit-shirt-dress-black-p01040551"
+      ]
+     },
+     "staying_power": {
+      "note": "Founded 2014; shirt dresses recur.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Mostly unbranded; cotton jersey shirt dress has a small chest logo.",
+      "sources": [
+       "https://www.mytheresa.com/fr/en/women/toteme-cotton-jersey-shirt-dress-white-p01192871"
+      ]
+     },
+     "resale": {
+      "note": "No resale component for day dresses (rubric_v3 addendum).",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_preview": 6.31,
+    "score_note": "Weighted mean of present components, resale excluded for dresses_day; taste penalty only if taste <= 5."
+   },
+   "red_team": "Rib-knit dress is acetate and made in China; Pretoria rated 2.5 of 5 on RTR; prices outside EUR/CAD not verified.",
+   "positive_evidence": "Washable, button-front, honest specs; Portugal-made cotton jersey.",
+   "confidence": "low",
+   "status": "ranked",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.18,
+     3.5,
+     2.77
+    ],
+    "spread": 0.73
+   }
+  },
+  {
+   "brand": "St. John",
+   "pieces": [
+    {
+     "name": "Milano / crepe knit sheath dress (Red Milano, Collection)",
+     "why_core": "St. John's identity is the knit sheath in its own wool-rayon knits (Santana, Milano, crepe knit), sold since at least the 1970s; this is the one with an owner sample.",
+     "price_usd": null,
+     "price_source": "Retail not shown on RTR; current knit sheaths $995 to $1,695 list on stjohnknits.com",
+     "spec_sheet": {
+      "composition": "53% wool, 47% rayon crepe knit",
+      "lined": "Not mentioned; one renter says unlined",
+      "sheer": "No",
+      "mill": null,
+      "made_in": "Imported (country not stated)",
+      "closure": "Hidden back zip with hook-and-eye",
+      "construction": "Sheath with back slit; 38 in shoulder to hem",
+      "disclosure": null,
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/st_john_collection/red_milano_dress",
+       "https://www.renttherunway.com/product_reviews/SJC1"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3,
+       "basis": "spec + owner reports (n=18)",
+       "evidence": "Wool-rayon knit; 3 of 18 renters found it thin or clingy, 1 felt it too casual. Positive renters liked the feel.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/SJC1",
+        "https://www.renttherunway.com/shop/designers/st_john_collection/red_milano_dress"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3,
+       "basis": "RTR tags + reviews (n=18)",
+       "evidence": "6 of 7 tags true to size, but 5 of 18 (28%) said it ran large or sized inconsistently, and 9 of 18 (50%) found it too short or the slit too high for work, including 3 of 4 renters aged 50+.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/SJC1"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No detail beyond hidden zip.",
+       "sources": []
+      },
+      "Durability": {
+       "score": 3,
+       "basis": "rental-pool wear (n=18)",
+       "evidence": "1 pilling and 1 stretched-out report in 18 rentals (about 6% each); no seam or zip failures.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/SJC1"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 3,
+       "basis": "RTR reviews (n=18)",
+       "evidence": "Size felt inconsistent for several renters (one said a 6 felt like a 10).",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/SJC1"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/SJC1"
+      ],
+      "n": 18,
+      "defect_mentions": {
+       "too short or slit too high": 9,
+       "sizing off or runs large": 5,
+       "thin or clingy": 3,
+       "pilling": 1,
+       "stretched out": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Rating 3.5; ages 28 to 55; 4 renters aged 50+."
+     },
+     "guidance": {
+      "fit_notes": "Tags say true to size, but several found it large or inconsistent: try on. Short (38 in) with a high slit.",
+      "sleeve_and_length": "Sleeveless; 38 in shoulder to hem (above knee on most).",
+      "care": "Not stated for this piece; St. John knits generally say professionally clean.",
+      "lined_or_slip": "Reported unlined; clings, so a slip helps.",
+      "closure": "Hidden back zip with hook: needs help.",
+      "alteration": "St. John knits are tailorable; hem cannot be let down much on a 38 in dress.",
+      "packability": "St. John knits are known travellers; not tested here.",
+      "weight_or_warmth": "Mid.",
+      "repair": "St. John offers services (site 'Services' page; details not read).",
+      "where_to_try": "St. John boutiques (NYC Madison Ave); Neiman Marcus, Saks, Nordstrom.",
+      "returns": "stjohnknits.com: free ground shipping and returns on US orders.",
+      "caveat": "Shorter and racier than a St. John customer may expect; older renters said too short for the office."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/SJC1",
+      "https://www.renttherunway.com/shop/designers/st_john_collection/red_milano_dress"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.0,
+      "evidenced_weight_pct": 85,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Darlene A-line dress in Legacy Crepe Knit",
+     "why_core": "The current-season form of the St. John knit day dress: jewel neck, A-line midi, in the house's wool-rayon crepe knit.",
+     "price_usd": 1695,
+     "price_source": "https://stjohnknits.com/products/k11p061-darlene-dress-in-legacy-crepe-knit-pnyy",
+     "spec_sheet": {
+      "composition": "81% wool, 19% rayon (Legacy Crepe Knit)",
+      "lined": "Not listed",
+      "sheer": "No",
+      "mill": null,
+      "made_in": "Not listed",
+      "closure": "Zip and button",
+      "construction": "Jewel neck, sleeveless, A-line midi, belt with buckle; 'traditional fit'",
+      "disclosure": null,
+      "sources": [
+       "https://stjohnknits.com/products/k11p061-darlene-dress-in-legacy-crepe-knit-pnyy"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Wool-rich crepe knit (81% wool); professionally clean.",
+       "sources": [
+        "https://stjohnknits.com/products/k11p061-darlene-dress-in-legacy-crepe-knit-pnyy"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand says 'traditional fit'; no fit bar or reviews.",
+       "sources": [
+        "https://stjohnknits.com/products/k11p061-darlene-dress-in-legacy-crepe-knit-pnyy"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "brand copy",
+       "evidence": "Zip and button, belt buckle. Nothing on seams.",
+       "sources": [
+        "https://stjohnknits.com/products/k11p061-darlene-dress-in-legacy-crepe-knit-pnyy"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://stjohnknits.com/products/k11p061-darlene-dress-in-legacy-crepe-knit-pnyy"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "fit_notes": "'Traditional fit' (relaxed, not slim). Size chart XS (0) to XL (18): wider range than most here.",
+      "sleeve_and_length": "Sleeveless midi; St. John sells matching jackets for arm coverage.",
+      "care": "Professionally clean.",
+      "lined_or_slip": "Not listed.",
+      "closure": "Zip plus button; location not stated.",
+      "alteration": "A-line midi hems easily.",
+      "packability": null,
+      "weight_or_warmth": "Mid; year-round.",
+      "repair": "St. John services.",
+      "where_to_try": "St. John Madison Ave NYC; Neiman Marcus; Saks; Nordstrom.",
+      "returns": "Free US returns (stjohnknits.com).",
+      "caveat": "Sold out at check; no reviews."
+     },
+     "sources": [
+      "https://stjohnknits.com/products/k11p061-darlene-dress-in-legacy-crepe-knit-pnyy",
+      "https://www.stjohnknits.com/size-and-fit-guide"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.33,
+      "evidenced_weight_pct": 45,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "The label most tailored to an older buyer (sizes to 18, traditional fit, wool-rayon knits, matching jackets), but the only owner sample is mixed: 3.5 stars, half of renters found it too short, some found sizing inconsistent, light pilling. Current Legacy Crepe Knit is 81% wool with no reviews.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 4,
+    "insider_score": 3,
+    "fullprice_score": 2,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 6,
+    "evidence": {
+     "demand": {
+      "note": "Stocked at Neiman, Saks, Nordstrom; not on the editorial radar. Inferred from retail presence only.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Seen by insiders as establishment dressing rather than quiet luxury; no editor endorsements found this pass. Judgement, low confidence.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Brand site Black Friday event up to 60% off; Santiago knit dress $995 marked $398; Saks Off 5th stocks St. John. Holiday window.",
+      "sources": [
+       "https://www.stjohnknits.com/apparel/dresses",
+       "https://stjohnknits.com/products/k14f020-bas-dress-knit-bateau-neck-w-cuff-bk00",
+       "https://perfprod.saksoff5th.com/product/st.-john-textured-boucl%C3%A9-tweed-dress-0400013299840.html"
+      ]
+     },
+     "staying_power": {
+      "note": "Vintage Santana knit dresses dated to the 1970s on 1stDibs show decades of continuity; founding year not re-sourced, so since_year left null and score null.",
+      "sources": [
+       "https://www.1stdibs.com/fashion/clothing/day-dresses/70s-st-john-santana-knit-noir/id-v_42743"
+      ]
+     },
+     "taste": {
+      "note": "Some current dresses carry SJ logo trompe l'oeil and gold hardware (Signature Trompe L'Oeil dress).",
+      "sources": [
+       "https://www.stjohnknits.com/k12e0j1-4s1-dress-signature-icon-sj-trompe"
+      ]
+     },
+     "resale": {
+      "note": "No resale component for day dresses (rubric_v3 addendum).",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_preview": 3.57,
+    "score_note": "Weighted mean of present components, resale excluded for dresses_day; taste penalty only if taste <= 5."
+   },
+   "red_team": "Heavy discounting (60% off) and outlet presence; logo styles exist; little independent quality evidence; the RTR piece is a younger, shorter cut than the core customer buys.",
+   "positive_evidence": "Wide size range (0 to 18), wool-rich knits, free US returns; vintage Santana knits still sell decades on (1stDibs), which suggests the knits last.",
+   "confidence": "low",
+   "status": "ranked",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.0,
+     3.33
+    ],
+    "spread": 0.33
+   }
+  },
+  {
+   "brand": "Jil Sander",
+   "pieces": [
+    {
+     "name": "Wool polo dress (lined)",
+     "why_core": "Jil Sander's day dresses are austere straight shapes in wool or poplin; the long-sleeve wool polo dress is the current version of that core idea.",
+     "price_usd": 1990,
+     "price_source": "https://www.mytheresa.com/us/en/women/jil-sander-wool-polo-dress-black-p01045486 (list $1,990; seen $1,592, 20% off final sale, 2026-12-01)",
+     "spec_sheet": {
+      "composition": "100% wool; lining 100% viscose",
+      "lined": "Yes (viscose)",
+      "sheer": "No",
+      "mill": null,
+      "made_in": "Italy",
+      "closure": "Partial button front; buttoned cuffs",
+      "construction": "Straight, loose, dropped shoulders, spherical buttons",
+      "disclosure": null,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/jil-sander-wool-polo-dress-black-p01045486"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Pure wool, viscose lined, Italian made. Not higher: weight and handle unknown. Dry clean.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/jil-sander-wool-polo-dress-black-p01045486"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "retailer fit bar",
+       "evidence": "Mytheresa: runs large, size down; loose, dropped shoulders, non-stretch.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/jil-sander-wool-polo-dress-black-p01045486"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "retailer copy (cap 3.5)",
+       "evidence": "Fully lined; button placket and cuffs.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/jil-sander-wool-polo-dress-black-p01045486"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/jil-sander-wool-polo-dress-black-p01045486"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "fit_notes": "Runs large: size down. Loose and straight; can be worn as a tunic over trousers.",
+      "sleeve_and_length": "Long sleeves with buttoned cuffs; length not listed.",
+      "care": "Dry clean.",
+      "lined_or_slip": "Lined.",
+      "closure": "Partial button front: pulls on, easy alone.",
+      "alteration": "Straight lined dress: hem and side seams adjust easily.",
+      "packability": "Wool recovers from creasing.",
+      "weight_or_warmth": "Mid-weight wool; autumn to spring.",
+      "repair": "Any tailor.",
+      "where_to_try": "Jil Sander store NYC; Bergdorf Goodman; Saks.",
+      "returns": "Sale purchase final.",
+      "caveat": "Generous cut: size down or it will look like a smock."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/jil-sander-wool-polo-dress-black-p01045486"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.71,
+      "evidenced_weight_pct": 70,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Cotton poplin midi dress (partially lined)",
+     "why_core": "Jil Sander's crisp white or coloured poplin midi recurs most spring seasons and is the label's signature summer dress.",
+     "price_usd": null,
+     "price_source": "Mytheresa EU EUR 1,005, seen EUR 301 (70% off), 2026-12-01; USD not verified",
+     "spec_sheet": {
+      "composition": "100% cotton poplin; partial lining 100% cotton",
+      "lined": "Partially (cotton)",
+      "sheer": "Not mentioned (white poplin; partial lining helps)",
+      "mill": null,
+      "made_in": "Italy",
+      "closure": "Buttoned cuffs; body closure not specified",
+      "construction": "Gathered shoulders, slightly balloon sleeves, flared skirt, side pockets, cinched waist",
+      "disclosure": null,
+      "sources": [
+       "https://www.mytheresa.com/eu/en/women/jil-sander-cotton-poplin-midi-dress-white-p00538692"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Pure cotton poplin with cotton lining, Italian made; dry clean only per label.",
+       "sources": [
+        "https://www.mytheresa.com/eu/en/women/jil-sander-cotton-poplin-midi-dress-white-p00538692"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "retailer fit bar",
+       "evidence": "Mytheresa: runs large, size down; relaxed.",
+       "sources": [
+        "https://www.mytheresa.com/eu/en/women/jil-sander-cotton-poplin-midi-dress-white-p00538692"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "retailer copy (cap 3.5)",
+       "evidence": "Partial cotton lining, side pockets.",
+       "sources": [
+        "https://www.mytheresa.com/eu/en/women/jil-sander-cotton-poplin-midi-dress-white-p00538692"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/eu/en/women/jil-sander-cotton-poplin-midi-dress-white-p00538692"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "fit_notes": "Runs large; size down.",
+      "sleeve_and_length": "Long, slightly ballooned sleeves; midi.",
+      "care": "Dry clean only.",
+      "lined_or_slip": "Partially lined.",
+      "closure": "Not specified; check.",
+      "alteration": "Flared hem shortens easily.",
+      "packability": "Poplin creases.",
+      "weight_or_warmth": "Light.",
+      "repair": "Any tailor.",
+      "where_to_try": "Jil Sander NYC; Bergdorf.",
+      "returns": "Sale final.",
+      "caveat": "White poplin that is dry clean only is a high-upkeep summer dress."
+     },
+     "sources": [
+      "https://www.mytheresa.com/eu/en/women/jil-sander-cotton-poplin-midi-dress-white-p00538692"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.5,
+      "evidenced_weight_pct": 70,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "Clean Italian-made wool and cotton dresses, lined or part-lined, consistently flagged as running large. Good materials for the price; no wear evidence.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 4,
+    "insider_score": 7,
+    "fullprice_score": 3,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 10,
+    "evidence": {
+     "demand": {
+      "note": "Carried from coats_a.",
+      "sources": [
+       "/home/claude/w/research_v3/coats_a.json"
+      ]
+     },
+     "insider": {
+      "note": "Carried from coats_a.",
+      "sources": [
+       "/home/claude/w/research_v3/coats_a.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Poplin midi 70% off at Mytheresa EU; wool polo 20% off final at Mytheresa US (2026-12-01, holiday window); on The Outnet and Woodbury outlet (carried).",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/jil-sander-wool-polo-dress-black-p01045486",
+       "https://www.mytheresa.com/eu/en/women/jil-sander-cotton-poplin-midi-dress-white-p00538692"
+      ]
+     },
+     "staying_power": {
+      "note": "Carried.",
+      "sources": [
+       "/home/claude/w/research_v3/coats_a.json"
+      ]
+     },
+     "taste": {
+      "note": "No logos.",
+      "sources": []
+     },
+     "resale": {
+      "note": "No resale component for day dresses (rubric_v3 addendum).",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_preview": 5.44,
+    "score_note": "Weighted mean of present components, resale excluded for dresses_day; taste penalty only if taste <= 5."
+   },
+   "red_team": "Both run large; deep markdowns (70%); no owner or editor reviews; dry clean only even for cotton.",
+   "positive_evidence": "Pure wool and pure cotton, Italian made, lined; button fronts on the polo dress.",
+   "confidence": "low",
+   "status": "ranked",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.71,
+     3.5
+    ],
+    "spread": 0.21
+   }
+  },
+  {
+   "brand": "Chloé",
+   "pieces": [
+    {
+     "name": "Long-sleeve silk midi dress with belt (silk lined)",
+     "why_core": "Chloé's day-dress core is the fluid, long-sleeved silk midi with a belt, the romantic Parisian shape the house has sold for decades and revived under Chemena Kamali.",
+     "price_usd": null,
+     "price_source": "Mytheresa DE EUR 1,990, seen EUR 1,393 (30% off), 2026-12-01; USD not verified",
+     "spec_sheet": {
+      "composition": "100% silk; lining 100% silk",
+      "lined": "Yes (silk)",
+      "sheer": "Not specified (lined)",
+      "mill": null,
+      "made_in": "France",
+      "closure": "Not specified; detachable belt with loops",
+      "construction": "Crew neck, long sleeves, loose cut, belted",
+      "disclosure": null,
+      "sources": [
+       "https://www.mytheresa.com/de/en/women/chloe-silk-midi-dress-green-p00858472"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Pure silk shell and silk lining, made in France. Dry clean only.",
+       "sources": [
+        "https://www.mytheresa.com/de/en/women/chloe-silk-midi-dress-green-p00858472"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "retailer fit bar",
+       "evidence": "Mytheresa: true to size, loose fit with belt. No try-on or owner report.",
+       "sources": [
+        "https://www.mytheresa.com/de/en/women/chloe-silk-midi-dress-green-p00858472"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "retailer copy (cap 3.5)",
+       "evidence": "Fully silk lined; belt loops.",
+       "sources": [
+        "https://www.mytheresa.com/de/en/women/chloe-silk-midi-dress-green-p00858472"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/de/en/women/chloe-silk-midi-dress-green-p00858472"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "fit_notes": "True to size; loose and belted, forgiving at the waist.",
+      "sleeve_and_length": "Long sleeves; midi.",
+      "care": "Dry clean only.",
+      "lined_or_slip": "Silk lined.",
+      "closure": "Not specified; check in store.",
+      "alteration": "Loose lined midi: hem easy; belt lets the waist adjust.",
+      "packability": "Silk creases lightly; steam.",
+      "weight_or_warmth": "Light; three-season.",
+      "repair": "Any good tailor.",
+      "where_to_try": "Chloé boutique NYC (Madison Ave); Bergdorf Goodman; Saks; Neiman Marcus.",
+      "returns": "Retailer-dependent.",
+      "caveat": "Covers the arms and is French-made silk, but no one has reported on wear."
+     },
+     "sources": [
+      "https://www.mytheresa.com/de/en/women/chloe-silk-midi-dress-green-p00858472"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.71,
+      "evidenced_weight_pct": 70,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Ribbed-knit wool midi dress (fluted sleeves)",
+     "why_core": "Chloé's knit dresses (ribbed wool midis and maxis) recur in multiple colours each autumn.",
+     "price_usd": null,
+     "price_source": "Mytheresa DE EUR 1,650, seen EUR 1,155 (30% off), 2026-12-01; USD not verified",
+     "spec_sheet": {
+      "composition": "100% wool rib knit",
+      "lined": "Not specified",
+      "sheer": "Not stated",
+      "mill": null,
+      "made_in": "China",
+      "closure": "Not specified",
+      "construction": "Figure-hugging, cinched waist, fluted sleeves, lightly flared hem",
+      "disclosure": null,
+      "sources": [
+       "https://www.mytheresa.com/en-de/chloe-ribbed-knit-wool-midi-dress-2687301.html"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Pure wool rib. Made in China (origin noted, not scored). Dry clean.",
+       "sources": [
+        "https://www.mytheresa.com/en-de/chloe-ribbed-knit-wool-midi-dress-2687301.html"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "retailer fit bar",
+       "evidence": "Mytheresa: true to size; shaped to hug the figure.",
+       "sources": [
+        "https://www.mytheresa.com/en-de/chloe-ribbed-knit-wool-midi-dress-2687301.html"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No details.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/en-de/chloe-ribbed-knit-wool-midi-dress-2687301.html"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "fit_notes": "True to size but figure-hugging.",
+      "sleeve_and_length": "Fluted long sleeves; midi.",
+      "care": "Dry clean.",
+      "lined_or_slip": "Not specified; a fitted rib may need smooth underwear.",
+      "closure": "Likely pull-on.",
+      "alteration": "Knit hems are hard to alter.",
+      "packability": "Rolls well.",
+      "weight_or_warmth": "Mid; autumn and winter.",
+      "repair": null,
+      "where_to_try": "Chloé Madison Ave; Bergdorf.",
+      "returns": "Retailer-dependent.",
+      "caveat": "Clingy: shows everything underneath."
+     },
+     "sources": [
+      "https://www.mytheresa.com/en-de/chloe-ribbed-knit-wool-midi-dress-2687301.html"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.77,
+      "evidenced_weight_pct": 55,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "Good disclosed materials (French-made pure silk lined in silk; pure wool rib) with true-to-size retailer notes, but no owner or editor wear evidence for any Chloé dress found; RTR stocks only See by Chloé, a different line.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 8,
+    "insider_score": null,
+    "fullprice_score": 4,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "demand": {
+      "note": "Lyst Index Q3 2026: Chloé ranked 9th hottest brand.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Not assessed beyond Lyst; left null.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Both dresses 30% off at Mytheresa DE on 2026-12-01 (holiday window).",
+      "sources": [
+       "https://www.mytheresa.com/de/en/women/chloe-silk-midi-dress-green-p00858472",
+       "https://www.mytheresa.com/en-de/chloe-ribbed-knit-wool-midi-dress-2687301.html"
+      ]
+     },
+     "staying_power": {
+      "note": "Founding year not re-sourced this pass; null.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos on either dress.",
+      "sources": []
+     },
+     "resale": {
+      "note": "No resale component for day dresses (rubric_v3 addendum).",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_preview": 6.8,
+    "score_note": "Weighted mean of present components, resale excluded for dresses_day; taste penalty only if taste <= 5."
+   },
+   "red_team": "No reviews; 30% markdowns in the holiday window; wool knit is made in China at EUR 1,650; prices not verified in USD.",
+   "positive_evidence": "Silk-lined French silk; Lyst top 10 demand.",
+   "confidence": "low",
+   "status": "ranked",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.71,
+     3.77
+    ],
+    "spread": 0.06
+   }
+  },
+  {
+   "brand": "Ulla Johnson",
+   "pieces": [
+    {
+     "name": "Ottilie cotton collared midi dress",
+     "why_core": "Ulla Johnson's core is the printed cotton or silk day dress with a collar, puff sleeve and pockets; Ottilie is one of the most-rented, with 231 reviews.",
+     "price_usd": 490,
+     "price_source": "https://www.renttherunway.com/shop/designers/ulla_johnson/ottilie_dress (RTR original retail $490)",
+     "spec_sheet": {
+      "composition": "100% cotton",
+      "lined": "Not listed",
+      "sheer": "Not reported",
+      "mill": null,
+      "made_in": "Imported",
+      "closure": "Pull-on (over the head)",
+      "construction": "Collared, short puff sleeve, pockets, elastic waist; 48.5 in shoulder to hem",
+      "disclosure": null,
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/ulla_johnson/ottilie_dress",
+       "https://www.renttherunway.com/product_reviews/UJ209"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec + owner reports (n=231, 40 read)",
+       "evidence": "Pure cotton; 1 of 40 read found it rough, 1 too warm. No sheerness complaints.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/UJ209",
+        "https://www.renttherunway.com/shop/designers/ulla_johnson/ottilie_dress"
+       ]
+      },
+      "Fit and cut": {
+       "score": 4,
+       "basis": "RTR fit tags + reviews (n=231)",
+       "evidence": "174 of 179 fit tags true to size (97%). In 40 reviews read, 12 were aged 51 to 63 and mostly positive; 3 of 40 disliked the puffy sleeves, 1 found it low cut, 1 snug in the bust.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/UJ209",
+        "https://www.renttherunway.com/shop/designers/ulla_johnson/ottilie_dress"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Pockets and elastic waist noted; no build reports.",
+       "sources": []
+      },
+      "Durability": {
+       "score": 3.5,
+       "basis": "rental-pool wear (40 of 231 read)",
+       "evidence": "No pilling, seam, zip or wash damage in 40 reviews read, despite heavy rental rotation.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/UJ209"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 4,
+       "basis": "RTR fit consistency (n=179 tags)",
+       "evidence": "Sizing very consistent across renters; 1 of 40 noted itchy waistband elastic.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/UJ209"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/UJ209"
+      ],
+      "n": 231,
+      "defect_mentions": {
+       "puffy sleeves (of 40 read)": 3,
+       "itchy waistband elastic (of 40)": 1,
+       "low cut (of 40)": 1,
+       "rough fabric (of 40)": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "RTR 4.5 stars, 231 reviews; text read for 40 (ages 24 to 63, 12 aged 50+)."
+     },
+     "guidance": {
+      "fit_notes": "True to size; elastic waist and pull-on cut are forgiving; puff shoulder adds width.",
+      "sleeve_and_length": "Short puff sleeve; 48.5 in shoulder to hem (midi on most).",
+      "care": "Not listed; cotton (check label).",
+      "lined_or_slip": "No sheerness reported.",
+      "closure": "Pull-on over the head: no zip.",
+      "alteration": "Easy to hem; elastic waist can be replaced.",
+      "packability": "One renter found it heavy to pack; cotton creases.",
+      "weight_or_warmth": "Mid-weight cotton; one renter needed a layer in cold weather.",
+      "repair": "Any tailor.",
+      "where_to_try": "Ulla Johnson stores (NYC); Nordstrom, Saks, Neiman; Rent the Runway.",
+      "returns": "Retailer-dependent.",
+      "caveat": "Puffed shoulders are the one thing to check in the mirror."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/UJ209",
+      "https://www.renttherunway.com/shop/designers/ulla_johnson/ottilie_dress"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.71,
+      "evidenced_weight_pct": 85,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Ida long-sleeve ruched jersey maxi dress",
+     "why_core": "Ulla Johnson's best-selling jersey dress, reissued in many prints; 186 RTR reviews.",
+     "price_usd": 690,
+     "price_source": "https://www.modaoperandi.com/women/p/ulla-johnson/ida-dress/704465 (list $690; seen $345, 50% off, sold out)",
+     "spec_sheet": {
+      "composition": "91% rayon, 9% elastane jersey",
+      "lined": "Not listed",
+      "sheer": "Yes, thin: 12 of 40 renters needed a slip or nude underwear",
+      "mill": null,
+      "made_in": "Imported",
+      "closure": "Slip-on",
+      "construction": "Close fit with front ruching, flared hem, long sleeves",
+      "disclosure": null,
+      "sources": [
+       "https://www.modaoperandi.com/women/p/ulla-johnson/ida-dress/704465",
+       "https://www.renttherunway.com/product_reviews/UJ234"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.5,
+       "basis": "spec + owner reports (n=186, 40 read)",
+       "evidence": "Thin rayon-elastane jersey; 12 of 40 (30%) said it needs a slip, nude underwear or shapewear. Machine washable.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/UJ234",
+        "https://www.modaoperandi.com/women/p/ulla-johnson/ida-dress/704465"
+       ]
+      },
+      "Fit and cut": {
+       "score": 4,
+       "basis": "RTR fit tags + reviews (n=186)",
+       "evidence": "68 of 72 fit tags true to size; ruching praised for hiding the midsection; three renters aged 52 to 57 positive.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/UJ234"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "One renter praised construction; no detail.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/UJ234"
+       ]
+      },
+      "Durability": {
+       "score": 3.5,
+       "basis": "rental-pool wear (40 of 186 read)",
+       "evidence": "No pilling, seam or wash damage in 40 reviews read.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/UJ234"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "RTR fit tags",
+       "evidence": "Sizing consistent; sheerness is a fabric, not consistency, issue.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/UJ234"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/UJ234"
+      ],
+      "n": 186,
+      "defect_mentions": {
+       "sheer or needs underlayer (of 40 read)": 12,
+       "loose or size-down (of 40)": 2
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "RTR 4 stars, 186 reviews; 6 of 40 read flagged incentivized."
+     },
+     "guidance": {
+      "fit_notes": "True to size, close-fitting stretch; ruching flatters the middle.",
+      "sleeve_and_length": "Long sleeves; maxi.",
+      "care": "Machine wash.",
+      "lined_or_slip": "Unlined and thin: wear a slip or nude seamless underwear.",
+      "closure": "Slip-on.",
+      "alteration": "Jersey hem needs a coverstitch to shorten.",
+      "packability": "Packs tiny, no creasing.",
+      "weight_or_warmth": "Light; not warm.",
+      "repair": null,
+      "where_to_try": "Ulla Johnson stores; Nordstrom; Rent the Runway.",
+      "returns": "Moda sale item final; retailer-dependent.",
+      "caveat": "Flattering cut, but thin enough that you will need a slip."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/UJ234",
+      "https://www.modaoperandi.com/women/p/ulla-johnson/ida-dress/704465"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.29,
+      "evidenced_weight_pct": 85,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "Best-evidenced brand in the set: two styles with 186 and 231 rental reviews, many from women in their 50s and 60s. Fit is reliably true to size with forgiving shapes; no durability failures. Cotton Ottilie is the better buy; Ida jersey is thin and needs a slip. Silk Simona (263 reviews) is a mini with gaping buttons (2 of 40), not assessed as core for this buyer.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 4,
+    "insider_score": 4,
+    "fullprice_score": 2,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "demand": {
+      "note": "Stocked at Saks, Nordstrom, Moda, Revolve; heavy RTR rotation (hundreds of reviews per style) shows wide but mid-market demand. Not in Lyst top 20.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.renttherunway.com/product_reviews/UJ209"
+      ]
+     },
+     "insider": {
+      "note": "Contemporary-tier label; little insider luxury status (judgement, low confidence).",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Ida 50% off at Moda Operandi; multiple Ulla Johnson dresses on Nordstrom Rack (off-price). Holiday window.",
+      "sources": [
+       "https://www.modaoperandi.com/women/p/ulla-johnson/ida-dress/704465",
+       "https://www.nordstromrack.com/s/ulla-johnson-naia-long-sleeve-ruched-midi-dress/9040970"
+      ]
+     },
+     "staying_power": {
+      "note": "Founding year not re-sourced; null.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos; bold prints are not quiet luxury but are not tacky.",
+      "sources": []
+     },
+     "resale": {
+      "note": "No resale component for day dresses (rubric_v3 addendum).",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_preview": 4.14,
+    "score_note": "Weighted mean of present components, resale excluded for dresses_day; taste penalty only if taste <= 5."
+   },
+   "red_team": "Contemporary price tier, not luxury cloth: rayon jersey, plain cotton. Prints and puff sleeves are not quiet luxury. Off-price availability.",
+   "positive_evidence": "Large owner samples with ages up to 63; 97% true-to-size tags on Ottilie; pull-on, washable or easy-care; no defect reports in 80 reviews read.",
+   "confidence": "high",
+   "status": "ranked",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.71,
+     3.29
+    ],
+    "spread": 0.42
+   }
+  },
+  {
+   "brand": "Alaïa",
+   "pieces": [
+    {
+     "name": "Knitted pleated wool fit-and-flare midi dress",
+     "why_core": "Alaïa's defining day dress is the fitted-bodice, flared-skirt knit; this pure-wool midi with sculpted waist pleats is the current, most wearable form.",
+     "price_usd": 4750,
+     "price_source": "https://www.mytheresa.com/us/en/women/alaia-knitted-wool-midi-dress-grey-p01112242",
+     "spec_sheet": {
+      "composition": "100% wool; trim 86% wool, 13% polyamide, 1% elastane",
+      "lined": "Not listed",
+      "sheer": "Not listed",
+      "mill": null,
+      "made_in": "Italy",
+      "closure": "Not listed",
+      "construction": "Seamless knit; scoop neck, cap sleeves, sculpted waist pleats, flared skirt",
+      "disclosure": null,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/alaia-knitted-wool-midi-dress-grey-p01112242"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Pure wool knit, Italian made. Not higher: no wear or pilling reports.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/alaia-knitted-wool-midi-dress-grey-p01112242"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "retailer fit bar",
+       "evidence": "Mytheresa: true to size, fitted, stretchy. Size range to US 14.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/alaia-knitted-wool-midi-dress-grey-p01112242"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "retailer copy (cap 3.5)",
+       "evidence": "Seamless knit construction; shaped pleats knitted in.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/alaia-knitted-wool-midi-dress-grey-p01112242"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner wear reports found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/alaia-knitted-wool-midi-dress-grey-p01112242"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "fit_notes": "True to size, fitted through the bodice, flared skirt. Sizes US 2 to 14.",
+      "sleeve_and_length": "Cap sleeves; midi.",
+      "care": "Dry clean.",
+      "lined_or_slip": "Not listed.",
+      "closure": "Not listed.",
+      "alteration": "Seamless knit: very little can be altered; buy the right size.",
+      "packability": "Knit rolls well.",
+      "weight_or_warmth": "Mid wool.",
+      "repair": "Alaïa boutique.",
+      "where_to_try": "Alaïa boutique NYC (Madison Ave); Bergdorf Goodman; Saks.",
+      "returns": "Mytheresa standard returns.",
+      "caveat": "Cap sleeves and a fitted bodice; seamless knit cannot be altered."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/alaia-knitted-wool-midi-dress-grey-p01112242"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.71,
+      "evidenced_weight_pct": 70,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Front-zip ruffled knit midi dress",
+     "why_core": "Represents Alaïa's stretch viscose knits (the label's other knit family); front zip is unusual and practical.",
+     "price_usd": 3900,
+     "price_source": "https://www.mytheresa.com/us/en/women/alaia-ruffled-knit-midi-dress-black-p00700685",
+     "spec_sheet": {
+      "composition": "83% viscose, 13% polyester, 3% polyamide, 1% elastane",
+      "lined": "Not listed",
+      "sheer": "Semi-sheer",
+      "mill": null,
+      "made_in": "Italy",
+      "closure": "Front zip (easy alone)",
+      "construction": "Fitted top, relaxed from the hip, ruffled skirt",
+      "disclosure": null,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/alaia-ruffled-knit-midi-dress-black-p00700685"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Viscose-blend stretch knit, semi-sheer, dry clean.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/alaia-ruffled-knit-midi-dress-black-p00700685"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3,
+       "basis": "retailer fit bar",
+       "evidence": "Mytheresa: runs small, size up; fitted then relaxed from hip.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/alaia-ruffled-knit-midi-dress-black-p00700685"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "retailer copy",
+       "evidence": "Front zip; knit construction details not given.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/alaia-ruffled-knit-midi-dress-black-p00700685"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/alaia-ruffled-knit-midi-dress-black-p00700685"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "fit_notes": "Runs small: size up.",
+      "sleeve_and_length": "Midi (breadcrumb says mini; check).",
+      "care": "Dry clean.",
+      "lined_or_slip": "Semi-sheer: needs a slip.",
+      "closure": "Front zip: the easiest closure here.",
+      "alteration": "Hard to alter.",
+      "packability": "Rolls well.",
+      "weight_or_warmth": "Light.",
+      "repair": "Alaïa boutique.",
+      "where_to_try": "Alaïa Madison Ave NYC; Bergdorf.",
+      "returns": "Mytheresa standard returns.",
+      "caveat": "Semi-sheer viscose at $3,900."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/alaia-ruffled-knit-midi-dress-black-p00700685"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.0,
+      "evidenced_weight_pct": 70,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "The pure-wool seamless knit midi is the one to consider: Italian, true to size, sizes to US 14. The viscose knits are semi-sheer and costly. No owner wear evidence found; Alaïa does not rent on RTR. Alaïa holds price better than any other brand here.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 5.5,
+    "insider_score": 8,
+    "fullprice_score": 7,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "demand": {
+      "note": "Carried from flats_loafers_b; Lyst Q3 2026 lists Alaïa in brand highlights but not the ranked top 20.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "/home/claude/w/research_v3/flats_loafers_b.json"
+      ]
+     },
+     "insider": {
+      "note": "Carried from flats_loafers_b.",
+      "sources": [
+       "/home/claude/w/research_v3/flats_loafers_b.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Three Alaïa knit dresses at full price on Mytheresa US on 2026-12-01 despite the holiday sale window.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/alaia-knitted-wool-midi-dress-grey-p01112242",
+       "https://www.mytheresa.com/us/en/women/alaia-knit-midi-dress-black-p00700889",
+       "https://www.mytheresa.com/us/en/women/alaia-ruffled-knit-midi-dress-black-p00700685"
+      ]
+     },
+     "staying_power": {
+      "note": "Stretch-knit fit-and-flare has been the house signature since the 1980s (vintage Alaïa stretch knits sold by Shrimpton Couture); year not re-sourced, left null.",
+      "sources": [
+       "https://www.shrimptoncouture.com/products/vintage-azzedine-alaia-stretch-bandage-knit-pleated-skirt-dress"
+      ]
+     },
+     "taste": {
+      "note": "No logos on dresses.",
+      "sources": []
+     },
+     "resale": {
+      "note": "No resale component for day dresses (rubric_v3 addendum).",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_preview": 6.89,
+    "score_note": "Weighted mean of present components, resale excluded for dresses_day; taste penalty only if taste <= 5."
+   },
+   "red_team": "$3,300 to $4,750 with no independent wear data; viscose styles are semi-sheer and one runs small; seamless knits cannot be altered; one scalloped knit says do not wash.",
+   "positive_evidence": "Full prices held through holiday sales; Italian-made; wide size range; front-zip option.",
+   "confidence": "low",
+   "status": "ranked",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.71,
+     3.0
+    ],
+    "spread": 0.71
+   }
+  },
+  {
+   "brand": "Victoria Beckham",
+   "pieces": [
+    {
+     "name": "Fitted T-shirt dress (Deep V version, viscose-blend, RTR)",
+     "why_core": "VB's best-known day dress is the fitted T-shirt dress, reissued every season in jersey or crepe; this is the version with an owner sample.",
+     "price_usd": null,
+     "price_source": "Retail not shown on RTR",
+     "spec_sheet": {
+      "composition": "64% viscose, 36% polyester",
+      "lined": "Not stated",
+      "sheer": "No (reviewers call it thick)",
+      "mill": null,
+      "made_in": "Not stated",
+      "closure": "Back zip",
+      "construction": "Plunge V, elbow sleeves, fitted sheath",
+      "disclosure": null,
+      "sources": [
+       "https://storefront-next.renttherunway.com/shop/designers/victoria_beckham/deep_v_tshirt_dress",
+       "https://www.renttherunway.com/product_reviews/VIB16"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "owner reports (n=25)",
+       "evidence": "Viscose-polyester, but several renters praised it as thick and expensive-feeling; 4 of 25 (16%) found it stiff with no stretch.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/VIB16",
+        "https://storefront-next.renttherunway.com/shop/designers/victoria_beckham/deep_v_tshirt_dress"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3,
+       "basis": "RTR tags + reviews (n=25)",
+       "evidence": "20 of 25 tags true to size, but 6 to 7 of 25 (about 26%) said it runs small or tight, and 5 of 25 (20%) found the V too low for a normal bra. Of 8 renters aged 50+, 4 said it ran small. (RTR records UK sizes, so apparent 'sized up 4' is a UK/US label artefact.)",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/VIB16",
+        "https://storefront-next.renttherunway.com/shop/designers/victoria_beckham/deep_v_tshirt_dress"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "owner reports",
+       "evidence": "Several renters praised construction and weight; no failures.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/VIB16"
+       ]
+      },
+      "Durability": {
+       "score": 3.5,
+       "basis": "rental-pool wear (n=25)",
+       "evidence": "No defect reports in 25 rentals.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/VIB16"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 3,
+       "basis": "RTR reviews",
+       "evidence": "Sizing feedback mixed (true-to-size tags vs runs-small comments).",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/VIB16"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/VIB16"
+      ],
+      "n": 25,
+      "defect_mentions": {
+       "runs small or tight": 7,
+       "neckline too low": 5,
+       "stiff fabric": 4,
+       "sleeves too puffy": 2
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Rating 4.5; 8 renters aged 50 to 59."
+     },
+     "guidance": {
+      "fit_notes": "Size up if between sizes, especially at the bust; firm fabric without stretch. VB uses UK sizing (UK 10 = US 6).",
+      "sleeve_and_length": "Elbow sleeves; midi.",
+      "care": "Not stated for this version; current wool-crepe version is specialised dry clean.",
+      "lined_or_slip": "Opaque.",
+      "closure": "Back zip: needs help.",
+      "alteration": "Fitted sheath: let-out room unknown.",
+      "packability": "Firm fabric; packs reasonably.",
+      "weight_or_warmth": "Mid.",
+      "repair": null,
+      "where_to_try": "Victoria Beckham boutique (NYC Madison Ave); Bergdorf; Saks; Rent the Runway.",
+      "returns": "Retailer-dependent.",
+      "caveat": "Low V: needs a plunge bra or camisole."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/VIB16",
+      "https://storefront-next.renttherunway.com/shop/designers/victoria_beckham/deep_v_tshirt_dress"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.33,
+      "evidenced_weight_pct": 100,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Long-sleeve T-shirt fitted dress, wool crepe (current)",
+     "why_core": "The current mainline version of the same signature fitted dress, in wool crepe.",
+     "price_usd": null,
+     "price_source": "Price not shown on victoriabeckham.com page at fetch",
+     "spec_sheet": {
+      "composition": "89% wool, 7% polyamide, 4% elastane (wool crepe)",
+      "lined": "Not listed",
+      "sheer": "No",
+      "mill": null,
+      "made_in": "Portugal",
+      "closure": "Hidden zip; tie gathering at neck",
+      "construction": "Fitted; 110 cm centre-back length",
+      "disclosure": null,
+      "sources": [
+       "https://victoriabeckham.com/products/long-sleeve-t-shirt-fitted-dress-in-black"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Wool-rich stretch crepe, Portugal made. Specialised dry clean only.",
+       "sources": [
+        "https://victoriabeckham.com/products/long-sleeve-t-shirt-fitted-dress-in-black"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "brand fit note",
+       "evidence": "Brand: true to size, fitted. The RTR jersey version ran small for about a quarter of renters, so treat true-to-size with caution.",
+       "sources": [
+        "https://victoriabeckham.com/products/long-sleeve-t-shirt-fitted-dress-in-black",
+        "https://www.renttherunway.com/product_reviews/VIB16"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand copy (cap 3.5)",
+       "evidence": "Hidden zip, gathered neckline tie.",
+       "sources": [
+        "https://victoriabeckham.com/products/long-sleeve-t-shirt-fitted-dress-in-black"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None for this fabric.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://victoriabeckham.com/products/long-sleeve-t-shirt-fitted-dress-in-black"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "fit_notes": "Brand says true to size; fitted. UK sizing.",
+      "sleeve_and_length": "Long sleeves; 110 cm (about 43 in) centre back, below knee on most.",
+      "care": "Specialised dry clean only.",
+      "lined_or_slip": "Not listed.",
+      "closure": "Hidden zip (location not stated).",
+      "alteration": "Fitted crepe can be hemmed.",
+      "packability": "Wool crepe with elastane resists creasing.",
+      "weight_or_warmth": "Mid; year-round.",
+      "repair": null,
+      "where_to_try": "VB boutique NYC; Bergdorf; Saks.",
+      "returns": "Retailer-dependent.",
+      "caveat": "Close-fitting: shows the figure."
+     },
+     "sources": [
+      "https://victoriabeckham.com/products/long-sleeve-t-shirt-fitted-dress-in-black"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.71,
+      "evidenced_weight_pct": 70,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Gathered-waist satin midi dress",
+     "why_core": "VB's other recurring day-to-evening shape: cap-sleeve satin midi with gathered waist.",
+     "price_usd": 1090,
+     "price_source": "https://renttherunway.com/shop/designers/victoria_beckham/gathered_waist_dress (RTR original retail $1,090)",
+     "spec_sheet": {
+      "composition": "100% viscose satin",
+      "lined": "Not listed",
+      "sheer": "No",
+      "mill": null,
+      "made_in": "Not stated",
+      "closure": "Back zip",
+      "construction": "A-line midi, gathered waist, cap sleeves; 58 in shoulder to hem",
+      "disclosure": null,
+      "sources": [
+       "https://renttherunway.com/shop/designers/victoria_beckham/gathered_waist_dress"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Viscose satin: drapes but marks and creases easily (typical of the fibre; not reported here).",
+       "sources": [
+        "https://renttherunway.com/shop/designers/victoria_beckham/gathered_waist_dress"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3,
+       "basis": "RTR fit tags (n=58)",
+       "evidence": "42 of 58 tags true to size, 15 (26%) runs small; member notes list small in waist (7) and hips (4).",
+       "sources": [
+        "https://renttherunway.com/shop/designers/victoria_beckham/gathered_waist_dress"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No text reviews visible.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Text not visible; cannot judge wear.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://renttherunway.com/shop/designers/victoria_beckham/gathered_waist_dress"
+      ],
+      "n": 67,
+      "defect_mentions": {
+       "runs small (tags)": 15,
+       "small in waist": 7,
+       "small in hips": 4
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Rating 4.5; only tags visible."
+     },
+     "guidance": {
+      "fit_notes": "Runs small for about a quarter; size up if the waist is your widest point.",
+      "sleeve_and_length": "Cap sleeves; long midi (58 in).",
+      "care": "Not listed; viscose satin usually dry clean.",
+      "lined_or_slip": null,
+      "closure": "Back zip: needs help.",
+      "alteration": "Long hem easy to shorten.",
+      "packability": "Viscose satin creases.",
+      "weight_or_warmth": "Light.",
+      "repair": null,
+      "where_to_try": "Rent the Runway; VB boutique.",
+      "returns": null,
+      "caveat": "Cap sleeves and a narrow waist: not forgiving."
+     },
+     "sources": [
+      "https://renttherunway.com/shop/designers/victoria_beckham/gathered_waist_dress"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.0,
+      "evidenced_weight_pct": 55,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "Well-made, substantial fabrics that renters praise, but VB dresses run small and close: about a quarter of renters found both RTR styles small, and half of renters over 50 said the T-shirt dress was tight or low cut. Current wool-crepe fitted dress is the best materials bet.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 5.5,
+    "insider_score": 3,
+    "fullprice_score": 2,
+    "staying_power": 4,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "Carried from trousers_b.",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_b.json"
+      ]
+     },
+     "insider": {
+      "note": "Carried from trousers_b.",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_b.json"
+      ]
+     },
+     "fullprice": {
+      "note": "VB crepe midi dress 40% off at NAP US 2026-12-01; carried: VB trousers 50 to 60% off. Holiday window.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/victoria-beckham/clothing/midi-dresses/crepe-midi-dress/46376663162953874",
+       "/home/claude/w/research_v3/trousers_b.json"
+      ]
+     },
+     "staying_power": {
+      "note": "Carried.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos on dresses.",
+      "sources": []
+     },
+     "resale": {
+      "note": "No resale component for day dresses (rubric_v3 addendum).",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_preview": 4.47,
+    "score_note": "Weighted mean of present components, resale excluded for dresses_day; taste penalty only if taste <= 5."
+   },
+   "red_team": "Runs small; low necklines; back zips; viscose and polyester at $1,000-plus; deep markdowns.",
+   "positive_evidence": "Renters praise fabric weight and construction; no defects in 25 rentals; Portugal-made wool crepe.",
+   "confidence": "medium",
+   "status": "ranked",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.33,
+     3.71,
+     3.0
+    ],
+    "spread": 0.71
+   }
+  },
+  {
+   "brand": "Altuzarra",
+   "pieces": [
+    {
+     "name": "Paulina cotton shirt dress (printed, belted)",
+     "why_core": "Altuzarra's day signature is the belted, button-front shirt dress in print (Paulina, Kiera); Paulina is its most-reviewed dress, 151 rentals.",
+     "price_usd": 1495,
+     "price_source": "https://renttherunway.com/shop/designers/altuzarra/paulina_dress (RTR original retail $1,495)",
+     "spec_sheet": {
+      "composition": "90% cotton, 2% elastane (as listed; remainder unstated)",
+      "lined": "Not listed",
+      "sheer": "Not reported sheer; 1 of 40 found it thin",
+      "mill": null,
+      "made_in": "Imported",
+      "closure": "Front buttons; tie waist with sewn-in sash",
+      "construction": "Collared shirt dress, short sleeves, pockets; 50.5 in shoulder to hem",
+      "disclosure": null,
+      "sources": [
+       "https://renttherunway.com/shop/designers/altuzarra/paulina_dress",
+       "https://www.renttherunway.com/product_reviews/ALT39"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3,
+       "basis": "spec + owner reports (n=151, 40 read)",
+       "evidence": "Stretch cotton; 4 of 40 (10%) called it thin, wrinkly or basic for the price.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/ALT39",
+        "https://renttherunway.com/shop/designers/altuzarra/paulina_dress"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "RTR fit tags + reviews (n=151)",
+       "evidence": "77 of 91 tags true to size (85%), 13 runs large (14%). In 40 read, 10 renters aged 50 to 74; most positive, 2 found it frumpy or long; 4 noted tight arm elastic or sleeve issues.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/ALT39"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "owner reports",
+       "evidence": "Belt sewn in place (2 of 40 disliked); neckline tight when buttoned (1). Pockets praised.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/ALT39"
+       ]
+      },
+      "Durability": {
+       "score": 3.5,
+       "basis": "rental-pool wear (40 of 151 read)",
+       "evidence": "No seam, button or wash failures reported in 40 reviews read.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/ALT39"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "RTR tags",
+       "evidence": "Sizing consistent; slight large bias.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/ALT39"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/ALT39"
+      ],
+      "n": 151,
+      "defect_mentions": {
+       "price or value (of 40 read)": 6,
+       "thin or wrinkly fabric": 4,
+       "runs large": 4,
+       "frumpy or plain": 4,
+       "sleeve elastic or shape": 4,
+       "sewn-in belt": 2,
+       "too long": 2
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Rating 4.5; ages 21 to 74 in 40 read; 8 of 40 incentivized."
+     },
+     "guidance": {
+      "fit_notes": "True to size or slightly large; FR sizing (FR 38 = US 6). Elastic at the arm can be tight.",
+      "sleeve_and_length": "Short sleeves; 50.5 in shoulder to hem (midi to below knee).",
+      "care": "Not listed; cotton creases, steam.",
+      "lined_or_slip": "Not reported sheer.",
+      "closure": "Front buttons: easy alone.",
+      "alteration": "Hem easy; sewn-in belt limits waist changes.",
+      "packability": "Creases.",
+      "weight_or_warmth": "Light summer cotton.",
+      "repair": "Any tailor.",
+      "where_to_try": "Altuzarra store NYC (SoHo); Bergdorf; Saks; Rent the Runway.",
+      "returns": "Retailer-dependent.",
+      "caveat": "Comfortable and practical, but several renters felt the cotton was too plain for $1,495."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/ALT39",
+      "https://renttherunway.com/shop/designers/altuzarra/paulina_dress"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.27,
+      "evidenced_weight_pct": 100,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Kim asymmetric-neck wool knit sheath",
+     "why_core": "Represents Altuzarra's fitted knit dresses (a recurring category alongside shirt dresses).",
+     "price_usd": null,
+     "price_source": "Retail not shown on RTR",
+     "spec_sheet": {
+      "composition": "74% virgin wool, 26% polyester knit",
+      "lined": "Not mentioned",
+      "sheer": "No",
+      "mill": null,
+      "made_in": "Not stated",
+      "closure": "Pull-on",
+      "construction": "Sheath, asymmetric neckline, short sleeves, side slit",
+      "disclosure": null,
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/altuzarra/kim_knit_dress"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Wool-rich knit with polyester for stability.",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/altuzarra/kim_knit_dress"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "RTR fit tags (n=23)",
+       "evidence": "20 of 23 tags true to size, 3 small; member notes: 1 big in arms, 1 runs big. No text.",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/altuzarra/kim_knit_dress"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No text.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No text reviews visible.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/altuzarra/kim_knit_dress"
+      ],
+      "n": 23,
+      "defect_mentions": {
+       "runs small (tags)": 3
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Rating 4.5; tags only."
+     },
+     "guidance": {
+      "fit_notes": "True to size.",
+      "sleeve_and_length": "Short sleeves; side slit; length not stated.",
+      "care": null,
+      "lined_or_slip": null,
+      "closure": "Pull-on.",
+      "alteration": "Knit sheath: limited.",
+      "packability": "Knit rolls well.",
+      "weight_or_warmth": "Mid wool.",
+      "repair": null,
+      "where_to_try": "Rent the Runway; Altuzarra SoHo.",
+      "returns": null,
+      "caveat": "Asymmetric neck and slit are a young look."
+     },
+     "sources": [
+      "https://www.renttherunway.com/shop/designers/altuzarra/kim_knit_dress"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.5,
+      "evidenced_weight_pct": 55,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "Good owner evidence on the Paulina shirt dress (151 rentals, renters up to 74): fits true to size or slightly large, front buttons, no failures, but the cotton struck several renters as plain for $1,495. Knit sheath fits true to size. A viscose cowl dress (Milda, n=18, 3.5 stars, short and tight in the arms) was left out as more evening.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": null,
+    "insider_score": null,
+    "fullprice_score": null,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "demand": {
+      "note": "Not in Lyst Q3 2026 top 20; luxury retail presence not measured this pass; null.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Not assessed; null.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Not verified for current dresses; null.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Not assessed.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos; bold prints (one renter flagged a cheeky motif).",
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/ALT39"
+      ]
+     },
+     "resale": {
+      "note": "No resale component for day dresses (rubric_v3 addendum).",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_preview": null,
+    "score_note": "Not computed: luxury demand (the largest component) unverified; too few components for a meaningful preview."
+   },
+   "red_team": "Value complaints (6 of 40); sewn-in belt; desirability largely unverified; RTR styles are past seasons.",
+   "positive_evidence": "Large mixed-age owner sample; button-front shirt dress she can dress alone.",
+   "confidence": "medium",
+   "status": "ranked",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.27,
+     3.5
+    ],
+    "spread": 0.23
+   }
+  },
+  {
+   "brand": "Proenza Schouler",
+   "pieces": [
+    {
+     "name": "Silk-cashmere rib polo midi dress",
+     "why_core": "Proenza Schouler's day core is the knit dress (rib, intarsia or polo-collared, close bodice and flared skirt), sold every season.",
+     "price_usd": null,
+     "price_source": "Mytheresa DE EUR 965, seen EUR 675 (30% off), 2026-12-01; USD not verified",
+     "spec_sheet": {
+      "composition": "75% silk, 13% cashmere, 8% viscose, 4% nylon rib",
+      "lined": "Not specified",
+      "sheer": "Not stated",
+      "mill": null,
+      "made_in": "Not specified",
+      "closure": "Not specified (polo V-neck)",
+      "construction": "Close bodice, dropped shoulders, tiered skirt, lettuce hem",
+      "disclosure": null,
+      "sources": [
+       "https://www.mytheresa.com/en-de/proenza-schouler-silk-blend-polo-midi-dress-2032444.html"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Silk-cashmere rib, hand washable per label.",
+       "sources": [
+        "https://www.mytheresa.com/en-de/proenza-schouler-silk-blend-polo-midi-dress-2032444.html"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "retailer fit bar",
+       "evidence": "Mytheresa: true to size; close through bodice, relaxed from the hip.",
+       "sources": [
+        "https://www.mytheresa.com/en-de/proenza-schouler-silk-blend-polo-midi-dress-2032444.html"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No details.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/en-de/proenza-schouler-silk-blend-polo-midi-dress-2032444.html"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "fit_notes": "True to size; close bodice, relaxed skirt.",
+      "sleeve_and_length": "Long sleeves; midi.",
+      "care": "Hand wash.",
+      "lined_or_slip": "Not specified.",
+      "closure": "Polo neck; likely pull-on.",
+      "alteration": "Lettuce-edge hem cannot be shortened without losing the edge.",
+      "packability": "Rolls well.",
+      "weight_or_warmth": "Light to mid.",
+      "repair": null,
+      "where_to_try": "Proenza Schouler store NYC; Bergdorf; Saks.",
+      "returns": "Retailer-dependent.",
+      "caveat": "Lettuce hem and tiers are youthful; check the mirror."
+     },
+     "sources": [
+      "https://www.mytheresa.com/en-de/proenza-schouler-silk-blend-polo-midi-dress-2032444.html"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.77,
+      "evidenced_weight_pct": 55,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Sleeveless waisted intarsia knit dress (RTR)",
+     "why_core": "A Proenza knit dress with an owner sample; shows how the house's knits fit.",
+     "price_usd": 990,
+     "price_source": "https://renttherunway.com/shop/designers/proenza_schouler/sleeveless_waisted_knit_dress (RTR original retail $990)",
+     "spec_sheet": {
+      "composition": "42% cotton, 36% silk, 13% viscose, 8% rayon, 1% other",
+      "lined": "Not listed",
+      "sheer": "Not stated",
+      "mill": null,
+      "made_in": "Imported",
+      "closure": "Not listed",
+      "construction": "Fitted racerback bodice, swingy skirt, intarsia stripes; 52 in",
+      "disclosure": null,
+      "sources": [
+       "https://renttherunway.com/shop/designers/proenza_schouler/sleeveless_waisted_knit_dress"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Cotton-silk knit blend.",
+       "sources": [
+        "https://renttherunway.com/shop/designers/proenza_schouler/sleeveless_waisted_knit_dress"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "RTR fit tags (n=30 tags of 49)",
+       "evidence": "26 of 30 true to size, 3 large, 1 small.",
+       "sources": [
+        "https://renttherunway.com/shop/designers/proenza_schouler/sleeveless_waisted_knit_dress"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No text.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No text visible.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://renttherunway.com/shop/designers/proenza_schouler/sleeveless_waisted_knit_dress"
+      ],
+      "n": 49,
+      "defect_mentions": {
+       "runs large (tags)": 3,
+       "runs small (tags)": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Rating 4.5; tags only."
+     },
+     "guidance": {
+      "fit_notes": "True to size.",
+      "sleeve_and_length": "Sleeveless racerback; 52 in.",
+      "care": null,
+      "lined_or_slip": null,
+      "closure": null,
+      "alteration": null,
+      "packability": "Knit rolls well.",
+      "weight_or_warmth": "Light.",
+      "repair": null,
+      "where_to_try": "Rent the Runway (past season).",
+      "returns": null,
+      "caveat": "Racerback is unforgiving on upper arms."
+     },
+     "sources": [
+      "https://renttherunway.com/shop/designers/proenza_schouler/sleeveless_waisted_knit_dress"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.5,
+      "evidenced_weight_pct": 55,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "White Label cotton midi dress (Zebra, RTR)",
+     "why_core": "Proenza's lower-priced White Label line supplies most of its everyday dresses; included for its large fit sample.",
+     "price_usd": null,
+     "price_source": "Retail not shown on RTR",
+     "spec_sheet": {
+      "composition": "100% cotton",
+      "lined": "Not stated",
+      "sheer": "Not stated",
+      "mill": null,
+      "made_in": "Not stated",
+      "closure": "Side zip",
+      "construction": "Sleeveless V-neck, hourglass midi, 50 in; needs steaming",
+      "disclosure": null,
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/proenza_schouler_white_label/zebra_midi_dress"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Plain cotton weave; RTR notes it needs steaming.",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/proenza_schouler_white_label/zebra_midi_dress"
+       ]
+      },
+      "Fit and cut": {
+       "score": 2.5,
+       "basis": "RTR fit tags (n=56 tags of 58)",
+       "evidence": "23 of 56 (41%) say runs small; notes: small in waist (6) and chest (6).",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/proenza_schouler_white_label/zebra_midi_dress"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No text visible.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/proenza_schouler_white_label/zebra_midi_dress"
+      ],
+      "n": 58,
+      "defect_mentions": {
+       "runs small (tags)": 23,
+       "small in waist": 6,
+       "small in chest": 6
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Rating 4.0; tags only."
+     },
+     "guidance": {
+      "fit_notes": "Runs small: size up.",
+      "sleeve_and_length": "Sleeveless; 50 in.",
+      "care": "Steam.",
+      "lined_or_slip": null,
+      "closure": "Side zip: manageable alone.",
+      "alteration": null,
+      "packability": "Creases.",
+      "weight_or_warmth": "Light.",
+      "repair": null,
+      "where_to_try": "Rent the Runway (past season).",
+      "returns": null,
+      "caveat": "Size up."
+     },
+     "sources": [
+      "https://www.renttherunway.com/shop/designers/proenza_schouler_white_label/zebra_midi_dress"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 2.77,
+      "evidenced_weight_pct": 55,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "Knit dresses are the strength: good fibre blends (silk-cashmere, cotton-silk) and true-to-size fit tags. White Label cotton dress runs small for 41% of renters. No owner text on durability.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": null,
+    "insider_score": null,
+    "fullprice_score": 3,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "Not in Lyst Q3 2026 top 20; not otherwise measured; null.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Not assessed; null.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Silk polo dress 30% off at Mytheresa DE 2026-12-01; carried: White Label 40 to 50% off on brand site and NAP. Holiday window.",
+      "sources": [
+       "https://www.mytheresa.com/en-de/proenza-schouler-silk-blend-polo-midi-dress-2032444.html",
+       "/home/claude/w/research_v3/tees_and_tops_b.json"
+      ]
+     },
+     "staying_power": {
+      "note": "Not assessed.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos.",
+      "sources": []
+     },
+     "resale": {
+      "note": "No resale component for day dresses (rubric_v3 addendum).",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_preview": null,
+    "score_note": "Not computed: luxury demand (the largest component) unverified; too few components for a meaningful preview."
+   },
+   "red_team": "Youthful details (lettuce hems, racerbacks); White Label runs small; markdowns common; RTR styles are past seasons.",
+   "positive_evidence": "Silk-cashmere knit that hand-washes; consistent true-to-size tags on mainline knits.",
+   "confidence": "low",
+   "status": "ranked",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.77,
+     3.5,
+     2.77
+    ],
+    "spread": 1.0
+   }
+  }
+ ]
+}

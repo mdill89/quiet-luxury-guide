@@ -1,0 +1,114 @@
+{
+ "brand": "Loro Piana",
+ "category": "coats",
+ "checked_date": "2026-11-30",
+ "reference_item": "Francesca Coat, Cashmere Double, Blue Navy (FRW0543_W000), $9,250. Resale and owner evidence is from other Loro Piana women's cashmere coats (no Francesca resale listing found), flagged.",
+ "refinement": {
+  "Cut and drape": {
+   "score": 4.5,
+   "basis": "photo",
+   "evidence": "Unchanged. Brand images of the reference coat (on-body front and back, flat front and back): raglan back falls in an unbroken line to a level hem; belt does not distort the fall; flat front shows a balanced single-breasted line with wide, clean sleeves. No owner fit reports found, so not 5.",
+   "sources": ["https://us.loropiana.com/en/woman/coats-and-outerwear/francesca-coat-FRW0543_W000.html"]
+  },
+  "Tailoring finish": {
+   "score": 4.0,
+   "basis": "photo (reference item) + expert (sibling, negative)",
+   "evidence": "Up from 3.5. The previous score was spec-only because no detail image was available. The brand's zoomable lapel close-up (image 7 of 7) now shows the double-face lapel and collar edges closed cleanly with no visible topstitch, a smooth soft roll, crisp pressed edge and no puckering; on double cloth this edge is normally made by splitting and closing the two layers, but whether by hand or machine cannot be seen, and Loro Piana does not claim hand work. Against this, Gentleman's Gazette (Sven Raphael Schneider) found Loro Piana ready-to-wear construction good but unremarkable and button/buttonhole finish not especially neat (men's jackets and knitwear, a sibling category). Buttonholes on the Francesca are not visible. 4 is parity with Brunello Cucinelli and Max Mara (both 4), on reference-item photos rather than siblings.",
+   "sources": [
+    "https://us.loropiana.com/en/woman/coats-and-outerwear/francesca-coat-FRW0543_W000.html",
+    "https://www.gentlemansgazette.com/loro-piana-cashmere-review/"
+   ]
+  },
+  "Details and lining": {
+   "score": 3.5,
+   "basis": "spec + photo",
+   "evidence": "Unchanged. Product details list silk-lined pockets, removable matching belt, double fabric (unlined, appropriate for double cloth), notched lapels, single-breasted. No button is visible in any of the seven brand images and button material is not stated, so the trim cannot be credited the way Max Mara's and Brunello Cucinelli's horn buttons are.",
+   "sources": ["https://us.loropiana.com/en/woman/coats-and-outerwear/francesca-coat-FRW0543_W000.html"]
+  },
+  "previous_scores": {"Cut and drape": 4.5, "Tailoring finish": 3.5, "Details and lining": 3.5},
+  "score_1_10_recomputed": 8.24,
+  "score_1_10_previous": 7.8,
+  "hand_and_surface_observation": "Not requested, recorded for the refinement owner: the zoomed lapel close-up shows a dense, uniform, finely brushed cashmere surface with no loose fibres or pilling. That would support Hand and surface of cloth 4.5 (photo), which would make score_1_10 8.35.",
+  "confidence": "low to medium"
+ },
+ "criteria_updates": {
+  "Cloth": {
+   "score": 5.0,
+   "basis": "spec + photo + expert",
+   "anchor_before_mill_penalty": 5.0,
+   "gates": ["none fired; house cloth (Cashmere Double), brand is its own mill"],
+   "evidence": "Unchanged. 100% cashmere double cloth from the house programme, made in Italy. Close-up shows a dense, uniform brushed surface. Positive expert evidence: Gentleman's Gazette rates Loro Piana cashmere cloth as genuine and high quality, long and stable fibre that pills less than typical cashmere. Negative expert evidence from the same review: it still pills eventually at friction points, and older all-cashmere cloth can feel less soft than newer blends; pure cashmere is also more abrasion-prone than felted wool at cuffs (fibre property).",
+   "sources": [
+    "https://us.loropiana.com/en/woman/coats-and-outerwear/francesca-coat-FRW0543_W000.html",
+    "https://www.gentlemansgazette.com/loro-piana-cashmere-review/"
+   ]
+  },
+  "Construction": {
+   "score": 3.5,
+   "basis": "spec + photo",
+   "evidence": "Unchanged. Double-fabric, unlined, raglan construction with silk pocket bags (spec). Photo shows a clean, invisibly closed double-face edge, a positive proxy, but there is no independent evidence of hand closing, hand-set collar or handmade buttonholes, and the one expert source rates Loro Piana ready-to-wear construction as unremarkable. Held at 3.5 for parity with Max Mara and Brunello Cucinelli (both 3.5 without corroborated hand work). Confirmation that the edges are hand-closed would justify 4 to 4.5.",
+   "sources": [
+    "https://us.loropiana.com/en/woman/coats-and-outerwear/francesca-coat-FRW0543_W000.html",
+    "https://www.gentlemansgazette.com/loro-piana-cashmere-review/"
+   ]
+  },
+  "Durability": {
+   "score": 3.0,
+   "basis": "proxy (resale grades, sibling coats) + owner_report, anecdotal, low confidence",
+   "evidence": "Up from null, on thin evidence, for parity with Brunello Cucinelli (3.0 on n=3). The RealReal women's Loro Piana cashmere coats, first page (n=11, mixed models, ages unknown): 1 Pristine, 2 Excellent, 5 Very Good, 3 Good; condition notes not readable (sign-up modal, not bypassed). One second-hand forum report of an older Loro Piana coat that never pilled. Expert: Loro Piana cashmere pills less than typical but will pill at friction points. No defect pattern, but also no long-term owner reports for Loro Piana women's coats were found after targeted searches. 3 = average; null remains defensible.",
+   "sources": [
+    "https://www.therealreal.com/designers/loro-piana/women/clothing/coats",
+    "https://forum.purseblog.com/threads/celine-cashmere-overcoat-your-thoughts.1064985",
+    "https://www.gentlemansgazette.com/loro-piana-cashmere-review/"
+   ]
+  },
+  "Finishing and consistency": {
+   "score": null,
+   "basis": null,
+   "evidence": "Still null. No QC complaints found for Loro Piana coats, but no review sample exists to score from. The only finishing comment found is the Gentleman's Gazette note on untidy buttons and buttonholes in men's ready-to-wear, a sibling category that cannot score the reference coat.",
+   "sources": ["https://www.gentlemansgazette.com/loro-piana-cashmere-review/"]
+  }
+ },
+ "review_sample": {
+  "sources": [
+   "The RealReal Loro Piana women's coats page 1 (11 cashmere coats, grades only)",
+   "PurseForum Celine cashmere overcoat thread (1 second-hand LP report)",
+   "Gentleman's Gazette expert review (cloth and RTW construction)"
+  ],
+  "n": 12,
+  "defect_mentions": {"pilling": 0, "seam_or_lining_failure": 0, "shape_loss": 0},
+  "grade_distribution_trr": {"Pristine": 1, "Excellent": 2, "Very Good": 5, "Good": 3},
+  "long_term_positive": 1,
+  "long_term_negative": 0,
+  "basis": "anecdotal (n under 20); grades without notes are a weak proxy",
+  "notes": "Targeted searches on PurseForum, blogs and Vestiaire returned no firsthand Loro Piana women's coat owner reports. Hermes cashmere coat thread (may include LP owners) could not be fetched. Reddit blocked. The evidence gap here is real, not a sign of defects."
+ },
+ "resale_retention_pct": 26,
+ "resale_source": "The RealReal, Loro Piana women's cashmere coats with est. retail shown, n=9 (active asking prices after TRR markdowns; mixed models incl. one Storm System; none is the Francesca): $956 to $2,988 vs est. retail $5,580 to $8,950, ratios 14% to 41%, median 26%. Same as the existing topup figure. Against the Francesca's $9,250 retail the ratio would be lower. No sold-unit sample obtainable (TRR sold flags appear in search but detail pages are gated; Fashionphile does not carry LP coats; Vestiaire search did not surface LP women's coats).",
+ "resale_sources": [
+  "https://www.therealreal.com/designers/loro-piana/women/clothing/coats",
+  "https://www.therealreal.com/products/women/clothing/coats/loro-piana-cashmere-coat-xo4jv",
+  "https://www.therealreal.com/products/women/clothing/coats/loro-piana-cashmere-coat-xsvr0",
+  "https://www.therealreal.com/products/women/clothing/coats/loro-piana-cashmere-coat-xtvtx",
+  "https://www.therealreal.com/products/women/clothing/coats/loro-piana-cashmere-coat-xrewo",
+  "https://www.therealreal.com/products/women/clothing/coats/loro-piana-cashmere-coat-xx8qt",
+  "https://www.therealreal.com/products/women/clothing/coats/loro-piana-cashmere-coat-xpq4e",
+  "https://www.therealreal.com/products/women/clothing/coats/loro-piana-cashmere-plaid-print-coat-xq2yw",
+  "https://www.therealreal.com/products/women/clothing/coats/loro-piana-cashmere-coat-xmaty",
+  "https://www.therealreal.com/products/women/clothing/coats/loro-piana-storm-system-cashmere-coat-x59t4"
+ ],
+ "positive_evidence": [
+  "Reference-item close-up: clean, invisibly closed double-face lapel edge; dense, uniform cashmere surface.",
+  "Expert: Loro Piana cashmere cloth is genuine, long-staple, and pills less than typical cashmere.",
+  "100% cashmere house cloth, made in Italy, silk-lined pockets."
+ ],
+ "negative_evidence": [
+  "Expert: Loro Piana ready-to-wear construction good but unremarkable; buttons and buttonholes not especially neat (men's RTW).",
+  "No documented hand work on the coat; button material undisclosed.",
+  "Cashmere still pills at friction points; abrasion-prone at cuffs vs felted wool.",
+  "Resale about 26% of est. retail on TRR (asking, mixed models)."
+ ],
+ "confidence": "medium (Cloth high; everything else low)",
+ "searches_used": 4,
+ "notes": "Same check as Brunello Cucinelli coat. Changes vs coats.json and refinement/coats.json: Cloth 5 -> 5, Construction 3.5 -> 3.5, Durability null -> 3.0 (low confidence, parity with BC), Finishing null -> null; Refinement Tailoring finish 3.5 -> 4.0, Cut and drape 4.5 and Details and lining 3.5 unchanged; refinement score_1_10 7.8 -> 8.24 (8.35 if the Hand observation is adopted). Calibration note: Loro Piana's gaps are evidence gaps (no detail disclosure, no owner reports), not findings of poor finishing."
+}

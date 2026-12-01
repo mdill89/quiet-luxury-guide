@@ -1,0 +1,659 @@
+{
+ "Lady White Co.": {
+  "Our T-Shirt (LW-101)": {
+   "gsm": 203,
+   "weight_note": "6 oz (brand, Gear Patrol); gsm converted assuming oz per sq yd (x33.9). Heddels measured 1.81 g per linear inch after washing, its heavy band (midweight 1.25 to 1.6); post-wash shirt weight 186 g.",
+   "yarn": null,
+   "knit": "Tubular single jersey, no side seams",
+   "fiber": "100% US (North Carolina) cotton",
+   "made_in": "USA (knit, cut and sewn in Los Angeles)",
+   "opacity_white": "Not reported directly; Heddels tested see-through-ness and found no fault with this tee (inferred opaque).",
+   "wash": "Preshrunk. Heddels, 3 hot wash and tumble cycles: 2.8% shrinkage, 4.1% weight loss. Brand: crisp at first, softens over many washes.",
+   "garment_dyed": false,
+   "sources": [
+    "https://ladywhiteco.com/products/our-t-shirt-abyss",
+    "https://www.heddels.com/?p=128272",
+    "https://www.heddels.com/?p=125495",
+    "https://www.gearpatrol.com/style/best-white-t-shirts/"
+   ]
+  },
+  "Rugby T-Shirt": {
+   "gsm": 339,
+   "weight_note": "10 oz custom rugby jersey (brand), heaviest in range; gsm converted assuming oz per sq yd.",
+   "yarn": null,
+   "knit": "Heavy jersey (brand says rugby jersey)",
+   "fiber": "100% US cotton",
+   "made_in": "USA (Los Angeles)",
+   "opacity_white": null,
+   "wash": "Preshrunk (brand).",
+   "garment_dyed": false,
+   "sources": [
+    "https://ladywhiteco.com/products/rugby-t-shirt-white"
+   ]
+  }
+ },
+ "Wardrobe.NYC": {
+  "Classic T-Shirt": {
+   "gsm": null,
+   "weight_note": "Medium weight per brand; light per Selfridges (conflict).",
+   "yarn": null,
+   "knit": "Jersey, ribbed neck trim",
+   "fiber": "100% BCI cotton",
+   "made_in": "Portugal",
+   "opacity_white": null,
+   "wash": "Hand wash cold, lay flat (brand).",
+   "garment_dyed": null,
+   "sources": [
+    "https://wardrobe.nyc/products/classic-t-shirt-w1001r05wht",
+    "https://www.selfridges.com/FR/en/product/wardrobe-nyc-classic-round-neck-cotton-jersey-t-shirt_R04275758/"
+   ]
+  },
+  "Fitted T-Shirt": {
+   "gsm": null,
+   "weight_note": "Lightweight (brand).",
+   "yarn": null,
+   "knit": "Jersey, ribbed crew",
+   "fiber": "100% cotton, Italian jersey",
+   "made_in": "Portugal",
+   "opacity_white": null,
+   "wash": "Hand wash cold or dry clean (brand).",
+   "garment_dyed": null,
+   "sources": [
+    "https://wardrobe.nyc/products/fitted-t-shirt-w10170ckhaki"
+   ]
+  }
+ },
+ "Bassike": {
+  "Classic Heritage T-Shirt": {
+   "gsm": 120,
+   "weight_note": "120 gsm stated by brand (light).",
+   "yarn": null,
+   "knit": "Single jersey",
+   "fiber": "100% organic cotton",
+   "made_in": "Australia (designed and made)",
+   "opacity_white": "Owners of unnamed Bassike tees split: one calls the cotton transparent, one says not too sheer.",
+   "wash": "One owner (unnamed style) says it washes well and lasts. No shrink data.",
+   "garment_dyed": null,
+   "sources": [
+    "https://www.bassike.com/products/classic-heritage-t-shirt-r26wjt213-white",
+    "https://ensemblemagazine.co.nz/articles/best-white-tshirts",
+    "https://www.inkl.com/news/serving-the-tee-fashion-workers-on-where-they-found-their-favourite-t-shirts"
+   ]
+  },
+  "Everyday Midweight T-Shirt": {
+   "gsm": null,
+   "weight_note": "Midweight (brand); no gsm.",
+   "yarn": null,
+   "knit": "Jersey",
+   "fiber": "100% organic cotton",
+   "made_in": null,
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://www.bassike.com/products/everday-midweight-t-shirt-pc27wjt62-white"
+   ]
+  }
+ },
+ "Lemaire": {
+  "Organic cotton jersey T-shirt": {
+   "gsm": null,
+   "weight_note": "Lightweight (Net-a-Porter).",
+   "yarn": null,
+   "knit": "Jersey, slightly stretchy",
+   "fiber": "100% organic cotton",
+   "made_in": "Portugal (Mytheresa)",
+   "opacity_white": null,
+   "wash": "Machine wash 30C (Mytheresa).",
+   "garment_dyed": null,
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/lemaire/clothing/t-shirts/organic-cotton-jersey-t-shirt/46376663162892896",
+    "https://www.mytheresa.com/us/en/women/lemaire-cotton-jersey-t-shirt-white-p01089315"
+   ]
+  },
+  "Rib T-shirt (LJ1016)": {
+   "gsm": null,
+   "weight_note": "Mid-weight (brand).",
+   "yarn": null,
+   "knit": "Rib jersey; flat-lock shoulder seams",
+   "fiber": "Cotton (no percentages)",
+   "made_in": null,
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://www.lemaire.fr/products/rib-t-shirt-wh048-lj1016-ts0002-lj1016-wh048"
+   ]
+  },
+  "_brand_note": "Lemaire describes its men's Boxy Tee as compact cotton jersey (tightly knit, durable); not stated for women's tees. Its men's short-sleeve tee is garment dyed."
+ },
+ "Max Mara": {
+  "Madia cotton jersey T-shirt": {
+   "gsm": null,
+   "weight_note": null,
+   "yarn": null,
+   "knit": "Jersey, slight stretch",
+   "fiber": "100% cotton",
+   "made_in": "China (Mytheresa)",
+   "opacity_white": null,
+   "wash": "Machine wash 30C.",
+   "garment_dyed": null,
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/max-mara-madia-cotton-jersey-t-shirt-white-p01194141"
+   ]
+  },
+  "Weekend Max Mara Multif basic T-shirt": {
+   "gsm": null,
+   "weight_note": null,
+   "yarn": null,
+   "knit": "Jersey",
+   "fiber": "94% cotton, 6% elastane",
+   "made_in": null,
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://en.zalando.de/weekend-maxmara-multif-basic-t-shirt-pink-mw721e080-j11.html"
+   ]
+  }
+ },
+ "Proenza Schouler White Label": {
+  "Reeva Tee": {
+   "gsm": null,
+   "weight_note": null,
+   "yarn": null,
+   "knit": "Jersey",
+   "fiber": "100% cotton (organic per NAP)",
+   "made_in": null,
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://www.proenzaschouler.com/search/suggest.json?q=white%20label%20jersey%20tee&resources[type]=product&resources[limit]=10",
+    "https://www.net-a-porter.com/en-us/shop/product/proenza-schouler-white-label/clothing/t-shirts/reeva-organic-cotton-jersey-t-shirt/46376663163026093"
+   ]
+  },
+  "Tissue Jersey T-Shirt (main line, not White Label)": {
+   "gsm": null,
+   "weight_note": "Tissue weight (named). Listed 113 g is a rounded shipping weight, not a fabric measure.",
+   "yarn": null,
+   "knit": "Tissue jersey, melange",
+   "fiber": "100% cotton",
+   "made_in": null,
+   "opacity_white": "Sheer by fabric type (inference from tissue weight; no owner report).",
+   "wash": "Dry clean only (brand).",
+   "garment_dyed": null,
+   "sources": [
+    "https://www.proenzaschouler.com/products/short-sleeve-t-shirt-r2144020-jc010-100-r2144020-jc010-100"
+   ]
+  }
+ },
+ "Ninety Percent": {
+  "Signature Compact Cotton Boxy T-shirt": {
+   "gsm": null,
+   "weight_note": null,
+   "yarn": "Compact (per product title)",
+   "knit": "Not stated; sibling Signature Oversized and Long Sleeve are organic cotton interlock",
+   "fiber": "100% organic cotton",
+   "made_in": "Bangladesh per tag on sibling Signature long sleeves; not stated for this style",
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://ninetypercent.com/products/signature-t-shirt-in-white-pf25",
+    "https://ninetypercent.com/search/suggest.json?q=tee&resources[type]=product&resources[limit]=10"
+   ]
+  },
+  "Drew lightweight fitted T-shirt": {
+   "gsm": null,
+   "weight_note": "Lightweight (brand).",
+   "yarn": null,
+   "knit": null,
+   "fiber": "100% organic cotton",
+   "made_in": null,
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://ninetypercent.com/products/drew-t-shirt-in-white"
+   ]
+  }
+ },
+ "Citizens of Humanity": {
+  "Kai Baby Tee": {
+   "gsm": null,
+   "weight_note": "Lightweight (brand).",
+   "yarn": null,
+   "knit": "Jersey",
+   "fiber": "Cotton (no percentages)",
+   "made_in": null,
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://citizensofhumanity.com/products/kai-baby-tee-soft-white"
+   ]
+  },
+  "Cape Tee": {
+   "gsm": null,
+   "weight_note": "Lightweight (brand).",
+   "yarn": null,
+   "knit": "Jersey",
+   "fiber": "Organic cotton",
+   "made_in": "USA (US MADE tag)",
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://citizensofhumanity.com/search/suggest.json?q=womens%20t-shirt%20white&resources[type]=product&resources[limit]=10"
+   ]
+  },
+  "_brand_note": "A Supima-cotton women's style (Sabine long sleeve, US made) also exists."
+ },
+ "Hanro": {
+  "Cotton Seamless Short Sleeve (71630)": {
+   "gsm": null,
+   "weight_note": "Fine, close-fitting (no figure).",
+   "yarn": "Mercerised (new mercerisation process); pima per Harrods",
+   "knit": "Seamless-side knit (XL has side seams); laser-cut hem",
+   "fiber": "100% cotton, mercerised",
+   "made_in": "Portugal (HerRoom); brand US page says imported",
+   "opacity_white": null,
+   "wash": "Machine wash up to 60C, no tumble dry (brand). No shrink reports found.",
+   "garment_dyed": false,
+   "sources": [
+    "https://shop.hanrousa.com/products/cotton-seamless-fitted-cotton-round-neck-top-white-71630-101",
+    "https://www.hanro.com/en-eu/shirt-kurzarm-black-071630-070019.html",
+    "https://harrods.com/en-gb/p/hanro-cotton-seamless-t-shirt-000000000002912858",
+    "https://www.herroom.com/hanro-1630-cotton-seamless-short-sleeve-tee.html"
+   ]
+  },
+  "Cotton Sensation T-shirt": {
+   "gsm": null,
+   "weight_note": "Lightweight (Selfridges).",
+   "yarn": null,
+   "knit": "Jersey with stretch",
+   "fiber": "92% cotton, 8% elastane",
+   "made_in": null,
+   "opacity_white": null,
+   "wash": "Machine wash.",
+   "garment_dyed": null,
+   "sources": [
+    "https://www.selfridges.com/US/en/cat/hanro-cotton-sensation-cotton-jersey-t-shirt_R00122976/"
+   ]
+  },
+  "_brand_note": "Hanro also sells a Sea Island cotton short-sleeve shirt (71249), cotton grown in the West Indies, 100% cotton, hot wash to 60C; the only Sea Island tee found in this set.",
+  "_brand_note_sources": [
+   "https://shop.hanrousa.com/product/hanro-sea-island-cotton-short-sleeve-shirt-71249/"
+  ]
+ },
+ "Bottega Veneta": {
+  "Cotton jersey T-shirt": {
+   "gsm": null,
+   "weight_note": null,
+   "yarn": null,
+   "knit": "Jersey, non-stretch",
+   "fiber": "100% cotton (embroidery polyester)",
+   "made_in": "Italy",
+   "opacity_white": null,
+   "wash": "Dry clean only (Mytheresa).",
+   "garment_dyed": null,
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/bottega-veneta-cotton-jersey-t-shirt-white-p01151725"
+   ]
+  },
+  "Intrecciato embroidered cotton-jersey T-shirt": {
+   "gsm": null,
+   "weight_note": null,
+   "yarn": null,
+   "knit": "Jersey with Intrecciato back panel",
+   "fiber": "Cotton (no percentages)",
+   "made_in": null,
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/bottega-veneta/clothing/t-shirts/intrecciato-embroidered-cotton-jersey-t-shirt/46376663163101396"
+   ]
+  }
+ },
+ "Leset": {
+  "Margo tee": {
+   "gsm": null,
+   "weight_note": "Mid-weight (Shopbop); owners call it thick and structured. No gsm published.",
+   "yarn": null,
+   "knit": "Jersey (not stated further)",
+   "fiber": "100% cotton ('shape-holding')",
+   "made_in": "Los Angeles, USA (brand, Mytheresa); Shopbop lists heather grey as Turkey",
+   "opacity_white": "Opaque per two owners and one blogger try-on (first pass).",
+   "wash": "CNN Underscored: unchanged after laundering; a daily wearer reports no shrink; brand says machine wash cold, lay flat.",
+   "garment_dyed": null,
+   "sources": [
+    "https://leset.com/products/the-margo-white",
+    "https://www.shopbop.com/margo-leset/vp/v=1/1582252697.htm",
+    "https://amp.cnn.com/cnn/cnn-underscored/reviews/best-white-t-shirts-for-women",
+    "https://thebestedit.substack.com/p/asking-cool-girls-about-their-white",
+    "https://thingtesting.com/brands/leset/products/79910"
+   ]
+  }
+ },
+ "Jenni Kayne": {
+  "Slim Tee": {
+   "gsm": null,
+   "weight_note": "Lightweight (brand).",
+   "yarn": "Slub (first pass, from colourway page)",
+   "knit": "Jersey",
+   "fiber": "100% cotton",
+   "made_in": "Los Angeles, USA",
+   "opacity_white": "Slightly see-through in white per three reviewers (first pass).",
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://www.jennikayne.com/products/slim-tee-white",
+    "https://www.jennikayne.com/products/cotton-slim-tee-pale-yellow"
+   ]
+  },
+  "Vintage Pocket Tee": {
+   "gsm": null,
+   "weight_note": "Reviewers call it substantial; no figure.",
+   "yarn": null,
+   "knit": "Jersey",
+   "fiber": "100% cotton",
+   "made_in": "USA",
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://www.jennikayne.com/products/vintage-pocket-tee-white"
+   ]
+  }
+ },
+ "James Perse": {
+  "Vintage Little Boy Tee": {
+   "gsm": null,
+   "weight_note": "Midweight per description; product tag says lightweight jersey (conflict).",
+   "yarn": "Combed (brand tag: 100% combed cotton knit)",
+   "knit": "Jersey",
+   "fiber": "100% cotton",
+   "made_in": "USA per Selfridges; brand silent",
+   "opacity_white": "Conflicting: Who What Wear lists the Vintage Boy as non-sheer; Selfridges calls a variant nearly sheer.",
+   "wash": null,
+   "garment_dyed": true,
+   "sources": [
+    "https://www.jamesperse.com/products/vintage-little-boy-tee-white",
+    "https://www.selfridges.com/CA/en/product/james-perse-little-boy-cotton-jersey-t-shirt_R03832879",
+    "https://www.whowhatwear.com/non-see-though-white-t-shirts"
+   ]
+  },
+  "Vintage Boxy Tee": {
+   "gsm": null,
+   "weight_note": "Midweight (brand); one colourway lightweight.",
+   "yarn": null,
+   "knit": "Jersey",
+   "fiber": "100% cotton",
+   "made_in": "USA (brand)",
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": true,
+   "sources": [
+    "https://www.jamesperse.com/products/vintage-boxy-tee-white"
+   ]
+  }
+ },
+ "Vince": {
+  "Pima Cotton Crewneck T-Shirt": {
+   "gsm": null,
+   "weight_note": "Lightweight per reviewers.",
+   "yarn": "Pima",
+   "knit": "Jersey",
+   "fiber": "100% pima cotton",
+   "made_in": "Imported (country not stated)",
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://www.nordstrom.com/s/vince-pima-cotton-crewneck-t-shirt/7608721"
+   ]
+  },
+  "Essential Crewneck Pima T-Shirt": {
+   "gsm": null,
+   "weight_note": "Lightweight.",
+   "yarn": "Pima",
+   "knit": "Jersey",
+   "fiber": "100% pima cotton",
+   "made_in": "Peru",
+   "opacity_white": "Not see-through per one reviewer.",
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://www.nordstrom.com/s/essential-crewneck-pima-cotton-t-shirt/7558035",
+    "https://www.shopbop.com/essential-crew-vince/vp/v=1/1594306199.htm"
+   ]
+  }
+ },
+ "Sunspel": {
+  "Women's Classic T-shirt (WTSH0032)": {
+   "gsm": null,
+   "weight_note": "Light, fine jersey. Garment weight 95 g for XXS to L (brand variant data; not rounded, so likely a real garment weight). Gear Patrol estimates the men's Classic at about 4 oz.",
+   "yarn": "Supima extra-long staple, two-fold (first-pass brand read; current US page names Supima ELS but not two-fold)",
+   "knit": null,
+   "fiber": "100% Supima cotton, single California farm",
+   "made_in": "England (Sunspel factory, Long Eaton)",
+   "opacity_white": "Slightly sheer: one reviewer (men's Classic) and Gear Patrol (slight transparency in some light).",
+   "wash": "Gentle 30C, no tumble dry (brand). One owner reports a hole at the shoulder seam over time (men's).",
+   "garment_dyed": null,
+   "sources": [
+    "https://us.sunspel.com/products/womens-cotton-t-shirt-in-white-wtsh0032",
+    "https://www.sunspel.com/uk/womens-cotton-t-shirt-in-white-wtsh0032.html",
+    "https://www.gearpatrol.com/style/best-white-t-shirts/",
+    "https://ensemblemagazine.co.nz/articles/best-white-tshirts"
+   ]
+  }
+ },
+ "Frame": {
+  "The Baby Tee": {
+   "gsm": null,
+   "weight_note": "Light jersey.",
+   "yarn": "Supima (current); earlier version plain cotton",
+   "knit": "Jersey",
+   "fiber": "100% Supima cotton",
+   "made_in": "Peru (John Lewis, Nordstrom Rack)",
+   "opacity_white": "Mixed: John Lewis slightly sheer; one owner very see-through; two owners not sheer.",
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://www.modaoperandi.com/women/p/frame-denim/the-baby-tee/676050",
+    "https://www.johnlewis.com/frame-the-baby-t-shirt/white/p114792874",
+    "https://www.nordstromrack.com/s/frame-the-baby-tee/8582630"
+   ]
+  },
+  "Le Mid Rise V-Neck Tee": {
+   "gsm": null,
+   "weight_note": "Light, drapey.",
+   "yarn": "Pima",
+   "knit": "Jersey",
+   "fiber": "100% pima cotton",
+   "made_in": "Imported; one Dec 2024 reviewer says production moved from Peru to China",
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://www.nordstromrack.com/s/frame-le-mid-rise-v-neck-t-shirt/5351679"
+   ]
+  }
+ },
+ "Re/Done": {
+  "Hanes 1960s Slim Tee": {
+   "gsm": 229,
+   "weight_note": "6.5 to 7 oz (brand); gsm converted at midpoint assuming oz per sq yd (about 220 to 237).",
+   "yarn": "Combed",
+   "knit": "Jersey (not stated)",
+   "fiber": "100% combed cotton",
+   "made_in": "USA (knitted and sewn)",
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://shopredone.com/products/the-1960s-slim-tee-optic-white"
+   ]
+  },
+  "Hanes 1950s Boxy Tee": {
+   "gsm": null,
+   "weight_note": "Lightweight (Shopbop).",
+   "yarn": null,
+   "knit": "Jersey",
+   "fiber": "70% cotton, 30% recycled cotton (brand); Shopbop says 100% cotton",
+   "made_in": "USA",
+   "opacity_white": "Semi-sheer per Moda Operandi.",
+   "wash": "One buyer says it changed after one wash; one long-term owner says it keeps its shape; wash cold, low dry.",
+   "garment_dyed": null,
+   "sources": [
+    "https://shopredone.com/collections/re-done-tees/products/the-1950s-boxy-tee-optic-white",
+    "https://www.shopbop.com/1950s-boxy-tee-re-done/vp/v=1/1596375439.htm"
+   ]
+  }
+ },
+ "Éterne": {
+  "Fitted Crewneck Short Sleeve T-Shirt": {
+   "gsm": null,
+   "weight_note": "Light.",
+   "yarn": null,
+   "knit": "Jersey",
+   "fiber": "50% cotton, 50% modal (FWRD shows all-modal for one colourway)",
+   "made_in": "USA",
+   "opacity_white": "Bra straps show per one Thingtesting owner (first-pass follow-up).",
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://eterne.com/products/fitted-crewneck-short-sleeve-t-shirt-1"
+   ]
+  },
+  "Short Sleeve Boxy Tee": {
+   "gsm": null,
+   "weight_note": "Light.",
+   "yarn": null,
+   "knit": "Jersey",
+   "fiber": "50% cotton, 50% modal",
+   "made_in": "USA",
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://www.modaoperandi.com/women/p/e-terne/cb3029-03-short-sleeve-boxy-tee/737262"
+   ]
+  }
+ },
+ "Jil Sander+": {
+  "3-Pack Short-Sleeved T-Shirt Set": {
+   "gsm": null,
+   "weight_note": "Midweight and stretchy (Selfridges, men's/unisex pack listing).",
+   "yarn": null,
+   "knit": "Jersey, ribbed crew",
+   "fiber": "100% organic cotton (Selfridges, Mr Porter); US women's page says cotton",
+   "made_in": "Portugal (US women's page); END. lists Italy for the men's pack",
+   "opacity_white": "Looks opaque in brand photos (proxy only).",
+   "wash": "Hand wash cold (Selfridges).",
+   "garment_dyed": null,
+   "sources": [
+    "https://www.jilsander.com/en-us/3-pack-short-sleeved-t-shirt-set/J02GC0161J45048100.html",
+    "https://www.selfridges.com/IT/en/cat/jil-sander-logo-patch-regular-fit-organic-cotton-jersey-t-shirt-pack-of-three_R04099599/"
+   ]
+  }
+ },
+ "The Row": {
+  "Wesler T-shirt": {
+   "gsm": null,
+   "weight_note": "Midweight (FWRD).",
+   "yarn": null,
+   "knit": "Jersey with slight stretch; French seam down the back",
+   "fiber": "100% cotton",
+   "made_in": "Conflicting: USA (Mytheresa) vs Italy (FWRD, italist)",
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/the-row-wesler-cotton-jersey-t-shirt-white-p00532416",
+    "https://www.fwrd.com/product-the-row-wesler-tshirt-in-light-sepia/TERX-WS291/?d=Womens"
+   ]
+  }
+ },
+ "Khaite": {
+  "Mae T-shirt": {
+   "gsm": null,
+   "weight_note": null,
+   "yarn": null,
+   "knit": "Jersey; fine 1x1 rib collar",
+   "fiber": "100% cotton",
+   "made_in": "Portugal (Mytheresa)",
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://www.mytheresa.com/hk/en/women/khaite-mae-cotton-jersey-t-shirt-white-p00632005",
+    "https://khaite.com/search/suggest.json?q=mae%20t-shirt&resources[type]=product&resources[limit]=5"
+   ]
+  },
+  "Emmylou T-shirt": {
+   "gsm": null,
+   "weight_note": null,
+   "yarn": null,
+   "knit": "Jersey",
+   "fiber": "100% cotton",
+   "made_in": null,
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": true,
+   "sources": [
+    "https://khaite.com/products/emmylou-tee-shirt-in-white"
+   ]
+  }
+ },
+ "Toteme": {
+  "Classic tee": {
+   "gsm": null,
+   "weight_note": "Light washed jersey (brand).",
+   "yarn": "Lenzing lyocell blended with organic cotton",
+   "knit": "Jersey",
+   "fiber": "67% Lenzing lyocell, 33% organic (OCS) cotton",
+   "made_in": "Portugal (Texmade-Têxteis Lda)",
+   "opacity_white": null,
+   "wash": "Machine wash 30C (brand).",
+   "garment_dyed": null,
+   "sources": [
+    "https://toteme.com/en-us/products/classic-tee-white"
+   ]
+  }
+ },
+ "Brunello Cucinelli": {
+  "Cotton jersey T-shirt (plain crew)": {
+   "gsm": null,
+   "weight_note": "Lightweight (brand).",
+   "yarn": null,
+   "knit": "Jersey, ribbed crew",
+   "fiber": "100% cotton",
+   "made_in": "Italy (Solomeo)",
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://shop.brunellocucinelli.com/en-cl/women/ready-to-wear/t-shirts-tops/cotton-jersey-t-shirt-261M0T81BG200C6159.html"
+   ]
+  }
+ },
+ "Loro Piana": {
+  "Levo T-shirt": {
+   "gsm": null,
+   "weight_note": "Lightweight with a sheen (brand).",
+   "yarn": null,
+   "knit": "Jersey, ribbed crew",
+   "fiber": "60% silk, 40% cotton",
+   "made_in": "Italy",
+   "opacity_white": null,
+   "wash": null,
+   "garment_dyed": null,
+   "sources": [
+    "https://us.loropiana.com/en/woman/effortless-through-every-journey/levo-t-shirt-FRW1634_W000.html"
+   ]
+  }
+ }
+}

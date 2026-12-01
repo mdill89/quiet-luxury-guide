@@ -1,0 +1,1048 @@
+{
+ "checked": "2026-12-01",
+ "items": [
+  {
+   "cat": "trousers",
+   "b": "Stella McCartney",
+   "n": "Wool and silk wide-leg pants",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide",
+   "hem": "finished",
+   "smallest_size": "IT 34",
+   "petite_option": null,
+   "fit": "True to size; non-stretch; rise listed as both mid and high.",
+   "model": "180 cm, IT 38",
+   "alteration": "moderate",
+   "alter_note": "Plain wide hem can be taken up; no inseam published so measure before ordering.",
+   "note": "Mytheresa lists IT 34 (US 00) to IT 50; no inseam or length published.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/stella-mccartney-wool-and-silk-wide-leg-pants-brown-p01210000"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "trousers",
+   "b": "The Frankie Shop",
+   "n": "Bea pleated suit pants",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight, pleated, cropped",
+   "hem": "finished",
+   "smallest_size": null,
+   "petite_option": null,
+   "fit": "True to size; relaxed fit, ultra-high pleated waistband; light stretch.",
+   "model": "180 cm, size S",
+   "alteration": "easy",
+   "alter_note": "Plain hem; already cropped, so often needs little or no shortening.",
+   "note": "Moda Operandi pages (737491, 554494) publish no inseam or size chart. The 28 in inseam in prior notes was not confirmed in sources read.",
+   "sources": [
+    "https://www.modaoperandi.com/women/p/the-frankie-shop/bea-suit-pants/737491",
+    "https://www.modaoperandi.com/women/p/the-frankie-shop/bea-suit-pants/554494",
+    "https://www.mytheresa.com/en-us/frankie-shop-bea-high-rise-straight-pants-1527638.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "trousers",
+   "b": "The Frankie Shop",
+   "n": "Layton pleated wool-blend suit pants",
+   "length_cm": null,
+   "inseam_in": [
+    33
+   ],
+   "rise_in": 13,
+   "leg": "wide, pleated",
+   "hem": "finished",
+   "smallest_size": "XS",
+   "petite_option": null,
+   "fit": "True to size; relaxed fit.",
+   "model": "180 cm, size S",
+   "alteration": "moderate",
+   "alter_note": "Plain hem; taking up several inches narrows the visual break but keeps the wide line.",
+   "note": "Moda Operandi chart: XS inseam 33 in, rise 13 in, leg opening 17 in; L inseam 35 in, rise 14 in. Inseam grows with size.",
+   "sources": [
+    "https://www.modaoperandi.com/women/p/the-frankie-shop/layton-wool-blend-suit-pants/554500"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "trousers",
+   "b": "Reiss",
+   "n": "Whitley wool-blend wide-leg trouser",
+   "length_cm": null,
+   "inseam_in": [
+    31
+   ],
+   "rise_in": 10.5,
+   "leg": "wide",
+   "hem": "finished",
+   "smallest_size": "US 0",
+   "petite_option": null,
+   "fit": "Oversized; true to size for most, about a quarter say large.",
+   "model": "5'11\", size 6",
+   "alteration": "easy",
+   "alter_note": "Wide plain hem; simple to shorten. RTR renters often found it long.",
+   "note": "Rent the Runway: inseam 31 in, rise 10.5 in, leg opening 21.5 in; sizes 0 to 14. Length feedback: 50 just right, 43 long, 9 short. John Lewis page failed to load.",
+   "sources": [
+    "https://www.renttherunway.com/shop/designers/reiss/whitley_trouser"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "trousers",
+   "b": "Vince",
+   "n": "Ivy Pleated Pant",
+   "length_cm": 90.2,
+   "length_from": "waist",
+   "length_size": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "pleated, cropped",
+   "hem": "finished",
+   "smallest_size": "XS",
+   "petite_option": null,
+   "fit": "Mostly true to size; nearly as many renters say large.",
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Fully lined crepe with plain hem; shortening is routine, lining must be taken up too.",
+   "note": "Rent the Runway: 35.5 in waist to hem (size not stated). Sizes XS to L. Fit votes: 15 true, 14 large, 2 small.",
+   "sources": [
+    "https://www.renttherunway.com/shop/designers/vince/ivy_pleated_pants"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "trousers",
+   "b": "Vince",
+   "n": "Drop Waist Pleated Trouser",
+   "length_cm": null,
+   "inseam_in": [
+    32
+   ],
+   "rise_in": 11.5,
+   "leg": "pleated, wide",
+   "hem": "finished",
+   "smallest_size": "US 0",
+   "petite_option": null,
+   "fit": "Brand says true to size; low-slung drop waist.",
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Plain hem on a pleated trouser; straightforward to shorten.",
+   "note": "Nordstrom Rack: 32 in inseam, 11 1/2 in front rise, measured on size 4. RTR (same style): inseam 32 in, rise 12 in, leg opening 21 in, sizes 0 to 16, Long length exists (model in 2 Long); 10 of 21 length votes say long.",
+   "sources": [
+    "https://www.nordstromrack.com/s/vince-drop-waist-pleated-trouser/9144218",
+    "https://www.renttherunway.com/shop/designers/vince/drop_waist_pleated_pants"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "trousers",
+   "b": "Vince",
+   "n": "High Waist Wide Leg Trouser",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide",
+   "hem": "finished",
+   "smallest_size": null,
+   "petite_option": null,
+   "fit": "Brand says true to size; one reviewer says slightly large.",
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Plain hem on a creased wide leg; straightforward to shorten.",
+   "note": "Nordstrom page lists no inseam, rise or sizes.",
+   "sources": [
+    "https://www.nordstrom.com/s/vince-high-waist-wide-leg-trouser/8938064"
+   ],
+   "confidence": "low"
+  },
+  {
+   "cat": "denim",
+   "b": "Khaite",
+   "n": "Danielle Jean (Prescott), rigid 100% cotton",
+   "length_cm": null,
+   "inseam_in": [
+    33
+   ],
+   "rise_in": 11.5,
+   "leg": "high-rise stovepipe, slight bootcut",
+   "hem": "finished",
+   "smallest_size": "23",
+   "petite_option": null,
+   "fit": "Runs small; size up. Rigid, relaxes with wear.",
+   "model": "5'10\", size 26",
+   "alteration": "moderate",
+   "alter_note": "Rigid denim; hem can be reworked but the slight flare is lost when shortened a lot.",
+   "note": "Khaite chart: 33 in inseam in every size 23 to 32; rise 11 1/2 in (size 23) to 13 3/4 in (size 32). rise_in is size 23.",
+   "sources": [
+    "https://khaite.com/collections/denim/products/danielle-jean-in-prescott"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "denim",
+   "b": "Khaite",
+   "n": "Kerrie Jean (Benson), rigid mid-rise barrel/bowed wide leg",
+   "length_cm": null,
+   "inseam_in": [
+    29
+   ],
+   "rise_in": 9.25,
+   "leg": "bowed / barrel wide leg",
+   "hem": "finished",
+   "smallest_size": "23",
+   "petite_option": null,
+   "fit": "True to size; mid rise, curved inseam, rigid cotton.",
+   "model": "5'10\", size 26",
+   "alteration": "hard",
+   "alter_note": "Curved barrel leg changes shape if shortened; best bought where length already works.",
+   "note": "Khaite: 29 in inseam in every size 23 to 32; rise 9 1/4 in (size 23) to 11 1/2 in (size 32). rise_in is size 23.",
+   "sources": [
+    "https://khaite.com/collections/denim/products/kerrie-jean-in-benson"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "denim",
+   "b": "Khaite",
+   "n": "Danielle Stretch Jean (Benson), high-rise stovepipe",
+   "length_cm": null,
+   "inseam_in": [
+    33
+   ],
+   "rise_in": 10.75,
+   "leg": "stovepipe, slight bootcut",
+   "hem": "finished",
+   "smallest_size": "23",
+   "petite_option": null,
+   "fit": "Runs small; size up. Stretch denim (2% elastane).",
+   "model": "5'10\", size 26",
+   "alteration": "moderate",
+   "alter_note": "Hem can be shortened; keep original hem if possible to preserve the finish.",
+   "note": "Khaite chart: 33 in inseam all sizes; rise 10 3/4 in (23) to 13 in (32). rise_in is size 23.",
+   "sources": [
+    "https://khaite.com/products/danielle-jean-in-benson"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "denim",
+   "b": "Citizens of Humanity",
+   "n": "Daphne Crop High Rise Stovepipe (Checkmate)",
+   "length_cm": null,
+   "inseam_in": [
+    26.5
+   ],
+   "rise_in": 11.5,
+   "leg": "cropped stovepipe",
+   "hem": "raw",
+   "smallest_size": null,
+   "petite_option": "Cropped inseam; full-length Daphne also sold",
+   "fit": "True to size per brand; ease through thigh.",
+   "model": "5'10\", size 27",
+   "alteration": "easy",
+   "alter_note": "Raw hem can be recut shorter with little visible change.",
+   "note": "Peppercorn colour page: inseam 26 1/2 in, rise 11 1/2 in, leg opening 15 in. Same pattern as Checkmate.",
+   "sources": [
+    "https://citizensofhumanity.com/collections/straight-narrow/products/daphne-crop-high-rise-stovepipe-in-peppercorn"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "denim",
+   "b": "Citizens of Humanity",
+   "n": "Annina High Waist Wide Leg",
+   "length_cm": null,
+   "inseam_in": [
+    28,
+    30,
+    33
+   ],
+   "rise_in": 11.25,
+   "leg": "wide / ultra-relaxed",
+   "hem": null,
+   "smallest_size": "22",
+   "petite_option": "Petite 28 in inseam version",
+   "fit": "Non-stretch, relaxed; brand and RTR say size down if between.",
+   "model": "5'10\", size 27",
+   "alteration": "easy",
+   "alter_note": "Wide straight leg; standard hem shortening, or buy the 28 in petite inseam.",
+   "note": "Brand site (30 in Tularosa): inseam 30 in, rise 11 1/4 in, leg opening 20 1/2 in, sizes 22 to 34; links petite 28 in and longer 33 in versions. RTR 30 in version: rise 11.5 in, sizes 24 to 32; length votes 18 right, 11 short, 6 long.",
+   "sources": [
+    "https://citizensofhumanity.com/products/annina-high-rise-wide-leg-30-tularosa",
+    "https://www.renttherunway.com/shop/designers/citizens_of_humanity/annina_high_rise_wide_leg_jeans"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "denim",
+   "b": "Re/Done",
+   "n": "90s High Rise Loose",
+   "length_cm": null,
+   "inseam_in": [
+    32
+   ],
+   "rise_in": 10.5,
+   "leg": "loose straight",
+   "hem": null,
+   "smallest_size": "23",
+   "petite_option": null,
+   "fit": "Relaxed, loose; non-stretch heavyweight denim.",
+   "model": "5'11\", size 25",
+   "alteration": "moderate",
+   "alter_note": "Hem can be shortened; original hem release or chain-stitch keeps the look.",
+   "note": "Shopbop chart: inseam 32 in all sizes, rise 10.5 in (23) to 12.8 in (32), leg opening 16.6 to 18.3 in. Model-measure section lists 31 in inseam on size 26 (conflict).",
+   "sources": [
+    "https://www.shopbop.com/90s-high-rise-loose-re/vp/v=1/1505806027.htm"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "denim",
+   "b": "Levi's Made in Japan",
+   "n": "Made in Japan Barrel Women's Jeans",
+   "length_cm": null,
+   "inseam_in": [
+    24
+   ],
+   "rise_in": 12.5,
+   "leg": "barrel, curved",
+   "hem": "raw",
+   "smallest_size": null,
+   "petite_option": null,
+   "fit": "Relaxed seat and thigh, wide curved leg.",
+   "model": "5'9\", size 28",
+   "alteration": "not advised",
+   "alter_note": "Cut-off hem on a curved barrel leg; shortening distorts the shape.",
+   "note": "Levi's: 24 in inseam, 12 1/2 in rise, 18.75 in leg opening, measured on size 27; cut-off ankle hem.",
+   "sources": [
+    "https://www.levi.com/US/en_US/made-in-japan/made-in-japan/made-in-japan-barrel-womens-jeans/p/A58890005"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "denim",
+   "b": "Agolde",
+   "n": "90's Pinch Waist High Rise Straight (Stage, rigid)",
+   "length_cm": null,
+   "inseam_in": [
+    29.5
+   ],
+   "rise_in": 12.75,
+   "leg": "straight",
+   "hem": null,
+   "smallest_size": "23",
+   "petite_option": null,
+   "fit": "Brand says true to size; rigid cotton.",
+   "model": "5'9\", size 27",
+   "alteration": "easy",
+   "alter_note": "Straight leg; standard denim hem shortening.",
+   "note": "Agolde: inseam 29 1/2 in, rise 12 3/4 in, leg opening 15 1/2 in; sizes 23 to 34.",
+   "sources": [
+    "https://agolde.com/products/90s-pinch-waist-high-rise-straight-stage"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "denim",
+   "b": "Toteme",
+   "n": "Classic Cut high-rise straight-leg organic jeans",
+   "length_cm": null,
+   "inseam_in": [
+    32
+   ],
+   "rise_in": null,
+   "leg": "straight, oversized",
+   "hem": "raw",
+   "smallest_size": null,
+   "petite_option": null,
+   "fit": "Designed oversized; take usual size, or one down for neater fit.",
+   "model": "175 cm, size 26",
+   "alteration": "easy",
+   "alter_note": "Raw hem; can be recut shorter with no finish to match.",
+   "note": "Incu lists Classic Cut Jean 32 in inseam with cropped raw hems; rigid denim relaxes almost a full size. Net-a-Porter US page unavailable, no data.",
+   "sources": [
+    "https://incu.com/products/222-235485-blu",
+    "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/classic-high-rise-straight-leg-organic-jeans/32027475399404840"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "denim",
+   "b": "The Row",
+   "n": "Carlyl Jean (mid-rise slim straight), indigo/black",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "slim straight, full length",
+   "hem": null,
+   "smallest_size": "23",
+   "petite_option": null,
+   "fit": "Mid rise at natural waist; The Row pants often run large.",
+   "model": "5'11\", size 26 (La Garconne)",
+   "alteration": "easy",
+   "alter_note": "Slim straight leg; standard hem shortening.",
+   "note": "The Row site: sizes 23 to 32, full-length, no inseam. La Garconne: sizes 24 to 29. A petite owner (5'4\", size 23) says The Row pants run very large.",
+   "sources": [
+    "https://www.therow.com/products/carlyl-jean-indigo",
+    "https://lagarconne.com/products/fw25tr043-the-row-carlyl-jean",
+    "https://helenabyrne.substack.com/p/a-guide-to-the-row-denim"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "denim",
+   "b": "The Row",
+   "n": "Riaco Jean (mid-rise cropped straight), white/blue",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight, cropped",
+   "hem": null,
+   "smallest_size": "23",
+   "petite_option": null,
+   "fit": "Runs large; size down one. Non-stretch.",
+   "model": "175 cm, size 24",
+   "alteration": "moderate",
+   "alter_note": "Straight leg hems easily but it is already cropped; check length first.",
+   "note": "Mytheresa: no inseam published; sizes 23 to 32. Owner review (5'4\"): about 26 in inseam, works with flats; a slightly longer version has been released.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/the-row-riaco-mid-rise-straight-jeans-white-p01221585",
+    "https://helenabyrne.substack.com/p/a-guide-to-the-row-denim"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "denim",
+   "b": "The Row",
+   "n": "Eglitta Jean (mid-rise wide leg), blue",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide",
+   "hem": null,
+   "smallest_size": "US 0",
+   "petite_option": null,
+   "fit": "Runs large; size down one. Non-stretch.",
+   "model": "178 cm, US 2",
+   "alteration": "moderate",
+   "alter_note": "Very full wide leg can be shortened; volume stays the same, so proportion is the issue.",
+   "note": "Mytheresa: no inseam; US 0 to 14. Petite owner (5'4\") found the volume overwhelming and shortening.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/the-row-eglitta-mid-rise-wide-leg-jeans-blue-p00741441",
+    "https://helenabyrne.substack.com/p/a-guide-to-the-row-denim"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "denim",
+   "b": "Celine",
+   "n": "Straight Jeans 001 in cotton denim (Glacier Blue), mid-rise straight",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "smallest_size": "24",
+   "petite_option": null,
+   "fit": "Classic fit; mid rise; true to size.",
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Classic straight leg; standard hem shortening.",
+   "note": "Celine page: sizes 24 to 31; no measurements on page.",
+   "sources": [
+    "https://www.celine.com/en-us/women/ready-to-wear/jeans/straight-jeans-001-in-cotton-denim-RP0Z7789D.GNQ2.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "denim",
+   "b": "Celine",
+   "n": "Highwaisted Boyfriend Jeans (Glacier Blue)",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "loose straight",
+   "hem": null,
+   "smallest_size": "24",
+   "petite_option": null,
+   "fit": "Large fit by design; size down one for closer fit.",
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Loose straight leg; standard hem shortening.",
+   "note": "Celine page: sizes 24 to 32; no measurements.",
+   "sources": [
+    "https://www.celine.com/en-us/women/ready-to-wear/jeans/highwaisted-boyfriend-jeans-RP0HY789D.GNQ2.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "denim",
+   "b": "Celine",
+   "n": "Jolene Jeans in cotton denim (Union Wash), mid-rise wide leg",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide (24S calls it flared)",
+   "hem": null,
+   "smallest_size": "24",
+   "petite_option": null,
+   "fit": "Classic fit; true to size.",
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Wide or flared leg can be shortened; flare shape shifts if a lot is removed.",
+   "note": "Celine page: sizes 24 to 33; no measurements. 24S lists Jolene (charcoal) as flared, true to size.",
+   "sources": [
+    "https://www.celine.com/en-us/women/ready-to-wear/jeans/jolene-jeans-in-cotton-denim-RP055930F.07UW.html",
+    "https://www.24s.com/en-us/jolene-jeans-in-charcoal-wash-denim-celine_CELA2725GRYXT1AA00"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "denim",
+   "b": "Brunello Cucinelli",
+   "n": "Monili straight jeans, blue, mid-rise with elasticated waistband",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "smallest_size": "IT 34",
+   "petite_option": null,
+   "fit": "True to size; elasticated waist, non-stretch fabric.",
+   "model": "178 cm, IT 38",
+   "alteration": "easy",
+   "alter_note": "Straight leg; standard hem shortening.",
+   "note": "Mytheresa: IT 34 / US 00 to IT 54 / US 18; no measurements.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/brunello-cucinelli-straight-jeans-blue-p01259010"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "denim",
+   "b": "Brunello Cucinelli",
+   "n": "Monili wide-leg jeans, Grey Sand",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide",
+   "hem": null,
+   "smallest_size": "IT 34",
+   "petite_option": null,
+   "fit": "True to size; non-stretch.",
+   "model": "175 cm, IT 40",
+   "alteration": "easy",
+   "alter_note": "Wide leg; plain hem shortening.",
+   "note": "Mytheresa: IT 34 / US 00 to IT 52 / US 16; no measurements.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-wide-leg-jeans-grey-p01274041"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "denim",
+   "b": "Brunello Cucinelli",
+   "n": "Straight jeans, mid-rise, blue",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "smallest_size": null,
+   "petite_option": null,
+   "fit": "True to size; 1% elastane but listed non-stretch.",
+   "model": "178 cm, IT 40",
+   "alteration": "easy",
+   "alter_note": "Straight leg; standard hem shortening.",
+   "note": "Mytheresa: no measurements; size range not shown.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/brunello-cucinelli-straight-jeans-blue-p01143622"
+   ],
+   "confidence": "low"
+  },
+  {
+   "cat": "denim",
+   "b": "Paige",
+   "n": "Cameron Ankle (seamed belt loops)",
+   "length_cm": null,
+   "inseam_in": [
+    28
+   ],
+   "rise_in": 11.5,
+   "leg": "ankle, wide-ish straight (19.5 in opening)",
+   "hem": null,
+   "smallest_size": "24",
+   "petite_option": null,
+   "fit": "Mostly true to size; some find the waist small.",
+   "model": "5'9\", size 27",
+   "alteration": "easy",
+   "alter_note": "Ankle inseam; standard hem shortening if needed.",
+   "note": "Rent the Runway: inseam 28 in, rise 11.5 in, leg opening 19.5 in; sizes 24 to 32. Fit votes 37 true, 9 small, 5 large.",
+   "sources": [
+    "https://www.renttherunway.com/shop/designers/paige/cameron_ankle_seamed_beltloops_jeans"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "denim",
+   "b": "Frame",
+   "n": "The Cigarette (Regent), low-rise slim straight",
+   "length_cm": null,
+   "inseam_in": [
+    28.5
+   ],
+   "rise_in": 9,
+   "leg": "slim straight, ankle",
+   "hem": null,
+   "smallest_size": "23",
+   "petite_option": "Regular and Long lengths; no petite",
+   "fit": "True to size; low rise; comfort stretch.",
+   "model": "5'8\", size 24",
+   "alteration": "easy",
+   "alter_note": "Slim straight ankle length; easy hem.",
+   "note": "Frame: 28.5 in inseam, 9 in front rise, 16.5 in leg opening; Long variant listed (sold out).",
+   "sources": [
+    "https://frame-store.com/products/the-cigarette-1048889-regn"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "denim",
+   "b": "Frame",
+   "n": "Le Slim Palazzo, high-rise wide leg",
+   "length_cm": null,
+   "inseam_in": [
+    31
+   ],
+   "rise_in": 11,
+   "leg": "wide, pressed crease",
+   "hem": null,
+   "smallest_size": "23",
+   "petite_option": "Cropped Le Slim Palazzo versions exist",
+   "fit": "Mostly true to size; a few say small.",
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Pressed crease must be re-set after shortening; otherwise plain wide hem.",
+   "note": "RTR (Le Slim Palazzo): inseam 31 in, rise 11 in, leg opening 22.5 in, sizes 24 to 32; length votes 10 short, 5 right, 5 long. NAP: sizes 23 to 33, no measurements. Wash may differ from RTR version.",
+   "sources": [
+    "https://www.renttherunway.com/shop/designers/frame/le_slim_palazzo_jeans",
+    "https://www.net-a-porter.com/en-us/shop/product/frame/clothing/wide-leg/le-slim-palazzo-high-rise-wide-leg-jeans/1647597354414910"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "denim",
+   "b": "Still Here",
+   "n": "Side-adjuster wide/barrel jean",
+   "length_cm": null,
+   "inseam_in": [
+    29.5
+   ],
+   "rise_in": 11.5,
+   "leg": "straight (per Shopbop)",
+   "hem": null,
+   "smallest_size": "23",
+   "petite_option": null,
+   "fit": "Brand says runs large; size down.",
+   "model": "5'9\", size 25",
+   "alteration": "moderate",
+   "alter_note": "Straight leg hems easily; any curved or barrel shaping would be affected.",
+   "note": "Shopbop Childhood Jean (Milk): inseam 29.5 in, rise 11.5 in, leg opening 14.5 in on size 25. Shopbop calls the leg straight, not barrel; confirm this is the intended style.",
+   "sources": [
+    "https://www.shopbop.com/childhood-milk-still-here/vp/v=1/1586573609.htm"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "denim",
+   "b": "A.P.C.",
+   "n": "New Sailor Jeans, straight cropped",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight, 7/8 crop, slight flare at hem",
+   "hem": null,
+   "smallest_size": "24",
+   "petite_option": null,
+   "fit": "True to size; high rise, envelops the hips.",
+   "model": "175 cm, size 26",
+   "alteration": "moderate",
+   "alter_note": "Cropped with a slightly flared hem; shortening reduces the flare.",
+   "note": "A.P.C. US and Incu give no inseam. Incu sizes 24 to 32.",
+   "sources": [
+    "https://www.apc-us.com/collections/women-jeans/products/new-sailor-jeans-cohtd-f09131_ial",
+    "https://www.incu.com/products/jean-new-sailor-ial-washed-indigo-cohtd-f09131ial-ind"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "denim",
+   "b": "A.P.C.",
+   "n": "Women's Standard Jeans, raw indigo selvedge",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight, fitted",
+   "hem": null,
+   "smallest_size": null,
+   "petite_option": null,
+   "fit": "Low rise, straight fitted cut; brand calls it unisex.",
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Raw selvedge; wash first, then hem, since rigid denim can shrink in length.",
+   "note": "A.P.C. US page (Petit Standard W) lists low rise, unisex, no measurements; prior note of high rise conflicts. Shopbop Petit Standard is a men's listing (35 in inseam, 10 in rise on men's 32), not usable for women's sizing.",
+   "sources": [
+    "https://www.apc-us.com/products/petit-standard-w-cozzi-m09002_iai",
+    "https://www.shopbop.com/petit-standard-indigo-jean-apc/vp/v=1/1575500236.htm"
+   ],
+   "confidence": "low"
+  },
+  {
+   "cat": "denim",
+   "b": "Saint Laurent",
+   "n": "Faded straight jeans, mid-rise straight",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "smallest_size": "24",
+   "petite_option": null,
+   "fit": "Runs small; Mytheresa advises two sizes up. Non-stretch.",
+   "model": "178 cm, size 28",
+   "alteration": "easy",
+   "alter_note": "Straight leg; standard hem shortening.",
+   "note": "Matched to Mytheresa Faded straight jeans p01128222 (GB page); smallest size uncertain, selector appears to start at 24.",
+   "sources": [
+    "https://www.mytheresa.com/gb/en/women/saint-laurent-faded-straight-jeans-blue-p01128222"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "denim",
+   "b": "Saint Laurent",
+   "n": "V-Waist wide-leg jeans, 50s Blue",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide, baggy",
+   "hem": null,
+   "smallest_size": "24",
+   "petite_option": null,
+   "fit": "True to size; non-stretch; high rise with V-cut waist.",
+   "model": "178 cm, size 26",
+   "alteration": "moderate",
+   "alter_note": "Wide baggy leg can be shortened; heavy volume may still overwhelm.",
+   "note": "Mytheresa: sizes 24 to 31; no measurements.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/saint-laurent-v-waist-wide-leg-jeans-blue-p01078581"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "denim",
+   "b": "Saint Laurent",
+   "n": "'70s jeans, Dark Night Blue Rinse, slight bootcut",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "slight bootcut",
+   "hem": null,
+   "smallest_size": "24",
+   "petite_option": null,
+   "fit": "True to size; non-stretch; rise listed as mid and high.",
+   "model": "175 cm, size 25",
+   "alteration": "moderate",
+   "alter_note": "Bootcut flare narrows if much length is removed.",
+   "note": "Mytheresa: sizes 24 to 32; no measurements.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/saint-laurent-70s-straight-jeans-blue-p01207092"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "denim",
+   "b": "Rag & Bone",
+   "n": "Harlow Ankle Straight, Flexi Denim",
+   "length_cm": null,
+   "inseam_in": [
+    28.5
+   ],
+   "rise_in": 10,
+   "leg": "ankle straight, gently tapered",
+   "hem": null,
+   "smallest_size": "23",
+   "petite_option": "Brand says ankle length suits 5'4\" and under",
+   "fit": "Fitted thigh, gentle taper; high stretch.",
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Stretch ankle straight; easy hem if needed.",
+   "note": "Rag & Bone: inseam 28.5 in, rise 10 in, leg opening 15.25 in; sizes 23 to 32.",
+   "sources": [
+    "https://www.rag-bone.com/p/harlow-ankle-straight-jean-WDD24F2934N5BL.html"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "denim",
+   "b": "Acne Studios",
+   "n": "2009F Regular fit jeans (Deep Dive), mid-low waist slim straight",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "slim straight",
+   "hem": null,
+   "smallest_size": "XXXS",
+   "petite_option": "Petit length, 7 cm (2.75 in) shorter inseam than Regular",
+   "fit": "Regular fit, mid-to-low waist; non-stretch.",
+   "model": "180 cm, S-Regular (36, waist 27)",
+   "alteration": "easy",
+   "alter_note": "Slim straight; buy Petit length first, then fine-tune hem.",
+   "note": "Acne page gives no absolute inseam; only the 7 cm Petit difference. Page header says mid waist, description says mid-to-low.",
+   "sources": [
+    "https://www.acnestudios.com/us/en/acne-studios-2009f-deep-dive/A00603-838.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "denim",
+   "b": "Mother",
+   "n": "The Ditcher Crop, relaxed straight",
+   "length_cm": null,
+   "inseam_in": [
+    27
+   ],
+   "rise_in": 12,
+   "leg": "relaxed straight crop",
+   "hem": null,
+   "smallest_size": "23",
+   "petite_option": null,
+   "fit": "Mostly true to size; a third of renters say large.",
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Cropped straight; often needs no shortening; standard hem if so.",
+   "note": "Rent the Runway: inseam 27 in, rise 12 in, leg opening 16.5 in; sizes 23 to 34. Fit votes 21 true, 11 large, 2 small.",
+   "sources": [
+    "https://www.renttherunway.com/shop/designers/mother/ditcher_crop_jeans"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "denim",
+   "b": "Mother",
+   "n": "The Rambler Zip Ankle, high-rise straight",
+   "length_cm": null,
+   "inseam_in": [
+    28.75
+   ],
+   "rise_in": 10.25,
+   "leg": "straight, ankle",
+   "hem": null,
+   "smallest_size": "23",
+   "petite_option": null,
+   "fit": "Stretch denim; cropped ankle length.",
+   "model": "5'7\", size 24 (usually 23)",
+   "alteration": "easy",
+   "alter_note": "Ankle straight; standard hem if needed.",
+   "note": "Shopbop (sold out): inseam 28.75 in, rise 10.25 in, leg opening 16.5 in on size 24; chart shows same inseam all sizes 23 to 34. Rise 10.25 in is closer to mid than high.",
+   "sources": [
+    "https://www.shopbop.com/rambler-zip-ankle-mother/vp/v=1/1574308662.htm"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "denim",
+   "b": "Moussy Vintage",
+   "n": "MV Wiley mid-rise straight (Fall '25)",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "smallest_size": null,
+   "petite_option": null,
+   "fit": "True to size (Moda Operandi).",
+   "model": "5'10\", size 25",
+   "alteration": "easy",
+   "alter_note": "Straight leg; standard hem shortening.",
+   "note": "Moda Operandi (sold out): no inseam or size range.",
+   "sources": [
+    "https://www.modaoperandi.com/women/p/moussy-vintage/mv-wiley-straight/696462"
+   ],
+   "confidence": "low"
+  },
+  {
+   "cat": "denim",
+   "b": "Moussy Vintage",
+   "n": "MV Clarksville Rigid Straight (light wash)",
+   "length_cm": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": "raw",
+   "smallest_size": null,
+   "petite_option": null,
+   "fit": "Rigid, non-stretch.",
+   "model": "5'10\", size 25",
+   "alteration": "easy",
+   "alter_note": "Cut-off hem can be recut shorter.",
+   "note": "Moda Operandi (sold out): cutoff hem; no inseam or sizes.",
+   "sources": [
+    "https://www.modaoperandi.com/women/p/moussy-vintage/mv-clarksville-straight/689280"
+   ],
+   "confidence": "low"
+  },
+  {
+   "cat": "dresses_day",
+   "b": "The Row",
+   "n": "Ribbed wool knit maxi dress (Danielas / ribbed-knit maxi family)",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "smallest_size": "XS",
+   "petite_option": null,
+   "fit": "Runs large (Mytheresa); Moda says true to size. Relaxed.",
+   "model": "178 cm, XS (Mytheresa ribbed maxi); 180 cm, S (Moda Danielas)",
+   "alteration": "hard",
+   "alter_note": "Chunky rib knit with pooled hem; shortening needs a knit specialist.",
+   "note": "NAP: XS to XL, no length. Mytheresa ribbed-knit maxi p00855044 has a pooled hem by design. Moda Danielas: extra-long sleeves.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/the-row/danielas-ribbed-wool-blend-maxi-dress/1647597317180980",
+    "https://www.mytheresa.com/me/en/women/the-row-ribbed-knit-wool-maxi-dress-grey-p00855044",
+    "https://www.modaoperandi.com/women/p/the-row/danielas-dress/584087"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "dresses_day",
+   "b": "The Row",
+   "n": "Vadira bonded-wool midi sheath (belted, silk lined)",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "smallest_size": "US 2",
+   "petite_option": null,
+   "fit": "Runs large; size down one. Cinched waist, non-stretch.",
+   "model": "180 cm, US 2",
+   "alteration": "moderate",
+   "alter_note": "Bonded wool with silk lining; hem can be raised but both layers need work.",
+   "note": "Mytheresa Vadira p01115431: US 2 to 8, 100% wool bonded, silk lined; no length. Moda URL given is the Reeta dress (A-line, runs large), a different style.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/the-row-vadira-wool-midi-dress-beige-p01115431",
+    "https://www.modaoperandi.com/women/p/the-row/reeta-dress/570915"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Loro Piana",
+   "n": "Nevis silk shirt dress (with separate silk slip)",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "smallest_size": null,
+   "petite_option": null,
+   "fit": "True to size; dropped shoulder, elastic cinched waist.",
+   "model": "178 cm, IT 40 (Mytheresa)",
+   "alteration": "moderate",
+   "alter_note": "Silk shirt dress; hem and slip both need shortening; sleeves can be taken up at cuff.",
+   "note": "Mytheresa: long sleeves with buttoned cuffs; no length. Loro Piana US page gave no product data.",
+   "sources": [
+    "https://www.mytheresa.com/ca/en/women/loro-piana-nevis-silk-shirt-dress-beige-p01069289"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Loro Piana",
+   "n": "Manon boucle belted day dress",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "smallest_size": "IT 36",
+   "petite_option": null,
+   "fit": "Listed as slim fit and as regular fit (page conflicts).",
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Boucle hem can be shortened; shirt-cuff sleeves are harder to shorten.",
+   "note": "Loro Piana US: sizes 36 to 52, knee length, long sleeves with shirt cuffs; no measurements. Out of stock.",
+   "sources": [
+    "https://us.loropiana.com/en/woman/dresses/manon-dress-FAP7706_402F_38.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Brunello Cucinelli",
+   "n": "Monili-trim viscose-linen midi dress (lined)",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "smallest_size": "XXS",
+   "petite_option": null,
+   "fit": "True to size; cinched waist, relaxed fluid drape.",
+   "model": "175 cm, XS",
+   "alteration": "moderate",
+   "alter_note": "Lined fluid dress; hem and lining both need shortening.",
+   "note": "Mytheresa: XXS (US 0) to XL+ (US 12); dolman sleeves; no length.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-midi-dress-beige-p01143584"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Brunello Cucinelli",
+   "n": "Belted Monili-neck cotton poplin maxi dress",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "smallest_size": "XS",
+   "petite_option": null,
+   "fit": "True to size; loose, belt cinches waist.",
+   "model": "175 cm, S (NAP)",
+   "alteration": "easy",
+   "alter_note": "Lightweight cotton poplin; straightforward hem shortening.",
+   "note": "NAP GB: XS to L, no length. Similar Mytheresa embellished poplin maxi p00931515 lists XXS as smallest.",
+   "sources": [
+    "https://www.net-a-porter.com/en-gb/shop/product/brunello-cucinelli/clothing/maxi-dresses/belted-embellished-cotton-poplin-maxi-dress/1647597337392689",
+    "https://www.mytheresa.com/at/en/women/brunello-cucinelli-cotton-maxi-dress-blue-p00931515"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Alaïa",
+   "n": "Knitted pleated wool fit-and-flare midi dress",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "smallest_size": "FR 34",
+   "petite_option": null,
+   "fit": "True to size; fitted, stretchy knit.",
+   "model": "178 cm, FR 34",
+   "alteration": "not advised",
+   "alter_note": "Pleated knit flare; shortening breaks the pleat and knit structure.",
+   "note": "Mytheresa: FR 34 / US 2 to FR 46 / US 14; cap sleeves; no length.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/alaia-knitted-wool-midi-dress-grey-p01112242"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Alaïa",
+   "n": "Front-zip ruffled knit midi dress",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "smallest_size": "FR 34",
+   "petite_option": null,
+   "fit": "Runs small; size up one. Relaxed from hip; semi-sheer.",
+   "model": "178 cm, FR 38",
+   "alteration": "not advised",
+   "alter_note": "Ruffled knit hem; shortening loses the ruffle.",
+   "note": "Mytheresa: FR 34 / US 2 to FR 46 / US 14; named midi but breadcrumb says mini; no length.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/alaia-ruffled-knit-midi-dress-black-p00700685"
+   ],
+   "confidence": "medium"
+  }
+ ]
+}

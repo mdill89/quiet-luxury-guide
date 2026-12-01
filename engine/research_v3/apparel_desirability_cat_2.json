@@ -1,0 +1,1250 @@
+{
+ "denim": {
+  "checked_date": "2026-12-01",
+  "lists_used": [
+   {
+    "id": "D1",
+    "title": "I'm a Denim Expert: These 7 Jeans Brands Are Genuinely Worth Investing In (Who What Wear)",
+    "url": "https://whowhatwear.com/womens-designer-jeans",
+    "date": "2025-11-11 (updated)"
+   },
+   {
+    "id": "D2",
+    "title": "I Exclusively Wear Straight-Leg Jeans: These Are the Best I've Tried (Who What Wear UK)",
+    "url": "https://www.whowhatwear.com/uk/best-straight-leg-jeans",
+    "date": "2026-10-22 (updated)"
+   },
+   {
+    "id": "D3",
+    "title": "I Tried On Hundreds of Jeans in 2025: Here Are My Top 10 Pairs (Who What Wear)",
+    "url": "https://whowhatwear.com/fashion/denim/best-jeans-of-2025",
+    "date": "2025-12-22"
+   },
+   {
+    "id": "D4",
+    "title": "Best denim jeans (Vogue Scandinavia)",
+    "url": "https://www.voguescandinavia.com/articles/best-denim-jeans",
+    "date": "2025-09-04"
+   },
+   {
+    "id": "D5",
+    "title": "We've Collectively Tried Hundreds of Jeans (Who What Wear best jeans for women)",
+    "url": "https://whowhatwear.com/best-jeans-for-women",
+    "date": "2026-10-28 (updated)"
+   },
+   {
+    "id": "D6",
+    "title": "5 Denim Trends Defining The Season (Net-a-Porter PORTER)",
+    "url": "https://www.net-a-porter.com/en-za/porter/article-6fac3180567ff279",
+    "date": "2026-11-04"
+   },
+   {
+    "id": "D7",
+    "title": "4 Denim Trends That Will Define 2026 (Net-a-Porter PORTER)",
+    "url": "https://www.net-a-porter.com/porter/article-ba05ac3b3ea0a9f2/",
+    "date": "2026-02-24"
+   },
+   {
+    "id": "D8",
+    "title": "Best jeans for women 2026 (Marie Claire US; outlet outside the named set but used in the shoe pass)",
+    "url": "https://www.marieclaire.com/fashion/fall-fashion/best-jeans-for-women-2026/",
+    "date": "2026-10-24"
+   },
+   {
+    "id": "D9",
+    "title": "The Ultimate Guide to the Best Designer Items to Invest In (Who What Wear), jeans picks only",
+    "url": "https://www.whowhatwear.com/designer-items-to-invest-in",
+    "date": "2025-01-14 (updated)"
+   }
+  ],
+  "lyst_quarters": [
+   {
+    "quarter": "Q4-25",
+    "url": "https://www.lyst.co.uk/the-lyst-index/q4-25/",
+    "category_hits": "Victoria Beckham Alina Jeans #9 (denim; VB not on denim brand list)"
+   },
+   {
+    "quarter": "Q1-26",
+    "url": "https://www.lyst.co.uk/the-lyst-index/q1-26/",
+    "category_hits": "Vivienne Westwood Long Fond Gown #5 (evening; not on brand list)"
+   },
+   {
+    "quarter": "Q2-26",
+    "url": "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+    "category_hits": "Zimmermann Daylight Dress #10 (day; not on brand list)"
+   },
+   {
+    "quarter": "Q3-26",
+    "url": "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+    "category_hits": "none (Dries Van Noten scarf-skirt is a skirt)"
+   }
+  ],
+  "lists_excluded": [
+   {
+    "title": "Best denim brands for women (Luxury London)",
+    "url": "https://luxurylondon.co.uk/style/hers/best-denim-brands-for-women/",
+    "reason": "2026-05-29 but outside the named outlet set; reference only. Names Paige, Agolde, Mother, Frame, Re/Done."
+   },
+   {
+    "title": "The Ultimate Denim Guide 2026 (US Weekly via AOL)",
+    "url": "https://www.aol.com/entertainment/denim-guide-2026-13-flattering-163004957.html",
+    "reason": "mass-market list outside the named outlet set; names no listed house"
+   },
+   {
+    "title": "The Best High Fashion Designer Jeans of All Time (Harper's Bazaar via AOL)",
+    "url": "https://www.aol.com/best-high-fashion-designer-jeans-125500337.html",
+    "reason": "undated (reads as 2024), runway history; insider context only"
+   }
+  ],
+  "method": "demand_cat = 1 + 12 x share of dated 2025-26 editor lists naming the house for a jean (of 9) + 1.0 per Lyst Index hottest-product entry in the category (Q4-25 to Q3-26), rounded to 0.5, capped at 10; null when the house is in no list (unknown, not low). No category Lyst hottest product belonged to a listed house in the 4 quarters. insider_cat is a judgment score (named-icon status of a specific piece, editor own-wardrobe and investment edits, red-carpet roll calls for evening); anything not confirmed in a source fetched this pass is marked 'not source-verified'. Measured blind (no score or ranking file opened). Fetches were read through a summarizer, so product attributions were not spot-checked. Search budget: 18 WebSearch calls across all three categories. List set leans on Who What Wear (5 of 9) and NAP trend edits (2); no Strategist, Harper's or ELLE dated jeans list surfaced within budget.",
+  "brands": {
+   "Agolde": {
+    "demand_cat": 10.0,
+    "insider_cat": 7.5,
+    "lists_naming": 8,
+    "lists_naming_ids": [
+     "D1",
+     "D2",
+     "D4",
+     "D5",
+     "D6",
+     "D7",
+     "D8",
+     "D9"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "'90s Pinch Waist straight jean",
+     "Riley/Kelly straight"
+    ],
+    "note": "Named in 8 of 9 lists, the most of any house. The '90s Pinch Waist recurs in WWW's investment and denim-expert edits. A contemporary price point; its demand reflects editor workhorse status, not luxury cachet.",
+    "sources": [
+     "https://whowhatwear.com/womens-designer-jeans",
+     "https://www.whowhatwear.com/uk/best-straight-leg-jeans",
+     "https://www.voguescandinavia.com/articles/best-denim-jeans",
+     "https://whowhatwear.com/best-jeans-for-women",
+     "https://www.net-a-porter.com/en-za/porter/article-6fac3180567ff279",
+     "https://www.net-a-porter.com/porter/article-ba05ac3b3ea0a9f2/",
+     "https://www.marieclaire.com/fashion/fall-fashion/best-jeans-for-women-2026/",
+     "https://www.whowhatwear.com/designer-items-to-invest-in"
+    ]
+   },
+   "Khaite": {
+    "demand_cat": 10.0,
+    "insider_cat": 9,
+    "lists_naming": 7,
+    "lists_naming_ids": [
+     "D1",
+     "D2",
+     "D4",
+     "D5",
+     "D6",
+     "D7",
+     "D8"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Danielle slim jean",
+     "Abigail straight",
+     "Vivian, Winslow, Dane"
+    ],
+    "note": "Named in 7 of 9 lists. The Danielle is singled out in three separate WWW edits (denim expert, UK straight-leg, best jeans), which is the clearest named-icon jean in the set.",
+    "sources": [
+     "https://whowhatwear.com/womens-designer-jeans",
+     "https://www.whowhatwear.com/uk/best-straight-leg-jeans",
+     "https://www.voguescandinavia.com/articles/best-denim-jeans",
+     "https://whowhatwear.com/best-jeans-for-women",
+     "https://www.net-a-porter.com/en-za/porter/article-6fac3180567ff279",
+     "https://www.net-a-porter.com/porter/article-ba05ac3b3ea0a9f2/",
+     "https://www.marieclaire.com/fashion/fall-fashion/best-jeans-for-women-2026/"
+    ]
+   },
+   "Citizens of Humanity": {
+    "demand_cat": 6.5,
+    "insider_cat": 6.5,
+    "lists_naming": 4,
+    "lists_naming_ids": [
+     "D1",
+     "D5",
+     "D6",
+     "D7"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Ayla wide-leg",
+     "Lindz/Zurie straight",
+     "Miro barrel"
+    ],
+    "note": "Named in 4 of 9; a top-5 pick in WWW's best jeans and in both NAP trend edits.",
+    "sources": [
+     "https://whowhatwear.com/womens-designer-jeans",
+     "https://whowhatwear.com/best-jeans-for-women",
+     "https://www.net-a-porter.com/en-za/porter/article-6fac3180567ff279",
+     "https://www.net-a-porter.com/porter/article-ba05ac3b3ea0a9f2/"
+    ]
+   },
+   "Frame": {
+    "demand_cat": 6.5,
+    "insider_cat": 5.5,
+    "lists_naming": 4,
+    "lists_naming_ids": [
+     "D1",
+     "D6",
+     "D7",
+     "D8"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Le Jane (not source-verified)",
+     "The Pencil / The Zip"
+    ],
+    "note": "Named in 4 of 9 with different styles each time, so no single icon emerged from these sources.",
+    "sources": [
+     "https://whowhatwear.com/womens-designer-jeans",
+     "https://www.net-a-porter.com/en-za/porter/article-6fac3180567ff279",
+     "https://www.net-a-porter.com/porter/article-ba05ac3b3ea0a9f2/",
+     "https://www.marieclaire.com/fashion/fall-fashion/best-jeans-for-women-2026/"
+    ]
+   },
+   "Toteme": {
+    "demand_cat": 6.5,
+    "insider_cat": 7,
+    "lists_naming": 4,
+    "lists_naming_ids": [
+     "D1",
+     "D4",
+     "D7",
+     "D8"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Twisted Seam jean"
+    ],
+    "note": "Named in 4 of 9; the Twisted Seam jean is named in both WWW's investment edit and Marie Claire, which makes it a recognised signature.",
+    "sources": [
+     "https://whowhatwear.com/womens-designer-jeans",
+     "https://www.voguescandinavia.com/articles/best-denim-jeans",
+     "https://www.net-a-porter.com/porter/article-ba05ac3b3ea0a9f2/",
+     "https://www.marieclaire.com/fashion/fall-fashion/best-jeans-for-women-2026/"
+    ]
+   },
+   "Mother": {
+    "demand_cat": 6.5,
+    "insider_cat": 6,
+    "lists_naming": 4,
+    "lists_naming_ids": [
+     "D1",
+     "D3",
+     "D6",
+     "D9"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Hustler / Tomcat / Rascal"
+    ],
+    "note": "Named in 4 of 9, including a WWW editor's own year-end top 10 (D3, petite Lil Reifler).",
+    "sources": [
+     "https://whowhatwear.com/womens-designer-jeans",
+     "https://whowhatwear.com/fashion/denim/best-jeans-of-2025",
+     "https://www.net-a-porter.com/en-za/porter/article-6fac3180567ff279",
+     "https://www.whowhatwear.com/designer-items-to-invest-in"
+    ]
+   },
+   "The Row": {
+    "demand_cat": 5.0,
+    "insider_cat": 6.5,
+    "lists_naming": 3,
+    "lists_naming_ids": [
+     "D6",
+     "D7",
+     "D8"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Riaco straight",
+     "Eglitta / Finbar"
+    ],
+    "note": "Named in 3 of 9, all luxury-retailer or 2026 edits (NAP x2, Marie Claire). Absent from WWW's denim-expert lists. A real denim presence, but lower than its brand-wide fame.",
+    "sources": [
+     "https://www.net-a-porter.com/en-za/porter/article-6fac3180567ff279",
+     "https://www.net-a-porter.com/porter/article-ba05ac3b3ea0a9f2/",
+     "https://www.marieclaire.com/fashion/fall-fashion/best-jeans-for-women-2026/"
+    ]
+   },
+   "Re/Done": {
+    "demand_cat": 3.5,
+    "insider_cat": 5.5,
+    "lists_naming": 2,
+    "lists_naming_ids": [
+     "D1",
+     "D4"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "'90s High Rise Loose"
+    ],
+    "note": "Named in 2 of 9 (WWW investment, Vogue Scandinavia); also in Luxury London 2026 (excluded).",
+    "sources": [
+     "https://whowhatwear.com/womens-designer-jeans",
+     "https://www.voguescandinavia.com/articles/best-denim-jeans"
+    ]
+   },
+   "Saint Laurent": {
+    "demand_cat": 3.5,
+    "insider_cat": 5.5,
+    "lists_naming": 2,
+    "lists_naming_ids": [
+     "D6",
+     "D7"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Nico straight",
+     "90s cropped slim"
+    ],
+    "note": "Named in 2 of 9, both NAP trend edits. No independent editor list names SL jeans.",
+    "sources": [
+     "https://www.net-a-porter.com/en-za/porter/article-6fac3180567ff279",
+     "https://www.net-a-porter.com/porter/article-ba05ac3b3ea0a9f2/"
+    ]
+   },
+   "Acne Studios": {
+    "demand_cat": 2.5,
+    "insider_cat": 5,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "D7"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "1981/2003 cuts (not source-verified)"
+    ],
+    "note": "Named in 1 of 9 (NAP brown-denim pick).",
+    "sources": [
+     "https://www.net-a-porter.com/porter/article-ba05ac3b3ea0a9f2/"
+    ]
+   },
+   "Moussy Vintage": {
+    "demand_cat": 2.5,
+    "insider_cat": 5,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "D5"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Hopewell straight"
+    ],
+    "note": "Named in 1 of 9 (WWW 'shop more'). Cult insider label for vintage-wash denim, not source-verified.",
+    "sources": [
+     "https://whowhatwear.com/best-jeans-for-women"
+    ]
+   },
+   "Still Here": {
+    "demand_cat": 2.5,
+    "insider_cat": 5,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "D5"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Cowgirl jean"
+    ],
+    "note": "Named in 1 of 9 (WWW 'shop more').",
+    "sources": [
+     "https://whowhatwear.com/best-jeans-for-women"
+    ]
+   },
+   "Loro Piana": {
+    "demand_cat": null,
+    "insider_cat": 3.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "No denim list named Loro Piana. demand_cat unknown; insider low because the house is not known for jeans (not source-verified). This is the fame-leak case the re-measure targets.",
+    "sources": []
+   },
+   "Brunello Cucinelli": {
+    "demand_cat": null,
+    "insider_cat": 3.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "No denim list named Cucinelli. insider not source-verified.",
+    "sources": []
+   },
+   "Celine": {
+    "demand_cat": null,
+    "insider_cat": 4.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "No dated list named Celine jeans. Celine's straight jean has a following among editors (not source-verified).",
+    "sources": []
+   },
+   "Levi's Made in Japan": {
+    "demand_cat": null,
+    "insider_cat": 5.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Mainline Levi's 501 '90s is named in D2, D4 (Ex boyfriend), D5 and D9, but none names the Made in Japan line, so it gets no demand credit. Selvedge 501 icon status is not source-verified for MIJ specifically.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-straight-leg-jeans",
+     "https://whowhatwear.com/best-jeans-for-women"
+    ]
+   },
+   "RRL (Ralph Lauren) women's": {
+    "demand_cat": null,
+    "insider_cat": 5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "No list named RRL women's denim. Heritage menswear cachet not source-verified for women's.",
+    "sources": []
+   },
+   "A.P.C.": {
+    "demand_cat": null,
+    "insider_cat": 5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Petit Standard (not source-verified)"
+    ],
+    "note": "No dated women's jeans list named A.P.C.",
+    "sources": []
+   },
+   "Rag & Bone": {
+    "demand_cat": null,
+    "insider_cat": 4,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "No dated list named Rag & Bone jeans.",
+    "sources": []
+   },
+   "Paige": {
+    "demand_cat": null,
+    "insider_cat": 4,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Only in Luxury London 2026 (outside outlet set, excluded). No named-outlet list.",
+    "sources": [
+     "https://luxurylondon.co.uk/style/hers/best-denim-brands-for-women/"
+    ]
+   }
+  }
+ },
+ "dresses_day": {
+  "checked_date": "2026-12-01",
+  "lists_used": [
+   {
+    "id": "Y1",
+    "title": "The Dress Guide 2026: 5 Styles (Net-a-Porter PORTER), desk-to-dinner and winter-sun sections only",
+    "url": "https://www.net-a-porter.com/en-om/porter/article-269f5890f6dfe2a5/fashion/fashion-memo/best-dress-guide",
+    "date": "2026-11-11"
+   },
+   {
+    "id": "Y2",
+    "title": "I Like My Summer Dresses Minimalist and Rich-Looking: 21 Elegant Styles (Who What Wear)",
+    "url": "https://www.whowhatwear.com/fashion/dresses/best-minimalist-summer-dresses-2026",
+    "date": "2026-07-15"
+   },
+   {
+    "id": "Y3",
+    "title": "I'm a Shopping Editor, and These Are the Spring 2026 Dresses I Can't Wait to Wear (Who What Wear)",
+    "url": "https://www.whowhatwear.com/fashion/shopping/dresses-spring-2026",
+    "date": "2026-02-25"
+   },
+   {
+    "id": "Y4",
+    "title": "Fall work dresses 2026: shirt, knit, desk-to-dinner (Marie Claire US; outlet outside the named set but used in the shoe pass)",
+    "url": "https://www.marieclaire.com/fashion/fall-fashion/fall-work-dresses-2026/",
+    "date": "2026-09-08"
+   },
+   {
+    "id": "Y5",
+    "title": "24 Easy But Chic Dresses for Spring Workwear (Who What Wear)",
+    "url": "https://www.whowhatwear.com/fashion/dresses/best-spring-work-dresses",
+    "date": "2026-02-27"
+   },
+   {
+    "id": "Y6",
+    "title": "The Ultimate Guide to the Best Designer Items to Invest In (Who What Wear), day-dress picks only",
+    "url": "https://www.whowhatwear.com/designer-items-to-invest-in",
+    "date": "2025-01-14 (updated)"
+   }
+  ],
+  "lyst_quarters": [
+   {
+    "quarter": "Q4-25",
+    "url": "https://www.lyst.co.uk/the-lyst-index/q4-25/",
+    "category_hits": "Victoria Beckham Alina Jeans #9 (denim; VB not on denim brand list)"
+   },
+   {
+    "quarter": "Q1-26",
+    "url": "https://www.lyst.co.uk/the-lyst-index/q1-26/",
+    "category_hits": "Vivienne Westwood Long Fond Gown #5 (evening; not on brand list)"
+   },
+   {
+    "quarter": "Q2-26",
+    "url": "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+    "category_hits": "Zimmermann Daylight Dress #10 (day; not on brand list)"
+   },
+   {
+    "quarter": "Q3-26",
+    "url": "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+    "category_hits": "none (Dries Van Noten scarf-skirt is a skirt)"
+   }
+  ],
+  "lists_excluded": [
+   {
+    "title": "The Knitted Dresses To Invest In Now (Net-a-Porter PORTER)",
+    "url": "https://www.net-a-porter.com/en-au/porter/article-b96fc6b95014e32a/fashion/fashion-memo/best-knitted-dress",
+    "reason": "Dec 2023; insider_cat only. Names The Row Danielas and Khaite Clarice."
+   },
+   {
+    "title": "18 best shirt dresses to buy now (Vogue Scandinavia)",
+    "url": "https://www.voguescandinavia.com/articles/18-best-shirt-dresses-to-buy-now",
+    "reason": "Jun 2023; names no listed house"
+   },
+   {
+    "title": "The 19 Best Knit Dresses (Marie Claire US)",
+    "url": "https://marieclaire.com/fashion/g29459362/best-knit-dresses",
+    "reason": "Feb 2022; insider_cat only (Gabriela Hearst Amor, Proenza White Label)"
+   }
+  ],
+  "method": "demand_cat = 1 + 12 x share of dated 2025-26 editor lists naming the house for a day dress (of 6) + 1.0 per Lyst Index hottest-product entry in the category (Q4-25 to Q3-26), rounded to 0.5, capped at 10; null when the house is in no list (unknown, not low). No category Lyst hottest product belonged to a listed house in the 4 quarters. insider_cat is a judgment score (named-icon status of a specific piece, editor own-wardrobe and investment edits, red-carpet roll calls for evening); anything not confirmed in a source fetched this pass is marked 'not source-verified'. Measured blind (no score or ranking file opened). Fetches were read through a summarizer, so product attributions were not spot-checked. Search budget: 18 WebSearch calls across all three categories. Only 6 dated lists, 4 from Who What Wear and contemporary in mix; Y3 names no listed house. Most luxury houses are null (unknown). Treat as directional only.",
+  "brands": {
+   "Toteme": {
+    "demand_cat": 10.0,
+    "insider_cat": 7,
+    "lists_naming": 5,
+    "lists_naming_ids": [
+     "Y1",
+     "Y2",
+     "Y4",
+     "Y5",
+     "Y6"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Slouch Waist dress",
+     "Cable Knit dress",
+     "Draped crepe satin maxi"
+    ],
+    "note": "Named in 5 of 6. The Slouch Waist dress recurs in two WWW edits and the Cable Knit dress is in WWW's investment guide. Hits the cap partly because the list set leans contemporary (WWW x4).",
+    "sources": [
+     "https://www.net-a-porter.com/en-om/porter/article-269f5890f6dfe2a5/fashion/fashion-memo/best-dress-guide",
+     "https://www.whowhatwear.com/fashion/dresses/best-minimalist-summer-dresses-2026",
+     "https://www.marieclaire.com/fashion/fall-fashion/fall-work-dresses-2026/",
+     "https://www.whowhatwear.com/fashion/dresses/best-spring-work-dresses",
+     "https://www.whowhatwear.com/designer-items-to-invest-in"
+    ]
+   },
+   "Khaite": {
+    "demand_cat": 3.0,
+    "insider_cat": 7,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "Y4"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Clarice merino knit mini",
+     "Ivanna midi"
+    ],
+    "note": "Named in 1 of 6 for a day dress (Marie Claire desk-to-dinner). Its 2026 NAP dress-guide picks sit in the evening section and count there. Clarice knit is NAP's 2023 investment knit (outside window).",
+    "sources": [
+     "https://www.marieclaire.com/fashion/fall-fashion/fall-work-dresses-2026/",
+     "https://www.net-a-porter.com/en-au/porter/article-b96fc6b95014e32a/fashion/fashion-memo/best-knitted-dress"
+    ]
+   },
+   "Altuzarra": {
+    "demand_cat": 3.0,
+    "insider_cat": 5.5,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "Y4"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Floyd silk shirtdress"
+    ],
+    "note": "Named in 1 of 6 (Marie Claire shirt-dress pick).",
+    "sources": [
+     "https://www.marieclaire.com/fashion/fall-fashion/fall-work-dresses-2026/"
+    ]
+   },
+   "Ulla Johnson": {
+    "demand_cat": 3.0,
+    "insider_cat": 5.5,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "Y4"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Sabrina silk midi"
+    ],
+    "note": "Named in 1 of 6 (Marie Claire business-casual pick).",
+    "sources": [
+     "https://www.marieclaire.com/fashion/fall-fashion/fall-work-dresses-2026/"
+    ]
+   },
+   "The Row": {
+    "demand_cat": null,
+    "insider_cat": 6,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Danielas ribbed knit dress (NAP 2023)"
+    ],
+    "note": "No dated 2025-26 day-dress list named The Row. Its knit dress was a NAP investment pick in Dec 2023 (outside window). Fame does not carry over here.",
+    "sources": [
+     "https://www.net-a-porter.com/en-au/porter/article-b96fc6b95014e32a/fashion/fashion-memo/best-knitted-dress"
+    ]
+   },
+   "Gabriela Hearst": {
+    "demand_cat": null,
+    "insider_cat": 5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Amor ribbed cashmere-blend dress (MC 2022)"
+    ],
+    "note": "No dated day-dress list named the house; demand_cat unknown, not low. Knit dress on Marie Claire's 2022 list (outside window).",
+    "sources": [
+     "https://marieclaire.com/fashion/g29459362/best-knit-dresses"
+    ]
+   },
+   "Proenza Schouler": {
+    "demand_cat": null,
+    "insider_cat": 4.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "White Label rib-knit dress (MC 2022)"
+    ],
+    "note": "No dated day-dress list named the house; demand_cat unknown, not low. Diffusion knit dress on Marie Claire's 2022 list.",
+    "sources": [
+     "https://marieclaire.com/fashion/g29459362/best-knit-dresses"
+    ]
+   },
+   "Loro Piana": {
+    "demand_cat": null,
+    "insider_cat": 5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Editors treat the house as the quiet-luxury reference (WWW 'the label to know'), but no 2025-26 editor feature names a Loro Piana dress. Esteem is for knits and tailoring, not dresses.",
+    "sources": [],
+    "insider_sources": [
+     "https://www.whowhatwear.com/loro-piana",
+     "https://apartstyle.com/post/does-loro-piana-have-sales"
+    ]
+   },
+   "Brunello Cucinelli": {
+    "demand_cat": null,
+    "insider_cat": 5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Precious (Japan, Apr 2026) gave Cucinelli's SS26 shirt dresses a dedicated feature. No US/UK editor day-dress edit named it in 2025-26. Respected house, dresses a secondary category.",
+    "sources": [],
+    "insider_sources": [
+     "https://precious.jp/articles/-/60325"
+    ]
+   },
+   "Max Mara": {
+    "demand_cat": null,
+    "insider_cat": 4.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Editor attention is on coats. The only dress pick surfaced is a Weekend Max Mara (diffusion) silk dress at Fashion Week Daily; Marie Claire UK's 2026 work-dress edit omits the house.",
+    "sources": [],
+    "insider_sources": [
+     "https://fashionweekdaily.com/editors-pick-weekend-max-mara-re-find-silk-crepe-de-chine-dress",
+     "https://www.marieclaire.co.uk/fashion/shopping/best-work-dresses-520568",
+     "https://www.theoutnet.com/en-de/shop/designers/max-mara/clothing/dresses/work-dresses"
+    ]
+   },
+   "St. John": {
+    "demand_cat": null,
+    "insider_cat": 3.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Santana knit sheath (not source-verified)"
+    ],
+    "note": "NYT (Sep 2026) frames St. John as a declining, 'forgotten' name: H1 2026 revenue down 10.5 percent, many creative-director changes, core client attorneys in their 40s. Humberto Leon's hire is the only insider upside.",
+    "sources": [],
+    "insider_sources": [
+     "https://www.thestar.com.my/lifestyle/style/2026/09/26/designer-humberto-leon-brings-his-kenzo-era-eye-to-a-forgotten-fashion-name"
+    ]
+   },
+   "Jil Sander": {
+    "demand_cat": null,
+    "insider_cat": 5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Marie Claire (Sep 2025) praised Simone Bellotti's SS26 debut and calls him an editor favorite, but the coverage features skirts and tailoring; no 2025-26 editor dress pick found.",
+    "sources": [],
+    "insider_sources": [
+     "https://www.marieclaire.com/fashion/jil-sander-spring-2026-simone-bellotti-minimalism",
+     "https://editorialist.com/uk/shop/jil-sander/women/dresses/collared/on-sale/"
+    ]
+   },
+   "Chloé": {
+    "demand_cat": null,
+    "insider_cat": 7,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "WWW (Aug 2024): 'every celebrity stylist is fighting over' Kamali's boho dresses (Edgar-Jones, Saldana, Sienna Miller). Evidence is 2024, slightly before the window, but the boho dress revival is credited to the house.",
+    "sources": [],
+    "insider_sources": [
+     "https://www.whowhatwear.com/fashion/trends/chloe-boho-dresses",
+     "https://marieclaire.co.uk/fashion/boho-is-back-chloe-chemena-kamali",
+     "https://www.theoutnet.com/en-ch/shop/sale/designers/chloe/clothing/dresses"
+    ]
+   },
+   "Alaïa": {
+    "demand_cat": null,
+    "insider_cat": 6,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Knit fit-and-flare (not source-verified for day)"
+    ],
+    "note": "No dated day-dress list named the house; demand_cat unknown, not low. Alaïa's 2025-26 list presence is all evening/party (counted there).",
+    "sources": []
+   },
+   "Victoria Beckham": {
+    "demand_cat": null,
+    "insider_cat": 6.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Woman and Home (Jun 2026) calls the gathered midi a 'cult classic' worn by Queen Letizia, Kendall Jenner and Jennifer Aniston. NAP made a VB midi its Dec 2024 most-wanted dress.",
+    "sources": [],
+    "insider_sources": [
+     "https://www.womanandhome.com/fashion/fashion-news/jennifer-aniston-victoria-beckham-dress/",
+     "https://www.net-a-porter.com/en-gb/porter/article-f948f21f738f38c8/fashion/fashion-memo/most-wanted",
+     "https://www.theoutnet.com/en-hk/shop/designers/victoria-beckham/clothing/dresses"
+    ]
+   },
+   "Akris": {
+    "demand_cat": null,
+    "insider_cat": 5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Double-face wool sheath (not source-verified)"
+    ],
+    "note": "No dated day-dress list named the house; demand_cat unknown, not low.",
+    "sources": []
+   },
+   "Giorgio Armani": {
+    "demand_cat": null,
+    "insider_cat": 5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Coverage of the final Armani show (Sep 2025) praises soft, weightless ensembles generally; no 2025-26 editor feature singles out an Armani day dress. Red-carpet esteem belongs to Prive evening, not daywear.",
+    "sources": [],
+    "insider_sources": [
+     "https://www.aol.com/articles/giorgio-armani-final-show-reminded-095400108.html",
+     "https://www.whowhatwear.com/fashion/runway/giorgio-armani-milan-fashion-week-spring-2026"
+    ]
+   },
+   "Chanel": {
+    "demand_cat": null,
+    "insider_cat": 6,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Tweed dress (not source-verified)"
+    ],
+    "note": "No dated day-dress list named the house; demand_cat unknown, not low. Chanel RTW is not sold through the retailers whose edits make up the list set, so coverage, not demand, explains the null.",
+    "sources": []
+   },
+   "Emilia Wickstead": {
+    "demand_cat": null,
+    "insider_cat": 6,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Princess of Wales wore a bespoke Wickstead coatdress for V-E Day 80 (WWD, May 2025) and repeatedly rewears Wickstead day dresses (Hello!, 2025-26). Royal daywear anchor; little US editor coverage.",
+    "sources": [],
+    "insider_sources": [
+     "https://www.yahoo.com/news/kate-middleton-styles-bespoke-emilia-195738820.html",
+     "https://www.hellomagazine.com/fashion/royal-style/870174/kate-middleton-emilia-wickstead-past-season-dress-new-belt",
+     "https://www.hellomagazine.com/fashion/royal-style/899937/duchess-sophie-refreshes-hardworking-emilia-wickstead-dress-jimmy-choos/"
+    ]
+   },
+   "Carolina Herrera": {
+    "demand_cat": null,
+    "insider_cat": 5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "White shirt / shirtdress (not source-verified)"
+    ],
+    "note": "No dated day-dress list named the house; demand_cat unknown, not low.",
+    "sources": []
+   }
+  }
+ },
+ "dresses_evening": {
+  "checked_date": "2026-12-01",
+  "lists_used": [
+   {
+    "id": "E1",
+    "title": "The Dress Guide 2026 (Net-a-Porter PORTER), evening and modern-gown sections only",
+    "url": "https://www.net-a-porter.com/en-om/porter/article-269f5890f6dfe2a5/fashion/fashion-memo/best-dress-guide",
+    "date": "2026-11-11"
+   },
+   {
+    "id": "E2",
+    "title": "The Best Party Dresses 2025: From Mini Dresses To Black-Tie Gowns (Net-a-Porter PORTER)",
+    "url": "https://www.net-a-porter.com/en-us/porter/article-11ffe4d798b82578/fashion/fashion-memo/best-party-dress",
+    "date": "2025-10-27"
+   },
+   {
+    "id": "E3",
+    "title": "I Have High Standards for Black-Tie Weddings: These Summer Dresses Passed Every Test (Who What Wear)",
+    "url": "https://www.whowhatwear.com/living/wedding/best-summer-black-tie-wedding-guest-dresses",
+    "date": "2026-07-26"
+   },
+   {
+    "id": "E4",
+    "title": "Black-tie wedding guest outfits (Marie Claire US; outlet outside the named set but used in the shoe pass)",
+    "url": "https://www.marieclaire.com/fashion/black-tie-wedding-guest-outfits/",
+    "date": "2026-05-01"
+   },
+   {
+    "id": "E5",
+    "title": "Best eveningwear for women (W Magazine; Conde Nast, outside the named set)",
+    "url": "https://www.wmagazine.com/fashion/best-eveningwear-for-women",
+    "date": "2026-02-18"
+   },
+   {
+    "id": "E6",
+    "title": "The 2026 Met Gala Red Carpet Looks That Left Us Speechless (Who What Wear UK), red-carpet roll call",
+    "url": "https://www.whowhatwear.com/uk/fashion/red-carpet/met-gala-2026-best-dressed-red-carpet",
+    "date": "2026-05-04"
+   },
+   {
+    "id": "E7",
+    "title": "Our Top 5 Best-Dressed Celebs From the 2026 Oscars (Who What Wear), red carpet",
+    "url": "https://www.whowhatwear.com/fashion/red-carpet/oscars-2026-best-dressed-red-carpet",
+    "date": "2026-03-16"
+   }
+  ],
+  "lyst_quarters": [
+   {
+    "quarter": "Q4-25",
+    "url": "https://www.lyst.co.uk/the-lyst-index/q4-25/",
+    "category_hits": "Victoria Beckham Alina Jeans #9 (denim; VB not on denim brand list)"
+   },
+   {
+    "quarter": "Q1-26",
+    "url": "https://www.lyst.co.uk/the-lyst-index/q1-26/",
+    "category_hits": "Vivienne Westwood Long Fond Gown #5 (evening; not on brand list)"
+   },
+   {
+    "quarter": "Q2-26",
+    "url": "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+    "category_hits": "Zimmermann Daylight Dress #10 (day; not on brand list)"
+   },
+   {
+    "quarter": "Q3-26",
+    "url": "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+    "category_hits": "none (Dries Van Noten scarf-skirt is a skirt)"
+   }
+  ],
+  "lists_excluded": [
+   {
+    "title": "The Best Dressed Stars of the 2026 Oscars (TODAY via AOL)",
+    "url": "https://www.aol.com/best-dressed-stars-2026-oscars-124616242.html",
+    "reason": "outlet outside the named set; insider_cat roll call only (Chanel x3, Dior x2, Valentino x2, Armani Prive x2)"
+   },
+   {
+    "title": "These 15 Black-Tie Wedding Guest Dresses Are Red-Carpet Worthy (Harper's Bazaar via AOL)",
+    "url": "https://www.aol.com/15-black-tie-wedding-guest-190000535.html",
+    "reason": "Jun 2023; insider_cat only (Carolina Herrera, Emilia Wickstead)"
+   },
+   {
+    "title": "30 Sensational Gowns for Fancy Occasions (Who What Wear)",
+    "url": "https://whowhatwear.com/best-gowns",
+    "reason": "updated Dec 2023; insider_cat only (Erdem, Safiyaa)"
+   },
+   {
+    "title": "Mother-of-the-bride designer lists",
+    "url": "",
+    "reason": "search surfaced only retailer/brand blogs (Jovani, The Knot, Hello!); no dated named-outlet MOB designer list was fetched within budget"
+   }
+  ],
+  "method": "demand_cat = 1 + 12 x share of dated 2025-26 editor lists naming the house for a evening dress or gown, or a red-carpet best-dressed list (of 7) + 1.0 per Lyst Index hottest-product entry in the category (Q4-25 to Q3-26), rounded to 0.5, capped at 10; null when the house is in no list (unknown, not low). No category Lyst hottest product belonged to a listed house in the 4 quarters. insider_cat is a judgment score (named-icon status of a specific piece, editor own-wardrobe and investment edits, red-carpet roll calls for evening); anything not confirmed in a source fetched this pass is marked 'not source-verified'. Measured blind (no score or ranking file opened). Fetches were read through a summarizer, so product attributions were not spot-checked. Search budget: 18 WebSearch calls across all three categories. E4 names no listed house but stays in the denominator. Red-carpet lists credit the house once per list however many looks. Retailer edits skew to cocktail/party dresses; gown and MOB specialists (Oscar de la Renta, Elie Saab, Monique Lhuillier, Naeem Khan) are null for coverage reasons, so insider_cat carries them.",
+  "brands": {
+   "Alaïa": {
+    "demand_cat": 6.0,
+    "insider_cat": 8,
+    "lists_naming": 3,
+    "lists_naming_ids": [
+     "E1",
+     "E2",
+     "E3"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Knit/jersey halter maxi",
+     "terry and cutout midi"
+    ],
+    "note": "Named in 3 of 7, across both NAP edits and WWW's black-tie wedding test.",
+    "sources": [
+     "https://www.net-a-porter.com/en-om/porter/article-269f5890f6dfe2a5/fashion/fashion-memo/best-dress-guide",
+     "https://www.net-a-porter.com/en-us/porter/article-11ffe4d798b82578/fashion/fashion-memo/best-party-dress",
+     "https://www.whowhatwear.com/living/wedding/best-summer-black-tie-wedding-guest-dresses"
+    ]
+   },
+   "Khaite": {
+    "demand_cat": 6.0,
+    "insider_cat": 7,
+    "lists_naming": 3,
+    "lists_naming_ids": [
+     "E1",
+     "E2",
+     "E5"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Harlin draped satin turtleneck midi",
+     "Loell duchesse-satin midi"
+    ],
+    "note": "Named in 3 of 7, all cocktail/midi rather than gowns. Strong for modern evening, not black-tie gowns.",
+    "sources": [
+     "https://www.net-a-porter.com/en-om/porter/article-269f5890f6dfe2a5/fashion/fashion-memo/best-dress-guide",
+     "https://www.net-a-porter.com/en-us/porter/article-11ffe4d798b82578/fashion/fashion-memo/best-party-dress",
+     "https://www.wmagazine.com/fashion/best-eveningwear-for-women"
+    ]
+   },
+   "Saint Laurent": {
+    "demand_cat": 4.5,
+    "insider_cat": 8.5,
+    "lists_naming": 2,
+    "lists_naming_ids": [
+     "E2",
+     "E6"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 2 of 7 (NAP party edit; three women's Met Gala 2026 looks: Bieber, Kravitz, Charli XCX).",
+    "sources": [
+     "https://www.net-a-porter.com/en-us/porter/article-11ffe4d798b82578/fashion/fashion-memo/best-party-dress",
+     "https://www.whowhatwear.com/uk/fashion/red-carpet/met-gala-2026-best-dressed-red-carpet"
+    ]
+   },
+   "Chanel": {
+    "demand_cat": 4.5,
+    "insider_cat": 9,
+    "lists_naming": 2,
+    "lists_naming_ids": [
+     "E6",
+     "E7"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Met Gala 2026 (Kidman, Robbie, Edebiri, Abrams) and Oscars 2026 top-5 (Teyana Taylor); TODAY adds Kidman and Buckley. Not sold through the retailer edits, so list demand undercounts it.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/fashion/red-carpet/met-gala-2026-best-dressed-red-carpet",
+     "https://www.whowhatwear.com/fashion/red-carpet/oscars-2026-best-dressed-red-carpet",
+     "https://www.aol.com/best-dressed-stars-2026-oscars-124616242.html"
+    ]
+   },
+   "Dior": {
+    "demand_cat": 4.5,
+    "insider_cat": 8.5,
+    "lists_naming": 2,
+    "lists_naming_ids": [
+     "E6",
+     "E7"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Met Gala 2026 (Carpenter, Chung) and Oscars 2026 top-5 (Rose Byrne).",
+    "sources": [
+     "https://www.whowhatwear.com/uk/fashion/red-carpet/met-gala-2026-best-dressed-red-carpet",
+     "https://www.whowhatwear.com/fashion/red-carpet/oscars-2026-best-dressed-red-carpet",
+     "https://www.aol.com/best-dressed-stars-2026-oscars-124616242.html"
+    ]
+   },
+   "Emilia Wickstead": {
+    "demand_cat": 2.5,
+    "insider_cat": 6.5,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "E2"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Conlan sequined asymmetric gown"
+    ],
+    "note": "Named in 1 of 7 (NAP party edit); also on Harper's Bazaar's 2023 black-tie list.",
+    "sources": [
+     "https://www.net-a-porter.com/en-us/porter/article-11ffe4d798b82578/fashion/fashion-memo/best-party-dress",
+     "https://www.aol.com/15-black-tie-wedding-guest-190000535.html"
+    ]
+   },
+   "Valentino": {
+    "demand_cat": 2.5,
+    "insider_cat": 9,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "E6"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Met Gala 2026 (Thompson, Hemingway couture, Apatow); Oscars 2026 Anne Hathaway and Odessa A'zion per TODAY (excluded outlet, insider only).",
+    "sources": [
+     "https://www.whowhatwear.com/uk/fashion/red-carpet/met-gala-2026-best-dressed-red-carpet",
+     "https://www.aol.com/best-dressed-stars-2026-oscars-124616242.html"
+    ]
+   },
+   "Prada": {
+    "demand_cat": 2.5,
+    "insider_cat": 7,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "E6"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Met Gala 2026 (Schafer, Maya Hawke, Carey Mulligan custom). No gown in any shopping edit.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/fashion/red-carpet/met-gala-2026-best-dressed-red-carpet"
+    ]
+   },
+   "Carolina Herrera": {
+    "demand_cat": 2.5,
+    "insider_cat": 8,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "E6"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Rose-print silk gown (HB 2023)"
+    ],
+    "note": "Steady single looks across 2025-26: Emmys 2025 (Lupe), Academy Museum Gala 2025 (Bibb), Oscars 2026 (Ji-young Yoo), Met Gala 2026. Absent from W's 2025 best-dresses roll call, so below Dior/Valentino tier.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/fashion/red-carpet/met-gala-2026-best-dressed-red-carpet",
+     "https://www.aol.com/15-black-tie-wedding-guest-190000535.html"
+    ],
+    "insider_sources": [
+     "https://www.whowhatwear.com/fashion/red-carpet/emmys-red-carpet-looks-2025",
+     "https://www.marieclaire.com/fashion/celebrity-style/best-dressed-academy-museum-gala-red-carpet-2025",
+     "https://cfda.com/news/american-fashion-shined-at-the-academy-awards-and-vanity-fair-party/",
+     "https://au.lifestyle.yahoo.com/carolina-herrera-wes-gordon-modern-055900286.html",
+     "https://www.wmagazine.com/fashion/best-red-carpet-dresses-2025",
+     "https://www.theoutnet.com/en-kr/shop/designers/carolina-herrera/clothing/dresses/gowns"
+    ]
+   },
+   "Oscar de la Renta": {
+    "demand_cat": null,
+    "insider_cat": 8,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Emmys 2025 (Sweeney), NBR Gala Jan 2026 (Chase Infiniti, Pre-Fall 2026), plus Oscars and Cannes 2025 singles. No look in CFDA's Oscars 2026 roll call or W's 2025 best list. Black-tie reference, not top couture tier.",
+    "sources": [],
+    "insider_sources": [
+     "https://www.whowhatwear.com/fashion/red-carpet/emmys-red-carpet-looks-2025",
+     "https://www.marieclaire.com/fashion/celebrity-style/chase-infiniti-oscar-de-la-renta-fishnet-dress/",
+     "https://cfda.com/news/american-fashion-shined-at-the-academy-awards-and-vanity-fair-party/",
+     "https://www.wmagazine.com/fashion/best-red-carpet-dresses-2025",
+     "https://www.theoutnet.com/en-ae/shop/sale/designers/oscar-de-la-renta/clothing/evening"
+    ]
+   },
+   "Giorgio Armani": {
+    "demand_cat": null,
+    "insider_cat": 8,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Armani Prive gowns"
+    ],
+    "note": "No dated evening list named the house; demand_cat unknown, not low. Oscars 2026: Kate Hudson and Gwyneth Paltrow in Armani Prive (TODAY, excluded outlet). Prive is couture, not the RTW line.",
+    "sources": [
+     "https://www.aol.com/best-dressed-stars-2026-oscars-124616242.html"
+    ]
+   },
+   "Elie Saab": {
+    "demand_cat": null,
+    "insider_cat": 7.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Four looks at Cannes 2026 (Wallis, Bruni, Klum, Hargate) after four at Cannes 2025, plus Le Bal 2025 and Oscars 2026. Volume is Cannes and couture led; missing from US year-end best lists, so below Armani.",
+    "sources": [],
+    "insider_sources": [
+     "https://www.thenationalnews.com/lifestyle/fashion-beauty/2026/05/22/from-elie-saab-to-ashi-studio-the-arab-designers-defining-cannes-style/",
+     "https://www.wmagazine.com/fashion/cannes-film-festival-2025-red-carpet-dresses-photos",
+     "https://www.hellomagazine.com/fashion/royal-style/869709/best-dressed-le-bal-des-debutantes-2025",
+     "https://www.wmagazine.com/fashion/best-red-carpet-dresses-2025"
+    ]
+   },
+   "Erdem": {
+    "demand_cat": null,
+    "insider_cat": 6.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Kenley sequined chiffon gown (WWW 2023)"
+    ],
+    "note": "No dated evening list named the house; demand_cat unknown, not low. On WWW's stylist gowns list (2023, outside window).",
+    "sources": [
+     "https://whowhatwear.com/best-gowns"
+    ]
+   },
+   "Safiyaa": {
+    "demand_cat": null,
+    "insider_cat": 6,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Strapless crepe gown (WWW 2023)"
+    ],
+    "note": "No dated evening list named the house; demand_cat unknown, not low. On WWW's stylist gowns list (2023).",
+    "sources": [
+     "https://whowhatwear.com/best-gowns"
+    ]
+   },
+   "Monique Lhuillier": {
+    "demand_cat": null,
+    "insider_cat": 6.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Oscars 2026 (Molly Sims), Le Bal 2025 roster, Crystal Charity Ball 2025. Not on TheWed's 2025 MOB designer list, absent from 2025 best-of red-carpet roll calls. Bridal and society-gala house, modest editor pull.",
+    "sources": [],
+    "insider_sources": [
+     "https://cfda.com/news/american-fashion-shined-at-the-academy-awards-and-vanity-fair-party/",
+     "https://www.hellomagazine.com/fashion/royal-style/869709/best-dressed-le-bal-des-debutantes-2025",
+     "https://dallas.culturemap.com/news/society/crystal-charity-ball-dallas-2025/",
+     "https://thewed.com/magazine/best-designers-to-shop-for-chic-mother-of-the-bride-looks"
+    ]
+   },
+   "Naeem Khan": {
+    "demand_cat": null,
+    "insider_cat": 5.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Go Fug Yourself (Apr 2026) praises Morena Baccarin's SS26 look but says Khan rarely appears on red carpets now. Society-ball custom work (Houston Ballet Ball). No 2025-26 roll-call presence.",
+    "sources": [],
+    "insider_sources": [
+     "https://www.gofugyourself.com/well-played-morena-baccarin-in-naeem-khan-04-2026",
+     "https://www.papercitymag.com/fashion/naeem-khan-new-york-fashion-week-gown-out-dazzle-houstonians-ballet-ball-gown/"
+    ]
+   },
+   "Giambattista Valli": {
+    "demand_cat": null,
+    "insider_cat": 6,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Vogue's Fall 2025 couture review is warm (Valli 'in peak form', society muses front row). Red-carpet presence thin: single looks at Golden Globes 2026 and Cannes 2025, none in 2025 best-of roll calls.",
+    "sources": [],
+    "insider_sources": [
+     "https://vogue.ph/runway/giambattista-valli-fall-2025-couture/",
+     "https://www.wmagazine.com/fashion/best-red-carpet-dresses-2025"
+    ]
+   },
+   "Roland Mouret": {
+    "demand_cat": null,
+    "insider_cat": 5.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Galaxy dress (not source-verified; a cocktail sheath, not a gown)"
+    ],
+    "note": "No dated evening list named the house; demand_cat unknown, not low.",
+    "sources": []
+   },
+   "Bottega Veneta": {
+    "demand_cat": null,
+    "insider_cat": 4.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "No dated evening list named the house; demand_cat unknown, not low. Its only 2026 dress-guide pick was in the day (desk-to-dinner) section.",
+    "sources": []
+   },
+   "The Row": {
+    "demand_cat": null,
+    "insider_cat": 4,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "No dated evening list named the house; demand_cat unknown, not low. No evening list, red-carpet roll call or gown icon surfaced. This is the fame-leak case named in the brief: house fame does not carry over to evening.",
+    "sources": []
+   },
+   "Akris": {
+    "demand_cat": null,
+    "insider_cat": 4.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "One documented 2026 gala look (Hannah Waddingham, Academy Museum Gala, Oct 2026, low-tier outlet). No Emmys, Oscars or best-of roll-call presence found. A daywear house that eveningwear insiders rarely cite.",
+    "sources": [],
+    "insider_sources": [
+     "https://www.comicbasics.com/?p=197760",
+     "https://www.whowhatwear.com/fashion/red-carpet/emmys-red-carpet-looks-2025",
+     "https://www.theoutnet.com/en-gb/shop/designers/akris/clothing/dresses"
+    ]
+   }
+  }
+ }
+}

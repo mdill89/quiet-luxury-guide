@@ -1,0 +1,313 @@
+{
+ "category": "flats_loafers",
+ "job": "jamie_haller",
+ "checked_date": "2026-12-01",
+ "weights": {
+  "Upper and lining leather": 20,
+  "Construction": 25,
+  "Comfort and wear": 30,
+  "Durability": 15,
+  "Finishing and silhouette": 10
+ },
+ "method_notes": "Rubric v3 with all 2026-12-01 revisions. Criterion scores are RAW (no shrinkage applied) with n recorded; shrinkage is left to the pipeline. Complaints and reports counted only against the style they name; style-unspecified owner comments kept in a separate note. Brand copy alone caps construction and upper at 3.5. Comfort counted only from women's editor wear tests (T&C, ELLE). 16 web searches used across both jobs; jamiehaller.com and goop.com could not be fetched; no bot pages bypassed. Full-price check made during the holiday sale period.",
+ "brands": [
+  {
+   "brand": "Jamie Haller",
+   "pieces": [
+    {
+     "name": "The Penny Loafer (leather)",
+     "why_core": "The brand's signature and best-known shoe: the sacchetto-built penny sold in many leathers since about 2021, carried by every stockist found (Net-a-Porter, Clare V, Mohawk General Store) and the style editors mean by the brand's 'IYKYK' loafer.",
+     "price_usd": 625,
+     "price_source": "https://www.mohawkgeneralstore.com/products/jamie-haller-penny-loafer-black-1 (Mohawk General Store, black, $625, checked 2026-12-01); Net-a-Porter US leather loafers also $625 (https://www.net-a-porter.com/en-us/shop/product/jamie-haller/shoes/loafers/leather-loafers/46376663162974989). Clare V still lists $595 (https://www.clarev.com/products/jamie-haller-the-penny-loafer-black). Brand site jamiehaller.com could not be fetched.",
+     "spec_sheet": {
+      "upper": "Leather; Mohawk lists hand-waxed buffalo leather for the black pair, Clare V lists Italian calfskin for black (stockist copy conflicts; may differ by batch or colour). Also sold in suede, calf hair, croc-embossed.",
+      "lining": "leather (full lining)",
+      "insole": "leather",
+      "sole": "leather outsole with rubber injection for grip (Clare V)",
+      "construction": "sacchetto (bag) construction per brand copy at stockists; handmade",
+      "made_in": "Italy (Tuscany)",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mohawkgeneralstore.com/products/jamie-haller-penny-loafer-black-1",
+       "https://www.clarev.com/products/jamie-haller-the-penny-loafer-black",
+       "https://www.aol.com/does-iykyk-loafer-live-hype-150000993.html"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.75,
+       "basis": "editor_wear+spec",
+       "evidence": "Fully leather lined with a leather insole (stockist spec). Town & Country editor who has worn hers about three years says the leather softens and takes on a good patina rather than looking worn. No specialist teardown, so held below 4.",
+       "sources": [
+        "https://www.mohawkgeneralstore.com/products/jamie-haller-penny-loafer-black-1",
+        "https://www.clarev.com/products/jamie-haller-the-penny-loafer-black",
+        "https://www.aol.com/does-iykyk-loafer-live-hype-150000993.html"
+       ],
+       "n": 1
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec+editor",
+       "evidence": "Sacchetto construction is stated only in brand and stockist copy (cap 3.5). Judged against a soft slipper-loafer it is appropriate: flexible from new, and the editor reports having the leather sole replaced as it wears, so it is resolable. No cobbler or teardown found.",
+       "sources": [
+        "https://www.mohawkgeneralstore.com/products/jamie-haller-penny-loafer-black-1",
+        "https://www.clarev.com/products/jamie-haller-the-penny-loafer-black",
+        "https://www.aol.com/does-iykyk-loafer-live-hype-150000993.html"
+       ],
+       "n": 1
+      },
+      "Comfort and wear": {
+       "score": 4.5,
+       "basis": "editor_wear_test",
+       "evidence": "Town & Country editor wear test over about three years: snug fit that molds to the foot, slipper-like rather than stiff. One owner review of this exact style calls it glove-like. Raw score, not shrunk; n=2 on this piece. Three more owner comments on unnamed Jamie Haller loafers (also comfortable, light) are kept out of this n because the style is not stated.",
+       "sources": [
+        "https://www.aol.com/does-iykyk-loafer-live-hype-150000993.html",
+        "https://thingtesting.com/brands/jamie-haller/reviews"
+       ],
+       "n": 2,
+       "raw": 4.5
+      },
+      "Durability": {
+       "score": 4.0,
+       "basis": "editor_long_term",
+       "evidence": "One three-year editor report: ages well and develops patina, with sole replacement as normal upkeep. No failure reports found for this style, but the sample is a single wearer. Raw score, n=1.",
+       "sources": [
+        "https://www.aol.com/does-iykyk-loafer-live-hype-150000993.html"
+       ],
+       "n": 1,
+       "raw": 4.0
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up or expert finish assessment done; silhouette described by editors as a 1970s men's penny shape, but that is not a finish check.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Town & Country editor (3 yr)",
+       "Thingtesting owner reviews (1 on this style)"
+      ],
+      "n": 2,
+      "defect_mentions": {},
+      "defect_rates_note": "0/2 defects; n too small for a rate comparison.",
+      "long_term_positive": 1,
+      "long_term_negative": 0,
+      "unattributed_style_note": "Owner comments on unnamed Jamie Haller loafers (n=3: https://onestarreviews.substack.com/p/miu-miu-penny-loafer/comments, https://mollysmith.substack.com/p/how-to-measure-for-vintage-jeans/comments): 2 of 3 say they run big, all comfortable; one calls the sizing odd. Not counted against this piece."
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "heel_note": "Low flat heel; height not published by any stockist found.",
+      "toe_box_room": "Runs slightly wide per Clare V; soft, roomy for a penny.",
+      "cushioning": "Leather insole on a leather sole; no padding stated. Comfort comes from the soft, molding build, not cushioning.",
+      "break_in": "Little: snug at first, molds to the foot (editor and one owner).",
+      "sizing_advice": "Inconsistent advice. Clare V: true size for medium or slightly wide feet, size down if narrow and between sizes, up if very wide. Mohawk: half sizes go up, narrow feet go down. Two owners found them big. Try on or buy where exchanges are free.",
+      "slip_risk": "Moderate: leather sole, partly offset by the rubber-injected sole Clare V describes. Ask a cobbler for a thin rubber topy for polished floors.",
+      "resolable": "Yes: leather sole; the T&C editor has had hers replaced.",
+      "rubber_half_sole_option": "Likely yes, standard cobbler work on a leather sole; not confirmed for this shoe by any source.",
+      "fit_notes": "Close, glove-like fit that molds; leather does not stretch much per Clare V.",
+      "care": "Leather: condition and polish; patina is expected.",
+      "repair": "Any good cobbler for sole replacement; no brand repair service found.",
+      "where_to_buy_online": [
+       "Net-a-Porter",
+       "Clare V",
+       "Mohawk General Store",
+       "Goop",
+       "brand site jamiehaller.com (not checked)"
+      ],
+      "where_to_try": "Clare V boutiques (some pairs held in store only, per Clare V); Mohawk General Store, Los Angeles. No Bergdorf, Saks or Nordstrom stock found.",
+      "returns": "Clare V: 30 days by mail or in store; final-sale terms not stated. Net-a-Porter: holiday orders Nov 16 to Dec 18 returnable to Jan 15 (sitewide banner). Mohawk: December 2026 orders exchange or store credit only, received by Jan 8, 2027; Black Friday in-store LA buys are final sale. Brand's own policy not retrieved.",
+      "returns_sources": [
+       "https://www.clarev.com/products/jamie-haller-the-penny-loafer-black",
+       "https://www.net-a-porter.com/en-us/shop/product/jamie-haller/shoes/loafers/leather-loafers/46376663162974989",
+       "https://www.mohawkgeneralstore.com/products/jamie-haller-penny-loafer-black-1"
+      ],
+      "caveat": "Lovely soft penny that molds to the foot, but sizing advice conflicts across stockists, so buy where exchanges are free."
+     },
+     "sources": [
+      "https://www.aol.com/does-iykyk-loafer-live-hype-150000993.html",
+      "https://www.mohawkgeneralstore.com/products/jamie-haller-penny-loafer-black-1",
+      "https://www.clarev.com/products/jamie-haller-the-penny-loafer-black",
+      "https://thingtesting.com/brands/jamie-haller/reviews",
+      "https://www.net-a-porter.com/en-us/shop/product/jamie-haller/shoes/loafers/leather-loafers/46376663162974989",
+      "https://onestarreviews.substack.com/p/miu-miu-penny-loafer/comments",
+      "https://mollysmith.substack.com/p/how-to-measure-for-vintage-jeans/comments"
+     ],
+     "evidenced_weight": 0.9,
+     "comfort_evidenced": true
+    },
+    {
+     "name": "The Bit Loafer (unlined vachetta)",
+     "why_core": "The brand's second named loafer with editor coverage (ELLE wear test, 2024) and steady stockist presence at $595; it is the softer, unlined counterpart to the penny. Core status is less certain than the penny: the brand site could not be checked and Mohawk lists it sold out in all sizes.",
+     "price_usd": 595,
+     "price_source": "https://mohawkgeneralstore.com/products/jamie-haller-bit-loafer-black (Mohawk General Store, black, $595, sold out, checked 2026-12-01); ELLE also cites $595 (2024).",
+     "spec_sheet": {
+      "upper": "unlined vachetta leather",
+      "lining": "none (unlined)",
+      "insole": "leather",
+      "sole": "leather outsole, rubber heel cap",
+      "construction": "handmade; heel counter removed and sacchetto construction per ELLE (brand-sourced)",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://mohawkgeneralstore.com/products/jamie-haller-bit-loafer-black",
+       "https://www.aol.com/yes-stylish-comfortable-loafers-exist-205400048.html"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Vachetta upper, unlined, leather insole (stockist spec). No independent assessment of the leather; brand copy caps at 3.5.",
+       "sources": [
+        "https://mohawkgeneralstore.com/products/jamie-haller-bit-loafer-black"
+       ],
+       "n": 0
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Sacchetto build with the heel counter removed (brand-sourced, via ELLE). Right for a ballet-flat feel, but no counter and no lining mean less heel support and shape retention than the penny. Brand copy only.",
+       "sources": [
+        "https://www.aol.com/yes-stylish-comfortable-loafers-exist-205400048.html",
+        "https://mohawkgeneralstore.com/products/jamie-haller-bit-loafer-black"
+       ],
+       "n": 0
+      },
+      "Comfort and wear": {
+       "score": 4.5,
+       "basis": "editor_wear_test",
+       "evidence": "ELLE editor wears it constantly and calls it her favourite loafer: no break-in, soft from the box. Wear length not stated. Raw score, not shrunk; n=1.",
+       "sources": [
+        "https://www.aol.com/yes-stylish-comfortable-loafers-exist-205400048.html"
+       ],
+       "n": 1,
+       "raw": 4.5
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear or durability reports found for this style.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up or expert finish assessment.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "ELLE editor"
+      ],
+      "n": 1,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "heel_note": "Not published; Mohawk notes the heel sits slightly higher than the penny, so the foot slides further in.",
+      "toe_box_room": "Soft unlined vamp; no stated toe-box data.",
+      "cushioning": "None stated; unlined leather insole on a leather sole.",
+      "break_in": "None (ELLE editor).",
+      "sizing_advice": "Runs large: take one full size down (Mohawk).",
+      "slip_risk": "Moderate to high on polished floors: leather sole with only a rubber heel cap.",
+      "resolable": "Likely, as a leather-soled shoe; no source confirms a resole on this style.",
+      "rubber_half_sole_option": "Likely yes via a cobbler; not confirmed.",
+      "fit_notes": "Ballet-flat feel; unlined, so it relaxes more than the penny.",
+      "care": "Wipe with a soft clean cloth (Mohawk).",
+      "repair": "Independent cobbler; no brand service found.",
+      "where_to_buy_online": [
+       "Mohawk General Store (sold out)",
+       "brand site (not checked)",
+       "resale (Poshmark)"
+      ],
+      "where_to_try": "Mohawk General Store, Los Angeles, when restocked; no NYC department-store stock found.",
+      "returns": "Mohawk: December 2026 orders exchange or store credit only; Black Friday in-store LA buys final sale. Brand policy not retrieved.",
+      "returns_sources": [
+       "https://www.mohawkgeneralstore.com/products/jamie-haller-penny-loafer-black-1"
+      ],
+      "caveat": "Feels like a slipper from day one, but with no heel counter or lining it will lose shape sooner than the penny."
+     },
+     "sources": [
+      "https://mohawkgeneralstore.com/products/jamie-haller-bit-loafer-black",
+      "https://www.aol.com/yes-stylish-comfortable-loafers-exist-205400048.html",
+      "https://poshmark.com/brand/Jamie_Haller-Women-Shoes?availability=sold_out"
+     ],
+     "evidenced_weight": 0.75,
+     "comfort_evidenced": true
+    }
+   ],
+   "brand_quality_note": "Both loafers are soft, sacchetto-built and comfortable from early wear per two women's editor wear tests. The penny is the better buy: fully lined, three-year editor wear with a resole. The Bit is unlined with no heel counter, so expect less support and shape over time. Construction claims rest on brand copy; no cobbler teardown found.",
+   "desirability": {
+    "resale_pct": 60,
+    "resale_source": "https://poshmark.com/brand/Jamie_Haller-Women-Shoes?availability=sold_out (Poshmark sold listings with an original price shown, n=14 across loafer styles, median about 60% of original; classic leather pennies n=6, about 60-72%). Sold prices on Poshmark may be after offers; checked 2026-12-01.",
+    "resale_score": null,
+    "resale_score_note": "Raw pct recorded; mapping to the 1-10 component left to the pipeline.",
+    "demand_score": 5,
+    "insider_score": 7,
+    "fullprice_score": 3,
+    "staying_power": 3,
+    "taste_score": 9,
+    "since_year": 2021,
+    "evidence": {
+     "resale": {
+      "note": "About 60% median of original on Poshmark sold listings (n=14); pennies hold best, croc-embossed and moccasin styles worst (16-42%).",
+      "sources": [
+       "https://poshmark.com/brand/Jamie_Haller-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Stocked by Net-a-Porter (as a new designer), Clare V, Mohawk and Goop; several styles sold out. Named in Coveteur's 2026 loafer list on reputation (editor did not own a pair); absent from Who What Wear's loafer list. Not found at Bergdorf, Saks or Nordstrom.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/jamie-haller/shoes/loafers/leather-loafers/46376663162974989",
+       "https://www.clarev.com/products/jamie-haller-the-penny-loafer-black",
+       "https://mohawkgeneralstore.com/products/jamie-haller-bit-loafer-black",
+       "https://coveteur.com/best-loafers-2026",
+       "https://www.whowhatwear.com/best-loafers-for-women"
+      ]
+     },
+     "insider": {
+      "note": "Editors describe it as an 'if you know' loafer; T&C and ELLE editors own and wear it; no logo.",
+      "sources": [
+       "https://www.aol.com/does-iykyk-loafer-live-hype-150000993.html",
+       "https://www.aol.com/yes-stylish-comfortable-loafers-exist-205400048.html"
+      ]
+     },
+     "fullprice": {
+      "note": "Checked 2026-12-01 during the holiday sale period: Net-a-Porter suede penny 40% off ($595 to $357) and buckled loafer 30% off ($650 to $455), both sold out; Garmentory sale page lists a buckle loafer. Leather penny at $625 not discounted at NAP or Mohawk.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/jamie-haller/shoes/loafers/suede-penny-loafers/46376663162974982",
+       "https://www.net-a-porter.com/en-us/shop/product/jamie-haller/shoes/loafers/buckled-leather-loafers/46376663162974992",
+       "https://www.garmentory.com/sale/43000-jamie-haller/women-loafers/2950924-jamie-haller-brown-buckle-loafer-brown",
+       "https://www.net-a-porter.com/en-us/shop/product/jamie-haller/shoes/loafers/leather-loafers/46376663162974989",
+       "https://www.mohawkgeneralstore.com/products/jamie-haller-penny-loafer-black-1"
+      ]
+     },
+     "staying_power": {
+      "note": "Brand loafers on sale since about 2021 (T&C editor had worn hers nearly three years by Aug 2024); young line.",
+      "sources": [
+       "https://www.aol.com/does-iykyk-loafer-live-hype-150000993.html"
+      ]
+     },
+     "taste": {
+      "note": "Logo-free 1970s-style penny; discreet.",
+      "sources": [
+       "https://www.clarev.com/products/jamie-haller-the-penny-loafer-black"
+      ]
+     }
+    },
+    "score": null,
+    "confidence": "low"
+   },
+   "red_team": "All hands-on evidence is two women's editors plus a handful of owner comments; no cobbler, teardown or retailer fit data. Upper leather is described as buffalo by one stockist and calfskin by another. Sizing advice conflicts. Heavy markdowns at Net-a-Porter on non-core styles. Brand site and returns policy could not be fetched.",
+   "positive_evidence": "Three-year editor wear with a resole and good patina; second editor calls the Bit her favourite with no break-in; owners consistently call the fit glove-like; resale around 60% is solid for loafers.",
+   "confidence": "low",
+   "status": "ranked",
+   "status_note": "Penny has 90% of quality weight evidenced and comfort evidenced; Bit 75% with comfort evidenced."
+  }
+ ]
+}

@@ -1,0 +1,1846 @@
+{
+ "category": "coats",
+ "checked_date": "2026-11-30",
+ "method": "Refinement sub-criteria per rubric 'Tailored apparel refinement' (Cut and drape 35%, Tailoring finish 35%, Hand and surface of cloth 15%, Details and lining 15%). score_1_10 = 2 x weighted average of evidenced sub-criteria, re-weighted; computed only when at least 2 sub-criteria are evidenced and one of them is Cut and drape or Tailoring finish, otherwise insufficient_evidence=true and score_1_10=null. rankable=true only with 3+ evidenced sub-criteria; 2-sub-criterion scores lean on brand copy and should not be ranked against photo-verified ones. Basis tags: photo = high-resolution retailer or brand image viewed directly (URL in sources); expert = named editor or specialist; owner_report = customer or forum reports; spec = brand or retailer product copy. Spec-only sub-scores are capped at 4 for Tailoring finish unless hand work is specifically claimed. Cloth re-score per 'Mill rule revision': anchor read from recorded composition and evidence, composition gates applied as hard caps, then minus 0.5 if the mill is undisclosed. Trouser anchor convention: pure wool in a documented tailoring weave (gabardine, twill, flannel, barathea) = 4, plus 0.5 where a close-up photo or reviewer shows a dense, crisp cloth; pure wool with undocumented or less suitable weave = 3.5; small elastane or recycled shares read 0.5 lower. Coat anchor convention: 100% cashmere double-face = 5; cashmere 30%+ = 4.5; 80/20 to 90/10 wool-cashmere = 4 (4.5 with documented density); pure wool = 3.5; recycled or blended wool lower; gates cap.",
+ "brands": [
+  {
+   "brand": "Loro Piana",
+   "reference_item": "Francesca Coat, Cashmere Double, Blue Navy (FRW0543_W000)",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Brand back-view image: the raglan back falls in a clean, unbroken line to a level hem with no pulling across the shoulders; the belted waist does not distort the fall. Only a 690px image was available.",
+     "sources": [
+      "https://us.loropiana.com/en/woman/coats-and-outerwear/francesca-coat-FRW0543_W000.html",
+      "https://media.loropiana.com/PRODUCTS/HYBRIS/FRW/FRW0543/W000/L4/AF9A0B36-0FC3-4E50-99AD-DA4DFF83970E_FRW0543_W000_MEDIUM.jpg"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Brand lists double-fabric raglan construction and silk-lined pockets but says nothing about hand-closed edges, buttonholes or pressing; no close-up detail image was available to verify.",
+     "sources": [
+      "https://us.loropiana.com/en/woman/coats-and-outerwear/francesca-coat-FRW0543_W000.html"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Silk pocket bags and a matching removable belt; unlined double cloth; button material not stated.",
+     "sources": [
+      "https://us.loropiana.com/en/woman/coats-and-outerwear/francesca-coat-FRW0543_W000.html"
+     ]
+    },
+    "score_1_10": 7.8,
+    "evidenced_subcriteria": 3,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "low",
+    "notes": "Calibration flag: Loro Piana scores below several houses here only because its own page offers fewer verifiable finishing details and no close-up; not evidence of poor finishing. A store inspection or resale interior photos would likely lift Tailoring finish."
+   },
+   "cloth_rescore": {
+    "score": 5,
+    "anchor_before_mill_penalty": 5,
+    "after_composition_gates": 5,
+    "gates": [
+     "Mill disclosed or in-house: no mill penalty"
+    ],
+    "evidence": "100% cashmere double cloth from the house cloth programme (brand is its own mill); top anchor.",
+    "sources": [
+     "https://us.loropiana.com/en/woman/coats-and-outerwear/francesca-coat-FRW0543_W000.html",
+     "https://us.loropiana.com/en/woman/coats-and-capes/anthony-coat-FAP6972_A05O.html"
+    ],
+    "previous_cloth_score": 5
+   }
+  },
+  {
+   "brand": "Brunello Cucinelli",
+   "reference_item": "Hand-crafted coat in virgin wool and cashmere double cloth with monili (252MD5329893)",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Brand describes the coat as hand-crafted, in a double cloth bound by ultra-fine threads, with peak lapels, flap and chest pockets and a vent; which steps are by hand is not itemised and no detail image could be retrieved.",
+     "sources": [
+      "https://shop.brunellocucinelli.com/en-ch/women/ready-to-wear/coats-jackets/handcrafted-coat-252MD5329893C017.html"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 4.5,
+     "basis": "spec",
+     "evidence": "Horn buttons, half lining in silk-blend crepe, nickel-free monili trim.",
+     "sources": [
+      "https://shop.brunellocucinelli.com/en-ch/women/ready-to-wear/coats-jackets/handcrafted-coat-252MD5329893C017.html"
+     ]
+    },
+    "score_1_10": 8.3,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low",
+    "notes": "Score rests on brand copy only (no image URLs exposed by the brand page, not found on Mytheresa/NAP in this pass). Calibration check: the high score is not from prestige but from specific claims (hand-crafted, horn, silk-blend lining); treat as provisional."
+   },
+   "cloth_rescore": {
+    "score": 3.5,
+    "anchor_before_mill_penalty": 4,
+    "after_composition_gates": 4,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "90% virgin wool / 10% cashmere double cloth; brand copy only for density; mill not named. Calibration: below 4.5 because the composition is the same 90/10 as mid-tier coats and no mill or density evidence is published; evidence holds.",
+    "sources": [
+     "https://shop.brunellocucinelli.com/en-ch/women/ready-to-wear/coats-jackets/handcrafted-coat-252MD5329893C017.html",
+     "https://shop.brunellocucinelli.com/en-eg/women/ready-to-wear/coats-jackets/handcrafted-coat-252MD5329893C017.html"
+    ],
+    "previous_cloth_score": 4
+   }
+  },
+  {
+   "brand": "The Row",
+   "reference_item": "Hariet wool and cashmere coat (double-breasted)",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Mytheresa on-body detail shots: strong but clean padded shoulder, sleeve heads smooth, peak lapels roll evenly, the collar sits close at the neck even when turned up; long oversized line without collapse at the front edge.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/the-row-hariet-wool-and-cashmere-coat-grey-p01076739",
+      "https://www.mytheresa.com/image/1094/1238/100/9c/P01076739_d1.jpg",
+      "https://www.mytheresa.com/image/1094/1238/100/9c/P01076739_d3.jpg"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Close-ups show crisp pressing, sharp lapel points, a lapel buttonhole, and a clean collar and stand with no puckering at the gorge. No visible pick stitching; buttonhole construction (hand or machine) not determinable at this resolution.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/9c/P01076739_d1.jpg",
+      "https://www.mytheresa.com/image/1094/1238/100/9c/P01076739_d3.jpg"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Dense, clearly defined diagonal twill with an even mélange; no fuzz or hairiness at the edges.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/9c/P01076739_d1.jpg"
+     ]
+    },
+    "Details and lining": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "100% silk lining (Mytheresa); shoulder pad inserts; button material not stated.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/the-row-hariet-wool-and-cashmere-coat-grey-p01076739"
+     ]
+    },
+    "score_1_10": 8.3,
+    "evidenced_subcriteria": 4,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium"
+   },
+   "cloth_rescore": {
+    "score": 3.5,
+    "anchor_before_mill_penalty": 4,
+    "after_composition_gates": 4,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "88% wool / 12% cashmere, Italian-made; detail photo shows a dense twill; mill not named.",
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/the-row-hariet-wool-and-cashmere-coat-grey-p01076739"
+    ],
+    "previous_cloth_score": 4
+   }
+  },
+  {
+   "brand": "Gabriela Hearst",
+   "reference_item": "Brannick Coat in Dark Navy Cashmere Wool",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Brand on-body image: strong, clean shoulder line with smooth sleeve head; peak lapel rolls cleanly to the button point; front lies flat.",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/0098/6559/2911/files/261012_GabrielaHearst_LOOK_13_00319.jpg",
+      "https://gabrielahearst.com/products/brannick-coat-dark-navy-cashmere-wool"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Visible pick stitching set back from the lapel edge and a lapel buttonhole; edges thin and crisp, collar notch clean.",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/0098/6559/2911/files/261012_GabrielaHearst_LOOK_13_00319.jpg"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Smooth, dense, lightly brushed surface with an even matte face; no visible fuzz at edges.",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/0098/6559/2911/files/261012_GabrielaHearst_LOOK_13_00319.jpg"
+     ]
+    },
+    "Details and lining": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Buttons look like natural horn (mottled, polished) but material is not stated; lining not stated for Brannick (sibling Barring is silk-lined). Brand copy also contradicts itself on fibre content.",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/0098/6559/2911/files/261012_GabrielaHearst_LOOK_13_00319.jpg",
+      "https://gabrielahearst.com/products/brannick-coat-dark-navy-cashmere-wool",
+      "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/long/barring-oversized-belted-wool-silk-and-cashmere-blend-coat/1647597343198610"
+     ]
+    },
+    "score_1_10": 8.6,
+    "evidenced_subcriteria": 4,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium"
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 4.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Recycled fibre over 30% (brand copy says recycled; applied conservatively) -> max 3.5",
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "50% cashmere / 50% wool reads 4.5, but brand copy says the fibres are recycled and lists different fibres in two places; mill unnamed.",
+    "sources": [
+     "https://gabrielahearst.com/products/brannick-coat-dark-navy-cashmere-wool",
+     "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/long/barring-oversized-belted-wool-silk-and-cashmere-blend-coat/1647597343198610"
+    ],
+    "previous_cloth_score": 3.5
+   }
+  },
+  {
+   "brand": "Max Mara",
+   "reference_item": "101801 Icon Coat (Madame), double-breasted wool-cashmere",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "NAP front image: balanced double-breasted front, lapels lie flat, kimono sleeves fall softly, hem level. Owners (PurseForum) say the cut is roomy enough for a blazer underneath; one found it too large even in the smallest size. Editor notes slightly loose cut with optional belt.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/max-mara/clothing/long/madame-101801-icon-double-breasted-wool-and-cashmere-blend-coat/665933303132717",
+      "https://www.net-a-porter.com/variants/images/665933303132717/in/w1000_q80.jpg",
+      "https://forum.purseblog.com/threads/the-beauty-of-max-mara-coats-photos-please.956061/page-11",
+      "https://www.whowhatwear.com/max-mara-coat"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "NAP close-up: the signature edge stitch is evenly spaced and consistent along belt and fronts. A factory report says this stitch is made by a slow machine imitating hand work, and no hand-set elements are documented, so not 5. Owners note Max Mara replicates the topstitching when altering.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/665933303132717/cu/w1000_q80.jpg",
+      "https://theweek.com/uk/89033/max-mara-a-glimpse-inside-the-iconic-brand-s-manufacture",
+      "https://forum.purseblog.com/threads/the-beauty-of-max-mara-coats-photos-please.956061/page-11"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Close-up shows a dense, even, lustrous felted nap with no loose fibres; NAP describes a 73-step felting process; editor calls the cloth very soft.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/665933303132717/cu/w1000_q80.jpg",
+      "https://www.net-a-porter.com/en-us/shop/product/max-mara/clothing/long/madame-101801-icon-double-breasted-wool-and-cashmere-blend-coat/665933303132717",
+      "https://www.whowhatwear.com/max-mara-coat"
+     ]
+    },
+    "Details and lining": {
+     "score": 4.5,
+     "basis": "spec",
+     "evidence": "100% horn buttons (NAP), full cupro lining, history label in lining; inner belt.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/max-mara/clothing/long/madame-101801-icon-double-breasted-wool-and-cashmere-blend-coat/665933303132717",
+      "https://us.maxmara.com/p-1018014106021-madame-white"
+     ]
+    },
+    "score_1_10": 8.6,
+    "evidenced_subcriteria": 4,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "high"
+   },
+   "cloth_rescore": {
+    "score": 4.0,
+    "anchor_before_mill_penalty": 4.5,
+    "after_composition_gates": 4.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "90/10 virgin wool-cashmere with documented 73-step felting and a close-up showing dense, even nap: read 4.5 for density; mill not named.",
+    "sources": [
+     "https://us.maxmara.com/p-1018014106021-madame-white",
+     "https://www.net-a-porter.com/en-us/shop/product/max-mara/clothing/long/madame-101801-icon-double-breasted-wool-and-cashmere-blend-coat/665933303132717",
+     "https://theweek.com/uk/89033/max-mara-a-glimpse-inside-the-iconic-brand-s-manufacture"
+    ],
+    "previous_cloth_score": 4
+   }
+  },
+  {
+   "brand": "Khaite",
+   "reference_item": "Lea Coat in Black (double-face wool wrap coat)",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Unlined double-face wrap with gentle padding at rounded shoulders and trench-style pockets; brand gives no edge, seam or buttonhole detail and image files were not retrievable.",
+     "sources": [
+      "https://www.khaite.com/products/lea-coat-in-black"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "score_1_10": null,
+    "evidenced_subcriteria": 1,
+    "rankable": false,
+    "insufficient_evidence": true,
+    "confidence": "low",
+    "notes": "Only one sub-criterion evidenced. Brand page image URLs could not be retrieved."
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Recycled wool over 30% (primarily recycled) -> max 3.5 (not binding)",
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% wool plush double face, primarily recycled; mill unnamed.",
+    "sources": [
+     "https://www.khaite.com/products/lea-coat-in-black",
+     "https://www.luisaviaroma.com/en-us/p/khaite/women/82I-TC1003"
+    ],
+    "previous_cloth_score": 3
+   }
+  },
+  {
+   "brand": "Jil Sander",
+   "reference_item": "Wool coat, Nude (Mytheresa p00710428); current sibling: Oversized wool coat (p01045484)",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Concealed button placket, flap and slit pockets, dropped shoulders (sibling); partial viscose lining on the reference; no finishing detail stated.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/jil-sander-wool-coat-beige-p00710428",
+      "https://www.mytheresa.com/us/en/women/jil-sander-oversized-wool-coat-brown-p01045484"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "100% viscose lining; concealed buttons, material not stated.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/jil-sander-wool-coat-beige-p00710428",
+      "https://www.mytheresa.com/us/en/women/jil-sander-oversized-wool-coat-brown-p01045484"
+     ]
+    },
+    "score_1_10": 6.0,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low"
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% wool, Italian-made, no cashmere; mill unnamed.",
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/jil-sander-wool-coat-beige-p00710428",
+     "https://www.mytheresa.com/us/en/women/jil-sander-oversized-wool-coat-brown-p01045484"
+    ],
+    "previous_cloth_score": 3.5
+   }
+  },
+  {
+   "brand": "Burberry",
+   "reference_item": "Wool Cashmere Gosford Tailored Coat",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Proxy only: a sibling women's Burberry wool-cashmere coat has buffalo horn buttons; Gosford's own trims and lining are undocumented.",
+     "sources": [
+      "https://us.burberry.com/l/womens-coats-jackets/coats/"
+     ]
+    },
+    "score_1_10": null,
+    "evidenced_subcriteria": 1,
+    "rankable": false,
+    "insufficient_evidence": true,
+    "confidence": "low",
+    "notes": "Reference item specs not published; refinement not scorable."
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "Proxy: sibling 95/5 wool-cashmere; Gosford label unverified; mill unnamed.",
+    "sources": [
+     "https://us.burberry.com/l/womens-coats-jackets/coats/",
+     "https://www.harveynichols.com/burberry/wool-cashmere-coat-978357-bk01-black-167872"
+    ],
+    "previous_cloth_score": 3.5
+   }
+  },
+  {
+   "brand": "Cinzia Rocca",
+   "reference_item": "Wool and cashmere coat with high stand-up collar (UR3000164D812, page 2109)",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Set-in sleeves, hidden 3-button placket plus neck button, on-seam pockets, fully lined; no finishing detail stated.",
+     "sources": [
+      "https://www.cinziarocca.com/us/collections/2109-red-wool-and-cashmere-coat-with-high-stand-up-collar.html"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Full 100% viscose lining; hidden buttons, material not stated.",
+     "sources": [
+      "https://www.cinziarocca.com/us/collections/2109-red-wool-and-cashmere-coat-with-high-stand-up-collar.html"
+     ]
+    },
+    "score_1_10": 6.0,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low",
+    "notes": "Reference coat page now shows sold out in all sizes (checked 2026-11-30); re-pick the reference if the tool needs a purchasable item."
+   },
+   "cloth_rescore": {
+    "score": 3.5,
+    "anchor_before_mill_penalty": 4,
+    "after_composition_gates": 4,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "90/10 virgin wool-cashmere, Italian-made; mill unnamed.",
+    "sources": [
+     "https://www.cinziarocca.com/us/collections/2109-red-wool-and-cashmere-coat-with-high-stand-up-collar.html",
+     "https://www.cinziarocca.com/us/collections/1725-long-double-breasted-black-coat-in-wool-and-cashmere.html"
+    ],
+    "previous_cloth_score": 3.5
+   }
+  },
+  {
+   "brand": "Toteme",
+   "reference_item": "Signature wool and cashmere coat (doublé)",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa detail: the large shawl collar rolls softly and evenly and the fronts hang straight. Editor try-on (Imani-Nia Francis-Tsolaki, Who What Wear) describes a floaty, relaxed oversized line that falls to mid-calf and layers easily.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/7a/P00611370_d1.jpg",
+      "https://www.whowhatwear.com/fashion/outerwear/toteme-winter-coat-try-on-2025"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Double-face edges are closed cleanly with no visible machine topstitch, consistent with the retailer claim that the layers are hand-stitched; simple unstructured cut with few tailoring operations.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/7a/P00611370_d1.jpg",
+      "https://www.mytheresa.com/us/en/women/toteme-signature-wool-and-cashmere-coat-black-p00611370"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "NAP close-up shows a soft but somewhat fuzzy, hairy face with a looser nap than the Max Mara or Celine close-ups; editor calls the doublé gorgeously soft but lightweight.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/45666037505083681/cu/w1000_q80.jpg",
+      "https://www.whowhatwear.com/fashion/outerwear/toteme-winter-coat-try-on-2025"
+     ]
+    },
+    "Details and lining": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Lining 53% polyester / 47% viscose; no buttons (open front); patch pockets.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/toteme-signature-wool-and-cashmere-coat-black-p00611370"
+     ]
+    },
+    "score_1_10": 7.0,
+    "evidenced_subcriteria": 4,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium"
+   },
+   "cloth_rescore": {
+    "score": 3.5,
+    "anchor_before_mill_penalty": 4,
+    "after_composition_gates": 4,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "90/10 wool-cashmere doublé, heavyweight; mill unnamed. Close-up shows a fuzzier face (captured in Refinement, not here).",
+    "sources": [
+     "https://www.mytheresa.com/it/en/women/toteme-signature-wool-and-cashmere-coat-black-p00611370",
+     "https://www.selfridges.com/SG/en/cat/toteme-signature-wool-and-cashmere-blend-coat_R03857993/",
+     "https://www.libertylondon.com/us/signature-wool-cashmere-coat-000828672.html"
+    ],
+    "previous_cloth_score": 3.5
+   }
+  },
+  {
+   "brand": "Mackage",
+   "reference_item": "Mai-CN double-face wool wrap coat",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Brand says handmade double-face (steps unspecified), waterfall collar, leather-edged waist pockets and belt loops; unlined.",
+     "sources": [
+      "https://www.mackage.com/products/mai-cn"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "100% lamb leather trims on pocket welts and belt loops; unlined by design.",
+     "sources": [
+      "https://www.mackage.com/products/mai-cn"
+     ]
+    },
+    "score_1_10": 7.0,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low"
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% wool double face, no cashmere; mill unnamed.",
+    "sources": [
+     "https://www.mackage.com/products/mai-cn",
+     "https://www.intermixonline.com/mackage/mai-wool-wrap-coat/MAI-R.html"
+    ],
+    "previous_cloth_score": 3
+   }
+  },
+  {
+   "brand": "Weekend Max Mara",
+   "reference_item": "Wool and alpaca blend coat (WKDACCENTO), double-breasted midi",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Fully lined, welt pockets, lapel collar, dropped shoulders; no finishing detail stated.",
+     "sources": [
+      "https://us.maxmara.com/p-5016066206012-wkdaccento-bordeaux"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Lining 50% acetate / 50% viscose; visible buttons, material not stated.",
+     "sources": [
+      "https://us.maxmara.com/p-5016066206012-wkdaccento-bordeaux"
+     ]
+    },
+    "score_1_10": 6.0,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low"
+   },
+   "cloth_rescore": {
+    "score": 2.5,
+    "anchor_before_mill_penalty": 3,
+    "after_composition_gates": 3,
+    "gates": [
+     "Polyamide 9%: under the 10% gate, not fired",
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "67% virgin wool, 12% mohair, 12% alpaca, 9% polyamide; mill unnamed.",
+    "sources": [
+     "https://us.maxmara.com/p-5016066206012-wkdaccento-bordeaux",
+     "https://us.maxmara.com/p-5016056206002-wkdtropico-camel",
+     "https://us.maxmara.com/p-5016016206022-wkdepica-medium-grey"
+    ],
+    "previous_cloth_score": 3
+   }
+  },
+  {
+   "brand": "Theory",
+   "reference_item": "Belted Coat in Double-Face Wool-Cashmere (P0901416)",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Brand back-view image (2000px): collar sits close, back hangs straight from shoulder to a level hem, belt sits level without pulling.",
+     "sources": [
+      "https://ak-media.theory.com/i/theory/TH_P0901416_001_D0",
+      "https://www.theory.com/women/womens-outerwear/belted-coat-in-double-face-wool-cashmere/P0901416_001.html"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Double-face seams visible on back and sleeves are flat, even and cleanly closed, matching the brand note on special seam finishing; assembled in China.",
+     "sources": [
+      "https://ak-media.theory.com/i/theory/TH_P0901416_001_D0",
+      "https://www.theory.com/women/womens-outerwear/belted-coat-in-double-face-wool-cashmere/P0901416_001.html"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "score_1_10": 7.5,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "medium",
+    "notes": "Unlined belted coat with no buttons, so Details not scored; no close-up of the cloth face."
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Recycled share undisclosed: recycled gate not fired for lack of a figure",
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "90/10 wool-cashmere double face with an undisclosed recycled share (read 0.5 below a virgin 90/10); Italian fabric, mill unnamed.",
+    "sources": [
+     "https://www.theory.com/women/womens-outerwear/belted-coat-in-double-face-wool-cashmere/P0901416_001.html",
+     "https://www.theory.com/topcoat-in-double-face-wool-cashmere/N0801416.html"
+    ],
+    "previous_cloth_score": 3
+   }
+  },
+  {
+   "brand": "Harris Wharf London",
+   "reference_item": "Long Volcano Coat, pressed wool",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Unlined pressed wool with raw cut edges, on-seam pockets and no structure; simple make by design.",
+     "sources": [
+      "https://www.shopbop.com/women-long-volcano-coat-pressed/vp/v=1/1565608506.htm"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Unlined; double-breasted buttons, material not stated; self-belt.",
+     "sources": [
+      "https://www.shopbop.com/women-long-volcano-coat-pressed/vp/v=1/1565608506.htm"
+     ]
+    },
+    "score_1_10": 5.0,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low"
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% virgin wool pressed cloth, heavyweight, Italian-made; mill unnamed.",
+    "sources": [
+     "https://www.shopbop.com/women-long-volcano-coat-pressed/vp/v=1/1565608506.htm"
+    ],
+    "previous_cloth_score": 3.5
+   }
+  },
+  {
+   "brand": "Sézane",
+   "reference_item": "Louis Coat, black",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Unlined double face with topstitching at front, collar and belt; low armholes.",
+     "sources": [
+      "https://www.sezane.com/us-en/product/louis-coat/black"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "score_1_10": null,
+    "evidenced_subcriteria": 1,
+    "rankable": false,
+    "insufficient_evidence": true,
+    "confidence": "low",
+    "notes": "Only one sub-criterion evidenced."
+   },
+   "cloth_rescore": {
+    "score": 2.5,
+    "anchor_before_mill_penalty": 3,
+    "after_composition_gates": 3,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "RWS wool double face, exact percentages not published; mill unnamed.",
+    "sources": [
+     "https://www.sezane.com/us-en/product/louis-coat/black"
+    ],
+    "previous_cloth_score": 3
+   }
+  },
+  {
+   "brand": "Aritzia",
+   "reference_item": "The Slouch coat, virgin wool and cashmere version (102568)",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Owner guide: cut very oversized (many size down 1-2), hangs best worn open, looks robe-like buttoned, back can flare if too large, some versions lack a top lapel button.",
+     "sources": [
+      "https://ponderworthy.com/aritzia-the-slouch-coat-why-most-people-buy-the-wrong-size-24k9"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Fully lined in cupro with wind-blocking interlining, interior and welt pockets, dolman sleeves; no hand work.",
+     "sources": [
+      "https://www.aritzia.com/fr/product/manteau-slouch/102568.html"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Owner guide: the wool-cashmere version is the softest with a subtle sheen, but pilling is expected at underarms and bag-strap friction points.",
+     "sources": [
+      "https://ponderworthy.com/aritzia-the-slouch-coat-why-most-people-buy-the-wrong-size-24k9"
+     ]
+    },
+    "Details and lining": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "100% cupro body lining, polyester-elastane interlining; buttons not described.",
+     "sources": [
+      "https://www.aritzia.com/fr/product/manteau-slouch/102568.html",
+      "https://ponderworthy.com/aritzia-the-slouch-coat-why-most-people-buy-the-wrong-size-24k9"
+     ]
+    },
+    "score_1_10": 6.1,
+    "evidenced_subcriteria": 4,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium"
+   },
+   "cloth_rescore": {
+    "score": 2,
+    "anchor_before_mill_penalty": 3,
+    "after_composition_gates": 2,
+    "gates": [
+     "Polyamide over 30% (31%) -> max 2",
+     "Mill disclosed or in-house: no mill penalty"
+    ],
+    "evidence": "65% wool / 31% polyamide / 4% cashmere; mill named (MTR, Italy), so no mill penalty.",
+    "sources": [
+     "https://www.aritzia.com/fr/product/manteau-slouch/102568.html",
+     "https://www.aritzia.com/fr/product/manteau-the-slouch/104726.html"
+    ],
+    "previous_cloth_score": 2
+   }
+  },
+  {
+   "brand": "J.Crew",
+   "reference_item": "Double-breasted coat in wool-blend melton (CY097)",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 3.5,
+     "basis": "owner_report",
+     "evidence": "Seven site reviews (avg 4.1): true to size, fitted and flattering, lies well when sized down; n is small.",
+     "sources": [
+      "https://www.jcrew.com/p/womens/categories/clothing/coats-and-jackets/wool-and-wool-blend/double-breasted-coat-in-wool-blend-melton/CY097"
+     ]
+    },
+    "Tailoring finish": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Hand and surface of cloth": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Reviewers say the melton feels high quality; an earlier owner of a sibling J.Crew wool-blend coat reported shine in places. Composition of CY097 itself unpublished.",
+     "sources": [
+      "https://www.jcrew.com/p/womens/categories/clothing/coats-and-jackets/wool-and-wool-blend/double-breasted-coat-in-wool-blend-melton/CY097",
+      "https://ask.metafilter.com/340540/Who-makes-the-best-womens-wool-coat"
+     ]
+    },
+    "Details and lining": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "score_1_10": 6.7,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "medium",
+    "notes": "No construction or trim data on the product page; one reviewer found the pockets initially sewn shut."
+   },
+   "cloth_rescore": {
+    "score": 2.0,
+    "anchor_before_mill_penalty": 2.5,
+    "after_composition_gates": 2.5,
+    "gates": [
+     "Polyamide over 10% (sibling proxy 20%) -> max 3 (not binding)",
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "Reference composition unpublished; sibling 80/20 wool-polyamide used as proxy.",
+    "sources": [
+     "https://www.jcrew.com/p/womens/categories/clothing/coats-and-jackets/wool-and-wool-blend/double-breasted-coat-in-wool-blend-melton/CY097?display=standard&fit=Classic&color_name=black&colorProductCode=CY097",
+     "https://www.nordstrom.com/s/j-crew-stadium-cloth-cocoon-coat-regular-petite/4465133",
+     "https://ask.metafilter.com/340540/Who-makes-the-best-womens-wool-coat"
+    ],
+    "previous_cloth_score": 2.5
+   }
+  },
+  {
+   "brand": "Arket",
+   "reference_item": "Wool-Blend Double-Breasted Coat, black (1353512001)",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Fully lined in 100% viscose; no other trim data.",
+     "sources": [
+      "https://www.arket.com/en-ww/product/wool-blend-double-breasted-coat-black-1353512001/"
+     ]
+    },
+    "score_1_10": null,
+    "evidenced_subcriteria": 1,
+    "rankable": false,
+    "insufficient_evidence": true,
+    "confidence": "low",
+    "notes": "Only lining is documented."
+   },
+   "cloth_rescore": {
+    "score": 2.0,
+    "anchor_before_mill_penalty": 2.5,
+    "after_composition_gates": 2.5,
+    "gates": [
+     "Polyamide over 10% (23%) -> max 3 (not binding)",
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "77% wool / 23% polyamide; mill unnamed.",
+    "sources": [
+     "https://www.arket.com/en-ww/product/wool-blend-double-breasted-coat-black-1353512001/"
+    ],
+    "previous_cloth_score": 2.5
+   }
+  },
+  {
+   "brand": "Mango",
+   "reference_item": "Handmade oversized wool coat (37006333)",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 3.5,
+     "basis": "expert",
+     "evidence": "Sibling only: a tester of Mango's oversize wool overcoat found it hangs naturally without bulk, especially open, but with very billowy sleeves and a large cut.",
+     "sources": [
+      "https://news.yahoo.com/sell-mango-coat-loved-gigi-172228629.html"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Labelled handmade (unspecified steps), back vent, dropped shoulders.",
+     "sources": [
+      "https://shop.mango.com/us/en/p/women/coats/coats/handmade-oversized-wool-coat/37006333/32/00"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 3,
+     "basis": "expert",
+     "evidence": "Sibling only: tester describes the cloth as heavy, thick and sturdy; no surface quality comment.",
+     "sources": [
+      "https://news.yahoo.com/sell-mango-coat-loved-gigi-172228629.html"
+     ]
+    },
+    "Details and lining": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "score_1_10": 6.4,
+    "evidenced_subcriteria": 3,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium",
+    "notes": "Cut and hand rest on a sibling Mango coat test (flagged)."
+   },
+   "cloth_rescore": {
+    "score": 2.5,
+    "anchor_before_mill_penalty": 3,
+    "after_composition_gates": 3,
+    "gates": [
+     "Recycled wool over 30% (at least 50%) -> max 3.5 (not binding)",
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "Wool cloth with at least half recycled wool; rest of blend unknown; mill unnamed.",
+    "sources": [
+     "https://shop.mango.com/gb/en/p/women/coats/handmade-wool-coat/37006333/32/00",
+     "https://shop.mango.com/us/en/p/women/coats/coats/handmade-oversized-wool-coat/37055845/99/00"
+    ],
+    "previous_cloth_score": 3
+   }
+  },
+  {
+   "brand": "Agnona",
+   "reference_item": "Cashmere wrap coat, double-faced (Mytheresa p01217540)",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa detail: fronts and wide sleeves fall straight and smooth from the belt; only the lower half of the coat is shown.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/agnona-cashmere-wrap-coat-grey-p01217540",
+      "https://www.mytheresa.com/image/1094/1238/100/1c/P01217540_d1.jpg"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Double-face edges are neatly closed, patch pockets set square and flat, belt ends finished cleanly with metal tips; sleeve hems even.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/1c/P01217540_d1.jpg"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Dense, velvety, even cashmere face with no visible fuzz or pilling.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/1c/P01217540_d1.jpg"
+     ]
+    },
+    "Details and lining": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Belt tipped with engraved metal bars and a metal logo at the back; unlined double-face, no buttons.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/1c/P01217540_d1.jpg",
+      "https://www.mytheresa.com/us/en/women/agnona-cashmere-wrap-coat-grey-p01217540"
+     ]
+    },
+    "score_1_10": 8.0,
+    "evidenced_subcriteria": 4,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium"
+   },
+   "cloth_rescore": {
+    "score": 4.5,
+    "anchor_before_mill_penalty": 5,
+    "after_composition_gates": 5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% double-faced cashmere, Italian-made; no current source confirms in-house weaving, so treated as undisclosed.",
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/agnona-cashmere-wrap-coat-grey-p01217540",
+     "https://english.aawsat.com/fashion/5247822-italys-agnona-brand-lamb-among-fashion-wolves"
+    ],
+    "previous_cloth_score": 4
+   }
+  },
+  {
+   "brand": "'S Max Mara",
+   "reference_item": "Wool and cashmere coat with belt (SMMPAOLA)",
+   "source_file": "coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Brand on-body detail: soft rounded lapel and collar sit close to the neck, set-in sleeve hangs smoothly; straight, untapered wrap line per brand.",
+     "sources": [
+      "https://b2c-media.maxmara.com/sys-master/m0/MM/2026/2/9016236306/004/s3details/9016236306004-e-smmpaola_normal.jpg",
+      "https://us.maxmara.com/p-9016236306004-smmpaola-black"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Double-face edges closed cleanly with no topstitch, consistent with the brand claim of hand-sewn cloth; small cuff slits.",
+     "sources": [
+      "https://b2c-media.maxmara.com/sys-master/m0/MM/2026/2/9016236306/004/s3details/9016236306004-e-smmpaola_normal.jpg",
+      "https://us.maxmara.com/p-9016236306004-smmpaola-black"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Smooth, dense, fine-napped surface (black limits detail).",
+     "sources": [
+      "https://b2c-media.maxmara.com/sys-master/m0/MM/2026/2/9016236306/004/s3details/9016236306004-e-smmpaola_normal.jpg"
+     ]
+    },
+    "Details and lining": {
+     "score": 4.5,
+     "basis": "spec",
+     "evidence": "100% silk lining; belt closure, no buttons.",
+     "sources": [
+      "https://us.maxmara.com/p-9016236306004-smmpaola-black"
+     ]
+    },
+    "score_1_10": 8.1,
+    "evidenced_subcriteria": 4,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium"
+   },
+   "cloth_rescore": {
+    "score": 4.0,
+    "anchor_before_mill_penalty": 4.5,
+    "after_composition_gates": 4.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "70% virgin wool / 30% cashmere drap; mill unnamed.",
+    "sources": [
+     "https://us.maxmara.com/p-9016236306004-smmpaola-black",
+     "https://us.maxmara.com/p-9016106306005-smmcarisma-clay"
+    ],
+    "previous_cloth_score": 4
+   }
+  },
+  {
+   "brand": "Prada",
+   "reference_item": "Single-breasted double cashmere and wool coat, Black (P642TE_179B_F0002)",
+   "source_file": "additions/coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Unlined double-weave build with shirt collar and angled pockets; no hand finishing stated; only a flat 1200px image available.",
+     "sources": [
+      "https://www.prada.com/us/en/p/single-breasted-double-cashmere-and-wool-coat/P642TE_179B_F0002_S_OOO"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Leather-covered buttons; unlined by design.",
+     "sources": [
+      "https://www.prada.com/us/en/p/single-breasted-double-cashmere-and-wool-coat/P642TE_179B_F0002_S_OOO"
+     ]
+    },
+    "score_1_10": 7.3,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low"
+   },
+   "cloth_rescore": {
+    "score": 3.5,
+    "anchor_before_mill_penalty": 4,
+    "after_composition_gates": 4,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "80% virgin wool / 20% cashmere double weave; mill unnamed.",
+    "sources": [
+     "https://www.prada.com/us/en/p/single-breasted-double-cashmere-and-wool-coat/P642TE_179B_F0002_S_OOO",
+     "https://www.prada.com/us/en/womens/ready-to-wear/jackets-and-coats/c/10052US"
+    ],
+    "previous_cloth_score": 4
+   }
+  },
+  {
+   "brand": "Celine",
+   "reference_item": "Doubleface Cashmere Coat, Madeleine (RM0KN6700.02AQ)",
+   "source_file": "additions/coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Brand close-up: double-face edges closed cleanly with no topstitch, flat lapel edge, neat slit buttonholes.",
+     "sources": [
+      "https://image.celine.com/asset/51b4699b-6187-4e9a-ab59-1a7127bb8aa3/RM0KN6700-02AQ_3_SPR27_W_V1.jpg",
+      "https://www.celine.com/en-us/women/ready-to-wear/coats/doubleface-cashmere-coat-RM0KN6700.02AQ.html"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Dense, even, softly napped cashmere face; no fuzz at the closed edge.",
+     "sources": [
+      "https://image.celine.com/asset/51b4699b-6187-4e9a-ab59-1a7127bb8aa3/RM0KN6700-02AQ_3_SPR27_W_V1.jpg"
+     ]
+    },
+    "Details and lining": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Natural horn buttons (visible translucency), brand states Celine Paris-engraved horn on front and cuffs; unlined double face.",
+     "sources": [
+      "https://image.celine.com/asset/51b4699b-6187-4e9a-ab59-1a7127bb8aa3/RM0KN6700-02AQ_3_SPR27_W_V1.jpg",
+      "https://www.celine.com/en-us/women/ready-to-wear/coats/doubleface-cashmere-coat-RM0KN6700.02AQ.html"
+     ]
+    },
+    "score_1_10": 8.5,
+    "evidenced_subcriteria": 3,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium",
+    "notes": "Cut and drape not scored: no on-body image viewed (brand states a large fit with dropped shoulders)."
+   },
+   "cloth_rescore": {
+    "score": 4.5,
+    "anchor_before_mill_penalty": 5,
+    "after_composition_gates": 5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% cashmere double face, Italian-made; close-up confirms dense even face; mill unnamed.",
+    "sources": [
+     "https://www.celine.com/en-us/women/ready-to-wear/coats/doubleface-cashmere-coat-RM0KN6700.02AQ.html",
+     "https://www.celine.com/en-us/search?q=cashmere%20coat"
+    ],
+    "previous_cloth_score": 4
+   }
+  },
+  {
+   "brand": "Saint Laurent",
+   "reference_item": "Cashmere and wool double-breasted long coat, Camel (Mytheresa P01078422)",
+   "source_file": "additions/coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa detail: strong padded shoulder with clean sleeve head, lapel rolls smoothly to the button point; deliberately oversized.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-cashmere-and-wool-coat-beige-p01078422",
+      "https://www.mytheresa.com/image/1094/1238/100/fe/P01078422_d1.jpg"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Fine edge stitch set close to the lapel and collar edges, clean notch, no rippling along the front edge.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/fe/P01078422_d1.jpg"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Dense, even brushed cashmere-wool nap with a soft sheen.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/fe/P01078422_d1.jpg"
+     ]
+    },
+    "Details and lining": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Silk pocket bags, buttoned cuffs; body lining and button material not stated (a NAP sibling lists horn).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-cashmere-and-wool-coat-beige-p01078422"
+     ]
+    },
+    "score_1_10": 8.0,
+    "evidenced_subcriteria": 4,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium"
+   },
+   "cloth_rescore": {
+    "score": 4.0,
+    "anchor_before_mill_penalty": 4.5,
+    "after_composition_gates": 4.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "60% cashmere / 40% wool brushed cloth, Italian-made; mill unnamed.",
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-cashmere-and-wool-coat-beige-p01078422",
+     "https://www.mytheresa.com/us/en/women/designers/saint-laurent/clothing/coats",
+     "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/short/double-breasted-wool-and-cashmere-blend-coat/1647597346017223"
+    ],
+    "previous_cloth_score": 4
+   }
+  },
+  {
+   "brand": "Ralph Lauren Collection",
+   "reference_item": "Taylan Cashmere Coat (100101327), the Collection's double-breasted polo-coat cut",
+   "source_file": "additions/coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Brand on-body image: soft natural shoulder, collar hugs the neck, peak lapels roll cleanly, fronts hang straight.",
+     "sources": [
+      "https://dtcralphlauren.scene7.com/is/image/PoloGSI/s7-AI290P21057001_alternate1?$rl_4x5_zoom$",
+      "https://www.ralphlauren.com/women-clothing-coats/taylan-cashmere-coat/100101327.html"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Lapel buttonholes on both lapels, neat keyhole front buttonholes, square flap patch pockets, turn-back cuffs; unconstructed so no canvas.",
+     "sources": [
+      "https://dtcralphlauren.scene7.com/is/image/PoloGSI/s7-AI290P21057001_alternate1?$rl_4x5_zoom$"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Matte, fine, lightly textured cashmere face at on-body distance; no close-up.",
+     "sources": [
+      "https://dtcralphlauren.scene7.com/is/image/PoloGSI/s7-AI290P21057001_alternate1?$rl_4x5_zoom$"
+     ]
+    },
+    "Details and lining": {
+     "score": 4.5,
+     "basis": "spec",
+     "evidence": "Genuine horn buttons with logo; unlined by design; buttoned back belt.",
+     "sources": [
+      "https://www.ralphlauren.com/women-clothing-coats/taylan-cashmere-coat/100101327.html"
+     ]
+    },
+    "score_1_10": 8.5,
+    "evidenced_subcriteria": 4,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium"
+   },
+   "cloth_rescore": {
+    "score": 4.5,
+    "anchor_before_mill_penalty": 5,
+    "after_composition_gates": 5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% cashmere from ultrafine yarn, Italian-made; mill unnamed.",
+    "sources": [
+     "https://www.ralphlauren.com/women-clothing-coats/taylan-cashmere-coat/100101327.html",
+     "https://www.ralphlauren.com/women-clothing-jackets-coats-vests/r/ralph-lauren-collection",
+     "https://www.ralphlauren.com/women-clothing-coats/camel-hair-long-polo-coat/100095960.html"
+    ],
+    "previous_cloth_score": 4
+   }
+  },
+  {
+   "brand": "Joseph",
+   "reference_item": "Arlina Double Face Cashmere Coat (JF0096480370)",
+   "source_file": "additions/coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Brand back-view image: clean straight fall, vent hangs closed, belt and cuff straps sit level.",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/0731/8070/9076/files/arlina-double-face-cashmere-coat-blue-jf0096480370-4.jpg",
+      "https://joseph-fashion.com/en-us/products/arlina-double-face-cashmere-coat-blue-jf0096480370"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Double face with patch pockets and cuff straps; hand finishing credited only via a sibling Joseph cashmere coat description at Harrods (proxy, flagged).",
+     "sources": [
+      "https://joseph-fashion.com/en-us/products/arlina-double-face-cashmere-coat-blue-jf0096480370"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "score_1_10": 7.5,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low",
+    "notes": "Lining and button material not stated."
+   },
+   "cloth_rescore": {
+    "score": 3.5,
+    "anchor_before_mill_penalty": 4,
+    "after_composition_gates": 4,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "80% wool / 20% cashmere double face (product name overstates cashmere); mill unnamed.",
+    "sources": [
+     "https://joseph-fashion.com/en-us/products/arlina-double-face-cashmere-coat-blue-jf0096480370",
+     "https://joseph-fashion.com/en-us/collections/coats/products.json?limit=250",
+     "https://www.harrods.com/en-gb/p/joseph-double-faced-cashmere-coat-000000000007941372"
+    ],
+    "previous_cloth_score": 4
+   }
+  },
+  {
+   "brand": "Acne Studios",
+   "reference_item": "Double-breasted wool coat, Black (A90542-900)",
+   "source_file": "additions/coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Fully lined, shoulder pads, chest welt and flap pockets; no finishing detail.",
+     "sources": [
+      "https://www.acnestudios.com/us/en/double-breasted-wool-coat-black/A90542-900.html?g=woman"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "100% viscose lining; button material not stated.",
+     "sources": [
+      "https://www.acnestudios.com/us/en/double-breasted-wool-coat-black/A90542-900.html?g=woman"
+     ]
+    },
+    "score_1_10": 6.0,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low"
+   },
+   "cloth_rescore": {
+    "score": 2.0,
+    "anchor_before_mill_penalty": 2.5,
+    "after_composition_gates": 2.5,
+    "gates": [
+     "Polyester/polyamide over 10% (20% combined) -> max 3 (not binding)",
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "80% wool / 12% polyester / 8% nylon; mill unnamed.",
+    "sources": [
+     "https://www.acnestudios.com/us/en/double-breasted-wool-coat-black/A90542-900.html?g=woman"
+    ],
+    "previous_cloth_score": 2.5
+   }
+  },
+  {
+   "brand": "Stella McCartney",
+   "reference_item": "Double-Breasted Brushed Wool Coat, Brown (6644903GU7652007)",
+   "source_file": "additions/coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Sibling peacoat only: welt pockets, standard build; reference construction not published.",
+     "sources": [
+      "https://www.stellamccartney.com/us/en/women/ready-to-wear/double-breasted-brushed-wool-coat-6644903GU7652007.html",
+      "https://www.mytheresa.com/us/en/women/stella-mccartney-cropped-wool-peacoat-beige-p01170561"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Sibling peacoat: 100% viscose lining.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/stella-mccartney-cropped-wool-peacoat-beige-p01170561"
+     ]
+    },
+    "score_1_10": 6.0,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low",
+    "notes": "Both sub-scores rest on a sibling coat (flagged)."
+   },
+   "cloth_rescore": {
+    "score": 2.5,
+    "anchor_before_mill_penalty": 3,
+    "after_composition_gates": 3,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "Brushed RWS wool, percentages unpublished (sibling 100% wool); mill unnamed.",
+    "sources": [
+     "https://www.stellamccartney.com/us/en/women/ready-to-wear/double-breasted-brushed-wool-coat-6644903GU7652007.html",
+     "https://www.mytheresa.com/us/en/women/stella-mccartney-cropped-wool-peacoat-beige-p01170561",
+     "https://www.net-a-porter.com/en-us/shop/product/stella-mccartney/clothing/knee-length/iconic-double-breasted-wool-coat/1647597324567373",
+     "https://www.net-a-porter.com/en-us/shop/product/stella-mccartney/clothing/long/iconic-stella-belted-wool-coat/46376663162947551"
+    ],
+    "previous_cloth_score": 3
+   }
+  },
+  {
+   "brand": "Fleurette",
+   "reference_item": "TATUM Shawl Collar Wrap Coat, Black (100% cashmere)",
+   "source_file": "additions/coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Brand back-view image: shaped back seams, collar stands cleanly, hem level; belt gathers without distorting the back.",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/0971/2399/1849/files/L36_0035_V2-tatum-black.jpg",
+      "https://www.fleurette.com/products/tatum-shawl-collar-wrap-coat-black"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Shawl collar, inset side pockets, self-belt, lined (Nordstrom sibling); made in USA of Italian cashmere; no finishing detail.",
+     "sources": [
+      "https://www.fleurette.com/products/tatum-shawl-collar-wrap-coat-black"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Lined (fibre not stated); no buttons.",
+     "sources": [
+      "https://www.fleurette.com/products/tatum-shawl-collar-wrap-coat-black"
+     ]
+    },
+    "score_1_10": 6.8,
+    "evidenced_subcriteria": 3,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "low"
+   },
+   "cloth_rescore": {
+    "score": 4.5,
+    "anchor_before_mill_penalty": 5,
+    "after_composition_gates": 5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% Italian cashmere (made in USA); mill unnamed.",
+    "sources": [
+     "https://www.fleurette.com/products/tatum-shawl-collar-wrap-coat-black",
+     "https://www.nordstrom.com/s/fleurette-shawl-collar-cashmere-wrap-coat/4696231",
+     "https://www.fleurette.com/collections/coats"
+    ],
+    "previous_cloth_score": 4
+   }
+  },
+  {
+   "brand": "COS",
+   "reference_item": "Double-Faced Wool Long Coat, Light Beige (1293754003)",
+   "source_file": "additions/coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Brand flat image (1260px): double-face seams and front edges cleanly closed and even, lapels symmetric, front edge straight.",
+     "sources": [
+      "https://media.cos.com/assets/001/bd/10/bd105c029f36cd393ffe7ad497adb209cc4e56cf_xxl-1.jpg",
+      "https://www.cos.com/en-us/women/womenswear/coatsjackets/coats/product/double-faced-wool-coat-light-beige-1293754003"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Felted mélange face, slightly fuzzy; brand calls it soft and felted. 40% lyocell content.",
+     "sources": [
+      "https://media.cos.com/assets/001/bd/10/bd105c029f36cd393ffe7ad497adb209cc4e56cf_xxl-1.jpg",
+      "https://www.cos.com/en-us/women/womenswear/coatsjackets/coats/product/double-faced-wool-coat-light-beige-1293754003"
+     ]
+    },
+    "Details and lining": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Dark mottled four-hole buttons (material not stated, read as imitation horn); unlined double face.",
+     "sources": [
+      "https://media.cos.com/assets/001/bd/10/bd105c029f36cd393ffe7ad497adb209cc4e56cf_xxl-1.jpg"
+     ]
+    },
+    "score_1_10": 6.5,
+    "evidenced_subcriteria": 3,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium",
+    "notes": "Flat-lay image only, so Cut and drape not scored. Coat was on final sale at 50% off when checked."
+   },
+   "cloth_rescore": {
+    "score": 2.0,
+    "anchor_before_mill_penalty": 2.5,
+    "after_composition_gates": 2.5,
+    "gates": [
+     "Cellulosic over 30% (40% lyocell) -> max 2.5 (not binding)",
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "60% RWS wool / 40% lyocell; mill unnamed.",
+    "sources": [
+     "https://www.cos.com/en-us/women/womenswear/coatsjackets/coats/product/double-faced-wool-coat-light-beige-1293754003",
+     "https://www.cos.com/en-gb/women/womenswear/coatsjackets/coats/product/double-faced-wool-coat-light-beige-1293754003"
+    ],
+    "previous_cloth_score": 2.5
+   }
+  },
+  {
+   "brand": "The Frankie Shop",
+   "reference_item": "Gaia double-breasted wool-blend coat",
+   "source_file": "additions/coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Mytheresa detail: oversized padded shoulder is balanced and lapels roll acceptably; fronts slightly bulky.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/the-frankie-shop-gaia-double-breasted-wool-coat-brown-p00990203",
+      "https://www.mytheresa.com/image/1094/1238/100/27/P00990203_d1.jpg"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Lapel edges look thick and slightly puffy, no lapel buttonhole, plain welt pockets; acceptable factory pressing.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/27/P00990203_d1.jpg"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Fuzzy, slightly hairy face with a synthetic-looking sheen consistent with the 20% polyamide.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/27/P00990203_d1.jpg"
+     ]
+    },
+    "Details and lining": {
+     "score": 2,
+     "basis": "photo",
+     "evidence": "Shiny four-hole buttons that read as plastic; 100% polyester lining.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/27/P00990203_d1.jpg",
+      "https://www.mytheresa.com/us/en/women/the-frankie-shop-gaia-double-breasted-wool-coat-brown-p00990203"
+     ]
+    },
+    "score_1_10": 6.0,
+    "evidenced_subcriteria": 4,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium"
+   },
+   "cloth_rescore": {
+    "score": 2.0,
+    "anchor_before_mill_penalty": 2.5,
+    "after_composition_gates": 2.5,
+    "gates": [
+     "Polyamide over 10% (20%) -> max 3 (not binding)",
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "80% wool / 20% polyamide; mill unnamed.",
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/the-frankie-shop-gaia-double-breasted-wool-coat-brown-p00990203",
+     "https://www.net-a-porter.com/en-us/shop/product/the-frankie-shop/clothing/long/gaia-double-breasted-wool-blend-coat/1647597353188545"
+    ],
+    "previous_cloth_score": 2.5
+   }
+  },
+  {
+   "brand": "Zara",
+   "reference_item": "LONG WOOL COAT, Black (2846/107/800)",
+   "source_file": "additions/coats.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Basic build: shoulder pads, double-welt pockets, back vent.",
+     "sources": [
+      "https://www.zara.com/us/en/long-wool-coat-p02846107.html"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "100% viscose lining; button material not stated.",
+     "sources": [
+      "https://www.zara.com/us/en/long-wool-coat-p02846107.html"
+     ]
+    },
+    "score_1_10": 5.3,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low"
+   },
+   "cloth_rescore": {
+    "score": 1.0,
+    "anchor_before_mill_penalty": 1.5,
+    "after_composition_gates": 1.5,
+    "gates": [
+     "Synthetics over 30% (45% combined) -> max 2 (not binding)",
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "50% wool, 32% polyester, 8% acrylic, 5% polyamide, 5% other; mill unnamed.",
+    "sources": [
+     "https://www.zara.com/us/en/long-wool-coat-p02846107.html"
+    ],
+    "previous_cloth_score": 1.5
+   }
+  }
+ ]
+}

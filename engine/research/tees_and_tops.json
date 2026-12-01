@@ -1,0 +1,1528 @@
+{
+  "category": "Tees and tops",
+  "checked_date": "2026-11-30",
+  "method_note": "v2 composition-first. Reference item: women's plain short-sleeve crew tee, core line. Construction is scored only when a specific build detail (seam type, stitching, binding, hem finish) or a third-party build observation exists; generic descriptors like 'ribbed crewneck' or 'dropped shoulder' are treated as no evidence (null). Durability is null unless real wear/wash reports exist. v2.1 enrichment (2026-11-30): Construction may now be scored from proxies per rubric Step 6 (close-up product photos read for neck binding, hems and seams; owner reports), each tagged basis spec|proxy|owner_report|anecdotal with the proxy named. Review mining per Step 6b recorded in review_sample for every brand; n under 20 is basis anecdotal (confidence max medium). Status field added per Step 3. Step 7 calibration recorded for Brunello Cucinelli and Loro Piana in calibration_check.",
+  "brands": [
+    {
+      "brand": "Brunello Cucinelli",
+      "line": "Brunello Cucinelli women's ready-to-wear (core)",
+      "reference_item": "Cotton jersey T-shirt (261M0T81BG200), white",
+      "item_type": "crew tee",
+      "price_usd": 700,
+      "price_source": "https://shop.brunellocucinelli.com/en-cl/women/ready-to-wear/t-shirts-tops/cotton-jersey-t-shirt-261M0T81BG200C6159.html",
+      "price_note": "USD 700 as listed on Brunello Cucinelli's own storefront (Chile locale, USD-denominated); the en-us product page did not load. Harrods UK lists a near-identical plain crew at GBP 400. Checked 2026-11-30.",
+      "made_in": "Italy (Solomeo, per brand page)",
+      "maker": "unknown (no mill or spinner named)",
+      "specs": "100% cotton jersey, lightweight; cotton type, mill and gsm not disclosed; ribbed crewneck, dropped shoulder, wide sleeves; hand wash only",
+      "spec_sheet": {
+        "composition": "100% cotton",
+        "recycled_share": "0% stated / not mentioned",
+        "fiber_detail": "unknown (no staple, variety or organic claim)",
+        "mill": "unknown",
+        "weight_spec": "unknown (described only as lightweight)",
+        "made_in": "Italy",
+        "construction": "ribbed crewneck, dropped shoulder; no stitching, hem or binding detail published",
+        "disclosure": 2,
+        "sources": [
+          "https://shop.brunellocucinelli.com/en-cl/women/ready-to-wear/t-shirts-tops/cotton-jersey-t-shirt-261M0T81BG200C6159.html",
+          "https://www.harrods.com/en-gb/p/brunello-cucinelli-cotton-jersey-t-shirt-000000000007940103"
+        ]
+      },
+      "gates_applied": [
+        "Tees: cotton type undisclosed -> Fabric max 4 (not binding at anchor score 3)"
+      ],
+      "insufficient_evidence": true,
+      "criteria": {
+        "Fabric": {
+          "score": 3,
+          "evidence": "Plain 100% cotton jersey, Italian made, but no cotton variety, yarn, mill or weight disclosed for a USD 700 tee. Nothing on record shows it is better than decent combed cotton.",
+          "sources": [
+            "https://shop.brunellocucinelli.com/en-cl/women/ready-to-wear/t-shirts-tops/cotton-jersey-t-shirt-261M0T81BG200C6159.html",
+            "https://www.harrods.com/en-gb/p/brunello-cucinelli-cotton-jersey-t-shirt-000000000007940103"
+          ],
+          "basis": "spec"
+        },
+        "Construction": {
+          "score": null,
+          "evidence": "Proxy attempted: brand page lists front, back and detail views but serves no image URLs to our tools; the Mytheresa BC tee found (P00495907) is a different, beaded-pocket stretch style. No owner build reports.",
+          "sources": []
+        },
+        "Durability": {
+          "score": null,
+          "evidence": "No wear or wash reports found. Brand specifies hand wash only while Harrods lists machine wash, an inconsistency in care labelling.",
+          "sources": [
+            "https://www.harrods.com/en-gb/p/brunello-cucinelli-cotton-jersey-t-shirt-000000000007940103"
+          ]
+        },
+        "Finishing and consistency": {
+          "score": null,
+          "evidence": "No QC reports either way.",
+          "sources": []
+        }
+      },
+      "red_team": "No decline or outsourcing reports found. Main flag: price is entirely unsupported by disclosed fabric specs; care label conflicts between brand (hand wash) and Harrods (machine wash).",
+      "resale_retention_pct": null,
+      "resale_source": null,
+      "confidence": "low",
+      "notes": "Many BC tees carry monili beading at the neck; the reference here is the un-embellished cotton jersey crew. Excluded from ranking: Construction null. Calibration outcome: kept below benchmark on evidence.",
+      "status": "insufficient_evidence",
+      "review_sample": {
+        "sources": [
+          "shop.brunellocucinelli.com (no reviews)",
+          "Harrods, Mytheresa, italist (no reviews)",
+          "targeted searches (no owner reports)"
+        ],
+        "n": 0,
+        "defect_mentions": {},
+        "long_term_positive": 0,
+        "long_term_negative": 0,
+        "notes": "No review base exists."
+      },
+      "calibration_check": "Step 7 run. BC scores Fabric 3, below the 4.5 benchmark presumption and below contemporary Asket and Sunspel (4.5) and Frame, Vince, Uniqlo, Kotn (4). Re-checked: the brand's own page (USD 700, re-fetched 2026-11-30) still discloses only 100% cotton, lightweight, made in Solomeo, hand wash; no cotton variety, yarn, mill or weight. Evidence holds; score kept at 3. Note the Step 7 presumption is defined for knitwear, coats and trousers, not tees. Overall-quality comparison not possible because Construction is null."
+    },
+    {
+      "brand": "Loro Piana",
+      "line": "Loro Piana women's (core)",
+      "reference_item": "Levo T-Shirt (FRW1634), silk-cotton jersey",
+      "item_type": "crew tee",
+      "price_usd": 725,
+      "price_source": "https://us.loropiana.com/en/woman/effortless-through-every-journey/levo-t-shirt-FRW1634_W000.html",
+      "price_note": "US full retail on brand's US site, checked 2026-11-30.",
+      "made_in": "Italy",
+      "maker": "unknown (Loro Piana is a mill, but the page does not say the jersey is in-house)",
+      "specs": "60% silk 40% cotton jersey, lightweight with sheen; ribbed crewneck, regular fit; hand wash every 4-5 wears, dry flat",
+      "spec_sheet": {
+        "composition": "60% silk, 40% cotton",
+        "recycled_share": "not mentioned",
+        "fiber_detail": "silk grade and cotton variety not stated",
+        "mill": "unknown",
+        "weight_spec": "unknown (described as lightweight)",
+        "made_in": "Italy",
+        "construction": "ribbed crewneck, short sleeves; no stitching or hem detail",
+        "disclosure": 2,
+        "sources": [
+          "https://us.loropiana.com/en/woman/effortless-through-every-journey/levo-t-shirt-FRW1634_W000.html"
+        ]
+      },
+      "gates_applied": [
+        "Tees: cotton type undisclosed -> Fabric max 4 (binding: silk-cotton blend would otherwise reach the 5 anchor)"
+      ],
+      "insufficient_evidence": true,
+      "criteria": {
+        "Fabric": {
+          "score": 4,
+          "evidence": "Silk-majority silk/cotton jersey fits the 'fine silk/cotton luxury blend' anchor, but cotton type, silk grade, mill and weight are undisclosed, so the gate caps it at 4.",
+          "sources": [
+            "https://us.loropiana.com/en/woman/effortless-through-every-journey/levo-t-shirt-FRW1634_W000.html"
+          ],
+          "basis": "spec"
+        },
+        "Construction": {
+          "score": null,
+          "evidence": "Proxy attempted: brand images are served only at 690 px (larger sizes return not found); they show a narrow flat rib collar and smooth lustrous jersey but no legible stitching. No owner build reports.",
+          "sources": []
+        },
+        "Durability": {
+          "score": null,
+          "evidence": "No wear reports found. Care regime (rest between wears, hand wash with cashmere soap, dry flat) signals a delicate garment, not an everyday tee.",
+          "sources": [
+            "https://us.loropiana.com/en/woman/effortless-through-every-journey/levo-t-shirt-FRW1634_W000.html"
+          ]
+        },
+        "Finishing and consistency": {
+          "score": null,
+          "evidence": "No QC reports either way.",
+          "sources": []
+        }
+      },
+      "red_team": "No decline reports found. Flag: Loro Piana does not offer a plain 100% cotton women's crew in core line; the closest is this silk-majority tee, so it is not like-for-like with cotton tees. Care burden is high.",
+      "resale_retention_pct": null,
+      "resale_source": null,
+      "confidence": "low",
+      "notes": "Excluded from ranking: Construction null. Not like-for-like (silk-majority blend, delicate care regime). Calibration outcome: kept below benchmark on evidence.",
+      "status": "insufficient_evidence",
+      "review_sample": {
+        "sources": [
+          "us.loropiana.com (no reviews)",
+          "targeted searches (no owner reports)"
+        ],
+        "n": 0,
+        "defect_mentions": {},
+        "long_term_positive": 0,
+        "long_term_negative": 0,
+        "notes": "No review base exists."
+      },
+      "calibration_check": "Step 7 run. LP scores Fabric 4, below the 4.5 presumption, because the tees gate (cotton type undisclosed -> max 4) binds; US page re-fetched 2026-11-30 still gives only 60% silk 40% cotton, lightweight, made in Italy, no silk grade, cotton type or mill. Evidence holds; kept at 4. FLAG: the reference is the silk-cotton Levo, not a like-for-like cotton tee (LP offers no plain 100% cotton women's crew in core line), so its Fabric score is not directly comparable with the cotton tees. Presumption formally covers knitwear, coats and trousers only. Overall comparison not possible: Construction null."
+    },
+    {
+      "brand": "The Row",
+      "line": "The Row (main line)",
+      "reference_item": "Wesler cotton jersey T-shirt",
+      "item_type": "crew tee",
+      "price_usd": 412,
+      "price_source": "https://italist.com/us/women/clothing/topwear/t-shirts/wesler-cotton-t-shirt/14562958/14730649/the-row",
+      "price_note": "Third-party marketplace price (italist US, duties included); not verified as brand full retail. Mytheresa US page showed no price. Checked 2026-11-30.",
+      "made_in": "Conflicting: USA (Mytheresa) vs Italy (italist)",
+      "maker": "unknown",
+      "specs": "100% cotton jersey with slight stretch, loose fit, French seam down the back; machine wash 40",
+      "spec_sheet": {
+        "composition": "100% cotton",
+        "recycled_share": "not mentioned",
+        "fiber_detail": "unknown",
+        "mill": "unknown",
+        "weight_spec": "unknown",
+        "made_in": "USA per Mytheresa; Italy per italist (flag: retailers disagree, label not seen)",
+        "construction": "crewneck; signature French seam along the back",
+        "disclosure": 2,
+        "sources": [
+          "https://www.mytheresa.com/us/en/women/the-row-wesler-cotton-t-shirt-black-p00208315",
+          "https://italist.com/us/women/clothing/topwear/t-shirts/wesler-cotton-t-shirt/14562958/14730649/the-row"
+        ]
+      },
+      "gates_applied": [
+        "Tees: cotton type undisclosed -> Fabric max 4 (not binding at 3)"
+      ],
+      "insufficient_evidence": false,
+      "criteria": {
+        "Fabric": {
+          "score": 3,
+          "evidence": "100% cotton jersey with slight stretch; no cotton type, mill or weight disclosed.",
+          "sources": [
+            "https://www.mytheresa.com/us/en/women/the-row-wesler-cotton-t-shirt-black-p00208315"
+          ],
+          "basis": "spec"
+        },
+        "Construction": {
+          "score": 3.5,
+          "evidence": "Retailer spec: French seam along the back, a cleaner-than-standard seam finish. Photo proxy not obtained (Mytheresa page served no image URLs to our tools). No neck binding, hem or density information.",
+          "sources": [
+            "https://www.mytheresa.com/us/en/women/the-row-wesler-cotton-t-shirt-black-p00208315"
+          ],
+          "basis": "spec"
+        },
+        "Durability": {
+          "score": null,
+          "evidence": "Targeted searches found no wear or wash reports for the Wesler.",
+          "sources": []
+        },
+        "Finishing and consistency": {
+          "score": null,
+          "evidence": "No QC reports found.",
+          "sources": []
+        }
+      },
+      "red_team": "Made-in ambiguity: Mytheresa lists USA, italist lists Italy for the same style. Could reflect a production move or retailer error; garment label not verified. No quality decline reports found.",
+      "resale_retention_pct": null,
+      "resale_source": null,
+      "confidence": "low",
+      "notes": "Scores rest on retailer copy only. Construction score is thin (one detail).",
+      "status": "verified",
+      "review_sample": {
+        "sources": [
+          "Mytheresa (no reviews)",
+          "italist (no reviews)",
+          "targeted Reddit and web searches (no owner reports surfaced)"
+        ],
+        "n": 0,
+        "defect_mentions": {},
+        "long_term_positive": 0,
+        "long_term_negative": 0,
+        "notes": "No review base exists for the Wesler at the retailers checked. Mytheresa US now lists made in USA on both reads; italist still says Italy."
+      }
+    },
+    {
+      "brand": "Khaite",
+      "line": "Khaite (main line)",
+      "reference_item": "Mae cotton jersey T-shirt",
+      "item_type": "crew tee",
+      "price_usd": 380,
+      "price_source": "https://www.mytheresa.com/us/en/women/khaite-mae-cotton-jersey-t-shirt-white-p00632005",
+      "price_note": "Mytheresa US full price for the white Mae, USD 380 incl. duties, checked 2026-11-30 (brand site khaite.com could not be fetched). Prior pass recorded USD 340 at SSENSE; Mytheresa still lists the black Mae at USD 290, likely older-season pricing. Price change noted, not a spec change.",
+      "made_in": "Portugal (Mytheresa)",
+      "maker": "unknown",
+      "specs": "100% cotton jersey, stretchy, dropped shoulders, cashmere appliqué label at back; machine wash 30 (Mytheresa) vs dry clean only (Adam Heath)",
+      "spec_sheet": {
+        "composition": "100% cotton (body); cashmere appliqué label",
+        "recycled_share": "not mentioned",
+        "fiber_detail": "unknown",
+        "mill": "unknown",
+        "weight_spec": "unknown",
+        "made_in": "Portugal",
+        "construction": "crewneck, dropped shoulder seams; no stitch or binding detail",
+        "disclosure": 2,
+        "sources": [
+          "https://www.mytheresa.com/hk/en/women/khaite-mae-cotton-jersey-t-shirt-white-p00632005",
+          "https://www.adamheath.com.au/products/mae-short-sleeve-tee-shirt-in-white"
+        ]
+      },
+      "gates_applied": [
+        "Tees: cotton type undisclosed -> Fabric max 4 (not binding at 3)"
+      ],
+      "insufficient_evidence": false,
+      "criteria": {
+        "Fabric": {
+          "score": 3,
+          "evidence": "100% cotton jersey, described as stretchy; no cotton variety, mill or weight disclosed.",
+          "sources": [
+            "https://www.mytheresa.com/hk/en/women/khaite-mae-cotton-jersey-t-shirt-white-p00632005"
+          ],
+          "basis": "spec"
+        },
+        "Construction": {
+          "score": 3.5,
+          "evidence": "Proxy: Mytheresa close-up product photos (2160 px). Fine 1x1 rib collar set flat and even with no puckering; a self-fabric back-neck tape is visible inside the white flat; sleeves have a deep turned hem; the black jersey shows tight, even wales (dense knit for a tee). Could not read hem stitch type or seam finish, so held at 3.5.",
+          "sources": [
+            "https://www.mytheresa.com/image/2310/2612/100/47/P00697265_d1.jpg",
+            "https://www.mytheresa.com/us/en/women/khaite-mae-cotton-jersey-t-shirt-white-p00632005"
+          ],
+          "basis": "proxy"
+        },
+        "Durability": {
+          "score": null,
+          "evidence": "Review mining found no reviews of the Mae on Mytheresa, SSENSE or the brand site. One editor reports a Khaite soft-knit tee (not confirmed as the Mae) held up for years but stretched out after two pregnancies. Not enough to score.",
+          "sources": [
+            "https://thebestedit.substack.com/p/asking-cool-girls-about-their-white"
+          ],
+          "basis": "anecdotal"
+        },
+        "Finishing and consistency": {
+          "score": null,
+          "evidence": "No QC reports found; care instructions conflict between retailers (machine wash vs dry clean only).",
+          "sources": [
+            "https://www.adamheath.com.au/products/mae-short-sleeve-tee-shirt-in-white"
+          ]
+        }
+      },
+      "red_team": "No decline reports found. Flag: a large share of the price appears tied to the cashmere logo appliqué rather than the jersey.",
+      "resale_retention_pct": null,
+      "resale_source": null,
+      "confidence": "low",
+      "notes": "Construction from photo proxy only. Durability and Finishing remain null: no review base exists for this item at the retailers checked. Price rose versus the prior pass.",
+      "status": "verified",
+      "review_sample": {
+        "sources": [
+          "Mytheresa (no review function)",
+          "The Best Edit substack owner comment"
+        ],
+        "n": 1,
+        "defect_mentions": {
+          "stretching_out": 1
+        },
+        "long_term_positive": 1,
+        "long_term_negative": 0,
+        "notes": "Single owner, model unconfirmed. Basis anecdotal."
+      }
+    },
+    {
+      "brand": "Toteme",
+      "line": "Toteme (main line)",
+      "reference_item": "Curved Seam organic cotton T-shirt",
+      "item_type": "crew tee",
+      "price_usd": 230,
+      "price_source": "https://toteme.com/en-us/products/classic-tee-white",
+      "price_note": "The Curved Seam tee no longer appears in toteme.com's US catalog (brand product search, 2026-11-30). Price used is the brand's current permanent (Garderob) plain crew, the Classic tee in OCS-certified organic cotton, USD 230 on toteme.com US. Flag: substitute item, materially pricier than the Curved Seam's last retailer prices (NAP GBP 90, Bongenie CHF 100, italist EUR 132). Re-base the reference on the Classic tee next pass.",
+      "made_in": "Portugal (Bongenie, italist)",
+      "maker": "unknown",
+      "specs": "100% organic cotton jersey, mid/lightweight, slightly stretchy; curved armhole seams, ribbed round neck, small tonal monogram; wash 30 gentle",
+      "spec_sheet": {
+        "composition": "100% organic cotton",
+        "recycled_share": "not mentioned",
+        "fiber_detail": "organic; staple/variety unknown",
+        "mill": "unknown",
+        "weight_spec": "unknown (NAP: mid-weight; Bongenie: lightweight)",
+        "made_in": "Portugal",
+        "construction": "curved armhole seams, ribbed neckline",
+        "disclosure": 2,
+        "sources": [
+          "https://www.bongenie.ch/en_CH/p/toteme-curved-seam-organic-cotton-t-shirt-eggshell-textile-women-a302120-blano",
+          "https://www.net-a-porter.com/en-gb/shop/product/toteme/clothing/t-shirts/organic-cotton-jersey-t-shirt/1647597336388910"
+        ]
+      },
+      "gates_applied": [
+        "Tees: cotton type undisclosed -> Fabric max 4 (not binding at 3)"
+      ],
+      "insufficient_evidence": false,
+      "criteria": {
+        "Fabric": {
+          "score": 3,
+          "evidence": "Organic cotton jersey of unstated variety and weight; retailers disagree on mid vs light weight.",
+          "sources": [
+            "https://www.net-a-porter.com/en-gb/shop/product/toteme/clothing/t-shirts/organic-cotton-jersey-t-shirt/1647597336388910",
+            "https://www.bongenie.ch/en_CH/p/toteme-curved-seam-organic-cotton-t-shirt-eggshell-textile-women-a302120-blano"
+          ],
+          "basis": "spec"
+        },
+        "Construction": {
+          "score": 3,
+          "evidence": "Shaped curved armhole seams and ribbed neck; otherwise standard, no stitch or binding detail.",
+          "sources": [
+            "https://www.bongenie.ch/en_CH/p/toteme-curved-seam-organic-cotton-t-shirt-eggshell-textile-women-a302120-blano"
+          ],
+          "basis": "spec"
+        },
+        "Durability": {
+          "score": 3.5,
+          "evidence": "A long-time wearer reports Toteme tees and tanks owned for years wash and hold up well with weekly wear; not model-specific and no shrinkage/twist detail.",
+          "sources": [
+            "https://aliciamlund.substack.com/p/this-is-a-great-tee"
+          ],
+          "basis": "anecdotal"
+        },
+        "Finishing and consistency": {
+          "score": null,
+          "evidence": "Commenters call Toteme pieces wardrobe workhorses but one says construction is unremarkable for the price (about a shirt, not this tee).",
+          "sources": [
+            "https://bigundies.substack.com/p/would-you-spend-700-on-a-shirt/comments"
+          ],
+          "basis": "anecdotal"
+        }
+      },
+      "red_team": "One commenter notes Toteme quality and construction are not outstanding relative to price (on a denim shirt). No tee-specific decline reports found. Price flag: the reference Curved Seam tee appears discontinued on the US site and the current Classic tee costs USD 230.",
+      "resale_retention_pct": null,
+      "resale_source": null,
+      "confidence": "low",
+      "notes": "Durability evidence is a single blogger, generic to Toteme jersey.",
+      "status": "verified",
+      "review_sample": {
+        "sources": [
+          "aliciamlund substack (owner, years of Toteme jersey)",
+          "bigundies substack comments",
+          "Net-a-Porter and Mytheresa (no reviews)"
+        ],
+        "n": 2,
+        "defect_mentions": {},
+        "long_term_positive": 1,
+        "long_term_negative": 0,
+        "notes": "n far under 20; basis anecdotal; not model-specific."
+      }
+    },
+    {
+      "brand": "Sunspel",
+      "line": "Sunspel core (Classic)",
+      "reference_item": "Women's Classic T-shirt (WTSH0032)",
+      "item_type": "crew tee",
+      "price_usd": 95,
+      "price_source": "https://us.sunspel.com/products/womens-cotton-t-shirt-in-white-wtsh0032",
+      "price_note": "US full retail on brand US site (UK GBP 85). Checked 2026-11-30.",
+      "made_in": "England (Long Eaton factory)",
+      "maker": "Sunspel, own factory, Long Eaton; spinner/knitter not named",
+      "specs": "100% Supima extra-long-staple cotton, two-fold yarn, single-farm California traceability; slim fit; wash 30, no tumble",
+      "spec_sheet": {
+        "composition": "100% Supima cotton",
+        "recycled_share": "none stated",
+        "fiber_detail": "Supima ELS cotton, combed, two-fold yarn, single California family farm (not named); brand's Q82 fabric is documented for the Classic (men's page), not confirmed for women's",
+        "mill": "unknown spinner/knitter; garment made in Sunspel's own Long Eaton factory",
+        "weight_spec": "unknown",
+        "made_in": "England",
+        "construction": "crewneck; no hem/binding detail on page",
+        "disclosure": 2,
+        "sources": [
+          "https://us.sunspel.com/products/womens-cotton-t-shirt-in-white-wtsh0032",
+          "https://www.sunspel.com/uk/womens-cotton-t-shirt-in-white-wtsh0032.html"
+        ]
+      },
+      "gates_applied": [],
+      "insufficient_evidence": false,
+      "criteria": {
+        "Fabric": {
+          "score": 4.5,
+          "evidence": "Supima ELS cotton in two-fold yarn meets the long-staple and high-twist anchor; held below 5 because no mill or weight is named, and a reviewer finds the classic jersey slightly sheer and clingy.",
+          "sources": [
+            "https://us.sunspel.com/products/womens-cotton-t-shirt-in-white-wtsh0032",
+            "https://thecloset.substack.com/p/the-best-white-t-shirts-in-the-world",
+            "https://www.sunspel.com/blogs/the-journal/sunspel-icons-the-classic-t-shirt"
+          ],
+          "basis": "spec"
+        },
+        "Construction": {
+          "score": 2.5,
+          "evidence": "No construction spec published for the women's tee and the US product imagery (served under the WTSH0032 URL but filed as WTSH0183) is too low-contrast to read stitching. Score rests on owner reports: several owners on a 2022 forum report bottom-hem stitching unravelling on Sunspel tees, one on first wear; one owner reports no issues. Men's tees, same factory. Proxy attempted: brand photos (unreadable).",
+          "sources": [
+            "https://www.ajb007.co.uk/discussion/comment/1047750/"
+          ],
+          "basis": "owner_report"
+        },
+        "Durability": {
+          "score": 4,
+          "evidence": "Menswear editor reports owning Sunspel Classic cotton tees for over a decade and they wash very well (washability 8/10). Men's version, used as proxy for same Supima two-fold jersey.",
+          "sources": [
+            "https://thecloset.substack.com/p/the-best-white-t-shirts-in-the-world"
+          ],
+          "basis": "owner_report"
+        },
+        "Finishing and consistency": {
+          "score": 3,
+          "evidence": "Mixed: hem unravelling reported by 3 to 4 forum owners (2022); on Trustpilot (Jul 2025 to Mar 2026) one buyer reports two same-size white tees about 3 cm tighter than a grey pair (brand called it within tolerance), one reports discoloration after one wash, one reports a heavyweight tee misshapen after two washes (different style). Reddit mentions aggregated by GummySearch (3) are uniformly positive.",
+          "sources": [
+            "https://www.ajb007.co.uk/discussion/comment/1047750/",
+            "https://ca.trustpilot.com/review/sunspel.com?page=2",
+            "https://gummysearch.com/tools/best-products/basic-tees/"
+          ],
+          "basis": "owner_report"
+        }
+      },
+      "red_team": "2022 forum thread: multiple owners report hem stitching unravelling on Sunspel tees and one perceives quality decline; not universal. Made in England stated with named factory. All wear evidence is from men's tees.",
+      "resale_retention_pct": null,
+      "resale_source": null,
+      "confidence": "medium",
+      "notes": "Strongest fiber disclosure among heritage brands. Construction rests on hem-failure owner reports (basis owner_report); a readable close-up of the women's hem and neck is still needed. US product page now shows WTSH0183 imagery: check whether the women's Classic has been re-coded.",
+      "status": "verified",
+      "review_sample": {
+        "sources": [
+          "ajb007.co.uk forum thread (2022)",
+          "Trustpilot sunspel.com page 2 (unmoderated, brand-level)",
+          "GummySearch aggregation of Reddit basic-tee threads",
+          "The Closet substack (menswear editor, decade of ownership)"
+        ],
+        "n": 14,
+        "defect_mentions": {
+          "hem_unravelling": 4,
+          "sizing_inconsistency": 1,
+          "discoloration": 1,
+          "misshapen_after_wash_other_style": 1,
+          "shrinkage": 0,
+          "holes": 0
+        },
+        "long_term_positive": 2,
+        "long_term_negative": 1,
+        "notes": "All wear evidence is men's or brand-level; none specific to the women's Classic. n under 20, basis anecdotal."
+      }
+    },
+    {
+      "brand": "Leset",
+      "line": "Leset core basics",
+      "reference_item": "The Margo (tee)",
+      "item_type": "crew tee",
+      "price_usd": 78,
+      "price_source": "https://leset.com/products/the-margo-sage",
+      "price_note": "US full retail on brand site; Shopbop also $78, Mytheresa US $80. Checked 2026-11-30.",
+      "made_in": "Conflicting: Los Angeles, USA (brand, Mytheresa) vs Turkey (Shopbop)",
+      "maker": "unknown",
+      "specs": "100% cotton jersey, mid-weight, relaxed slightly boxy cut; machine wash cold, dry flat",
+      "spec_sheet": {
+        "composition": "100% cotton",
+        "recycled_share": "not mentioned",
+        "fiber_detail": "unknown (brand says only 'shape-holding cotton')",
+        "mill": "unknown",
+        "weight_spec": "unknown (Shopbop: mid-weight)",
+        "made_in": "USA per brand and Mytheresa; Turkey per Shopbop heather grey listing (flag)",
+        "construction": "crewneck, short sleeves; no build detail",
+        "disclosure": 2,
+        "sources": [
+          "https://leset.com/products/the-margo-sage",
+          "https://www.shopbop.com/margo-leset/vp/v=1/1582252697.htm",
+          "https://www.mytheresa.com/us/en/women/leset-margo-cotton-jersey-t-shirt-blue-p01105234"
+        ]
+      },
+      "gates_applied": [
+        "Tees: cotton type undisclosed -> Fabric max 4 (not binding at 3.5)"
+      ],
+      "insufficient_evidence": false,
+      "criteria": {
+        "Fabric": {
+          "score": 3.5,
+          "evidence": "100% cotton of unstated type; owners describe it as thick, structured and opaque, heavier than Gap or Old Navy equivalents.",
+          "sources": [
+            "https://leset.com/products/the-margo-sage",
+            "https://thingtesting.com/brands/leset/reviews"
+          ],
+          "basis": "owner_report"
+        },
+        "Construction": {
+          "score": 3.5,
+          "evidence": "Proxy: Mytheresa close-up photo of the Midnight Margo. Rib collar attached with a visible twin-needle coverstitch below the seam, neat and even; sleeve hems show a clean stitched turn-up. Owners report the collar keeps its shape (one owns about 50 and wears them daily). Heritage-standard build executed well; no taping or density data.",
+          "sources": [
+            "https://www.mytheresa.com/image/2310/2612/100/b4/P01105234_d1.jpg",
+            "https://thebestedit.substack.com/p/asking-cool-girls-about-their-white"
+          ],
+          "basis": "proxy"
+        },
+        "Durability": {
+          "score": 4,
+          "evidence": "Owners: one daily wearer of about 50 Margos says they do not shrink and the collar holds; one owner of white and black for over a year says it still looks new after repeated washing; others report shape retention through washing and drying. No defect reports found. Small sample.",
+          "sources": [
+            "https://thingtesting.com/brands/leset/reviews",
+            "https://thingtesting.com/brands/leset/products/4910147",
+            "https://thebestedit.substack.com/p/asking-cool-girls-about-their-white"
+          ],
+          "basis": "anecdotal"
+        },
+        "Finishing and consistency": {
+          "score": 3.5,
+          "evidence": "No QC defects in any source found; testers note it is not sheer. Minor: one blogger found it less soft than expected; Shopbop describes the jersey as lightweight while owners call it heavy, and origin labelling differs by colorway (USA vs Turkey).",
+          "sources": [
+            "https://itscassiethorpe.substack.com/p/battle-of-the-basics-the-white-t",
+            "https://www.shopbop.com/margo-leset/vp/v=1/1526642891.htm",
+            "https://aliciamlund.substack.com/p/this-is-a-great-tee"
+          ],
+          "basis": "anecdotal"
+        }
+      },
+      "red_team": "Made-in conflict: brand and Mytheresa say Los Angeles, Shopbop lists 'Imported, Turkey' for the heather grey colorway. Could be colorway-specific production or a listing error; label not verified. Brand copy claims fabric is made to last a lifetime (marketing).",
+      "resale_retention_pct": null,
+      "resale_source": null,
+      "confidence": "medium",
+      "notes": "Construction from photo proxy plus owner reports. Shopbop calls the jersey lightweight stretch; owners and Mytheresa imply mid-weight: flag.",
+      "status": "verified",
+      "review_sample": {
+        "sources": [
+          "thingtesting.com (product and brand pages)",
+          "The Best Edit owner interviews",
+          "itscassiethorpe substack try-on",
+          "Bloomingdale's and Shopbop pages (no readable reviews)"
+        ],
+        "n": 9,
+        "defect_mentions": {
+          "shrinkage": 0,
+          "collar_stretching": 0,
+          "holes": 0,
+          "see_through": 0,
+          "twist": 0
+        },
+        "long_term_positive": 3,
+        "long_term_negative": 0,
+        "notes": "n under 20, basis anecdotal. Long-term positives: daily wearer of about 50, 1+ year owner, 1+ year owner of two (prior pass)."
+      }
+    },
+    {
+      "brand": "Frame",
+      "line": "Frame core basics (Le Mid Rise)",
+      "reference_item": "The Baby Tee (plain crew, 100% Supima cotton), white",
+      "item_type": "crew tee (slightly shrunken fit)",
+      "price_usd": 98,
+      "price_source": "https://www.modaoperandi.com/women/p/frame-denim/the-baby-tee/676050",
+      "price_note": "Moda Operandi US USD 98 (Resort '25, sold out); Revolve lists the same Baby Tee at USD 88 (sold out); John Lewis GBP 100. frame-store.com could not be fetched. Checked 2026-11-30.",
+      "made_in": "Peru (John Lewis); Moda Operandi says imported",
+      "maker": "unknown",
+      "specs": "100% Supima cotton jersey, slightly sheer, slightly shrunken regular fit; care conflicts: dry clean only (Moda Operandi) vs machine wash, line dry (John Lewis)",
+      "spec_sheet": {
+        "composition": "100% Supima cotton (Harrods, Moda Operandi); John Lewis lists 100% cotton and calls it Supima",
+        "recycled_share": "not mentioned",
+        "fiber_detail": "Supima (extra-long-staple), not organic-labelled",
+        "mill": "unknown",
+        "weight_spec": "unknown (John Lewis: slightly sheer; Revolve photos show a light jersey)",
+        "made_in": "Peru",
+        "construction": "crew neck, short sleeves; no build detail; retailer photos too low-resolution to read stitching",
+        "disclosure": 2,
+        "sources": [
+          "https://www.johnlewis.com/frame-the-baby-t-shirt/white/p114792874",
+          "https://www.modaoperandi.com/women/p/frame-denim/the-baby-tee/676050",
+          "https://www.harrods.com/en-gb/p/frame-cotton-baby-t-shirt-000000000007544791",
+          "https://www.revolve.com/frame-baby-tee-in-white/dp/FAME-WS211"
+        ]
+      },
+      "gates_applied": [],
+      "insufficient_evidence": true,
+      "criteria": {
+        "Fabric": {
+          "score": 4,
+          "evidence": "Supima extra-long-staple cotton disclosed by three retailers; held at 4 because no mill or weight is given and John Lewis describes it as slightly sheer.",
+          "sources": [
+            "https://www.johnlewis.com/frame-the-baby-t-shirt/white/p114792874",
+            "https://www.modaoperandi.com/women/p/frame-denim/the-baby-tee/676050"
+          ],
+          "basis": "spec"
+        },
+        "Construction": {
+          "score": null,
+          "evidence": "Proxy attempted: Revolve model photos (967 px) are too low-resolution to read neck binding or hems. No owner or retailer build detail found.",
+          "sources": [
+            "https://is4.revolveassets.com/images/p4/n/z/FAME-WS211_V1.jpg"
+          ],
+          "basis": "proxy"
+        },
+        "Durability": {
+          "score": null,
+          "evidence": "No owner reviews on Revolve, Moda Operandi, John Lewis or Harrods.",
+          "sources": []
+        },
+        "Finishing and consistency": {
+          "score": null,
+          "evidence": "No QC reports found. Care-label conflict between retailers (dry clean only vs machine wash).",
+          "sources": [
+            "https://www.modaoperandi.com/women/p/frame-denim/the-baby-tee/676050",
+            "https://www.johnlewis.com/frame-the-baby-t-shirt/white/p114792874"
+          ]
+        }
+      },
+      "red_team": "Frame's crew options rotate; the Baby Tee is sold out at Revolve and Moda Operandi and listed as out of stock at Harrods, so it may not be a stable core item either. Care labelling conflicts.",
+      "resale_retention_pct": null,
+      "resale_source": null,
+      "confidence": "low",
+      "notes": "CHANGE: reference switched from the Le Mid Rise V-neck to The Baby Tee, a plain Supima crew, per instruction to use a plain crew if one exists. Spec sheet, price and made-in updated accordingly (prior V-neck facts superseded, not contradicted). Still excluded: Construction null.",
+      "status": "insufficient_evidence",
+      "review_sample": {
+        "sources": [
+          "Revolve, Moda Operandi, John Lewis, Harrods (no reviews on any)"
+        ],
+        "n": 0,
+        "defect_mentions": {},
+        "long_term_positive": 0,
+        "long_term_negative": 0,
+        "notes": "No review base found."
+      }
+    },
+    {
+      "brand": "Re/Done",
+      "line": "Re/Done x Hanes core tees",
+      "reference_item": "Hanes 1950s Boxy Tee",
+      "item_type": "crew tee (boxy, cropped)",
+      "price_usd": 95,
+      "price_source": "https://shopredone.com/collections/re-done-tees/products/the-1950s-boxy-tee-optic-white",
+      "price_note": "US full retail on brand site (white currently sold out). Checked 2026-11-30.",
+      "made_in": "USA (knitted and sewn)",
+      "maker": "unknown (Hanes collaboration; knitter not named)",
+      "specs": "70% cotton, 30% recycled cotton; boxy cropped fit; machine wash cold, tumble low",
+      "spec_sheet": {
+        "composition": "70% cotton, 30% recycled cotton",
+        "recycled_share": "30%",
+        "fiber_detail": "unknown; recycled share is typically mechanically recycled, shorter-fiber cotton",
+        "mill": "unknown",
+        "weight_spec": "unknown",
+        "made_in": "USA",
+        "construction": "crewneck, straight hem; no build detail",
+        "disclosure": 2,
+        "sources": [
+          "https://shopredone.com/collections/re-done-tees/products/the-1950s-boxy-tee-optic-white"
+        ]
+      },
+      "gates_applied": [
+        "Tees: cotton type undisclosed -> Fabric max 4 (not binding at 2.5)"
+      ],
+      "insufficient_evidence": true,
+      "criteria": {
+        "Fabric": {
+          "score": 2.5,
+          "evidence": "Nearly a third of the fiber is recycled cotton, which shortens average staple; virgin portion is of unstated type; Moda Operandi describes the fabric as lightweight and semi-sheer. Below the decent combed cotton anchor.",
+          "sources": [
+            "https://shopredone.com/collections/re-done-tees/products/the-1950s-boxy-tee-optic-white",
+            "https://www.modaoperandi.com/women/p/re-done/1950s-boxy-tee/748514"
+          ],
+          "basis": "spec"
+        },
+        "Construction": {
+          "score": null,
+          "evidence": "Proxy attempted: brand photos at 1500 px (white, overexposed) do not show stitching; only the Re/Done x Hanes Made in USA neck label is legible. No owner or retailer build detail.",
+          "sources": []
+        },
+        "Durability": {
+          "score": null,
+          "evidence": "Searches found no wear or wash reports.",
+          "sources": []
+        },
+        "Finishing and consistency": {
+          "score": null,
+          "evidence": "No QC reports found.",
+          "sources": []
+        }
+      },
+      "red_team": "Composition is the flag: a $95 tee with 30% recycled cotton. US knitting and sewing is stated, which supports price partly through labor cost rather than fiber quality.",
+      "resale_retention_pct": null,
+      "resale_source": null,
+      "confidence": "low",
+      "notes": "Excluded: Construction null. Retailer calls the jersey lightweight and semi-sheer, consistent with the Fabric score.",
+      "status": "insufficient_evidence",
+      "review_sample": {
+        "sources": [
+          "shopredone.com (0 reviews)",
+          "Moda Operandi (no reviews)",
+          "The Best Edit owner note on a sibling crop rib tee"
+        ],
+        "n": 1,
+        "defect_mentions": {},
+        "long_term_positive": 0,
+        "long_term_negative": 0,
+        "notes": "Only a sibling-style owner note (thick rib, kept); not usable."
+      }
+    },
+    {
+      "brand": "Vince",
+      "line": "Vince core essentials",
+      "reference_item": "Essential Crew Tee (Pima)",
+      "item_type": "crew tee",
+      "price_usd": 88,
+      "price_source": "https://www.shopbop.com/essential-crew-vince/vp/v=1/1594306199.htm",
+      "price_note": "Shopbop US full price; brand-site price not verified. Harrods US lists a Vince Pima cotton crew at $135 (may be a different style). Checked 2026-11-30.",
+      "made_in": "Peru",
+      "maker": "unknown",
+      "specs": "100% Pima cotton, fitted; wash cold",
+      "spec_sheet": {
+        "composition": "100% Pima cotton",
+        "recycled_share": "not mentioned",
+        "fiber_detail": "Pima (long-staple type)",
+        "mill": "unknown",
+        "weight_spec": "unknown",
+        "made_in": "Peru",
+        "construction": "crewneck, fitted; no build detail",
+        "disclosure": 2,
+        "sources": [
+          "https://www.shopbop.com/essential-crew-vince/vp/v=1/1594306199.htm",
+          "https://www.harrods.com/en-us/p/000000000007793277"
+        ]
+      },
+      "gates_applied": [],
+      "insufficient_evidence": true,
+      "criteria": {
+        "Fabric": {
+          "score": 4,
+          "evidence": "Pima cotton disclosed by two retailers; no mill or weight, so held at 4.",
+          "sources": [
+            "https://www.shopbop.com/essential-crew-vince/vp/v=1/1594306199.htm",
+            "https://www.harrods.com/en-us/p/000000000007793277"
+          ],
+          "basis": "spec"
+        },
+        "Construction": {
+          "score": null,
+          "evidence": "No build details found.",
+          "sources": []
+        },
+        "Durability": {
+          "score": null,
+          "evidence": "No usable wear reports found; a 2014 editor piece praised a Vince tee's thick jersey but reported no wear results and concerns a different style.",
+          "sources": [
+            "https://fashionista.com/2014/04/vince-white-tee"
+          ]
+        },
+        "Finishing and consistency": {
+          "score": null,
+          "evidence": "No QC reports found.",
+          "sources": []
+        }
+      },
+      "red_team": "No decline reports found within budget. Price varies widely by retailer and style naming ($88 vs $135).",
+      "resale_retention_pct": null,
+      "resale_source": null,
+      "confidence": "low",
+      "notes": "Excluded: Construction null; no photo proxy obtained (vince.com not fetchable).",
+      "status": "insufficient_evidence",
+      "review_sample": {
+        "sources": [
+          "Shopbop (no reviews)",
+          "Harrods US (no reviews; lists a Vince Pima Cotton T-Shirt at USD 135)",
+          "Bloomingdale's (reviews not machine-readable)"
+        ],
+        "n": 0,
+        "defect_mentions": {},
+        "long_term_positive": 0,
+        "long_term_negative": 0,
+        "notes": "No readable review base."
+      }
+    },
+    {
+      "brand": "James Perse",
+      "line": "James Perse core (Vintage)",
+      "reference_item": "Vintage Little Boy Tee",
+      "item_type": "crew tee",
+      "price_usd": 80,
+      "price_source": "https://www.jamesperse.com/products/vintage-little-boy-tee-white",
+      "price_note": "US full retail on brand site. Checked 2026-11-30.",
+      "made_in": "USA per Selfridges (Little Boy tee); not stated on brand page",
+      "maker": "unknown",
+      "specs": "100% cotton, midweight, garment dyed; machine wash cold, tumble low",
+      "spec_sheet": {
+        "composition": "100% cotton",
+        "recycled_share": "not mentioned",
+        "fiber_detail": "unknown",
+        "mill": "unknown",
+        "weight_spec": "unknown (brand: midweight; Selfridges describes a Little Boy variant as fine and nearly sheer)",
+        "made_in": "USA (Selfridges); brand page silent",
+        "construction": "garment dyed; no build detail",
+        "disclosure": 2,
+        "sources": [
+          "https://www.jamesperse.com/products/vintage-little-boy-tee-white",
+          "https://www.selfridges.com/CA/en/product/james-perse-little-boy-cotton-jersey-t-shirt_R03832879"
+        ]
+      },
+      "gates_applied": [
+        "Tees: cotton type undisclosed -> Fabric max 4 (not binding at 3)"
+      ],
+      "insufficient_evidence": false,
+      "criteria": {
+        "Fabric": {
+          "score": 3,
+          "evidence": "Plain cotton of unstated type; brand calls it midweight while a retailer describes a Little Boy variant as nearly sheer; several buyers complain of thin cotton for the price.",
+          "sources": [
+            "https://www.jamesperse.com/products/vintage-little-boy-tee-white",
+            "https://www.selfridges.com/CA/en/product/james-perse-little-boy-cotton-jersey-t-shirt_R03832879",
+            "https://www.trustpilot.com/review/jamesperse.co.uk"
+          ],
+          "basis": "spec"
+        },
+        "Construction": {
+          "score": 3.5,
+          "evidence": "Proxy: brand flat-lay photos at 1800 px. Self-fabric jersey neckband (not rib) attached with a twin-needle coverstitch; a stitched back-neck tape runs shoulder to shoulder; sleeve hems are twin-needle coverstitched; shaped body implies side seams. Clean execution, but a jersey neckband is more prone to stretch than rib. Brand copy says the neckline holds its shape (marketing, not counted).",
+          "sources": [
+            "https://www.jamesperse.com/cdn/shop/files/WLJ3114_WHT_0103_front_flat.jpg?v=1793231872&width=1800",
+            "https://www.jamesperse.com/products/vintage-little-boy-tee-white"
+          ],
+          "basis": "proxy"
+        },
+        "Durability": {
+          "score": 2.5,
+          "evidence": "Trustpilot buyers (2023 to 2025) report shirts developing holes after washing, one within a week, and one tearing after a single wash; not all reports name this exact tee.",
+          "sources": [
+            "https://www.trustpilot.com/review/jamesperse.co.uk"
+          ],
+          "basis": "anecdotal"
+        },
+        "Finishing and consistency": {
+          "score": 2.5,
+          "evidence": "Multiple defect reports (holes within a week, dye running) plus complaints about customer service handling.",
+          "sources": [
+            "https://www.trustpilot.com/review/jamesperse.co.uk"
+          ],
+          "basis": "anecdotal"
+        }
+      },
+      "red_team": "Buyer reports of holes and thin fabric relative to price; recent reviewers (2026) say quality does not exceed cheaper athleisure brands. Made-in not stated on brand page.",
+      "resale_retention_pct": null,
+      "resale_source": null,
+      "confidence": "low",
+      "notes": "Construction from photo proxy. Durability and Finishing scores rest on brand-level Trustpilot reports, not item-specific.",
+      "status": "verified",
+      "review_sample": {
+        "sources": [
+          "Trustpilot jamesperse.co.uk (brand-level, unmoderated)",
+          "jamesperse.com (no reviews on page)"
+        ],
+        "n": 6,
+        "defect_mentions": {
+          "holes": 3,
+          "tear_after_one_wash": 1,
+          "dye_running": 1,
+          "thin_fabric": 2
+        },
+        "long_term_positive": 0,
+        "long_term_negative": 0,
+        "notes": "Counts carried from the prior pass's Trustpilot reading; brand-level, not all the Vintage Little Boy tee. n under 20, basis anecdotal. Shopify listing weight 100 g per size is a shipping placeholder, not used."
+      }
+    },
+    {
+      "brand": "Jenni Kayne",
+      "line": "Jenni Kayne core",
+      "reference_item": "Cotton Slim Tee",
+      "item_type": "crew tee",
+      "price_usd": 95,
+      "price_source": "https://www.jennikayne.com/products/cotton-slim-tee-pale-yellow",
+      "price_note": "US full retail USD 95 on brand site (seasonal colors shown at 30% off, USD 67, on 2026-11-30); Shopbop USD 95. Full price used.",
+      "made_in": "USA",
+      "maker": "unknown",
+      "specs": "100% cotton lightweight slub jersey, fitted; care: dry clean (brand) vs hand wash (Shopbop)",
+      "spec_sheet": {
+        "composition": "100% cotton",
+        "recycled_share": "not mentioned",
+        "fiber_detail": "slub yarn; cotton type unknown",
+        "mill": "unknown",
+        "weight_spec": "lightweight (Shopbop scale), no gsm",
+        "made_in": "USA",
+        "construction": "crewneck, slim; no build detail",
+        "disclosure": 2,
+        "sources": [
+          "https://www.jennikayne.com/products/cotton-slim-tee-pale-yellow",
+          "https://www.shopbop.com/cotton-slim-tee-jenni-kayne/vp/v=1/1590579336.htm"
+        ]
+      },
+      "gates_applied": [
+        "Tees: cotton type undisclosed -> Fabric max 4 (not binding at 3)"
+      ],
+      "insufficient_evidence": false,
+      "criteria": {
+        "Fabric": {
+          "score": 3,
+          "evidence": "Lightweight slub cotton of unstated type and weight; slub is a texture choice, not a quality marker.",
+          "sources": [
+            "https://www.shopbop.com/cotton-slim-tee-jenni-kayne/vp/v=1/1590579336.htm"
+          ],
+          "basis": "spec"
+        },
+        "Construction": {
+          "score": 3,
+          "evidence": "Proxy: owner report plus brand photos. A two-year owner says the collar still lies flat and neat versus her other white tees; brand photos show a flat, even neckband but are too low-resolution to read stitch type. No seam or hem failures in the reviews read. Standard construction assumed; nothing above standard documented.",
+          "sources": [
+            "https://www.jennikayne.com/products/cotton-slim-tee-pale-yellow"
+          ],
+          "basis": "owner_report"
+        },
+        "Durability": {
+          "score": 3.5,
+          "evidence": "Review mining (brand site, moderated): 632 reviews, 4.8 average; only 11 of 632 (1.7%) are 1 or 2 stars and none of the low-star texts read report shrinkage, holes, twist or collar failure. One owner reports a couple of years of wear with the tee still looking new; another says it washes well with line drying. Held at 3.5 because the fabric is thin and the brand recommends dry clean, which limits real-world wash evidence.",
+          "sources": [
+            "https://www.jennikayne.com/products/cotton-slim-tee-pale-yellow"
+          ],
+          "basis": "owner_report"
+        },
+        "Finishing and consistency": {
+          "score": 3,
+          "evidence": "Low-star reviews cite thin, see-through white fabric (2), fibre or lint debris on arrival on two consecutive shipments (1 reviewer), and narrow or odd fit (3). A positive owner also notes it is slightly see-through. Consistent with the lightweight slub spec.",
+          "sources": [
+            "https://www.jennikayne.com/products/cotton-slim-tee-pale-yellow"
+          ],
+          "basis": "owner_report"
+        }
+      },
+      "red_team": "A dry-clean-only care label on a basic cotton tee (brand page) conflicts with Shopbop's hand-wash label; either way it signals a delicate, high-maintenance fabric.",
+      "resale_retention_pct": null,
+      "resale_source": null,
+      "confidence": "medium",
+      "notes": "Construction from owner report only. Dry-clean care label (brand) vs hand wash (Shopbop) remains a flag.",
+      "status": "verified",
+      "review_sample": {
+        "sources": [
+          "jennikayne.com product reviews (brand site, moderated): 632 total, star histogram 559/41/21/2/9; all 9 one-star texts and 6 most-recent texts read"
+        ],
+        "n": 15,
+        "defect_mentions": {
+          "see_through_or_thin": 3,
+          "debris_on_arrival": 1,
+          "fit_narrow_or_odd": 3,
+          "shrinkage": 0,
+          "holes": 0,
+          "collar_stretching": 0,
+          "twist": 0
+        },
+        "long_term_positive": 1,
+        "long_term_negative": 0,
+        "notes": "Texts read n=15 (under 20, anecdotal) but the low-star share is measured on all 632. Moderated source."
+      }
+    },
+    {
+      "brand": "Sézane",
+      "line": "Sézane core",
+      "reference_item": "Léon T-Shirt",
+      "item_type": "crew tee (slightly cropped)",
+      "price_usd": 40,
+      "price_source": "https://www.sezane.com/us-en/product/leon-t-shirt/white",
+      "price_note": "US full retail on brand US site (EU €40). Checked 2026-11-30.",
+      "made_in": "European Union (country not named)",
+      "maker": "unknown (workshops audited to SA8000/BSCI/SMETA)",
+      "specs": "Organic cotton jersey (GOTS), over 50% regenerative-agriculture fiber, 175 g/m2; wash 30 synthetics cycle",
+      "spec_sheet": {
+        "composition": "organic cotton (percentage not stated; presumably 100%)",
+        "recycled_share": "not mentioned",
+        "fiber_detail": "GOTS organic, >50% regenerative-agriculture fiber; staple unknown",
+        "mill": "unknown",
+        "weight_spec": "175 g/m2",
+        "made_in": "EU (no country)",
+        "construction": "round neck, short sleeves; no build detail",
+        "disclosure": 1,
+        "sources": [
+          "https://www.sezane.com/us-en/product/leon-t-shirt/white",
+          "https://www.sezane.com/eu-en/product/leon-t-shirt/white"
+        ]
+      },
+      "gates_applied": [
+        "Tees: cotton type undisclosed -> Fabric max 4 (not binding at 3)"
+      ],
+      "insufficient_evidence": true,
+      "criteria": {
+        "Fabric": {
+          "score": 3,
+          "evidence": "175 gsm organic cotton is an appropriate everyday weight; staple, yarn and mill undisclosed and exact percentage not given.",
+          "sources": [
+            "https://www.sezane.com/us-en/product/leon-t-shirt/white"
+          ],
+          "basis": "spec"
+        },
+        "Construction": {
+          "score": null,
+          "evidence": "Proxy attempted: brand editorial photos at 1600 px show fit only; no close-up of neck or hems. No build detail.",
+          "sources": []
+        },
+        "Durability": {
+          "score": null,
+          "evidence": "No tee-specific wear reports found; brand-level reviews mention knitwear shrinking, not tees.",
+          "sources": [
+            "https://thingtesting.com/brands/sezane/reviews"
+          ]
+        },
+        "Finishing and consistency": {
+          "score": null,
+          "evidence": "One reviewer notes uneven quality across products, not tee-specific.",
+          "sources": [
+            "https://thingtesting.com/brands/sezane/reviews"
+          ]
+        }
+      },
+      "red_team": "'Made in EU' without a country is a disclosure gap. No tee decline reports found.",
+      "resale_retention_pct": null,
+      "resale_source": null,
+      "confidence": "low",
+      "notes": "Excluded from ranking. Disclosure 1 because composition is given only as 'organic cotton' without percentages, and origin is a bloc, not a country (scored as not stated).",
+      "status": "insufficient_evidence",
+      "review_sample": {
+        "sources": [
+          "sezane.com (no product reviews)",
+          "thingtesting.com brand reviews (not tee-specific)"
+        ],
+        "n": 0,
+        "defect_mentions": {},
+        "long_term_positive": 0,
+        "long_term_negative": 0,
+        "notes": "No tee-specific review base."
+      }
+    },
+    {
+      "brand": "Asket",
+      "line": "Asket permanent collection",
+      "reference_item": "The T-Shirt (women's)",
+      "item_type": "crew tee",
+      "price_usd": 70,
+      "price_source": "https://www.asket.com/us/womens/t-shirts/t-shirt-white",
+      "price_note": "US full retail on brand US site. Checked 2026-11-30.",
+      "made_in": "Portugal (milled, cut and sewn in Northern Portugal)",
+      "maker": "Spinning: Sirikcioglu Iplik (Turkey); knitting: Cruzamil (Portugal); dyeing: Barceltinge (Portugal); sewing: Jose, Adelio & Ofelia (Portugal)",
+      "specs": "100% certified organic long-staple cotton, custom 180 gsm compact single jersey; twin-needle hems and neckline, rib neck binding; wash 30 inside out",
+      "spec_sheet": {
+        "composition": "100% organic cotton",
+        "recycled_share": "0% stated",
+        "fiber_detail": "long-staple organic cotton; farming and ginning origin listed as unknown",
+        "mill": "Sirikcioglu Iplik ve Denim (spinner, Turkey); Cruzamil Tecelagem (knitter, Portugal); Barceltinge (dye/finish, Portugal)",
+        "weight_spec": "180 gsm compact single jersey",
+        "made_in": "Portugal",
+        "construction": "twin-needle stitching at hems and neckline; rib-knit neck binding",
+        "disclosure": 3,
+        "sources": [
+          "https://www.asket.com/us/womens/t-shirts/t-shirt-white"
+        ]
+      },
+      "gates_applied": [],
+      "insufficient_evidence": false,
+      "criteria": {
+        "Fabric": {
+          "score": 4.5,
+          "evidence": "Long-staple organic cotton in compact yarn at 180 gsm, with named spinner and knitter; not 5 because cotton variety and farm origin are unknown. NBC testers note medium weight, not too sheer.",
+          "sources": [
+            "https://www.asket.com/us/womens/t-shirts/t-shirt-white",
+            "https://www.nbcnews.com/select/shopping/best-white-t-shirt-tested-reviewed-rcna207331"
+          ],
+          "basis": "spec"
+        },
+        "Construction": {
+          "score": 3.5,
+          "evidence": "Twin-needle hems and neckline with rib binding is above-standard; a reviewer flags a bulky collar seam. No stitch density or taping info.",
+          "sources": [
+            "https://www.asket.com/us/womens/t-shirts/t-shirt-white",
+            "https://thecloset.substack.com/p/the-best-white-t-shirts-in-the-world"
+          ],
+          "basis": "spec"
+        },
+        "Durability": {
+          "score": 4,
+          "evidence": "Menswear editor rates washability 9/10, hardwearing and softer after multiple washes (men's version of same fabric). Brand's no-shrink/no-twist claim is marketing and not counted.",
+          "sources": [
+            "https://thecloset.substack.com/p/the-best-white-t-shirts-in-the-world"
+          ],
+          "basis": "anecdotal"
+        },
+        "Finishing and consistency": {
+          "score": 4,
+          "evidence": "Brand page: 272 reviews, 4.64 average (moderated); the 5 review texts readable show no defects, one complaint about stubborn creasing after air drying. Reddit mentions aggregated by GummySearch (3) rate Asket very high quality.",
+          "sources": [
+            "https://www.asket.com/us/womens/t-shirts/t-shirt-white",
+            "https://gummysearch.com/tools/best-products/basic-tees/"
+          ],
+          "basis": "owner_report"
+        }
+      },
+      "red_team": "Spinning is in Turkey and the main label is from Hong Kong, so 'made in Portugal' is accurate for knitting through sewing but not the whole chain; Asket discloses this itself. Farm origin unknown. Wear evidence is from the men's tee.",
+      "resale_retention_pct": null,
+      "resale_source": null,
+      "confidence": "medium",
+      "notes": "Best disclosure in the set (3/3) at $70; the only brand naming spinner and knitter.",
+      "status": "verified",
+      "review_sample": {
+        "sources": [
+          "asket.com women's page (brand site, moderated): 272 reviews, 4.64; 5 texts readable",
+          "GummySearch Reddit aggregation (3 mentions)",
+          "The Closet substack editor (men's tee)"
+        ],
+        "n": 9,
+        "defect_mentions": {
+          "creasing": 1,
+          "bulky_collar_seam": 1,
+          "shrinkage": 0,
+          "twist": 0,
+          "holes": 0,
+          "pilling": 0
+        },
+        "long_term_positive": 1,
+        "long_term_negative": 0,
+        "notes": "Readable n under 20, basis anecdotal. No long-term women's reports found."
+      }
+    },
+    {
+      "brand": "Kotn",
+      "line": "Kotn essentials",
+      "reference_item": "Women's Essential Crew",
+      "item_type": "crew tee",
+      "price_usd": 42,
+      "price_source": "https://kotn.com/search/suggest.json?q=essential%20crew&resources[type]=product&resources[limit]=4",
+      "price_note": "Brand store lists Women's Essential Crew (white and black) at 42.00 with no compare-at price, 2026-11-30. Currency not confirmed: Kotn is Canadian and an earlier collection page showed a CAD selector, so this may be CAD (about USD 30) rather than USD. Treat as unverified US price.",
+      "made_in": "Egypt (yarn milled and garment cut, sewn, dyed in Alexandria and Obour)",
+      "maker": "unnamed partner facilities in Egypt; cotton from Nile Delta smallholder farms",
+      "specs": "100% long-staple Egyptian cotton; gsm not stated",
+      "spec_sheet": {
+        "composition": "100% cotton",
+        "recycled_share": "not mentioned",
+        "fiber_detail": "long-staple Egyptian cotton, Nile Delta smallholders",
+        "mill": "unknown (facilities located, not named)",
+        "weight_spec": "unknown for women's (brand copy: mid-weight); the men's Essential Crew is stated as 150 gsm",
+        "made_in": "Egypt",
+        "construction": "crewneck; no build detail",
+        "disclosure": 2,
+        "sources": [
+          "https://kotn.com/products/womens-essential-crew"
+        ]
+      },
+      "gates_applied": [],
+      "insufficient_evidence": false,
+      "criteria": {
+        "Fabric": {
+          "score": 4,
+          "evidence": "Long-staple Egyptian cotton, vertically sourced; no mill name or weight; reviewers say white is thin and see-through.",
+          "sources": [
+            "https://kotn.com/products/womens-essential-crew",
+            "https://kotn.com/products/women-essential-crew"
+          ],
+          "basis": "owner_report"
+        },
+        "Construction": {
+          "score": 3,
+          "evidence": "Proxy: owner reports. In 20 brand reviews no seam, hem or collar failures are reported; one owner finds the neck tight with little stretch (a firm, possibly under-stretched binding) and one says it kept its shape after washing. Brand photos of the black colorway are too dark at available resolution to read stitching. Standard construction assumed.",
+          "sources": [
+            "https://kotn.com/products/women-essential-crew"
+          ],
+          "basis": "owner_report"
+        },
+        "Durability": {
+          "score": 3,
+          "evidence": "Mixed: one buyer had one of three crews shrink about a size after a cold wash and air dry; others report no holes after many washes and tees outlasting other garments; an editor says it washes well over a summer.",
+          "sources": [
+            "https://thingtesting.com/brands/kotn/reviews",
+            "https://fashionmagazine.com/?p=319956"
+          ],
+          "basis": "owner_report"
+        },
+        "Finishing and consistency": {
+          "score": 3,
+          "evidence": "A buyer reports fabric behaving differently by dye lot; white colorway described as see-through.",
+          "sources": [
+            "https://thingtesting.com/brands/kotn/reviews",
+            "https://kotn.com/products/women-essential-crew"
+          ],
+          "basis": "owner_report"
+        }
+      },
+      "red_team": "Founder framed white tees as replaceable every six months (2017), which undercuts durability positioning. Dye-lot inconsistency reported.",
+      "resale_retention_pct": null,
+      "resale_source": null,
+      "confidence": "medium",
+      "notes": "Construction from owner reports only, so confidence capped at medium. Price currency unconfirmed.",
+      "status": "verified",
+      "review_sample": {
+        "sources": [
+          "kotn.com women's Essential Crew reviews (brand site, moderated): 20 texts, 4.75 average",
+          "thingtesting.com Kotn reviews",
+          "Fashion magazine editor (one summer)"
+        ],
+        "n": 24,
+        "defect_mentions": {
+          "see_through_or_thin": 2,
+          "neck_tight": 1,
+          "shrinkage": 1,
+          "dye_lot_variation": 1,
+          "holes": 0,
+          "twist": 0,
+          "pilling": 0
+        },
+        "long_term_positive": 2,
+        "long_term_negative": 0,
+        "notes": "Shrinkage and dye-lot reports are from thingtesting; long-term positives are buyers reporting no holes after many washes."
+      }
+    },
+    {
+      "brand": "COS",
+      "line": "COS core",
+      "reference_item": "Cotton Crew-Neck T-Shirt, regular fit (1326324)",
+      "item_type": "crew tee",
+      "price_usd": 29,
+      "price_source": "https://www.cos.com/en-us/women/womenswear/tshirts/regular/product/cotton-crew-neck-t-shirt-grey-mlange-1326324007",
+      "price_note": "US full retail on brand site (out of stock at check). Checked 2026-11-30.",
+      "made_in": "unknown",
+      "maker": "unknown",
+      "specs": "lightweight 160 gsm cotton jersey, regular fit, narrow ribbed neckline; runs small",
+      "spec_sheet": {
+        "composition": "cotton jersey (exact percentages not shown on retrieved page)",
+        "recycled_share": "unknown",
+        "fiber_detail": "unknown",
+        "mill": "unknown",
+        "weight_spec": "160 gsm",
+        "made_in": "unknown",
+        "construction": "narrow ribbed neckline; no build detail",
+        "disclosure": 0,
+        "sources": [
+          "https://www.cos.com/en-us/women/womenswear/tshirts/regular/product/cotton-crew-neck-t-shirt-grey-mlange-1326324007",
+          "https://www.cos.com/en-eu/women/accessories/bags/fabric/product/cotton-crew-neck-t-shirt-white-1326324001"
+        ]
+      },
+      "gates_applied": [
+        "Tees: cotton type undisclosed -> Fabric max 4 (not binding at 3)"
+      ],
+      "insufficient_evidence": false,
+      "criteria": {
+        "Fabric": {
+          "score": 3,
+          "evidence": "160 gsm cotton jersey is a reasonable light weight; exact composition, cotton type and origin not shown. Low-confidence score.",
+          "sources": [
+            "https://www.cos.com/en-eu/women/accessories/bags/fabric/product/cotton-crew-neck-t-shirt-white-1326324001"
+          ],
+          "basis": "spec"
+        },
+        "Construction": {
+          "score": 3,
+          "evidence": "Proxy: COS product photos (2000 to 2333 px). Narrow fine 1x1 rib collar, set evenly with no visible outer topstitch; bottom hem is a twin-needle coverstitch with even, fine stitching; set-in sleeves and side seams. Standard construction, cleanly executed.",
+          "sources": [
+            "https://media.cos.com/assets/001/18/43/1843036478469fb79e6f3c65ac8cadb2f078b579_xxl-1.jpg",
+            "https://media.cos.com/assets/001/ad/71/ad71288c85d38b399fd46eed863bfceb081888a3_xxl-1.jpg"
+          ],
+          "basis": "proxy"
+        },
+        "Durability": {
+          "score": null,
+          "evidence": "No wear reports found.",
+          "sources": []
+        },
+        "Finishing and consistency": {
+          "score": null,
+          "evidence": "No QC reports found.",
+          "sources": []
+        }
+      },
+      "red_team": "Lowest disclosure in the set: retrieved pages give no composition percentages, mill or country.",
+      "resale_retention_pct": null,
+      "resale_source": null,
+      "confidence": "low",
+      "notes": "Construction from photo proxy only. Composition percentages and origin still not shown on the US page.",
+      "status": "verified",
+      "review_sample": {
+        "sources": [
+          "cos.com US (no reviews on page)",
+          "itscassiethorpe substack try-on (COS Clean Cut Regular, a sibling style)",
+          "GummySearch aggregation of Reddit basic-tee threads (3 COS mentions, 4.0/5: OK quality for the money)"
+        ],
+        "n": 4,
+        "defect_mentions": {},
+        "long_term_positive": 0,
+        "long_term_negative": 0,
+        "notes": "No wear evidence for the reference style. Basis anecdotal."
+      }
+    },
+    {
+      "brand": "Everlane",
+      "line": "Everlane core (Essential Cotton)",
+      "reference_item": "The Box-Cut Tee in Essential Cotton",
+      "item_type": "crew tee (boxy)",
+      "price_usd": 34,
+      "price_source": "https://www.everlane.com/products/womens-organic-cotton-box-cut-tee-white",
+      "price_note": "Page showed $17 sale with a $34 strike-through and a conflicting 'previously $38' label; $34 used as full retail. Checked 2026-11-30.",
+      "made_in": "Sri Lanka (Kandy)",
+      "maker": "unnamed factory, Kandy, Sri Lanka",
+      "specs": "100% organic cotton (OCS), relaxed box cut; machine wash cold, tumble low",
+      "spec_sheet": {
+        "composition": "100% organic cotton",
+        "recycled_share": "not mentioned",
+        "fiber_detail": "organic; staple/variety unknown",
+        "mill": "unknown",
+        "weight_spec": "unknown",
+        "made_in": "Sri Lanka",
+        "construction": "box cut, crewneck; no build detail",
+        "disclosure": 2,
+        "sources": [
+          "https://www.everlane.com/products/womens-organic-cotton-box-cut-tee-white"
+        ]
+      },
+      "gates_applied": [
+        "Tees: cotton type undisclosed -> Fabric max 4 (not binding at 3)"
+      ],
+      "insufficient_evidence": false,
+      "criteria": {
+        "Fabric": {
+          "score": 3,
+          "evidence": "Organic cotton of unstated type and weight; reviewers disagree on thickness (thin vs thick) and one long-time buyer suspects it is lighter than before.",
+          "sources": [
+            "https://www.everlane.com/products/womens-organic-cotton-box-cut-tee-white",
+            "https://www.everlane.com/products/boxcut-tee-white"
+          ],
+          "basis": "owner_report"
+        },
+        "Construction": {
+          "score": 3,
+          "evidence": "Proxy: brand flat-lay photo at 2400 px. Rib collar with a stitched back-neck tape and a printed (tagless) neck label; plain set-in construction. Standard build; hem stitch type not legible on the white garment.",
+          "sources": [
+            "https://www.everlane.com/cdn/shop/files/2020-03-30_F-T-CTN-ORGN-BOX-WHT_flat.jpg?v=1782318945&width=2400"
+          ],
+          "basis": "proxy"
+        },
+        "Durability": {
+          "score": 3.5,
+          "evidence": "Reviewers report no shrinkage after cold wash and hot dry and that it launders well so far; no long-horizon reports on the brand site. Reddit aggregate (5 mentions, 3.4/5) includes a report that Everlane tees age quickly and badly. Held at 3.5 on brand-site evidence, but the off-site signal is a downside risk.",
+          "sources": [
+            "https://www.everlane.com/products/womens-organic-cotton-box-cut-tee-white",
+            "https://gummysearch.com/tools/best-products/basic-tees/"
+          ],
+          "basis": "owner_report"
+        },
+        "Finishing and consistency": {
+          "score": 3,
+          "evidence": "A seven-year repeat buyer noticed changes in cut on reorder; weight described inconsistently across reviews.",
+          "sources": [
+            "https://www.everlane.com/products/boxcut-tee-white"
+          ],
+          "basis": "owner_report"
+        }
+      },
+      "red_team": "Repeat buyer flags product changes; factory no longer named on page despite Everlane's transparency positioning; certification badges ambiguous (OCS 100 vs OCS Blended both shown).",
+      "resale_retention_pct": null,
+      "resale_source": null,
+      "confidence": "medium",
+      "notes": "Construction from photo proxy. Full review base (2,003) not machine-readable this pass.",
+      "status": "verified",
+      "review_sample": {
+        "sources": [
+          "everlane.com product page (brand site, moderated): 2,003 reviews, 4.48 average; 13 review texts readable",
+          "GummySearch aggregation of Reddit basic-tee threads (5 Everlane mentions, 3.4/5)"
+        ],
+        "n": 13,
+        "defect_mentions": {
+          "shrinkage": 0,
+          "twist": 0,
+          "collar_stretching": 0,
+          "holes": 0,
+          "pilling": 0,
+          "see_through": 0,
+          "arrived_damaged": 1,
+          "fabric_lighter_than_before": 1
+        },
+        "long_term_positive": 2,
+        "long_term_negative": 0,
+        "notes": "Only 13 of 2,003 brand reviews were readable, so basis is anecdotal despite the large review base. One no-shrink report after hot dry; weight described inconsistently. Reddit aggregate is notably weaker than the brand site: one user says Everlane tees look good at first but age quickly and badly (brand-level, not this exact style)."
+      }
+    },
+    {
+      "brand": "Uniqlo",
+      "line": "Uniqlo core (Supima)",
+      "reference_item": "Women's Supima Cotton Crew Neck T-Shirt (E468503)",
+      "item_type": "crew tee",
+      "price_usd": 24.9,
+      "price_source": "https://www.uniqlo.com/us/api/commerce/v5/en/products/E455365-000/price-groups/00/details",
+      "price_note": "Reference E468503 is now an end-of-line clearance item on uniqlo.com/us at $1.90 (sale flag since about June 2025) and the API exposes no original price, so its full retail cannot be verified. Price used is the current US full retail of Uniqlo's in-line 100% Supima crew tee (E455365, unisex sizing, $24.90, no promo), checked 2026-11-30. Flag: substitute price, not the exact reference.",
+      "made_in": "Vietnam (US page); India and Vietnam (EU page)",
+      "maker": "unknown",
+      "specs": "100% Supima cotton (fibers over 35 mm), regular fit, narrow ribbed crew; off-white slightly sheer; machine wash cold",
+      "spec_sheet": {
+        "composition": "100% Supima cotton",
+        "recycled_share": "not mentioned",
+        "fiber_detail": "Supima ELS, fibers longer than 35 mm per Uniqlo",
+        "mill": "unknown",
+        "weight_spec": "unknown",
+        "made_in": "Vietnam (US); India, Vietnam (EU)",
+        "construction": "narrow ribbed crew neck; no build detail",
+        "disclosure": 2,
+        "sources": [
+          "https://www.uniqlo.com/us/en/products/E468503-000/00?colorDisplayCode=00&sizeDisplayCode=003",
+          "https://www.uniqlo.com/eu-pt/en/products/E468503-000/00",
+          "https://www.uniqlo.com/fr/en/contents/feature/masterpiece/product/supima-cotton-crew-neck-t-shirt/"
+        ]
+      },
+      "gates_applied": [],
+      "insufficient_evidence": false,
+      "criteria": {
+        "Fabric": {
+          "score": 4,
+          "evidence": "Supima ELS cotton disclosed; mill and weight not; testers call it mid-weight leaning thin and some colors see-through.",
+          "sources": [
+            "https://www.uniqlo.com/eu-pt/en/products/E468503-000/00",
+            "https://www.gentlemanwithin.com/uniqlo-supima-cotton-t-shirt-review/"
+          ],
+          "basis": "spec"
+        },
+        "Construction": {
+          "score": 3,
+          "evidence": "Proxy: owner reports plus brand spec. Brand describes a narrow ribbed crew finish; in a 135-review sample one owner calls the seams well finished and another says the reinforced neckline stopped wrinkling; no seam, hem or collar failures reported. Nothing above standard documented (no coverstitch or taping detail visible to us). Note: the product API identifies this tee as part of the Uniqlo U (Lemaire-designed) collection.",
+          "sources": [
+            "https://www.uniqlo.com/us/api/commerce/v5/en/products/E468503-000/price-groups/00/details",
+            "https://www.uniqlo.com/us/en/products/E468503-000/00/reviews"
+          ],
+          "basis": "owner_report"
+        },
+        "Durability": {
+          "score": 4,
+          "evidence": "Review mining (n=135 brand reviews, all read): 1 shrinkage report (after tumble drying) vs 4 explicit no-shrink reports; 0 holes, 0 twist, 0 collar stretch, 0 pilling; 2 reports of color loss/streaking after first wash on colored shirts. 2 owners explicitly report 1+ year of good condition; editorial owner reports 3 to 5+ years with no holes and about 1 cm shortening (men's). Score 4 kept.",
+          "sources": [
+            "https://www.gentlemanwithin.com/uniqlo-supima-cotton-t-shirt-review/",
+            "https://www.nbcnews.com/select/shopping/best-white-t-shirt-tested-reviewed-rcna207331"
+          ],
+          "basis": "owner_report"
+        },
+        "Finishing and consistency": {
+          "score": 3.5,
+          "evidence": "Review mining: about 9 of 135 reviews call the fabric thin or the white see-through, and reviewers disagree on weight; 2 fading complaints; a separate owner reports small holes in some light-grey shirts. Moderate inconsistency; 3.5 kept.",
+          "sources": [
+            "https://www.gentlemanwithin.com/uniqlo-supima-cotton-t-shirt-review/"
+          ],
+          "basis": "owner_report"
+        }
+      },
+      "red_team": "Multi-country production (India/Vietnam) varies by region; newer colorways reported thinner/see-through by a reader.",
+      "resale_retention_pct": null,
+      "resale_source": null,
+      "confidence": "medium",
+      "notes": "Construction scored from owner reports and brand spec only (basis owner_report), so confidence capped at medium. Reference is a Uniqlo U collection piece (end-of-line); a successor Supima crew should be checked next pass. Ranked women's #10 of 28 in NBC Select's 2025 test.",
+      "status": "verified",
+      "review_sample": {
+        "sources": [
+          "uniqlo.com US product reviews (brand site, moderated), all 135 read via review API",
+          "gentlemanwithin.com long-term owner review",
+          "NBC Select 2025 wash test",
+          "GummySearch aggregation of Reddit basic-tee threads (16 Uniqlo mentions, mostly men's Supima)"
+        ],
+        "n": 137,
+        "defect_mentions": {
+          "shrinkage": 1,
+          "see_through_or_thin": 9,
+          "fading_after_wash": 2,
+          "holes": 1,
+          "twist": 0,
+          "collar_stretching": 0,
+          "pilling": 0
+        },
+        "long_term_positive": 3,
+        "long_term_negative": 0,
+        "notes": "Most brand reviews date Apr to Nov 2024 and are short-horizon. Holes count is from the editorial reader report, not the brand reviews. Reddit aggregate: users report little or no shrinkage on Supima tees and good longevity. Brand site reviews are moderated."
+      }
+    }
+  ],
+  "suggested_additions": [
+    {
+      "brand": "Lady White Co.",
+      "why": "Discloses fabric weight and US knitting; unisex tees widely cited by enthusiasts, useful high-disclosure benchmark."
+    },
+    {
+      "brand": "Buck Mason",
+      "why": "Women's Pima and heavyweight tees with US-made lines; appears in NBC 2025 women's testing."
+    },
+    {
+      "brand": "Sold Out NYC",
+      "why": "Women's basics brand recommended by tee-focused bloggers alongside Toteme and Leset."
+    },
+    {
+      "brand": "Studio Nicholson",
+      "why": "Designer-tier tee with reported wash durability; fills the gap between Asket and The Row."
+    }
+  ],
+  "status_counts": {
+    "insufficient_evidence": 6,
+    "verified": 12
+  }
+}

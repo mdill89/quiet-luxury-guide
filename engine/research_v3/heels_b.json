@@ -1,0 +1,3219 @@
+{
+ "category": "heels",
+ "job_id": "heels_b",
+ "checked_date": "2026-12-01",
+ "method_note": "Rubric v3 heels weights: Upper and lining 15, Construction 20, Comfort and fit 35, Durability 15, Finishing and silhouette 15. quality_1_10 = 2 x weighted mean of evidenced criteria (renormalised). A piece with under 50% of weight evidenced is not scored for the brand; a brand with no piece at 50%+ is not_enough_evidence. Comfort counts as evidenced only with an editor wear test or 3+ owner reports on that piece or a same-last sibling; samples under 20 are anecdotal and kept within 2.5 to 3.5. Construction is null when undisclosed (rubric gate). Prices are US full retail, checked 2026-12-01 during Cyber Week sales; full-price discipline notes reflect that holiday period. Desirability score = weighted mean of available components (resale 20, demand 25, insider 20, full-price 15, staying power 10, taste 10) minus the taste penalty; resale is brand-level within heels and carried from desirability_8b unless noted.",
+ "brands": [
+  {
+   "brand": "Bottega Veneta",
+   "pieces": [
+    {
+     "name": "Allegra square-toe pump 90 (curved block heel), leather",
+     "why_core": "BV's main closed pump at Mytheresa and Nordstrom; the pump range is small and changes often.",
+     "price_usd": 1200,
+     "price_source": "https://www.nordstrom.com/s/lucy-square-toe-pump-women/8867385 and https://www.mytheresa.com/us/en/women/bottega-veneta-allegra-leather-pumps-white-p01160641",
+     "spec_sheet": {
+      "composition": "upper leather; lining leather; insole leather; sole leather and rubber",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed; 90mm sculpted block heel (Mytheresa).",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/bottega-veneta-allegra-leather-pumps-white-p01160641",
+       "https://www.nordstrom.com/s/lucy-square-toe-pump-women/8867385"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Leather upper and lining, leather insole, rubber-faced sole; photo shows supple uncoated nappa.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/bottega-veneta-allegra-leather-pumps-white-p01160641",
+        "https://www.mytheresa.com/image/1094/1238/100/56/P01160641.jpg"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only one Nordstrom review (2 stars: heel slipped in two sizes, returned). Farfetch stylists (2021) and one PurseForum owner praised other, older BV heels. Below the 3-report threshold for this piece.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 3.5,
+       "basis": "photo",
+       "evidence": "Mytheresa photo: fine centre seam and even stitching, clean heel cover; wide square toe and chunky curved heel read heavy rather than sleek.",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/56/P01160641.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Nordstrom",
+       "Farfetch stylist guide (other styles)",
+       "PurseForum Curve mule thread (other style)"
+      ],
+      "n": 1,
+      "defect_mentions": {
+       "heel slip": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Piece-level n=1."
+     },
+     "guidance": {
+      "heel_height_mm": 90,
+      "fit_notes": "Brand says true to size; the one Nordstrom reviewer had heel slip in both her usual and a half size smaller; reviewer tag 'runs large', width slightly wide.",
+      "toe_box_room": "Square toe, roomy.",
+      "cushioning": "Not stated.",
+      "break_in": null,
+      "sizing_advice": "True to size per brand; heel slip reported, so try on.",
+      "slip_risk_of_sole": "Lower than leather-only soles: rubber-faced sole (Mytheresa).",
+      "cobbler_rubber_sole": "Already has a rubber-faced sole.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Nordstrom, Bottega Veneta boutiques, Bergdorf, Saks (store stock not verified).",
+      "returns": "Nordstrom: free returns, no stated time limit (product pages, 2026-12-01).",
+      "caveat": "Too little owner evidence to say how it wears; heel slip reported.",
+      "sources": [
+       "https://www.nordstrom.com/s/lucy-square-toe-pump-women/8867385",
+       "https://www.mytheresa.com/us/en/women/bottega-veneta-allegra-leather-pumps-white-p01160641"
+      ]
+     },
+     "sources": [
+      "https://www.nordstrom.com/s/lucy-square-toe-pump-women/8867385",
+      "https://www.mytheresa.com/us/en/women/bottega-veneta-allegra-leather-pumps-white-p01160641"
+     ],
+     "evidenced_weight_pct": 30,
+     "quality_1_10": null,
+     "quality_note": "Under half of the quality weight evidenced; not scored."
+    },
+    {
+     "name": "Vesta kitten-heel pump 30, leather",
+     "why_core": "Current low-heel option, relevant to a buyer who wants stability; not a long-running style.",
+     "price_usd": 1500,
+     "price_source": "https://www.nordstrom.com/s/virna-kitten-heel-pump-women/8867381",
+     "spec_sheet": {
+      "composition": "upper leather; lining leather; sole leather",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed; 30mm (1in) heel.",
+      "disclosure": 2,
+      "sources": [
+       "https://www.nordstrom.com/s/virna-kitten-heel-pump-women/8867381"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "All-leather upper, lining and sole; tannery unnamed.",
+       "sources": [
+        "https://www.nordstrom.com/s/virna-kitten-heel-pump-women/8867381"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews (Nordstrom: none yet).",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not photo-read this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Nordstrom"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "No reviews."
+     },
+     "guidance": {
+      "heel_height_mm": 30,
+      "fit_notes": "Brand says true to size.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "True to size (brand).",
+      "slip_risk_of_sole": "High when new: smooth leather sole with no rubber insert; scuff the sole or add a rubber half-sole before wearing on stone or marble.",
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Nordstrom, BV boutiques.",
+      "returns": "Nordstrom: free returns, no stated time limit (product pages, 2026-12-01).",
+      "caveat": "New style with no owner reports.",
+      "sources": [
+       "https://www.nordstrom.com/s/virna-kitten-heel-pump-women/8867381"
+      ]
+     },
+     "sources": [
+      "https://www.nordstrom.com/s/virna-kitten-heel-pump-women/8867381"
+     ],
+     "evidenced_weight_pct": 15,
+     "quality_1_10": null,
+     "quality_note": "Under half of the quality weight evidenced; not scored."
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank: both core pumps lack owner comfort reports. Older BV heels (Stretch, Curve) drew comfort praise from stylists and one forum owner, but those styles are not the current core.",
+   "desirability": {
+    "resale_pct": 23,
+    "resale_source": "https://poshmark.com/brand/Bottega_Veneta-Women-Shoes-Heels?availability=sold_out",
+    "resale_score": 2.0,
+    "demand_score": 7,
+    "insider_score": 6,
+    "fullprice_score": 7,
+    "staying_power": 3,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Poshmark sold BV heels n=29, median 23% (8b).",
+      "sources": [
+       "https://poshmark.com/brand/Bottega_Veneta-Women-Shoes-Heels?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "BV #11 Lyst Q3-26; revenue flat 2025.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Logo-free; BV mules on WWW quiet-luxury shoes list.",
+      "sources": [
+       "https://whowhatwear.com/quiet-luxury-shoes"
+      ]
+     },
+     "fullprice": {
+      "note": "No BV heels on markdown in Nordstrom's Cyber Sale results (2026-12-01) and absent from Mytheresa sale (2026-11-30).",
+      "sources": [
+       "https://www.nordstrom.com/s/lucy-square-toe-pump-women/8867385",
+       "https://www.mytheresa.com/us/en/women/sale/shoes"
+      ]
+     },
+     "staying_power": {
+      "note": "Pump styles rotate (Stretch, Almond, Allegra, Vesta); no long-running pump.",
+      "sources": [
+       "https://www.farfetch.com/style-guide/how-to/bottega-veneta-shoes-sizing-fit-and-styling-guide"
+      ]
+     },
+     "taste": {
+      "note": "Unbranded leather; intrecciato is recognisable but discreet.",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_1_10": 5.6
+   },
+   "red_team": "Heel slip on the Allegra (n=1); pump styles turn over quickly, so owner evidence rarely accumulates.",
+   "positive_evidence": "Farfetch stylists (2021) said older BV pumps needed no break-in; a PurseForum owner calls the Curve mule her only truly comfortable designer heel. Neither is a current core pump.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "evidenced_weight_pct_by_piece": [
+    30,
+    15
+   ],
+   "brand_quality_1_10": null,
+   "quality_spread": null
+  },
+  {
+   "brand": "Valentino Garavani",
+   "pieces": [
+    {
+     "name": "Rockstud caged pump 65 (Rockstud Strappy Pointed Toe Pump), patent leather",
+     "why_core": "The house signature since 2010 and its best-reviewed heel at Nordstrom (176 reviews); the 65mm height is the one most owners buy and the one in reach for an older buyer.",
+     "price_usd": 1190,
+     "price_source": "https://www.nordstrom.com/s/rockstud-strappy-pointed-toe-pump-women/3139048 (full price, 2026-12-01)",
+     "spec_sheet": {
+      "composition": "upper patent leather; lining leather; sole leather",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed beyond leather lining and sole; three adjustable buckled straps; 65mm stiletto.",
+      "disclosure": 2,
+      "sources": [
+       "https://www.nordstrom.com/s/rockstud-strappy-pointed-toe-pump-women/3139048"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Leather upper, lining and sole per Nordstrom; this colourway is patent (a coated finish) and a long-standing reviewer found both patent and smooth versions stiff. Tannery not named.",
+       "sources": [
+        "https://www.nordstrom.com/s/rockstud-strappy-pointed-toe-pump-women/3139048"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction undisclosed (shank, counter, heel attachment); rubric gate leaves it null.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": 4.5,
+       "basis": "owner_report",
+       "evidence": "Nordstrom n=176, 4.7/5, 80% five-star and 4% one- or two-star. The site's review tags list comfort as a pro 65 times; cons are price (3) and short (2). Reviewers report walking for hours. Main caveat is length: the house and most reviewers say order a half size up, and one sized up a full size for toe room.",
+       "sources": [
+        "https://www.nordstrom.com/s/rockstud-strappy-pointed-toe-pump-women/3139048"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No heel-tip, sole or stud-loss wear reports found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 3.75,
+       "basis": "photo",
+       "evidence": "Nordstrom product and customer photos: studs evenly set on all three straps, glossy patent, slim pointed last; busy multi-strap upper rather than a clean line. One 2011 reviewer called the quality cheap for the price (n=1).",
+       "sources": [
+        "https://www.nordstrom.com/s/rockstud-strappy-pointed-toe-pump-women/3139048"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Nordstrom reviews and tags"
+      ],
+      "n": 176,
+      "defect_mentions": {
+       "toe too pointy / cheap quality (2011)": 1,
+       "stiff leather": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Large sample but mostly short-term; 94 reviews mention 'comfortable'. Ankle straps hold the foot, which helps comfort at 65mm."
+     },
+     "guidance": {
+      "heel_height_mm": 65,
+      "fit_notes": "Runs small: Nordstrom size note says order a half size up; customer fit meter 'slightly small', width true. One reviewer needed a full size up for toe room.",
+      "toe_box_room": "Narrow pointed toe; size up for room.",
+      "cushioning": "Not stated; no padded footbed disclosed.",
+      "break_in": "Leather and patent both start stiff (one owner); otherwise reviewers report little break-in.",
+      "sizing_advice": "Half size up from usual Italian size.",
+      "slip_risk_of_sole": "High when new: smooth leather sole with no rubber insert; scuff the sole or add a rubber half-sole before wearing on stone or marble.",
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Nordstrom (sold online; check store stock), Valentino boutiques, Saks, Bergdorf Goodman, Neiman Marcus (store presence not verified this pass).",
+      "returns": "Nordstrom: free returns, no stated time limit (product pages, 2026-12-01).",
+      "caveat": "Three buckled straps take time to fasten; the most comfortable Valentino heel on the evidence, but the studs are loud for a quiet wardrobe.",
+      "sources": [
+       "https://www.nordstrom.com/s/rockstud-strappy-pointed-toe-pump-women/3139048"
+      ]
+     },
+     "sources": [
+      "https://www.nordstrom.com/s/rockstud-strappy-pointed-toe-pump-women/3139048"
+     ],
+     "evidenced_weight_pct": 65,
+     "quality_1_10": 8.19,
+     "quality_note": null
+    },
+    {
+     "name": "Rockstud ankle-strap pump 100, leather",
+     "why_core": "The house's in-band closed pump (100mm) carried at Mytheresa and Nordstrom; reference piece from the previous pass.",
+     "price_usd": 1190,
+     "price_source": "https://www.mytheresa.com/us/en/women/valentino-garavani-rockstud-leather-pumps-black-p01179761 (Mytheresa US); Nordstrom also $1,190 (https://www.nordstrom.com/s/valentino-garavani-rockstud-ankle-strap-pump-women/6088288)",
+     "spec_sheet": {
+      "composition": "upper goat leather; lining leather; insole leather; sole leather",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed; single studded ankle strap; 100mm (4in at size 8.5) stiletto.",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/valentino-garavani-rockstud-leather-pumps-black-p01179761",
+       "https://www.nordstrom.com/s/valentino-garavani-rockstud-ankle-strap-pump-women/6088288"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Goat leather upper with full leather lining, insole and sole (Mytheresa); Nordstrom calls it fine-grain leather. Tannery not named.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/valentino-garavani-rockstud-leather-pumps-black-p01179761",
+        "https://www.nordstrom.com/s/valentino-garavani-rockstud-ankle-strap-pump-women/6088288"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": 3.5,
+       "basis": "owner_report",
+       "evidence": "Nordstrom n=40, 4.3/5 but bimodal: 80% five-star, 13% one-star. Comfort tagged as a pro 10 times, no cons tagged; several call it comfortable all day and easier than other designer pumps at this height, while one reports ball-of-foot pain on long standing. Fit reports conflict (true to size vs 1 to 1.5 sizes small); width slightly narrow.",
+       "sources": [
+        "https://www.nordstrom.com/s/valentino-garavani-rockstud-ankle-strap-pump-women/6088288"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 3.75,
+       "basis": "photo",
+       "evidence": "Prior photo read (Mytheresa): fine grain goat with soft sheen, studs evenly spaced, slim 100mm stiletto; strap and studs break the line.",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/ba/P01179761.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Nordstrom reviews and tags",
+       "PurseForum 2 brand mentions (previous pass)"
+      ],
+      "n": 42,
+      "defect_mentions": {
+       "ball-of-foot pain": 1,
+       "colour not as pictured": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Above n=20 but polarised."
+     },
+     "guidance": {
+      "heel_height_mm": 100,
+      "fit_notes": "Nordstrom size note: runs small, order a half size up; reviewers split between true to size and up to 1.5 sizes small; slightly narrow.",
+      "toe_box_room": "Narrow pointed toe.",
+      "cushioning": "Not stated.",
+      "break_in": "No reports.",
+      "sizing_advice": "Try on; start a half size up.",
+      "slip_risk_of_sole": "High when new: smooth leather sole with no rubber insert; scuff the sole or add a rubber half-sole before wearing on stone or marble.",
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Nordstrom, Mytheresa (online), Valentino boutiques.",
+      "returns": "Nordstrom: free returns, no stated time limit (product pages, 2026-12-01).",
+      "caveat": "100mm is high for daily wear at any age; owners who love it are mostly regular heel wearers.",
+      "sources": [
+       "https://www.nordstrom.com/s/valentino-garavani-rockstud-ankle-strap-pump-women/6088288",
+       "https://www.mytheresa.com/us/en/women/valentino-garavani-rockstud-leather-pumps-black-p01179761"
+      ]
+     },
+     "sources": [
+      "https://www.nordstrom.com/s/valentino-garavani-rockstud-ankle-strap-pump-women/6088288",
+      "https://www.mytheresa.com/us/en/women/valentino-garavani-rockstud-leather-pumps-black-p01179761"
+     ],
+     "evidenced_weight_pct": 65,
+     "quality_1_10": 7.35,
+     "quality_note": null
+    }
+   ],
+   "brand_quality_note": "Evidence-backed comfort is strong for the 65mm caged Rockstud (n=176) and middling for the 100mm (n=40, polarised). Buy the 65mm a half size up; treat the 100mm as an occasional shoe. Construction is undisclosed and no durability reports were found.",
+   "desirability": {
+    "resale_pct": 36,
+    "resale_source": "https://www.therealreal.com/designers/valentino/women/shoes/pumps",
+    "resale_score": 3.47,
+    "demand_score": 5,
+    "insider_score": 3,
+    "fullprice_score": 4,
+    "staying_power": 8,
+    "since_year": 2010,
+    "taste_score": 5,
+    "evidence": {
+     "resale": {
+      "note": "TRR asking median about 36% of est. retail (n=39, 29 Rockstud), carried from desirability_8b.",
+      "sources": [
+       "https://www.therealreal.com/designers/valentino/women/shoes/pumps"
+      ]
+     },
+     "demand": {
+      "note": "Out of Lyst top 20 since Q3-25; still a deep Nordstrom assortment (45 Rockstud pump results) with high review volume.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.nordstrom.com/s/rockstud-strappy-pointed-toe-pump-women/3139048"
+      ]
+     },
+     "insider": {
+      "note": "On TRR investment-heel list, but a loud signature rather than an insider choice.",
+      "sources": [
+       "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+      ]
+     },
+     "fullprice": {
+      "note": "Checked during Nordstrom Cyber Sale (2026-12-01): core Rockstud pumps at full price, but VLogo slingback $714 (was $1,190) and Rockstud T-strap suede $960 (was $1,600); NAP 30% previously. Holiday period.",
+      "sources": [
+       "https://www.nordstrom.com/s/vlogo-slingback-pump/8845287",
+       "https://www.nordstrom.com/s/valentino-100mm-rockstud-camoscio-metal/9084019",
+       "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+      ]
+     },
+     "staying_power": {
+      "note": "Rockstud sold since 2010 (Tatler), still the core heel.",
+      "sources": [
+       "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment"
+      ]
+     },
+     "taste": {
+      "note": "Pyramid studs are a signature, not a logo, but instantly recognisable; VLogo styles are logo-led.",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_1_10": 4.19
+   },
+   "red_team": "Polarised 100mm reviews (13% one-star); sizing advice inconsistent; one older review calls quality cheap. Searched for QC complaints on PurseForum in the previous pass: none specific.",
+   "positive_evidence": "176-review Nordstrom sample with comfort as the dominant tag; owners report walking for hours in the 65mm.",
+   "confidence": "medium",
+   "status": "ranked",
+   "evidenced_weight_pct_by_piece": [
+    65,
+    65
+   ],
+   "brand_quality_1_10": 7.77,
+   "quality_spread": 0.84
+  },
+  {
+   "brand": "Dior",
+   "pieces": [
+    {
+     "name": "J'Adior slingback pump 65 (comma heel), technical fabric",
+     "why_core": "The house's signature heel since SS17; the 6.5cm comma heel is the height most owners on PurseForum wear.",
+     "price_usd": 1090,
+     "price_source": "https://www.dior.com/en_us/fashion/products/kcc200tfl_s900-j-adior-slingback-pump-black-technical-fabric (Dior US, 2026-12-01)",
+     "spec_sheet": {
+      "composition": "upper technical fabric (cotton and lambskin); lining goatskin; sole leather; embroidered cotton J'ADIOR ribbon",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed; fixed (non-adjustable) slingback; 65mm comma heel; 170 g per shoe (brand).",
+      "disclosure": 2,
+      "sources": [
+       "https://www.dior.com/en_us/fashion/products/kcc200tfl_s900-j-adior-slingback-pump-black-technical-fabric"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Fabric upper with lambskin trim and goatskin lining; not a leather upper.",
+       "sources": [
+        "https://www.dior.com/en_us/fashion/products/kcc200tfl_s900-j-adior-slingback-pump-black-technical-fabric"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": 3.5,
+       "basis": "owner_report",
+       "evidence": "About 8 owner reports across PurseForum threads (fabric and patent, mostly 65mm): most comfortable for long periods, two wide-foot owners cite a roomy toe box, one had blisters for the first four wears, one found a half-size-down pair snug. Anecdotal (n<20), so held at 3.5.",
+       "sources": [
+        "https://forum.purseblog.com/threads/jadior-slingbacks-in-technical-fabric.1028367",
+        "https://forum.purseblog.com/threads/wide-foot-recommendations-for-pointy-shoes.1065498",
+        "https://forum.purseblog.com/threads/manolo-blahnik-lurum-vs-jimmy-choo-bing-vs-amina-muaddi-begum.1061621",
+        "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-6"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "One owner reports the toe tip scuffing quickly; fabric wiped clean. n=1, not scored.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 4,
+       "basis": "photo",
+       "evidence": "Sibling photo read (100mm): sharp pointed toe, slanted comma heel, dense even embroidery, thin sole edge; logo ribbon dominates.",
+       "sources": [
+        "https://www.dior.com/en_us/fashion/products/KCP867EFR_S10W"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "PurseForum J'Adior technical fabric thread",
+       "PurseForum wide-foot and comfort threads"
+      ],
+      "n": 8,
+      "defect_mentions": {
+       "blisters first 4 wears": 1,
+       "toe tip scuffing": 1
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0,
+      "notes": "Anecdotal."
+     },
+     "guidance": {
+      "heel_height_mm": 65,
+      "fit_notes": "Dior US page says true to size; owners say true to size and warn the fixed ribbon only fits right at the correct size (too big: slips; too small: pushes the foot forward).",
+      "toe_box_room": "Roomier than its pointed look for some wide-foot owners (2 reports).",
+      "cushioning": "Not stated.",
+      "break_in": "Some owners report a few wears of blisters before it settles.",
+      "sizing_advice": "True to size; try in store because the strap is not adjustable.",
+      "slip_risk_of_sole": "High when new: smooth leather sole with no rubber insert; scuff the sole or add a rubber half-sole before wearing on stone or marble.",
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Fabric wipes clean with a damp cloth (owner report); avoid soaking.",
+      "weight_or_warmth": "170 g per shoe (brand)",
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Dior boutiques (NYC 57th St and others); not stocked by Nordstrom, Mytheresa or NAP.",
+      "returns": null,
+      "caveat": "Fixed ribbon slingback cannot be tightened; the J'ADIOR wordmark is the design.",
+      "sources": [
+       "https://www.dior.com/en_us/fashion/products/kcc200tfl_s900-j-adior-slingback-pump-black-technical-fabric",
+       "https://forum.purseblog.com/threads/jadior-slingbacks-in-technical-fabric.1028367"
+      ]
+     },
+     "sources": [
+      "https://www.dior.com/en_us/fashion/products/kcc200tfl_s900-j-adior-slingback-pump-black-technical-fabric",
+      "https://forum.purseblog.com/threads/jadior-slingbacks-in-technical-fabric.1028367",
+      "https://forum.purseblog.com/threads/wide-foot-recommendations-for-pointy-shoes.1065498"
+     ],
+     "evidenced_weight_pct": 65,
+     "quality_1_10": 7.0,
+     "quality_note": null
+    },
+    {
+     "name": "J'Adior slingback pump 100, embroidered cotton",
+     "why_core": "Previous-pass reference; the high version of the same signature.",
+     "price_usd": 1190,
+     "price_source": "https://www.dior.com/en_us/fashion/products/KCP867EFR_S10W (Dior US, 2026-11-30)",
+     "spec_sheet": {
+      "composition": "upper embroidered cotton and lambskin; lining goatskin; insole padded calfskin (sibling page); sole leather",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed; 100mm comma heel.",
+      "disclosure": 2,
+      "sources": [
+       "https://www.dior.com/en_us/fashion/products/KCP867EFR_S10W",
+       "https://www.dior.com/en_us/fashion/products/KCV368DLN_S900"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Fabric upper with lambskin; goatskin lining; leather sole.",
+       "sources": [
+        "https://www.dior.com/en_us/fashion/products/KCP867EFR_S10W"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": 3,
+       "basis": "owner_report",
+       "evidence": "One editor-owner (Glamour and Gains) finds the 100mm comfortable for practised heel wearers and says the ribbon does not dig in; PurseForum owners mainly wear the lower height. Too few 100mm reports to go higher.",
+       "sources": [
+        "https://glamourandgains.com/dior-shoes-review-jadior-slingbacks-pumps/",
+        "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-6"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports for this height.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 4.25,
+       "basis": "photo",
+       "evidence": "Brand photo: very sleek pointed last and comma heel, dense even embroidery, neat ribbon, natural thin sole edge.",
+       "sources": [
+        "https://assets.christiandior.com/is/image/diorprod/KCP867EFRS10W_SBG_E02-3?$r4x5_raw$&crop=0,0,4000,5000&wid=1600&hei=2000&scale=1&bfc=on&qlt=80"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Glamour and Gains editor-owner review (2021, updated 2025)",
+       "PurseForum"
+      ],
+      "n": 3,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Anecdotal."
+     },
+     "guidance": {
+      "heel_height_mm": 100,
+      "fit_notes": "Editor found it ran big and went a half size down; brand pages vary between true to size and half size up.",
+      "toe_box_room": "Pointed but not reported as tight.",
+      "cushioning": "Padded calfskin insole on a sibling page.",
+      "break_in": "Not reported.",
+      "sizing_advice": "Try in store; editor advice: regular size for wider feet, half down for narrow heels.",
+      "slip_risk_of_sole": "High when new: smooth leather sole with no rubber insert; scuff the sole or add a rubber half-sole before wearing on stone or marble.",
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Dior boutiques only.",
+      "returns": null,
+      "caveat": "A 100mm heel on a fixed slingback: elegant but not an everyday shoe.",
+      "sources": [
+       "https://glamourandgains.com/dior-shoes-review-jadior-slingbacks-pumps/",
+       "https://www.dior.com/en_us/fashion/products/KCP867EFR_S10W"
+      ]
+     },
+     "sources": [
+      "https://www.dior.com/en_us/fashion/products/KCP867EFR_S10W",
+      "https://glamourandgains.com/dior-shoes-review-jadior-slingbacks-pumps/"
+     ],
+     "evidenced_weight_pct": 65,
+     "quality_1_10": 6.58,
+     "quality_note": null
+    }
+   ],
+   "brand_quality_note": "Comfort evidence is positive but thin (n of about 11 across both heights). Prefer the 65mm. Uppers are fabric, not leather, which caps the upper score. No construction disclosure, no durability evidence beyond one scuffed toe tip.",
+   "desirability": {
+    "resale_pct": 21,
+    "resale_source": "https://poshmark.com/brand/Dior-Women-Shoes-Heels?availability=sold_out",
+    "resale_score": 2.0,
+    "demand_score": 7,
+    "insider_score": 3,
+    "fullprice_score": 7,
+    "staying_power": 6,
+    "since_year": 2017,
+    "taste_score": 2,
+    "evidence": {
+     "resale": {
+      "note": "Poshmark sold Dior heels n=20, median 21% (J'Adior n=5 at 29%); carried from 8b.",
+      "sources": [
+       "https://poshmark.com/brand/Dior-Women-Shoes-Heels?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Dior #6 Lyst Q3-26.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "On TRR investment heels; absent from quiet-luxury lists.",
+      "sources": [
+       "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+      ]
+     },
+     "fullprice": {
+      "note": "Partly checked: Dior shoes are sold through Dior only (not Mytheresa, NAP or Nordstrom), and no markdowns were found; Dior private sales not checked.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/shoes"
+      ]
+     },
+     "staying_power": {
+      "note": "J'Adior since SS17, about 9 years.",
+      "sources": [
+       "https://glamourandgains.com/dior-shoes-review-jadior-slingbacks-pumps/"
+      ]
+     },
+     "taste": {
+      "note": "J'ADIOR wordmark ribbon is the design: logo-led.",
+      "sources": [
+       "https://www.dior.com/en_us/fashion/products/kcc200tfl_s900-j-adior-slingback-pump-black-technical-fabric"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "score_1_10": 2.85
+   },
+   "red_team": "Fabric uppers at $1,090 to $1,190; resale weak (21%); one toe-tip scuffing report; sizing advice conflicts between Dior pages and owners.",
+   "positive_evidence": "Owners consistently describe the 65mm as wearable for long periods; two wide-foot owners find the toe box roomier than expected.",
+   "confidence": "low",
+   "status": "ranked",
+   "evidenced_weight_pct_by_piece": [
+    65,
+    65
+   ],
+   "brand_quality_1_10": 6.79,
+   "quality_spread": 0.42
+  },
+  {
+   "brand": "Alaïa",
+   "pieces": [
+    {
+     "name": "Cone-heel pump 90, lamb leather",
+     "why_core": "Plain in-band leather pump carried at Mytheresa; previous-pass reference.",
+     "price_usd": 1250,
+     "price_source": "https://www.mytheresa.com/us/en/women/alaia-leather-pumps-black-p01159786 (2026-11-30)",
+     "spec_sheet": {
+      "composition": "upper lamb leather; lining leather; insole leather; sole leather and rubber",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed; 90mm cone heel.",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/alaia-leather-pumps-black-p01159786"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Lamb upper, leather lining and insole, rubber-faced sole; photo shows an even satin finish with no visible coating.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/alaia-leather-pumps-black-p01159786",
+        "https://www.mytheresa.com/image/1094/1238/100/6a/P01159786.jpg"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or editor comfort reports found for this pump after targeted searches (PurseForum, retailers, editors).",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 4.5,
+       "basis": "photo",
+       "evidence": "Almond-pointed toe, deep V throat, well-proportioned cone heel, very thin sole edge, symmetrical topline.",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/6a/P01159786.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None found."
+     },
+     "guidance": {
+      "heel_height_mm": 90,
+      "fit_notes": "Mytheresa fit notes differ by Alaïa style: Decolette 90 'fits small, one size up', Coeur 'half size up', laser-cut pumps 'half size down'. Try on.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Inconsistent across styles; try on.",
+      "slip_risk_of_sole": "Lower than leather-only: rubber-faced sole.",
+      "cobbler_rubber_sole": "Already has a rubber-faced sole.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Alaïa boutiques, Bergdorf, Saks; Mytheresa online (store stock not verified).",
+      "returns": null,
+      "caveat": "Beautiful line, but no owner reports on how it wears; sizing is inconsistent across Alaïa styles.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/alaia-leather-pumps-black-p01159786",
+       "https://www.mytheresa.com/de/en/women/alaia-decolette-90-suede-pumps-beige-p01045835",
+       "https://www.mytheresa.com/fr/en/women/alaia-coeur-suede-pumps-beige-p00698488",
+       "https://www.mytheresa.com/ca/en/women/alaia-laser-cut-leather-pumps-black-p00635022"
+      ]
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/alaia-leather-pumps-black-p01159786",
+      "https://www.mytheresa.com/de/en/women/alaia-decolette-90-suede-pumps-beige-p01045835",
+      "https://www.mytheresa.com/fr/en/women/alaia-coeur-suede-pumps-beige-p00698488",
+      "https://www.mytheresa.com/ca/en/women/alaia-laser-cut-leather-pumps-black-p00635022"
+     ],
+     "evidenced_weight_pct": 30,
+     "quality_1_10": null,
+     "quality_note": "Under half of the quality weight evidenced; not scored."
+    },
+    {
+     "name": "Le Coeur slingback pump 90, leather and PVC",
+     "why_core": "Current signature heart-toe slingback carried at Nordstrom.",
+     "price_usd": 1500,
+     "price_source": "https://www.nordstrom.com/s/alaia-le-coeur-slingback-pump-women/8100299",
+     "spec_sheet": {
+      "composition": "upper and lining synthetic and leather; sole leather and rubber",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed; 90mm (3.5in).",
+      "disclosure": 2,
+      "sources": [
+       "https://www.nordstrom.com/s/alaia-le-coeur-slingback-pump-women/8100299"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Upper and lining partly synthetic (clear panel); rubric gate: synthetic lining caps Upper at 3.",
+       "sources": [
+        "https://www.nordstrom.com/s/alaia-le-coeur-slingback-pump-women/8100299"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "Nordstrom n=4 (3.5/5): one owner says the strapped version stays on and fits in her usual size, one reports a popping noise from one shoe; too few comfort reports.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "One defect report (popping sound) only; not photo-read this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Nordstrom"
+      ],
+      "n": 4,
+      "defect_mentions": {
+       "popping noise when walking": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Too thin."
+     },
+     "guidance": {
+      "heel_height_mm": 90,
+      "fit_notes": "Brand and reviewers: true to size and width.",
+      "toe_box_room": "Pointed heart-shaped toe.",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "True to size.",
+      "slip_risk_of_sole": "Lower than leather-only: rubber-faced sole.",
+      "cobbler_rubber_sole": "Already has a rubber-faced sole.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Nordstrom, Alaïa boutiques.",
+      "returns": "Nordstrom: free returns, no stated time limit (product pages, 2026-12-01).",
+      "caveat": "Partly plastic upper at $1,500; one defect report.",
+      "sources": [
+       "https://www.nordstrom.com/s/alaia-le-coeur-slingback-pump-women/8100299"
+      ]
+     },
+     "sources": [
+      "https://www.nordstrom.com/s/alaia-le-coeur-slingback-pump-women/8100299"
+     ],
+     "evidenced_weight_pct": 15,
+     "quality_1_10": null,
+     "quality_note": "Under half of the quality weight evidenced; not scored."
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank. Photos show excellent finish and line, but no owner or editor comfort reports exist for the pumps; the brand's documented comfort reputation is for its flats. Fit notes vary from a full size small to a half size large across styles.",
+   "desirability": {
+    "resale_pct": 24,
+    "resale_source": "https://poshmark.com/brand/ALAIA-Women-Shoes?availability=sold_out",
+    "resale_score": 2.0,
+    "demand_score": 5,
+    "insider_score": 5,
+    "fullprice_score": 7,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Brand-level Poshmark shoes median 24% (heels n=3), carried from 8b.",
+      "sources": [
+       "https://poshmark.com/brand/ALAIA-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Out of Lyst top 20 since Q3-25; demand led by flats.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Strong design pedigree; not on fetched quiet-luxury shoe lists.",
+      "sources": [
+       "https://whowhatwear.com/quiet-luxury-shoes"
+      ]
+     },
+     "fullprice": {
+      "note": "No Alaïa heels marked down in Nordstrom results (2026-12-01); absent from Mytheresa sale (2026-11-30).",
+      "sources": [
+       "https://www.nordstrom.com/s/alaia-le-coeur-slingback-pump-women/8100299",
+       "https://www.nordstrom.com/s/alaia-60mm-mesh-pump/9059591",
+       "https://www.mytheresa.com/us/en/women/sale/shoes"
+      ]
+     },
+     "staying_power": {
+      "note": "Pump styles rotate; no single long-running pump found.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos on the pumps.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_1_10": 5.1
+   },
+   "red_team": "Partly synthetic upper on the Le Coeur at $1,500; one defect report; sizing inconsistent across styles.",
+   "positive_evidence": "Close-up photos show refined finishing (thin sole edges, symmetrical toplines).",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "evidenced_weight_pct_by_piece": [
+    30,
+    15
+   ],
+   "brand_quality_1_10": null,
+   "quality_spread": null
+  },
+  {
+   "brand": "Khaite",
+   "pieces": [
+    {
+     "name": "Colleen pointed pump 75, leather",
+     "why_core": "Khaite's in-band closed pump at Mytheresa and Nordstrom.",
+     "price_usd": 1180,
+     "price_source": "https://www.mytheresa.com/us/en/women/khaite-colleen-leather-pumps-black-p01227038; Nordstrom $1,180 (https://www.nordstrom.com/browse/women/shoes/heels?filterByBrand=khaite)",
+     "spec_sheet": {
+      "composition": "upper leather; lining leather; insole leather; sole leather",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed; 75mm flared heel.",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/khaite-colleen-leather-pumps-black-p01227038"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "All-leather upper, lining, insole and sole; soft natural sheen in photo.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/khaite-colleen-leather-pumps-black-p01227038",
+        "https://www.mytheresa.com/image/1094/1238/100/ed/P01227038.jpg"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reviews at Nordstrom (no ratings shown) or elsewhere; no editor wear test found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 4,
+       "basis": "photo",
+       "evidence": "Very elongated sharp toe, flared waisted heel, clean turned topline and thin sole edge.",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/ed/P01227038.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "heel_height_mm": 75,
+      "fit_notes": "Mytheresa: true to size.",
+      "toe_box_room": "Long, sharp toe; foot sits further back.",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "True to size (retailer).",
+      "slip_risk_of_sole": "High when new: smooth leather sole with no rubber insert; scuff the sole or add a rubber half-sole before wearing on stone or marble.",
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Khaite boutique (NYC), Nordstrom, Bergdorf (store stock not verified).",
+      "returns": "Nordstrom: free returns, no stated time limit (product pages, 2026-12-01).",
+      "caveat": "The long toe exaggerates foot length; no wear evidence.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/khaite-colleen-leather-pumps-black-p01227038"
+      ]
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/khaite-colleen-leather-pumps-black-p01227038"
+     ],
+     "evidenced_weight_pct": 30,
+     "quality_1_10": null,
+     "quality_note": "Under half of the quality weight evidenced; not scored."
+    },
+    {
+     "name": "Marlene low pump 50, glazed calf",
+     "why_core": "Khaite's lower pump, sold in several colours; the stable option.",
+     "price_usd": 1080,
+     "price_source": "https://khaite.com/products/marlene-pump-50-in-black",
+     "spec_sheet": {
+      "composition": "upper 100% calfskin (glazed); lining suede; sole likely calf leather (spec line unclear)",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed; 50mm heel.",
+      "disclosure": 2,
+      "sources": [
+       "https://khaite.com/products/marlene-pump-50-in-black"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Glazed calf upper with suede lining (brand).",
+       "sources": [
+        "https://khaite.com/products/marlene-pump-50-in-black"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "Nordstrom Marlene foldable: 2 reviews (5/5) without comfort detail; below threshold.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not photo-read.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Nordstrom"
+      ],
+      "n": 2,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Too thin."
+     },
+     "guidance": {
+      "heel_height_mm": 50,
+      "fit_notes": "Brand: true to size, take your normal size.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "True to size (brand).",
+      "slip_risk_of_sole": "High when new: smooth leather sole with no rubber insert; scuff the sole or add a rubber half-sole before wearing on stone or marble.",
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Khaite boutique (NYC), Nordstrom.",
+      "returns": "Khaite.com: return within 14 days, unworn with tags; free US shipping and returns.",
+      "caveat": "Glazed calf shows creasing; no owner wear evidence.",
+      "sources": [
+       "https://khaite.com/products/marlene-pump-50-in-black"
+      ]
+     },
+     "sources": [
+      "https://khaite.com/products/marlene-pump-50-in-black"
+     ],
+     "evidenced_weight_pct": 15,
+     "quality_1_10": null,
+     "quality_note": "Under half of the quality weight evidenced; not scored."
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank: no owner or editor comfort reports for any Khaite pump were found in two targeted searches and retailer pages.",
+   "desirability": {
+    "resale_pct": 39,
+    "resale_source": "https://poshmark.com/brand/KHAITE-Women-Shoes?availability=sold_out",
+    "resale_score": 3.87,
+    "demand_score": 7,
+    "insider_score": 8,
+    "fullprice_score": 3,
+    "staying_power": 3,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Brand-level shoes 39% (heels subset n=6 at 19%), carried from 8b.",
+      "sources": [
+       "https://poshmark.com/brand/KHAITE-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Lyst #20 Q3-26 (jeans-led).",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "On TRR and WWW quiet-luxury brand lists.",
+      "sources": [
+       "https://resources.therealreal.com/quiet-luxury-brands-to-know/"
+      ]
+     },
+     "fullprice": {
+      "note": "Nordstrom Cyber Sale (2026-12-01): Bella slingback $768 (was $1,280), Milly pump $750 (was $1,250), Cloak mule $888 (was $1,480), all 40% off; core pumps full price.",
+      "sources": [
+       "https://www.nordstrom.com/browse/women/shoes/heels?filterByBrand=khaite"
+      ]
+     },
+     "staying_power": {
+      "note": "Pump names rotate each season.",
+      "sources": [
+       "https://www.nordstrom.com/browse/women/shoes/heels?filterByBrand=khaite"
+      ]
+     },
+     "taste": {
+      "note": "Unbranded.",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_1_10": 5.77
+   },
+   "red_team": "Heavy 40% markdowns on several heel styles during Cyber Week; heel resale subset weak (19%, n=6).",
+   "positive_evidence": "Clean photos; strong insider standing.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "evidenced_weight_pct_by_piece": [
+    30,
+    15
+   ],
+   "brand_quality_1_10": null,
+   "quality_spread": null
+  },
+  {
+   "brand": "Maison Margiela",
+   "pieces": [
+    {
+     "name": "Tabi ballerina pump 30, leather",
+     "why_core": "The Tabi split-toe (since 1988) on a low 30mm heel; the Tabi heel with owner reviews at Nordstrom.",
+     "price_usd": 1250,
+     "price_source": "https://www.nordstrom.com/s/tabi-ballerina-pump-women/8989337",
+     "spec_sheet": {
+      "composition": "upper leather; lining leather; sole leather",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed; 30mm cylindrical heel.",
+      "disclosure": 2,
+      "sources": [
+       "https://www.nordstrom.com/s/tabi-ballerina-pump-women/8989337"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Leather upper, lining and sole; one reviewer praises the soft leather.",
+       "sources": [
+        "https://www.nordstrom.com/s/tabi-ballerina-pump-women/8989337"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": 2.5,
+       "basis": "owner_report",
+       "evidence": "Nordstrom n=6 (4.0/5): two comfortable once sized right, one uncomfortable; several say the big toe is squeezed in the split, and most sized up a half or full size. Solefeed's aggregation of two large Reddit threads on the Tabi line rates comfort 6/10 with a narrow, snug last. Anecdotal.",
+       "sources": [
+        "https://www.nordstrom.com/s/tabi-ballerina-pump-women/8989337",
+        "https://solefeed.com/guide/maison-margiela/tabi"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No pump wear reports; Solefeed notes cobblers often damage the heel pin when adding protective soles.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "One reviewer praises finishing; not photo-read for this piece.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Nordstrom",
+       "Solefeed (Reddit aggregation, Tabi line)"
+      ],
+      "n": 6,
+      "defect_mentions": {
+       "toe squeeze in split": 3
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Piece-level n=6."
+     },
+     "guidance": {
+      "heel_height_mm": 30,
+      "fit_notes": "Runs small and narrow (Nordstrom reviewer tags) though listed true to size; most sized up a half or full size; length inconsistent across Margiela styles.",
+      "toe_box_room": "Tight: big toe compartment squeezes; size up.",
+      "cushioning": "Not stated.",
+      "break_in": "Leather softens; split toe never goes away; tabi socks reduce pain (Solefeed).",
+      "sizing_advice": "Half to one size up; try on.",
+      "slip_risk_of_sole": "High when new: smooth leather sole with no rubber insert; scuff the sole or add a rubber half-sole before wearing on stone or marble.",
+      "cobbler_rubber_sole": "Possible, but choose a cobbler experienced with Tabi soles: careless sole work damages the heel and stamp (Solefeed).",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Maison Margiela boutiques, Nordstrom, Bergdorf (store stock not verified).",
+      "returns": "Nordstrom: free returns, no stated time limit (product pages, 2026-12-01).",
+      "caveat": "The split toe is permanent; buy only after trying on with the socks you will wear.",
+      "sources": [
+       "https://www.nordstrom.com/s/tabi-ballerina-pump-women/8989337",
+       "https://solefeed.com/guide/maison-margiela/tabi"
+      ]
+     },
+     "sources": [
+      "https://www.nordstrom.com/s/tabi-ballerina-pump-women/8989337",
+      "https://solefeed.com/guide/maison-margiela/tabi"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_1_10": 5.9,
+     "quality_note": null
+    },
+    {
+     "name": "Tabi pump 80, nappa",
+     "why_core": "The signature Tabi heel; previous-pass reference.",
+     "price_usd": 1220,
+     "price_source": "https://www.maisonmargiela.com/en-us/tabi-pumps-8058260353888.html (brand US, 2026-11-30); Mytheresa $1,350",
+     "spec_sheet": {
+      "composition": "upper 100% nappa; lining 100% calf; insole 100% calf; sole 100% calf",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed; 80mm cylindrical heel; split toe; ankle strap.",
+      "disclosure": 3,
+      "sources": [
+       "https://www.maisonmargiela.com/en-us/tabi-pumps-8058260353888.html",
+       "https://www.mytheresa.com/us/en/women/maison-margiela-tabi-80-leather-pumps-black-p01141914"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Itemised nappa upper with calf lining, insole and sole.",
+       "sources": [
+        "https://www.maisonmargiela.com/en-us/tabi-pumps-8058260353888.html"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or editor reports specific to the 80mm pump (one 2014 PurseForum post, n=1).",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 3.25,
+       "basis": "photo",
+       "evidence": "Precise, symmetrical split-toe seam and clean stacked heel; high vamp and thick heel give a conceptual rather than elegant line.",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/16/P01141914.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 1,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "n=1."
+     },
+     "guidance": {
+      "heel_height_mm": 80,
+      "fit_notes": "Farfetch says Tabi heels fit true to size; Nordstrom owners of the 30mm say small and narrow. Try on.",
+      "toe_box_room": "Narrow last (Solefeed).",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Try on; likely a half size up.",
+      "slip_risk_of_sole": "High when new: smooth leather sole with no rubber insert; scuff the sole or add a rubber half-sole before wearing on stone or marble.",
+      "cobbler_rubber_sole": "As for the 30mm.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Maison Margiela boutiques.",
+      "returns": null,
+      "caveat": "Polarising split toe; no wear evidence at this height.",
+      "sources": [
+       "https://www.maisonmargiela.com/en-us/tabi-pumps-8058260353888.html",
+       "https://www.farfetch.com/style-guide/how-to/maison-margiela-tabi-shoes-sizing-fit-and-styling-guide",
+       "https://solefeed.com/guide/maison-margiela/tabi"
+      ]
+     },
+     "sources": [
+      "https://www.maisonmargiela.com/en-us/tabi-pumps-8058260353888.html",
+      "https://www.mytheresa.com/us/en/women/maison-margiela-tabi-80-leather-pumps-black-p01141914",
+      "https://www.farfetch.com/style-guide/how-to/maison-margiela-tabi-shoes-sizing-fit-and-styling-guide"
+     ],
+     "evidenced_weight_pct": 30,
+     "quality_1_10": null,
+     "quality_note": "Under half of the quality weight evidenced; not scored."
+    }
+   ],
+   "brand_quality_note": "Ranked on the 30mm Tabi only, with low confidence: owners report a cramped split toe and short sizing. The 80mm pump has no comfort evidence. Upper materials are good; construction undisclosed.",
+   "desirability": {
+    "resale_pct": 28,
+    "resale_source": "https://poshmark.com/brand/Maison_Margiela-Women-Shoes?availability=sold_out",
+    "resale_score": 2.4,
+    "demand_score": 7,
+    "insider_score": 3,
+    "fullprice_score": 4,
+    "staying_power": 8,
+    "since_year": 1988,
+    "taste_score": 7,
+    "evidence": {
+     "resale": {
+      "note": "Brand-level shoes median 28%; Tabi heels n=3 at 48% (8b).",
+      "sources": [
+       "https://poshmark.com/brand/Maison_Margiela-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Tabi heels a WWW 2026 It-heel; Tabi #2 on WWW most iconic shoes.",
+      "sources": [
+       "https://www.whowhatwear.com/fashion/shoes/most-iconic-shoes"
+      ]
+     },
+     "insider": {
+      "note": "Avant-garde cult item, not quiet-luxury coverage.",
+      "sources": [
+       "https://whowhatwear.com/quiet-luxury-shoes"
+      ]
+     },
+     "fullprice": {
+      "note": "No Tabi heels marked down at Nordstrom (2026-12-01); Mytheresa and NAP sales included Margiela earlier.",
+      "sources": [
+       "https://www.nordstrom.com/browse/women/shoes/heels?filterByBrand=maison-margiela",
+       "https://www.mytheresa.com/us/en/women/sale/shoes"
+      ]
+     },
+     "staying_power": {
+      "note": "Tabi since 1988.",
+      "sources": [
+       "https://www.farfetch.com/style-guide/how-to/maison-margiela-tabi-shoes-sizing-fit-and-styling-guide"
+      ]
+     },
+     "taste": {
+      "note": "No logo, but the split toe is a conspicuous, polarising signature.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_1_10": 4.93
+   },
+   "red_team": "Toe squeeze and short sizing are the common complaints; cobbler damage risk on resoling.",
+   "positive_evidence": "Soft leather praised; one of the longest-running designer shoe signatures. A Who What Wear editor (2015, updated 2019) called Margiela cylindrical-heel mules her most comfortable heels, crediting the heel shape (older non-Tabi style, n=1, not scored). https://www.whowhatwear.com/most-comfortable-heels-ever",
+   "confidence": "low",
+   "status": "ranked",
+   "evidenced_weight_pct_by_piece": [
+    50,
+    30
+   ],
+   "brand_quality_1_10": 5.9,
+   "quality_spread": 0.0
+  },
+  {
+   "brand": "Miu Miu",
+   "pieces": [
+    {
+     "name": "Waxed calfskin slingback pump 85",
+     "why_core": "Hand-waxed calf slingback that has anchored Miu Miu's heel line for several seasons; previous-pass reference.",
+     "price_usd": 1320,
+     "price_source": "https://www.mytheresa.com/us/en/women/miu-miu-leather-slingback-pumps-brown-p01147321",
+     "spec_sheet": {
+      "composition": "upper calf (hand-waxed, distressed); lining leather; insole leather; sole leather",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed; 85mm; side cut-outs; buckled slingback.",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/miu-miu-leather-slingback-pumps-brown-p01147321"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Calf upper with full leather lining, insole and sole; photo shows a genuine burnished hand-waxed surface.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/miu-miu-leather-slingback-pumps-brown-p01147321",
+        "https://www.mytheresa.com/image/1094/1238/100/e3/P01147321.jpg"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or editor comfort reports for this pump; one 2011 PurseForum post (n=1) ranks Miu Miu heels second-tier and mentions squeaking.",
+       "sources": []
+      },
+      "Durability": {
+       "score": 3.5,
+       "basis": "owner_report",
+       "evidence": "Brand-level, non-heel evidence (flagged): 5 PurseForum owners say Miu Miu shoes hold up, one wore sandals for about a decade before resoling. No pump-specific wear reports.",
+       "sources": [
+        "https://forum.purseblog.com/threads/how-miu-miu-shoes-hold-up.974496/"
+       ]
+      },
+      "Finishing and silhouette": {
+       "score": 4,
+       "basis": "photo",
+       "evidence": "Pointed toe, cut-away sides and a fine adjustable slingback; neat edges on cut-outs and a thin sole edge.",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/e3/P01147321.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "PurseForum (brand-level, other categories)"
+      ],
+      "n": 6,
+      "defect_mentions": {
+       "squeaking (2011)": 1
+      },
+      "long_term_positive": 2,
+      "long_term_negative": 0,
+      "notes": "Not pump-specific."
+     },
+     "guidance": {
+      "heel_height_mm": 85,
+      "fit_notes": "Retailers list true to size.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "True to size (Nordstrom, sibling closed pump).",
+      "slip_risk_of_sole": "High when new: smooth leather sole with no rubber insert; scuff the sole or add a rubber half-sole before wearing on stone or marble.",
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Waxed calf: wipe and buff; it is meant to look worn.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Miu Miu boutiques, Nordstrom (closed version), Mytheresa online.",
+      "returns": null,
+      "caveat": "Distressed waxed finish is intended; no comfort evidence.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/miu-miu-leather-slingback-pumps-brown-p01147321",
+       "https://www.nordstrom.com/s/waxed-calfskin-pointy-toe-pump-women/8391023"
+      ]
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/miu-miu-leather-slingback-pumps-brown-p01147321",
+      "https://forum.purseblog.com/threads/how-miu-miu-shoes-hold-up.974496/"
+     ],
+     "evidenced_weight_pct": 45,
+     "quality_1_10": null,
+     "quality_note": "Under half of the quality weight evidenced; not scored."
+    },
+    {
+     "name": "Bow slingback kitten-heel pump 55, leather",
+     "why_core": "The current kitten-heel slingback, the height that drove Miu Miu's 2025 heel trend.",
+     "price_usd": 1290,
+     "price_source": "https://www.nordstrom.com/s/bow-slingback-kitten-heel-pump-women/8268211",
+     "spec_sheet": {
+      "composition": "upper leather; lining leather; sole leather",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed; 55mm (2in).",
+      "disclosure": 2,
+      "sources": [
+       "https://www.nordstrom.com/s/bow-slingback-kitten-heel-pump-women/8268211"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Leather upper, lining and sole.",
+       "sources": [
+        "https://www.nordstrom.com/s/bow-slingback-kitten-heel-pump-women/8268211"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "Nordstrom n=2 (2.5/5): one says the very long pointed toe looks and feels awkward on a larger foot; no comfort text.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not photo-read.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Nordstrom"
+      ],
+      "n": 2,
+      "defect_mentions": {
+       "toe too long": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Too thin."
+     },
+     "guidance": {
+      "heel_height_mm": 55,
+      "fit_notes": "Nordstrom: true to size; very long pointed toe.",
+      "toe_box_room": "Long point; toe room not reported.",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "True to size.",
+      "slip_risk_of_sole": "High when new: smooth leather sole with no rubber insert; scuff the sole or add a rubber half-sole before wearing on stone or marble.",
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Miu Miu boutiques, Nordstrom.",
+      "returns": "Nordstrom: free returns, no stated time limit (product pages, 2026-12-01).",
+      "caveat": "The long toe reads awkward on larger feet (one owner).",
+      "sources": [
+       "https://www.nordstrom.com/s/bow-slingback-kitten-heel-pump-women/8268211"
+      ]
+     },
+     "sources": [
+      "https://www.nordstrom.com/s/bow-slingback-kitten-heel-pump-women/8268211"
+     ],
+     "evidenced_weight_pct": 15,
+     "quality_1_10": null,
+     "quality_note": "Under half of the quality weight evidenced; not scored."
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank: no comfort reports for current Miu Miu heels; durability evidence is brand-level and from sandals and boots.",
+   "desirability": {
+    "resale_pct": 13,
+    "resale_source": "https://poshmark.com/brand/Miu_Miu-Women-Shoes-Heels?availability=sold_out",
+    "resale_score": 2.0,
+    "demand_score": 10,
+    "insider_score": 3,
+    "fullprice_score": 7,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 7,
+    "evidence": {
+     "resale": {
+      "note": "Poshmark sold Miu Miu heels n=17, median 13% (8b).",
+      "sources": [
+       "https://poshmark.com/brand/Miu_Miu-Women-Shoes-Heels?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Lyst #3 Q3-26; retail sales +35% in 2025.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.theindustry.fashion/miu-miu-powers-prada-group-growth-with-35-sales-surge/"
+      ]
+     },
+     "insider": {
+      "note": "Hype brand; not in quiet-luxury coverage.",
+      "sources": [
+       "https://whowhatwear.com/quiet-luxury-shoes"
+      ]
+     },
+     "fullprice": {
+      "note": "No Miu Miu heels marked down at Nordstrom during Cyber Sale (2026-12-01); absent from Mytheresa sale (2026-11-30).",
+      "sources": [
+       "https://www.nordstrom.com/browse/women/shoes/heels?filterByBrand=miu-miu",
+       "https://www.mytheresa.com/us/en/women/sale/shoes"
+      ]
+     },
+     "staying_power": {
+      "note": "Heel styles rotate; trend-led.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Small branding; distressed finishes are fashion-forward.",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_1_10": 5.75
+   },
+   "red_team": "Weakest heel resale in the set (13%); trend-driven demand; long toe reported awkward.",
+   "positive_evidence": "Owners report Miu Miu shoes in general hold up for years (brand-level).",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "evidenced_weight_pct_by_piece": [
+    45,
+    15
+   ],
+   "brand_quality_1_10": null,
+   "quality_spread": null
+  },
+  {
+   "brand": "Amina Muaddi",
+   "pieces": [
+    {
+     "name": "Holli slingback pump 70, leather (martini heel)",
+     "why_core": "The brand's core pointed slingback on its signature flared 'martini' heel; sold in leather, patent and lace at Mytheresa and Nordstrom.",
+     "price_usd": 840,
+     "price_source": "https://www.mytheresa.com/us/en/women/amina-muaddi-holli-70-leather-slingback-pumps-black-p01055002; Nordstrom Holli slingback $795 (https://www.nordstrom.com/browse/women/shoes/heels?filterByBrand=amina-muaddi)",
+     "spec_sheet": {
+      "composition": "upper leather; lining leather; insole leather; sole leather and rubber",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed; 70mm flared heel with a wide base.",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/amina-muaddi-holli-70-leather-slingback-pumps-black-p01055002"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "All-leather upper, lining and insole; rubber-faced sole; even nappa in photo.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/amina-muaddi-holli-70-leather-slingback-pumps-black-p01055002"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": 3.5,
+       "basis": "owner_report",
+       "evidence": "Pooled same-last Holli reports: a PurseForum owner of the leather 70 finds it quite comfortable (limited wear); two of four Nordstrom reviewers of the 95mm lace Holli call it comfortable or very comfortable. Farfetch contributors (2021, likely gifted) credit the flared base for stability. Anecdotal (n of about 6).",
+       "sources": [
+        "https://forum.purseblog.com/threads/amina-muaddi.1023357/page-2",
+        "https://www.nordstrom.com/s/holli-lace-slingback-pump-women/7948103",
+        "https://www.farfetch.com/style-guide/how-to/amina-muaddi-shoes-sizing-fit-and-styling-guide"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports; a second-hand report of crystal straps breaking concerns the Gilda, not this style.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 4,
+       "basis": "photo",
+       "evidence": "Sharp pointed toe on the flared 70mm heel; clean padded slingback, crisp contrast heel, thin sole edge.",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/0e/P01055002.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "PurseForum Amina Muaddi thread",
+       "Nordstrom Holli lace (n=4, n=1)",
+       "Farfetch contributor guide"
+      ],
+      "n": 8,
+      "defect_mentions": {
+       "inconsistent sizing across styles": 2
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Anecdotal; one 2-star Nordstrom review without text."
+     },
+     "guidance": {
+      "heel_height_mm": 70,
+      "fit_notes": "Mytheresa notes runs slightly small; Nordstrom reviewers split (narrow and small vs slightly large); one bought three sizes because Amina sizing varies by style. Farfetch contributor: half size down in slingbacks.",
+      "toe_box_room": "Pointed and narrow (one Nordstrom reviewer).",
+      "cushioning": "Not stated.",
+      "break_in": "Not reported for Holli.",
+      "sizing_advice": "Try on; sizing varies by style.",
+      "slip_risk_of_sole": "Lower than leather-only: rubber-faced sole.",
+      "cobbler_rubber_sole": "Already has a rubber-faced sole.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Nordstrom, Bergdorf, Saks; Mytheresa online (store stock not verified).",
+      "returns": "Nordstrom: free returns, no stated time limit (product pages, 2026-12-01).",
+      "caveat": "The wide-based flared heel is steadier than a stiletto, but sizing is inconsistent.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/amina-muaddi-holli-70-leather-slingback-pumps-black-p01055002",
+       "https://www.nordstrom.com/s/holli-lace-slingback-pump-women/7948103",
+       "https://www.farfetch.com/style-guide/how-to/amina-muaddi-shoes-sizing-fit-and-styling-guide"
+      ]
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/amina-muaddi-holli-70-leather-slingback-pumps-black-p01055002",
+      "https://www.nordstrom.com/s/holli-lace-slingback-pump-women/7948103",
+      "https://forum.purseblog.com/threads/amina-muaddi.1023357/page-2",
+      "https://www.farfetch.com/style-guide/how-to/amina-muaddi-shoes-sizing-fit-and-styling-guide"
+     ],
+     "evidenced_weight_pct": 65,
+     "quality_1_10": 7.46,
+     "quality_note": null
+    },
+    {
+     "name": "Begum pump 70, leather (martini heel)",
+     "why_core": "The brand's best-known crystal-buckle pump on the martini heel.",
+     "price_usd": 1315,
+     "price_source": "https://www.mytheresa.com/us/en/women/amina-muaddi-holli-70-leather-slingback-pumps-black-p01055002 (previous pass price note: Begum 70 leather $1,315 at Mytheresa)",
+     "spec_sheet": {
+      "composition": "upper leather; crystal buckle; sole leather (spec not re-read this pass)",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed; 70mm flared heel.",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/amina-muaddi-holli-70-leather-slingback-pumps-black-p01055002"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": null,
+       "basis": null,
+       "evidence": "Spec not re-read for this piece.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "Two owner reports only (a PurseForum owner wore them for hours while pregnant; a Farfetch contributor found them very comfortable).",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not photo-read.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "PurseForum",
+       "Farfetch"
+      ],
+      "n": 2,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Too thin."
+     },
+     "guidance": {
+      "heel_height_mm": 70,
+      "fit_notes": "As Holli; sizing varies across styles.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Try on.",
+      "slip_risk_of_sole": null,
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Bergdorf, Saks (not verified).",
+      "returns": null,
+      "caveat": "Crystal buckle is a statement; a crystal strap failure was reported second-hand on another style.",
+      "sources": [
+       "https://forum.purseblog.com/threads/manolo-blahnik-lurum-vs-jimmy-choo-bing-vs-amina-muaddi-begum.1061621",
+       "https://www.farfetch.com/style-guide/how-to/amina-muaddi-shoes-sizing-fit-and-styling-guide"
+      ]
+     },
+     "sources": [
+      "https://forum.purseblog.com/threads/manolo-blahnik-lurum-vs-jimmy-choo-bing-vs-amina-muaddi-begum.1061621",
+      "https://www.farfetch.com/style-guide/how-to/amina-muaddi-shoes-sizing-fit-and-styling-guide"
+     ],
+     "evidenced_weight_pct": 0,
+     "quality_1_10": null,
+     "quality_note": "Under half of the quality weight evidenced; not scored."
+    }
+   ],
+   "brand_quality_note": "Ranked on the Holli only, low confidence: a handful of owners find it comfortable and the wide flared base is steadier than a stiletto; sizing is inconsistent across styles.",
+   "desirability": {
+    "resale_pct": 38,
+    "resale_source": "https://poshmark.com/brand/Amina_Muaddi-Women-Shoes?availability=sold_out",
+    "resale_score": 3.73,
+    "demand_score": 4,
+    "insider_score": 2,
+    "fullprice_score": 3,
+    "staying_power": 3,
+    "since_year": null,
+    "taste_score": 7,
+    "evidence": {
+     "resale": {
+      "note": "Poshmark sold n=25 after dropping dealer listings, median 38% (8b).",
+      "sources": [
+       "https://poshmark.com/brand/Amina_Muaddi-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Not in Lyst top 20 Q4-25 to Q3-26.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Not in quiet-luxury coverage.",
+      "sources": [
+       "https://whowhatwear.com/quiet-luxury-shoes"
+      ]
+     },
+     "fullprice": {
+      "note": "Nordstrom Cyber Sale (2026-12-01): Anok slingback $636 (was $1,060), Anok mule, Lupita slides and Anok lace all 40% off; Holli full price. Mytheresa and NAP sales earlier.",
+      "sources": [
+       "https://www.nordstrom.com/browse/women/shoes/heels?filterByBrand=amina-muaddi",
+       "https://www.mytheresa.com/us/en/women/sale/shoes"
+      ]
+     },
+     "staying_power": {
+      "note": "Brand launched 2018; Begum and Holli still current.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Martini heel is a trend-driven signature; crystal buckles on Begum.",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_1_10": 3.6
+   },
+   "red_team": "Sizing inconsistent across styles (owners buy multiple sizes); 40% markdowns on several styles; one second-hand crystal-strap failure (Gilda).",
+   "positive_evidence": "Owners and contributors credit the wide heel base for stability.",
+   "confidence": "low",
+   "status": "ranked",
+   "evidenced_weight_pct_by_piece": [
+    65,
+    0
+   ],
+   "brand_quality_1_10": 7.46,
+   "quality_spread": 0.0
+  },
+  {
+   "brand": "Paris Texas",
+   "pieces": [
+    {
+     "name": "Lidia slingback pump 70, leather",
+     "why_core": "Lidia is the brand's core pointed silhouette, sold as slingback, pump and mule; the 70mm slingback is the lower in-band version.",
+     "price_usd": 795,
+     "price_source": "https://www.mytheresa.com/us/en/women/paris-texas-lidia-70-leather-slingback-pumps-white-p01143866",
+     "spec_sheet": {
+      "composition": "upper leather; lining leather; insole leather; sole leather",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed; 70mm needle heel; elastic insert in slingback.",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/paris-texas-lidia-70-leather-slingback-pumps-white-p01143866"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "All-leather upper, lining, insole and sole, but the photographed ivory finish is high-gloss and coated-looking.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/paris-texas-lidia-70-leather-slingback-pumps-white-p01143866",
+        "https://www.mytheresa.com/image/1094/1238/100/c5/P01143866.jpg"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or editor comfort reports found (Nordstrom, Revolve, Saks pages and two searches).",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 4,
+       "basis": "photo",
+       "evidence": "Sleek pointed last, needle 70mm heel, fine slingback with neat elastic insert, thin sole edge.",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/c5/P01143866.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None found."
+     },
+     "guidance": {
+      "heel_height_mm": 70,
+      "fit_notes": null,
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "slip_risk_of_sole": "High when new: smooth leather sole with no rubber insert; scuff the sole or add a rubber half-sole before wearing on stone or marble.",
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Nordstrom (Lidia mule and slide only), Saks, Revolve online.",
+      "returns": null,
+      "caveat": "A needle heel and no owner evidence: not a stability choice.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/paris-texas-lidia-70-leather-slingback-pumps-white-p01143866",
+       "https://www.nordstrom.com/browse/women/shoes/heels?filterByBrand=paris-texas"
+      ]
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/paris-texas-lidia-70-leather-slingback-pumps-white-p01143866"
+     ],
+     "evidenced_weight_pct": 30,
+     "quality_1_10": null,
+     "quality_note": "Under half of the quality weight evidenced; not scored."
+    },
+    {
+     "name": "Lidia pump 105, patent",
+     "why_core": "The original high Lidia; brand's best-known heel.",
+     "price_usd": 895,
+     "price_source": "https://www.mytheresa.com/us/en/women/paris-texas-lidia-70-leather-slingback-pumps-white-p01143866 (previous pass price note)",
+     "spec_sheet": {
+      "composition": "upper patent leather (spec not re-read)",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed; 105mm stiletto.",
+      "disclosure": 1,
+      "sources": []
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not re-read.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not read.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "heel_height_mm": 105,
+      "fit_notes": null,
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "slip_risk_of_sole": "High when new: smooth leather sole with no rubber insert; scuff the sole or add a rubber half-sole before wearing on stone or marble.",
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Saks (online).",
+      "returns": null,
+      "caveat": "Above the 100mm band; not suitable for the target buyer.",
+      "sources": []
+     },
+     "sources": [],
+     "evidenced_weight_pct": 0,
+     "quality_1_10": null,
+     "quality_note": "Under half of the quality weight evidenced; not scored."
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank: no owner reviews with text were found at Nordstrom, Revolve or Saks, and no editor wear test.",
+   "desirability": {
+    "resale_pct": 28,
+    "resale_source": "https://poshmark.com/brand/Paris_Texas-Women-Shoes?availability=sold_out",
+    "resale_score": 2.4,
+    "demand_score": 4,
+    "insider_score": 2,
+    "fullprice_score": 3,
+    "staying_power": 3,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Brand-level 28% after removing a dealer cluster (8b).",
+      "sources": [
+       "https://poshmark.com/brand/Paris_Texas-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Not in Lyst top 20; Nordstrom carries only two styles; Revolve Lidia slingback sold out in one colour.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.nordstrom.com/browse/women/shoes/heels?filterByBrand=paris-texas",
+       "https://www.revolve.com/paris-texas-lidia-slingback-in-lilac/dp/PRTX-WZ47/"
+      ]
+     },
+     "insider": {
+      "note": "Not in quiet-luxury coverage.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Mytheresa 20-40% and NAP 30-50% sales; dealer new stock about 27% off list (8b).",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/sale/shoes",
+       "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+      ]
+     },
+     "staying_power": {
+      "note": "Lidia line current for several seasons; year not verified.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Plain, unbranded.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_1_10": 3.53
+   },
+   "red_team": "Coated-looking finish in photos; heavy discounting.",
+   "positive_evidence": "Clean, sleek line in photos.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "evidenced_weight_pct_by_piece": [
+    30,
+    0
+   ],
+   "brand_quality_1_10": null,
+   "quality_spread": null
+  },
+  {
+   "brand": "Loewe",
+   "pieces": [
+    {
+     "name": "Toy pump 95, leather",
+     "why_core": "The Toy heel (sculpted bulb heel) is Loewe's recurring heel signature; this closed pump has been sold since SS23.",
+     "price_usd": 1100,
+     "price_source": "https://www.mytheresa.com/us/en/women/loewe-toy-leather-pumps-black-p00786821 (Mytheresa US, 2026-12-01)",
+     "spec_sheet": {
+      "composition": "upper leather; lining leather; insole leather; sole leather",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed; 95mm sculpted heel.",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/loewe-toy-leather-pumps-black-p00786821"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "All-leather upper, lining, insole and sole; tannery unnamed.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/loewe-toy-leather-pumps-black-p00786821"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or editor comfort reports for the Toy pump or slingback.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not photo-read for this colourway.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "heel_height_mm": 95,
+      "fit_notes": "Mytheresa: true to size, slightly wide at the toe; between sizes, choose the smaller.",
+      "toe_box_room": "Slightly wide at the toe (retailer).",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "True to size; half sizes go down (Mytheresa).",
+      "slip_risk_of_sole": "High when new: smooth leather sole with no rubber insert; scuff the sole or add a rubber half-sole before wearing on stone or marble.",
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Loewe boutiques (NYC), Bergdorf; Mytheresa online.",
+      "returns": null,
+      "caveat": "95mm on a sculpted heel: a design piece, not a stability shoe.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/loewe-toy-leather-pumps-black-p00786821"
+      ]
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/loewe-toy-leather-pumps-black-p00786821"
+     ],
+     "evidenced_weight_pct": 15,
+     "quality_1_10": null,
+     "quality_note": "Under half of the quality weight evidenced; not scored."
+    },
+    {
+     "name": "Toy slingback pump 70, leather",
+     "why_core": "Lower Toy version; previous-pass reference.",
+     "price_usd": 1200,
+     "price_source": "https://www.mytheresa.com/us/en/women/loewe-toy-leather-slingback-pumps-black-p01250593",
+     "spec_sheet": {
+      "composition": "upper leather; lining leather; insole leather; sole leather",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Not disclosed; 70mm sculpted heel; square toe.",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/loewe-toy-leather-slingback-pumps-black-p01250593"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "All-leather, but the photographed finish is crinkled high-gloss (coated).",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/loewe-toy-leather-slingback-pumps-black-p01250593",
+        "https://www.mytheresa.com/image/1094/1238/100/7b/P01250593.jpg"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 3.5,
+       "basis": "photo",
+       "evidence": "Rounded square toe and bulb heel: playful object rather than a sleek line; charm buckle and heel cleanly finished.",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/7b/P01250593.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "heel_height_mm": 70,
+      "fit_notes": null,
+      "toe_box_room": "Square toe, likely roomy (photo).",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "slip_risk_of_sole": "High when new: smooth leather sole with no rubber insert; scuff the sole or add a rubber half-sole before wearing on stone or marble.",
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Loewe boutiques; Mytheresa online.",
+      "returns": null,
+      "caveat": "No wear evidence.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/loewe-toy-leather-slingback-pumps-black-p01250593"
+      ]
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/loewe-toy-leather-slingback-pumps-black-p01250593"
+     ],
+     "evidenced_weight_pct": 30,
+     "quality_1_10": null,
+     "quality_note": "Under half of the quality weight evidenced; not scored."
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank. The only wear test found (Coveteur, Nov 2025) covered the non-core Onda T-bar pump (89mm): 7/10, straps cut into the ankles and the editor returned them.",
+   "desirability": {
+    "resale_pct": 33,
+    "resale_source": "https://poshmark.com/brand/Loewe-Women-Shoes?availability=sold_out",
+    "resale_score": 3.07,
+    "demand_score": 6,
+    "insider_score": 6,
+    "fullprice_score": 4,
+    "staying_power": 4,
+    "since_year": 2023,
+    "taste_score": 7,
+    "evidence": {
+     "resale": {
+      "note": "Brand-level shoes median 33% (heels n=2), 8b.",
+      "sources": [
+       "https://poshmark.com/brand/Loewe-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Loewe #17 Lyst Q3-26.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "On TRR quiet-luxury brand list.",
+      "sources": [
+       "https://resources.therealreal.com/quiet-luxury-brands-to-know/"
+      ]
+     },
+     "fullprice": {
+      "note": "Mytheresa sale and NAP 50% (2026-11-30); Toy pump at full price on Mytheresa 2026-12-01.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/sale/shoes",
+       "https://www.net-a-porter.com/en-us/shop/sale/shoes",
+       "https://www.mytheresa.com/us/en/women/loewe-toy-leather-pumps-black-p00786821"
+      ]
+     },
+     "staying_power": {
+      "note": "Toy pump listed as SS23 and still sold.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/loewe-toy-leather-pumps-black-p00786821"
+      ]
+     },
+     "taste": {
+      "note": "No logo; novelty heel shape.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_1_10": 5.01
+   },
+   "red_team": "Only editor test found was negative on straps (Onda, non-core); coated finish on the Toy slingback.",
+   "positive_evidence": "Retailer notes a slightly wide toe on the Toy pump, useful for wider feet.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "evidenced_weight_pct_by_piece": [
+    15,
+    30
+   ],
+   "brand_quality_1_10": null,
+   "quality_spread": null
+  },
+  {
+   "brand": "Hermès",
+   "pieces": [
+    {
+     "name": "Nicoletta 70 pump",
+     "why_core": "Hermès's in-band pump, sold in several colours and a 40mm version.",
+     "price_usd": 1500,
+     "price_source": "https://www.hermes.com/us/en/category/women/shoes/pumps/ (2026-12-01)",
+     "spec_sheet": {
+      "composition": "unknown (product pages blocked automated access)",
+      "mill": "unknown",
+      "made_in": "unknown",
+      "construction": "unknown",
+      "disclosure": 0,
+      "sources": [
+       "https://www.hermes.com/us/en/category/women/shoes/pumps/"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": null,
+       "basis": null,
+       "evidence": "Product page could not be retrieved (site error); composition unknown.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or editor comfort reports found; a 1stDibs 'expert' answer is generic and not hands-on.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not photo-read.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "heel_height_mm": 70,
+      "fit_notes": "One 2023 PurseForum poster advises sizing well up in Hermès pointed pumps (previous pass, n=1).",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Try in boutique.",
+      "slip_risk_of_sole": null,
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Hermès boutiques (NYC Madison Ave and others); not wholesaled.",
+      "returns": null,
+      "caveat": "Materials and construction could not be verified online.",
+      "sources": [
+       "https://www.hermes.com/us/en/category/women/shoes/pumps/",
+       "https://www.1stdibs.com/answers/are-hermes-heels-comfortable"
+      ]
+     },
+     "sources": [
+      "https://www.hermes.com/us/en/category/women/shoes/pumps/"
+     ],
+     "evidenced_weight_pct": 0,
+     "quality_1_10": null,
+     "quality_note": "Under half of the quality weight evidenced; not scored."
+    },
+    {
+     "name": "Jackie 50 pump",
+     "why_core": "Low-heel pump sold in many colours and two seasons' codes (H24, H25), suggesting a carry-over style; relevant for a stability-minded buyer.",
+     "price_usd": 1575,
+     "price_source": "https://www.hermes.com/us/en/category/women/shoes/pumps/ (2026-12-01; $1,575 to $1,650 by colour)",
+     "spec_sheet": {
+      "composition": "unknown",
+      "mill": "unknown",
+      "made_in": "unknown",
+      "construction": "unknown; a 90mm version also exists",
+      "disclosure": 0,
+      "sources": [
+       "https://www.hermes.com/us/en/category/women/shoes/pumps/"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not retrieved.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not read.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "heel_height_mm": 50,
+      "fit_notes": null,
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Try in boutique.",
+      "slip_risk_of_sole": null,
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Hermès boutiques.",
+      "returns": null,
+      "caveat": "No verifiable specs or owner reports online.",
+      "sources": [
+       "https://www.hermes.com/us/en/category/women/shoes/pumps/"
+      ]
+     },
+     "sources": [
+      "https://www.hermes.com/us/en/category/women/shoes/pumps/"
+     ],
+     "evidenced_weight_pct": 0,
+     "quality_1_10": null,
+     "quality_note": "Under half of the quality weight evidenced; not scored."
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank: Hermès pump product pages blocked automated access and no owner or editor wear reports for its pumps were found. Its documented shoe demand is for the flat Oran sandal, not pumps.",
+   "desirability": {
+    "resale_pct": 32,
+    "resale_source": "https://poshmark.com/brand/Hermes-Women-Shoes?availability=sold_out",
+    "resale_score": 2.93,
+    "demand_score": 6,
+    "insider_score": 10,
+    "fullprice_score": 9,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "resale": {
+      "note": "Brand-level shoes median 32% (no pump sample), 8b.",
+      "sources": [
+       "https://poshmark.com/brand/Hermes-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Shoe demand Oran-led; 42 pumps listed on the US site, all marked 'available soon' on 2026-12-01.",
+      "sources": [
+       "https://www.hermes.com/us/en/category/women/shoes/pumps/"
+      ]
+     },
+     "insider": {
+      "note": "Benchmark discretion house.",
+      "sources": [
+       "https://www.womanandhome.com/us/fashion/best-quiet-luxury-shoes/"
+      ]
+     },
+     "fullprice": {
+      "note": "No public sales or wholesale markdowns; staff and Paris sample sales only.",
+      "sources": [
+       "https://finance.yahoo.com/news/10-brands-never-sale-110003779.html"
+      ]
+     },
+     "staying_power": {
+      "note": "Pump model names rotate; carry-over not verified.",
+      "sources": [
+       "https://www.hermes.com/us/en/category/women/shoes/pumps/"
+      ]
+     },
+     "taste": {
+      "note": "Plain pumps; small branding at most (not photo-checked).",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_1_10": 6.74
+   },
+   "red_team": "Could not verify materials; sizing advice from one owner suggests pointed Hermès pumps run small.",
+   "positive_evidence": "None specific to pumps. Brand-level heeled owner reports on PurseForum are positive but few: one Flore 60 mule owner finds the thick heel stable and true to size; two owners praise heeled Isle sandals and Roxane mules (n=3, not scored). https://forum.purseblog.com/threads/hermes-flore-60-mule-have-anyone-tried-or-owned-them.1064317 ; https://forum.purseblog.com/threads/ode-to-hermes-shoes.619325/page-260",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "evidenced_weight_pct_by_piece": [
+    0,
+    0
+   ],
+   "brand_quality_1_10": null,
+   "quality_spread": null
+  },
+  {
+   "brand": "Larroudé",
+   "pieces": [
+    {
+     "name": "Ines pump 64 (2.5in stiletto, instep and ankle straps), box leather",
+     "why_core": "The brand's best-reviewed and most-repeated pump (119 reviews, a dozen colourways). Below the 70mm band; the brand has no closed leather pump at 70 to 100mm with reviews.",
+     "price_usd": 350,
+     "price_source": "https://larroude.com/products/black-ines-pump-leather (regular; $140 on brand-site sale 2026-12-01)",
+     "spec_sheet": {
+      "composition": "upper box leather; lining not stated; insole memory-foam cushion; sole leather",
+      "mill": "unknown",
+      "made_in": "Brazil (own factory, Sapiranga)",
+      "construction": "Memory-foam cushioned insole, leather sole, made in the brand's own factory (brand copy); shank, counter and heel attachment undisclosed.",
+      "disclosure": 2,
+      "sources": [
+       "https://larroude.com/products/black-ines-pump-leather"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Box leather upper and leather sole; lining not stated; photo shows a uniform polished finish.",
+       "sources": [
+        "https://larroude.com/products/black-ines-pump-leather"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Leather sole plus a memory-foam cushion (brand copy, so capped); closer to add-on padding than a built-in footbed.",
+       "sources": [
+        "https://larroude.com/products/black-ines-pump-leather"
+       ]
+      },
+      "Comfort and fit": {
+       "score": 3.75,
+       "basis": "owner_report",
+       "evidence": "Brand site: 4.9/5 from 119 reviews shared across colourways (moderated, distribution not shown); 4 of 5 visible reviews praise comfort, one danced all night at a wedding. Nordstrom (n=1, velvet): toe box pinched, width slightly narrow. Held below 4 because the main source is the brand's own moderated platform.",
+       "sources": [
+        "https://larroude.com/products/black-ines-pump-leather",
+        "https://www.nordstrom.com/s/larroude-ines-pump/8424597"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 3.75,
+       "basis": "photo",
+       "evidence": "Squared-point toe, instep strap and fine slingback on a flared mid heel; neat buckles, tidy sole edge; simple rather than refined.",
+       "sources": [
+        "https://cdn.shopify.com/s/files/1/0425/9810/5254/files/L294-INES-BLAC-0805_2_d04b23e0-908b-413c-9fb4-b0e2a4645fb9.webp?v=1766169311"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Larroudé brand-site reviews (moderated)",
+       "Nordstrom"
+      ],
+      "n": 120,
+      "defect_mentions": {
+       "narrow toe box": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Aggregate only; visible reviews read: 5."
+     },
+     "guidance": {
+      "heel_height_mm": 64,
+      "fit_notes": "No brand fit statement; one Nordstrom reviewer found it true to length but narrow.",
+      "toe_box_room": "Narrow-ish pointed toe (1 report).",
+      "cushioning": "Memory-foam cushioned insole (brand).",
+      "break_in": "Reviewers report little or none.",
+      "sizing_advice": "Usual size; consider half up if wide.",
+      "slip_risk_of_sole": "Moderate: leather sole, but two straps hold the foot, which reduces slipping out of the shoe.",
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Larroudé stores (NYC), Nordstrom online, Bloomingdale's (store stock not verified).",
+      "returns": "Brand site is contradictory: product says final sale, shipping section says easy returns; check before buying on sale.",
+      "caveat": "Comfortable for a stiletto, but $350 contemporary build; buy on sale and expect contemporary-grade leather.",
+      "sources": [
+       "https://larroude.com/products/black-ines-pump-leather",
+       "https://www.nordstrom.com/s/larroude-ines-pump/8424597"
+      ]
+     },
+     "sources": [
+      "https://larroude.com/products/black-ines-pump-leather",
+      "https://www.nordstrom.com/s/larroude-ines-pump/8424597",
+      "https://larroude.com/collections/pumps"
+     ],
+     "evidenced_weight_pct": 85,
+     "quality_1_10": 7.06,
+     "quality_note": null
+    },
+    {
+     "name": "Ari platform pump 114 (1.5in platform, ankle strap), velvet",
+     "why_core": "The brand's viral platform pump; out of the 70 to 100mm band and not a stability choice for the target buyer, included because it is core to the brand.",
+     "price_usd": 395,
+     "price_source": "https://larroude.com/collections/pumps/products/black-ari-pump-velvet (regular; $158 on sale)",
+     "spec_sheet": {
+      "composition": "upper velvet; sole leather; insole memory-foam cushion",
+      "mill": "unknown",
+      "made_in": "Brazil",
+      "construction": "Block heel 114mm with 38mm platform (net pitch about 76mm); ankle strap.",
+      "disclosure": 2,
+      "sources": [
+       "https://larroude.com/collections/pumps/products/black-ari-pump-velvet"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Velvet (fabric) upper.",
+       "sources": [
+        "https://larroude.com/collections/pumps/products/black-ari-pump-velvet"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Same leather sole and foam insole as Ines (brand copy).",
+       "sources": [
+        "https://larroude.com/collections/pumps/products/black-ari-pump-velvet"
+       ]
+      },
+      "Comfort and fit": {
+       "score": 3.5,
+       "basis": "owner_report",
+       "evidence": "Brand site 5.0/5 (n=13, moderated); one calls it her most comfortable shoe. Anecdotal.",
+       "sources": [
+        "https://larroude.com/collections/pumps/products/black-ari-pump-velvet"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not photo-read.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Larroudé brand site"
+      ],
+      "n": 13,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Moderated."
+     },
+     "guidance": {
+      "heel_height_mm": 114,
+      "fit_notes": "One reviewer: true to size.",
+      "toe_box_room": null,
+      "cushioning": "Memory-foam insole.",
+      "break_in": null,
+      "sizing_advice": "True to size.",
+      "slip_risk_of_sole": "Block heel and platform are steadier than a stiletto; leather sole.",
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Larroudé stores (NYC).",
+      "returns": "As Ines.",
+      "caveat": "Platform height raises fall risk for older wearers despite the block heel.",
+      "sources": [
+       "https://larroude.com/collections/pumps/products/black-ari-pump-velvet"
+      ]
+     },
+     "sources": [
+      "https://larroude.com/collections/pumps/products/black-ari-pump-velvet"
+     ],
+     "evidenced_weight_pct": 70,
+     "quality_1_10": 6.5,
+     "quality_note": null
+    }
+   ],
+   "brand_quality_note": "Contemporary-priced pumps with a well-liked comfort record on the brand's own (moderated) review platform; the core Ines sits below the 70mm band, which helps stability. Leather and build are contemporary grade; no durability evidence.",
+   "desirability": {
+    "resale_pct": 52,
+    "resale_source": "https://poshmark.com/brand/Larroude-Women-Shoes?availability=sold_out",
+    "resale_score": 5.2,
+    "demand_score": 3,
+    "insider_score": 3,
+    "fullprice_score": 1,
+    "staying_power": 3,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Poshmark heels n=11 median 52% of a list price that is routinely discounted, so it overstates retention (8b flag).",
+      "sources": [
+       "https://poshmark.com/brand/Larroude-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Not in Lyst top 20.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Mini Annie sandal on WWW quiet-luxury shoes list.",
+      "sources": [
+       "https://whowhatwear.com/quiet-luxury-shoes"
+      ]
+     },
+     "fullprice": {
+      "note": "Brand site 2026-12-01 (Cyber Week): essentially the whole pump line at 60% off (Ines $350 to $140); earlier checks also found 60% off.",
+      "sources": [
+       "https://larroude.com/collections/pumps"
+      ]
+     },
+     "staying_power": {
+      "note": "Ines carried in many colourways; launch year not verified.",
+      "sources": [
+       "https://larroude.com/collections/pumps"
+      ]
+     },
+     "taste": {
+      "note": "Unbranded.",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_1_10": 3.74
+   },
+   "red_team": "Main comfort evidence is the brand's own moderated reviews; one narrow-toe report; constant 60% discounting.",
+   "positive_evidence": "Wedding-length wear reported; two straps hold the foot on the Ines.",
+   "confidence": "low",
+   "status": "ranked",
+   "evidenced_weight_pct_by_piece": [
+    85,
+    70
+   ],
+   "brand_quality_1_10": 6.78,
+   "quality_spread": 0.56
+  },
+  {
+   "brand": "Schutz",
+   "pieces": [
+    {
+     "name": "Lou pump 100, suede",
+     "why_core": "Schutz's long-running basic stiletto pump, carried at Zappos with the largest review sample.",
+     "price_usd": 148,
+     "price_source": "https://www.zappos.com/p/womens-schutz-lou/product/9357512 (Zappos, 2026-11-30); brand lists Lou nappa $138",
+     "spec_sheet": {
+      "composition": "upper suede/nubuck; lining leather; insole lightly padded leather footbed; sole leather",
+      "mill": "unknown",
+      "made_in": "Brazil",
+      "construction": "Lightly padded leather footbed, leather outsole (retailer); shank and counter undisclosed.",
+      "disclosure": 2,
+      "sources": [
+       "https://www.zappos.com/p/womens-schutz-lou/product/9357512"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Suede upper with leather lining and padded leather footbed.",
+       "sources": [
+        "https://www.zappos.com/p/womens-schutz-lou/product/9357512"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Retailer discloses padded leather footbed and leather outsole; rest undisclosed.",
+       "sources": [
+        "https://www.zappos.com/p/womens-schutz-lou/product/9357512"
+       ]
+      },
+      "Comfort and fit": {
+       "score": 3,
+       "basis": "owner_report",
+       "evidence": "Zappos 38 reviews, 68% four or five stars and 18% one or two; of 23 page-one comfort ratings 14 positive and 7 negative; heel slip is the main complaint; 83% true to size.",
+       "sources": [
+        "https://zappos.com/product/review/9357512"
+       ]
+      },
+      "Durability": {
+       "score": 3,
+       "basis": "owner_report",
+       "evidence": "Four reviewers describe repeat or long wear; one reports suede going shiny.",
+       "sources": [
+        "https://zappos.com/product/review/9357512"
+       ]
+      },
+      "Finishing and silhouette": {
+       "score": 2.5,
+       "basis": "owner_report",
+       "evidence": "3 of 25 page-one reviews report arrival defects (toe-box peeling, scuffs); photo shows a clean topline.",
+       "sources": [
+        "https://zappos.com/product/review/9357512"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Zappos Lou reviews page 1"
+      ],
+      "n": 25,
+      "defect_mentions": {
+       "arrival peeling or scuffs": 3,
+       "heel slip": 2,
+       "suede wear": 1
+      },
+      "long_term_positive": 4,
+      "long_term_negative": 1,
+      "notes": "Carried from previous pass."
+     },
+     "guidance": {
+      "heel_height_mm": 100,
+      "fit_notes": "Zappos fit survey: 83% true to size; heel slip reported.",
+      "toe_box_room": null,
+      "cushioning": "Lightly padded leather footbed (retailer).",
+      "break_in": null,
+      "sizing_advice": "True to size; add heel grips if slipping.",
+      "slip_risk_of_sole": "High when new: smooth leather sole with no rubber insert; scuff the sole or add a rubber half-sole before wearing on stone or marble.",
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Nordstrom, Zappos (online).",
+      "returns": "Zappos or Nordstrom; return terms not checked this pass.",
+      "caveat": "Inexpensive, but arrival defects and heel slip are common; 100mm is high for daily wear.",
+      "sources": [
+       "https://www.zappos.com/p/womens-schutz-lou/product/9357512",
+       "https://zappos.com/product/review/9357512"
+      ]
+     },
+     "sources": [
+      "https://www.zappos.com/p/womens-schutz-lou/product/9357512",
+      "https://zappos.com/product/review/9357512"
+     ],
+     "evidenced_weight_pct": 100,
+     "quality_1_10": 6.15,
+     "quality_note": null
+    },
+    {
+     "name": "Scarlett mid slingback sandal 76, leather",
+     "why_core": "Schutz's best-reviewed heel at Nordstrom (21 reviews) and a mid-height option.",
+     "price_usd": 158,
+     "price_source": "https://www.nordstrom.com/s/scarlett-mid-slingback-sandal-women/8349484 (2026-12-01)",
+     "spec_sheet": {
+      "composition": "upper leather; lining leather; sole leather",
+      "mill": "unknown",
+      "made_in": "Brazil",
+      "construction": "Not disclosed; 76mm (3in).",
+      "disclosure": 2,
+      "sources": [
+       "https://www.nordstrom.com/s/scarlett-mid-slingback-sandal-women/8349484"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Leather upper, lining and sole; tannery unnamed; two reviewers call it flimsy.",
+       "sources": [
+        "https://www.nordstrom.com/s/scarlett-mid-slingback-sandal-women/8349484"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": 2.5,
+       "basis": "owner_report",
+       "evidence": "Nordstrom n=21, 3.5/5 with 34% one- or two-star; comfort tagged as a pro 4 times; of 7 readable reviews, 2 comfortable and 3 not (hard to walk, not all-day, foot pain through a wedding, bad blisters).",
+       "sources": [
+        "https://www.nordstrom.com/s/scarlett-mid-slingback-sandal-women/8349484"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear-over-time reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 2.5,
+       "basis": "owner_report",
+       "evidence": "Two of seven readable reviews call the quality poor or flimsy.",
+       "sources": [
+        "https://www.nordstrom.com/s/scarlett-mid-slingback-sandal-women/8349484"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Nordstrom"
+      ],
+      "n": 21,
+      "defect_mentions": {
+       "poor or flimsy quality": 2,
+       "blisters": 1,
+       "foot pain": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Seven reviews readable."
+     },
+     "guidance": {
+      "heel_height_mm": 76,
+      "fit_notes": "Nordstrom fit experts: runs small, half size up; one reviewer found that advice wrong; slightly narrow.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": "Blisters reported.",
+      "sizing_advice": "Try on; half up is the retailer advice.",
+      "slip_risk_of_sole": "High when new: smooth leather sole with no rubber insert; scuff the sole or add a rubber half-sole before wearing on stone or marble.",
+      "cobbler_rubber_sole": "General cobbler practice, not brand-specific evidence: a thin rubber half-sole (topy) can be glued over a leather sole; ask for a thin one so the pitch does not change.",
+      "care": "Wipe with a soft dry cloth; use shoe trees and dust bags; keep patent away from dyed fabrics.",
+      "weight_or_warmth": null,
+      "alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly.",
+      "repair": "Heel tips (top lifts) and soles are replaceable by a good cobbler; brand repair service not verified.",
+      "where_to_try": "Nordstrom.",
+      "returns": "Nordstrom: free returns, no stated time limit (product pages, 2026-12-01).",
+      "caveat": "Mixed comfort and flimsy build reported.",
+      "sources": [
+       "https://www.nordstrom.com/s/scarlett-mid-slingback-sandal-women/8349484"
+      ]
+     },
+     "sources": [
+      "https://www.nordstrom.com/s/scarlett-mid-slingback-sandal-women/8349484"
+     ],
+     "evidenced_weight_pct": 65,
+     "quality_1_10": 5.46,
+     "quality_note": null
+    }
+   ],
+   "brand_quality_note": "Contemporary brand with the most owner data in this set at the low end: mixed comfort, recurring heel slip, and arrival defects. Not a quality buy; included as a benchmark.",
+   "desirability": {
+    "resale_pct": 35,
+    "resale_source": "https://poshmark.com/brand/Schutz-Women-Shoes-Heels?availability=sold_out",
+    "resale_score": 3.33,
+    "demand_score": 3,
+    "insider_score": 1,
+    "fullprice_score": 2,
+    "staying_power": 3,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "resale": {
+      "note": "Poshmark heels n=29 median 35% (8b).",
+      "sources": [
+       "https://poshmark.com/brand/Schutz-Women-Shoes-Heels?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Not in Lyst top 20.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Never cited in luxury coverage.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Nordstrom Cyber Sale (2026-12-01): Liora, Paola, Alicia and Lexi pumps 30 to 40% off; Zappos sale items to 70% off.",
+      "sources": [
+       "https://www.nordstrom.com/browse/women/shoes/heels?filterByBrand=schutz",
+       "https://www.zappos.com/schutz-heels"
+      ]
+     },
+     "staying_power": {
+      "note": "Lou carried for several years; year not verified.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Plain pumps.",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_1_10": 3.02
+   },
+   "red_team": "Highest arrival-defect rate seen (3 of 25); flimsy-quality reports on Scarlett.",
+   "positive_evidence": "About two thirds of Lou reviewers are satisfied; mostly true to size.",
+   "confidence": "medium",
+   "status": "ranked",
+   "evidenced_weight_pct_by_piece": [
+    100,
+    65
+   ],
+   "brand_quality_1_10": 5.8,
+   "quality_spread": 0.69
+  }
+ ],
+ "missing_brands": []
+}

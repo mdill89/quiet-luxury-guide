@@ -1,0 +1,3263 @@
+{
+ "category": "Boots",
+ "checked_date": "2026-11-30",
+ "brands": [
+  {
+   "brand": "R.M. Williams",
+   "line": "core footwear (Craftsman)",
+   "reference_item": "Comfort Craftsman boot, chestnut yearling leather, comfort rubber sole",
+   "item_type": "Chelsea boot (unisex last; sold in the brand's men's sizing, US 6-12.5, three widths)",
+   "price_usd": 589,
+   "price_source": "https://www.rmwilliams.com/comfort-craftsman-boot-chestnut-yearling-leather.html?lang=en_US",
+   "price_note": "US full retail on brand US site, 2026-11-30. Pull-up leathers $619; burnished $739.",
+   "made_in": "Australia (Adelaide), per brand page",
+   "maker": "R.M. Williams own workshop, Adelaide",
+   "specs": "Single-piece yearling full-grain upper with one back seam; Goodyear welt; insole Texon & foam; rubber outsole (leather-sole option)",
+   "spec_sheet": {
+    "composition": "upper yearling smooth full-grain leather; lining unknown; insole Texon board + foam; outsole rubber",
+    "recycled_share": "n/a",
+    "fiber_detail": "yearling (young cattle) full-grain leather; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Australia (Adelaide)",
+    "construction": "Goodyear welt per brand Materials tab; one-piece upper; Texon/foam insole (leather insole only on the Classic leather-sole option)",
+    "disclosure": 2,
+    "sources": [
+     "https://www.rmwilliams.com/comfort-craftsman-boot-chestnut-yearling-leather.html?lang=en_US"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Brand names full-grain yearling leather, cut from one piece with a single back seam. Tannery and lining material not stated.",
+     "sources": [
+      "https://www.rmwilliams.com/comfort-craftsman-boot-chestnut-yearling-leather.html?lang=en_US"
+     ]
+    },
+    "Construction": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Goodyear welted and described as fully repairable, but the rubber-sole version uses a Texon board and foam insole rather than leather with cork fill, so it misses the top anchor.",
+     "sources": [
+      "https://www.rmwilliams.com/comfort-craftsman-boot-chestnut-yearling-leather.html?lang=en_US"
+     ]
+    },
+    "Durability": {
+     "score": 4,
+     "basis": "proxy",
+     "evidence": "Authorised RMW repairer documents routine full leather and rubber resoles and Craftsman restorations, and replaces Comfort Craftsman elastic gussets that stretch loose over time; brand runs its own repair service (12-14 week turnaround). Elastic fatigue is the known wear point; the welt makes the boot repairable.",
+     "sources": [
+      "https://soleheeled.com.au/case-studies/rm-williams-elastic-gusset-replacement",
+      "https://soleheeled.com.au/case-studies/rm-williams-boot-full-leather-resole",
+      "https://www.rmwilliams.com.au/made-to-last/repairs.html"
+     ]
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [
+     "SoleHeeled authorised-repairer case studies",
+     "RMW repairs page"
+    ],
+    "n": 0,
+    "defect_mentions": {
+     "elastic gusset stretch": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Repair-professional evidence (Step 6 proxy), not a review sample; brand lifespan anecdotes (decades) are marketing."
+   },
+   "red_team": "The Texon board insole on the default rubber-sole build is a cost choice at $589; the leather insole is reserved for the leather-sole option. Brand files the Craftsman under Men on its US site; there is no separately lasted women's Craftsman.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26 (Q3-26 list fetched: Prada, Chanel, Miu Miu, Gucci, Saint Laurent, Dior, Burberry, Ralph Lauren, Chloe, Celine, Bottega Veneta, Coach, Massimo Dutti, The Row, Moncler, Dries Van Noten, Loewe, Diesel, Stone Island, Khaite). No resale data collected.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Brand calls it its best-selling boot since 1966 (brand claim, not independent editorial).",
+    "icon_sources": [
+     "https://www.rmwilliams.com/comfort-craftsman-boot-chestnut-yearling-leather.html?lang=en_US"
+    ],
+    "icon_score": 6,
+    "score": 5.4,
+    "score_if_resale_floor": 3.9,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "medium",
+   "notes": "Women's line note: the Craftsman is sold unisex in men's sizing."
+  },
+  {
+   "brand": "Paraboot",
+   "line": "women's ankle boots",
+   "reference_item": "Avoriaz women's ankle boot, Black Silk (smooth) leather",
+   "item_type": "lace-up hiking-style ankle boot",
+   "price_usd": 540,
+   "price_source": "https://www.paraboot.com/en/women/ankle-boots/avoriaz-jannu-inter-25-norv-noire-lisse-noir-5/",
+   "price_note": "Brand site shows 540,00$; free-delivery threshold quoted in USD. Women's Clamart 2 / Milla 1 / Valdaine at $495.",
+   "made_in": "France, per brand page",
+   "maker": "Paraboot (Richard-Pontvert), own factory",
+   "specs": "Smooth leather upper, leather lining, Norwegian stitching, natural gum rubber outsole",
+   "spec_sheet": {
+    "composition": "upper smooth calf/cow leather (type not named); lining leather; outsole natural gum rubber",
+    "recycled_share": "n/a",
+    "fiber_detail": "smooth 'lisse' leather; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "France",
+    "construction": "Norwegian stitching per brand page (Norwegian welt); insole not stated",
+    "disclosure": 2,
+    "sources": [
+     "https://www.paraboot.com/en/women/ankle-boots/avoriaz-jannu-inter-25-norv-noire-lisse-noir-5/",
+     "https://www.paraboot.com/en/women/boots",
+     "https://gearpatrol.com/2020/02/18/paraboot-explainer/"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Full leather lining and smooth leather upper; tannery and grade not stated.",
+     "sources": [
+      "https://www.paraboot.com/en/women/ankle-boots/avoriaz-jannu-inter-25-norv-noire-lisse-noir-5/"
+     ]
+    },
+    "Construction": {
+     "score": 5,
+     "basis": "spec",
+     "evidence": "Brand page states Norwegian stitching with a gum rubber sole on a traditional last, a stitched, resoleable build that meets the top anchor; insole material not stated.",
+     "sources": [
+      "https://www.paraboot.com/en/women/ankle-boots/avoriaz-jannu-inter-25-norv-noire-lisse-noir-5/"
+     ]
+    },
+    "Durability": {
+     "score": 4,
+     "basis": "proxy",
+     "evidence": "Specialist explainer notes Norwegian and Goodyear welts make the shoes easy to resole and that Paraboot moulds its own latex rubber soles in-house; the writer reports wearing his first (men's) pair for over three decades. Single anecdote on a sibling, so held at 4.",
+     "sources": [
+      "https://gearpatrol.com/2020/02/18/paraboot-explainer/"
+     ]
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Not mined within budget."
+   },
+   "red_team": "None found in the sources fetched. Women's sizes run UK 2 to 8.5 only.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26 (Q3-26 list fetched: Prada, Chanel, Miu Miu, Gucci, Saint Laurent, Dior, Burberry, Ralph Lauren, Chloe, Celine, Bottega Veneta, Coach, Massimo Dutti, The Row, Moncler, Dries Van Noten, Loewe, Diesel, Stone Island, Khaite). Some women's colours on clearance at $347 on brand site.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Avoriaz is the brand's signature boot (brand copy); no independent women's editorial list checked.",
+    "icon_sources": [
+     "https://www.paraboot.com/en/women/ankle-boots/avoriaz-jannu-inter-25-norv-noire-lisse-noir-5/"
+    ],
+    "icon_score": 5,
+    "score": 4.4,
+    "score_if_resale_floor": 3.3,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "medium",
+   "notes": "Norwegian-welted, French-made, $540: on specs one of the strongest builds per dollar in the set."
+  },
+  {
+   "brand": "Thursday Boot Co.",
+   "line": "women's boots",
+   "reference_item": "Women's Duchess Chelsea boot, black full-grain leather",
+   "item_type": "Chelsea boot",
+   "price_usd": 160,
+   "price_source": "https://thursdayboots.com/collections/womens-boots/products.json",
+   "price_note": "US full retail $160 from brand Shopify catalogue feed, 2026-11-30.",
+   "made_in": "unknown (not stated on product page)",
+   "maker": "unknown",
+   "specs": "Full-grain leather upper, glove-leather lining, Poron insole, studded rubber outsole, 1.25in stacked leather heel, cemented",
+   "spec_sheet": {
+    "composition": "upper full-grain leather; lining glove leather; insole Poron foam; outsole rubber; heel stacked leather with rubber base",
+    "recycled_share": "n/a",
+    "fiber_detail": "full-grain leather; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "shaft 5.5in",
+    "made_in": "unknown",
+    "construction": "cemented (third-party review); brand page silent",
+    "disclosure": 1,
+    "sources": [
+     "https://thursdayboots.com/products/womens-duchess-black-chelsea-boot",
+     "https://thursdayboots.com/collections/womens-boots/products.json",
+     "https://stridewise.com/thursdays-duchess-boot-review/"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Full-grain upper and full glove-leather lining; tannery undisclosed.",
+     "sources": [
+      "https://thursdayboots.com/products/womens-duchess-black-chelsea-boot"
+     ]
+    },
+    "Construction": {
+     "score": 2,
+     "basis": "spec",
+     "evidence": "Independent review says the women's Duchess is cemented (unlike the brand's welted men's boots) and not resoleable; foam rather than leather insole.",
+     "sources": [
+      "https://stridewise.com/thursdays-duchess-boot-review/"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No long-term wear reports found; the brand's lasting claim is marketing.",
+     "sources": [
+      "https://stridewise.com/thursdays-duchess-boot-review/"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 4,
+     "basis": "owner_report",
+     "evidence": "Brand page shows 4.9 from 8,822 reviews (moderated, brand-hosted). Independent reviewer notes some break-in, a narrow flat toe box and roughly true-to-size fit.",
+     "sources": [
+      "https://thursdayboots.com/products/womens-duchess-black-chelsea-boot",
+      "https://stridewise.com/thursdays-duchess-boot-review/"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Shoes: cemented build -> Construction capped (cemented, rubber sole, not resoleable)"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [
+     "Thursday brand page (moderated)",
+     "Stridewise review"
+    ],
+    "n": 1,
+    "defect_mentions": {
+     "narrow toe box": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Brand aggregate 4.9/8,822 not itemised; n of readable reviews under 20 -> anecdotal."
+   },
+   "red_team": "Women's line is cemented while the brand markets Goodyear welting heavily on men's boots; country of origin not stated on the product page.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26 (Q3-26 list fetched: Prada, Chanel, Miu Miu, Gucci, Saint Laurent, Dior, Burberry, Ralph Lauren, Chloe, Celine, Bottega Veneta, Coach, Massimo Dutti, The Row, Moncler, Dries Van Noten, Loewe, Diesel, Stone Island, Khaite). Large review base (8,822) indicates steady DTC volume.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Not found on independent editorial investment lists checked.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.3,
+    "score_if_resale_floor": 2.7,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Women's construction is materially below the men's line; do not transfer men's reputation."
+  },
+  {
+   "brand": "Frye",
+   "line": "Harness",
+   "reference_item": "Harness 8R women's boot, black oiled leather",
+   "item_type": "harness ankle boot (engineer style)",
+   "price_usd": 468,
+   "price_source": "https://www.zappos.com/p/womens-frye-harness-8r-w-black-leather/product/7203014/color/72",
+   "price_note": "$468 on brand site and Zappos (no markdown shown at Zappos), 2026-11-30.",
+   "made_in": "imported (country not named); one long-term reviewer recalls US-made older pairs",
+   "maker": "unknown",
+   "specs": "Washed, oiled Italian leather upper, unlined, leather footbed, Goodyear welt, rubber outsole",
+   "spec_sheet": {
+    "composition": "upper oiled Italian leather; lining none (unlined); insole lightly cushioned leather footbed; outsole rubber",
+    "recycled_share": "n/a",
+    "fiber_detail": "washed and oiled vintage Italian leather; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "imported (not named)",
+    "construction": "Goodyear welt (brand page and Zappos)",
+    "disclosure": 1,
+    "sources": [
+     "https://www.thefryecompany.com/products/harness-8r-womens-black",
+     "https://www.zappos.com/p/womens-frye-harness-8r-w-black-leather/product/7203014/color/72"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Oiled Italian leather, unlined by design (no synthetic lining) with a leather footbed; tannery undisclosed.",
+     "sources": [
+      "https://www.thefryecompany.com/products/harness-8r-womens-black",
+      "https://www.zappos.com/p/womens-frye-harness-8r-w-black-leather/product/7203014/color/72"
+     ]
+    },
+    "Construction": {
+     "score": 4.5,
+     "basis": "spec",
+     "evidence": "Goodyear welt with rubber outsole and leather footbed per brand and retailer; insole fill not stated.",
+     "sources": [
+      "https://www.thefryecompany.com/products/harness-8r-womens-black",
+      "https://www.zappos.com/p/womens-frye-harness-8r-w-black-leather/product/7203014/color/72"
+     ]
+    },
+    "Durability": {
+     "score": 4,
+     "basis": "anecdotal",
+     "evidence": "Zappos sample: no sole, welt, stitching or leather defects in 25 reviews; two owners report 3 and about 15 years of wear.",
+     "sources": [
+      "https://www.zappos.com/product/review/7203014"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "About 10 of 25 mention a stiff break-in (instep, getting them on), about 8 say they run large; one 2-year owner says they never stopped pinching despite stretching.",
+     "sources": [
+      "https://www.zappos.com/product/review/7203014"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 4,
+     "basis": "anecdotal",
+     "evidence": "No manufacturing defects in the 25-review sample; fit variance is the only complaint.",
+     "sources": [
+      "https://www.zappos.com/product/review/7203014"
+     ]
+    }
+   },
+   "gates_applied": [],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [
+     "Zappos Harness 8R W reviews (346 total, 25 read)"
+    ],
+    "n": 25,
+    "defect_mentions": {
+     "heel slip": 2,
+     "runs large": 8,
+     "runs narrow": 3,
+     "break-in": 10
+    },
+    "long_term_positive": 2,
+    "long_term_negative": 1,
+    "notes": "Rating mix 73% 5-star. Long-term negative is fit, not failure."
+   },
+   "red_team": "Country of origin not named ('imported'); a reviewer's 'made in USA' recollection does not match current copy, so origin may have moved.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26 (Q3-26 list fetched: Prada, Chanel, Miu Miu, Gucci, Saint Laurent, Dior, Burberry, Ralph Lauren, Chloe, Celine, Bottega Veneta, Coach, Massimo Dutti, The Row, Moncler, Dries Van Noten, Loewe, Diesel, Stone Island, Khaite).",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Harness boot is a long-running heritage style; no current editorial list checked.",
+    "icon_sources": [],
+    "icon_score": 4,
+    "score": 3.4,
+    "score_if_resale_floor": 2.8,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "medium",
+   "notes": "Welted heritage boot at mid price; origin undisclosed."
+  },
+  {
+   "brand": "The Row",
+   "line": "main line",
+   "reference_item": "Zipped Boot 1, black calf leather",
+   "item_type": "ankle boot (front-zip)",
+   "price_usd": 1490,
+   "price_source": "https://www.mytheresa.com/us/en/women/the-row-zipped-1-leather-ankle-boots-black-p00409181",
+   "price_note": "Mytheresa US full retail, 2026-11-30. Long-running core style (also sold in suede).",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "upper calf leather; lining leather; insole leather; sole rubber",
+   "spec_sheet": {
+    "composition": "upper calf leather; lining leather; insole leather; sole rubber",
+    "recycled_share": "n/a",
+    "fiber_detail": "calf; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/the-row-zipped-1-leather-ankle-boots-black-p00409181"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Calf upper with full leather lining and insole; tannery undisclosed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/the-row-zipped-1-leather-ankle-boots-black-p00409181"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Retailer spec lists materials only; build method (welted, Blake or cemented) and resoleability undisclosed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/the-row-zipped-1-leather-ankle-boots-black-p00409181"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No item-level long-term wear evidence found within budget.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Two PurseForum owners: tight at zip and ankle at first, softens within minutes; heavy but comfortable; one judged it about half a size large.",
+     "sources": [
+      "https://forum.purseblog.com/threads/anyone-own-the-row-zipped-1-leather-ankle-boots.1065799"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [
+     "PurseForum 'Anyone own The Row Zipped 1' thread"
+    ],
+    "n": 2,
+    "defect_mentions": {
+     "tight at first": 2,
+     "heavy": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No long-term data; anecdotal."
+   },
+   "red_team": "Maker undisclosed. Retailer traceability line says 'spun in Bosnia' which is a template artefact for footwear; ignore. Price far above disclosed specs (rubber sole, unknown build).",
+   "resale_retention_pct": 53.6,
+   "resale_source": "TRR The Row women's boots, 40 listings with est. retail (asking): median 53.6%, range 24-89%; 439 items listed. https://www.therealreal.com/designers/the-row/women/shoes/boots",
+   "desirability": {
+    "resale_pct": 53.6,
+    "resale_source": "TRR The Row women's boots, 40 listings with est. retail (asking): median 53.6%, range 24-89%; 439 items listed. https://www.therealreal.com/designers/the-row/women/shoes/boots",
+    "resale_level": "brand",
+    "resale_score": 5.36,
+    "demand_evidence": "The Row #7 Q4-25, #11 Q1-26, #12 Q2-26, #14 Q3-26 in Lyst top 20; named in TRR 2026 top-ten most-searched brands (carried from desirability.json).",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "Zipped Boot 1 not found on fetched editorial lists.",
+    "icon_sources": [],
+    "icon_score": 4,
+    "score": 6.0,
+    "score_if_resale_floor": 6.0,
+    "confidence": "medium",
+    "notes": null
+   },
+   "confidence": "medium",
+   "notes": "Strong resale relative to peers."
+  },
+  {
+   "brand": "Khaite",
+   "line": "main line",
+   "reference_item": "Marfa leather ankle boots, black",
+   "item_type": "ankle boot (side zip, 1in heel)",
+   "price_usd": 1350,
+   "price_source": "https://www.mytheresa.com/us/en/women/khaite-marfa-leather-ankle-boots-black-p00805026",
+   "price_note": "Mytheresa US full retail, 2026-11-30.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "upper leather; lining leather; insole leather; sole leather",
+   "spec_sheet": {
+    "composition": "upper leather; lining leather; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather type not named",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/khaite-marfa-leather-ankle-boots-black-p00805026"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Full leather upper, lining, insole and sole; leather type and tannery undisclosed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/khaite-marfa-leather-ankle-boots-black-p00805026"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Retailer spec lists materials only; build method (welted, Blake or cemented) and resoleability undisclosed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/khaite-marfa-leather-ankle-boots-black-p00805026"
+     ]
+    },
+    "Durability": {
+     "score": 4,
+     "basis": "anecdotal",
+     "evidence": "Sibling Dallas (lambskin, Italy): blogger reports the pair still in great shape after 2+ years. Single report on a sibling.",
+     "sources": [
+      "https://thegraydetails.com/?p=27111"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 4,
+     "basis": "anecdotal",
+     "evidence": "Same owner: wearable all day after a short break-in; tight at first, then stretched.",
+     "sources": [
+      "https://thegraydetails.com/?p=27111"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [
+     "The Gray Details long-term Khaite Dallas review (sibling)"
+    ],
+    "n": 1,
+    "defect_mentions": {},
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "Sibling item, single owner; anecdotal."
+   },
+   "red_team": "Retailer copy contradicts itself on toe shape (pointed vs square). Maker undisclosed.",
+   "resale_retention_pct": 49.4,
+   "resale_source": "TRR Khaite women's boots, 47 listings with est. retail (asking): median 49.4%; 544 items listed. https://www.therealreal.com/designers/khaite/women/shoes/boots",
+   "desirability": {
+    "resale_pct": 49.4,
+    "resale_source": "TRR Khaite women's boots, 47 listings with est. retail (asking): median 49.4%; 544 items listed. https://www.therealreal.com/designers/khaite/women/shoes/boots",
+    "resale_level": "brand",
+    "resale_score": 4.94,
+    "demand_evidence": "Khaite entered Lyst top 20 at #20 in Q3-26 (new entry).",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "Marfa not found on fetched editorial lists.",
+    "icon_sources": [],
+    "icon_score": 4,
+    "score": 5.5,
+    "score_if_resale_floor": 5.5,
+    "confidence": "medium",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Retailer says Marfa runs slightly large; owner says sibling Dallas runs small."
+  },
+  {
+   "brand": "Gianvito Rossi",
+   "line": "main line",
+   "reference_item": "Sofia leather ankle boots, black (70mm)",
+   "item_type": "heeled ankle boot (side zip)",
+   "price_usd": 1395,
+   "price_source": "https://www.mytheresa.com/us/en/women/gianvito-rossi-sofia-leather-ankle-boots-black-p01256533",
+   "price_note": "Mytheresa US full retail, 2026-11-30. Chester Chelsea ($1,395) checked but current version is shearling-lined, so not used.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "upper leather; lining leather; insole leather; sole leather and rubber",
+   "spec_sheet": {
+    "composition": "upper leather; lining leather; insole leather; sole leather and rubber",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather type not named",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/gianvito-rossi-sofia-leather-ankle-boots-black-p01256533"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Full leather lining and insole; tannery undisclosed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/gianvito-rossi-sofia-leather-ankle-boots-black-p01256533"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Retailer spec lists materials only; build method (welted, Blake or cemented) and resoleability undisclosed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/gianvito-rossi-sofia-leather-ankle-boots-black-p01256533"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No item-level long-term wear evidence found within budget.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true,
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Not mined within search budget."
+   },
+   "red_team": "Heavy markdown activity on Mytheresa (many GR boots 20-40% off) undercuts full-price anchoring.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26. Many boots on 20-40% markdown at Mytheresa.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Not found on fetched editorial lists.",
+    "icon_sources": [],
+    "icon_score": 3,
+    "score": 3.6,
+    "score_if_resale_floor": 2.9,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Heel-led brand; boot reference is a 70mm heeled ankle boot."
+  },
+  {
+   "brand": "Saint Laurent",
+   "line": "main line",
+   "reference_item": "Dylan leather Chelsea boots, black (95mm)",
+   "item_type": "heeled Chelsea boot",
+   "price_usd": 1750,
+   "price_source": "https://www.mytheresa.com/us/en/women/saint-laurent-dylan-leather-ankle-boots-black-p01193531",
+   "price_note": "Mytheresa US full retail, 2026-11-30. Wyatt not stocked at Mytheresa US women's.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "upper leather; lining leather; insole leather; sole leather; stacked heel",
+   "spec_sheet": {
+    "composition": "upper leather; lining leather; insole leather; sole leather; stacked heel",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather type not named",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/saint-laurent-dylan-leather-ankle-boots-black-p01193531"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Full leather upper, lining, insole and sole; tannery undisclosed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/saint-laurent-dylan-leather-ankle-boots-black-p01193531"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "proxy",
+     "evidence": "No spec for Dylan. Forum owner of the sibling Wyatt says it has been Blake-stitched since 2013 with a leather heel; a PurseForum owner had an older SL women's boot resoled successfully. Blake with leather sole maps to the 3 anchor.",
+     "sources": [
+      "https://www.thefedoralounge.com/threads/quality-of-saint-laurent-wyatt-harness-boots.110285/",
+      "https://forum.purseblog.com/threads/has-anyone-tried-saint-laurents-boots-booties.1084127/"
+     ]
+    },
+    "Durability": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Two PurseForum owners report pairs going strong at about 2, 6.5 and 8 years (one resoled); smooth leather creases at the toe; Wyatt owners report a run of zipper failures around 2015-17.",
+     "sources": [
+      "https://forum.purseblog.com/threads/has-anyone-tried-saint-laurents-boots-booties.1084127/",
+      "https://www.thefedoralounge.com/threads/quality-of-saint-laurent-wyatt-harness-boots.110285/"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "Both PurseForum owners say SL boots run small (half to full size), soles are thin enough to cause soreness standing, and one pair took about two years to soften.",
+     "sources": [
+      "https://forum.purseblog.com/threads/has-anyone-tried-saint-laurents-boots-booties.1084127/"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [
+     "PurseForum 'has anyone tried Saint Laurent boots' thread",
+     "Fedora Lounge Wyatt quality thread (men's sibling)"
+    ],
+    "n": 6,
+    "defect_mentions": {
+     "runs small": 2,
+     "thin sole": 2,
+     "toe creasing": 1,
+     "zipper failures (Wyatt, second-hand)": 1
+    },
+    "long_term_positive": 2,
+    "long_term_negative": 0,
+    "notes": "Anecdotal; mixes women's boots generally and men's Wyatt."
+   },
+   "red_team": "Retailer copy says square toe in spec, sharp toe in description. Deep resale discount.",
+   "resale_retention_pct": 30.0,
+   "resale_source": "TRR Saint Laurent women's boots, 35 listings with est. retail (asking): median 30.0%, range 6-62%; 1,749 items listed. https://www.therealreal.com/designers/saint-laurent/women/shoes/boots",
+   "desirability": {
+    "resale_pct": 30.0,
+    "resale_source": "TRR Saint Laurent women's boots, 35 listings with est. retail (asking): median 30.0%, range 6-62%; 1,749 items listed. https://www.therealreal.com/designers/saint-laurent/women/shoes/boots",
+    "resale_level": "brand",
+    "resale_score": 2.67,
+    "demand_evidence": "Saint Laurent #1 Q4-25, #2 Q1-26, #4 Q2-26, #5 Q3-26 in Lyst top 20.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "Saint Laurent boots appear intermittently in editorial; Dylan specifically not checked.",
+    "icon_sources": [],
+    "icon_score": 5,
+    "score": 4.7,
+    "score_if_resale_floor": 4.7,
+    "confidence": "medium",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Very deep secondary supply (1,749 boots) depresses retention."
+  },
+  {
+   "brand": "Celine",
+   "line": "main line",
+   "reference_item": "Triomphe Rangers Chelsea boot in suede calfskin",
+   "item_type": "Chelsea boot (rubber sole)",
+   "price_usd": 1515,
+   "price_source": "https://www.24s.com/en-us/celine-triomphe-rangers-chelsea-boot-in-suede-calfskin-celine_CEL5M4X7BRW",
+   "price_note": "24S US price, 2026-11-30 (Celine not sold on Mytheresa; brand site not fetched). Treat as full retail.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "upper suede calfskin; lining 100% calfskin; insole leather; outsole rubber with leather welt",
+   "spec_sheet": {
+    "composition": "upper suede calfskin; lining 100% calfskin; insole leather; outsole rubber with leather welt",
+    "recycled_share": "n/a",
+    "fiber_detail": "suede calfskin",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "leather welt with rubber outsole (retailer); welt type not named",
+    "disclosure": 2,
+    "sources": [
+     "https://www.24s.com/en-us/celine-triomphe-rangers-chelsea-boot-in-suede-calfskin-celine_CEL5M4X7BRW"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Suede calf upper with 100% calfskin lining; tannery undisclosed.",
+     "sources": [
+      "https://www.24s.com/en-us/celine-triomphe-rangers-chelsea-boot-in-suede-calfskin-celine_CEL5M4X7BRW"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Retailer lists a leather welt on a rubber outsole, which points to a stitched welted build; welt type, insole fill and resoleability not stated, so scored below the Goodyear anchor.",
+     "sources": [
+      "https://www.24s.com/en-us/celine-triomphe-rangers-chelsea-boot-in-suede-calfskin-celine_CEL5M4X7BRW"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No item-level long-term wear evidence found within budget.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Not mined within search budget."
+   },
+   "red_team": "Price from a multi-brand retailer rather than the brand. Low resale retention.",
+   "resale_retention_pct": 33.0,
+   "resale_source": "TRR Celine women's boots, 78 listings with est. retail (asking): median 33.0%, range 14-78%; 683 items listed. https://www.therealreal.com/designers/celine/women/shoes/boots",
+   "desirability": {
+    "resale_pct": 33.0,
+    "resale_source": "TRR Celine women's boots, 78 listings with est. retail (asking): median 33.0%, range 14-78%; 683 items listed. https://www.therealreal.com/designers/celine/women/shoes/boots",
+    "resale_level": "brand",
+    "resale_score": 3.07,
+    "demand_evidence": "Celine #20 Q1-26, #15 Q2-26, #10 Q3-26 in Lyst top 20.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "Not found on fetched editorial lists.",
+    "icon_sources": [],
+    "icon_score": 4,
+    "score": 4.6,
+    "score_if_resale_floor": 4.6,
+    "confidence": "medium",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Only luxury reference whose retailer spec mentions a welt."
+  },
+  {
+   "brand": "Chloé",
+   "line": "main line",
+   "reference_item": "Susanna studded leather ankle boots, black",
+   "item_type": "buckled ankle boot (Cuban heel 4cm)",
+   "price_usd": 1470,
+   "price_source": "https://www.mytheresa.com/us/en/women/chloe-susanna-studded-leather-ankle-boots-black-p00274101",
+   "price_note": "Mytheresa US full retail, 2026-11-30. Susanna is the brand's long-running icon boot.",
+   "made_in": "Italy (stitching, assembly, manufacturing)",
+   "maker": "unknown",
+   "specs": "upper lamb leather; lining leather; insole leather; sole leather",
+   "spec_sheet": {
+    "composition": "upper lamb leather; lining leather; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "lambskin (softer, less abrasion-resistant than calf)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy (stitching, assembly, manufacturing)",
+    "construction": "undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/chloe-susanna-studded-leather-ankle-boots-black-p00274101"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Lamb leather upper with leather lining, insole and sole; lambskin is softer and scuffs more readily than calf, so below the calf anchor.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/chloe-susanna-studded-leather-ankle-boots-black-p00274101"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Retailer spec lists materials only; build method (welted, Blake or cemented) and resoleability undisclosed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/chloe-susanna-studded-leather-ankle-boots-black-p00274101"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No item-level long-term wear evidence found within budget.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "PurseForum owners (2 pages): sizing inconsistent (half size down to true size), snug at first with leather stretching in width; no pain reports.",
+     "sources": [
+      "https://forum.purseblog.com/threads/the-ultimate-chloe-susan-susanna-suzanna-studded-boots-thread.764167/page-150",
+      "https://forum.purseblog.com/threads/the-ultimate-chloe-susan-susanna-suzanna-studded-boots-thread.764167/page-148"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "One new pair with a zipper that kept separating (called faulty by others); no stud loss or sole complaints in the sample.",
+     "sources": [
+      "https://forum.purseblog.com/threads/the-ultimate-chloe-susan-susanna-suzanna-studded-boots-thread.764167/page-150"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [
+     "PurseForum Ultimate Chloe Susanna thread pp.148, 150"
+    ],
+    "n": 6,
+    "defect_mentions": {
+     "zipper": 1,
+     "sizing inconsistency": 4
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No long-term reports on these pages; anecdotal."
+   },
+   "red_team": "No resale data (TRR page failed to load).",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Chloé #9 in Lyst top 20 Q3-26.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "Susanna is widely described as the house's signature boot; independent lists not fetched.",
+    "icon_sources": [],
+    "icon_score": 6,
+    "score": 6.6,
+    "score_if_resale_floor": 4.5,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Lambskin upper on the icon style."
+  },
+  {
+   "brand": "Bottega Veneta",
+   "line": "main line",
+   "reference_item": "Lug leather ankle boots, black",
+   "item_type": "Chelsea boot (lug sole)",
+   "price_usd": 1450,
+   "price_source": "https://www.mytheresa.com/us/en/women/bottega-veneta-lug-leather-ankle-boots-black-p00415114",
+   "price_note": "Mytheresa US full retail, 2026-11-30.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "upper calf leather; lining leather; insole leather; sole rubber lug",
+   "spec_sheet": {
+    "composition": "upper calf leather; lining leather; insole leather; sole rubber lug",
+    "recycled_share": "n/a",
+    "fiber_detail": "calf; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/bottega-veneta-lug-leather-ankle-boots-black-p00415114"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Calf upper, full leather lining and insole; tannery undisclosed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/bottega-veneta-lug-leather-ankle-boots-black-p00415114"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Retailer spec lists materials only; build method (welted, Blake or cemented) and resoleability undisclosed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/bottega-veneta-lug-leather-ankle-boots-black-p00415114"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No item-level long-term wear evidence found within budget.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Sibling Tire boot (PurseBlog editor): very stiff and tight out of the box, comfortable once broken in, runs at least half a size big; one commenter found the leather cheap-feeling. Retailer also flags narrow, large fit on the Lug.",
+     "sources": [
+      "https://www.purseblog.com/bottega-veneta/the-bottega-veneta-boots-ive-been-wearing-on-repeat",
+      "https://www.mytheresa.com/us/en/women/bottega-veneta-lug-leather-ankle-boots-black-p00415114"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [
+     "PurseBlog editor review of BV Tire boot (sibling)",
+     "Mytheresa fit note"
+    ],
+    "n": 3,
+    "defect_mentions": {
+     "stiff break-in": 1,
+     "runs large": 2,
+     "cheap feel": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Sibling item; anecdotal."
+   },
+   "red_team": "Lug was a 2020-21 hero; now the Cherry line leads the boot assortment.",
+   "resale_retention_pct": 38.7,
+   "resale_source": "TRR Bottega Veneta women's boots, 36 listings with est. retail (asking): median 38.7%, range 15-80%; 1,170 items listed. https://www.therealreal.com/designers/bottega-veneta/women/shoes/boots",
+   "desirability": {
+    "resale_pct": 38.7,
+    "resale_source": "TRR Bottega Veneta women's boots, 36 listings with est. retail (asking): median 38.7%, range 15-80%; 1,170 items listed. https://www.therealreal.com/designers/bottega-veneta/women/shoes/boots",
+    "resale_level": "brand",
+    "resale_score": 3.83,
+    "demand_evidence": "BV #12 Q4-25, #15 Q1-26, #14 Q2-26, #11 Q3-26 in Lyst top 20.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "Lug boot was heavily featured 2020-21; current lists not checked.",
+    "icon_sources": [],
+    "icon_score": 5,
+    "score": 5.5,
+    "score_if_resale_floor": 5.5,
+    "confidence": "medium",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Retailer says size down half and narrow fit."
+  },
+  {
+   "brand": "Prada",
+   "line": "main line",
+   "reference_item": "Monolith leather ankle boots with nylon pouch, black",
+   "item_type": "lace-up combat boot (lug platform)",
+   "price_usd": 1990,
+   "price_source": "https://www.mytheresa.com/us/en/women/prada-monolith-leather-ankle-boots-black-p01218731",
+   "price_note": "Mytheresa US full retail $1,990 on product page (listing page showed $1,920), 2026-11-30.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "upper leather and recycled nylon (pouch); lining leather; insole leather; sole rubber",
+   "spec_sheet": {
+    "composition": "upper leather and recycled nylon (pouch); lining leather; insole leather; sole rubber",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather type not stated (Monolith is usually brushed leather; this listing does not say)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/prada-monolith-leather-ankle-boots-black-p01218731"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Leather upper with a recycled nylon pouch; full leather lining and insole. The brand lists its Monolith Chelsea in brushed (heavily finished, polished-coat) calfskin; teardown owner found the leather unremarkable.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/prada-monolith-leather-ankle-boots-black-p01218731"
+     ]
+    },
+    "Construction": {
+     "score": 2,
+     "basis": "owner_report",
+     "evidence": "Owner teardown on r/goodyearwelt: no stitched construction, upper glued to the sole, so a delaminated sole ends the boot; stitching density called amateurish. Cemented rubber sole, not practically resoleable.",
+     "sources": [
+      "https://lr.sudovanilla.org/r/goodyearwelt/comments/zyjpp3/what_youre_paying_for_with_designer_boots_prada"
+     ]
+    },
+    "Durability": {
+     "score": 2.5,
+     "basis": "anecdotal",
+     "evidence": "Teardown owner: very soft light sole wears fast, lug pattern crushed after a few wears. PurseForum: one 2-year owner positive, one reports easy scuffing.",
+     "sources": [
+      "https://lr.sudovanilla.org/r/goodyearwelt/comments/zyjpp3/what_youre_paying_for_with_designer_boots_prada",
+      "https://forum.purseblog.com/threads/prada-boots-yes-no.1038658/page-2"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 4,
+     "basis": "anecdotal",
+     "evidence": "PurseForum owners call them light and wearable all day; sizing reports conflict.",
+     "sources": [
+      "https://forum.purseblog.com/threads/prada-boots-yes-no.1038658/page-2"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Brushed (coated-finish) leather -> Upper scored at 3",
+    "Cemented construction -> Construction max 2-3 (scored 2)"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [
+     "r/goodyearwelt 'What you're paying for with designer boots: Prada' (mirror)",
+     "PurseForum 'Prada Boots - Yes/No?' p.2"
+    ],
+    "n": 5,
+    "defect_mentions": {
+     "fast sole wear": 1,
+     "scuffing": 1,
+     "glued construction": 1
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 1,
+    "notes": "Anecdotal."
+   },
+   "red_team": "Listing vs product page price mismatch ($1,920 vs $1,990). Brushed-leather finish not confirmed for this SKU.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Prada #1 in Lyst Q3-26 (demand is pouch/bag-led).",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "Monolith is the brand's recognised boot family; independent lists not fetched.",
+    "icon_sources": [],
+    "icon_score": 6,
+    "score": 6.6,
+    "score_if_resale_floor": 4.5,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Mixed-material upper; brand's Monolith Chelsea sibling is listed as brushed calfskin (GBP 1,170)."
+  },
+  {
+   "brand": "Blundstone",
+   "line": "Originals",
+   "reference_item": "#500 Original Chelsea boot (stout brown)",
+   "item_type": "Chelsea boot (unisex sizing)",
+   "price_usd": 209.95,
+   "price_source": "https://www.zappos.com/p/product/7472340",
+   "price_note": "Zappos US price $209.95, no markdown shown, 2026-11-30 (brand site blocked fetch).",
+   "made_in": "Offshore (brand lists Vietnam, Thailand, India, China, Mexico without per-model mapping); Tasmanian production moved offshore in 2007",
+   "maker": "Blundstone (contract/own plants offshore)",
+   "specs": "Oil-tanned leather upper, elastic gussets, PU/TPU sole moulded directly to upper; not designed for resoling",
+   "spec_sheet": {
+    "composition": "upper leather (grade not disclosed); lining unknown; sole polyurethane/TPU moulded to upper",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather type and tannery undisclosed",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "offshore, country not tied to model",
+    "construction": "direct-moulded liquid PU sole (brand support page); Heritage series is the only Goodyear-welted line",
+    "disclosure": 0,
+    "sources": [
+     "https://www.zappos.com/p/product/7472340",
+     "https://support.blundstone.com/hc/en-us/articles/5476244652569-Are-Blundstones-resoleable",
+     "https://considered.substack.com/p/consider-blundstone-500s"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 2.5,
+     "basis": "owner_report",
+     "evidence": "No grade or tannery disclosed; 5 of 25 Zappos reviews describe the leather as thin, painted or plastic-like.",
+     "sources": [
+      "https://www.zappos.com/product/review/7472340/page/4/start/6",
+      "https://considered.substack.com/p/consider-blundstone-500s"
+     ]
+    },
+    "Construction": {
+     "score": 2,
+     "basis": "spec",
+     "evidence": "Brand says most ranges have the sole moulded on in liquid PU and are not made to be resoled; some independent cobblers will fit a third-party sole.",
+     "sources": [
+      "https://support.blundstone.com/hc/en-us/articles/5476244652569-Are-Blundstones-resoleable",
+      "https://considered.substack.com/p/consider-blundstone-500s"
+     ]
+    },
+    "Durability": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "Mixed: 3 owners report 6 to 20 years from a pair; 3 report sole separation or disintegration at 6 months to 5 years; 6 of 25 sampled reviews mention sole separation. A long-form owner reports 10 years.",
+     "sources": [
+      "https://www.zappos.com/product/review/7472340/page/4/start/6",
+      "https://considered.substack.com/p/consider-blundstone-500s"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Generally described as comfortable out of the box; several reviews note narrow, short or stiff fit.",
+     "sources": [
+      "https://www.zappos.com/product/review/7472340/page/4/start/6"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 2.5,
+     "basis": "anecdotal",
+     "evidence": "Leather-quality complaints (5/25) and made-in complaints (4/25) cluster in 2010-2016 reviews; 2024 reviews mostly positive.",
+     "sources": [
+      "https://www.zappos.com/product/review/7472340/page/4/start/6"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Construction: direct-moulded sole, not resoleable -> scored at 2"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [
+     "Zappos BL500 reviews (409 total, 25 read)",
+     "Considered (Substack) owner essay"
+    ],
+    "n": 25,
+    "defect_mentions": {
+     "sole separation/disintegration": 6,
+     "sole wear-through": 1,
+     "leather quality": 5,
+     "made-in complaint": 4,
+     "leather cracking": 1,
+     "elastic": 0
+    },
+    "long_term_positive": 3,
+    "long_term_negative": 3,
+    "notes": "Visible page skewed negative (avg 3.0 vs 4.4 overall); older reviews dominate complaints."
+   },
+   "red_team": "Production moved offshore in 2007; owner reviews tie a quality dip to the move. Brand discourages resoling. No elastic-fatigue complaints found in the sample.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26. No resale data collected.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Not checked on editorial lists.",
+    "icon_sources": [],
+    "icon_score": 4,
+    "score": 4.0,
+    "score_if_resale_floor": 3.1,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "medium",
+   "notes": "Cheap, durable-enough work-wear Chelsea; disposable by design."
+  },
+  {
+   "brand": "Dr. Martens Made in England",
+   "line": "Made in England (Vintage)",
+   "reference_item": "1460 Vintage Made in England boot, black Quilon leather",
+   "item_type": "lace-up ankle boot (unisex sizing)",
+   "price_usd": 285.75,
+   "price_source": "https://jeanstore.co.uk/products/dr-martens-made-in-england-vintage-1460-boots-black-quilon",
+   "price_note": "Converted from UK RRP GBP 219 (retailer page; on sale at 175.20) at ECB 1 GBP = 1.3048 USD. US brand page blocked by a bot check, so no US price.",
+   "made_in": "England (Cobbs Lane, Wollaston)",
+   "maker": "Dr. Martens' Wollaston factory (historically Solovair/NPS for MIE per Gear Patrol)",
+   "specs": "Quilon corrected-grain leather, 75% textile / 25% leather lining, Goodyear-welted to a PVC welt, heat-sealed PVC AirWair sole",
+   "spec_sheet": {
+    "composition": "upper 100% Quilon leather (thick corrected grain); lining 75% textile 25% leather; sole 100% PVC",
+    "recycled_share": "n/a",
+    "fiber_detail": "corrected-grain Quilon",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "England",
+    "construction": "Goodyear-welted, heat-sealed; board-lasted to a PVC welt (owner description)",
+    "disclosure": 2,
+    "sources": [
+     "https://jeanstore.co.uk/products/dr-martens-made-in-england-vintage-1460-boots-black-quilon",
+     "https://gearpatrol.com/2020/02/27/dr-martens-vs-solovair/",
+     "https://thefedoralounge.com/threads/dr-martens.34261/post-3129706"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 2,
+     "basis": "spec",
+     "evidence": "Retailer spec: thick corrected-grain Quilon leather and a lining that is 75% textile; corrected grain sits near the bottom anchor and textile lining caps it.",
+     "sources": [
+      "https://jeanstore.co.uk/products/dr-martens-made-in-england-vintage-1460-boots-black-quilon"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Goodyear-welted and heat-sealed PVC sole; owners describe a board insole and PVC welt. A cobbler can cut the sole off the welt and refit, so resoleable but not to the leather-welt standard.",
+     "sources": [
+      "https://jeanstore.co.uk/products/dr-martens-made-in-england-vintage-1460-boots-black-quilon",
+      "https://gearpatrol.com/2020/02/27/dr-martens-vs-solovair/",
+      "https://thefedoralounge.com/threads/dr-martens.34261/post-3129706"
+     ]
+    },
+    "Durability": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Forum owners report pairs lasting 10+ years with occasional use and a 14-year pair still worn though leather and soles are failing; no sole-separation reports.",
+     "sources": [
+      "https://thefedoralounge.com/threads/dr-martens.34261/post-3129706"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "MIE last runs smaller and narrower than Asian-made pairs; Quilon is stiff; one owner calls them not very comfortable.",
+     "sources": [
+      "https://thefedoralounge.com/threads/dr-martens.34261/post-3129706",
+      "https://gearpatrol.com/2020/02/27/dr-martens-vs-solovair/"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "One owner of six pairs saw better stitching on Asian-made pairs and an edge fold on his MIE pair.",
+     "sources": [
+      "https://thefedoralounge.com/threads/dr-martens.34261/post-3129706"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Shoes: textile (non-leather) lining -> Upper max 3",
+    "Corrected-grain leather -> Upper scored near bottom anchor"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [
+     "Fedora Lounge Dr. Martens thread",
+     "Gear Patrol DM vs Solovair"
+    ],
+    "n": 6,
+    "defect_mentions": {
+     "edge fold/QC": 1,
+     "stiff leather": 2,
+     "narrow last": 1
+    },
+    "long_term_positive": 3,
+    "long_term_negative": 1,
+    "notes": "Forum sample under 20 -> anecdotal."
+   },
+   "red_team": "MIE premium buys English assembly, not better materials: corrected-grain upper and mostly textile lining. Owners report thinner soles since the late 1990s.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26. No resale data collected.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "The 1460 is a widely recognised design icon; editorial lists not fetched.",
+    "icon_sources": [],
+    "icon_score": 6,
+    "score": 4.7,
+    "score_if_resale_floor": 3.5,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "medium",
+   "notes": "Women's line note: MIE 1460 is sold unisex."
+  },
+  {
+   "brand": "Tricker's",
+   "line": "women's collection",
+   "reference_item": "Paula Chelsea boot, black Ecopel leather",
+   "item_type": "Chelsea boot",
+   "price_usd": 776.36,
+   "price_source": "https://trickers.com/products/paula-chelsea-boot-black-ecopel",
+   "price_note": "Converted from GBP 595 on brand site at ECB 1 GBP = 1.3048 USD; US price not shown.",
+   "made_in": "England (Northampton, St Michael's Road factory)",
+   "maker": "Tricker's own factory",
+   "specs": "Ecopel leather upper, storm welt, made in Northampton",
+   "spec_sheet": {
+    "composition": "upper Ecopel leather; lining, insole and sole not stated",
+    "recycled_share": "n/a",
+    "fiber_detail": "Ecopel (lower-impact tannage), tannery unnamed",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "England",
+    "construction": "storm welt (brand page); Goodyear not stated on page",
+    "disclosure": 2,
+    "sources": [
+     "https://trickers.com/products/paula-chelsea-boot-black-ecopel",
+     "https://trickers.com/collections/womens-boots"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Brand calls Ecopel a premium hide with a lower-impact tannage; lining not stated.",
+     "sources": [
+      "https://trickers.com/products/paula-chelsea-boot-black-ecopel"
+     ]
+    },
+    "Construction": {
+     "score": 5,
+     "basis": "spec",
+     "evidence": "Built on a storm welt for a watertight upper-to-sole seal, made in Northampton; storm welts are a stitched welted build that can be resoled.",
+     "sources": [
+      "https://trickers.com/products/paula-chelsea-boot-black-ecopel"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No women's wear reports found within budget.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Not mined within search budget."
+   },
+   "red_team": "Women's line exists (Paula, Silvia dealer boots) but is small; the brand page does not say 'Goodyear' explicitly.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 2,
+    "icon_evidence": "Not checked.",
+    "icon_sources": [],
+    "icon_score": 3,
+    "score": 2.4,
+    "score_if_resale_floor": 2.2,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "medium",
+   "notes": "Brief flagged Tricker's as marginal for women; a dedicated women's boot line is confirmed."
+  },
+  {
+   "brand": "Crockett & Jones",
+   "line": "women's collection",
+   "reference_item": "Poppy Chelsea boot, black calf (617 last)",
+   "item_type": "Chelsea boot (lug sole)",
+   "price_usd": 841.6,
+   "price_source": "https://www.crockettandjones.com/products/poppy-black-calf",
+   "price_note": "Converted from GBP 645 on brand site at ECB 1 GBP = 1.3048 USD.",
+   "made_in": "England (Northampton)",
+   "maker": "Crockett & Jones own factory",
+   "specs": "Black calf from European tanneries, Goodyear welted, storm welt, Vibram lightweight cleated sole, women's 617 last",
+   "spec_sheet": {
+    "composition": "upper black calf; lining not stated; sole Vibram rubber",
+    "recycled_share": "n/a",
+    "fiber_detail": "European calf, tannery unnamed",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "England",
+    "construction": "Goodyear welted with storm welt",
+    "disclosure": 2,
+    "sources": [
+     "https://www.crockettandjones.com/products/poppy-black-calf",
+     "https://us.crockettandjones.com/blogs/the-article/his-hers-chelsea-11-poppy"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Brand specifies calf from European tanneries; tannery and lining not named.",
+     "sources": [
+      "https://www.crockettandjones.com/products/poppy-black-calf"
+     ]
+    },
+    "Construction": {
+     "score": 5,
+     "basis": "spec",
+     "evidence": "Goodyear welted with a storm welt on a Vibram sole, made in Northampton on a dedicated women's last.",
+     "sources": [
+      "https://www.crockettandjones.com/products/poppy-black-calf",
+      "https://us.crockettandjones.com/blogs/the-article/his-hers-chelsea-11-poppy"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No women's wear reports found.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Not mined within search budget."
+   },
+   "red_team": "None found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 2,
+    "icon_evidence": "Not checked.",
+    "icon_sources": [],
+    "icon_score": 3,
+    "score": 2.4,
+    "score_if_resale_floor": 2.2,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "medium",
+   "notes": "Women's line uses its own 617 last."
+  },
+  {
+   "brand": "Grenson",
+   "line": "women's",
+   "reference_item": "Nanette hiker boot, black leather",
+   "item_type": "lace-up hiker ankle boot",
+   "price_usd": 424.06,
+   "price_source": "https://coggles.com/p/womens-footwear-boots/grenson-women-s-nanette-leather-hiking-lace-up-boots-black/11719892",
+   "price_note": "Converted from GBP 325 RRP on retailer Coggles (on sale at GBP 130) at ECB 1 GBP = 1.3048 USD; brand site blocked.",
+   "made_in": "unknown",
+   "maker": "unknown",
+   "specs": "Colorado leather with suede panels, leather lining, Goodyear-welted Commando sole",
+   "spec_sheet": {
+    "composition": "upper leather with suede panels; lining leather; sole rubber Commando",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather type 'Colorado', tannery unnamed",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "unknown",
+    "construction": "Goodyear welted (retailer)",
+    "disclosure": 1,
+    "sources": [
+     "https://coggles.com/p/womens-footwear-boots/grenson-women-s-nanette-leather-hiking-lace-up-boots-black/11719892"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Leather upper with full leather lining per retailer.",
+     "sources": [
+      "https://coggles.com/p/womens-footwear-boots/grenson-women-s-nanette-leather-hiking-lace-up-boots-black/11719892"
+     ]
+    },
+    "Construction": {
+     "score": 4.5,
+     "basis": "spec",
+     "evidence": "Retailer lists Goodyear-welted Commando sole; insole not stated.",
+     "sources": [
+      "https://coggles.com/p/womens-footwear-boots/grenson-women-s-nanette-leather-hiking-lace-up-boots-black/11719892"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only 2 Zappos reviews (one says runs half size small).",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [
+     "Zappos Nanette reviews"
+    ],
+    "n": 2,
+    "defect_mentions": {
+     "runs small": 1,
+     "snug toe box": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Too few to score."
+   },
+   "red_team": "Deep discounting at retailers (60% off RRP). Country of origin not stated; Grenson's lower lines are made outside England.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26. Heavy retailer markdowns.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Not checked.",
+    "icon_sources": [],
+    "icon_score": 3,
+    "score": 3.0,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Origin unknown."
+  },
+  {
+   "brand": "Clarks Originals",
+   "line": "Originals",
+   "reference_item": "Women's Desert Boot, suede",
+   "item_type": "desert/chukka boot",
+   "price_usd": 140,
+   "price_source": "https://www.zappos.com/p/womens-clarks-desert-boots/product/7553055",
+   "price_note": "Zappos MSRP $140 (on sale at $112), 2026-11-30.",
+   "made_in": "Vietnam",
+   "maker": "Clarks contract factory",
+   "specs": "Suede upper, crepe sole, foam footbed",
+   "spec_sheet": {
+    "composition": "upper suede; lining leather per Zappos (expert review says unlined); insole foam; sole natural crepe",
+    "recycled_share": "n/a",
+    "fiber_detail": "suede, tannery unnamed (Charles F. Stead on some versions)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Vietnam",
+    "construction": "crepe sole, stitched but not Goodyear welted (expert review)",
+    "disclosure": 1,
+    "sources": [
+     "https://www.zappos.com/p/womens-clarks-desert-boots/product/7553055",
+     "https://www.gentlemansgazette.com/?p=98371"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Suede upper; retailer says leather lined but a specialist review says the boot is unlined single-layer leather; foam footbed.",
+     "sources": [
+      "https://www.zappos.com/p/womens-clarks-desert-boots/product/7553055",
+      "https://www.gentlemansgazette.com/?p=98371"
+     ]
+    },
+    "Construction": {
+     "score": 2.5,
+     "basis": "proxy",
+     "evidence": "Specialist review: stitched welt but not Goodyear welted; an owner found crepe resoling difficult.",
+     "sources": [
+      "https://www.gentlemansgazette.com/?p=98371",
+      "https://www.zappos.com/product/review/7553055"
+     ]
+    },
+    "Durability": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "Owners describe older pairs wearing well for years; specialist-site commenters call the crepe sole fragile and say shape goes quickly.",
+     "sources": [
+      "https://www.zappos.com/product/review/7553055",
+      "https://www.gentlemansgazette.com/?p=98371"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 2.5,
+     "basis": "anecdotal",
+     "evidence": "In 25 reviews: 8 fit complaints, 6 pain/blister/break-in, 6 no arch support.",
+     "sources": [
+      "https://www.zappos.com/product/review/7553055"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "No stitching or sole-separation defects in the 25-review sample.",
+     "sources": [
+      "https://www.zappos.com/product/review/7553055"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Construction: not welted, crepe sole hard to resole -> 2.5"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [
+     "Zappos women's Desert Boot reviews (439 total, 25 read)",
+     "Gentleman's Gazette comparison + comments"
+    ],
+    "n": 25,
+    "defect_mentions": {
+     "sizing": 8,
+     "comfort/break-in": 6,
+     "no arch support": 6,
+     "crepe sole": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Long-term mentions concern earlier pairs."
+   },
+   "red_team": "Production moved from England to Asia; the Italian-made version is noticeably better per the specialist review. Spec conflict on lining.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "The Desert Boot is a long-running design classic; editorial lists not fetched.",
+    "icon_sources": [],
+    "icon_score": 6,
+    "score": 4.7,
+    "score_if_resale_floor": 3.5,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "medium",
+   "notes": "Budget icon; not a long-life boot."
+  },
+  {
+   "brand": "Sam Edelman",
+   "line": "main line",
+   "reference_item": "Petty Chelsea bootie",
+   "item_type": "Chelsea bootie (1.5in stacked heel)",
+   "price_usd": 139.99,
+   "price_source": "https://www.zappos.com/p/product/7843317",
+   "price_note": "Zappos price $139.99 with no separate MSRP, 2026-11-30.",
+   "made_in": "imported (not named)",
+   "maker": "unknown",
+   "specs": "Suede or leather upper, synthetic lining, synthetic footbed and outsole",
+   "spec_sheet": {
+    "composition": "upper suede or leather; lining synthetic; insole padded synthetic; outsole synthetic",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather type undisclosed",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "imported",
+    "construction": "undisclosed (synthetic outsole)",
+    "disclosure": 1,
+    "sources": [
+     "https://www.zappos.com/p/product/7843317"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Leather or suede upper over a synthetic lining and footbed.",
+     "sources": [
+      "https://www.zappos.com/p/product/7843317"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Method undisclosed; synthetic outsole.",
+     "sources": [
+      "https://www.zappos.com/p/product/7843317"
+     ]
+    },
+    "Durability": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "Two of 25 reviews report the heel breaking or chipping within about two months; no long-term reports in the sample.",
+     "sources": [
+      "https://zappos.com/product/review/7843317"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "77% say true to size; 10 of 25 mention fit issues (narrow, long), 5 want more padding or note pain.",
+     "sources": [
+      "https://zappos.com/product/review/7843317"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Defects limited to the two heel failures in 25.",
+     "sources": [
+      "https://zappos.com/product/review/7843317"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Shoes: synthetic lining -> Upper max 3",
+    "Construction undisclosed -> null"
+   ],
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [
+     "Zappos Petty reviews (1,605 total, 25 read)"
+    ],
+    "n": 25,
+    "defect_mentions": {
+     "heel broke/chipped": 2,
+     "sizing/fit": 10,
+     "comfort": 5
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Sample is mostly 2011-2012 reviews."
+   },
+   "red_team": "Country of origin not disclosed. Contemporary benchmark.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Petty is a long-running bestseller (1,605 Zappos reviews); editorial lists not fetched.",
+    "icon_sources": [],
+    "icon_score": 5,
+    "score": 4.4,
+    "score_if_resale_floor": 3.3,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Contemporary benchmark."
+  },
+  {
+   "brand": "Stuart Weitzman",
+   "line": "5050",
+   "reference_item": "The 5050 over-the-knee boot (icon); ankle reference noted: 5050 Bold bootie",
+   "item_type": "knee boot (stretch back)",
+   "price_usd": 895,
+   "price_source": "https://www.zappos.com/p/womens-stuart-weitzman-the-5050-boot/product/7648138",
+   "price_note": "Classic 5050 not in stock at Zappos; current 5050 Gisele knee boot MSRP $895 used. 5050 Bold ankle bootie MSRP $595 (made in Spain). Brand site blocked.",
+   "made_in": "Spain (5050 Bold bootie sibling)",
+   "maker": "unknown",
+   "specs": "Leather or suede shaft with stretch back panel; sibling bootie has leather-and-textile lining and synthetic outsole",
+   "spec_sheet": {
+    "composition": "sibling 5050 Bold bootie: upper leather with microstretch back; lining leather and textile; insole leather and textile; outsole synthetic",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather type undisclosed",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Spain (sibling)",
+    "construction": "undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.zappos.com/p/womens-stuart-weitzman-the-5050-boot/product/7648138",
+     "https://www.zappos.com/p/stuart-weitzman-5050-bold-booties-hickory/product/9913229/color/41726"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Sibling 5050 bootie uses a leather-and-textile lining and a synthetic outsole; capped by the lining gate. Knee-boot spec not retrieved.",
+     "sources": [
+      "https://www.zappos.com/p/stuart-weitzman-5050-bold-booties-hickory/product/9913229/color/41726"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": [
+      "https://www.zappos.com/p/stuart-weitzman-5050-bold-booties-hickory/product/9913229/color/41726"
+     ]
+    },
+    "Durability": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "Across 42 knee-boot reviews: back-panel rips at 3 and 3.5 months, one heel cover torn after a year, 4 cheap-material complaints; two owners report several and five years of wear. Separate PurseForum owner: both soles of a 2-winter-old SW boot disintegrated after storage, cobbler said unrepairable.",
+     "sources": [
+      "https://www.zappos.com/product/review/7648138/page/1/start/20",
+      "https://www.zappos.com/product/review/7648138/page/14",
+      "https://forum.purseblog.com/threads/stuart-weitzman-reserve-sole-disintegrated.1065266/"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Most 5-star reviews praise all-day wear; the dominant complaint is fit and difficulty pulling on (9 of 42).",
+     "sources": [
+      "https://www.zappos.com/product/review/7648138/page/1/start/20",
+      "https://www.zappos.com/product/review/7648138/page/14"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "Material and arrival-damage complaints in 6 of 42.",
+     "sources": [
+      "https://www.zappos.com/product/review/7648138/page/14"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Shoes: textile in lining (sibling) -> Upper max 3",
+    "Construction undisclosed -> null"
+   ],
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [
+     "Zappos The 5050 Boot reviews (342 total; pages 1 and 14 read)"
+    ],
+    "n": 42,
+    "defect_mentions": {
+     "back/heel rip or tear": 4,
+     "sole disintegration (PurseForum, sibling)": 1,
+     "material/quality": 4,
+     "fit/entry": 9,
+     "comfort/pain": 2,
+     "arrival damage": 2
+    },
+    "long_term_positive": 2,
+    "long_term_negative": 1,
+    "notes": "Page 1 all 5-star, page 14 mostly 1-star: combined to limit selection bias."
+   },
+   "red_team": "Classic 5050 appears discontinued at Zappos in favour of 5050 variants; heavy discounting (30-40% off) at retailers.",
+   "resale_retention_pct": 25.6,
+   "resale_source": "TRR Stuart Weitzman women's boots, 57 listings with est. retail (asking): median 25.6%, range 15-74%; 7,728 items listed (very deep supply). https://www.therealreal.com/designers/stuart-weitzman/women/shoes/boots",
+   "desirability": {
+    "resale_pct": 25.6,
+    "resale_source": "TRR Stuart Weitzman women's boots, 57 listings with est. retail (asking): median 25.6%, range 15-74%; 7,728 items listed (very deep supply). https://www.therealreal.com/designers/stuart-weitzman/women/shoes/boots",
+    "resale_level": "brand",
+    "resale_score": 2.08,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26. Frequent retailer markdowns.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "5050 is the brand's recognised icon; editorial lists not fetched.",
+    "icon_sources": [],
+    "icon_score": 6,
+    "score": 3.5,
+    "score_if_resale_floor": 3.5,
+    "confidence": "medium",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Knee-boot icon; materials evidence comes from the ankle sibling."
+  },
+  {
+   "brand": "Hermès",
+   "line": "Jumping",
+   "reference_item": "Jumping boot (riding boot)",
+   "item_type": "knee-high riding boot",
+   "price_usd": 3175,
+   "price_source": "https://www.therealreal.com/designers/hermes/women/shoes/boots",
+   "price_note": "Brand site blocks automated access; price is TRR's estimated retail for a 2025 Jumping boot ($3,175). Treat as approximate.",
+   "made_in": "unknown",
+   "maker": "unknown",
+   "specs": "Leather riding boot; specs not retrieved",
+   "spec_sheet": {
+    "composition": "unknown (brand site blocked)",
+    "recycled_share": "n/a",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "unknown",
+    "construction": "unknown",
+    "disclosure": 0,
+    "sources": [
+     "https://www.therealreal.com/designers/hermes/women/shoes/boots"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": null,
+     "basis": null,
+     "evidence": "Specs not retrieved: hermes.com refused the browser (Cloudflare block) and WebFetch.",
+     "sources": []
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Unknown.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true,
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No accessible review source."
+   },
+   "red_team": "Could not inspect specs; do not infer from house reputation.",
+   "resale_retention_pct": 57.1,
+   "resale_source": "TRR Jumping boot listings, 7 with est. retail (asking): 35-71%, median 57.1%; all Hermès women's boots (76 listings) median 53.5%. https://www.therealreal.com/designers/hermes/women/shoes/boots",
+   "desirability": {
+    "resale_pct": 57.1,
+    "resale_source": "TRR Jumping boot listings, 7 with est. retail (asking): 35-71%, median 57.1%; all Hermès women's boots (76 listings) median 53.5%. https://www.therealreal.com/designers/hermes/women/shoes/boots",
+    "resale_level": "item",
+    "resale_score": 5.71,
+    "demand_evidence": "Hermès brand retention 138% (Rebag 2025) and allocation-style scarcity (carried from desirability.json; bag-led).",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 9,
+    "icon_evidence": "Jumping is the house's signature boot (equestrian heritage); editorial lists not fetched.",
+    "icon_sources": [],
+    "icon_score": 7,
+    "score": 7.1,
+    "score_if_resale_floor": 7.1,
+    "confidence": "medium",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Excluded from quality ranking until specs are obtained."
+  },
+  {
+   "brand": "Loro Piana",
+   "line": "women's footwear",
+   "reference_item": "Open Walk ankle boot (women's, beaver-fur lined version)",
+   "item_type": "lace-free ankle boot (suede)",
+   "price_usd": 2950,
+   "price_source": "https://us.loropiana.com/en/shoes/woman/white-sole/open-walk-ankle-boot-FAG3602_A760.html",
+   "price_note": "Brand US site, 2026-11-30. Only Open Walk variant found on US women's site is fur-lined; Walk and Walk ankle boot $1,350.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "100% suede upper with hand-threaded wax-yarn vamp, 100% beaver fur lining, rubber sole",
+   "spec_sheet": {
+    "composition": "upper 100% suede; lining 100% beaver fur; removable footbeds beaver fur and calfskin; sole 100% rubber",
+    "recycled_share": "n/a",
+    "fiber_detail": "suede, grade not stated; sibling Walk and Walk uses 'suede calf split'",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://us.loropiana.com/en/shoes/woman/white-sole/open-walk-ankle-boot-FAG3602_A760.html",
+     "https://us.loropiana.com/en/shoes/woman/boots-and-ankle-boots/walk-and-walk-ankle-boot-FSW0517_H16N.html"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Suede upper of unstated grade with fur lining; the brand's own Walk and Walk boot is labelled suede calf split, a lower layer of the hide, so grade cannot be assumed top.",
+     "sources": [
+      "https://us.loropiana.com/en/shoes/woman/white-sole/open-walk-ankle-boot-FAG3602_A760.html",
+      "https://us.loropiana.com/en/shoes/woman/boots-and-ankle-boots/walk-and-walk-ankle-boot-FSW0517_H16N.html"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Sole attachment not stated.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true,
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Not mined within search budget."
+   },
+   "red_team": "Brand sells a $1,350 boot in split suede; Open Walk price is driven by fur lining and brand.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26. (carried from desirability.json).",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Open Walk is the brand's signature boot; editorial lists not fetched.",
+    "icon_sources": [],
+    "icon_score": 6,
+    "score": 5.4,
+    "score_if_resale_floor": 3.9,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Calibration (Step 7): the LP/BC materials presumption is defined for knitwear, coats and trousers, not footwear. LP's boot scores 3.5 on materials because the evidence (unstated suede grade, split suede on a sibling) holds; not adjusted."
+  },
+  {
+   "brand": "Brunello Cucinelli",
+   "line": "main line",
+   "reference_item": "Monili leather Chelsea boots, black",
+   "item_type": "Chelsea boot (rubber sole)",
+   "price_usd": 2400,
+   "price_source": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-chelsea-leather-ankle-boots-black-p01175360",
+   "price_note": "Mytheresa US full retail, 2026-11-30.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "upper leather; lining leather; insole leather; outsole rubber; Monili beading at heel",
+   "spec_sheet": {
+    "composition": "upper leather; lining leather; insole leather; outsole rubber; Monili beading at heel",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather type not named",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/brunello-cucinelli-chelsea-leather-ankle-boots-black-p01175360"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Full leather upper, lining and insole; tannery undisclosed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/brunello-cucinelli-chelsea-leather-ankle-boots-black-p01175360"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Retailer spec lists materials only; build method (welted, Blake or cemented) and resoleability undisclosed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/brunello-cucinelli-chelsea-leather-ankle-boots-black-p01175360"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No item-level long-term wear evidence found within budget.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true,
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Not mined within search budget."
+   },
+   "red_team": "Price premium is decoration (Monili) and brand; build undisclosed.",
+   "resale_retention_pct": 50.0,
+   "resale_source": "TRR Brunello Cucinelli women's boots, 82 listings with est. retail (asking): median 50.0%, range 4-59%; 586 items. https://www.therealreal.com/designers/brunello-cucinelli/women/shoes/boots",
+   "desirability": {
+    "resale_pct": 50.0,
+    "resale_source": "TRR Brunello Cucinelli women's boots, 82 listings with est. retail (asking): median 50.0%, range 4-59%; 586 items. https://www.therealreal.com/designers/brunello-cucinelli/women/shoes/boots",
+    "resale_level": "brand",
+    "resale_score": 5.0,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26. (carried from desirability.json).",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Not found on fetched lists.",
+    "icon_sources": [],
+    "icon_score": 3,
+    "score": 4.6,
+    "score_if_resale_floor": 4.6,
+    "confidence": "medium",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Calibration (Step 7) not applicable to footwear; BC scores 4 on materials, in line with the luxury peer group."
+  },
+  {
+   "brand": "Isabel Marant",
+   "line": "main line",
+   "reference_item": "Dicker suede ankle boots, brown",
+   "item_type": "slouchy ankle boot (5.5cm stacked heel)",
+   "price_usd": 690,
+   "price_source": "https://www.mytheresa.com/us/en/women/isabel-marant-dicker-suede-ankle-boots-brown-p00211167",
+   "price_note": "Mytheresa US list $690, currently 30% off final sale; Dicker absent from current Mytheresa US boot listing (likely being cleared).",
+   "made_in": "France (per retailer)",
+   "maker": "unknown",
+   "specs": "upper calf leather per spec (copy says suede); lining leather; insole leather; sole leather",
+   "spec_sheet": {
+    "composition": "upper calf leather per spec (copy says suede); lining leather; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "suede calf",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "France (per retailer)",
+    "construction": "undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/isabel-marant-dicker-suede-ankle-boots-brown-p00211167"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Leather lining, insole and sole; spec and copy disagree on upper (calf vs suede).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/isabel-marant-dicker-suede-ankle-boots-brown-p00211167"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Retailer spec lists materials only; build method (welted, Blake or cemented) and resoleability undisclosed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/isabel-marant-dicker-suede-ankle-boots-brown-p00211167"
+     ]
+    },
+    "Durability": {
+     "score": 4,
+     "basis": "anecdotal",
+     "evidence": "PurseForum Dicker owners: one wore them almost daily for about 1.5 years before a resole (leather sole, cobblestones); another over a year still fine; several added protective rubber soles; no stitching or zipper failures.",
+     "sources": [
+      "https://forum.purseblog.com/threads/isabel-marant-boots-thread.656263/page-258"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 4,
+     "basis": "anecdotal",
+     "evidence": "Owners describe them as comfortable (lower heel than Harrow); sizing varies by leather type.",
+     "sources": [
+      "https://forum.purseblog.com/threads/isabel-marant-boots-thread.656263/page-258"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 4,
+     "basis": "anecdotal",
+     "evidence": "No structural defects in 7 owner posts; one colour disappointment.",
+     "sources": [
+      "https://forum.purseblog.com/threads/isabel-marant-boots-thread.656263/page-258"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "review_sample": {
+    "sources": [
+     "PurseForum Isabel Marant boots thread p.258"
+    ],
+    "n": 7,
+    "defect_mentions": {
+     "sole wear needing resole": 1,
+     "slippery leather sole": 1,
+     "heel click": 1,
+     "colour": 1
+    },
+    "long_term_positive": 2,
+    "long_term_negative": 0,
+    "notes": "Anecdotal."
+   },
+   "red_team": "Retailer copy contradicts spec; Dicker on clearance and absent from new-season listings.",
+   "resale_retention_pct": 30.8,
+   "resale_source": "TRR Isabel Marant women's boots, 48 listings with est. retail (asking): median 30.8%, range 6-74%; 1,645 items. https://www.therealreal.com/designers/isabel-marant/women/shoes/boots",
+   "desirability": {
+    "resale_pct": 30.8,
+    "resale_source": "TRR Isabel Marant women's boots, 48 listings with est. retail (asking): median 30.8%, range 6-74%; 1,645 items. https://www.therealreal.com/designers/isabel-marant/women/shoes/boots",
+    "resale_level": "brand",
+    "resale_score": 2.77,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26. Much of the boot range is 20-50% off at Mytheresa.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Dicker was a 2010s cult boot; current lists not checked.",
+    "icon_sources": [],
+    "icon_score": 5,
+    "score": 3.6,
+    "score_if_resale_floor": 3.6,
+    "confidence": "medium",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Made-in-France claim is from the retailer page only."
+  },
+  {
+   "brand": "Toteme",
+   "line": "main line",
+   "reference_item": "Leather ankle boots (Bark), black",
+   "item_type": "flat ankle boot",
+   "price_usd": 910,
+   "price_source": "https://www.mytheresa.com/us/en/women/toteme-leather-ankle-boots-black-p01230160",
+   "price_note": "Mytheresa US full retail, 2026-11-30.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "upper leather; lining fabric; insole leather; sole leather and rubber",
+   "spec_sheet": {
+    "composition": "upper leather; lining fabric; insole leather; sole leather and rubber",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather type not named",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/toteme-leather-ankle-boots-black-p01230160"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Leather upper over a fabric lining; capped by the lining gate.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/toteme-leather-ankle-boots-black-p01230160"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Retailer spec lists materials only; build method (welted, Blake or cemented) and resoleability undisclosed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/toteme-leather-ankle-boots-black-p01230160"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No item-level long-term wear evidence found within budget.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Shoes: non-leather (fabric) lining -> Upper max 3",
+    "Construction undisclosed -> null"
+   ],
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true,
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Not mined within search budget."
+   },
+   "red_team": "Fabric lining at $910. TRR page failed to load, so no resale data.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Toteme not in Lyst top 20; falling in Q2-26 brand highlights (carried from desirability.json).",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Not checked.",
+    "icon_sources": [],
+    "icon_score": 3,
+    "score": 4.3,
+    "score_if_resale_floor": 3.2,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Retailer notes very thin soles."
+  },
+  {
+   "brand": "Paris Texas",
+   "line": "main line",
+   "reference_item": "Bettina 25 leather ankle boots, brown",
+   "item_type": "ankle boot (25mm heel)",
+   "price_usd": 875,
+   "price_source": "https://www.mytheresa.com/us/en/women/paris-texas-bettina-25-leather-ankle-boots-brown-p01078542",
+   "price_note": "Mytheresa US full retail, 2026-11-30.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "upper calf leather; lining leather; insole leather; sole leather",
+   "spec_sheet": {
+    "composition": "upper calf leather; lining leather; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "calf",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/paris-texas-bettina-25-leather-ankle-boots-brown-p01078542"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Calf upper with full leather lining, insole and sole.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/paris-texas-bettina-25-leather-ankle-boots-brown-p01078542"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Retailer spec lists materials only; build method (welted, Blake or cemented) and resoleability undisclosed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/paris-texas-bettina-25-leather-ankle-boots-brown-p01078542"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No item-level long-term wear evidence found within budget.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true,
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Not mined within search budget."
+   },
+   "red_team": "Retailer copy contradicts spec on toe shape. TRR page failed to load.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Not checked.",
+    "icon_sources": [],
+    "icon_score": 3,
+    "score": 3.6,
+    "score_if_resale_floor": 2.9,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Bettina is the most-repeated style in the brand's listing."
+  },
+  {
+   "brand": "Aeyde",
+   "line": "main line",
+   "reference_item": "Caspar leather Chelsea boots, black",
+   "item_type": "Chelsea boot",
+   "price_usd": 745,
+   "price_source": "https://www.mytheresa.com/us/en/women/aeyde-caspar-leather-chelsea-boots-black-p01229936",
+   "price_note": "Mytheresa US full retail, 2026-11-30.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "upper leather; lining leather and rubber; insole leather; sole leather",
+   "spec_sheet": {
+    "composition": "upper leather; lining leather and rubber; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather type not named",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/aeyde-caspar-leather-chelsea-boots-black-p01229936"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Leather upper and insole; lining listed as leather and rubber (likely the gore), tannery undisclosed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/aeyde-caspar-leather-chelsea-boots-black-p01229936"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Retailer spec lists materials only; build method (welted, Blake or cemented) and resoleability undisclosed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/aeyde-caspar-leather-chelsea-boots-black-p01229936"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No item-level long-term wear evidence found within budget.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true,
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Not mined within search budget."
+   },
+   "red_team": "No sourcing disclosure (carried note from flats file).",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Not checked.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.3,
+    "score_if_resale_floor": 2.7,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": ""
+  },
+  {
+   "brand": "Christian Louboutin",
+   "line": "main line",
+   "reference_item": "La Pigalle leather ankle boots, black (100mm)",
+   "item_type": "heeled ankle boot (stiletto)",
+   "price_usd": 1495,
+   "price_source": "https://www.mytheresa.com/us/en/women/christian-louboutin-la-pigalle-leather-ankle-boots-black-p01265527",
+   "price_note": "Mytheresa US full retail, 2026-11-30. Heel-led brand; boots are not a core category.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "upper leather; lining leather; insole fabric; sole red leather and rubber",
+   "spec_sheet": {
+    "composition": "upper leather; lining leather; insole fabric; sole red leather and rubber",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather type not named",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/christian-louboutin-la-pigalle-leather-ankle-boots-black-p01265527"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Leather upper and lining but a fabric insole.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/christian-louboutin-la-pigalle-leather-ankle-boots-black-p01265527"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Retailer spec lists materials only; build method (welted, Blake or cemented) and resoleability undisclosed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/christian-louboutin-la-pigalle-leather-ankle-boots-black-p01265527"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No item-level long-term wear evidence found within budget.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true,
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Not mined within search budget."
+   },
+   "red_team": "Fabric insole at $1,495.",
+   "resale_retention_pct": 47.8,
+   "resale_source": "TRR Christian Louboutin women's boots, 30 listings with est. retail (asking): median 47.8%, range 17-92%; 3,188 items. https://www.therealreal.com/designers/christian-louboutin/women/shoes/boots",
+   "desirability": {
+    "resale_pct": 47.8,
+    "resale_source": "TRR Christian Louboutin women's boots, 30 listings with est. retail (asking): median 47.8%, range 17-92%; 3,188 items. https://www.therealreal.com/designers/christian-louboutin/women/shoes/boots",
+    "resale_level": "brand",
+    "resale_score": 4.78,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26. (carried from desirability.json).",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Boots not the brand's icon category.",
+    "icon_sources": [],
+    "icon_score": 3,
+    "score": 4.5,
+    "score_if_resale_floor": 4.5,
+    "confidence": "medium",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Brand does not really compete in everyday boots."
+  },
+  {
+   "brand": "By Far",
+   "line": "main line",
+   "reference_item": "Sofia black leather ankle boot",
+   "item_type": "ankle boot (5cm block heel)",
+   "price_usd": 533.81,
+   "price_source": "https://byfar.com/products/sofia-black-leather",
+   "price_note": "Converted from EUR 490 on brand site at ECB 1 EUR = 1.0894 USD (no USD price shown; 20% off at checkout).",
+   "made_in": "Bulgaria",
+   "maker": "unknown",
+   "specs": "100% lamb nappa upper, leather-covered 5cm block heel",
+   "spec_sheet": {
+    "composition": "upper 100% lamb nappa; lining, insole, sole not stated",
+    "recycled_share": "n/a",
+    "fiber_detail": "lamb nappa",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Bulgaria",
+    "construction": "undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://byfar.com/products/sofia-black-leather"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Lamb nappa upper (soft, less abrasion-resistant than calf); lining not stated.",
+     "sources": [
+      "https://byfar.com/products/sofia-black-leather"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true,
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Not mined within search budget."
+   },
+   "red_team": "Brand discounts at checkout; lining and sole undisclosed.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26.",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Not checked.",
+    "icon_sources": [],
+    "icon_score": 3,
+    "score": 3.6,
+    "score_if_resale_floor": 2.9,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Insufficient evidence."
+  },
+  {
+   "brand": "Larroudé",
+   "line": "main line",
+   "reference_item": "Milan Flat Bootie, black water-resistant leather",
+   "item_type": "flat ankle bootie",
+   "price_usd": 490,
+   "price_source": "https://larroude.com/collections/boots",
+   "price_note": "Brand site list $490; entire boot range shown at 60% off on 2026-11-30.",
+   "made_in": "unknown",
+   "maker": "unknown",
+   "specs": "Leather; other specs not retrieved",
+   "spec_sheet": {
+    "composition": "upper leather; other components not retrieved",
+    "recycled_share": "n/a",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "unknown",
+    "construction": "unknown",
+    "disclosure": 0,
+    "sources": [
+     "https://larroude.com/collections/boots"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": null,
+     "basis": null,
+     "evidence": "Specs not retrieved.",
+     "sources": []
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Unknown.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true,
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Not mined within search budget."
+   },
+   "red_team": "Whole boot range at 60% off suggests list price is not a real transaction price.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26. Entire boot range at 60% off (sold mostly at discount).",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 2,
+    "icon_evidence": "Not checked.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 2.0,
+    "score_if_resale_floor": 2.0,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Brand is shoe-led (pumps, flats); boots peripheral."
+  },
+  {
+   "brand": "Vince",
+   "line": "main line",
+   "reference_item": "Rue leather Chelsea boots, black",
+   "item_type": "Chelsea boot",
+   "price_usd": 395,
+   "price_source": "https://www.net-a-porter.com/en-us/shop/product/vince/shoes/ankle/rue-leather-chelsea-boots/1647597315441101",
+   "price_note": "Net-a-Porter US list $395, sold out and shown at 70% off; current Vince boots mainly sold through DSW.",
+   "made_in": "unknown",
+   "maker": "unknown",
+   "specs": "Leather; specs not shown",
+   "spec_sheet": {
+    "composition": "leather upper; other components not shown",
+    "recycled_share": "n/a",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "unknown",
+    "construction": "unknown",
+    "disclosure": 0,
+    "sources": [
+     "https://www.net-a-porter.com/en-us/shop/product/vince/shoes/ankle/rue-leather-chelsea-boots/1647597315441101"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": null,
+     "basis": null,
+     "evidence": "Retailer page shows no materials.",
+     "sources": []
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true,
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Not mined within search budget."
+   },
+   "red_team": "Distribution through off-price (DSW) and 70% markdowns.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26. Sold mostly at discount (DSW, 70% off).",
+    "demand_sources": [
+     "https://www.lyst.com/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 2,
+    "icon_evidence": "Not checked.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 2.0,
+    "score_if_resale_floor": 2.0,
+    "confidence": "low",
+    "notes": null
+   },
+   "confidence": "low",
+   "notes": "Insufficient evidence."
+  }
+ ],
+ "suggested_additions": [
+  {
+   "brand": "Solovair",
+   "why": "Makes the Goodyear-welted English boots that Dr. Martens MIE descends from; leather insole and replaceable soles sold to cobblers (Gear Patrol)."
+  },
+  {
+   "brand": "Blundstone Heritage",
+   "why": "Brand's only Goodyear-welted, resoleable line; would test whether Blundstone can score on construction."
+  }
+ ]
+}

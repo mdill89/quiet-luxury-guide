@@ -1,0 +1,585 @@
+{
+ "checked": "2026-12-01",
+ "items": [
+  {
+   "url": "https://www.jennikayne.com/products/vintage-pocket-tee-white",
+   "status": "ok",
+   "note": "Live US page, most sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 95
+  },
+  {
+   "url": "https://www.jennikayne.com/products/cotton-slim-tee-pale-yellow",
+   "status": "ok",
+   "note": "Live, pale yellow; XS, M, L in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 67
+  },
+  {
+   "url": "https://www.nordstromrack.com/s/frame-le-mid-rise-v-neck-t-shirt/5351679",
+   "status": "ok",
+   "note": "Live Rack page; in-store only, no shipping.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 17.98
+  },
+  {
+   "url": "https://www.modaoperandi.com/women/p/frame-denim/the-baby-tee/676050",
+   "status": "sold_out",
+   "note": "Moda page live but item sold out in all sizes.",
+   "replacement": "https://www.nordstromrack.com/s/frame-the-baby-tee/8582630",
+   "replacement_status": "ok",
+   "price_usd": 49.97
+  },
+  {
+   "url": "https://www.jamesperse.com/products/vintage-little-boy-tee-white",
+   "status": "ok",
+   "note": "Live; add to bag shows pre-order.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 80
+  },
+  {
+   "url": "https://www.jamesperse.com/products/vintage-boxy-tee-white",
+   "status": "ok",
+   "note": "Live; add to bag shows pre-order.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 90
+  },
+  {
+   "url": "https://shopredone.com/collections/re-done-tees/products/the-1950s-boxy-tee-optic-white",
+   "status": "ok",
+   "note": "Live; store JSON shows all sizes available.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 95
+  },
+  {
+   "url": "https://shopredone.com/search/suggest.json?q=tee&resources[type",
+   "status": "not_product",
+   "note": "Search-suggest JSON endpoint, not a product page.",
+   "replacement": "https://shopredone.com/products/the-1960s-slim-tee-optic-white",
+   "replacement_status": "ok",
+   "price_usd": 95,
+   "replacement_alt": "https://shopredone.com/products/the-classic-tee-optic-white",
+   "replacement_alt_for": "Hanes Classic Tee",
+   "replacement_alt_status": "ok",
+   "replacement_alt_price_usd": 95
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/manolo-blahnik-bb-leather-pumps-brown-p01262297",
+   "status": "ok",
+   "note": "Live Mytheresa US, sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 865
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/manolo-blahnik-carolyne-leather-slingback-pumps-beige-p01262198",
+   "status": "ok",
+   "note": "Live Mytheresa US, sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 935
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/manolo-blahnik-maysale-suede-pumps-brown-p01262196",
+   "status": "ok",
+   "note": "Live Mytheresa US, sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1045
+  },
+  {
+   "url": "https://www.net-a-porter.com/en-us/shop/product/gianvito-rossi/shoes/mid-heel/gianvito-70-leather-pumps/1647597321400062",
+   "status": "ok",
+   "note": "Live NAP US, black, most sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 850
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/gianvito-rossi-gianvito-leather-pumps-blue-p01256993",
+   "status": "ok",
+   "note": "Live; 85mm in blue, sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 850
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/roger-vivier-belle-vivier-leather-pumps-black-p00244960",
+   "status": "ok",
+   "note": "Live Mytheresa US, sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 985
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/roger-vivier-viv-in-the-city-85-leather-pumps-black-p01216685",
+   "status": "ok",
+   "note": "Live Mytheresa US, sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1090
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/prada-leather-pumps-black-p01094263",
+   "status": "ok",
+   "note": "Live; pointed 85mm, some sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1320
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/prada-leather-slingback-pumps-black-p01070824",
+   "status": "ok",
+   "note": "Live; 85mm slingback, sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1270
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/gucci-signora-85-horsebit-leather-pumps-burgundy-p01154786",
+   "status": "ok",
+   "note": "Live Mytheresa US, sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1180
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/gucci-horsebit-leather-loafer-pumps-black-p01063111",
+   "status": "ok",
+   "note": "Live; 60mm horsebit loafer pump, price not shown in fetch.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/saint-laurent-jeanne-75-leather-slingback-pumps-black-p01086679",
+   "status": "ok",
+   "note": "Live Mytheresa US, sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1400
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/saint-laurent-jeanne-75-leather-slingback-pumps-black-p01086680",
+   "status": "ok",
+   "note": "Live; actually Jeanne 90 despite URL slug.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1500
+  },
+  {
+   "url": "https://us.christianlouboutin.com/us_en/kate-black-3191415bk01.html",
+   "status": "ok",
+   "note": "Live US page; some sizes on notify list.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 945
+  },
+  {
+   "url": "https://www.sarahflint.com/products/perfect-pump-85-black-calf",
+   "status": "ok",
+   "note": "Live; on sale, only IT 35 waitlisted.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 371.25
+  },
+  {
+   "url": "https://sarahflint.com/products/perfect-round-toe-pump-70-black-suede",
+   "status": "ok",
+   "note": "Live; final sale, most sizes available.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 201.75
+  },
+  {
+   "url": "https://www.sarahflint.com/products/perfect-kitten-pump-50-black-calf",
+   "status": "ok",
+   "note": "Live; on sale, several sizes waitlisted.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 371.25
+  },
+  {
+   "url": "https://www.ferragamo.com/shop/us/en/women/shoes/pumps/carla-70-20-795026",
+   "status": "ok",
+   "note": "Live US page titled Vara bow pump; price not shown.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/aquazzura-bow-tie-85-suede-pumps-blue-p01097541",
+   "status": "ok",
+   "note": "Live Mytheresa US, sizes available.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 980
+  },
+  {
+   "url": "https://us.jimmychoo.com/en/women/shoes/romy-85/navy-suede-pointy-toe-pumps--ROMY85SUE040014.html",
+   "status": "ok",
+   "note": "Live US page, listed in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 850
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/jimmy-choo-romy-60-suede-pumps-burgundy-p01071181",
+   "status": "ok",
+   "note": "Live Mytheresa US, several sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 850
+  },
+  {
+   "url": "https://www.net-a-porter.com/en-us/shop/product/tom-ford/shoes/mid-heel/85-patent-leather-pumps/46376663163051938",
+   "status": "ok",
+   "note": "Live; Vertigo 85, neutral, on sale.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 810
+  },
+  {
+   "url": "https://www.nordstrom.com/s/rockstud-strappy-pointed-toe-pump-women/3139048",
+   "status": "ok",
+   "note": "Live Nordstrom page, add to bag active.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1190
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/valentino-garavani-rockstud-leather-pumps-black-p01179761",
+   "status": "ok",
+   "note": "Live; 100mm ankle strap, sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1190
+  },
+  {
+   "url": "https://www.stuartweitzman.com/products/stuart-85-pump/SA273.html",
+   "status": "ok",
+   "note": "Live; adobe beige suede, marked down.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 153
+  },
+  {
+   "url": "https://www.nordstrom.com/s/stuart-weitzman-stuart-power-slingback-75-pump-women/8746498",
+   "status": "ok",
+   "note": "Live Nordstrom page, on sale.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 346.5
+  },
+  {
+   "url": "https://larroude.com/products/black-ines-pump-leather",
+   "status": "ok",
+   "note": "Live US page, ready to ship, on sale.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 140
+  },
+  {
+   "url": "https://larroude.com/collections/pumps/products/black-ari-pump-velvet",
+   "status": "ok",
+   "note": "Live US page, ready to ship, on sale.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 158
+  },
+  {
+   "url": "https://www.nordstrom.com/s/lucy-square-toe-pump-women/8867385",
+   "status": "ok",
+   "note": "Live Nordstrom page, Allegra square-toe pump.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1200
+  },
+  {
+   "url": "https://us.levelshoes.com/malone-souliers-maureen-pumps-black-calf-leather-women-pumps-dxnapz",
+   "status": "ok",
+   "note": "Live Level Shoes US, listed in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 780
+  },
+  {
+   "url": "https://www.harrods.com/en-jo/p/malone-souliers-leather-marion-slingback-pumps-85-000000000007827370",
+   "status": "non_us",
+   "note": "Harrods Jordan store, out of stock, no price.",
+   "replacement": "https://www.malonesouliers.com/en-us/products/marion-85mm-blush-leather-slingback-heels",
+   "replacement_status": "ok",
+   "price_usd": 725
+  },
+  {
+   "url": "https://us.levelshoes.com/casadei-blade-pumps-pink-calf-leather-women-stiletto-heels-751ptg.html",
+   "status": "sold_out",
+   "note": "Level Shoes US page live but out of stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 703
+  },
+  {
+   "url": "https://www.casadei.com/en/shoes/pumps/superblade-jolly-pump-etruria-1F940X080MC13132618.html",
+   "status": "non_us",
+   "note": "Casadei international page, no USD price; US site lacks it.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/amina-muaddi-holli-70-leather-slingback-pumps-black-p01055002",
+   "status": "ok",
+   "note": "Live; Holli 70, few sizes left.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 840
+  },
+  {
+   "url": "https://www.zappos.com/p/womens-schutz-lou/product/9357512",
+   "status": "ok",
+   "note": "Live Zappos page, suede, sizes 5 to 11.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 148
+  },
+  {
+   "url": "https://www.nordstrom.com/s/scarlett-mid-slingback-sandal-women/8349484",
+   "status": "ok",
+   "note": "Live Nordstrom page, add to bag active.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 158
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/paris-texas-lidia-70-leather-slingback-pumps-white-p01143866",
+   "status": "ok",
+   "note": "Live; Lidia 70 white, some sizes low stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 795
+  },
+  {
+   "url": "https://www.nordstrom.com/s/gucci-jordaan-bit-loafer-women/7839283",
+   "status": "ok",
+   "note": "Live Nordstrom page, add to bag active.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1090
+  },
+  {
+   "url": "https://www.net-a-porter.com/en-us/shop/product/gucci/shoes/loafers/horsebit-1953-leather-loafers/1647597356260672",
+   "status": "ok",
+   "note": "Live NAP US, black, many sizes.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1090
+  },
+  {
+   "url": "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html",
+   "status": "ok",
+   "note": "Live US page, suede, 4 sizes available.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1575
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/tods-gommino-leather-driving-shoes-black-p01073506",
+   "status": "ok",
+   "note": "Live but only EU 35 left; on sale.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 696
+  },
+  {
+   "url": "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/shoes/loafers/le-loafer-logo-embellished-slip-ons/46376663162979529",
+   "status": "ok",
+   "note": "Live NAP US; gathered toe, Cassandre plaque, titled mules.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1100
+  },
+  {
+   "url": "https://www.net-a-porter.com/en-us/shop/product/jamie-haller/shoes/loafers/leather-loafers/46376663162974989",
+   "status": "sold_out",
+   "note": "NAP page live, white, item unavailable.",
+   "replacement": "https://www.shopbop.com/penny-loafer-jamie-haller/vp/v=1/1539362619.htm",
+   "replacement_status": "ok",
+   "price_usd": 448
+  },
+  {
+   "url": "https://www.modaoperandi.com/women/p/the-row/soft-loafer/708161",
+   "status": "sold_out",
+   "note": "Moda page live, brown sold out in all sizes.",
+   "replacement": "https://www.therow.com/products/soft-loafer-black-4",
+   "replacement_status": "ok",
+   "price_usd": 1250
+  },
+  {
+   "url": "https://www.sarahflint.com/products/judy-loafer-black-pebbled-leather",
+   "status": "ok",
+   "note": "Live; on sale, many sizes sold out.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 318.75
+  },
+  {
+   "url": "https://www.fwrd.com/v/astaire-loafers",
+   "status": "not_product",
+   "note": "FWRD Astaire search/listing page, not a product.",
+   "replacement": "https://www.mytheresa.com/us/en/women/bottega-veneta-astaire-knot-leather-loafers-brown-p01099512",
+   "replacement_status": "ok",
+   "price_usd": 1200
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/prada-leather-penny-loafers-black-p01125540",
+   "status": "ok",
+   "note": "Live; brushed calf, low stacked heel, rubber sole.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1320
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/prada-monolith-brushed-leather-loafers-black-p00587735",
+   "status": "ok",
+   "note": "Live Mytheresa US, some sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1320
+  },
+  {
+   "url": "https://jmweston.com/products/mocassin-180-femme-cuir-lisse-blanc?country=US",
+   "status": "ok",
+   "note": "Live US store, white calf, in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1070
+  },
+  {
+   "url": "https://www.nordstrom.com/s/ferragamo-maryan-soft-loafer/8979946",
+   "status": "ok",
+   "note": "Live Nordstrom page, suede, on sale.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 654
+  },
+  {
+   "url": "https://church-footwear.com/us/en/p/polished-fume-loafer/DD0046_9EM_F0ADY",
+   "status": "not_product",
+   "note": "Renders Church's US homepage, not the product.",
+   "replacement": "https://www.net-a-porter.com/en-us/shop/product/church-s/shoes/loafers/pembrey-w-leather-loafers/1647597348664237",
+   "replacement_status": "ok",
+   "price_usd": 1100
+  },
+  {
+   "url": "https://www.net-a-porter.com/en-us/shop/product/aeyde/shoes/loafers/aldous-suede-penny-loafers/46376663163112811",
+   "status": "ok",
+   "note": "Live NAP US, chocolate suede, sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 595
+  },
+  {
+   "url": "https://us.crockettandjones.com/products/lucy-black-calf",
+   "status": "ok",
+   "note": "Live US page; stock widget unclear.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 920
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/alaia-suede-trimmed-fishnet-ballet-flats-brown-p01045937",
+   "status": "ok",
+   "note": "Live Mytheresa US; some sizes marked sold out.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 990
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/alaia-leather-ballet-flats-black-p01130198",
+   "status": "ok",
+   "note": "Live Mytheresa US, sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1190
+  },
+  {
+   "url": "https://lemondeberyl.com/products/luna-slipper-black-leather",
+   "status": "non_us",
+   "note": "Default page shows GBP price; US view shows USD.",
+   "replacement": "https://lemondeberyl.com/products/luna-slipper-black-leather?country=US",
+   "replacement_status": "ok",
+   "price_usd": 575
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/miu-miu-satin-ballet-flats-black-p00744558",
+   "status": "ok",
+   "note": "Live Mytheresa US; price not shown in fetch.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.miumiu.com/us/en/p/leather-ballerinas/5F850E_034_F0003_F_D005",
+   "status": "ok",
+   "note": "Live US page, dark brown, most sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1120
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/the-row-ava-leather-ballet-flats-black-p00409170",
+   "status": "ok",
+   "note": "Live Mytheresa US, several sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 820
+  },
+  {
+   "url": "https://us.loropiana.com/en/shoes/woman/rebecca/rebecca-ballet-flat-FAR1164_F8B8.html",
+   "status": "not_product",
+   "note": "Rebecca category listing, not a product page.",
+   "replacement": "https://us.loropiana.com/en/shoes/woman/rebecca/rebecca-ballet-flat-FSW0274_8000.html",
+   "replacement_status": "ok",
+   "price_usd": 975
+  },
+  {
+   "url": "https://www.nordstrom.com/s/ferragamo-varina-leather-flat-women/2950723",
+   "status": "ok",
+   "note": "Live Nordstrom page, add to bag active.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 780
+  },
+  {
+   "url": "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/ballet-flats/hangisi-embellished-glittered-satin-point-toe-flats/1647597286939993",
+   "status": "sold_out",
+   "note": "NAP page live, glittered silver, item unavailable.",
+   "replacement": "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/pointed-toe-flats/hangisi-crystal-embellished-satin-point-toe-flats/34480784411988189",
+   "replacement_status": "ok",
+   "price_usd": 1325
+  },
+  {
+   "url": "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/pointed-toe-flats/maysale-suede-point-toe-flats/1647597338642787",
+   "status": "ok",
+   "note": "Live NAP US, brown suede, most sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 985
+  },
+  {
+   "url": "https://repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html?country=US",
+   "status": "ok",
+   "note": "Live; USD price, sizes 35, 36, 39, 41, 42 in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 425
+  }
+ ]
+}

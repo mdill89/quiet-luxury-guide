@@ -1,0 +1,1457 @@
+{
+ "category": "handbags_under",
+ "job": "handbags_under",
+ "checked_date": "2026-12-01",
+ "method_note": "Under $2,500 US full price. Two core leather bags per house, scored on Leather 35, Construction 30, Durability 20, Finishing and consistency 15 (rubric_v3 addendum). Raw scores and n recorded, no shrinkage. Brand-copy-only construction capped at 3.5; spec-only criteria held at neutral 3. Tannery disclosure never moves a score. Complaints are rates against the piece they concern; leather and hardware remarks about other sizes of the same model are counted, size-specific complaints (capacity, tilt) and other models are noted separately. quality_score_0_5 = weighted mean over evidenced criteria; brand mean uses pieces with at least 50% evidenced weight. Desirability: resale had data for at most one brand, so resale is null for all and score_excl_resale_normalized = (0.25 demand + 0.20 insider + 0.15 full-price + 0.10 staying + 0.10 taste) / 0.80 minus the taste penalty. Full-price checks fell in Cyber Monday week. 19 of 20 web searches used.",
+ "brands": [
+  {
+   "brand": "Savette",
+   "pieces": [
+    {
+     "name": "Symmetry Pochette in smooth calf leather",
+     "why_core": "The house's best-known bag and the one editors keep returning to; the Symmetry turnlock pochette is the shape the brand is recognised by and the bulk of its range at Mytheresa is Symmetry variants.",
+     "price_usd": 1390,
+     "price_source": "https://www.savette.com/products/symmetry-pochette-in-smooth-leather | savette.com US full price $1,390 (smooth calf), also $1,390 at Mytheresa US (https://www.mytheresa.com/us/en/women/designers/savette). Checked 2026-12-01.",
+     "spec_sheet": {
+      "composition": "100% calf exterior (brand); lining leather per two blog reviews, brand page does not state it",
+      "lining": "Leather (two reviewers; not on brand page)",
+      "hardware": "Symmetry oval turnlock; silver or gold finish depending on colourway; metal not stated",
+      "mill": "unknown",
+      "made_in": "Italy (atelier outside Florence, per PurseBlog and a blogger review; brand page silent)",
+      "construction": "Structured top-handle pochette, one interior pocket, flat leather top handle, 22 x 12 x 7 cm",
+      "disclosure": 1,
+      "sources": [
+       "https://www.savette.com/products/symmetry-pochette-in-smooth-leather",
+       "https://theglamandglitter.com/2025/03/savette-symmetry-pochette-review",
+       "https://www.purseblog.com/opinion/i-keep-coming-back-to-the-savette-symmetry-pouch/",
+       "https://www.the-atlantic-pacific.com/2024/03/03/savette-bag-review/"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "spec + 1 six-month owner review (anecdotal)",
+       "evidence": "Brand states 100% calf. A six-month owner of the small-grain version found the leather durable and the leather lining a luxe touch at the price; a second blogger praises the smooth leather (no wear period stated). Tannery and finish undisclosed.",
+       "sources": [
+        "https://www.savette.com/products/symmetry-pochette-in-smooth-leather",
+        "https://www.the-atlantic-pacific.com/2024/03/03/savette-bag-review/",
+        "https://theglamandglitter.com/2025/03/savette-symmetry-pochette-review"
+       ],
+       "n": 2
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec + blogger reports (brand-copy-level cap)",
+       "evidence": "Leather-lined per reviewers, made near Florence, one interior pocket. No teardown; stitch and edge method undisclosed, so held at the 3.5 cap.",
+       "sources": [
+        "https://www.savette.com/products/symmetry-pochette-in-smooth-leather",
+        "https://www.the-atlantic-pacific.com/2024/03/03/savette-bag-review/",
+        "https://theglamandglitter.com/2025/03/savette-symmetry-pochette-review",
+        "https://www.purseblog.com/opinion/i-keep-coming-back-to-the-savette-symmetry-pouch/"
+       ],
+       "n": 2
+      },
+      "Durability": {
+       "score": 3.5,
+       "basis": "anecdotal owner reports (n=2)",
+       "evidence": "One owner after six months: turnlock easy and holding up, leather wearing well. A PurseForum owner of two pochettes says the turnlock still works; one was dropped face-down and the lock picked up two scratches but still functions. Thin sample, so only half a point above neutral.",
+       "sources": [
+        "https://www.the-atlantic-pacific.com/2024/03/03/savette-bag-review/",
+        "https://forum.purseblog.com/threads/savette-neous-porto-rylan-studio.1057444"
+       ],
+       "n": 2
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample. A PurseBlog commenter had heard the clasp can sit lopsided, but did not own the bag, so it is not counted. A turnlock failure on the Symmetry 26 (a different, larger bag) is kept in red_team, not scored here.",
+       "sources": [],
+       "n": null
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.the-atlantic-pacific.com/2024/03/03/savette-bag-review/",
+       "https://forum.purseblog.com/threads/savette-neous-porto-rylan-studio.1057444",
+       "https://theglamandglitter.com/2025/03/savette-symmetry-pochette-review",
+       "https://www.purseblog.com/opinion/i-keep-coming-back-to-the-savette-symmetry-pouch/"
+      ],
+      "n": 2,
+      "defect_mentions": {
+       "lock scratched after drop (accident, not a defect)": 1
+      },
+      "defect_rates": {
+       "hardware damage": "0/2 (one accidental drop scratch excluded)"
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0,
+      "notes": "Two owners with use reports; two other reviews are first-impression. Anecdotal."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable beyond dimensions.",
+      "dimensions": "22 x 12 x 7 cm (9 x 5 x 3 in)",
+      "weight": null,
+      "weight_or_warmth": null,
+      "closure_type": "Symmetry turnlock on a front flap",
+      "closure_ease": "Owner calls the turnlock easy to use. A turnlock needs a pinch-and-twist, so test it in person if fingers are stiff.",
+      "strap_options": "Flat top handle only; no shoulder or crossbody strap",
+      "stands_on_own": null,
+      "fits_essentials": "Owner fits a continental wallet, any-size iPhone, lipstick and keys, plus an interior card pocket.",
+      "care": null,
+      "alteration": null,
+      "repair": "No published repair service found; a forum owner asking where to fix lock scratches got no answer.",
+      "where_to_try": "Neiman Marcus has listed it (PurseBlog). In-store availability not verified.",
+      "where_to_buy_online": "savette.com, Mytheresa US, Moda Operandi, Neiman Marcus",
+      "returns": "savette.com: 14 days from delivery, unused and undamaged, US orders only (international orders not returnable); start by emailing the brand; report defects within 3 business days. Final-sale terms not stated. Mytheresa US: 30 days from receipt, unworn with tags, boxes and dust bags; one prepaid label per order; Final Sale and customised items cannot be returned.",
+      "caveat": "Hand-carry only: no strap, so it suits someone who carries a bag in hand or under the arm.",
+      "sources": [
+       "https://www.savette.com/products/symmetry-pochette-in-smooth-leather",
+       "https://www.the-atlantic-pacific.com/2024/03/03/savette-bag-review/",
+       "https://www.purseblog.com/opinion/i-keep-coming-back-to-the-savette-symmetry-pouch/",
+       "https://forum.purseblog.com/threads/savette-neous-porto-rylan-studio.1057444",
+       "https://www.savette.com/policies/refund-policy",
+       "https://www.mytheresa.com/us/en/customer-care/returns-exchanges",
+       "https://www.mytheresa.com/us/en/women/designers/savette"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 85,
+     "quality_score_0_5": 3.5,
+     "sources": [
+      "https://forum.purseblog.com/threads/savette-neous-porto-rylan-studio.1057444",
+      "https://theglamandglitter.com/2025/03/savette-symmetry-pochette-review",
+      "https://www.mytheresa.com/us/en/customer-care/returns-exchanges",
+      "https://www.mytheresa.com/us/en/women/designers/savette",
+      "https://www.purseblog.com/opinion/i-keep-coming-back-to-the-savette-symmetry-pouch/",
+      "https://www.savette.com/policies/refund-policy",
+      "https://www.savette.com/products/symmetry-pochette-in-smooth-leather",
+      "https://www.the-atlantic-pacific.com/2024/03/03/savette-bag-review/"
+     ]
+    },
+    {
+     "name": "Small Tondo Hobo in milled or smooth calf",
+     "why_core": "The Tondo is the brand's original signature shape (Net-a-Porter's Porter calls it the original silhouette); the Small in calf is the leather size sold at full price on savette.com today (no regular size was found in the feed).",
+     "price_usd": 1590,
+     "price_source": "https://www.savette.com/products.json?limit=250 | savette.com US $1,590 for Small Tondo Hobo in milled or smooth calf; Large in milled leather $1,990 (https://www.savette.com/collections/all). Checked 2026-12-01.",
+     "spec_sheet": {
+      "composition": "100% calf (brand)",
+      "lining": "Micro suede per brand feed; Liberty lists suede",
+      "hardware": "Tondo magnetic lock",
+      "mill": "unknown",
+      "made_in": "Italy (Liberty London listing)",
+      "construction": "Curved flap hobo, magnetic lock, one interior pocket, adjustable shoulder strap; 27 x 21 x 4 cm",
+      "disclosure": 1,
+      "sources": [
+       "https://www.savette.com/products.json?limit=250",
+       "https://libertylondon.com/uk/small-tondo-leather-hobo-bag-000820881.html",
+       "https://www.net-a-porter.com/en-gb/porter/article-7f1889138bb4fe43/fashion/savettejuly2023"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3,
+       "basis": "spec only",
+       "evidence": "Calf is disclosed; no owner or tester evidence on how this leather wears, so held at neutral.",
+       "sources": [
+        "https://www.savette.com/products.json?limit=250",
+        "https://libertylondon.com/uk/small-tondo-leather-hobo-bag-000820881.html"
+       ],
+       "n": 0
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec only",
+       "evidence": "Microsuede (synthetic) lining per brand feed, which is a step below the Pochette's leather lining; Italian made; magnetic lock. No hands-on evidence.",
+       "sources": [
+        "https://www.savette.com/products.json?limit=250",
+        "https://libertylondon.com/uk/small-tondo-leather-hobo-bag-000820881.html"
+       ],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or resale-condition evidence found for the Tondo in leather.",
+       "sources": [],
+       "n": null
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence.",
+       "sources": [],
+       "n": null
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "An Editorialist Tondo review page returned no readable content."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable beyond dimensions.",
+      "dimensions": "27 x 21 x 4 cm (10.5 x 8 x 1.5 in)",
+      "weight": null,
+      "weight_or_warmth": null,
+      "closure_type": "Magnetic lock under a curved flap",
+      "closure_ease": "Magnetic closures are generally the easiest for stiff fingers (inferred from mechanism, not owner reports).",
+      "strap_options": "Adjustable shoulder strap; no top handle; drop not published",
+      "stands_on_own": null,
+      "fits_essentials": "Not published. At 4 cm deep it is very slim: expect phone and card case, not a full wallet plus glasses case (inferred from dimensions).",
+      "care": null,
+      "alteration": null,
+      "repair": "No published repair service found.",
+      "where_to_try": null,
+      "where_to_buy_online": "savette.com; Mytheresa US carries the Large Tondo in suede",
+      "returns": "savette.com: 14 days from delivery, unused, US orders only; final-sale terms not stated. Mytheresa US: 30 days from receipt, unworn with tags, boxes and dust bags; one prepaid label per order; Final Sale and customised items cannot be returned.",
+      "caveat": "Very slim body: lovely line, but check that your everyday kit fits before buying.",
+      "sources": [
+       "https://www.savette.com/products.json?limit=250",
+       "https://libertylondon.com/uk/small-tondo-leather-hobo-bag-000820881.html",
+       "https://www.savette.com/policies/refund-policy",
+       "https://www.mytheresa.com/us/en/customer-care/returns-exchanges",
+       "https://www.mytheresa.com/us/en/women/designers/savette"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.0,
+     "sources": [
+      "https://libertylondon.com/uk/small-tondo-leather-hobo-bag-000820881.html",
+      "https://www.mytheresa.com/us/en/customer-care/returns-exchanges",
+      "https://www.mytheresa.com/us/en/women/designers/savette",
+      "https://www.net-a-porter.com/en-gb/porter/article-7f1889138bb4fe43/fashion/savettejuly2023",
+      "https://www.savette.com/policies/refund-policy",
+      "https://www.savette.com/products.json?limit=250"
+     ]
+    }
+   ],
+   "brand_quality_note": "The Symmetry Pochette has the better spec (leather lining) and the only owner reports, both positive over months. The Small Tondo rests on spec alone and uses a microsuede lining. Buy the Pochette if a hand-carried bag suits you.",
+   "brand_quality_score_0_5": 3.25,
+   "piece_spread": 0.5,
+   "pieces_in_brand_mean": 2,
+   "desirability": {
+    "brand": "Savette",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 5.5,
+    "insider_score": 6.5,
+    "fullprice_score": 7,
+    "staying_power": 3,
+    "since_year": 2020,
+    "since_year_source": "Founded 2020 by Amy Zurek (Net-a-Porter Porter feature, July 2023)",
+    "taste_score": 9,
+    "taste_penalty": 0,
+    "score": null,
+    "score_excl_resale_normalized": 6.16,
+    "evidence": {
+     "resale": {
+      "note": "No resale market data found; resale dropped for all five brands in this list.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Stocked at Net-a-Porter, Mytheresa US (49 bag styles listed), Moda Operandi, Neiman Marcus, Liberty and Selfridges. No sell-through, waitlist or revenue data found.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/savette",
+       "https://www.net-a-porter.com/en-gb/porter/article-7f1889138bb4fe43/fashion/savettejuly2023",
+       "https://www.purseblog.com/opinion/i-keep-coming-back-to-the-savette-symmetry-pouch/"
+      ]
+     },
+     "insider": {
+      "note": "Repeated PurseBlog coverage (brand to watch, two opinion pieces); Net-a-Porter Porter feature; founder came from The Row and Khaite.",
+      "sources": [
+       "https://www.purseblog.com/opinion/i-keep-coming-back-to-the-savette-symmetry-pouch/",
+       "https://www.purseblog.com/introducing/brand-to-watch-savette-new-york/",
+       "https://www.net-a-porter.com/en-gb/porter/article-7f1889138bb4fe43/fashion/savettejuly2023"
+      ]
+     },
+     "fullprice": {
+      "note": "Checked 2026-12-01 (Cyber Monday week): Mytheresa US showed none of 49 Savette bags marked down. savette.com had a few suede colourways and one smooth Florence on markdown (about 30% off). No outlet found.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/savette",
+       "https://www.savette.com/collections/all"
+      ]
+     },
+     "taste": {
+      "note": "Logo is a foil stamp hidden under the flap; the turnlock is the only signature, legible to insiders.",
+      "sources": [
+       "https://www.the-atlantic-pacific.com/2024/03/03/savette-bag-review/"
+      ]
+     },
+     "staying_power": {
+      "note": "Brand is six years old; too young to judge staying power.",
+      "sources": [
+       "https://www.net-a-porter.com/en-gb/porter/article-7f1889138bb4fe43/fashion/savettejuly2023"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "desirability_source": "this job (handbags_under, 2026-12-01)",
+   "red_team": "Evidence is thin (two owners for the Pochette, none for the Tondo). One PurseForum owner reports a Symmetry 26 turnlock that stopped closing properly after a few months; that is a different, larger bag, so it is not scored here, but the same lock family is used. No published repair service. savette.com and the shipping/returns page partly blocked automated access.",
+   "positive_evidence": [
+    "Six-month owner: leather durable, turnlock easy and holding up",
+    "Leather-lined at $1,390",
+    "Full price held at Mytheresa during Cyber Monday week"
+   ],
+   "confidence": "low",
+   "status": "ranked"
+  },
+  {
+   "brand": "DeMellier",
+   "pieces": [
+    {
+     "name": "The Midi New York in small-grain calf",
+     "why_core": "The New York is the bag that made the brand (it went viral and is called a consistent best-seller); the Midi is the everyday size most owners discuss and is stocked at Net-a-Porter and Mytheresa.",
+     "price_usd": 625,
+     "price_source": "https://net-a-porter.com/en-us/shop/product/demellier/bags/tote-bags/new-york-midi-textured-leather-tote/1647597314673295 | Net-a-Porter US $625 (textured leather, sold out); Mytheresa US $625 for black leather Midi (https://www.mytheresa.com/us/en/women/designers/demellier); demellierlondon.com US price not readable (site blocked automated fetch). Checked 2026-12-01.",
+     "spec_sheet": {
+      "composition": "Cow leather (small grain), from Italian LWG-certified tanneries (brand)",
+      "lining": "Black cotton, 70% cotton 30% recycled cotton (brand)",
+      "hardware": "Gold-plated; metal feet",
+      "mill": "Italian LWG gold/silver-rated tanneries (unnamed)",
+      "made_in": "Brand: family-run factories in Europe, site meta says Spain; Mytheresa lists the suede Midi as made in Bulgaria",
+      "construction": "Trapeze tote with tubular handles, central internal magnet, side snaps, one zip pocket, metal feet",
+      "disclosure": 2,
+      "sources": [
+       "https://demellierlondon.com/products/the-midi-new-york-olive-small-grain-ecru-stitching",
+       "https://www.demellierlondon.com/pages/faqs",
+       "https://www.mytheresa.com/us/en/women/demellier-new-york-midi-suede-top-handle-bag-brown-p01206394"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 2.5,
+       "basis": "owner and trial reports across New York sizes (n=9), leather comments only",
+       "evidence": "Three PurseForum members who tried the Midi and returned it called the leather stiff or plasticky; a full-size owner also found it a little plasticky but kept it. On Mumsnet two suede Midi owners praise the quality, and a full-size reviewer says the small grain hides scratches. Leather complaints are counted across sizes because the hide is the same; size complaints are not.",
+       "sources": [
+        "https://forum.purseblog.com/threads/demellier-of-london.1001010/page-10",
+        "https://www.mumsnet.com/talk/style_and_beauty/5348979-demellier-new-york-bag",
+        "https://www.the-atlantic-pacific.com/2024/01/14/demellier-new-york-tote-review/"
+       ],
+       "n": 9
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec + owner impressions",
+       "evidence": "Cotton lining, gold-plated hardware, metal feet; owners describe it as sturdy and well constructed. No teardown. Country of make is inconsistent between the brand and Mytheresa.",
+       "sources": [
+        "https://demellierlondon.com/products/the-midi-new-york-olive-small-grain-ecru-stitching",
+        "https://www.mumsnet.com/talk/style_and_beauty/5348979-demellier-new-york-bag",
+        "https://forum.purseblog.com/threads/demellier-of-london.1001010/page-10",
+        "https://www.mytheresa.com/us/en/women/demellier-new-york-midi-suede-top-handle-bag-brown-p01206394"
+       ],
+       "n": 4
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No long-term (6+ month) owner reports for the Midi found.",
+       "sources": [],
+       "n": null
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC defect reports found, but silence on a small sample is not scored.",
+       "sources": [],
+       "n": null
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://forum.purseblog.com/threads/demellier-of-london.1001010/page-10",
+       "https://www.mumsnet.com/talk/style_and_beauty/5348979-demellier-new-york-bag",
+       "https://www.the-atlantic-pacific.com/2024/01/14/demellier-new-york-tote-review/"
+      ],
+      "n": 9,
+      "defect_mentions": {
+       "leather stiff or plasticky": 4,
+       "holds less than it looks (Midi)": 2,
+       "crossbody strap attaches to the flaps (design)": 1
+      },
+      "defect_rates": {
+       "leather stiff/plasticky": "4/9 (44%)"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Midi: 4 owners, 3 who tried and returned. Full-size New York: 2 owners (leather comments only). Mumsnet large-size owner's capacity complaint excluded as size-specific."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable beyond dimensions.",
+      "dimensions": "Opening 48 cm, base 22 cm, height 22 cm, depth 15 cm",
+      "weight": "860 g (brand): on the heavy side for its size",
+      "weight_or_warmth": null,
+      "closure_type": "Central internal magnet plus side snaps; open-feeling top",
+      "closure_ease": "Magnet is easy for hands; not a secure zip top.",
+      "strap_options": "Tubular top handles (12 cm drop per brand; 33 cm handle length per Mytheresa) plus detachable adjustable crossbody strap",
+      "stands_on_own": "Yes, on metal feet with a flat base",
+      "fits_essentials": "Brand: fits an 11-inch iPad, not a 13-inch device. Owners say it holds less than it looks.",
+      "care": null,
+      "alteration": null,
+      "repair": "DeMellier advertises free lifetime repairs; terms not readable (page blocked).",
+      "where_to_try": "Bloomingdale's lists DeMellier (Midi Montreal); in-store stock not verified.",
+      "where_to_buy_online": "demellierlondon.com (US store), Mytheresa US, Net-a-Porter",
+      "returns": "DeMellier: 28 days, unused with hardware film still on and original packaging; free returns; personalised items final; refund only (re-order to exchange); orders 10 Nov to 15 Dec 2026 can be returned until 16 Jan 2027. Mytheresa US: 30 days from receipt, unworn with tags, boxes and dust bags; one prepaid label per order; Final Sale and customised items cannot be returned.",
+      "caveat": "Try it in hand first: several people sent it back because the leather felt stiff and plasticky.",
+      "sources": [
+       "https://demellierlondon.com/products/the-midi-new-york-olive-small-grain-ecru-stitching",
+       "https://forum.purseblog.com/threads/demellier-of-london.1001010/page-10",
+       "https://www.mumsnet.com/talk/style_and_beauty/5348979-demellier-new-york-bag",
+       "https://www.mytheresa.com/us/en/women/demellier-new-york-midi-suede-top-handle-bag-brown-p01206394",
+       "https://www.demellierlondon.com/pages/returns",
+       "https://www.demellierlondon.com/pages/faqs",
+       "https://www.mytheresa.com/us/en/customer-care/returns-exchanges"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 2.73,
+     "sources": [
+      "https://demellierlondon.com/products/the-midi-new-york-olive-small-grain-ecru-stitching",
+      "https://forum.purseblog.com/threads/demellier-of-london.1001010/page-10",
+      "https://www.demellierlondon.com/pages/faqs",
+      "https://www.demellierlondon.com/pages/returns",
+      "https://www.mumsnet.com/talk/style_and_beauty/5348979-demellier-new-york-bag",
+      "https://www.mytheresa.com/us/en/customer-care/returns-exchanges",
+      "https://www.mytheresa.com/us/en/women/demellier-new-york-midi-suede-top-handle-bag-brown-p01206394",
+      "https://www.the-atlantic-pacific.com/2024/01/14/demellier-new-york-tote-review/"
+     ]
+    },
+    {
+     "name": "The Montreal in smooth calf",
+     "why_core": "DeMellier's long-running structured top-handle bag with the gold bar lock; the Nano version is worn by the Princess of Wales, which keeps the line in demand.",
+     "price_usd": null,
+     "price_source": "Not verified. demellierlondon.com did not show a price to automated fetch (https://www.demellierlondon.com/products/the-montreal-black-smooth). A May 2026 resale listing says the seller paid GBP 440 in the UK (https://baguseek.com/products/demellier-montreal-beige-FVJLfL3mPy); an undated review site lists $575-595 (https://www.honestbrandreviews.com/?p=67136). Well under $2,500 on any reading. Checked 2026-12-01.",
+     "spec_sheet": {
+      "composition": "Cow leather sourced in Italy and Spain, LWG-certified suppliers (brand)",
+      "lining": "Black cotton",
+      "hardware": "Gold lock and hardware",
+      "mill": "unknown (LWG-certified Italian and Spanish tanneries)",
+      "made_in": "Spain (family-owned factory in southern Spain, per brand)",
+      "construction": "Structured top-handle bag, rigid tubular handle (9 cm drop), adjustable strap 111-131 cm; 31 x 19 x 16 cm",
+      "disclosure": 2,
+      "sources": [
+       "https://www.demellierlondon.com/products/the-montreal-black-smooth"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3,
+       "basis": "spec only",
+       "evidence": "Cow leather from LWG-certified Italian and Spanish tanneries; no owner evidence on the regular-size smooth calf.",
+       "sources": [
+        "https://www.demellierlondon.com/products/the-montreal-black-smooth"
+       ],
+       "n": 0
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec + 1 owner (Nano size)",
+       "evidence": "Cotton lining, rigid handle, Spanish make. One Nano owner calls it well made. Brand-copy level, no teardown.",
+       "sources": [
+        "https://www.demellierlondon.com/products/the-montreal-black-smooth",
+        "https://forum.purseblog.com/threads/demellier-of-london.1001010/page-10"
+       ],
+       "n": 1
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner wear reports found for the Montreal.",
+       "sources": [],
+       "n": null
+      },
+      "Finishing and consistency": {
+       "score": 2.5,
+       "basis": "anecdotal (n=1, Nano size)",
+       "evidence": "The one Nano owner says the strap and its hardware feel cheap. Single report, so only half a point below neutral.",
+       "sources": [
+        "https://forum.purseblog.com/threads/demellier-of-london.1001010/page-10"
+       ],
+       "n": 1
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://forum.purseblog.com/threads/demellier-of-london.1001010/page-10"
+      ],
+      "n": 1,
+      "defect_mentions": {
+       "strap and strap hardware feel cheap": 1,
+       "tilts forward when empty (Nano, design)": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Only owner report is for the Nano in lizard-effect leather, bought secondhand. Rent the Runway shows 3 ratings (4.5) for the Nano with no text."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable beyond dimensions.",
+      "dimensions": "31 x 19 x 16 cm (12 x 7.5 x 6 in)",
+      "weight": "810 g (brand)",
+      "weight_or_warmth": null,
+      "closure_type": "Gold bar lock on the flap",
+      "closure_ease": "Mechanism not described by the brand or owners; test in person.",
+      "strap_options": "Rigid top handle plus adjustable shoulder/crossbody strap (111-131 cm)",
+      "stands_on_own": "Structured body; a Nano owner says the heavy clasp tips it forward when empty",
+      "fits_essentials": "Brand: fits a 10.2-10.5 inch iPad; just about an 11-inch iPad Pro.",
+      "care": null,
+      "alteration": null,
+      "repair": "DeMellier advertises free lifetime repairs; terms not readable.",
+      "where_to_try": "Bloomingdale's lists the Midi Montreal; in-store stock not verified.",
+      "where_to_buy_online": "demellierlondon.com (US store); Bloomingdale's (Midi)",
+      "returns": "DeMellier: 28 days, unused with hardware film on and original packaging; free returns; personalised items final; orders 10 Nov to 15 Dec 2026 returnable until 16 Jan 2027.",
+      "caveat": "Price and wear record are both unverified; buy direct so the 28-day return and lifetime repair apply.",
+      "sources": [
+       "https://www.demellierlondon.com/products/the-montreal-black-smooth",
+       "https://forum.purseblog.com/threads/demellier-of-london.1001010/page-10",
+       "https://www.demellierlondon.com/pages/returns",
+       "https://www.renttherunway.com/shop/designers/demellier/black_nano_montreal_bag"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 80,
+     "quality_score_0_5": 2.91,
+     "sources": [
+      "https://forum.purseblog.com/threads/demellier-of-london.1001010/page-10",
+      "https://www.demellierlondon.com/pages/returns",
+      "https://www.demellierlondon.com/products/the-montreal-black-smooth",
+      "https://www.renttherunway.com/shop/designers/demellier/black_nano_montreal_bag"
+     ]
+    }
+   ],
+   "brand_quality_note": "Priced far below the rest of this list, and it shows in the leather: 4 of 9 people who handled the New York called it stiff or plasticky. Construction is sound for the price. The Montreal rests on spec plus one Nano owner. Buy for value and royal-adjacent style, not for leather.",
+   "brand_quality_score_0_5": 2.82,
+   "piece_spread": 0.18,
+   "pieces_in_brand_mean": 2,
+   "desirability": {
+    "brand": "DeMellier",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 4.5,
+    "insider_score": 3.5,
+    "fullprice_score": 3,
+    "staying_power": 4,
+    "since_year": null,
+    "since_year_source": "Not verified this pass",
+    "taste_score": 7,
+    "taste_penalty": 0,
+    "score": null,
+    "score_excl_resale_normalized": 4.22,
+    "evidence": {
+     "resale": {
+      "note": "No resale data; resale dropped for all brands in this list.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Stocked at Net-a-Porter, Mytheresa (about 45 styles), Bloomingdale's, Harrods, Liberty. Princess of Wales wears the Nano Montreal and Mini Hudson; Who What Wear calls the Stockholm a sell-out (no figures).",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/demellier",
+       "https://www.womanandhome.com/fashion/best-demellier-bags/",
+       "https://www.whowhatwear.com/uk/fashion/luxury/demellier-stockholm-bag"
+      ]
+     },
+     "insider": {
+      "note": "Mainstream royal-approved and affordable-luxury coverage; little specialist or forum enthusiasm, and forum members compare it unfavourably on leather.",
+      "sources": [
+       "https://www.womanandhome.com/fashion/best-demellier-bags/",
+       "https://forum.purseblog.com/threads/demellier-of-london.1001010/page-10"
+      ]
+     },
+     "fullprice": {
+      "note": "Checked 2026-12-01 (Cyber Monday week): Mytheresa had roughly 20 of 45 DeMellier styles at 20-40% off; Woman and Home reports summer sales near 40% and Black Friday about 20%; Luisaviaroma had the Nano Montreal at 40% off.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/demellier",
+       "https://www.womanandhome.com/fashion/best-demellier-bags/",
+       "https://www.luisaviaroma.com/en-us/p/demellier/women/79I-Z7J043"
+      ]
+     },
+     "taste": {
+      "note": "Small gold-foil logo; the Montreal's large gold bar lock is the most visible signature.",
+      "sources": [
+       "https://www.the-atlantic-pacific.com/2024/01/14/demellier-new-york-tote-review/",
+       "https://natalieyerger.com/demellier-bag-review"
+      ]
+     },
+     "staying_power": {
+      "note": "New York called a consistent best-seller; brand age not verified.",
+      "sources": [
+       "https://www.whowhatwear.com/uk/fashion/luxury/demellier-stockholm-bag"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "desirability_source": "this job (handbags_under, 2026-12-01)",
+   "red_team": "No long-term wear reports for either bag. Country of make is inconsistent (brand says Spain; Mytheresa lists Bulgaria for a suede Midi). Montreal US price could not be verified; brand site blocked most automated fetches. A Trustpilot figure (4.3/5, 17% Bad, n=60) seen in a review aggregator was not checked at source.",
+   "positive_evidence": [
+    "Owners call the New York sturdy and well constructed",
+    "Free lifetime repairs advertised",
+    "Free 28-day returns, extended for the holidays"
+   ],
+   "confidence": "low",
+   "status": "ranked"
+  },
+  {
+   "brand": "Mulberry",
+   "pieces": [
+    {
+     "name": "Bayswater in Heavy Grain leather",
+     "why_core": "Mulberry's defining bag since 2003 and still its headline icon; made in the brand's own Somerset factories.",
+     "price_usd": 1695,
+     "price_source": "https://www.mulberry.com/us/shop/women/bags/bayswater-mulberry-green-heavy-grain | mulberry.com US $1,695 (Heavy Grain); Nordstrom $1,695 (https://www.nordstrom.com/s/bayswater-leather-satchel/5894437?page=2). Checked 2026-12-01.",
+     "spec_sheet": {
+      "composition": "Heavy Grain bovine leather from an LWG Gold tannery in Germany (brand). Nordstrom describes it as Italian calfskin: conflict noted.",
+      "lining": "Unlined (current Heavy Grain version; older versions had suede, newer some microfibre per owners)",
+      "hardware": "Soft-gold finish, Postman's Lock, protective metal feet",
+      "mill": "German partner tannery, LWG Gold (unnamed)",
+      "made_in": "England: The Rookery and The Willows, Somerset (brand Bayswater page; Nordstrom lists UK)",
+      "construction": "Structured satchel with adjustable belted sides, one zip and two slip pockets, 10.5 x 14.25 x 6.5 in, 6 in handle drop",
+      "disclosure": 3,
+      "sources": [
+       "https://www.mulberry.com/us/shop/women/bags/bayswater-mulberry-green-heavy-grain",
+       "https://www.mulberry.com/bh/shop/sustainable-icons/bayswater-mulberry-green-heavy-grain",
+       "https://www.mulberry.com/neu/information/bayswater-collection",
+       "https://www.nordstrom.com/s/bayswater-leather-satchel/5894437?page=2",
+       "https://www.mumsnet.com/talk/style_and_beauty/5509408-mulberry-bayswater-views-and-tips"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 4,
+       "basis": "owner reports (n=25 across Mumsnet and Nordstrom), several long-term",
+       "evidence": "Nordstrom reviewers praise the soft, attractive leather; long-term Mumsnet owners report bags still good after 10 and 18 years and say it looks better with age. One owner felt hers looked worn and sold it back. Tannery disclosure noted, not scored.",
+       "sources": [
+        "https://www.nordstrom.com/s/bayswater-leather-satchel/5894437?page=2",
+        "https://www.mumsnet.com/talk/style_and_beauty/5509408-mulberry-bayswater-views-and-tips",
+        "https://www.mulberry.com/us/shop/women/bags/bayswater-mulberry-green-heavy-grain"
+       ],
+       "n": 25
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec + owner reports",
+       "evidence": "Made in Mulberry's own Somerset factories with metal feet and a belted gusset. The current Heavy Grain is unlined, a simpler build than the older suede-lined bags, and owners note the lining has been downgraded over time. One Nordstrom reviewer's hardware came off after five months.",
+       "sources": [
+        "https://www.mulberry.com/neu/information/bayswater-collection",
+        "https://www.mulberry.com/us/shop/women/bags/bayswater-mulberry-green-heavy-grain",
+        "https://www.mumsnet.com/talk/style_and_beauty/5509408-mulberry-bayswater-views-and-tips",
+        "https://www.nordstrom.com/s/bayswater-leather-satchel/5894437?page=2"
+       ],
+       "n": 25
+      },
+      "Durability": {
+       "score": 4,
+       "basis": "long-term owner reports (4 with multi-year use) within n=25",
+       "evidence": "Three long-term owners positive (about 18 years, 10+ years, 'for years'); one negative (leather looked worn, sold). Short-term hardware failure 1 of 11 Nordstrom reviews.",
+       "sources": [
+        "https://www.mumsnet.com/talk/style_and_beauty/5509408-mulberry-bayswater-views-and-tips",
+        "https://www.nordstrom.com/s/bayswater-leather-satchel/5894437?page=2"
+       ],
+       "n": 25
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "retailer reviews (n=11)",
+       "evidence": "One hardware-detachment complaint in 11 Nordstrom reviews (9%), and customer service was unhelpful on parts; no stitching or edge complaints. Rate is a single event in a small sample.",
+       "sources": [
+        "https://www.nordstrom.com/s/bayswater-leather-satchel/5894437?page=2"
+       ],
+       "n": 11
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.nordstrom.com/s/bayswater-leather-satchel/5894437?page=2",
+       "https://www.mumsnet.com/talk/style_and_beauty/5509408-mulberry-bayswater-views-and-tips"
+      ],
+      "n": 25,
+      "defect_mentions": {
+       "too heavy (design)": 6,
+       "hardware came off": 1,
+       "leather looked worn over time": 1,
+       "two-handed closure impractical (design)": 2
+      },
+      "defect_rates": {
+       "hardware failure": "1/11 Nordstrom (9%)",
+       "too heavy": "about 6/25 (24%), design not defect"
+      },
+      "long_term_positive": 3,
+      "long_term_negative": 1,
+      "notes": "Nordstrom: 11 reviews, 4.4/5. Mumsnet: 14 owners, 6 positive, 4 mixed, 4 negative (mostly weight and practicality)."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable beyond dimensions.",
+      "dimensions": "10.5 H x 14.25 W x 6.5 D in; 6 in handle drop",
+      "weight": "Heavy. Nordstrom lists 2.64 lb (about 1.2 kg); Mulberry's page says about 0.5 kg. Owners repeatedly call it heavy when full.",
+      "weight_or_warmth": null,
+      "closure_type": "Postman's Lock (turn-lock on a strap over the flap)",
+      "closure_ease": "Owners say it takes two hands to open and close, awkward on the move.",
+      "strap_options": "Two top handles; carry in hand, crook of arm or on the shoulder; no crossbody strap",
+      "stands_on_own": "Yes, structured with metal feet",
+      "fits_essentials": "Owners: fits an iPad easily; a small laptop is a squeeze for some.",
+      "care": "Mulberry: wipe water off at once with paper towel, stuff loosely with paper and air dry; keep away from rough or sharp surfaces. No cleaning service.",
+      "alteration": null,
+      "repair": "Mulberry repairs in Somerset: free within the 12-month guarantee (shipping aside), paid afterwards; book through a US store or US customer care; simple fixes about 2 weeks after quote, complex up to 12 weeks.",
+      "where_to_try": "Mulberry US stores (named in the repair process); Nordstrom stocks online.",
+      "where_to_buy_online": "mulberry.com/us, Nordstrom",
+      "returns": "mulberry.com US: free returns within 30 days for full-price items, 14 days for sale items; perfect condition in original packaging; monogrammed items cannot be returned; UPS label via customer care; refund to original payment. Nordstrom: policy not checked this pass.",
+      "caveat": "Beautiful leather that lasts decades, but it is heavy and the lock needs two hands.",
+      "sources": [
+       "https://www.mulberry.com/us/shop/women/bags/bayswater-mulberry-green-heavy-grain",
+       "https://www.nordstrom.com/s/bayswater-leather-satchel/5894437?page=2",
+       "https://www.mumsnet.com/talk/style_and_beauty/5509408-mulberry-bayswater-views-and-tips",
+       "https://www.mulberry.com/customer-services/care-and-repairs",
+       "https://www.mulberry.com/us/customer-services/returns"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 100,
+     "quality_score_0_5": 3.77,
+     "sources": [
+      "https://www.mulberry.com/bh/shop/sustainable-icons/bayswater-mulberry-green-heavy-grain",
+      "https://www.mulberry.com/customer-services/care-and-repairs",
+      "https://www.mulberry.com/neu/information/bayswater-collection",
+      "https://www.mulberry.com/us/customer-services/returns",
+      "https://www.mulberry.com/us/shop/women/bags/bayswater-mulberry-green-heavy-grain",
+      "https://www.mumsnet.com/talk/style_and_beauty/5509408-mulberry-bayswater-views-and-tips",
+      "https://www.nordstrom.com/s/bayswater-leather-satchel/5894437?page=2"
+     ]
+    },
+    {
+     "name": "Lily in Glossy Goat",
+     "why_core": "Mulberry's long-running small chain shoulder bag and the model most discussed by current owners on PurseForum; sold every season in Glossy Goat.",
+     "price_usd": 1495,
+     "price_source": "https://www.mulberry.com/us/shop/bags/shoulder-bags/lily-black-glossy-goat | mulberry.com US $1,495 (regular Lily, Black Glossy Goat). Checked 2026-12-01.",
+     "spec_sheet": {
+      "composition": "Glossy Goat: goatskin with embossed grain, lightly finished (brand)",
+      "lining": "Microfibre",
+      "hardware": "Soft-gold finish, Postman's Lock, internal metal fob, hanging padlock fob",
+      "mill": "unknown",
+      "made_in": "Not stated (Mulberry makes about half its bags in Somerset; Lily origin unconfirmed)",
+      "construction": "Small flap bag, woven leather-and-chain strap worn short or long, one zip pocket; 6.75 x 8.25 x 3.5 in",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mulberry.com/us/shop/bags/shoulder-bags/lily-black-glossy-goat",
+       "https://www.johnlewis.com/mulberry-lily-glossy-goat-shoulder-bag/black/p2447360",
+       "https://www.mulberry.com/ca-en/investor-relations/company-profile"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "spec + resale condition (n=2, Medium size) + 1 long-term owner",
+       "evidence": "Lightly finished goatskin is a forgiving, scratch-resistant choice. Two Medium Lilies resold in Excellent condition, with minor marks. A PurseForum owner reports a patent Lily held up well over about 8 years (patent is a different finish).",
+       "sources": [
+        "https://www.mulberry.com/us/shop/bags/shoulder-bags/lily-black-glossy-goat",
+        "https://www.fashionphile.com/products/mulberry-glossy-goat-medium-lily-black-1935898",
+        "https://www.fashionphile.com/products/mulberry-glossy-goatskin-medium-lily-black-1497258",
+        "https://forum.purseblog.com/threads/where-have-all-the-mulberry-buyers-gone.1040961/page-5"
+       ],
+       "n": 3
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec only",
+       "evidence": "Microfibre lining and chain strap; country of make not stated. Brand copy only.",
+       "sources": [
+        "https://www.mulberry.com/us/shop/bags/shoulder-bags/lily-black-glossy-goat",
+        "https://www.johnlewis.com/mulberry-lily-glossy-goat-shoulder-bag/black/p2447360"
+       ],
+       "n": 0
+      },
+      "Durability": {
+       "score": 3.5,
+       "basis": "anecdotal (n=3)",
+       "evidence": "One 8-year owner positive; two resale examples Excellent with light marks and hardware scratches. Small sample, half a point above neutral.",
+       "sources": [
+        "https://forum.purseblog.com/threads/where-have-all-the-mulberry-buyers-gone.1040961/page-5",
+        "https://www.fashionphile.com/products/mulberry-glossy-goat-medium-lily-black-1935898",
+        "https://www.fashionphile.com/products/mulberry-glossy-goatskin-medium-lily-black-1497258"
+       ],
+       "n": 3
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC evidence found.",
+       "sources": [],
+       "n": null
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://forum.purseblog.com/threads/where-have-all-the-mulberry-buyers-gone.1040961/page-5",
+       "https://www.fashionphile.com/products/mulberry-glossy-goat-medium-lily-black-1935898",
+       "https://www.fashionphile.com/products/mulberry-glossy-goatskin-medium-lily-black-1497258"
+      ],
+      "n": 3,
+      "defect_mentions": {
+       "chain digs into shoulder when full (Medium, design)": 1,
+       "hardware scratches on resale": 2
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0,
+      "notes": "John Lewis page had no reviews. A forum poster says the regular Lily barely fits everyday items."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable beyond dimensions.",
+      "dimensions": "6.75 H x 8.25 W x 3.5 D in; short drop 11.5 in, long strap 46.75 in",
+      "weight": "About 0.25 kg (brand): light",
+      "weight_or_warmth": null,
+      "closure_type": "Postman's Lock on a flap",
+      "closure_ease": "Turn-lock on a small bag; fiddly for stiff fingers (inferred from mechanism).",
+      "strap_options": "Fixed woven leather-and-chain strap, worn short on the shoulder or long crossbody",
+      "stands_on_own": null,
+      "fits_essentials": "Small: phone, card holder, keys. A forum owner says the regular barely fits everyday items; the Medium is the everyday size.",
+      "care": "Mulberry general advice: blot water immediately, air dry stuffed with paper.",
+      "alteration": null,
+      "repair": "Mulberry Somerset repair service: free in the 12-month guarantee, paid afterwards; book via US store or customer care.",
+      "where_to_try": "Mulberry US stores",
+      "where_to_buy_online": "mulberry.com/us",
+      "returns": "mulberry.com US: free returns within 30 days for full-price items, 14 days for sale items; perfect condition in original packaging; monogrammed items cannot be returned; UPS label via customer care; refund to original payment.",
+      "caveat": "Pretty and light, but the regular size holds little and the chain can dig in when full.",
+      "sources": [
+       "https://www.mulberry.com/us/shop/bags/shoulder-bags/lily-black-glossy-goat",
+       "https://forum.purseblog.com/threads/where-have-all-the-mulberry-buyers-gone.1040961/page-5",
+       "https://www.mulberry.com/customer-services/care-and-repairs",
+       "https://www.mulberry.com/us/customer-services/returns"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 85,
+     "quality_score_0_5": 3.32,
+     "sources": [
+      "https://forum.purseblog.com/threads/where-have-all-the-mulberry-buyers-gone.1040961/page-5",
+      "https://www.fashionphile.com/products/mulberry-glossy-goat-medium-lily-black-1935898",
+      "https://www.fashionphile.com/products/mulberry-glossy-goatskin-medium-lily-black-1497258",
+      "https://www.johnlewis.com/mulberry-lily-glossy-goat-shoulder-bag/black/p2447360",
+      "https://www.mulberry.com/ca-en/investor-relations/company-profile",
+      "https://www.mulberry.com/customer-services/care-and-repairs",
+      "https://www.mulberry.com/us/customer-services/returns",
+      "https://www.mulberry.com/us/shop/bags/shoulder-bags/lily-black-glossy-goat"
+     ]
+    }
+   ],
+   "brand_quality_note": "The Bayswater is the best-evidenced bag in this list: owners report it wearing well for 10 to 18 years, made in Mulberry's own Somerset factories. The weight and two-handed lock are the real drawbacks. The Lily is a lighter, smaller choice with thinner evidence.",
+   "brand_quality_score_0_5": 3.54,
+   "piece_spread": 0.45,
+   "pieces_in_brand_mean": 2,
+   "desirability": {
+    "brand": "Mulberry",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 3.5,
+    "insider_score": 3.5,
+    "fullprice_score": 3,
+    "staying_power": 8,
+    "since_year": 1971,
+    "since_year_source": "Founded 1971 in Somerset; Bayswater launched 2003 (Mulberry company profile)",
+    "taste_score": 6,
+    "taste_penalty": 0,
+    "score": null,
+    "score_excl_resale_normalized": 4.28,
+    "evidence": {
+     "resale": {
+      "note": "Two Medium Lily resale prices ($750-760, Excellent) found; Medium retail not verified, so no percentage. Fashionphile says Mulberry sells at up to 70% off retail. Resale dropped for all brands in this list for lack of data on the others.",
+      "sources": [
+       "https://www.fashionphile.com/products/mulberry-glossy-goat-medium-lily-black-1935898",
+       "https://www.fashionphile.com/products/mulberry-glossy-goatskin-medium-lily-black-1497258",
+       "https://www.fashionphile.com/shop/brands/mulberry"
+      ]
+     },
+     "demand": {
+      "note": "Not carried by Mytheresa US; Nordstrom carries the Bayswater. A long PurseForum thread asks where Mulberry buyers have gone, and posters worry the brand looks dated to younger buyers.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/mulberry",
+       "https://www.nordstrom.com/s/bayswater-leather-satchel/5894437?page=2",
+       "https://forum.purseblog.com/threads/where-have-all-the-mulberry-buyers-gone.1040961/page-5"
+      ]
+     },
+     "insider": {
+      "note": "Recognised heritage name; enthusiast forums treat it as underrated rather than coveted.",
+      "sources": [
+       "https://forum.purseblog.com/threads/where-have-all-the-mulberry-buyers-gone.1040961/page-5"
+      ]
+     },
+     "fullprice": {
+      "note": "Checked 2026-12-01: mulberry.com runs sale items (separate 14-day sale return window), US outlets named by forum posters (Harriman, Cabazon now closed), and an in-house buy-back resale scheme. Depth of current markdowns not measured.",
+      "sources": [
+       "https://www.mulberry.com/us/customer-services/returns",
+       "https://forum.purseblog.com/threads/where-have-all-the-mulberry-buyers-gone.1040961/page-5",
+       "https://www.mulberry.com/gb/madetolast/responsibility/mulberry-exchange"
+      ]
+     },
+     "taste": {
+      "note": "Postman's Lock and tree plaque are recognisable but not loud.",
+      "sources": [
+       "https://www.mulberry.com/us/shop/women/bags/bayswater-mulberry-green-heavy-grain"
+      ]
+     },
+     "staying_power": {
+      "note": "Bayswater sold continuously since 2003; brand since 1971.",
+      "sources": [
+       "https://www.mulberry.com/ca-en/investor-relations/company-profile"
+      ]
+     }
+    },
+    "confidence": "medium"
+   },
+   "desirability_source": "this job (handbags_under, 2026-12-01)",
+   "red_team": "Bayswater weight is disputed (brand about 0.5 kg; Nordstrom 2.64 lb) and leather origin is inconsistent (brand: German tannery; Nordstrom: Italian calfskin). Owners note the lining was downgraded from suede to unlined or microfibre. Lily country of make is unstated. mulberry.com product pages render prices for some regions only.",
+   "positive_evidence": [
+    "Bayswater owners at 10+ and about 18 years report good wear",
+    "Own-factory production in Somerset",
+    "Repair service in Somerset with a US intake route"
+   ],
+   "confidence": "medium",
+   "status": "ranked"
+  },
+  {
+   "brand": "Tod's",
+   "pieces": [
+    {
+     "name": "Di Bag Folio Small in smooth calf",
+     "why_core": "The Di Bag is Tod's signature bag line, and the Folio is its current open-top shoulder version, sold in Small and Medium-Small on tods.com.",
+     "price_usd": 2125,
+     "price_source": "https://www.mytheresa.com/us/en/women/tods-di-bag-folio-leather-shoulder-bag-black-p01155136 | Mytheresa US $2,125 (duties included). tods.com US lists Small and Medium-Small Folio (https://www.tods.com/us-en/Tod's-Di-Bag-Folio-in-Leather-Small/p/XBWDBMAT200RORB215/) but blocked automated fetch, so the boutique price is unverified. Checked 2026-12-01.",
+     "spec_sheet": {
+      "composition": "Smooth calf leather",
+      "lining": "Suede",
+      "hardware": "Gold",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Open-top folio shoulder bag with push-clasp, adjustable leather strap; 22-28 cm wide, 12 cm deep",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/tods-di-bag-folio-leather-shoulder-bag-black-p01155136"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3,
+       "basis": "spec only",
+       "evidence": "Smooth calf, made in Italy. Tod's leather is praised in general on PurseBlog, but nothing specific to this bag, so held at neutral.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/tods-di-bag-folio-leather-shoulder-bag-black-p01155136",
+        "https://www.purseblog.com/tods/real-talk-we-dont-talk-about-tods-handbags-enough/"
+       ],
+       "n": 0
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec only",
+       "evidence": "Suede lining and leather strap; no hands-on evidence for this model.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/tods-di-bag-folio-leather-shoulder-bag-black-p01155136"
+       ],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports found; a PurseForum Small Di Bag thread could not be read.",
+       "sources": [],
+       "n": null
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. An older PurseBlog commenter mentions past Tod's QC problems in general, not tied to this bag.",
+       "sources": [],
+       "n": null
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Older D-Bag Bauletto durability threads exist but concern a different bag and are not counted."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable beyond dimensions.",
+      "dimensions": "Width 22-28 cm, depth 12 cm (Mytheresa)",
+      "weight": null,
+      "weight_or_warmth": null,
+      "closure_type": "Push clasp on an open top",
+      "closure_ease": "Push clasp is generally easy for hands (inferred from mechanism).",
+      "strap_options": "Adjustable leather shoulder strap",
+      "stands_on_own": null,
+      "fits_essentials": null,
+      "care": null,
+      "alteration": null,
+      "repair": "Tod's repair service not verified this pass (tods.com blocked).",
+      "where_to_try": "Tod's US boutiques; Neiman Marcus carries Tod's bags (PurseForum sighting). Specific stock not verified.",
+      "where_to_buy_online": "Mytheresa US, Net-a-Porter, tods.com",
+      "returns": "Mytheresa US: 30 days from receipt, unworn with tags, boxes and dust bags; one prepaid label per order; Final Sale and customised items cannot be returned. tods.com terms not read (blocked).",
+      "caveat": "Wait for a markdown: Net-a-Porter had a Di Bag at 30% off, and Tod's bags are routinely discounted.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/tods-di-bag-folio-leather-shoulder-bag-black-p01155136",
+       "https://www.net-a-porter.com/en-us/shop/product/tod-s/bags/shoulder-bags/di-bag-leather-shoulder-bag/1647597354207864",
+       "https://forum.purseblog.com/threads/tods-timeless-hobo.1055568/",
+       "https://www.mytheresa.com/us/en/customer-care/returns-exchanges"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.0,
+     "sources": [
+      "https://forum.purseblog.com/threads/tods-timeless-hobo.1055568/",
+      "https://www.mytheresa.com/us/en/customer-care/returns-exchanges",
+      "https://www.mytheresa.com/us/en/women/tods-di-bag-folio-leather-shoulder-bag-black-p01155136",
+      "https://www.net-a-porter.com/en-us/shop/product/tod-s/bags/shoulder-bags/di-bag-leather-shoulder-bag/1647597354207864",
+      "https://www.purseblog.com/tods/real-talk-we-dont-talk-about-tods-handbags-enough/"
+     ]
+    },
+    {
+     "name": "T Timeless Medium tote (Timeless shopping bag) in grained calf",
+     "why_core": "The T Timeless is Tod's current house line, and the Medium shopping tote is the everyday leather bag owners discuss; just inside the $2,500 cap.",
+     "price_usd": 2495,
+     "price_source": "https://www.mytheresa.com/us/en/women/tods-timeless-medium-leather-tote-black-p00588246 | Mytheresa US $2,495 (duties included). tods.com price not readable. Checked 2026-12-01.",
+     "spec_sheet": {
+      "composition": "Grained calf leather",
+      "lining": "Inconsistent: Mytheresa lists suede lining and also calls it unlined",
+      "hardware": "Antique gold T monogram tab",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Tote with snap fastening, top handles 48 cm, detachable pouch; 28.5 x 34-46 x 15 cm",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/tods-timeless-medium-leather-tote-black-p00588246"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "spec + 1 owner (anecdotal)",
+       "evidence": "Grained calf; a new owner of the Medium finds the leather beautiful. Single report, so half a point above neutral.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/tods-timeless-medium-leather-tote-black-p00588246",
+        "https://forum.purseblog.com/threads/tods-timeless-hobo.1055568/"
+       ],
+       "n": 1
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec only",
+       "evidence": "Snap closure, detachable pouch, expandable sides via internal snaps (owner). Lining spec is contradictory.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/tods-timeless-medium-leather-tote-black-p00588246",
+        "https://forum.purseblog.com/threads/tods-timeless-hobo.1055568/"
+       ],
+       "n": 1
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No 6+ month owner reports for the leather version. An 8-month owner report concerns the raffia Mini and is not counted.",
+       "sources": [],
+       "n": null
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence.",
+       "sources": [],
+       "n": null
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://forum.purseblog.com/threads/tods-timeless-hobo.1055568/"
+      ],
+      "n": 1,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "One new Medium owner: fits everyday items with room, smaller than photos suggest. Raffia Mini owner excluded (different material)."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable beyond dimensions.",
+      "dimensions": "28.5 H x 34-46 W x 15 D cm; detachable pouch 15 x 24 cm",
+      "weight": null,
+      "weight_or_warmth": null,
+      "closure_type": "Snap button",
+      "closure_ease": "Single snap: easy (inferred from mechanism).",
+      "strap_options": "Top handles (48 cm) and a wrist strap; no shoulder strap listed",
+      "stands_on_own": null,
+      "fits_essentials": "Owner: everyday items with room to spare; internal snaps undo to widen it.",
+      "care": null,
+      "alteration": null,
+      "repair": "Not verified this pass.",
+      "where_to_try": "Neiman Marcus (a PurseForum member saw the T Timeless in store); Tod's US boutiques.",
+      "where_to_buy_online": "Mytheresa US, tods.com",
+      "returns": "Mytheresa US: 30 days from receipt, unworn with tags, boxes and dust bags; one prepaid label per order; Final Sale and customised items cannot be returned.",
+      "caveat": "The gold T tab is a logo; if you want no branding, the Di Bag Folio is quieter.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/tods-timeless-medium-leather-tote-black-p00588246",
+       "https://forum.purseblog.com/threads/tods-timeless-hobo.1055568/",
+       "https://www.mytheresa.com/us/en/customer-care/returns-exchanges"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.27,
+     "sources": [
+      "https://forum.purseblog.com/threads/tods-timeless-hobo.1055568/",
+      "https://www.mytheresa.com/us/en/customer-care/returns-exchanges",
+      "https://www.mytheresa.com/us/en/women/tods-timeless-medium-leather-tote-black-p00588246"
+     ]
+    }
+   ],
+   "brand_quality_note": "Both pieces rest mostly on spec (Italian calf, suede lining on the Di Bag). Forum talk about Tod's leather in general is warm but not tied to these bags. Expect fair quality; buy on markdown.",
+   "brand_quality_score_0_5": 3.13,
+   "piece_spread": 0.27,
+   "pieces_in_brand_mean": 2,
+   "desirability": {
+    "brand": "Tod's",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 4.5,
+    "insider_score": 4.5,
+    "fullprice_score": 3,
+    "staying_power": 6,
+    "since_year": null,
+    "since_year_source": "Di Bag launch year not verified this pass",
+    "taste_score": 6.5,
+    "taste_penalty": 0,
+    "score": null,
+    "score_excl_resale_normalized": 4.66,
+    "evidence": {
+     "resale": {
+      "note": "PurseBlog commenters say secondhand Tod's bags are very cheap; no figures. Resale dropped for all brands in this list.",
+      "sources": [
+       "https://www.purseblog.com/tods/real-talk-we-dont-talk-about-tods-handbags-enough/"
+      ]
+     },
+     "demand": {
+      "note": "Stocked at Mytheresa (about 23 bag styles), Net-a-Porter, Neiman Marcus, Harrods.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/tods/bags",
+       "https://www.net-a-porter.com/en-us/shop/product/tod-s/bags/shoulder-bags/di-bag-leather-shoulder-bag/1647597354207864"
+      ]
+     },
+     "insider": {
+      "note": "PurseBlog calls Tod's under-discussed; forum owners praise the leather as underrated.",
+      "sources": [
+       "https://www.purseblog.com/tods/real-talk-we-dont-talk-about-tods-handbags-enough/",
+       "https://forum.purseblog.com/threads/tods-timeless-hobo.1055568/"
+      ]
+     },
+     "fullprice": {
+      "note": "Checked 2026-12-01 (Cyber Monday week): Net-a-Porter Di Bag 30% off; Mytheresa T Timeless crossbody and Small suede shoulder 30% off; outlet mentioned by PurseBlog commenters.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/tod-s/bags/shoulder-bags/di-bag-leather-shoulder-bag/1647597354207864",
+       "https://www.mytheresa.com/us/en/women/tods-t-timeless-leather-crossbody-bag-brown-p01185643",
+       "https://www.mytheresa.com/us/en/women/tods-t-timeless-small-suede-shoulder-bag-beige-p01185635",
+       "https://www.purseblog.com/tods/real-talk-we-dont-talk-about-tods-handbags-enough/"
+      ]
+     },
+     "taste": {
+      "note": "Di Bag Folio is quiet; the T Timeless buckle is a visible logo.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/tods-timeless-medium-leather-tote-black-p00588246"
+      ]
+     },
+     "staying_power": {
+      "note": "Di Bag is a long-running line; T Timeless current house signature.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/tods/bags"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "desirability_source": "this job (handbags_under, 2026-12-01)",
+   "red_team": "tods.com blocked automated access, so boutique US prices are from Mytheresa (duties included) and may differ. No durability evidence for either bag. The T Timeless lining spec contradicts itself. Many Tod's bags exceed $2,500 at full price, so only the Small Folio and Medium Timeless tote qualify.",
+   "positive_evidence": [
+    "New T Timeless owner praises the leather",
+    "Italian-made calf with suede lining on the Di Bag Folio"
+   ],
+   "confidence": "low",
+   "status": "ranked"
+  },
+  {
+   "brand": "Liffner (formerly Little Liffner)",
+   "pieces": [
+    {
+     "name": "Pushlock Pouch in calf leather",
+     "why_core": "The Pushlock family (pouch, clutch, mini) is the largest line on liffner.co and the brand's current signature, built around its mandala pushlock.",
+     "price_usd": 625,
+     "price_source": "https://www.modaoperandi.com/women/p/little-liffner/pushlock-pouch-2/714861 | Moda Operandi US $625 (grained calf, sold out); croc-embossed $625 (https://www.modaoperandi.com/women/p/little-liffner/pushlock-pouch/730470). Brand site prices in SEK 6,000 / EUR 575 (https://liffner.co/products/pushlock-pouch-black-glossy). Checked 2026-12-01.",
+     "spec_sheet": {
+      "composition": "100% calf leather (glossy or grained), LWG-certified",
+      "lining": "100% cotton",
+      "hardware": "Silver- or gold-finished metal mandala pushlock",
+      "mill": "unknown (LWG-certified)",
+      "made_in": "Italy (brand); one Moda Operandi listing says Sweden",
+      "construction": "Slouchy pouch, pushlock closure, optional shoulder strap; 20 x 29 x 11 cm",
+      "disclosure": 2,
+      "sources": [
+       "https://liffner.co/products/pushlock-pouch-black-glossy",
+       "https://www.modaoperandi.com/women/p/little-liffner/pushlock-pouch/730470",
+       "https://www.modaoperandi.com/women/p/little-liffner/pushlock-pouch-2/714861",
+       "https://www.farfetch.com/shopping/women/liffner-push-lock-pouch-item-32212688.aspx"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3,
+       "basis": "spec only",
+       "evidence": "Calf, LWG-certified; no owner or tester evidence.",
+       "sources": [
+        "https://liffner.co/products/pushlock-pouch-black-glossy",
+        "https://www.modaoperandi.com/women/p/little-liffner/pushlock-pouch-2/714861"
+       ],
+       "n": 0
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec only",
+       "evidence": "Cotton lining, metal pushlock, Italian make per brand. Brand copy only.",
+       "sources": [
+        "https://liffner.co/products/pushlock-pouch-black-glossy"
+       ],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or resale-condition evidence found.",
+       "sources": [],
+       "n": null
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence.",
+       "sources": [],
+       "n": null
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "No retailer reviews or forum owners found for Liffner bags."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable beyond dimensions.",
+      "dimensions": "20 H x 29 W x 11 D cm (7.9 x 11.4 x 4.3 in)",
+      "weight": null,
+      "weight_or_warmth": null,
+      "closure_type": "Metal pushlock",
+      "closure_ease": "Press-to-open lock; test in person (no owner reports).",
+      "strap_options": "Carry as a pouch or on a removable shoulder strap (drop 29 cm per brand, 14.6 in per Moda)",
+      "stands_on_own": "No: described as slouchy",
+      "fits_essentials": "Brand says 'the essentials' only; size suggests phone, wallet and glasses.",
+      "care": null,
+      "alteration": null,
+      "repair": "Liffner offers lifetime repair on its bags wherever bought, plus a 12-month defect warranty.",
+      "where_to_try": null,
+      "where_to_buy_online": "liffner.co (ships to US), Moda Operandi, Net-a-Porter, Farfetch",
+      "returns": "Liffner direct: exchange or return within 14 days of receipt; final-sale terms not stated (FAQ blocked). Express shipping to the US $25 with duties included.",
+      "caveat": "Rarely needs paying full price: retailers have had it 30-36% off.",
+      "sources": [
+       "https://liffner.co/products/pushlock-pouch-black-glossy",
+       "https://www.modaoperandi.com/women/p/little-liffner/pushlock-pouch-2/714861",
+       "https://www.net-a-porter.com/en-us/shop/product/liffner/bags/clutch-bags/pushlock-leather-pouch/46376663163101303",
+       "https://www.farfetch.com/shopping/women/liffner-push-lock-pouch-item-32212688.aspx"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.0,
+     "sources": [
+      "https://liffner.co/products/pushlock-pouch-black-glossy",
+      "https://www.farfetch.com/shopping/women/liffner-push-lock-pouch-item-32212688.aspx",
+      "https://www.modaoperandi.com/women/p/little-liffner/pushlock-pouch-2/714861",
+      "https://www.modaoperandi.com/women/p/little-liffner/pushlock-pouch/730470",
+      "https://www.net-a-porter.com/en-us/shop/product/liffner/bags/clutch-bags/pushlock-leather-pouch/46376663163101303"
+     ]
+    },
+    {
+     "name": "Sprout Tote Large in leather",
+     "why_core": "The Sprout is the brand's best-known tote line and the one Who What Wear leads with; the Large in leather is the work-tote size stocked by Net-a-Porter.",
+     "price_usd": 745,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/liffner/bags/tote-bags/sprout-large-leather-tote/46376663162883546 | Net-a-Porter US $745 full price (sold out; last seen at $447, 40% off). Brand site SEK 7,250 for Large in vintage leather (https://liffner.co/products/sprout-tote-large-black-vintage-leather); Mega Sprout in calf EUR 595 (https://liffner.co/products/mega-sprout-tote-black). Checked 2026-12-01.",
+     "spec_sheet": {
+      "composition": "Leather, LWG-rated (brand: 'vintage leather' on the Large; medium-grain calf on the Mega)",
+      "lining": "Not stated for the leather Large; cotton on the Mega Sprout; cotton canvas on the suede Sprout",
+      "hardware": "Minimal; snap closure on the Mega",
+      "mill": "unknown (LWG-rated)",
+      "made_in": "Italy",
+      "construction": "Open tote with mismatched strap tabs, flat base; 28 x 36 x 20 cm, 21 cm handle drop",
+      "disclosure": 2,
+      "sources": [
+       "https://liffner.co/products/sprout-tote-large-black-vintage-leather",
+       "https://liffner.co/products/mega-sprout-tote-black",
+       "https://store.goop.com/products/little-liffner-sprout-tote.oembed"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3,
+       "basis": "spec only",
+       "evidence": "LWG-rated leather, Italian made; no owner evidence.",
+       "sources": [
+        "https://liffner.co/products/sprout-tote-large-black-vintage-leather",
+        "https://liffner.co/products/mega-sprout-tote-black"
+       ],
+       "n": 0
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec only",
+       "evidence": "Flat base and zip pocket (brand and Goop); lining unstated for the leather Large.",
+       "sources": [
+        "https://liffner.co/products/sprout-tote-large-black-vintage-leather",
+        "https://store.goop.com/products/little-liffner-sprout-tote.oembed"
+       ],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or resale-condition evidence.",
+       "sources": [],
+       "n": null
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence.",
+       "sources": [],
+       "n": null
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None found."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable beyond dimensions.",
+      "dimensions": "28 H x 36 W x 20 D cm (11 x 14.1 x 7.8 in); 21 cm handle drop",
+      "weight": null,
+      "weight_or_warmth": null,
+      "closure_type": "Open top (snap on the Mega size)",
+      "closure_ease": "Nothing to work: open top.",
+      "strap_options": "Two shoulder handles, 21 cm drop",
+      "stands_on_own": "Flat base keeps it upright (Goop, suede Sprout)",
+      "fits_essentials": "A 13-15 inch laptop (brand).",
+      "care": "Brand suggests a suede brush to refresh (written for suede versions).",
+      "alteration": null,
+      "repair": "Lifetime repair wherever bought, plus 12-month defect warranty (brand).",
+      "where_to_try": null,
+      "where_to_buy_online": "liffner.co, Net-a-Porter (sold out at check)",
+      "returns": "Liffner direct: exchange or return within 14 days of receipt; final-sale terms not stated (FAQ blocked). Express shipping to the US $25 with duties included.",
+      "caveat": "Open top: nothing stays secure on a crowded train.",
+      "sources": [
+       "https://liffner.co/products/sprout-tote-large-black-vintage-leather",
+       "https://www.net-a-porter.com/en-us/shop/product/liffner/bags/tote-bags/sprout-large-leather-tote/46376663162883546",
+       "https://store.goop.com/products/little-liffner-sprout-tote.oembed",
+       "https://liffner.co/products/mega-sprout-tote-black"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.0,
+     "sources": [
+      "https://liffner.co/products/mega-sprout-tote-black",
+      "https://liffner.co/products/sprout-tote-large-black-vintage-leather",
+      "https://store.goop.com/products/little-liffner-sprout-tote.oembed",
+      "https://www.net-a-porter.com/en-us/shop/product/liffner/bags/tote-bags/sprout-large-leather-tote/46376663162883546"
+     ]
+    }
+   ],
+   "brand_quality_note": "Both pieces rest on spec alone: Italian-made, LWG-rated calf, cotton linings. No owner or wear evidence was found for any Liffner bag, so quality is unproven rather than poor. Lifetime repair is a real plus at this price.",
+   "brand_quality_score_0_5": 3.0,
+   "piece_spread": 0.0,
+   "pieces_in_brand_mean": 2,
+   "desirability": {
+    "brand": "Liffner (formerly Little Liffner)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 3.5,
+    "insider_score": 5,
+    "fullprice_score": 2,
+    "staying_power": 3,
+    "since_year": 2012,
+    "since_year_source": "Brand conceived 2012 by Paulina Liffner von Sydow (Who What Wear)",
+    "taste_score": 8,
+    "taste_penalty": 0,
+    "score": null,
+    "score_excl_resale_normalized": 4.09,
+    "evidence": {
+     "resale": {
+      "note": "No resale data. Resale dropped for all brands in this list.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Stocked at Net-a-Porter, Moda Operandi, Farfetch, Goop; much of it sold out. No revenue or waitlist data.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/liffner/bags/tote-bags/sprout-large-leather-tote/46376663162883546",
+       "https://www.modaoperandi.com/women/products/designer/little-liffner/bags",
+       "https://www.farfetch.com/shopping/women/liffner-push-lock-pouch-item-32212688.aspx"
+      ]
+     },
+     "insider": {
+      "note": "Who What Wear frames it as the Scandinavian brand fashion people buy anti-trend bags from; Instagram tastemakers carry the Sprout.",
+      "sources": [
+       "https://www.whowhatwear.com/little-liffner-handbags"
+      ]
+     },
+     "fullprice": {
+      "note": "Checked 2026-12-01 (Cyber Monday week): Net-a-Porter Sprout 40% off and Pushlock 30% off before selling out; Farfetch Pushlock 36% off; Luisaviaroma Maccheroni 80% off; liffner.co raffia and straw at 40% off.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/liffner/bags/tote-bags/sprout-large-leather-tote/46376663162883546",
+       "https://www.net-a-porter.com/en-us/shop/product/liffner/bags/clutch-bags/pushlock-leather-pouch/46376663163101303",
+       "https://www.farfetch.com/shopping/women/liffner-push-lock-pouch-item-32212688.aspx",
+       "https://www.luisaviaroma.com/en-us/p/liffner/women/79I-IUH023",
+       "https://liffner.co/collections/tote-bags"
+      ]
+     },
+     "taste": {
+      "note": "No logo on the outside; the mandala pushlock is the only signature.",
+      "sources": [
+       "https://liffner.co/collections/pushlock-family"
+      ]
+     },
+     "staying_power": {
+      "note": "Line churn: the earlier hero Maccheroni has left the brand site and the brand renamed itself Liffner.",
+      "sources": [
+       "https://www.luisaviaroma.com/en-us/p/liffner/women/79I-IUH023",
+       "https://liffner.co/collections/pushlock-family"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "desirability_source": "this job (handbags_under, 2026-12-01)",
+   "red_team": "The brief named Little Liffner; the brand now trades as Liffner and its earlier hero (Maccheroni) is no longer on the brand site and was clearing at 80% off, so current lines were used. No owner reviews anywhere. US full prices come from retailers (brand site shows SEK/EUR). Country of make conflicts on one Moda listing (Sweden vs Italy).",
+   "positive_evidence": [
+    "Lifetime repair on every bag regardless of where bought",
+    "No external logos",
+    "Italian-made calf at $625-745"
+   ],
+   "confidence": "low",
+   "status": "ranked"
+  }
+ ]
+}

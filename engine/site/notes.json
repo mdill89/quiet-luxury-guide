@@ -1,0 +1,884 @@
+{
+ "handbags": {
+  "Hermès": {
+   "mat": "Taurillon Clemence calf, unlined, made in France",
+   "note": "Hand saddle stitching and resale above retail; some owners report thinner recent hides."
+  },
+  "Chanel": {
+   "mat": "Grained calfskin (caviar); origin undisclosed",
+   "note": "Buy a 1986-2008 vintage flap; new pieces cost $11,300 with rising QC complaints."
+  },
+  "Loro Piana": {
+   "mat": "100% calfskin, leather lined, made in Italy",
+   "note": "Clean turned-edge build; clasp failures, fast price hikes and weak resale are the catches."
+  },
+  "The Row": {
+   "mat": "Calfskin, cotton lining, made in Italy",
+   "note": "Lightly finished calf that patinas and resells above retail; lining is only cotton."
+  },
+  "Bottega Veneta": {
+   "mat": "Woven lambskin, leather lined, made in Italy",
+   "note": "Hand-woven craft is real, but 2001-2018 Tomas Maier bags offer better leather for less."
+  },
+  "Louis Vuitton": {
+   "mat": "Taurillon calf, cowhide lining; origin varies",
+   "note": "Full-grain leather and leather lining, but corners wear and resale is weak at 36%."
+  },
+  "Gucci": {
+   "mat": "Glossy calf, leather lined, made in Italy",
+   "note": "Buy a 1990s or earlier bamboo top-handle for about one-seventh of current retail."
+  },
+  "Saint Laurent": {
+   "mat": "Grained calfskin, suede lining, made in Italy",
+   "note": "Choose grained over smooth calf; owners say smooth scuffs and handles bend with use."
+  },
+  "Celine": {
+   "mat": "Calfskin, lambskin lining, made in Italy",
+   "note": "Good satin calf, but repairs are slow; 2008-2018 Philo-era pieces suit the brief better."
+  },
+  "Loewe": {
+   "mat": "Calfskin, cotton canvas lining; origin undisclosed",
+   "note": "Strong value: calf held up with no corner wear over 15 months; lining is canvas."
+  },
+  "Prada": {
+   "mat": "Saffiano-finished calfskin, nylon lining",
+   "note": "Saffiano is a coated grain with peeling reports, but Lifetime Repair is a real plus."
+  },
+  "Métier": {
+   "mat": "Italian calfskin, leather lined; assembly undisclosed",
+   "note": "Lightly coated calf with hand-reinforced handles, but early handle-end lifting is reported."
+  },
+  "Mark Cross": {
+   "mat": "Smooth calfskin, brass hardware, made in Italy",
+   "note": "Strong spec sheet for the price, with a rigid frame; durability evidence is thin."
+  },
+  "Mansur Gavriel": {
+   "mat": "Vegetable-tanned leather, unlined, made in Italy",
+   "note": "Honest uncoated leather that patinas; edge glazing cracks at the handle bases."
+  },
+  "Strathberry": {
+   "mat": "Italian calf, textile lining, made in Spain",
+   "note": "Unusually full sourcing disclosure and solid build; some reviews report stitching and zip defects."
+  },
+  "Polène": {
+   "mat": "Textured calfskin, cotton lining, made in Spain",
+   "note": "Exceptional specs on paper for $580; edge peeling and QC lapses are the risk."
+  },
+  "Tory Burch": {
+   "mat": "Embossed pebbled leather, suede lining",
+   "note": "Suede lining and metal feet beat its price tier; grain is embossed, not natural."
+  },
+  "Coach": {
+   "mat": "Polished pebble leather, fabric lining",
+   "note": "Tough pressed leather and sturdy hardware; 1970s-1990s glove-tanned bags offer heavier leather for less."
+  },
+  "Cuyana": {
+   "mat": "Italian pebbled leather, microsuede lining, Turkey",
+   "note": "Solid everyday value; made in Turkey with a synthetic lining, not luxury construction."
+  },
+  "Longchamp": {
+   "mat": "Grained cowhide, recycled polyester lining",
+   "note": "Honest mid-market leather with good stitching; no feet, so corners wear first."
+  },
+  "Dior": {
+   "mat": "Cannage lambskin, leather lined, made in Italy",
+   "note": "A clean 1990s-2000s example costs about a fifth of retail; lambskin needs care either way."
+  },
+  "Miu Miu": {
+   "mat": "Calf nappa, satin lining, made in Italy",
+   "note": "Soft nappa and strong resale, but satin lining is a cost save at $2,800."
+  },
+  "Fendi": {
+   "mat": "Embossed calfskin, lambskin lining, made in Italy",
+   "note": "Buy a 1997-2004 original Baguette; embossed logo leather hides grain quality on new ones."
+  },
+  "Ferragamo": {
+   "mat": "Calfskin, mixed leather and coated-cotton lining",
+   "note": "Decent calfskin, but resale is weak at 56% and part of the lining is coated cotton."
+  },
+  "Balenciaga": {
+   "mat": "Calfskin, lambskin lining, made in Italy",
+   "note": "A 2003-2008 chèvre City beats the new Rodeo, which draws sewing complaints."
+  },
+  "Chloé": {
+   "mat": "Grained buffalo, cotton lining, made in Italy",
+   "note": "A 2005-2006 original costs about a third of this reissue, which uses buffalo, not calf."
+  },
+  "Phoebe Philo": {
+   "mat": "Calfskin, full calf lining, made in Italy",
+   "note": "Natural calf, fully calf-lined with brass hardware; it marks easily and lacks wear data."
+  },
+  "Alaïa": {
+   "mat": "Goatskin, lambskin lining, made in Italy",
+   "note": "Tough goatskin with full lambskin lining; no wear or QC evidence yet."
+  },
+  "Valextra": {
+   "mat": "Millepunte calf, lacquered edges, made in Italy",
+   "note": "Hand-lacquered edges show real labor, but the grain may be pressed and lining is undisclosed."
+  },
+  "Delvaux": {
+   "mat": "Box calf, calf lining, made in Belgium/France",
+   "note": "Dense box calf and a 64-piece build, but $8,100 is steep for the size."
+  },
+  "Launer": {
+   "mat": "Calf leather, suede lining, made in England",
+   "note": "Turned edges and one maker per bag are rare at this price; wear data is missing."
+  },
+  "Goyard": {
+   "mat": "Coated canvas body, calfskin trim, cotton lining",
+   "note": "Strong resale and trunk-style hardware, but the body is coated canvas, not leather."
+  },
+  "Khaite": {
+   "mat": "Pebbled calfskin, made in Italy; lining undisclosed",
+   "note": "Soft pebbled calf in a light unstructured tote; lining, hardware and wear unproven."
+  }
+ },
+ "coats": {
+  "Loro Piana": {
+   "mat": "100% cashmere double cloth, made in Italy",
+   "note": "Strongest cloth here, house cashmere double cloth; construction and wear evidence is thin."
+  },
+  "Brunello Cucinelli": {
+   "mat": "Wool-cashmere double cloth; ratio undisclosed",
+   "note": "Resale near 19% of retail signals inflated pricing; US specs and price are unpublished."
+  },
+  "The Row": {
+   "mat": "88% wool, 12% cashmere, silk lined",
+   "note": "Properly tailored with full silk lining; wear evidence is missing and retail discounts are common."
+  },
+  "Gabriela Hearst": {
+   "mat": "50% cashmere, 50% wool, made in Italy",
+   "note": "High cashmere share on paper, but the page also cites recycled fibers; construction is undocumented."
+  },
+  "Max Mara": {
+   "mat": "90% virgin wool, 10% cashmere, cupro lining",
+   "note": "Well-built and durable; buy pre-owned at about a quarter of retail, since the design is unchanged."
+  },
+  "Khaite": {
+   "mat": "Recycled wool double face, made in USA",
+   "note": "Plush double face, but mostly recycled wool with no cashmere at $4,200."
+  },
+  "Jil Sander": {
+   "mat": "100% wool, viscose lining, made in Italy",
+   "note": "Clean pure wool, but basic construction; founder-era 1990s pieces trade well below retail."
+  },
+  "Burberry": {
+   "mat": "Likely 95% wool, 5% cashmere (sibling)",
+   "note": "Specs are unpublished; sibling coats carry just 5% cashmere and origin varies by style."
+  },
+  "Cinzia Rocca": {
+   "mat": "90/10 virgin wool-cashmere, made in Italy",
+   "note": "Fair Italian wool-cashmere for $1,125, but check composition: one same-named coat is 20% nylon."
+  },
+  "Toteme": {
+   "mat": "90% wool, 10% cashmere, made in China",
+   "note": "Hand-stitched doublé is real labor; made in China, synthetic lining, and often 40-50% off."
+  },
+  "Mackage": {
+   "mat": "100% wool double face, lamb leather trim",
+   "note": "Handmade double face with leather trim; origin undisclosed and a stretch version shares the name."
+  },
+  "Weekend Max Mara": {
+   "mat": "Wool, mohair, alpaca with 9% polyamide",
+   "note": "Diffusion line with synthetic content; the main-line reputation does not carry over."
+  },
+  "Theory": {
+   "mat": "90/10 wool-cashmere, Italian fabric, made in China",
+   "note": "Transparent about Italian fabric and China assembly; recycled fiber share is undisclosed."
+  },
+  "Harris Wharf London": {
+   "mat": "100% virgin pressed wool, made in Italy",
+   "note": "Dense pure wool that resists fraying; construction is simple and unlined."
+  },
+  "Sézane": {
+   "mat": "Wool double face; blend and mill undisclosed",
+   "note": "Natural wool at a low price, but composition is withheld and origin is just 'EU'."
+  },
+  "Aritzia": {
+   "mat": "65% wool, 31% polyamide, 4% cashmere",
+   "note": "Sold as wool-cashmere but only 4% cashmere and nearly a third polyamide."
+  },
+  "J.Crew": {
+   "mat": "Wool-blend melton; exact composition undisclosed",
+   "note": "Composition is hidden and siblings are 20% polyamide; owner reports suggest fair durability."
+  },
+  "Arket": {
+   "mat": "77% wool, 23% polyamide, viscose lining",
+   "note": "Nearly a quarter synthetic with no other construction detail; a basic wool-blend coat."
+  },
+  "Mango": {
+   "mat": "At least 50% recycled wool; blend undisclosed",
+   "note": "Labeled handmade at $250, but at least half recycled wool and percentages are hidden."
+  },
+  "Agnona": {
+   "mat": "100% double-faced cashmere, made in Italy",
+   "note": "Pure Italian cashmere double face; construction details and current cloth source are unconfirmed."
+  },
+  "'S Max Mara": {
+   "mat": "70% wool, 30% cashmere, silk lined",
+   "note": "On paper it out-specs the pricier 101801 coat; country of origin is not stated."
+  },
+  "Prada": {
+   "mat": "80% virgin wool, 20% cashmere, unlined",
+   "note": "Good wool-cashmere double weave, but origin is undisclosed and resale is about 25%."
+  },
+  "Celine": {
+   "mat": "100% cashmere double face, made in Italy",
+   "note": "Pure Italian cashmere with horn buttons; resale is weak at 32% and wear is undocumented."
+  },
+  "Saint Laurent": {
+   "mat": "60% cashmere, 40% wool, made in Italy",
+   "note": "Cashmere-majority cloth with strong tailoring; compositions vary widely across the brand's coats."
+  },
+  "Ralph Lauren Collection": {
+   "mat": "100% cashmere, unlined, made in Italy",
+   "note": "Pure Italian cashmere with real horn buttons; do not confuse with the cheaper Polo coat."
+  },
+  "Joseph": {
+   "mat": "80% wool, 20% cashmere double face",
+   "note": "Good blend for the price, but 'cashmere' naming overstates a 20% cashmere coat."
+  },
+  "Acne Studios": {
+   "mat": "80% wool, 20% synthetic, viscose lining",
+   "note": "One-fifth synthetic at $1,450, with standard factory construction."
+  },
+  "Stella McCartney": {
+   "mat": "Brushed RWS wool, made in Romania",
+   "note": "Fiber percentages are unpublished, markdowns run 50-70%, and resale is just 17%."
+  },
+  "Fleurette": {
+   "mat": "100% Italian cashmere, made in USA",
+   "note": "Pure Italian cashmere at under $2,000; outlet pricing makes the list price soft."
+  },
+  "COS": {
+   "mat": "60% wool, 40% lyocell",
+   "note": "Sold as a wool coat but 40% lyocell; construction is basic."
+  },
+  "The Frankie Shop": {
+   "mat": "80% wool, 20% polyamide, made in China",
+   "note": "Value is in the cut, not the cloth: one-fifth synthetic with polyester lining."
+  },
+  "Zara": {
+   "mat": "50% wool, 45% synthetics, made in Morocco",
+   "note": "Called a wool coat but only half wool; the brand's 100% wool line would score higher."
+  }
+ },
+ "cashmere_knit": {
+  "Loro Piana": {
+   "mat": "100% baby cashmere, made in Italy",
+   "note": "Best fiber in the set; pre-owned pieces list at about a fifth of retail."
+  },
+  "Brunello Cucinelli": {
+   "mat": "100% cashmere, Cariaggi yarn, made in Italy",
+   "note": "Fine 15-micron fiber from a top spinner; spec disclosure is minimal and wear data thin."
+  },
+  "Barrie": {
+   "mat": "Todd & Duncan cashmere, made in Scotland",
+   "note": "Scottish heritage knitting and top-tier yarn, but one owner reports stretching after a few wears."
+  },
+  "The Row": {
+   "mat": "100% cashmere, made in Italy",
+   "note": "Price is design and brand; fiber is undisclosed, and the signature Sibem is mostly wool."
+  },
+  "Gabriela Hearst": {
+   "mat": "100% cashmere, hand-knit in Uruguay",
+   "note": "Price pays for hand knitting with clear labor origin; fiber grade is undisclosed."
+  },
+  "Khaite": {
+   "mat": "100% cashmere, Italian-spun, made in UK",
+   "note": "Credible Italian yarn and UK knitting in a heavy gauge; no wear evidence yet."
+  },
+  "Max Mara": {
+   "mat": "100% cashmere, made in China",
+   "note": "Substantial mid-gauge knit, but made in China with undisclosed fiber; coats are the brand's strength."
+  },
+  "Johnstons of Elgin": {
+   "mat": "2-ply cashmere, knit in Scotland",
+   "note": "Vertically integrated mill with hand-linked 2-ply knit; some owners report pilling and baggy cuffs."
+  },
+  "Extreme Cashmere": {
+   "mat": "88% cashmere, 10% nylon, 2% elastane",
+   "note": "The signature crew is 12% synthetic, which downgrades the fiber despite the name."
+  },
+  "Toteme": {
+   "mat": "100% cashmere, made in China",
+   "note": "Made in China at $750 with no fiber disclosure; you are paying for design."
+  },
+  "N.Peal": {
+   "mat": "100% Grade A cashmere, 1-ply",
+   "note": "Grade A fiber, but single-ply knit is less durable than 2-ply peers."
+  },
+  "Lisa Yang": {
+   "mat": "14-micron organic cashmere, made in Inner Mongolia",
+   "note": "Strong fiber disclosure for $550: 14-micron Grade A; durability is unproven beyond brand claims."
+  },
+  "Guest in Residence": {
+   "mat": "Inner Mongolian cashmere, made in China",
+   "note": "Medium-weight jersey with clear origin; wear evidence is short and from a sister style."
+  },
+  "Chinti and Parker": {
+   "mat": "100% brushed cashmere, 12-gauge",
+   "note": "Names top spinners at a modest price, but brushing loosens fibers and claims are brand-level."
+  },
+  "Vince": {
+   "mat": "100% cashmere, boiled two-ply",
+   "note": "Boiled two-ply knit is dense and wears well; origin is only listed as 'Imported'."
+  },
+  "Naadam": {
+   "mat": "Mongolian cashmere; made in China per reviewer",
+   "note": "Strong value at $98 with good long-term pilling reports; thickness varies by batch."
+  },
+  "Everlane": {
+   "mat": "70% recycled cashmere, made in Vietnam",
+   "note": "Now 70% recycled fiber; reviewers say it feels thinner and itchier than older versions."
+  },
+  "& Other Stories": {
+   "mat": "100% cashmere, made in Myanmar",
+   "note": "Substantial weight and a named factory are rare for high street; not sold in the US."
+  },
+  "Quince": {
+   "mat": "100% Mongolian cashmere; origin undisclosed",
+   "note": "Cheapest entry with honest wear data, but the thin knit pills fairly quickly."
+  },
+  "Jenni Kayne": {
+   "mat": "15.5-micron Grade A cashmere, made in China",
+   "note": "Best fiber disclosure among US contemporary brands; lightweight knit made in China at $325."
+  },
+  "Prada": {
+   "mat": "100% cashmere; origin listed as 'Imported'",
+   "note": "Fashioned English shoulder, but no fiber grade and no stated origin at $2,350."
+  },
+  "Ralph Lauren": {
+   "mat": "100% cashmere, Italian-spun yarn",
+   "note": "Italian-spun yarn at $498; reviewers report pilling, uneven sizing, and thinner recent versions."
+  },
+  "Malo": {
+   "mat": "100% cashmere, 18-gauge, made in Italy",
+   "note": "Italian-made featherweight 18-gauge knit; slightly sheer, and fiber grade is undisclosed."
+  },
+  "Pringle of Scotland": {
+   "mat": "100% cashmere, made in China",
+   "note": "This crew is made in China; a vintage Scottish-made one costs a fraction."
+  },
+  "Allude": {
+   "mat": "100% cashmere; origin undisclosed",
+   "note": "Fully fashioned armholes suggest careful knitting; origin is undisclosed and deep markdowns occur."
+  },
+  "Banana Republic": {
+   "mat": "100% cashmere, lightweight; origin undisclosed",
+   "note": "Lightweight knit with early pilling reports; frequent 40% markdowns make list price nominal."
+  }
+ },
+ "trousers": {
+  "Loro Piana": {
+   "mat": "Wool-silk barathea, silk pocketing, made in Italy",
+   "note": "Best cloth and detailing in the set; a 2025 court case faulted its supply-chain oversight."
+  },
+  "Brunello Cucinelli": {
+   "mat": "100% virgin wool flannel, made in Italy",
+   "note": "Pure worsted flannel that holds a crease; construction details and wear evidence are sparse."
+  },
+  "The Row": {
+   "mat": "Wool gabardine, silk lined, made in Italy",
+   "note": "All-wool and fully silk-lined; avoid the Everhart, which is half viscose."
+  },
+  "Theory": {
+   "mat": "94% wool, 6% elastane; origin conflicting",
+   "note": "Sibling reviews report frequent seam splits; the Biella mill claim conflicts with its traceability data."
+  },
+  "Toteme": {
+   "mat": "55% recycled polyester wool blend, Portugal",
+   "note": "Majority polyester at $540; the named Portuguese maker is good disclosure, but cloth is weak."
+  },
+  "Massimo Dutti": {
+   "mat": "100% wool, made in Morocco",
+   "note": "Pure wool at $200 is strong on paper; mill and wear record are unknown."
+  },
+  "Ralph Lauren Collection": {
+   "mat": "Italian wool gabardine, silk lined, Portugal",
+   "note": "Pure wool gabardine with full silk lining; made in Portugal, which the brand labels 'Imported'."
+  },
+  "Max Mara": {
+   "mat": "97% virgin wool, 3% elastane",
+   "note": "Well-built waistband and pockets; origin is undisclosed, and the 99% wool Studio line costs less."
+  },
+  "Weekend Max Mara": {
+   "mat": "99% virgin wool, 1% elastane",
+   "note": "Near main-line cloth at 44% of the price; the savings come from an elastic waist."
+  },
+  "Joseph": {
+   "mat": "53% viscose, 42% cotton, 5% elastane",
+   "note": "The 'gabardine' is majority viscose, not wool, at $485."
+  },
+  "Khaite": {
+   "mat": "Wool with 8% cashmere, made in USA",
+   "note": "Soft Italian wool-cashmere, but shirting weight drapes rather than holds a crease; price rose to $1,580."
+  },
+  "Gabriela Hearst": {
+   "mat": "100% virgin wool, made in Italy",
+   "note": "Pure Italian wool in a textured weave; fabrics change by season and markdowns reach 70%."
+  },
+  "Studio Nicholson": {
+   "mat": "100% virgin wool melton, made in Portugal",
+   "note": "Dense, durable pure wool and good closures; melton is warm and heavy rather than crisp."
+  },
+  "Vince": {
+   "mat": "63% polyester, 33% wool, 4% elastane",
+   "note": "Majority polyester at $528, and composition has drifted toward synthetics."
+  },
+  "The Frankie Shop": {
+   "mat": "60% wool with 40% synthetics",
+   "note": "Forty percent synthetics, including pill-prone acrylic, in suiting sold as wool."
+  },
+  "Sézane": {
+   "mat": "100% wool, unlined despite listing",
+   "note": "Substantial wool with good drape, but the listing claims a lining that is not there."
+  },
+  "COS": {
+   "mat": "100% wool, cotton pocketing, unlined",
+   "note": "Pure wool at $150 with basic, unlined construction; other core styles are recycled-polyester blends."
+  },
+  "Giuliva Heritage": {
+   "mat": "100% wool, made in Naples, Italy",
+   "note": "Neapolitan handwork is the draw; the brand names no mill and gives little cloth detail."
+  },
+  "Prada": {
+   "mat": "100% virgin wool, unlined",
+   "note": "Pure virgin wool, but unlined at $2,150 and origin is listed only as 'Imported'."
+  },
+  "Celine": {
+   "mat": "100% wool, made in Italy",
+   "note": "Pure Italian wool with horn buttons; Philo-era 2008-2018 pairs sell pre-owned for a fraction."
+  },
+  "Saint Laurent": {
+   "mat": "100% wool gabardine, made in Italy",
+   "note": "Pure Italian wool gabardine, delivered unhemmed for tailoring; resale is weak at 29%."
+  },
+  "Bottega Veneta": {
+   "mat": "Lightweight wool twill, made in Italy",
+   "note": "Italian wool twill, but composition appears only in the page title; it runs two sizes large."
+  },
+  "Victoria Beckham": {
+   "mat": "100% wool, made in Portugal",
+   "note": "Pure wool at $620, but the same name is also sold as a 36% wool blend."
+  },
+  "Stella McCartney": {
+   "mat": "100% RWS wool, made in Hungary",
+   "note": "Pure midweight wool with plain construction; markdowns of 40-50% are common."
+  },
+  "Reiss": {
+   "mat": "98% wool, 2% elastane",
+   "note": "Owners report years of wear and a lasting crease; many other styles are synthetic."
+  },
+  "ME+EM": {
+   "mat": "100% wool, polyester lining, made in Turkey",
+   "note": "Pure wool and lined at $425; most other trousers in the range are blends."
+  },
+  "Reformation": {
+   "mat": "100% lyocell, made in USA",
+   "note": "Not wool at all: light lyocell that wrinkles, with recurring length and waist fit complaints."
+  },
+  "Zara": {
+   "mat": "88% wool, 8% polyamide, made in Morocco",
+   "note": "Mostly wool at $119 with basic construction; the brand also sells 100% wool styles."
+  }
+ },
+ "flats_loafers": {
+  "Loro Piana": {
+   "mat": "Suede upper, leather lining, rubber sole, Italy",
+   "note": "Excellent suede and very comfortable, but the rubber sole is not built for daily walking."
+  },
+  "The Row": {
+   "mat": "Lambskin upper and lining, calfskin sole",
+   "note": "Logo-free lamb slipper where the price is mostly design; sibling soles scuffed fast."
+  },
+  "Prada": {
+   "mat": "Brushed calf, leather lining, rubber lug sole",
+   "note": "Glossy brushed finish hides the grain; build is undisclosed and break-in can blister."
+  },
+  "Gucci": {
+   "mat": "Calf upper, textile lining, leather sole",
+   "note": "Good calf, but the lining is now textile and the thin Blake sole wears fast."
+  },
+  "Church's": {
+   "mat": "Polished calf, unlined, Blake leather sole",
+   "note": "Comfortable and resoleable Blake build, but the glossy polished finish looks cheap to some."
+  },
+  "Hermès": {
+   "mat": "Goatskin upper and lining, rubber sole, Italy",
+   "note": "Fully goatskin-lined, but creases easily, has a rubber sole, and resale is 50%."
+  },
+  "Ferragamo": {
+   "mat": "Calf upper, leather lining, rubber sole, Italy",
+   "note": "Repeat buyers report years of wear; fit is narrow and divides wearers."
+  },
+  "Tod's": {
+   "mat": "Calf upper, leather lining, pebble rubber sole",
+   "note": "Very comfortable, but the pebble sole wears fast and cannot be resoled."
+  },
+  "Carmina": {
+   "mat": "Stead suede, kid lining, Goodyear welt, Spain",
+   "note": "Named tannery and a Goodyear welt for $410; the cheaper Blake models use coated leather."
+  },
+  "Sarah Flint": {
+   "mat": "Veg-tanned calf, leather lining, made in Italy",
+   "note": "Resoleable, with a 7-year owner still wearing hers; build method is undisclosed."
+  },
+  "Margaux": {
+   "mat": "Nappa upper, foam footbed, made in Spain",
+   "note": "Comfort-first padding and wide sizing; soles wear through with daily use."
+  },
+  "Everlane": {
+   "mat": "Nappa leather upper, made in Italy",
+   "note": "Italian-made at a modest price, but lining and sole attachment are undisclosed."
+  },
+  "Sam Edelman": {
+   "mat": "Leather upper, synthetic lining, rubber sole",
+   "note": "Comfortable and durable for $150 per reviews; synthetic lining and unknown leather grade."
+  },
+  "Chanel": {
+   "mat": "Lambskin upper; other materials undisclosed",
+   "note": "Comfortable and holds value, but lambskin scuffs and a viral case showed soles peeling early."
+  },
+  "Crockett & Jones": {
+   "mat": "Full-grain calf, Goodyear welt, made in England",
+   "note": "Goodyear-welted in Northampton for $920; women's fit and wear are undocumented."
+  },
+  "Alaïa": {
+   "mat": "All-leather upper, lining, insole and sole, Italy",
+   "note": "Full leather build, but the plain flat has left the US site for mesh versions."
+  },
+  "Repetto": {
+   "mat": "Nappa calf, cotton lining, leather sole, France",
+   "note": "Properly sewn stitch-and-turn build, but cotton lining and little arch support at this price."
+  },
+  "J.M. Weston": {
+   "mat": "Calfskin lined, Goodyear welt, Bastin sole, France",
+   "note": "Best construction in the set, resoleable many times; break-in is stiff and resale is 19%."
+  },
+  "Manolo Blahnik": {
+   "mat": "Suede upper, made in Italy; rest undisclosed",
+   "note": "Comfortable for a pointed flat, but specs are undisclosed and markdowns of 30-50% are common."
+  },
+  "G.H. Bass": {
+   "mat": "Leather upper, unlined, Blake leather sole",
+   "note": "Correct moccasin and Blake build for $195, but leather and finishing are entry level."
+  },
+  "Valentino Garavani": {
+   "mat": "Kidskin upper, made in Italy; rest undisclosed",
+   "note": "Studs drive the price; break-in can take a year and markdowns reach 50%."
+  }
+ },
+ "heels": {
+  "Gianvito Rossi": {
+   "mat": "All-leather upper, lining and sole, Italy",
+   "note": "All-leather build priced below peers; fit complaints are the only issue found."
+  },
+  "Christian Louboutin": {
+   "mat": "Lamb nappa, leather lining, lacquered leather sole",
+   "note": "Comfortable at 85mm, but red soles wear by design and there is no brand repair."
+  },
+  "Manolo Blahnik": {
+   "mat": "Kid leather upper and lining, calf sole",
+   "note": "Owners rate the last among the most comfortable; price has risen sharply from $595."
+  },
+  "Jimmy Choo": {
+   "mat": "Goat suede, leather lining and sole, Italy",
+   "note": "Forum owners favor its comfort and wide fit; durability and QC evidence is thin."
+  },
+  "Saint Laurent": {
+   "mat": "All-leather slingback, made in Italy",
+   "note": "Full leather build, but $1,500 is steep and resale is about 36%."
+  },
+  "Chanel": {
+   "mat": "Lambskin with patent calf toe cap",
+   "note": "Highly desirable and holds value better than peers; components and origin are undisclosed."
+  },
+  "Ferragamo": {
+   "mat": "Kid leather upper, leather sole, Italy",
+   "note": "Strong long-term wear reports, though mostly from pre-2021 pairs, and two owners cite decline."
+  },
+  "Stuart Weitzman": {
+   "mat": "Suede or leather upper, made in Spain",
+   "note": "Best comfort evidence here, with no defects in 25 reviews; made in Spain, heavily discounted."
+  },
+  "Sarah Flint": {
+   "mat": "Italian calf, leather lining, padded insole",
+   "note": "Comfort-engineered with a padded arch insole at about half the luxury price."
+  },
+  "Prada": {
+   "mat": "Leather upper and lining, leather-rubber sole",
+   "note": "Full leather build and high demand, but comfort reports split and resale is about 24%."
+  },
+  "Gucci": {
+   "mat": "Leather upper, lining and sole, Italy",
+   "note": "Full leather build; comfort rests on two mentions and there is no wear data."
+  },
+  "Valentino Garavani": {
+   "mat": "Goat leather, leather lining and sole, Italy",
+   "note": "All-leather build; comfort and durability evidence is minimal."
+  },
+  "Dior": {
+   "mat": "Embroidered cotton upper, goatskin lining, leather sole",
+   "note": "Fabric upper at $1,190; roomy toe box for wide feet, mostly in kitten heels."
+  },
+  "Miu Miu": {
+   "mat": "Hand-waxed calf, leather lining and sole",
+   "note": "Owners say the shoes hold up well, but no comfort reports exist for this pump."
+  },
+  "Amina Muaddi": {
+   "mat": "All-leather upper, lining and insole, Italy",
+   "note": "Comfortable per two owners; durability is unknown and some call the brand a novelty."
+  },
+  "Larroudé": {
+   "mat": "Box leather, memory-foam insole, made in Brazil",
+   "note": "Own-factory build with cushioning and strong moderated reviews; 60% discounts make list price soft."
+  },
+  "Sam Edelman": {
+   "mat": "Leather upper, synthetic insole, made in China",
+   "note": "Comfort reports rival luxury pumps at about a sixth of the price; insole is synthetic."
+  },
+  "Steve Madden": {
+   "mat": "Leather upper; other materials undisclosed",
+   "note": "Price-floor option with leather upper; disclosure is poor and comfort reviews are middling."
+  },
+  "Schutz": {
+   "mat": "Suede upper, leather lining and sole, Brazil",
+   "note": "Leather-lined at $148, but arrival defects were the highest observed in the set."
+  }
+ },
+ "boots": {
+  "R.M. Williams": {
+   "mat": "Full-grain yearling leather, made in Australia",
+   "note": "Goodyear welted and rebuilt by the brand; older leather-insole pairs tested stronger than new."
+  },
+  "Paraboot": {
+   "mat": "Smooth leather, leather lining, gum rubber sole",
+   "note": "Norwegian-welted and French-made at $540, one of the strongest builds per dollar."
+  },
+  "Thursday Boot Co.": {
+   "mat": "Full-grain leather, glove leather lining, rubber sole",
+   "note": "Women's version is cemented and not resoleable, unlike the welted men's boots."
+  },
+  "Frye": {
+   "mat": "Oiled Italian leather, unlined, Goodyear welt",
+   "note": "Goodyear welted with no defects in 25 reviews; stiff break-in, and origin is undisclosed."
+  },
+  "The Row": {
+   "mat": "Calf upper, leather lining, rubber sole, Italy",
+   "note": "Strong resale near 54%, but rubber sole and undisclosed build at $1,490."
+  },
+  "Khaite": {
+   "mat": "All-leather upper, lining and sole, Italy",
+   "note": "All-leather build, comfortable after a short break-in; build method undisclosed."
+  },
+  "Saint Laurent": {
+   "mat": "All-leather with stacked heel, made in Italy",
+   "note": "Owners report pairs lasting 6 to 8 years, but they run small with thin soles."
+  },
+  "Celine": {
+   "mat": "Suede calf, calfskin lining, welted rubber sole",
+   "note": "The only luxury boot here with a welt listed; resale is weak at 33%."
+  },
+  "Chloé": {
+   "mat": "Lamb leather, leather lining and sole, Italy",
+   "note": "Soft lambskin scuffs more than calf; sizing is inconsistent and one zipper failure is reported."
+  },
+  "Bottega Veneta": {
+   "mat": "Calf upper, leather lining, rubber lug sole",
+   "note": "Calf and full leather lining, but build is undisclosed and the style has lost momentum."
+  },
+  "Prada": {
+   "mat": "Brushed calfskin, leather lining, rubber lug sole",
+   "note": "Light and comfortable, but the lug sole is glued on and wears fast."
+  },
+  "Blundstone": {
+   "mat": "Leather upper, molded polyurethane sole",
+   "note": "Comfortable and cheap, but the molded sole cannot be resoled and leather quality varies."
+  },
+  "Dr. Martens Made in England": {
+   "mat": "Corrected-grain Quilon leather, PVC sole, England",
+   "note": "The premium buys English assembly, not better materials: corrected grain and mostly textile lining."
+  },
+  "Tricker's": {
+   "mat": "Ecopel leather, storm welt, made in England",
+   "note": "Storm-welted in Northampton for a watertight seal; women's wear data and lining specs are missing."
+  },
+  "Crockett & Jones": {
+   "mat": "European calf, Goodyear storm welt, Vibram sole",
+   "note": "Goodyear storm welt on a dedicated women's last, made in Northampton; no wear data yet."
+  },
+  "Grenson": {
+   "mat": "Leather and suede, leather lining, Commando sole",
+   "note": "Goodyear-welted with full leather lining, often 60% off; origin is not stated."
+  },
+  "Clarks Originals": {
+   "mat": "Suede upper, crepe sole, made in Vietnam",
+   "note": "Iconic and cheap, but not a long-life boot: crepe soles are fragile and fit draws complaints."
+  },
+  "Sam Edelman": {
+   "mat": "Leather upper, synthetic lining and sole",
+   "note": "Affordable bootie with synthetic lining and sole; some heels break within months."
+  },
+  "Stuart Weitzman": {
+   "mat": "Leather with stretch back, synthetic sole, Spain",
+   "note": "Comfortable for all-day wear, but back panels have ripped within months and discounts run deep."
+  },
+  "Isabel Marant": {
+   "mat": "Suede, leather lining and sole, France",
+   "note": "Comfortable, durable and resoleable per owners; the style is on clearance and leaving the line."
+  }
+ },
+ "denim": {
+  "Loro Piana": {
+   "mat": "59% cotton, 41% silk, made in Italy",
+   "note": "A soft silk blend, not serious denim; care is delicate and no mill is named."
+  },
+  "The Row": {
+   "mat": "Japanese Supima cotton, made in Italy",
+   "note": "Rigid Japanese cotton, but fit runs very large and specs are thin for $950."
+  },
+  "Khaite": {
+   "mat": "98% cotton, 2% polyurethane stretch",
+   "note": "Stretch blend with no mill or stated origin; the rigid Prescott costs the same."
+  },
+  "Levi's Made in Japan": {
+   "mat": "Japanese selvedge cotton, made in Japan",
+   "note": "Genuine Japanese selvedge at $250 with strong reviews; check labels on other 'Japanese' styles."
+  },
+  "Celine": {
+   "mat": "100% cotton, made in Japan",
+   "note": "Japan-made with copper rivets, but $1,200 buys no disclosed mill or weight."
+  },
+  "A.P.C.": {
+   "mat": "Raw Japanese selvedge, sewn in Vietnam",
+   "note": "Exclusive raw Japanese selvedge at $340; the women's pair is sewn in Vietnam."
+  },
+  "Toteme": {
+   "mat": "100% organic cotton, rigid",
+   "note": "Thick rigid organic cotton; origin unstated and some renters report twisting leg seams."
+  },
+  "Still Here": {
+   "mat": "100% cotton, made in China",
+   "note": "Marketed on LA hand finishing, but now made in China with variable sizing."
+  },
+  "Mother": {
+   "mat": "94% cotton, 5% polyester, 1% elastane",
+   "note": "Polyester stretch blend at $238; sizing varies widely across styles."
+  },
+  "Re/Done": {
+   "mat": "100% rigid cotton, made in Turkey",
+   "note": "Sturdy rigid denim; for the vintage look, buy an original 501 directly for less."
+  },
+  "Agolde": {
+   "mat": "100% regenerative cotton, made in Turkey",
+   "note": "Rigid cotton that stretches out with wear for many renters; composition varies by wash."
+  },
+  "Frame": {
+   "mat": "79% cotton, 20% recycled, 1% elastane",
+   "note": "Fair stretch blend with undisclosed origin; the style seems dropped from the brand's site."
+  },
+  "Citizens of Humanity": {
+   "mat": "98% cotton, 2% polyurethane",
+   "note": "Fabric changes by wash under one name, including a 40% viscose version; check each label."
+  },
+  "Madewell": {
+   "mat": "Candiani cotton, 1% elastane",
+   "note": "Named Candiani mill at $128, but other washes use different mills and siblings stretch out."
+  },
+  "Levi's": {
+   "mat": "100% cotton, made in Turkey",
+   "note": "Iconic, but new denim is thinner; a USA-made vintage 501 costs about the same."
+  },
+  "Abercrombie": {
+   "mat": "99% cotton, 1% elastane",
+   "note": "Thick near-rigid denim that holds shape and draws no defect complaints; often on promotion."
+  },
+  "Brunello Cucinelli": {
+   "mat": "99% cotton, 1% elastane, made in Italy",
+   "note": "Italian-made, but $1,800 buys no disclosed mill, weight or selvedge."
+  },
+  "Good American": {
+   "mat": "81% cotton, 18% lyocell, 1% elastane",
+   "note": "Soft stretch blend, not premium denim; reinforced belt loops and constant markdowns."
+  },
+  "Moussy Vintage": {
+   "mat": "100% rigid cotton, made in Japan",
+   "note": "Rigid Japan-made cotton; mill undisclosed and the raw hem will fray."
+  },
+  "Saint Laurent": {
+   "mat": "100% cotton, poly-cotton pocketing, made in Italy",
+   "note": "Rigid Italian cotton, but $1,260 with poly-cotton pocket bags and no named mill."
+  }
+ },
+ "tees_and_tops": {
+  "The Row": {
+   "mat": "100% cotton jersey; origin disputed",
+   "note": "French back seam is the one evidenced detail; retailers disagree on origin at $412."
+  },
+  "Khaite": {
+   "mat": "100% cotton jersey, made in Portugal",
+   "note": "Neat rib collar, but much of the price is the cashmere logo appliqué."
+  },
+  "Sunspel": {
+   "mat": "Two-fold Supima cotton, made in England",
+   "note": "Strong Supima fiber that washes well for years; some owners report hems unraveling."
+  },
+  "Leset": {
+   "mat": "Thick 100% cotton, made in USA",
+   "note": "Thick, opaque and durable, with collars that hold; one colorway may be made in Turkey."
+  },
+  "James Perse": {
+   "mat": "100% cotton, garment dyed",
+   "note": "Buyers report holes and thin fabric soon after washing, weak for the price."
+  },
+  "Jenni Kayne": {
+   "mat": "Lightweight slub cotton, made in USA",
+   "note": "Well reviewed, but the white is thin and the care label says dry clean only."
+  },
+  "Asket": {
+   "mat": "Organic long-staple cotton, 180 gsm, Portugal",
+   "note": "Best disclosure in the set, naming spinner and knitter; washes well at $70."
+  },
+  "Kotn": {
+   "mat": "Long-staple Egyptian cotton, made in Egypt",
+   "note": "Long-staple cotton at $42, but white is see-through and dye lots vary."
+  },
+  "COS": {
+   "mat": "Cotton jersey, 160 gsm; composition undisclosed",
+   "note": "Neat fine-rib collar at $29, but the lowest disclosure in the set."
+  },
+  "Everlane": {
+   "mat": "100% organic cotton, made in Sri Lanka",
+   "note": "Launders well, but thickness and cut vary between orders and the factory is no longer named."
+  },
+  "Uniqlo": {
+   "mat": "100% Supima cotton, made in Cambodia, Vietnam",
+   "note": "Supima cotton with no defects in 50 reviews at $25; newer colors may run thinner."
+  },
+  "Éterne": {
+   "mat": "50% cotton, 50% modal, made in USA",
+   "note": "Soft and US-made, but half modal at $105, and 70% discounts undercut list price."
+  },
+  "Skims": {
+   "mat": "90% cotton, 10% elastane",
+   "note": "Buy it for the fitted stretch, not the fiber; white can be sheer."
+  },
+  "Jil Sander+": {
+   "mat": "100% cotton jersey, made in Portugal",
+   "note": "Opaque, substantial Portuguese jersey; no cotton grade disclosed and hand-wash care at luxury pricing."
+  },
+  "Madewell": {
+   "mat": "100% cotton; heather grey is poly blend",
+   "note": "Light but not sheer, with few shrink or hole complaints; sizing varies by color."
+  },
+  "Petit Bateau": {
+   "mat": "Organic cotton 1x1 rib",
+   "note": "Soft rib that keeps its shape through frequent washing; quality varies by color."
+  },
+  "Gap": {
+   "mat": "58% cotton, 38% modal, 4% elastane",
+   "note": "Modal blend that long-time buyers say has gotten thinner since 2024."
+  }
+ }
+}

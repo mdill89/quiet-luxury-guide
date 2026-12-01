@@ -1,0 +1,54 @@
+{
+ "coats": {
+  "Hermès": {
+   "demand_cat": null,
+   "insider_cat": null,
+   "lists_naming": 0,
+   "lists_naming_ids": [],
+   "lyst_hottest_products": [],
+   "undated_lists_naming": 0,
+   "icons": [],
+   "note": "In none of the 10 dated coat lists (C1 to C10, each fetched 2026-12-01 and checked for any Hermès coat). Also absent from the excluded older lists checked (Harper's 19 wool coats, Harper's 20 camel coats, WWW 9 designer coats). No Lyst hottest-product coat. Hermès sells ready-to-wear only through its own stores and site, so retailer-curated editor lists cannot link it, which likely undercounts it; but no category icon coat surfaced and PurseForum owners report cashmere-coat pilling. insider_cat null: no category evidence found; house fame not carried over.",
+   "sources": [
+    "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats",
+    "https://www.whowhatwear.com/uk/fashion/outerwear/best-wool-coats-2026",
+    "https://www.voguescandinavia.com/articles/fashion-editor-best-winter-coats-2025",
+    "https://www.net-a-porter.com/us/en/porter/article-11e7152fe34bb960/fashion/fashion-memo/best-winter-coats",
+    "https://www.whowhatwear.com/fashion/shopping/outerwear/best-womens-coats",
+    "https://www.whowhatwear.com/fashion/outerwear/best-winter-coats-2025",
+    "https://www.hellomagazine.com/hfm/486232/designer-winter-coats-that-are-worth-the-investment/",
+    "https://fashionmagazine.com/style/best-cold-weather-coats/",
+    "https://www.net-a-porter.com/porter/article-646cc92b8c1e8d6d",
+    "https://whowhatwear.com/fashion/outerwear/best-cashmere-coats",
+    "https://www.aol.com/19-wool-coats-combine-classic-144200354.html",
+    "https://www.aol.com/20-best-camel-coats-women-223000594.html",
+    "https://whowhatwear.com/best-designer-coats"
+   ]
+  }
+ },
+ "trousers": {
+  "Hermès": {
+   "demand_cat": null,
+   "insider_cat": null,
+   "lists_naming": 0,
+   "lists_naming_ids": [],
+   "lyst_hottest_products": [],
+   "undated_lists_naming": 0,
+   "icons": [],
+   "note": "In none of the 9 dated trouser lists (T1 to T9, each fetched 2026-12-01). Also absent from WWW's 2022 designer-trouser list and PORTER's 2022 tailored-pants story. No Lyst trouser entry. Own-store-only distribution likely depresses list presence. insider_cat null: no category evidence found; house fame not carried over.",
+   "sources": [
+    "https://whowhatwear.com/fashion/pants-trousers/best-tailored-trousers",
+    "https://www.whowhatwear.com/fashion/pants-trousers/best-tailored-trousers-for-women",
+    "https://marieclaire.co.uk/fashion/shopping/best-tailored-trousers",
+    "https://voguescandinavia.com/articles/best-pants-for-women",
+    "https://www.whowhatwear.com/uk/best-wide-leg-pants",
+    "https://www.marieclaire.co.uk/fashion/shopping/mariko-kuo-best-work-trousers",
+    "https://luxurylondon.co.uk/style/hers/best-wide-leg-trousers-for-women/",
+    "https://www.whowhatwear.com/best-wool-trousers",
+    "https://www.net-a-porter.com/porter/article-646cc92b8c1e8d6d",
+    "https://whowhatwear.com/best-designer-trousers",
+    "https://www.net-a-porter.com/en-bh/porter/article-2e2ec9ed935fc65c/fashion/art-of-style/best-tailored-pants"
+   ]
+  }
+ }
+}

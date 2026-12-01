@@ -1,0 +1,999 @@
+{
+ "category": "tees_and_tops",
+ "profile": "Quiet luxury, Step 8b REVISION (resale 25 null; demand 25, insider 20, full-price 15, taste 15, re-normalized over 75)",
+ "checked_date": "2026-11-30",
+ "method_notes": "Full-price and insider evidence is mostly brand-level (flagged per note). NAP sale counts were read during NAP's Cyber Weekend event (2026-11-30), so counts reflect a peak-promotion moment. The Outnet presence = brand listed in The Outnet women's designer A-Z on 2026-11-30. Taste scored on the reference item: 10 only where brand copy or a photo proxy confirms no exterior branding; 9 = plain item, branding not described, not photo-verified; jeans default 8 (standard trims, branding not described in copy, not photo-verified). since_year is a brand-founding proxy unless stated; proxies marked 'general knowledge, not verified this pass' should be checked before publication.",
+ "brands": [
+  {
+   "brand": "Brunello Cucinelli",
+   "reference_item": "Cotton jersey T-shirt (261M0T81BG200), white",
+   "resale_score": null,
+   "demand_score": 6,
+   "insider_score": 9,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 6,
+   "staying_power": 7,
+   "since_year": 1978,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 7.0,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Brand-level: record 2025 revenue EUR 1.41bn, +11.5% constant FX, retail +12.9%. Not in Lyst top 20 Q4-25 to Q3-26; no tee-specific demand signal.",
+     "sources": [
+      "https://fashionunited.com/news/business/cucinelli-record-2025-revenue-of-1-41-billion-euros-up-11-5-percent/2026011269957",
+      "https://insideretail.asia/2026/01/16/how-brunello-cucinelli-made-restraint-a-luxury-advantage/",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Named in Luxe Digital quiet-luxury list (Nov 2026); trade press frames the brand's restraint as its luxury advantage (Inside Retail, Jan 2026). Not in WWW main list.",
+     "sources": [
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://insideretail.asia/2026/01/16/how-brunello-cucinelli-made-restraint-a-luxury-advantage/"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level, flagged: 201 BC items in NAP sale at check, mostly 40-60% off (incl. jeans and tailored pants); BC listed on The Outnet. A Luxury Institute CEO quoted in Inside Retail calls its discounting corrosive (his view). Reference tee itself not checked for markdown.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/brunello-cucinelli",
+      "https://theoutnet.com/en-us/designers",
+      "https://insideretail.asia/2026/01/16/how-brunello-cucinelli-made-restraint-a-luxury-advantage/"
+     ]
+    },
+    "taste": {
+     "note": "Plain white jersey tee; no exterior branding described; not photo-verified.",
+     "sources": [
+      "https://shop.brunellocucinelli.com/en-cl/women/ready-to-wear/t-shirts-tops/cotton-jersey-t-shirt-261M0T81BG200C6159.html"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Momentum: double-digit growth but no Lyst ranking. Staying: decades of steady growth (brand-level); no tee resale trend.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Loro Piana",
+   "reference_item": "Levo T-Shirt (FRW1634), silk-cotton jersey",
+   "resale_score": null,
+   "demand_score": 6,
+   "insider_score": 10,
+   "fullprice_score": 8,
+   "taste_score": 9,
+   "momentum": 6,
+   "staying_power": 7,
+   "since_year": 1924,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 8.07,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Brand-level: EUR 2.4bn sales in 2023 with controlled production (FashionUnited). Not in Lyst top 20; no tee demand signal; the Levo is a silk-majority niche item.",
+     "sources": [
+      "https://fashionunited.com/news/fashion/loro-pianas-quiet-ascent-to-become-lvmhs-hermes/2025031465003",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Defining quiet-luxury name: in Luxe Digital list (Nov 2026); SCMP headline calls it the original quiet-luxury brand.",
+     "sources": [
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.scmp.com/magazines/style/fashion/article/3313664/why-loro-piana-has-reason-celebrate-it-turns-100-original-quiet-luxury-brand-prized-those-know"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level, flagged: no public sales per rubric reference; a Dec 2025 shopping blog says sales are rare, with modest end-of-season clearance and brand outlets. Not in The Outnet women's A-Z. NAP sale page could not be read.",
+     "sources": [
+      "https://apartstyle.com/post/does-loro-piana-have-sales",
+      "/home/claude/w/rubric.md (Step 8b example: Loro Piana holds no public sales)",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Plain tee; no exterior branding described; not photo-verified.",
+     "sources": [
+      "https://us.loropiana.com/en/woman/effortless-through-every-journey/levo-t-shirt-FRW1634_W000.html"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Momentum: brand strong, category weak. Staying: century-old house (brand-level).",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "The Row",
+   "reference_item": "Wesler cotton jersey T-shirt",
+   "resale_score": null,
+   "demand_score": 8,
+   "insider_score": 10,
+   "fullprice_score": 9,
+   "taste_score": 9,
+   "momentum": 7,
+   "staying_power": 8,
+   "since_year": 2006,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 8.93,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Lyst top 20 every quarter: #7 Q4-25, #11 Q1-26, #12 Q2-26, #14 Q3-26; in TRR 2026 top-ten most-searched brands. Brand-level, not tee-specific.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Named in WWW (Aug 2026) and Luxe Digital (Nov 2026) quiet-luxury lists and called a driver of the trend in WWW's affordable piece; BoF profiles it as quiet luxury.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands",
+      "https://www.businessoffashion.com/articles/luxury/the-row-quiet-luxury"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: zero The Row items in NAP sale during Cyber Weekend (checked by browser); not in The Outnet A-Z. BoF (c.2019, dated) cited Edited data: 16% of products discounted vs ~50% stockist average. Brand does hold seasonal markdowns historically.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/the-row",
+      "https://theoutnet.com/en-us/designers",
+      "https://www.businessoffashion.com/articles/luxury/the-row-quiet-luxury"
+     ]
+    },
+    "taste": {
+     "note": "Plain tee; no exterior branding described; not photo-verified.",
+     "sources": [
+      "https://italist.com/us/women/clothing/topwear/t-shirts/wesler-cotton-t-shirt/14562958/14730649/the-row"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Momentum: still top 20 but slipping #7 to #14 over four quarters. Staying: 4 of 4 quarters on Lyst plus a decade-plus of insider standing.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Khaite",
+   "reference_item": "Mae cotton jersey T-shirt",
+   "resale_score": null,
+   "demand_score": 6,
+   "insider_score": 8,
+   "fullprice_score": 4,
+   "taste_score": 6,
+   "momentum": 7,
+   "staying_power": 5,
+   "since_year": 2016,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 6.13,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Lyst top 20 new entry #20 Q3-26, credited to hero pieces like the Danielle jean, not tees.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Named in WWW and Luxe Digital quiet-luxury lists; named a trend driver in WWW's affordable piece.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: 396 Khaite items in NAP sale at check, mostly 30-40% off; listed on The Outnet. Mae itself full price ($380) at Mytheresa.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/khaite",
+      "https://theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/khaite-mae-cotton-jersey-t-shirt-white-p00632005"
+     ]
+    },
+    "taste": {
+     "note": "Mytheresa copy: exposed intarsia cashmere label with logo at the back. Small but visible logo.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/khaite-mae-cotton-jersey-t-shirt-white-p00632005"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Momentum: new Lyst entry Q3-26. Staying: Lyst presence 1 of 4 quarters; young brand.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Toteme",
+   "reference_item": "Classic tee white (Garderob)",
+   "resale_score": null,
+   "demand_score": 6,
+   "insider_score": 8,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 5,
+   "staying_power": 6,
+   "since_year": 2014,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 6.73,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Turnover +34% to EUR 92.8m in FY to Apr-2024 (largestcompanies.com). Not in Lyst top 20 Q4-25 to Q3-26 and shown falling in Q2-26 highlights.",
+     "sources": [
+      "https://www.largestcompanies.com/company/Toteme-AB-1668612/closing-figures-and-key-ratios",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Named in WWW and Luxe Digital quiet-luxury lists; trend driver per WWW affordable piece.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "346 Toteme items in NAP sale at check (mostly 30-40%), including two Toteme T-shirts at 30% off; listed on The Outnet. Classic tee full price on brand site.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/toteme",
+      "https://theoutnet.com/en-us/designers",
+      "https://toteme.com/en-us/products/classic-tee-white"
+     ]
+    },
+    "taste": {
+     "note": "Brand copy for the white Classic tee mentions no logo (an embroidered variant exists separately); not photo-verified.",
+     "sources": [
+      "https://toteme.com/en-us/products/classic-tee-white"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Momentum: revenue growth is older data; Lyst trend negative. Staying: about a decade of growth.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Sunspel",
+   "reference_item": "Women's Classic T-shirt (WTSH0032)",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 4,
+   "fullprice_score": 5,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 6,
+   "since_year": 1860,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass); women's tee start year unknown",
+   "trend_volatility": false,
+   "score": 4.87,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20; no sell-out or growth data found.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not on WWW, Luxe Digital or WWW affordable quiet-luxury lists. Heritage menswear basics maker; no stealth-wealth coverage found.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Not checked: brand sale page unreadable; not listed on The Outnet. Placeholder mid score.",
+     "sources": [
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Plain tee; no exterior branding described.",
+     "sources": [
+      "https://us.sunspel.com/products/womens-cotton-t-shirt-in-white-wtsh0032"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Momentum low. Staying: very long-running brand and classic tee, but no sustained-demand data.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Leset",
+   "reference_item": "The Margo (tee)",
+   "resale_score": null,
+   "demand_score": 5,
+   "insider_score": 4,
+   "fullprice_score": 4,
+   "taste_score": 10,
+   "momentum": 5,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": "unknown",
+   "trend_volatility": false,
+   "score": 5.53,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "WWW labels it 'best celeb-approved'; Margo on WWW best white tees (Aug 2026) and W Magazine editor picks. No ranking data.",
+     "sources": [
+      "https://www.whowhatwear.com/",
+      "(existing desirability.json icon evidence: WWW best white tees Aug 2026, W Magazine 2025, NBC Select 2025)"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists fetched; editorial favourite rather than stealth-wealth canon.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "35 Leset items in NAP sale at check, 30-70% off (no Margo seen); listed on The Outnet.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/leset",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Plain tee; Mytheresa close-up photo used as quality proxy shows no branding.",
+     "sources": [
+      "https://leset.com/products/the-margo-sage"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Momentum: current editorial picks. Staying: a few years of editorial presence.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Frame",
+   "reference_item": "The Baby Tee (Supima), white",
+   "resale_score": null,
+   "demand_score": 4,
+   "insider_score": 3,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 4,
+   "since_year": 2012,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 4.53,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20; Baby Tee sold out at Revolve and Moda but may be rotating rather than a sell-out signal.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists fetched.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Frame items in NAP sale at 40% off (sale clothing page); listed on The Outnet. NAP designer sale page returned no items (likely a read error).",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/clothing",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Plain crew; no exterior branding described.",
+     "sources": [
+      "https://www.modaoperandi.com/women/p/frame-denim/the-baby-tee/676050"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Weak momentum; item stability uncertain.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Re/Done",
+   "reference_item": "Hanes 1950s Boxy Tee",
+   "resale_score": null,
+   "demand_score": 5,
+   "insider_score": 3,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 5,
+   "staying_power": 4,
+   "since_year": 2014,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 5.07,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Optic white 1950s Boxy Tee sold out with a waitlist on the brand site at check. Not in Lyst top 20.",
+     "sources": [
+      "https://shopredone.com/collections/re-done-tees/products/the-1950s-boxy-tee-optic-white",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists fetched.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Tee at full price on brand site; brand listed on The Outnet (off-price).",
+     "sources": [
+      "https://theoutnet.com/en-us/designers",
+      "https://shopredone.com/collections/re-done-tees/products/the-1950s-boxy-tee-optic-white"
+     ]
+    },
+    "taste": {
+     "note": "No exterior branding described (Hanes collab named only in copy); not photo-verified.",
+     "sources": [
+      "https://shopredone.com/collections/re-done-tees/products/the-1950s-boxy-tee-optic-white"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Momentum: sold-out signal. Staying: modest.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Vince",
+   "reference_item": "Essential Crew Tee (Pima)",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 3,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 2,
+   "staying_power": 4,
+   "since_year": 2002,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 4.2,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20; no demand signals found.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists fetched.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Listed on The Outnet; retailer prices vary widely ($88 vs $135) per red-team note. Brand sale page unreadable.",
+     "sources": [
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Plain tee.",
+     "sources": [
+      "https://www.shopbop.com/essential-crew-vince/vp/v=1/1594306199.htm"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Low momentum.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "James Perse",
+   "reference_item": "Vintage Little Boy Tee",
+   "resale_score": null,
+   "demand_score": 4,
+   "insider_score": 4,
+   "fullprice_score": 5,
+   "taste_score": 10,
+   "momentum": 4,
+   "staying_power": 5,
+   "since_year": 1994,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 5.4,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20; steady LA basics brand, no growth data.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists fetched.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "75 items in NAP sale, mostly 20% off (Vintage Boy tee $80 to $64); listed on The Outnet. Shallow markdowns.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/james-perse",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Plain tee; brand photo proxy in quality research shows no exterior branding.",
+     "sources": [
+      "https://www.jamesperse.com/products/vintage-little-boy-tee-white"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Steady but unremarkable.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Jenni Kayne",
+   "reference_item": "Cotton Slim Tee",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 4,
+   "fullprice_score": 5,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": "unknown",
+   "trend_volatility": false,
+   "score": 4.87,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20; no demand data.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists fetched; California 'elevated basics' positioning.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Not checked: brand sale page unreadable; not on The Outnet. Placeholder mid score.",
+     "sources": [
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Plain tee.",
+     "sources": [
+      "https://www.jennikayne.com/products/cotton-slim-tee-pale-yellow"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Low data.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Sézane",
+   "reference_item": "Léon T-Shirt",
+   "resale_score": null,
+   "demand_score": 4,
+   "insider_score": 3,
+   "fullprice_score": 6,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 5,
+   "since_year": 2013,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 5.13,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20; brand slowing its pace and refreshing identity (Aug 2026), with some customers questioning quality.",
+     "sources": [
+      "https://insideretail.com.au/business/sezane-founder-announces-a-brand-refreshment-as-the-brand-slows-down-its-pace-202608",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists fetched.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Historically rare sales, but held an Archives sale (Nov 2025, Marie Claire) and has a Bicester Collection outlet-village brand page (weak).",
+     "sources": [
+      "https://www.marieclaire.com/fashion/winter-fashion/sezane-archives-sale-november-2025",
+      "https://www.thebicestercollection.com/bicester-village/ar/brands/sezane"
+     ]
+    },
+    "taste": {
+     "note": "Brand copy: plain organic cotton tee, no logo or print described.",
+     "sources": [
+      "https://www.sezane.com/us-en/product/leon-t-shirt/white"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Momentum: brand deliberately slowing. Staying: about a decade.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Asket",
+   "reference_item": "The T-Shirt (women's)",
+   "resale_score": null,
+   "demand_score": 4,
+   "insider_score": 4,
+   "fullprice_score": 9,
+   "taste_score": 9,
+   "momentum": 4,
+   "staying_power": 5,
+   "since_year": 2015,
+   "since_year_source": "FashionBeans: The T-Shirt refined since 2015 (men's lineage; women's line later)",
+   "trend_volatility": false,
+   "score": 6.0,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20; T-shirt in NBC Select tested rankings (2025).",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists; covered by Monocle for its permanent collection (search result).",
+     "sources": [
+      "https://monocle.com/fashion/asket-permanent-menswear-collection/"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: 'No seasons. No sales.' per FashionBeans brand guide; not on The Outnet.",
+     "sources": [
+      "https://www.fashionbeans.com/article/asket-brand-guide-permanent-collection-essentials/",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Plain tee.",
+     "sources": [
+      "https://www.asket.com/us/womens/t-shirts/t-shirt-white"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Steady niche demand.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Kotn",
+   "reference_item": "Women's Essential Crew",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 2,
+   "fullprice_score": 2,
+   "taste_score": 9,
+   "momentum": 2,
+   "staying_power": 3,
+   "since_year": 2015,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 3.73,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20; no demand data.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Black Friday 20% off everything plus sale section at 30-60% off (women's scoop tee $29 from $45) at check.",
+     "sources": [
+      "https://kotn.com/collections/sale"
+     ]
+    },
+    "taste": {
+     "note": "Plain tee.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Low.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "COS",
+   "reference_item": "Cotton Crew-Neck T-Shirt, regular (1326324)",
+   "resale_score": null,
+   "demand_score": 7,
+   "insider_score": 4,
+   "fullprice_score": 3,
+   "taste_score": 10,
+   "momentum": 5,
+   "staying_power": 6,
+   "since_year": 2007,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 6.0,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Lyst #3 Q4-25, #10 Q1-26, out of top 20 Q2/Q3-26; Trullo bag #2 product Q3-26. Brand-level and bag-led.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "#2 in WWW affordable quiet-luxury brands (2024); not in main lists.",
+     "sources": [
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: COS reference coat 50% off final sale on US site (coats additions); routine seasonal sales.",
+     "sources": [
+      "/home/claude/w/research/additions/coats.json"
+     ]
+    },
+    "taste": {
+     "note": "Plain tee; COS product photos used as quality proxy show no branding.",
+     "sources": [
+      "https://www.cos.com/en-us/women/womenswear/tshirts/regular/product/cotton-crew-neck-t-shirt-grey-mlange-1326324007"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Momentum fading after top-3 peak. Staying: long-running high-street minimalist.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Everlane",
+   "reference_item": "The Box-Cut Tee in Essential Cotton",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 3,
+   "fullprice_score": 1,
+   "taste_score": 10,
+   "momentum": 2,
+   "staying_power": 3,
+   "since_year": 2010,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 4.0,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Finances faltered; Shein agreed to buy the brand (reported May 2026). Box-Cut Tee still on editor lists (icon evidence).",
+     "sources": [
+      "https://www.michiganpublic.org/2026-05-22/shein-buys-everlane-which-sold-millennials-the-dream-of-ethical-affordable-luxury"
+     ]
+    },
+    "insider": {
+     "note": "#14 on WWW affordable quiet-luxury list (2024), but now Shein-owned, which undercuts quiet-luxury credibility.",
+     "sources": [
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "80% off final-sale colorways and 40% off sitewide at check (denim additions).",
+     "sources": [
+      "/home/claude/w/research/additions/denim.json"
+     ]
+    },
+    "taste": {
+     "note": "Plain tee; flat-lay photo proxy shows no branding.",
+     "sources": [
+      "https://www.everlane.com/products/womens-organic-cotton-box-cut-tee-white"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Declining.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Uniqlo",
+   "reference_item": "SUPIMA Cotton T-Shirt (E455365-000)",
+   "resale_score": null,
+   "demand_score": 8,
+   "insider_score": 3,
+   "fullprice_score": 5,
+   "taste_score": 9,
+   "momentum": 8,
+   "staying_power": 8,
+   "since_year": 1984,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 6.27,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Fast Retailing FY2026 revenue +16.6%; Uniqlo International +26.2%. Supima tee on W Magazine and NBC Select picks (2025). Mass demand, not luxury hype.",
+     "sources": [
+      "https://fashionunited.com/news/business/uniqlo-international-drives-fast-retailings-16-6-percent-revenue-growth-in-fy2026/2026100875091"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists fetched.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Not checked this pass. Placeholder mid score; Uniqlo is not an off-price brand but uses time-limited price cuts (not verified).",
+     "sources": []
+    },
+    "taste": {
+     "note": "Plain tee.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Sustained growth for years at group level.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  }
+ ]
+}

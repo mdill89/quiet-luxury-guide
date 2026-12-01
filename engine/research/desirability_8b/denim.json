@@ -1,0 +1,951 @@
+{
+ "category": "denim",
+ "profile": "Quiet luxury, Step 8b REVISION (resale 25 null; demand 25, insider 20, full-price 15, taste 15, re-normalized over 75)",
+ "checked_date": "2026-11-30",
+ "method_notes": "Full-price and insider evidence is mostly brand-level (flagged per note). NAP sale counts were read during NAP's Cyber Weekend event (2026-11-30), so counts reflect a peak-promotion moment. The Outnet presence = brand listed in The Outnet women's designer A-Z on 2026-11-30. Taste scored on the reference item: 10 only where brand copy or a photo proxy confirms no exterior branding; 9 = plain item, branding not described, not photo-verified; jeans default 8 (standard trims, branding not described in copy, not photo-verified). since_year is a brand-founding proxy unless stated; proxies marked 'general knowledge, not verified this pass' should be checked before publication.",
+ "brands": [
+  {
+   "brand": "Loro Piana",
+   "reference_item": "Brooke Jeans, Denim Silk",
+   "resale_score": null,
+   "demand_score": 5,
+   "insider_score": 10,
+   "fullprice_score": 8,
+   "taste_score": 8,
+   "momentum": 4,
+   "staying_power": 4,
+   "since_year": 1924,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass); denim line year unknown",
+   "trend_volatility": false,
+   "score": 7.53,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Brand-level strength (EUR 2.4bn, 2023), but denim is not an LP category of note; not in Lyst; no denim demand signal.",
+     "sources": [
+      "https://fashionunited.com/news/fashion/loro-pianas-quiet-ascent-to-become-lvmhs-hermes/2025031465003",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Defining quiet-luxury name (brand-level, not denim-specific).",
+     "sources": [
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.scmp.com/magazines/style/fashion/article/3313664/why-loro-piana-has-reason-celebrate-it-turns-100-original-quiet-luxury-brand-prized-those-know"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: no public sales; rare clearance; outlets exist; not on The Outnet.",
+     "sources": [
+      "https://apartstyle.com/post/does-loro-piana-have-sales",
+      "/home/claude/w/rubric.md (Step 8b example: Loro Piana holds no public sales)",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Standard jean trims; brand/retailer copy describes no logo patch; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "No denim track record found.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "The Row",
+   "reference_item": "Carlyl Jean, Indigo",
+   "resale_score": null,
+   "demand_score": 8,
+   "insider_score": 10,
+   "fullprice_score": 9,
+   "taste_score": 10,
+   "momentum": 7,
+   "staying_power": 7,
+   "since_year": 2006,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 9.13,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Lyst top 20 all four quarters; TRR top-ten searched; Row jeans (Eglitta, Imma) on Marie Claire 2026.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "WWW and Luxe Digital lists; BoF profile.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.businessoffashion.com/articles/luxury/the-row-quiet-luxury"
+     ]
+    },
+    "fullprice": {
+     "note": "No The Row items in NAP sale at Cyber Weekend; not on The Outnet.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/the-row",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Brand copy lists only contrast topstitching; no logo, patch or branded hardware.",
+     "sources": [
+      "https://www.therow.com/products/carlyl-jean-indigo"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Sustained brand demand.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Khaite",
+   "reference_item": "Danielle Stretch Jean in Benson",
+   "resale_score": null,
+   "demand_score": 9,
+   "insider_score": 8,
+   "fullprice_score": 4,
+   "taste_score": 6,
+   "momentum": 9,
+   "staying_power": 5,
+   "since_year": 2016,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass); Danielle launch year not verified",
+   "trend_volatility": true,
+   "score": 7.13,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Danielle named as a driver of Khaite's Lyst top-20 entry (#20 Q3-26); on WWW expert designer-jeans list and Marie Claire 2026.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "WWW and Luxe Digital quiet-luxury lists.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "NAP sale 396 Khaite items; Farley straight jeans 40% off; on The Outnet.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/khaite",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Brand copy: engraved leather logo patch at back waist and signature enamel button.",
+     "sources": [
+      "https://khaite.com/products/danielle-jean-in-benson"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Demand concentrated in the latest quarters: trend_volatility true.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Levi's Made in Japan",
+   "reference_item": "Women's '70s 501, Dark Wash",
+   "resale_score": null,
+   "demand_score": 4,
+   "insider_score": 4,
+   "fullprice_score": 5,
+   "taste_score": 6,
+   "momentum": 4,
+   "staying_power": 7,
+   "since_year": 1873,
+   "since_year_source": "501 lineage (proxy, general knowledge, not verified this pass); MIJ line year unknown",
+   "trend_volatility": false,
+   "score": 4.6,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Premium sub-line; no line-specific data. Parent Levi's Q3 2026 revenue +4%, outlook raised.",
+     "sources": [
+      "https://fashionunited.com/news/business/levi-strauss-reports-q3-net-revenue-growth-of-4-percent-raises-outlook/2026100875090"
+     ]
+    },
+    "insider": {
+     "note": "Denim-enthusiast credibility; not on quiet-luxury lists.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Not checked this pass. Placeholder mid.",
+     "sources": []
+    },
+    "taste": {
+     "note": "Levi's two-horse leather patch, Red Tab and arcuate stitching (house signatures, small branding; general knowledge, not verified this pass).",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Reissue of a long-running 501 lineage.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Celine",
+   "reference_item": "Straight Jeans 001, Glacier Blue",
+   "resale_score": null,
+   "demand_score": 7,
+   "insider_score": 8,
+   "fullprice_score": 8,
+   "taste_score": 5,
+   "momentum": 7,
+   "staying_power": 5,
+   "since_year": 1945,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 7.07,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Celine Lyst: absent Q4-25, #20 Q1-26, #15 Q2-26, #10 Q3-26 (rising, brand-level).",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "WWW and Luxe Digital quiet-luxury lists.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: sold mainly via own boutiques and site, all items full price at check (trousers additions); not on The Outnet.",
+     "sources": [
+      "/home/claude/w/research/additions/trousers.json",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Flagged: a reviewer noted logo hardware on this jean (red-team); visible branded hardware.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Rising since Rider's debut; 3 of 4 quarters on Lyst.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "RRL (Ralph Lauren) women's",
+   "reference_item": "Straight Leg Thompson Jean",
+   "resale_score": null,
+   "demand_score": 4,
+   "insider_score": 4,
+   "fullprice_score": 5,
+   "taste_score": 6,
+   "momentum": 3,
+   "staying_power": 5,
+   "since_year": 1993,
+   "since_year_source": "RRL founding (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 4.6,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "No women's RRL data; RL brand Lyst ranking is Polo-led.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "RRL is menswear-insider canon; women's line not cited in quiet-luxury coverage.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Not checked. Placeholder mid.",
+     "sources": []
+    },
+    "taste": {
+     "note": "Faux-leather patch (red-team).",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Low women's data.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "A.P.C.",
+   "reference_item": "Women's Standard, raw indigo selvedge",
+   "resale_score": null,
+   "demand_score": 4,
+   "insider_score": 4,
+   "fullprice_score": 5,
+   "taste_score": 8,
+   "momentum": 4,
+   "staying_power": 7,
+   "since_year": 1987,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 5.0,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists fetched; Parisian minimalist reputation (unverified canon).",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Not on The Outnet; brand sale cadence not checked. Runs a Butler resale program.",
+     "sources": [
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Standard jean trims; brand/retailer copy describes no logo patch; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Long-running Standard fits (unverified years).",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Toteme",
+   "reference_item": "Classic Cut high-rise straight jeans",
+   "resale_score": null,
+   "demand_score": 5,
+   "insider_score": 8,
+   "fullprice_score": 3,
+   "taste_score": 8,
+   "momentum": 4,
+   "staying_power": 6,
+   "since_year": 2014,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 6.0,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Classic Cut on WWW designer-jeans list; Lyst brand trend negative; revenue growth to Apr-2024.",
+     "sources": [
+      "https://www.largestcompanies.com/company/Toteme-AB-1668612/closing-figures-and-key-ratios",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "WWW and Luxe Digital lists.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Reference Classic Cut (black) 40% off at NAP at check; 346 Toteme items on NAP sale; on The Outnet.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/classic-high-rise-straight-leg-organic-jeans/32027475399404840",
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/toteme",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "NAP listing describes no branding; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Steady core jean.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Acne Studios",
+   "reference_item": "Regular fit jeans, Mece",
+   "resale_score": null,
+   "demand_score": 5,
+   "insider_score": 3,
+   "fullprice_score": 4,
+   "taste_score": 8,
+   "momentum": 5,
+   "staying_power": 6,
+   "since_year": 1996,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 4.87,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Archival Acne saved searches +33% on TRR (2026); not in Lyst top 20.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not quiet-luxury canon (coats additions).",
+     "sources": [
+      "/home/claude/w/research/additions/coats.json"
+     ]
+    },
+    "fullprice": {
+     "note": "NAP sale 191 items, 20-60% off incl. ~13 jeans; on The Outnet.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/acne-studios",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Brand copy mentions no patch or face logo; not photo-verified.",
+     "sources": [
+      "https://www.acnestudios.com/us/en/mece-ash-black/A00367-900.html?g=woman"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Long-running denim house.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Still Here",
+   "reference_item": "Childhood Jean (Milk)",
+   "resale_score": null,
+   "demand_score": 7,
+   "insider_score": 4,
+   "fullprice_score": 7,
+   "taste_score": 8,
+   "momentum": 7,
+   "staying_power": 3,
+   "since_year": 2018,
+   "since_year_source": "brand founding year, Wikipedia",
+   "trend_volatility": true,
+   "score": 6.4,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Sport Jean pear colorway sold out in 25 minutes with a waitlist (WWW, Jul 2025); five NYC/LA stores opened 2022-2026 (Wikipedia).",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/pants-trousers/sold-out-still-here-sport-jeans",
+      "https://en.wikipedia.org/wiki/Still_Here_(brand)"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists; cool-girl NYC denim (Fashionista review).",
+     "sources": [
+      "https://fashionista.com/2025/08/still-here-new-york-cool-jeans-review"
+     ]
+    },
+    "fullprice": {
+     "note": "Only 5 items in NAP sale (mostly 30%); Childhood full price at Shopbop; not on The Outnet.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/still-here",
+      "https://www.shopbop.com/childhood-milk-still-here/vp/v=1/1586573609.htm",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Shopbop copy describes no logo or patch.",
+     "sources": [
+      "https://www.shopbop.com/childhood-milk-still-here/vp/v=1/1586573609.htm"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Young brand (2018) with recent sell-outs: trend_volatility true.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Mother",
+   "reference_item": "The Rambler Zip Ankle",
+   "resale_score": null,
+   "demand_score": 4,
+   "insider_score": 2,
+   "fullprice_score": 3,
+   "taste_score": 8,
+   "momentum": 4,
+   "staying_power": 5,
+   "since_year": 2010,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 4.07,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not cited as quiet luxury.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Reference Rambler Zip Ankle 40% off at NAP; 82 items on NAP sale; on The Outnet.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/mother",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Shopbop copy describes no logo or patch.",
+     "sources": [
+      "https://www.shopbop.com/rambler-zip-ankle-mother/vp/v=1/1574308662.htm"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Steady contemporary.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Re/Done",
+   "reference_item": "70s High Rise Rigid Stove Pipe",
+   "resale_score": null,
+   "demand_score": 5,
+   "insider_score": 3,
+   "fullprice_score": 4,
+   "taste_score": 8,
+   "momentum": 4,
+   "staying_power": 5,
+   "since_year": 2014,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 4.87,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Stovepipe on WWW iconic straight-leg list (2021) and designer jeans (2025); tee sell-out shows brand demand.",
+     "sources": []
+    },
+    "insider": {
+     "note": "Not cited.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "On The Outnet; NAP sale page unreadable.",
+     "sources": [
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Standard jean trims; brand/retailer copy describes no logo patch; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Several years.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Agolde",
+   "reference_item": "90's Pinch Waist High Rise Straight",
+   "resale_score": null,
+   "demand_score": 6,
+   "insider_score": 3,
+   "fullprice_score": 4,
+   "taste_score": 8,
+   "momentum": 6,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": "unknown",
+   "trend_volatility": false,
+   "score": 5.2,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Pinch Waist on WWW designer-jeans (2025) and iconic straight-leg (2021) lists; Lyst category data: straight-leg searches +143% in 2025.",
+     "sources": []
+    },
+    "insider": {
+     "note": "Not cited.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Reference full price on brand site, but the 90's Pinch Waist Long is 40% off at NAP; 156 Agolde items on NAP sale; on The Outnet.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/agolde",
+      "https://agolde.com/products/90s-pinch-waist-high-rise-straight-stage",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Brand copy mentions no patch or logo.",
+     "sources": [
+      "https://agolde.com/products/90s-pinch-waist-high-rise-straight-stage"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Several years as a cult fit.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Frame",
+   "reference_item": "Le Jane Ankle",
+   "resale_score": null,
+   "demand_score": 4,
+   "insider_score": 3,
+   "fullprice_score": 3,
+   "taste_score": 8,
+   "momentum": 3,
+   "staying_power": 5,
+   "since_year": 2012,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 4.33,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst; Le Jane may be dropped from brand site (red-team).",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not cited.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Frame jeans at 40% off in NAP sale; on The Outnet.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/clothing",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Standard jean trims; brand/retailer copy describes no logo patch; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Legacy style.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Citizens of Humanity",
+   "reference_item": "Daphne Crop High Rise Stovepipe",
+   "resale_score": null,
+   "demand_score": 5,
+   "insider_score": 3,
+   "fullprice_score": 3,
+   "taste_score": 8,
+   "momentum": 5,
+   "staying_power": 6,
+   "since_year": 2003,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 4.67,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "CEO says the business roughly doubled since 2017 (Glossy, Jul 2025).",
+     "sources": [
+      "https://www.glossy.co/fashion/inside-citizens-of-humanitys-plan-to-build-up-its-mens-business/"
+     ]
+    },
+    "insider": {
+     "note": "Not cited.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "NAP sale 106 items, mostly 40-50% off; on The Outnet.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/citizens-of-humanity",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Standard jean trims; brand/retailer copy describes no logo patch; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Two decades.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Madewell",
+   "reference_item": "The '90s Straight Jean, Norman",
+   "resale_score": null,
+   "demand_score": 4,
+   "insider_score": 2,
+   "fullprice_score": 2,
+   "taste_score": 8,
+   "momentum": 3,
+   "staying_power": 5,
+   "since_year": 2006,
+   "since_year_source": "relaunch year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 3.87,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst; no growth data.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not cited.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Always-on promotions (30% off at check, tees additions).",
+     "sources": [
+      "/home/claude/w/research/additions/tees_and_tops.json"
+     ]
+    },
+    "taste": {
+     "note": "Standard jean trims; brand/retailer copy describes no logo patch; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Steady mass.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Levi's",
+   "reference_item": "501 Original Fit Women's",
+   "resale_score": null,
+   "demand_score": 6,
+   "insider_score": 3,
+   "fullprice_score": 3,
+   "taste_score": 6,
+   "momentum": 6,
+   "staying_power": 10,
+   "since_year": 1873,
+   "since_year_source": "501 lineage (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 4.6,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Levi Strauss Q3 2026 revenue +4%, e-commerce +10%, outlook raised; 501 on iconic straight-leg lists.",
+     "sources": [
+      "https://fashionunited.com/news/business/levi-strauss-reports-q3-net-revenue-growth-of-4-percent-raises-outlook/2026100875090"
+     ]
+    },
+    "insider": {
+     "note": "Not cited as quiet luxury.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Not checked this pass; mass brand sold widely through promotional channels (unverified). Low confidence.",
+     "sources": []
+    },
+    "taste": {
+     "note": "Two-horse patch, Red Tab, arcuate stitching (general knowledge, not verified this pass).",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Decades-long icon.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Abercrombie",
+   "reference_item": "Curve Love Mid Rise 90s Straight",
+   "resale_score": null,
+   "demand_score": 6,
+   "insider_score": 1,
+   "fullprice_score": 2,
+   "taste_score": 8,
+   "momentum": 6,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": "unknown",
+   "trend_volatility": false,
+   "score": 4.27,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Abercrombie brand sales +8% in Q2 2026; company record Q1 sales, 14th straight quarter of growth.",
+     "sources": [
+      "https://fashionunited.com/news/business/abercrombie-fitch-raises-outlook-after-strong-q2-performance/2026082774284",
+      "https://www.barchart.com/story/news/2148512/abercrombie-fitch-co-reports-first-quarter-fiscal-2026-results"
+     ]
+    },
+    "insider": {
+     "note": "Not cited.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Constant promotions (red-team).",
+     "sources": []
+    },
+    "taste": {
+     "note": "Standard jean trims; brand/retailer copy describes no logo patch; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Revival since about 2022.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,4858 @@
+{
+ "category": "dresses_evening",
+ "job": "dresses_evening",
+ "checked_date": "2026-12-01",
+ "method_notes": [
+  "Weights: Fabric 20, Cut and drape 30 (required), Construction 25, Durability 10, Finishing and consistency 15. quality_score_0_5 = weighted mean of evidenced criteria; evidenced_weight_pct = share of weight scored.",
+  "Raw scores with n recorded; no pre-shrinkage (pipeline applies sample-size shrinkage). Complaints given as rates with n and only against the piece concerned. Mill disclosure never moves a score.",
+  "Cut and drape scored only with a retailer fit bar/fit-vote data or 2+ independent owner/editor observations. Brand copy alone caps construction/fit claims at 3.5.",
+  "RTR fit votes and review text read via the public product_reviews pages; RTR pieces are often past-season styles that represent the house's core silhouettes. Rental reviews are short-wear reports (one evening), so they inform fit, fabric feel and construction, not long-term durability.",
+  "Desirability per rubric_v3 (resale 20, demand 25, insider 20, full-price 15, staying 10, taste 10 with tackiness penalty). Full-price checks fall in the Black Friday/Cyber Monday/holiday sale window (2026-11-30 to 2026-12-01). Unverified components are null.",
+  "Brand quality score = mean of pieces with >=50% weight evidenced and Cut and drape scored."
+ ],
+ "brands": [
+  {
+   "brand": "Carolina Herrera",
+   "pieces": [
+    {
+     "name": "Kennedy Gown (silk faille one-shoulder bow trumpet gown)",
+     "why_core": "Silk faille with an oversized bow is the Herrera evening signature (the house's sculpted faille gowns with bows recur every season); the Kennedy is the most-rented Herrera faille gown on RTR and is cut in two lengths.",
+     "price_usd": 3490,
+     "price_source": "RTR 'Original Retail' (https://renttherunway.com/shop/designers/carolina_herrera/black_kennedy_gown); RTR notes styles may stay in rotation for seasons after the price was set",
+     "spec_sheet": {
+      "composition": "100% silk faille; no stretch",
+      "lining": "100% silk",
+      "boning_or_corsetry": "not stated",
+      "closure": "Hidden side zip with hook and eye",
+      "made_in": "USA",
+      "length": "Two lengths: regular 58 in (for 5'2\" to 5'6\"), long 61 in (5'7\" to 5'11\") shoulder to hem",
+      "sleeves": "One-shoulder, sleeveless",
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/CH3",
+       "https://renttherunway.com/shop/designers/carolina_herrera/black_kennedy_gown",
+       "https://www.renttherunway.com/product_reviews/CH1"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.5,
+       "basis": "spec + rental reviews",
+       "evidence": "All-silk faille shell and all-silk lining. Reviewers repeatedly call the cloth very high quality; several note it has no stretch at all.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/CH3",
+        "https://renttherunway.com/shop/designers/carolina_herrera/black_kennedy_gown"
+       ]
+      },
+      "Cut and drape": {
+       "score": 4.0,
+       "basis": "RTR fit votes n=25 (two colourways) + reviews",
+       "evidence": "15 of 20 true to size (75%), 4 small, 1 large. Reviewers praise the cut and drape; complaints in the runs-small group are about bust and hip in a no-stretch cloth. RTR fit note: runs large, room in bust, fitted at waist and hip. Two hem lengths reduce length problems; a few still found it slightly long or the train longer than expected. Red colourway (same pattern, RTR CH1): 5 of 5 true to size; one found it very long even in 5-inch heels. Combined 20 of 25 true to size (80%).",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/CH3",
+        "https://renttherunway.com/shop/designers/carolina_herrera/black_kennedy_gown",
+        "https://www.renttherunway.com/product_reviews/CH1"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec + 1-2 owner observations",
+       "evidence": "Silk-lined, hidden side zip with hook and eye, in-seam pockets, made in USA. One reviewer found the zip well hidden but awkward to close alone; another found pockets caused slight bunching. No internal-structure detail published.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/CH3",
+        "https://renttherunway.com/shop/designers/carolina_herrera/black_kennedy_gown"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Rental reviews are one-evening wears; no long-term or condition reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 4.0,
+       "basis": "RTR reviews n=20",
+       "evidence": "No finishing defects reported in 20 reviews (0/20). Rental units are worn repeatedly, so a clean record is mildly reassuring.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/CH3",
+        "https://renttherunway.com/shop/designers/carolina_herrera/black_kennedy_gown"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR CH3",
+       "RTR CH1 (red colourway, n=5)"
+      ],
+      "n": 25,
+      "defect_mentions": {
+       "zip awkward alone": "1/20",
+       "pockets bunch": "1/20",
+       "sitting uncomfortable (no stretch)": "1/20",
+       "too long even in 5-inch heels": "1/25"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "RTR says runs large and suggests sizing down, but 75% of 20 renters voted true to size; fitted through waist and hip with no stretch, so size for your hips. Bust has room.",
+      "sleeve_and_length_options": "Sleeveless one-shoulder; no sleeve option. Two lengths (58 in and 61 in shoulder to hem).",
+      "closure": "Hidden SIDE zip with hook and eye: easier to manage alone than a back zip, though one renter found it fiddly.",
+      "undergarments": "Strapless bra (RTR).",
+      "care": "Dry clean (silk faille; label not read).",
+      "weight_or_warmth": "Structured silk faille; medium weight, not reported as hot.",
+      "alteration": "Faille shows needle marks, so letting out is risky; the hem of a trumpet skirt is a specialist job. Taking in at side seams is routine. Seam allowance not published.",
+      "packability": "Faille creases and holds fold lines; travel in a garment bag, steam on arrival.",
+      "where_to_try": "Carolina Herrera boutique on Madison Ave, NYC, and the big department stores carry the label; stock of this style not verified this pass. RTR rents it (an inexpensive way to test the size).",
+      "returns": "Not checked at full-price channels; many evening pieces are final sale on markdown. Check before buying.",
+      "caveat": "Beautiful silk, but zero stretch and a one-shoulder neckline: comfortable only if it fits your hips exactly; no sleeve version."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/CH3",
+      "https://renttherunway.com/shop/designers/carolina_herrera/black_kennedy_gown",
+      "https://www.renttherunway.com/product_reviews/CH1"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 3.97,
+     "evidence_flag": null
+    },
+    {
+     "name": "Catherine Gown (strapless jacquard trumpet with built-in corset)",
+     "why_core": "The strapless corseted trumpet in jacquard is Herrera's archetypal gala gown; the most-reviewed Herrera gown on RTR (53 reviews).",
+     "price_usd": null,
+     "price_source": "Not shown on RTR page (item unavailable); no current retail found within budget",
+     "spec_sheet": {
+      "composition": "Lurex jacquard 53% cotton, 33% silk, 14% polyester; no stretch",
+      "lining": "100% silk",
+      "boning_or_corsetry": "Built-in corset/bustier with boning (renters)",
+      "closure": "Hidden back zip with hook and eye; renters describe an inner and an outer zip",
+      "made_in": "USA",
+      "length": "Regular 58 in, long 61 in",
+      "sleeves": "Strapless",
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/CH4",
+       "https://renttherunway.com/shop/designers/carolina_herrera/catherine_gown"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.0,
+       "basis": "spec + reviews",
+       "evidence": "Silk-cotton jacquard with a minority of polyester, silk lining. About 8 of 40 visible reviews praise the cloth as rich; about 6 call it thick or heavy and about 5 call it warm.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/CH4",
+        "https://renttherunway.com/shop/designers/carolina_herrera/catherine_gown"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "RTR fit votes n=49 + reviews",
+       "evidence": "36 of 49 true to size (73%), 6 small, 7 large. Length is the most common issue: about 8 of 40 found it too long or too short even with two lengths. About 6 of 40 tight in the bust; some big in waist or hip. Hard to sit in for some.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/CH4",
+        "https://renttherunway.com/shop/designers/carolina_herrera/catherine_gown"
+       ]
+      },
+      "Construction": {
+       "score": 4.0,
+       "basis": "reviews (multiple) + spec",
+       "evidence": "Built-in corset with boning, double zip, silk lining, made in USA; about 4 of 40 call it beautifully constructed and sturdy. Closing the last half inch was hard for 2 renters.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/CH4",
+        "https://renttherunway.com/shop/designers/carolina_herrera/catherine_gown"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No long-term reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 4.0,
+       "basis": "RTR reviews n=40 visible",
+       "evidence": "No finishing defects in the 40 reviews read.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/CH4",
+        "https://renttherunway.com/shop/designers/carolina_herrera/catherine_gown"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR CH4 (40 of 53 reviews visible)"
+      ],
+      "n": 40,
+      "defect_mentions": {
+       "length wrong": "~8/40",
+       "tight bust": "~6/40",
+       "zip hard to close fully": "2/40",
+       "heavy or warm": "~5/40"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Mostly true to size; tight in the bust for fuller busts (best for A to C cup per RTR). Fitted through waist and hip.",
+      "sleeve_and_length_options": "Strapless only; two lengths.",
+      "closure": "Back zip plus inner corset zip: needs a helper.",
+      "undergarments": "Strapless bra or none; built-in corset does most of the work.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Heavy and warm per several renters.",
+      "alteration": "Corseted bodice is hard to let out; hem of trumpet is specialist work.",
+      "packability": "Bulky; jacquard resists creases better than faille but needs a long garment bag.",
+      "where_to_try": "Herrera Madison Ave boutique; RTR to test size.",
+      "returns": "Not checked; assume evening markdowns are final sale.",
+      "caveat": "A serious gala gown, but strapless, heavy and corseted; most women over 60 will want a wrap or bolero, and it is not easy to sit in."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/CH4",
+      "https://renttherunway.com/shop/designers/carolina_herrera/catherine_gown"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 3.83,
+     "evidence_flag": null
+    },
+    {
+     "name": "Diana Gown (origami-pleat one-shoulder column)",
+     "why_core": "Sculptural origami folding at the neckline is a recurring Herrera evening signature in recent collections; well reviewed on RTR (21 reviews).",
+     "price_usd": null,
+     "price_source": "Not shown on RTR page (item unavailable)",
+     "spec_sheet": {
+      "composition": "Lurex faille 67% polyester, 33% cotton; no stretch",
+      "lining": "100% silk",
+      "boning_or_corsetry": "Inner bodice",
+      "closure": "Hidden back zip with hook and eye",
+      "made_in": "USA",
+      "length": "Regular 58 in, long 61 in",
+      "sleeves": "One-shoulder (one long sleeve per renters)",
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/CH2",
+       "https://renttherunway.com/shop/designers/carolina_herrera/diana_gown"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.5,
+       "basis": "spec + reviews n=21",
+       "evidence": "Mostly polyester lurex faille despite the price tier; itchiness was the most common complaint (8 of 21, 38%), mostly bodice and midsection; renters advise a slip or shapewear. Cloth is thick and structured.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/CH2",
+        "https://renttherunway.com/shop/designers/carolina_herrera/diana_gown"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "RTR fit votes n=19 + reviews",
+       "evidence": "14 of 19 true to size (74%), 3 large, 2 small. Length right with 2.5 to 3.5 in heels for 5 renters; 2 too long, 1 too short at 5'10\". Fabric tail caught heels for 2. Sleeve too long for a petite renter.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/CH2",
+        "https://renttherunway.com/shop/designers/carolina_herrera/diana_gown"
+       ]
+      },
+      "Construction": {
+       "score": 4.0,
+       "basis": "reviews n=21 + spec",
+       "evidence": "6 of 21 call it couture-level and well made; inner bodice and silk lining. One renter had the zip catch on the folds (1/21).",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/CH2",
+        "https://renttherunway.com/shop/designers/carolina_herrera/diana_gown"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No long-term reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "RTR reviews n=21",
+       "evidence": "No sewing defects; one zip snag (1/21) and a floppy bow for one renter.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/CH2",
+        "https://renttherunway.com/shop/designers/carolina_herrera/diana_gown"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR CH2"
+      ],
+      "n": 21,
+      "defect_mentions": {
+       "itchy": "8/21",
+       "zip catches": "1/21",
+       "length too long": "2/21"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Mostly true to size; RTR says runs large. Fitted waist and hip.",
+      "sleeve_and_length_options": "One-shoulder; two lengths.",
+      "closure": "Back zip, catches on folds: needs a helper.",
+      "undergarments": "Strapless bra; a slip under the bodice to stop itch.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Thick, structured; not reported as hot.",
+      "alteration": "Origami pleats make the bodice very hard to alter; hem only.",
+      "packability": "Pleats must be protected; garment bag only.",
+      "where_to_try": "Herrera boutique NYC; RTR rents it.",
+      "returns": "Not checked.",
+      "caveat": "Striking, but polyester lurex that itches for more than a third of renters: wear a slip."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/CH2",
+      "https://renttherunway.com/shop/designers/carolina_herrera/diana_gown"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 3.42,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "The house's silk faille gowns (Kennedy) are the best evidence-backed evening pieces in this set: all-silk shell and lining, made in USA, 75% true to size, no finishing faults in 20 rentals. Quality is not uniform: lurex pieces like the Diana are mostly polyester and itchy. Read the label; buy the silks.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 7,
+    "insider_score": 8,
+    "fullprice_score": null,
+    "staying_power": 9,
+    "since_year": 1981,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Deep presence in evening rental (RTR carries many Herrera gowns with 20 to 53 reviews each); luxury retailer sell-through not measured this pass.",
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/CH4",
+       "https://www.renttherunway.com/product_reviews/CH3"
+      ]
+     },
+     "insider": {
+      "note": "Long-established American evening house (founded 1981); a standard name for galas and benefit dinners. Reputation, not measured.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Not verified (holiday sale window).",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Faille bow gowns recur across seasons; founding year from general knowledge, not verified this pass.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos on gowns; bows and volume can read showy but are classic.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score",
+     "fullprice_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 7.92
+   },
+   "red_team": "Evidence is rental reviews (one-evening wears) on past-season styles; nothing on long-term durability. The lurex Diana is 67% polyester, itchy for 38% of renters: label quality varies by piece. No sleeved or midi Herrera evening style was evidenced in this pass, which matters for this buyer.",
+   "positive_evidence": [
+    "Kennedy: 100% silk faille, silk lined, made in USA, 75% true to size (n=20)",
+    "Catherine: built-in boned corset, silk lining (n=40 reviews, no finishing defects)",
+    "Two hem lengths offered on gowns (58 in and 61 in)"
+   ],
+   "confidence": "medium",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.74,
+   "piece_spread": 0.55,
+   "pieces_in_brand_mean": [
+    "Kennedy Gown (silk faille one-shoulder bow trumpet gown)",
+    "Catherine Gown (strapless jacquard trumpet with built-in corset)",
+    "Diana Gown (origami-pleat one-shoulder column)"
+   ]
+  },
+  {
+   "brand": "Oscar de la Renta",
+   "pieces": [
+    {
+     "name": "Floral jacquard A-line gown (crewneck, red floral)",
+     "why_core": "The full-skirted floral jacquard or brocade gown is the Oscar evening signature, the classic mother-of-the-bride and gala choice; this is the most-reviewed Oscar gown found on RTR (26 reviews).",
+     "price_usd": 6990,
+     "price_source": "RTR 'Original Retail' (https://renttherunway.com/shop/designers/oscar_de_la_renta/red_floral_gown)",
+     "spec_sheet": {
+      "composition": "55% polyester, 30% acetate, 9% silk, 6% nylon jacquard",
+      "lining": "not stated",
+      "boning_or_corsetry": "not stated",
+      "closure": "Back zip",
+      "made_in": "USA",
+      "length": "55.5 in shoulder to hem",
+      "sleeves": "Sleeveless, crewneck",
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://renttherunway.com/shop/designers/oscar_de_la_renta/red_floral_gown"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Jacquard is mostly polyester and acetate with 9% silk, at about $7,000. Structured and showy, but not a silk cloth.",
+       "sources": [
+        "https://renttherunway.com/shop/designers/oscar_de_la_renta/red_floral_gown"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "RTR fit votes n=26",
+       "evidence": "18 of 26 true to size (69%), 6 small (23%), 2 large. Written review text not rendered, so no drape comments.",
+       "sources": [
+        "https://renttherunway.com/shop/designers/oscar_de_la_renta/red_floral_gown"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only 'back zip, made in USA' published; no construction observations.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No review text rendered.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR red floral gown fit votes"
+      ],
+      "n": 26,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Fit votes only; review text not visible."
+     },
+     "guidance": {
+      "fit_notes": "Lean small: nearly a quarter of renters said runs small; size up if between sizes. Sized 2 to 14 on RTR.",
+      "sleeve_and_length_options": "Sleeveless on this style; Oscar often adds a matching bolero or cardigan in-season (not verified for this piece).",
+      "closure": "Back zip: needs a helper or a zip puller.",
+      "undergarments": "Not stated.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Structured jacquard; medium-heavy.",
+      "alteration": "Jacquard can be taken in; pattern makes letting out visible. Seam allowance not published.",
+      "packability": "Jacquard resists creasing better than silk; full skirt is bulky.",
+      "where_to_try": "Oscar de la Renta boutique on Madison Ave, NYC, and department-store salons; not verified this pass. RTR rents Oscar gowns.",
+      "returns": "Moda Operandi shows full refunds on full-price holiday gifts to 2027-01-15; markdowns typically final sale. Check per channel.",
+      "caveat": "You pay for the Oscar design: the cloth is mostly polyester and acetate."
+     },
+     "sources": [
+      "https://renttherunway.com/shop/designers/oscar_de_la_renta/red_floral_gown"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_score_0_5": 3.3,
+     "evidence_flag": null
+    },
+    {
+     "name": "Strapless stretch-knit gown with taffeta bow train",
+     "why_core": "Oscar's sculpted knit evening dresses with taffeta bows are a recurring signature; rented on RTR (10 reviews).",
+     "price_usd": 5690,
+     "price_source": "RTR 'Original Retail' (https://www.renttherunway.com/shop/designers/oscar_de_la_renta/navy_strapless_knit_gown)",
+     "spec_sheet": {
+      "composition": "Stretch knit 66% viscose, 28% polyester, 4% nylon, 2% elastane; black taffeta bow",
+      "lining": "not stated",
+      "boning_or_corsetry": "not stated",
+      "closure": "Back zip",
+      "made_in": "USA",
+      "length": "49 in shoulder to hem (tea length)",
+      "sleeves": "Strapless",
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/oscar_de_la_renta/navy_strapless_knit_gown",
+       "https://renttherunway.com/shop/designers/oscar_de_la_renta/black_strapless_gown",
+       "https://www.renttherunway.com/product_reviews/ODLR350"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Viscose-blend stretch knit; forgiving, but not a luxury fibre. Renters describe a thick knit with no give at the bust; about 3 of 10 call it comfortable.",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/oscar_de_la_renta/navy_strapless_knit_gown",
+        "https://renttherunway.com/shop/designers/oscar_de_la_renta/black_strapless_gown"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "RTR fit votes n=10",
+       "evidence": "5 of 10 runs small, 5 true to size: thin sample with a clear small lean.",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/oscar_de_la_renta/navy_strapless_knit_gown",
+        "https://renttherunway.com/shop/designers/oscar_de_la_renta/black_strapless_gown"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "RTR reviews n=10",
+       "evidence": "About 3 of 10 note an inner corset with its own zip and good internal structure; one calls it incredibly well made; one could not zip it.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/ODLR350"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.0,
+       "basis": "RTR reviews n=10",
+       "evidence": "Bow problems in 3 of 10 (wrinkles in transit, does not stand firm, does not lie as pictured).",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/ODLR350"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR ODLR350"
+      ],
+      "n": 10,
+      "defect_mentions": {
+       "bow issues": "3/10",
+       "could not zip": "1/10"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs small for half of renters (n=10); size up.",
+      "sleeve_and_length_options": "Strapless; tea length.",
+      "closure": "Back zip plus a separate inner corset zip: needs a helper.",
+      "undergarments": "Strapless bra.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Knit; moderate.",
+      "alteration": "Knit is easy to take in, hard to let out.",
+      "packability": "Knit packs well; taffeta bow needs care.",
+      "where_to_try": "Oscar boutique NYC; RTR.",
+      "returns": "Not checked.",
+      "caveat": "Strapless and body-skimming; the least likely Oscar shape for this buyer."
+     },
+     "sources": [
+      "https://www.renttherunway.com/shop/designers/oscar_de_la_renta/navy_strapless_knit_gown",
+      "https://renttherunway.com/shop/designers/oscar_de_la_renta/black_strapless_gown",
+      "https://www.renttherunway.com/product_reviews/ODLR350"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 3.14,
+     "evidence_flag": null
+    },
+    {
+     "name": "Embroidered fringed column gown (Resort '27)",
+     "why_core": "Hand-embroidered column gowns are Oscar's top-tier evening line, sold through Moda Operandi trunk shows; included for spec and price context.",
+     "price_usd": 16990,
+     "price_source": "Moda Operandi (https://www.modaoperandi.com/women/p/oscar-de-la-renta/embroidered-fringed-gown/756708), checked 2026-12-01",
+     "spec_sheet": {
+      "composition": "Polyamide and silk (100% polyamide overlay, 100% silk)",
+      "lining": "not stated",
+      "boning_or_corsetry": "Fitted bodice; not stated",
+      "closure": "Zip",
+      "made_in": "USA",
+      "length": "Floor-grazing, fringed hem",
+      "sleeves": "Sleeveless",
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.modaoperandi.com/women/p/oscar-de-la-renta/embroidered-fringed-gown/756708"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Sheer embroidered polyamide overlay on silk; weighted, non-stretch.",
+       "sources": [
+        "https://www.modaoperandi.com/women/p/oscar-de-la-renta/embroidered-fringed-gown/756708"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only brand/Moda copy (fitted bodice, loose at hip); no fit data.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Moda: fitted through bodice, loose at hip; non-stretch.",
+      "sleeve_and_length_options": "Sleeveless, floor length.",
+      "closure": "Zip (position not stated).",
+      "undergarments": "Sheer overlay: lining coverage unverified.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Weighted.",
+      "alteration": "Embroidered fringe hem cannot be shortened simply.",
+      "packability": "Poor: fringe and embroidery.",
+      "where_to_try": "Moda Operandi trunk shows / Oscar boutique.",
+      "returns": "Moda: full-price holiday gift orders refundable to 2027-01-15; no final-sale notice on page.",
+      "caveat": "$17,000 with no fit evidence; try it on."
+     },
+     "sources": [
+      "https://www.modaoperandi.com/women/p/oscar-de-la-renta/embroidered-fringed-gown/756708"
+     ],
+     "evidenced_weight_pct": 20,
+     "quality_score_0_5": 3.5,
+     "evidence_flag": "cut_and_drape_missing"
+    }
+   ],
+   "brand_quality_note": "Oscar's evidence is thinner than expected: RTR fit votes show a consistent small lean (23% to 50% of renters say runs small), and the signature jacquards rented there are mostly polyester and acetate. Made in USA throughout. Construction and finish could not be evidenced in this pass.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 8,
+    "insider_score": 8,
+    "fullprice_score": 5,
+    "staying_power": 9,
+    "since_year": 1965,
+    "taste_score": 8,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Stocked at Net-a-Porter and Moda Operandi (trunk-show pricing to $16,990); rented widely on RTR.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/oscar-de-la-renta/clothing/gowns/floral-print-twill-gown/46376663163031396",
+       "https://www.modaoperandi.com/women/p/oscar-de-la-renta/embroidered-fringed-gown/756708"
+      ]
+     },
+     "insider": {
+      "note": "A first-tier American evening name for galas and weddings; reputation, not measured.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Net-a-Porter showed an Oscar floral twill gown at 40% off ($3,309 from $5,515) on 2026-12-01, during holiday sales. One data point.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/oscar-de-la-renta/clothing/gowns/floral-print-twill-gown/46376663163031396"
+      ]
+     },
+     "staying_power": {
+      "note": "House founded 1965 (general knowledge, not verified this pass).",
+      "sources": []
+     },
+     "taste": {
+      "note": "Florals and embroidery can be loud; no logos.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 7.56
+   },
+   "red_team": "Only fit votes were visible on RTR for Oscar (no review text), so construction and finish are unevidenced. Two of three pieces are strapless or sleeveless; sleeved Oscar evening styles exist but were not evidenced. The cloths rented are synthetic-heavy.",
+   "positive_evidence": [
+    "Made in USA on every piece checked",
+    "Floral jacquard gown: 69% true to size (n=26)",
+    "Moda returns: full-price holiday orders refundable to 15 Jan 2027"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.22,
+   "piece_spread": 0.16,
+   "pieces_in_brand_mean": [
+    "Floral jacquard A-line gown (crewneck, red floral)",
+    "Strapless stretch-knit gown with taffeta bow train"
+   ]
+  },
+  {
+   "brand": "Emilia Wickstead",
+   "pieces": [
+    {
+     "name": "Long-sleeve double crepe evening dress (Seneca; sibling Emmett)",
+     "why_core": "Long-sleeve, nipped-waist, full-skirted crepe dresses are Wickstead's signature occasion shape (a favourite of royal and society clients); the sleeved versions suit this buyer.",
+     "price_usd": null,
+     "price_source": "Brand site GBP 1,570 (Seneca); GBP 1,420 (Emmett midi). No USD price shown; US orders ship duties paid.",
+     "spec_sheet": {
+      "composition": "'Double crepe': Emmett lists 95% polyester, 5% elastane; Seneca composition not stated",
+      "lining": "100% polyester (Emmett)",
+      "boning_or_corsetry": "none stated",
+      "closure": "Concealed back zip (Emmett)",
+      "made_in": "UK (Emmett)",
+      "length": "Seneca 127 to 130 cm neck to hem (long); Emmett midi",
+      "sleeves": "Long, 60 cm",
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://emiliawickstead.com/products/seneca-dress-midnight-double-crepe",
+       "https://emiliawickstead.com/products/emmett-dress-ivory"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "The signature 'double crepe' is polyester with elastane, with a polyester lining, at GBP 1,400 to 1,600. Practical and crease-resistant, but not a luxury fibre.",
+       "sources": [
+        "https://emiliawickstead.com/products/seneca-dress-midnight-double-crepe",
+        "https://emiliawickstead.com/products/emmett-dress-ivory"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand copy and size chart only (bust 85 to 111 cm across UK 6 to 18); no retailer fit bar or owner reports for this style.",
+       "sources": []
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Fully lined, concealed zip, made in the UK; nothing further published.",
+       "sources": [
+        "https://emiliawickstead.com/products/seneca-dress-midnight-double-crepe",
+        "https://emiliawickstead.com/products/emmett-dress-ivory"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Close through the bodice, nipped waist, full skirt. Size chart covers UK 6 to 18 (US 2 to 14).",
+      "sleeve_and_length_options": "Long sleeves; midi and long versions in the range.",
+      "closure": "Concealed back zip: needs a helper.",
+      "undergarments": "Regular bra works with the sleeved, high necklines.",
+      "care": "Dry clean only (Emmett).",
+      "weight_or_warmth": "Midweight crepe; good for spring and autumn weddings.",
+      "alteration": "Stretch crepe is easy to take in; hem of a full skirt is straightforward.",
+      "packability": "Good: polyester-elastane crepe resists creasing.",
+      "where_to_try": "Wickstead's own stores are in London; US buying is mainly online (brand site ships duties paid). US department-store stock not verified.",
+      "returns": "Brand site: free returns to the US; archive sale is final sale; bridal RTW has a GBP 25 restocking fee.",
+      "caveat": "The silhouette is lovely and sleeved, but the cloth is polyester: you are paying for the cut."
+     },
+     "sources": [
+      "https://emiliawickstead.com/products/seneca-dress-midnight-double-crepe",
+      "https://emiliawickstead.com/products/emmett-dress-ivory"
+     ],
+     "evidenced_weight_pct": 45,
+     "quality_score_0_5": 2.78,
+     "evidence_flag": "cut_and_drape_missing"
+    },
+    {
+     "name": "Long-sleeve puff-shoulder printed midi dress (Selfridges)",
+     "why_core": "Wickstead's long-sleeve midi with puff shoulders is a recurring occasion shape; Selfridges gives a fit note.",
+     "price_usd": null,
+     "price_source": "Not listed on Selfridges page",
+     "spec_sheet": {
+      "composition": "100% polyester",
+      "lining": "Fully lined",
+      "boning_or_corsetry": "none",
+      "closure": "Concealed zip; zips at cuffs",
+      "made_in": "not stated",
+      "length": "124.5 cm (UK 8)",
+      "sleeves": "Long, puff shoulder",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://wwww.selfridges.com/GB/en/product/emilia-wickstead-floral-print-long-sleeve-woven-midi-dress_R04288533/"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "100% polyester woven, midweight, non-stretch.",
+       "sources": [
+        "https://wwww.selfridges.com/GB/en/product/emilia-wickstead-floral-print-long-sleeve-woven-midi-dress_R04288533/"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Selfridges: true to size, model 5'10\" in UK 8, non-stretch. No owner reports.",
+       "sources": [
+        "https://wwww.selfridges.com/GB/en/product/emilia-wickstead-floral-print-long-sleeve-woven-midi-dress_R04288533/"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Fully lined, concealed zip, cuff zips (help with dressing). Nothing more.",
+       "sources": [
+        "https://wwww.selfridges.com/GB/en/product/emilia-wickstead-floral-print-long-sleeve-woven-midi-dress_R04288533/"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Selfridges fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size per Selfridges; non-stretch.",
+      "sleeve_and_length_options": "Long sleeves; long midi.",
+      "closure": "Concealed zip (back); cuff zips make sleeves easy.",
+      "undergarments": "Ordinary bra.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Midweight.",
+      "alteration": "Hem easy; non-stretch body can be taken in.",
+      "packability": "Good (polyester).",
+      "where_to_try": "Selfridges (London) / brand site.",
+      "returns": "Brand site: free US returns.",
+      "caveat": "Polyester at designer prices."
+     },
+     "sources": [
+      "https://wwww.selfridges.com/GB/en/product/emilia-wickstead-floral-print-long-sleeve-woven-midi-dress_R04288533/"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 2.87,
+     "evidence_flag": null
+    },
+    {
+     "name": "Wilson Dress (silk chiffon crepe midi)",
+     "why_core": "A rare all-silk Wickstead occasion midi; included to show what the silk line offers.",
+     "price_usd": null,
+     "price_source": "Not shown in fetch",
+     "spec_sheet": {
+      "composition": "100% silk chiffon crepe",
+      "lining": "not stated",
+      "boning_or_corsetry": "none",
+      "closure": "Centre-back invisible zip",
+      "made_in": "UK",
+      "length": "Midi",
+      "sleeves": "Sleeveless, racer armholes",
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://emiliawickstead.com/products/wilson-dress-lime-chiffon-crepe"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.0,
+       "basis": "spec",
+       "evidence": "100% silk chiffon crepe, lightweight and fluid.",
+       "sources": [
+        "https://emiliawickstead.com/products/wilson-dress-lime-chiffon-crepe"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand fit note only (true to size).",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Brand says true to size; gathered bodice, full skirt.",
+      "sleeve_and_length_options": "Sleeveless only.",
+      "closure": "Centre-back invisible zip.",
+      "undergarments": "Racer armholes rule out most bras; chiffon may need a slip.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Light; summer.",
+      "alteration": "Chiffon hems are delicate work.",
+      "packability": "Silk crepe creases; roll in tissue.",
+      "where_to_try": "Brand site.",
+      "returns": "Free US returns from the brand site.",
+      "caveat": "Sleeveless racer cut is hard to wear past 60 without a wrap."
+     },
+     "sources": [
+      "https://emiliawickstead.com/products/wilson-dress-lime-chiffon-crepe"
+     ],
+     "evidenced_weight_pct": 20,
+     "quality_score_0_5": 4.0,
+     "evidence_flag": "cut_and_drape_missing"
+    }
+   ],
+   "brand_quality_note": "Wickstead's cut and sleeved occasion shapes suit this buyer, but the cloth behind its signature 'double crepe' is polyester-elastane with a polyester lining at about GBP 1,400 to 1,600. Fit evidence is a single retailer note; no owner reports found. Silk pieces exist but are the minority.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 7,
+    "fullprice_score": 6,
+    "staying_power": 6,
+    "since_year": 2008,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Mytheresa carries 83 Wickstead products, 49 dresses seen, sizes mostly UK 4 to 18; Selfridges also stocks.",
+      "sources": [
+       "https://www.mytheresa.com/gb/en/women/designers/emilia-wickstead",
+       "https://www.selfridges.com/AE/en/product/emilia-wickstead-susan-scoop-neck-stretch-crepe-midi-dress_R03961006/"
+      ]
+     },
+     "insider": {
+      "note": "Selfridges notes royal clients; London society occasion label.",
+      "sources": [
+       "https://www.selfridges.com/AE/en/product/emilia-wickstead-susan-scoop-neck-stretch-crepe-midi-dress_R03961006/"
+      ]
+     },
+     "fullprice": {
+      "note": "Mytheresa UK designer page 2026-12-01 (holiday sale): 12 of 49 dresses discounted, 11 at 40% and 1 at 50%; 37 at full price. Brand site also runs a final-sale archive sale.",
+      "sources": [
+       "https://www.mytheresa.com/gb/en/women/designers/emilia-wickstead"
+      ]
+     },
+     "staying_power": {
+      "note": "Founding year from general knowledge (c. 2008), not verified.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos; ladylike.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 6.62
+   },
+   "red_team": "The house's 'double crepe' is polyester-elastane; quality score is held down by fabric, and fit evidence is one Selfridges note. No US try-on point verified. The polyester also means it travels well, which helps this buyer. Mytheresa lists many Wickstead gowns in wool crepe, cloque, faille and velvet (e.g. Malinda wool crepe gown, GBP 1,760), so the polyester 'double crepe' is not the whole range; those better-cloth gowns were not spec-checked in this pass.",
+   "positive_evidence": [
+    "Long-sleeve, midi and long options; sizes to UK 18",
+    "Made in the UK",
+    "Free US returns, duties paid, from the brand site",
+    "Cuff zips on sleeved styles",
+    "Wool crepe, cloque, taffeta faille and velvet gowns also offered (Mytheresa listing)"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 2.87,
+   "piece_spread": 0.0,
+   "pieces_in_brand_mean": [
+    "Long-sleeve puff-shoulder printed midi dress (Selfridges)"
+   ]
+  },
+  {
+   "brand": "Erdem",
+   "pieces": [
+    {
+     "name": "Long Sleeve Gown (printed silk voile, blouson sleeves)",
+     "why_core": "Romantic printed-silk gowns with high necks and full sleeves are Erdem's signature and the most natural evening shape for an older buyer.",
+     "price_usd": null,
+     "price_source": "erdem.com GBP 2,595 incl. tax (no USD shown), checked 2026-12-01",
+     "spec_sheet": {
+      "composition": "100% silk voile",
+      "lining": "73% acetate, 27% silk; fully lined",
+      "boning_or_corsetry": "none stated",
+      "closure": "Centre-back hook and eye plus concealed zip",
+      "made_in": "not stated",
+      "length": "Floor",
+      "sleeves": "Long blouson sleeves; crew neck",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://erdem.com/products/long-sleeve-gown-ss25_g3_gcfsv"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.0,
+       "basis": "spec",
+       "evidence": "All-silk voile shell; lining is mostly acetate with silk.",
+       "sources": [
+        "https://erdem.com/products/long-sleeve-gown-ss25_g3_gcfsv"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand fit note only (true to size; model 5'11\" in UK 6). No retailer fit data or owner reports.",
+       "sources": []
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Fully lined, concealed zip with hook and eye. Nothing more published.",
+       "sources": [
+        "https://erdem.com/products/long-sleeve-gown-ss25_g3_gcfsv"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Brand says true to size; gathered at neck and waist, fit-and-flare.",
+      "sleeve_and_length_options": "Long sleeves, floor length; Erdem offers many sleeved and midi evening styles each season.",
+      "closure": "Centre-back zip plus hook and eye at the neck: needs a helper.",
+      "undergarments": "Regular bra; voile is lined.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Light silk voile; three seasons.",
+      "alteration": "Gathered skirt hems easily; voile seams fray, so letting out is limited.",
+      "packability": "Silk voile creases but steams out quickly.",
+      "where_to_try": "Erdem has a London flagship; US stock is mainly Net-a-Porter, Mytheresa, Moda Operandi and department stores (not verified this pass).",
+      "returns": "erdem.com: free returns on all orders.",
+      "caveat": "Silk voile is delicate: snags on jewellery and handbag hardware."
+     },
+     "sources": [
+      "https://erdem.com/products/long-sleeve-gown-ss25_g3_gcfsv"
+     ],
+     "evidenced_weight_pct": 45,
+     "quality_score_0_5": 3.44,
+     "evidence_flag": "cut_and_drape_missing"
+    },
+    {
+     "name": "Chiara printed silk gown (cape sleeves, neck bow)",
+     "why_core": "A long-running Erdem gown shape: printed silk, cape sleeves, tie neck, cinched waist.",
+     "price_usd": null,
+     "price_source": "Not listed on Mytheresa page",
+     "spec_sheet": {
+      "composition": "100% silk",
+      "lining": "73% acetate, 27% silk",
+      "boning_or_corsetry": "none stated",
+      "closure": "Back zip",
+      "made_in": "UK",
+      "length": "Floor",
+      "sleeves": "Sheer cape-effect sleeves",
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/fr/en/women/erdem-chiara-printed-silk-gown-purple-p00760040"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.0,
+       "basis": "spec",
+       "evidence": "100% silk, part-silk lining, made in the UK.",
+       "sources": [
+        "https://www.mytheresa.com/fr/en/women/erdem-chiara-printed-silk-gown-purple-p00760040"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: fits large, try one size smaller (model 5'10\" in UK 6). Sibling Macie lame cape gown carries the same runs-large flag. No owner reports.",
+       "sources": [
+        "https://www.mytheresa.com/fr/en/women/erdem-chiara-printed-silk-gown-purple-p00760040",
+        "https://www.mytheresa.com/de/en/women/erdem-macie-lame-cape-gown-gold-p00759337"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Fully lined, back zip.",
+       "sources": [
+        "https://www.mytheresa.com/fr/en/women/erdem-chiara-printed-silk-gown-purple-p00760040"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs large: size down one (Mytheresa). Sizes UK 6 to 18.",
+      "sleeve_and_length_options": "Sheer cape sleeves; floor length.",
+      "closure": "Back zip.",
+      "undergarments": "Ordinary bra (lined).",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Light.",
+      "alteration": "Cinched waist can be taken in; letting out limited.",
+      "packability": "Creases; steam.",
+      "where_to_try": "Mytheresa (online); Erdem stockists.",
+      "returns": "Mytheresa: sale items final sale; full-price 30-day free returns (per Mytheresa pages seen in this pass).",
+      "caveat": "Runs large: order down a size or plan on alterations."
+     },
+     "sources": [
+      "https://www.mytheresa.com/fr/en/women/erdem-chiara-printed-silk-gown-purple-p00760040"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.27,
+     "evidence_flag": null
+    },
+    {
+     "name": "Silk gown with sheer long sleeves (black, high neck)",
+     "why_core": "Black silk with sheer long sleeves and a gathered high neck: Erdem's quieter evening signature.",
+     "price_usd": null,
+     "price_source": "Mytheresa EUR 2,995, on sale EUR 2,096 (30% off) on 2026-12-01 (holiday sale)",
+     "spec_sheet": {
+      "composition": "100% silk",
+      "lining": "100% silk",
+      "boning_or_corsetry": "none stated",
+      "closure": "Back zip",
+      "made_in": "Bulgaria",
+      "length": "Long (not listed)",
+      "sleeves": "Long, sheer",
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/de/en/women/erdem-silk-gown-black-p01010340"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.5,
+       "basis": "spec",
+       "evidence": "All-silk shell and all-silk lining.",
+       "sources": [
+        "https://www.mytheresa.com/de/en/women/erdem-silk-gown-black-p01010340"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, cinched waist, non-stretch; model 5'10\" in UK 8. No owner reports.",
+       "sources": [
+        "https://www.mytheresa.com/de/en/women/erdem-silk-gown-black-p01010340"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Fully silk-lined, back zip. Made in Bulgaria, not the UK.",
+       "sources": [
+        "https://www.mytheresa.com/de/en/women/erdem-silk-gown-black-p01010340"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size; non-stretch, cinched waist.",
+      "sleeve_and_length_options": "Sheer long sleeves (arm coverage without heat).",
+      "closure": "Back zip.",
+      "undergarments": "Ordinary bra.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Light.",
+      "alteration": "Hem and waist alterable.",
+      "packability": "Silk creases; steam.",
+      "where_to_try": "Mytheresa (online).",
+      "returns": "Sale price: final sale at Mytheresa.",
+      "caveat": "Made in Bulgaria at a London-designer price; quality is not known to differ, but check the label if origin matters to you."
+     },
+     "sources": [
+      "https://www.mytheresa.com/de/en/women/erdem-silk-gown-black-p01010340"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.6,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Erdem is one of the best fits in this set for an older buyer: silk fabrics, sleeves and high necks are the norm, sizes to UK 18. Evidence is spec plus retailer fit notes only; several gowns are flagged to run large. Production split between the UK and Bulgaria.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 7,
+    "fullprice_score": 5,
+    "staying_power": 7,
+    "since_year": 2005,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Wide Mytheresa range (gowns, embellished, sequined).",
+      "sources": [
+       "https://www.mytheresa.com/fr/en/women/erdem-chiara-printed-silk-gown-purple-p00760040",
+       "https://www.mytheresa.com/de/en/women/erdem-silk-gown-black-p01010340"
+      ]
+     },
+     "insider": {
+      "note": "Known for romantic print evening wear; reputation, not measured.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Mytheresa silk gown 30% off; erdem.com shows a sale tag (holiday window, 2026-12-01).",
+      "sources": [
+       "https://www.mytheresa.com/de/en/women/erdem-silk-gown-black-p01010340",
+       "https://erdem.com/products/long-sleeve-gown-ss25_g3_gcfsv"
+      ]
+     },
+     "staying_power": {
+      "note": "Founding year (2005) general knowledge, not verified.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos; prints can be bold.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 6.56
+   },
+   "red_team": "No owner or editor fit reports found; scores rest on retailer notes and specs. Runs-large flags on two gowns suggest inconsistent sizing. Acetate-majority linings on the voile gowns.",
+   "positive_evidence": [
+    "Silk shells on all three pieces; one fully silk-lined",
+    "Sleeved, high-neck and floor-length options",
+    "Free returns on erdem.com"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.44,
+   "piece_spread": 0.33,
+   "pieces_in_brand_mean": [
+    "Chiara printed silk gown (cape sleeves, neck bow)",
+    "Silk gown with sheer long sleeves (black, high neck)"
+   ]
+  },
+  {
+   "brand": "Valentino",
+   "pieces": [
+    {
+     "name": "Cady Couture gown with three-quarter sleeves",
+     "why_core": "Cady Couture (the house's double silk) cut into a clean gown is the Valentino evening uniform, often in Valentino red.",
+     "price_usd": 7200,
+     "price_source": "Mytheresa US full price $7,200; $5,760 (20% off, final sale) on 2026-12-01",
+     "spec_sheet": {
+      "composition": "100% silk Cady Couture",
+      "lining": "not specified",
+      "boning_or_corsetry": "none stated",
+      "closure": "Concealed back zip",
+      "made_in": "Italy",
+      "length": "Floor, 46 cm slit",
+      "sleeves": "Three-quarter",
+      "mill": "not named (house cloth)",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/valentino-cady-couture-gown-red-p01108295"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.5,
+       "basis": "spec",
+       "evidence": "Heavy double silk cady, non-stretch; holds a line without boning.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/valentino-cady-couture-gown-red-p01108295"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, loose fit, non-stretch; model 5'10\" in IT 40; sizes IT 38 to 50 (US 2 to 14). No owner reports.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/valentino-cady-couture-gown-red-p01108295"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Concealed zip, made in Italy; lining not stated.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/valentino-cady-couture-gown-red-p01108295"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size, loose; Italian sizing (IT 42 = US 6).",
+      "sleeve_and_length_options": "Three-quarter sleeves, floor length with slit.",
+      "closure": "Concealed back zip: needs a helper.",
+      "undergarments": "Ordinary bra.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Substantial; good for winter galas.",
+      "alteration": "Double silk takes alterations well; let-out limited by allowance (not published).",
+      "packability": "Cady resists creasing better than faille or satin.",
+      "where_to_try": "Valentino boutiques (NYC Fifth Ave) and department stores; not verified this pass.",
+      "returns": "Mytheresa: sale items final sale, no returns.",
+      "caveat": "Final sale at the markdown; try your size at a boutique first."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/valentino-cady-couture-gown-red-p01108295"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.6,
+     "evidence_flag": null
+    },
+    {
+     "name": "Cady Couture midi wrap dress (snap front, high collar)",
+     "why_core": "The Cady Couture midi with sleeves is Valentino's occasion staple; this one closes at the front.",
+     "price_usd": null,
+     "price_source": "Mytheresa Canada CA$5,800, on sale CA$4,060 (30% off, final sale) on 2026-12-01; no US price seen",
+     "spec_sheet": {
+      "composition": "100% silk Cady Couture",
+      "lining": "91% viscose, 9% elastane, fully lined",
+      "boning_or_corsetry": "Detachable shoulder pads",
+      "closure": "Snap-buttoned front",
+      "made_in": "Italy",
+      "length": "Midi",
+      "sleeves": "Cap sleeves",
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/ca/en/women/valentino-cady-couture-midi-dress-purple-p01166001"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.5,
+       "basis": "spec",
+       "evidence": "Double silk cady shell; stretch viscose lining for comfort.",
+       "sources": [
+        "https://www.mytheresa.com/ca/en/women/valentino-cady-couture-midi-dress-purple-p01166001"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, non-stretch, cinched waist; sizes IT 36 to 50.",
+       "sources": [
+        "https://www.mytheresa.com/ca/en/women/valentino-cady-couture-midi-dress-purple-p01166001"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Fully lined, detachable shoulder pads, front snaps. Brand/retailer copy only.",
+       "sources": [
+        "https://www.mytheresa.com/ca/en/women/valentino-cady-couture-midi-dress-purple-p01166001"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size.",
+      "sleeve_and_length_options": "Cap sleeves, midi.",
+      "closure": "FRONT snaps: she can dress herself.",
+      "undergarments": "Ordinary bra.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Midweight.",
+      "alteration": "Hem and waist easy; shoulder pads removable.",
+      "packability": "Good for silk.",
+      "where_to_try": "Valentino boutiques; Mytheresa online.",
+      "returns": "Final sale when discounted.",
+      "caveat": "Cap sleeves, not long; bring a wrap for arm coverage."
+     },
+     "sources": [
+      "https://www.mytheresa.com/ca/en/women/valentino-cady-couture-midi-dress-purple-p01166001"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.77,
+     "evidence_flag": null
+    },
+    {
+     "name": "Cady Couture silk sheath gown (slip-on)",
+     "why_core": "The slim cady column is a perennial Valentino red-carpet shape.",
+     "price_usd": 10500,
+     "price_source": "Moda Operandi full price $10,500; sold out at $2,625 (75% off), final sale",
+     "spec_sheet": {
+      "composition": "100% silk",
+      "lining": "not listed",
+      "boning_or_corsetry": "none stated",
+      "closure": "Slip-on",
+      "made_in": "Italy",
+      "length": "Floor",
+      "sleeves": "not listed",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.modaoperandi.com/women/p/valentino/cady-couture-silk-gown/555661"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.5,
+       "basis": "spec",
+       "evidence": "100% silk cady.",
+       "sources": [
+        "https://www.modaoperandi.com/women/p/valentino/cady-couture-silk-gown/555661"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Moda fit specialist: true to size, slim fit; model 5'10\" in IT 38.",
+       "sources": [
+        "https://www.modaoperandi.com/women/p/valentino/cady-couture-silk-gown/555661"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Moda fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size, slim.",
+      "sleeve_and_length_options": "Floor length.",
+      "closure": "Slip-on, no zip.",
+      "undergarments": "Seamless underwear for a slim column.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Substantial.",
+      "alteration": "Hem only.",
+      "packability": "Good for silk.",
+      "where_to_try": "Boutiques; Moda trunk shows.",
+      "returns": "Final sale (Moda).",
+      "caveat": "Deep markdowns later in the season mean full price is rarely necessary."
+     },
+     "sources": [
+      "https://www.modaoperandi.com/women/p/valentino/cady-couture-silk-gown/555661"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_score_0_5": 3.9,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Valentino's evening pieces are cut in its own all-silk Cady Couture, made in Italy, and fit true to size per retailers, with sizes to US 14. Construction details beyond that are not published, and no owner reports were found.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 8,
+    "insider_score": 8,
+    "fullprice_score": 4,
+    "staying_power": 9,
+    "since_year": 1960,
+    "taste_score": 7,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Carried at Mytheresa and Moda Operandi; global luxury house.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/valentino-cady-couture-gown-red-p01108295",
+       "https://www.modaoperandi.com/women/p/valentino/cady-couture-silk-gown/555661"
+      ]
+     },
+     "insider": {
+      "note": "Haute couture house; reputation.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Mytheresa 20% and 30% off on two cady dresses during holiday sales; Moda sold a cady gown at 75% off. Discounting is deep by season's end.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/valentino-cady-couture-gown-red-p01108295",
+       "https://www.mytheresa.com/ca/en/women/valentino-cady-couture-midi-dress-purple-p01166001",
+       "https://www.modaoperandi.com/women/p/valentino/cady-couture-silk-gown/555661"
+      ]
+     },
+     "staying_power": {
+      "note": "House founded 1960 (general knowledge).",
+      "sources": []
+     },
+     "taste": {
+      "note": "Evening pieces are logo-free; the brand's accessories carry the V logo.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 7.25
+   },
+   "red_team": "Fit evidence is retailer notes only. Lining on the gowns is unpublished. Heavy end-of-season markdowns (75% at Moda) weaken full-price discipline; Red Valentino (a diffusion line on RTR) is not this brand and was excluded.",
+   "positive_evidence": [
+    "100% silk Cady Couture, made in Italy",
+    "Front-snap midi: dresses without help",
+    "Sizes to IT 50 (US 14)"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.76,
+   "piece_spread": 0.3,
+   "pieces_in_brand_mean": [
+    "Cady Couture gown with three-quarter sleeves",
+    "Cady Couture midi wrap dress (snap front, high collar)",
+    "Cady Couture silk sheath gown (slip-on)"
+   ]
+  },
+  {
+   "brand": "Alaïa",
+   "pieces": [
+    {
+     "name": "Knit skater dress (fit-and-flare)",
+     "why_core": "The knitted fit-and-flare 'skater' is Alaïa's defining dress since the 1980s; repeated every season.",
+     "price_usd": 2870,
+     "price_source": "Moda Operandi $2,870 (sold out), checked 2026-12-01",
+     "spec_sheet": {
+      "composition": "92% viscose, 7% polyamide, 1% elastane knit",
+      "lining": "not listed",
+      "boning_or_corsetry": "none (knit shaping)",
+      "closure": "Slip-on",
+      "made_in": "Italy",
+      "length": "Mini (midi and long versions exist in some seasons; not evidenced here)",
+      "sleeves": "not listed",
+      "mill": "in-house knit (not named)",
+      "disclosure": 2,
+      "sources": [
+       "https://www.modaoperandi.com/women/p/alaia/fluid-skater-dress-2/536886"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Viscose-based stretch knit: good hold, but viscose not wool or silk.",
+       "sources": [
+        "https://www.modaoperandi.com/women/p/alaia/fluid-skater-dress-2/536886"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Moda fit specialist: true to size, normal size. Fit-and-flare with knit shaping.",
+       "sources": [
+        "https://www.modaoperandi.com/women/p/alaia/fluid-skater-dress-2/536886"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Knit engineering is the brand's reputation but not evidenced in this pass.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Moda fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size at Moda; French sizing.",
+      "sleeve_and_length_options": "This piece is a mini; look for the longer knit versions.",
+      "closure": "Slip-on: no zip to reach.",
+      "undergarments": "Smooth underwear; knit shows lines.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Midweight knit.",
+      "alteration": "Knits are hard to alter; hems of shaped knit are specialist.",
+      "packability": "Excellent: knit does not crease.",
+      "where_to_try": "Alaïa boutique NYC and department stores (not verified this pass).",
+      "returns": "Moda: full-price holiday gift orders refundable to 2027-01-15.",
+      "caveat": "The famous shapes are short; ask for midi or long versions."
+     },
+     "sources": [
+      "https://www.modaoperandi.com/women/p/alaia/fluid-skater-dress-2/536886"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_score_0_5": 3.3,
+     "evidence_flag": null
+    },
+    {
+     "name": "Long-sleeve knit minidress (wool blend, flared skirt)",
+     "why_core": "The long-sleeved knit fit-and-flare in a metallic wool blend is a winter Alaïa staple.",
+     "price_usd": null,
+     "price_source": "Mytheresa GBP 2,050 incl. duties; no USD seen",
+     "spec_sheet": {
+      "composition": "36% viscose, 34% wool, 13% polyester, 9% metallic, 6% polyamide, 2% elastane",
+      "lining": "not listed",
+      "boning_or_corsetry": "none",
+      "closure": "Side zip",
+      "made_in": "Italy",
+      "length": "Mini",
+      "sleeves": "Long",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mytheresa.com/gb/en/women/alaia-knit-minidress-black-p00495498"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Mixed-fibre knit with wool and metallic; warm, but a blend.",
+       "sources": [
+        "https://www.mytheresa.com/gb/en/women/alaia-knit-minidress-black-p00495498"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: fits small, size up one; fitted bodice, loose flared skirt.",
+       "sources": [
+        "https://www.mytheresa.com/gb/en/women/alaia-knit-minidress-black-p00495498"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs small: size up (Mytheresa).",
+      "sleeve_and_length_options": "Long sleeves; mini length.",
+      "closure": "Side zip: reachable alone.",
+      "undergarments": "Smooth underwear.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Warm wool blend.",
+      "alteration": "Hard (knit).",
+      "packability": "Excellent.",
+      "where_to_try": "Mytheresa; Alaïa boutique.",
+      "returns": "Mytheresa full price: 30-day free returns.",
+      "caveat": "Mini length; long sleeves help but the hem is short."
+     },
+     "sources": [
+      "https://www.mytheresa.com/gb/en/women/alaia-knit-minidress-black-p00495498"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_score_0_5": 3.0,
+     "evidence_flag": null
+    },
+    {
+     "name": "Knitted square-neck minidress (viscose)",
+     "why_core": "A current-season variant of the knit fit-and-flare; included because its fit note contradicts the sibling.",
+     "price_usd": null,
+     "price_source": "Mytheresa CA$4,350 full price",
+     "spec_sheet": {
+      "composition": "100% viscose main; 84% viscose, 14% polyamide, 2% elastane secondary",
+      "lining": "not specified",
+      "boning_or_corsetry": "none",
+      "closure": "not specified",
+      "made_in": "Italy",
+      "length": "Mini",
+      "sleeves": "not specified",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mytheresa.com/ca/en/women/alaia-knitted-minidress-blue-p01047453"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Viscose knit.",
+       "sources": [
+        "https://www.mytheresa.com/ca/en/women/alaia-knitted-minidress-blue-p01047453"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: fits large, size down one; cinched waist, stretch.",
+       "sources": [
+        "https://www.mytheresa.com/ca/en/women/alaia-knitted-minidress-blue-p01047453"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs large: size down (Mytheresa).",
+      "sleeve_and_length_options": "Mini.",
+      "closure": "Not stated.",
+      "undergarments": "Smooth underwear.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Light-mid.",
+      "alteration": "Hard.",
+      "packability": "Excellent.",
+      "where_to_try": "Mytheresa; boutique.",
+      "returns": "Mytheresa: 30 days free (not final sale).",
+      "caveat": "Sizing differs style to style: try on."
+     },
+     "sources": [
+      "https://www.mytheresa.com/ca/en/women/alaia-knitted-minidress-blue-p01047453"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_score_0_5": 3.0,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Alaïa's knit fit-and-flare is iconic and packs perfectly, but the knits evidenced are viscose-led blends, retailers disagree on sizing style to style (one runs small, one large, one true), and the evidenced evening shapes are minis. Construction (its real claim) could not be evidenced.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 8,
+    "insider_score": 9,
+    "fullprice_score": null,
+    "staying_power": 8,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "resale": {
+      "note": "Retention not measured; TRR saved-search growth recorded under demand.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Broad Mytheresa and Moda ranges, low stock in several sizes. TheRealReal 2026 Resale Report: Alaia saved searches up 136% (resale demand signal, all categories).",
+      "sources": [
+       "https://www.mytheresa.com/ca/en/women/alaia-knitted-minidress-blue-p01047453",
+       "https://www.modaoperandi.com/women/p/alaia/fluid-skater-dress-2/536886",
+       "https://finviz.com/news/385081/the-realreals-2026-resale-report-reveals-resale-is-becoming-first-choice-for-shoppers"
+      ]
+     },
+     "insider": {
+      "note": "Cult designer name among fashion insiders; reputation.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Mytheresa page showed a site-wide 'Sale on Sale' banner but this style at full price; not enough to score.",
+      "sources": [
+       "https://www.mytheresa.com/ca/en/women/alaia-knitted-minidress-blue-p01047453"
+      ]
+     },
+     "staying_power": {
+      "note": "Knit skater repeated for decades (reputation).",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos on dresses; body-conscious.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score",
+     "fullprice_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 8.31
+   },
+   "red_team": "Evidenced pieces are minis, not what this buyer wears; scoring the brand on them may misstate the longer knit gowns. Inconsistent sizing notes. No construction evidence.",
+   "positive_evidence": [
+    "Made in Italy",
+    "Slip-on and side-zip closures (no back zip)",
+    "Knit packs without creasing"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.1,
+   "piece_spread": 0.3,
+   "pieces_in_brand_mean": [
+    "Knit skater dress (fit-and-flare)",
+    "Long-sleeve knit minidress (wool blend, flared skirt)",
+    "Knitted square-neck minidress (viscose)"
+   ]
+  },
+  {
+   "brand": "Saint Laurent",
+   "pieces": [
+    {
+     "name": "Long-sleeve V-neck jersey gown with slit",
+     "why_core": "The long black long-sleeved column with a deep V and slit is the Saint Laurent evening uniform under Vaccarello, repeated each season.",
+     "price_usd": null,
+     "price_source": "Mytheresa EUR 3,990 full price (no discount), checked 2026-12-01; no USD seen",
+     "spec_sheet": {
+      "composition": "100% viscose, stretch",
+      "lining": "not specified",
+      "boning_or_corsetry": "none",
+      "closure": "Back zip",
+      "made_in": "Italy",
+      "length": "Floor, 66 cm slit",
+      "sleeves": "Long",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mytheresa.com/euro/en/women/saint-laurent-v-neck-gown-black-p00840460"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "100% viscose stretch jersey: drapes well, not a luxury fibre at about EUR 4,000.",
+       "sources": [
+        "https://www.mytheresa.com/euro/en/women/saint-laurent-v-neck-gown-black-p00840460"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, cinched waist, stretch; model 5'10\" in FR 36.",
+       "sources": [
+        "https://www.mytheresa.com/euro/en/women/saint-laurent-v-neck-gown-black-p00840460"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only back zip and origin published.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size, close cut with stretch; French sizing.",
+      "sleeve_and_length_options": "Long sleeves, floor length; very high slit (66 cm).",
+      "closure": "Back zip.",
+      "undergarments": "Smooth shapewear; deep V needs tape or a plunge bra.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Light-mid jersey.",
+      "alteration": "Jersey hems easily; slit can be partly closed by a tailor.",
+      "packability": "Excellent: jersey does not crease.",
+      "where_to_try": "Saint Laurent boutiques (NYC Madison Ave) and department stores; not verified this pass.",
+      "returns": "Mytheresa: full-price items 30-day free returns; sale items final sale (per Mytheresa pages read 2026-12-01).",
+      "caveat": "Deep V and a 26-inch slit: elegant, but revealing for this buyer; ask a tailor to lower the slit."
+     },
+     "sources": [
+      "https://www.mytheresa.com/euro/en/women/saint-laurent-v-neck-gown-black-p00840460"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_score_0_5": 3.3,
+     "evidence_flag": null
+    },
+    {
+     "name": "Long-sleeve silk-blend midi dress (oversized shoulder)",
+     "why_core": "Strong-shouldered, long-sleeved silk midi: the house's 1980s-Saint Laurent occasion look.",
+     "price_usd": null,
+     "price_source": "Mytheresa US page showed no price at fetch",
+     "spec_sheet": {
+      "composition": "71% silk, 20% polyamide, 9% elastane",
+      "lining": "Pocket lining polyamide; no full lining listed",
+      "boning_or_corsetry": "none",
+      "closure": "Back zip",
+      "made_in": "Italy",
+      "length": "Midi",
+      "sleeves": "Long",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/saint-laurent-silk-blend-midi-dress-pink-p01110760"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Silk-majority stretch blend.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/saint-laurent-silk-blend-midi-dress-pink-p01110760"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, straight fit, oversized shoulder, stretch. Sizes only FR 34 to 40 (US 2 to 8).",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/saint-laurent-silk-blend-midi-dress-pink-p01110760"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No full lining listed.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size; straight; size range stops at FR 40 (US 8).",
+      "sleeve_and_length_options": "Long sleeves, midi.",
+      "closure": "Back zip.",
+      "undergarments": "Ordinary bra; unlined body may need a slip.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Light-mid.",
+      "alteration": "Hem easy; shoulders not.",
+      "packability": "Good (stretch blend).",
+      "where_to_try": "Saint Laurent boutiques.",
+      "returns": "Mytheresa: full-price items 30-day free returns; sale items final sale (per Mytheresa pages read 2026-12-01).",
+      "caveat": "Small size range: many women over 60 will be outside it."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/saint-laurent-silk-blend-midi-dress-pink-p01110760"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_score_0_5": 3.5,
+     "evidence_flag": null
+    },
+    {
+     "name": "Wool maxi dress (crew neck, side slits)",
+     "why_core": "Long wool and knit column dresses are a recurring Saint Laurent evening-to-dinner shape.",
+     "price_usd": null,
+     "price_source": "Mytheresa US: no price shown at fetch",
+     "spec_sheet": {
+      "composition": "100% wool, stretch",
+      "lining": "not mentioned",
+      "boning_or_corsetry": "none",
+      "closure": "not mentioned",
+      "made_in": "Italy",
+      "length": "Maxi, side slits 83 cm",
+      "sleeves": "not mentioned",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/saint-laurent-wool-maxi-dress-red-p01128207"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "100% wool.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/saint-laurent-wool-maxi-dress-red-p01128207"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, straight fit, stretch; XS to XL.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/saint-laurent-wool-maxi-dress-red-p01128207"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size; straight.",
+      "sleeve_and_length_options": "Maxi; very long side slits.",
+      "closure": "Not stated.",
+      "undergarments": "Smooth underwear.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Warm wool; winter.",
+      "alteration": "Slits can be shortened.",
+      "packability": "Good.",
+      "where_to_try": "Saint Laurent boutiques.",
+      "returns": "Mytheresa: full-price items 30-day free returns; sale items final sale (per Mytheresa pages read 2026-12-01).",
+      "caveat": "83 cm side slits are very high."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/saint-laurent-wool-maxi-dress-red-p01128207"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_score_0_5": 3.5,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Saint Laurent evening dresses are simple, mostly viscose or wool jersey and silk blends, made in Italy, true to size per Mytheresa. The value is the line, not the cloth or build; slits and necklines are deep and size ranges can be short (to US 8).",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 8,
+    "insider_score": 7,
+    "fullprice_score": 6,
+    "staying_power": 8,
+    "since_year": 1961,
+    "taste_score": 6,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Broad Mytheresa range; low stock in several sizes.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/saint-laurent-wool-maxi-dress-red-p01128207"
+      ]
+     },
+     "insider": {
+      "note": "Reputation.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Gown at full price with no discount on 2026-12-01 (holiday window); one data point.",
+      "sources": [
+       "https://www.mytheresa.com/euro/en/women/saint-laurent-v-neck-gown-black-p00840460"
+      ]
+     },
+     "staying_power": {
+      "note": "House founded 1961 (general knowledge).",
+      "sources": []
+     },
+     "taste": {
+      "note": "Dresses unbranded, but the look is sexy (slits, deep V), less quiet for this buyer.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 7.12
+   },
+   "red_team": "Construction unevidenced on all three; scores rest on retailer notes. Pieces skew young in cut.",
+   "positive_evidence": [
+    "Made in Italy",
+    "True to size at Mytheresa on all three",
+    "Jersey and wool pack well"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.43,
+   "piece_spread": 0.2,
+   "pieces_in_brand_mean": [
+    "Long-sleeve V-neck jersey gown with slit",
+    "Long-sleeve silk-blend midi dress (oversized shoulder)",
+    "Wool maxi dress (crew neck, side slits)"
+   ]
+  },
+  {
+   "brand": "Bottega Veneta",
+   "pieces": [
+    {
+     "name": "Gathered crepe-jersey maxi dress (long sleeves, high neck)",
+     "why_core": "Draped, gathered crepe-jersey maxis with knot or hardware details are Bottega's evening signature under Blazy and Burke; this one has long sleeves and a high neck.",
+     "price_usd": null,
+     "price_source": "Mytheresa EUR 2,415 full price; a sibling embellished crepe-jersey maxi is about $3,590 to 3,690 at Net-a-Porter (Taiwan page, local taxes included)",
+     "spec_sheet": {
+      "composition": "Rayon (100%) and an acetate-silk (73/27) second material",
+      "lining": "not mentioned",
+      "boning_or_corsetry": "none",
+      "closure": "not mentioned",
+      "made_in": "Italy",
+      "length": "Floor, asymmetric hem",
+      "sleeves": "Long",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mytheresa.com/eu/en/women/bottega-veneta-asymmetric-gathered-maxi-dress-green-p01151694",
+       "https://www.net-a-porter.com/en-tw/shop/product/bottega-veneta/clothing/maxi-dresses/gathered-embellished-crepe-jersey-maxi-dress/46376663162884997"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Rayon crepe jersey with acetate-silk: drapes well, but not silk.",
+       "sources": [
+        "https://www.mytheresa.com/eu/en/women/bottega-veneta-asymmetric-gathered-maxi-dress-green-p01151694"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, cinched waist, slight stretch; sizes IT 36 to 48.",
+       "sources": [
+        "https://www.mytheresa.com/eu/en/women/bottega-veneta-asymmetric-gathered-maxi-dress-green-p01151694"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size; slight stretch.",
+      "sleeve_and_length_options": "Long sleeves, floor; high neck.",
+      "closure": "Not stated.",
+      "undergarments": "Smooth underwear.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Mid; jersey.",
+      "alteration": "Asymmetric hem is hard to shorten without losing the line.",
+      "packability": "Excellent (jersey).",
+      "where_to_try": "Bottega boutiques (NYC Madison Ave) and department stores; not verified this pass.",
+      "returns": "Mytheresa: full-price items 30-day free returns; sale items final sale (per Mytheresa pages read 2026-12-01).",
+      "caveat": "Floor-sweeping asymmetric hem: plan on a hem for your heel height."
+     },
+     "sources": [
+      "https://www.mytheresa.com/eu/en/women/bottega-veneta-asymmetric-gathered-maxi-dress-green-p01151694"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_score_0_5": 3.3,
+     "evidence_flag": null
+    },
+    {
+     "name": "Draped column gown (zipped shoulder)",
+     "why_core": "Bottega's draped jersey column is its main gown shape.",
+     "price_usd": null,
+     "price_source": "Not listed",
+     "spec_sheet": {
+      "composition": "Listed both as 100% viscose and as 73% acetate, 27% silk (page conflicts)",
+      "lining": "Unlined",
+      "boning_or_corsetry": "none",
+      "closure": "Zip at shoulder",
+      "made_in": "Italy",
+      "length": "Long, 87 cm slit",
+      "sleeves": "not stated",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mytheresa.com/it/en/women/bottega-veneta-draped-gown-blue-p01099469"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Viscose or acetate-silk jersey; composition listed inconsistently.",
+       "sources": [
+        "https://www.mytheresa.com/it/en/women/bottega-veneta-draped-gown-blue-p01099469"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: runs large, size down one; fitted, close at neck.",
+       "sources": [
+        "https://www.mytheresa.com/it/en/women/bottega-veneta-draped-gown-blue-p01099469"
+       ]
+      },
+      "Construction": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "Unlined jersey gown.",
+       "sources": [
+        "https://www.mytheresa.com/it/en/women/bottega-veneta-draped-gown-blue-p01099469"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs large: size down.",
+      "sleeve_and_length_options": "Long column, 87 cm slit.",
+      "closure": "Shoulder zip: reachable alone.",
+      "undergarments": "Seamless; unlined jersey shows everything.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Light.",
+      "alteration": "Slit can be closed; jersey hems ok.",
+      "packability": "Excellent.",
+      "where_to_try": "Bottega boutiques.",
+      "returns": "Mytheresa: full-price items 30-day free returns; sale items final sale (per Mytheresa pages read 2026-12-01).",
+      "caveat": "Unlined and clingy; very high slit."
+     },
+     "sources": [
+      "https://www.mytheresa.com/it/en/women/bottega-veneta-draped-gown-blue-p01099469"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 2.83,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Bottega's evening dresses are draped jersey (rayon, acetate-silk), made in Italy, often unlined. Elegant and packable, but the materials are not where the price goes. Fit notes vary by style.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 8,
+    "insider_score": 9,
+    "fullprice_score": 6,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Several gowns at Mytheresa and Net-a-Porter, low stock.",
+      "sources": [
+       "https://www.mytheresa.com/eu/en/women/bottega-veneta-asymmetric-gathered-maxi-dress-green-p01151694",
+       "https://www.net-a-porter.com/en-tw/shop/product/bottega-veneta/clothing/maxi-dresses/gathered-embellished-crepe-jersey-maxi-dress/46376663162884997"
+      ]
+     },
+     "insider": {
+      "note": "Quiet-luxury reference brand (reputation).",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Mytheresa gown at full price 2026-12-01 (holiday window).",
+      "sources": [
+       "https://www.mytheresa.com/eu/en/women/bottega-veneta-asymmetric-gathered-maxi-dress-green-p01151694"
+      ]
+     },
+     "staying_power": {
+      "note": "Evening dresses are a recent line for a leather house; designer changes.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 7.62
+   },
+   "red_team": "Composition listed inconsistently on one page; construction largely unevidenced; ready-to-wear dresses are not Bottega's core competence.",
+   "positive_evidence": [
+    "Long-sleeve high-neck option",
+    "Made in Italy",
+    "Shoulder zip on the column gown (no reaching behind)"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.06,
+   "piece_spread": 0.47,
+   "pieces_in_brand_mean": [
+    "Gathered crepe-jersey maxi dress (long sleeves, high neck)",
+    "Draped column gown (zipped shoulder)"
+   ]
+  },
+  {
+   "brand": "Prada",
+   "pieces": [
+    {
+     "name": "Silk crepe midi with wool-knit sleeves and inner slip",
+     "why_core": "Prada's evening is the 'intellectual' midi: silk crepe with knit sleeves, worn to dinners and benefits rather than balls.",
+     "price_usd": null,
+     "price_source": "Mytheresa EUR 3,400 full price (no discount), 2026-12-01",
+     "spec_sheet": {
+      "composition": "Silk crepe body (100% silk), wool knit sleeves and neckline, viscose trim",
+      "lining": "Interior slip dress included (fabric unstated)",
+      "boning_or_corsetry": "none",
+      "closure": "Back zip",
+      "made_in": "Italy",
+      "length": "Midi",
+      "sleeves": "Long, wool knit, dropped shoulder",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mytheresa.com/it/en/women/prada-wool-and-silk-crepe-midi-dress-black-p00594869"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.0,
+       "basis": "spec",
+       "evidence": "Silk crepe with wool knit sleeves.",
+       "sources": [
+        "https://www.mytheresa.com/it/en/women/prada-wool-and-silk-crepe-midi-dress-black-p00594869"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, loose; semi-sheer.",
+       "sources": [
+        "https://www.mytheresa.com/it/en/women/prada-wool-and-silk-crepe-midi-dress-black-p00594869"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Built-in separate slip; back zip. Brand/retailer copy only.",
+       "sources": [
+        "https://www.mytheresa.com/it/en/women/prada-wool-and-silk-crepe-midi-dress-black-p00594869"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size, loose.",
+      "sleeve_and_length_options": "Long knit sleeves, midi.",
+      "closure": "Back zip.",
+      "undergarments": "Slip included.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Warm sleeves; good for winter dinners.",
+      "alteration": "Hem easy.",
+      "packability": "Fair.",
+      "where_to_try": "Prada boutiques (NYC) and department stores; not verified.",
+      "returns": "Mytheresa: full-price items 30-day free returns; sale items final sale (per Mytheresa pages read 2026-12-01).",
+      "caveat": "Semi-sheer body: wear the slip."
+     },
+     "sources": [
+      "https://www.mytheresa.com/it/en/women/prada-wool-and-silk-crepe-midi-dress-black-p00594869"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.63,
+     "evidence_flag": null
+    },
+    {
+     "name": "Mockneck midi with ruched three-quarter sleeves",
+     "why_core": "Prada's ruched-sleeve viscose midi is a repeat cocktail shape.",
+     "price_usd": null,
+     "price_source": "Not listed",
+     "spec_sheet": {
+      "composition": "100% viscose",
+      "lining": "not mentioned",
+      "boning_or_corsetry": "none",
+      "closure": "Partial front zip",
+      "made_in": "Italy",
+      "length": "Midi",
+      "sleeves": "Ruched three-quarter",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mytheresa.com/it/en/women/prada-mockneck-midi-dress-black-p00779302"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Viscose.",
+       "sources": [
+        "https://www.mytheresa.com/it/en/women/prada-mockneck-midi-dress-black-p00779302"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: runs large, size down; cinched waist.",
+       "sources": [
+        "https://www.mytheresa.com/it/en/women/prada-mockneck-midi-dress-black-p00779302"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs large: size down.",
+      "sleeve_and_length_options": "3/4 sleeves, midi.",
+      "closure": "Front zip: dresses alone.",
+      "undergarments": "Ordinary bra.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Light.",
+      "alteration": "Hem easy.",
+      "packability": "Good.",
+      "where_to_try": "Prada boutiques.",
+      "returns": "Mytheresa: full-price items 30-day free returns; sale items final sale (per Mytheresa pages read 2026-12-01).",
+      "caveat": "Runs large."
+     },
+     "sources": [
+      "https://www.mytheresa.com/it/en/women/prada-mockneck-midi-dress-black-p00779302"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_score_0_5": 3.0,
+     "evidence_flag": null
+    },
+    {
+     "name": "Embellished crepe midi dress",
+     "why_core": "Crystal-embellished crepe midis are a recurring Prada evening line.",
+     "price_usd": null,
+     "price_source": "Not listed",
+     "spec_sheet": {
+      "composition": "100% polyester",
+      "lining": "not mentioned",
+      "boning_or_corsetry": "none",
+      "closure": "Back zip",
+      "made_in": "Italy",
+      "length": "Midi",
+      "sleeves": "not mentioned",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mytheresa.com/gb/en/women/prada-embellished-crepe-midi-dress-black-p00842532"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "100% polyester crepe at a luxury price.",
+       "sources": [
+        "https://www.mytheresa.com/gb/en/women/prada-embellished-crepe-midi-dress-black-p00842532"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: runs large, size down.",
+       "sources": [
+        "https://www.mytheresa.com/gb/en/women/prada-embellished-crepe-midi-dress-black-p00842532"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs large.",
+      "sleeve_and_length_options": null,
+      "closure": "Back zip.",
+      "undergarments": null,
+      "care": "Dry clean.",
+      "weight_or_warmth": null,
+      "alteration": null,
+      "packability": "Embellishment needs care.",
+      "where_to_try": "Prada boutiques.",
+      "returns": "Mytheresa: full-price items 30-day free returns; sale items final sale (per Mytheresa pages read 2026-12-01).",
+      "caveat": "Polyester; you pay for the embellishment."
+     },
+     "sources": [
+      "https://www.mytheresa.com/gb/en/women/prada-embellished-crepe-midi-dress-black-p00842532"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_score_0_5": 2.8,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Prada evening is quiet and sleeved, with real wins (silk crepe with knit sleeves and an inner slip; a front-zip midi), but some evening crepes are polyester. Two of three run large.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 8,
+    "insider_score": 8,
+    "fullprice_score": 6,
+    "staying_power": 7,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Wide Mytheresa dress range.",
+      "sources": [
+       "https://www.mytheresa.com/it/en/women/prada-wool-and-silk-crepe-midi-dress-black-p00594869"
+      ]
+     },
+     "insider": {
+      "note": "Reputation.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Silk midi at full price 2026-12-01 (holiday window).",
+      "sources": [
+       "https://www.mytheresa.com/it/en/women/prada-wool-and-silk-crepe-midi-dress-black-p00594869"
+      ]
+     },
+     "staying_power": {
+      "note": "Not verified.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Dresses unbranded; triangle logo on some.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 7.5
+   },
+   "red_team": "No owner evidence; runs-large notes on two styles; polyester on embellished pieces.",
+   "positive_evidence": [
+    "Inner slip included on silk midi",
+    "Front zip on mockneck midi",
+    "Long and 3/4 sleeve options"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.14,
+   "piece_spread": 0.83,
+   "pieces_in_brand_mean": [
+    "Silk crepe midi with wool-knit sleeves and inner slip",
+    "Mockneck midi with ruched three-quarter sleeves",
+    "Embellished crepe midi dress"
+   ]
+  },
+  {
+   "brand": "Chanel",
+   "pieces": [
+    {
+     "name": "Long silk dress with tweed trim (archival example, Autumn 2008)",
+     "why_core": "Silk evening dresses trimmed in the house tweed are a recurring Chanel evening signature; Chanel RTW is sold only in its boutiques, so a documented archival example was the best spec evidence available.",
+     "price_usd": 9300,
+     "price_source": "Original retail stated on a 1stdibs resale listing (2008 season); current prices are higher and set in boutique",
+     "spec_sheet": {
+      "composition": "100% silk; tweed trim",
+      "lining": "100% silk",
+      "boning_or_corsetry": "not stated",
+      "closure": "Hidden front zip",
+      "made_in": "France",
+      "length": "60 in total",
+      "sleeves": "not specified",
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.1stdibs.com/fashion/clothing/evening-dresses/chanel-grey-long-silk-dress-tweed-trim-sz-40-nwt-rt-9300/id-v_2096253/"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.5,
+       "basis": "spec (resale listing)",
+       "evidence": "All-silk shell and lining with house tweed trim; made in France.",
+       "sources": [
+        "https://www.1stdibs.com/fashion/clothing/evening-dresses/chanel-grey-long-silk-dress-tweed-trim-sz-40-nwt-rt-9300/id-v_2096253/"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "No retailer fit data (Chanel RTW not sold by online retailers) and no owner fit reports for dresses found; the PurseForum RTW thread page read had none on dresses.",
+       "sources": []
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec (resale listing)",
+       "evidence": "Silk-lined, hidden front zip, concealed slit pockets, extra fabric supplied. Single listing.",
+       "sources": [
+        "https://www.1stdibs.com/fashion/clothing/evening-dresses/chanel-grey-long-silk-dress-tweed-trim-sz-40-nwt-rt-9300/id-v_2096253/"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "1stdibs listing"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Not evidenced. Buy in boutique with fittings.",
+      "sleeve_and_length_options": "Chanel offers sleeved and long styles each season (not evidenced here).",
+      "closure": "This example zips at the FRONT: easy alone.",
+      "undergarments": null,
+      "care": "Dry clean.",
+      "weight_or_warmth": null,
+      "alteration": "Boutique alterations are offered on Chanel RTW (not verified this pass).",
+      "packability": null,
+      "where_to_try": "Chanel boutiques only (NYC 57th St and Madison area); no online RTW sales.",
+      "returns": "Boutique policy; not checked.",
+      "caveat": "Price and fit can only be judged in a boutique; we found no independent fit evidence."
+     },
+     "sources": [
+      "https://www.1stdibs.com/fashion/clothing/evening-dresses/chanel-grey-long-silk-dress-tweed-trim-sz-40-nwt-rt-9300/id-v_2096253/"
+     ],
+     "evidenced_weight_pct": 45,
+     "quality_score_0_5": 3.94,
+     "evidence_flag": "cut_and_drape_missing"
+    }
+   ],
+   "brand_quality_note": "Not enough evidence: Chanel ready-to-wear dresses are sold only in boutiques, so there is no retailer fit data, and owner forums discuss jackets far more than dresses. The one documented archival evening dress was silk-lined silk, made in France, with a front zip.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": null,
+    "insider_score": 9,
+    "fullprice_score": null,
+    "staying_power": 9,
+    "since_year": null,
+    "taste_score": 7,
+    "evidence": {
+     "resale": {
+      "note": "Active resale on 1stdibs; retention not measured.",
+      "sources": [
+       "https://www.1stdibs.com/fashion/clothing/evening-dresses/chanel-grey-long-silk-dress-tweed-trim-sz-40-nwt-rt-9300/id-v_2096253/"
+      ]
+     },
+     "demand": {
+      "note": "Not measured for dresses.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Reputation.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Chanel does not discount in boutiques by reputation; not verified this pass.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Tweed-trimmed evening wear recurs (archival 2008 example).",
+      "sources": [
+       "https://www.1stdibs.com/fashion/clothing/evening-dresses/chanel-grey-long-silk-dress-tweed-trim-sz-40-nwt-rt-9300/id-v_2096253/"
+      ]
+     },
+     "taste": {
+      "note": "Interlocking CC hardware on some pieces.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score",
+     "demand_score",
+     "fullprice_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 8.5
+   },
+   "red_team": "Scoring rests on one 2008 resale listing; a current boutique visit would change everything here.",
+   "positive_evidence": [
+    "Silk on silk, made in France",
+    "Front zip on the documented example"
+   ],
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality_score_0_5": null,
+   "piece_spread": null,
+   "pieces_in_brand_mean": []
+  },
+  {
+   "brand": "Dior",
+   "pieces": [
+    {
+     "name": "Mid-length asymmetric flared dress, silk and cotton faille",
+     "why_core": "The fitted-bodice, full-skirted mid-calf dress descends from the 1947 New Look and is Dior's core occasion silhouette.",
+     "price_usd": null,
+     "price_source": "dior.com page showed no price at fetch",
+     "spec_sheet": {
+      "composition": "Silk and cotton faille (percentages not shown)",
+      "lining": "not listed",
+      "boning_or_corsetry": "not listed",
+      "closure": "not listed",
+      "made_in": "not listed",
+      "length": "104 to 107 cm by size",
+      "sleeves": "not listed",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.dior.com/en_at/fashion/products/521D18A7050_X9000"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.0,
+       "basis": "spec",
+       "evidence": "Silk-cotton faille, a structured evening cloth.",
+       "sources": [
+        "https://www.dior.com/en_at/fashion/products/521D18A7050_X9000"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand describes a flared cut; no retailer fit data or owner reports. A general sizing article says Dior dresses vary by style; no method or author, so not used.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Brand allows 2 cm variation per measurement; sizes 34 to 46. Use the boutique.",
+      "sleeve_and_length_options": "Mid-calf.",
+      "closure": null,
+      "undergarments": null,
+      "care": null,
+      "weight_or_warmth": null,
+      "alteration": null,
+      "packability": null,
+      "where_to_try": "Dior boutiques (NYC 57th St) and Bergdorf/Saks Dior shops; not verified this pass.",
+      "returns": "Not checked.",
+      "caveat": "No independent fit evidence found; try in boutique."
+     },
+     "sources": [
+      "https://www.dior.com/en_at/fashion/products/521D18A7050_X9000"
+     ],
+     "evidenced_weight_pct": 20,
+     "quality_score_0_5": 4.0,
+     "evidence_flag": "cut_and_drape_missing"
+    }
+   ],
+   "brand_quality_note": "Not enough evidence: Dior dresses are sold mainly through its own boutiques; retailer fit notes and owner reports were not found. The one spec read is silk-cotton faille in a mid-calf flared cut.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": null,
+    "insider_score": 8,
+    "fullprice_score": null,
+    "staying_power": 9,
+    "since_year": 1946,
+    "taste_score": 7,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Not measured for dresses.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Reputation.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Not verified.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "New Look silhouette since 1947 (general knowledge).",
+      "sources": []
+     },
+     "taste": {
+      "note": "Some RTW carries logo or toile prints.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score",
+     "demand_score",
+     "fullprice_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 8.0
+   },
+   "red_team": "No fit or owner evidence; the PurseForum Dior RTW thread read had no dress comments.",
+   "positive_evidence": [
+    "Silk-cotton faille, mid-calf length option"
+   ],
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality_score_0_5": null,
+   "piece_spread": null,
+   "pieces_in_brand_mean": []
+  },
+  {
+   "brand": "Khaite",
+   "pieces": [
+    {
+     "name": "Catto one-shoulder crepe maxi (internal corset)",
+     "why_core": "Sculptural one-shoulder and draped crepe columns are Khaite's evening signature.",
+     "price_usd": null,
+     "price_source": "Mytheresa EUR 3,385 full; EUR 2,031 (40% off, plus extra 20% over EUR 300) on 2026-12-01, holiday sale",
+     "spec_sheet": {
+      "composition": "100% polyester crepe",
+      "lining": "not mentioned",
+      "boning_or_corsetry": "Internal boned corset",
+      "closure": "not mentioned",
+      "made_in": "USA",
+      "length": "Maxi, 51 cm slit",
+      "sleeves": "One-shoulder",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mytheresa.com/me/en/women/khaite-catto-crepe-maxi-dress-black-p01046164"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.0,
+       "basis": "spec",
+       "evidence": "100% polyester crepe at about EUR 3,400 full price.",
+       "sources": [
+        "https://www.mytheresa.com/me/en/women/khaite-catto-crepe-maxi-dress-black-p01046164"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, fitted, non-stretch; boned corset; US 0 to 12.",
+       "sources": [
+        "https://www.mytheresa.com/me/en/women/khaite-catto-crepe-maxi-dress-black-p01046164"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Internal boned corset; made in USA. Retailer copy only.",
+       "sources": [
+        "https://www.mytheresa.com/me/en/women/khaite-catto-crepe-maxi-dress-black-p01046164"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size, fitted; non-stretch.",
+      "sleeve_and_length_options": "One-shoulder only; floor length.",
+      "closure": "Not stated.",
+      "undergarments": "Corset built in; no bra needed.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Mid.",
+      "alteration": "Corseted bodice is hard to let out.",
+      "packability": "Polyester crepe packs well.",
+      "where_to_try": "Khaite NYC store (SoHo) and department stores; not verified this pass.",
+      "returns": "Mytheresa: full-price items 30-day free returns; sale items final sale (per Mytheresa pages read 2026-12-01).",
+      "caveat": "Polyester at a silk price; buy on deep markdown if at all."
+     },
+     "sources": [
+      "https://www.mytheresa.com/me/en/women/khaite-catto-crepe-maxi-dress-black-p01046164"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.1,
+     "evidence_flag": null
+    },
+    {
+     "name": "Malik maxi dress (viscose with silk organza hem)",
+     "why_core": "Loose, low-backed maxis with contrasting organza are a recurring Khaite evening style.",
+     "price_usd": null,
+     "price_source": "Mytheresa EUR 2,360 full; EUR 1,652 (30% off) on 2026-12-01",
+     "spec_sheet": {
+      "composition": "83% viscose, 17% polyester; organza 95% silk, 5% polyamide",
+      "lining": "Silk-blend organza shows at hem",
+      "boning_or_corsetry": "none",
+      "closure": "not listed",
+      "made_in": "Italy",
+      "length": "Maxi",
+      "sleeves": "not listed",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mytheresa.com/it/en/women/khaite-malik-maxi-dress-black-p01046193"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "Viscose-polyester with a silk organza accent.",
+       "sources": [
+        "https://www.mytheresa.com/it/en/women/khaite-malik-maxi-dress-black-p01046193"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, loose, stretch, low back.",
+       "sources": [
+        "https://www.mytheresa.com/it/en/women/khaite-malik-maxi-dress-black-p01046193"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size, loose.",
+      "sleeve_and_length_options": null,
+      "closure": "Not stated.",
+      "undergarments": "Low back: backless bra.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": null,
+      "alteration": null,
+      "packability": "Good.",
+      "where_to_try": "Khaite NYC; Mytheresa.",
+      "returns": "Mytheresa: full-price items 30-day free returns; sale items final sale (per Mytheresa pages read 2026-12-01).",
+      "caveat": "Low back."
+     },
+     "sources": [
+      "https://www.mytheresa.com/it/en/women/khaite-malik-maxi-dress-black-p01046193"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_score_0_5": 3.1,
+     "evidence_flag": null
+    },
+    {
+     "name": "Roxanne crepe midi (draped turtleneck, belted)",
+     "why_core": "Khaite's draped high-neck crepe midi is a newer evening staple with a modest neckline.",
+     "price_usd": null,
+     "price_source": "Mytheresa EUR 3,105 full price (no discount) 2026-12-01",
+     "spec_sheet": {
+      "composition": "100% polyester",
+      "lining": "not specified",
+      "boning_or_corsetry": "none",
+      "closure": "Concealed back zip",
+      "made_in": "Italy",
+      "length": "Midi, 46 cm slit",
+      "sleeves": "Sleeveless, open back",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mytheresa.com/tw/en/women/khaite-roxanne-crepe-midi-dress-black-p01183361"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.0,
+       "basis": "spec",
+       "evidence": "100% polyester at EUR 3,105.",
+       "sources": [
+        "https://www.mytheresa.com/tw/en/women/khaite-roxanne-crepe-midi-dress-black-p01183361"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, adjustable attached belt, non-stretch; US 0 to 12.",
+       "sources": [
+        "https://www.mytheresa.com/tw/en/women/khaite-roxanne-crepe-midi-dress-black-p01183361"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size; belt adjusts waist.",
+      "sleeve_and_length_options": "Sleeveless, midi.",
+      "closure": "Concealed back zip.",
+      "undergarments": "Open back: backless bra.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": null,
+      "alteration": null,
+      "packability": "Good.",
+      "where_to_try": "Khaite NYC.",
+      "returns": "Mytheresa: full-price items 30-day free returns; sale items final sale (per Mytheresa pages read 2026-12-01).",
+      "caveat": "Polyester; open back."
+     },
+     "sources": [
+      "https://www.mytheresa.com/tw/en/women/khaite-roxanne-crepe-midi-dress-black-p01183361"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_score_0_5": 2.9,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Khaite's evening crepes evidenced here are 100% polyester at EUR 3,000 to 3,400, with heavy holiday markdowns (30% to 40% plus extra). Cut is the selling point and fits true to size per Mytheresa; sizes stop at US 12.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 7,
+    "insider_score": 8,
+    "fullprice_score": 4,
+    "staying_power": 4,
+    "since_year": 2016,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Broad Mytheresa range.",
+      "sources": [
+       "https://www.mytheresa.com/it/en/women/khaite-malik-maxi-dress-black-p01046193",
+       "https://www.mytheresa.com/me/en/women/khaite-catto-crepe-maxi-dress-black-p01046164"
+      ]
+     },
+     "insider": {
+      "note": "Quiet-luxury favourite among editors (reputation).",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "30% and 40%+20% markdowns on evening styles, 2026-12-01 (holiday sale).",
+      "sources": [
+       "https://www.mytheresa.com/it/en/women/khaite-malik-maxi-dress-black-p01046193",
+       "https://www.mytheresa.com/me/en/women/khaite-catto-crepe-maxi-dress-black-p01046164"
+      ]
+     },
+     "staying_power": {
+      "note": "Young brand (c. 2016, general knowledge).",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 6.56
+   },
+   "red_team": "Fabric drags the score; some might argue polyester crepe is the industry norm for sculptural evening wear, but at this price silk alternatives exist (The Row, Valentino).",
+   "positive_evidence": [
+    "True to size on all three (Mytheresa)",
+    "Boned corset built in on the gown",
+    "Holiday markdowns are deep"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.03,
+   "piece_spread": 0.2,
+   "pieces_in_brand_mean": [
+    "Catto one-shoulder crepe maxi (internal corset)",
+    "Malik maxi dress (viscose with silk organza hem)",
+    "Roxanne crepe midi (draped turtleneck, belted)"
+   ]
+  },
+  {
+   "brand": "The Row",
+   "pieces": [
+    {
+     "name": "Jery silk maxi dress (long sleeves, padded shoulders)",
+     "why_core": "Long-sleeved silk columns are what The Row offers for evening: covered, minimal, black.",
+     "price_usd": null,
+     "price_source": "Mytheresa EUR 1,624 (no discount shown) 2026-12-01",
+     "spec_sheet": {
+      "composition": "100% silk",
+      "lining": "100% silk",
+      "boning_or_corsetry": "Shoulder pads",
+      "closure": "Invisible side zip",
+      "made_in": "Italy",
+      "length": "Maxi",
+      "sleeves": "Long",
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/fr/en/women/the-row-jery-silk-maxi-dress-black-p00888196"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.5,
+       "basis": "spec",
+       "evidence": "Silk shell, silk lining.",
+       "sources": [
+        "https://www.mytheresa.com/fr/en/women/the-row-jery-silk-maxi-dress-black-p00888196"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: fits small, size up one; non-stretch, cinched waist, oversized padded shoulders.",
+       "sources": [
+        "https://www.mytheresa.com/fr/en/women/the-row-jery-silk-maxi-dress-black-p00888196"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Fully silk-lined, shoulder pads, invisible side zip.",
+       "sources": [
+        "https://www.mytheresa.com/fr/en/women/the-row-jery-silk-maxi-dress-black-p00888196"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs small: size up (Mytheresa).",
+      "sleeve_and_length_options": "Long sleeves, maxi.",
+      "closure": "SIDE zip: manageable alone.",
+      "undergarments": "Ordinary bra.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Light-mid silk.",
+      "alteration": "Silk lining and plain seams alter well; padded shoulders are harder.",
+      "packability": "Silk creases; steam.",
+      "where_to_try": "The Row stores (NYC Madison Ave) and Bergdorf; not verified this pass.",
+      "returns": "Mytheresa: full-price items 30-day free returns; sale items final sale (per Mytheresa pages read 2026-12-01).",
+      "caveat": "Runs small."
+     },
+     "sources": [
+      "https://www.mytheresa.com/fr/en/women/the-row-jery-silk-maxi-dress-black-p00888196"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.57,
+     "evidence_flag": null
+    },
+    {
+     "name": "Merita silk maxi (semi-sheer long sleeves)",
+     "why_core": "The Row's loose silk maxi with sheer sleeves is a repeat evening shape.",
+     "price_usd": null,
+     "price_source": "Mytheresa EUR 3,620 full price 2026-12-01",
+     "spec_sheet": {
+      "composition": "100% silk",
+      "lining": "not stated",
+      "boning_or_corsetry": "none",
+      "closure": "not stated",
+      "made_in": "Italy",
+      "length": "Maxi",
+      "sleeves": "Long, semi-sheer",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mytheresa.com/nl/en/women/the-row-merita-silk-maxi-dress-black-p01115424"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.5,
+       "basis": "spec",
+       "evidence": "100% silk.",
+       "sources": [
+        "https://www.mytheresa.com/nl/en/women/the-row-merita-silk-maxi-dress-black-p01115424"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, loose, non-stretch.",
+       "sources": [
+        "https://www.mytheresa.com/nl/en/women/the-row-merita-silk-maxi-dress-black-p01115424"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size, loose.",
+      "sleeve_and_length_options": "Sheer long sleeves.",
+      "closure": null,
+      "undergarments": null,
+      "care": "Dry clean.",
+      "weight_or_warmth": null,
+      "alteration": null,
+      "packability": null,
+      "where_to_try": "The Row NYC.",
+      "returns": "Mytheresa: full-price items 30-day free returns; sale items final sale (per Mytheresa pages read 2026-12-01).",
+      "caveat": "Loose cut gives no waist; belt or tailor if wanted."
+     },
+     "sources": [
+      "https://www.mytheresa.com/nl/en/women/the-row-merita-silk-maxi-dress-black-p01115424"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_score_0_5": 3.9,
+     "evidence_flag": null
+    },
+    {
+     "name": "Stefos wool and silk gown (elbow sleeves, silk-lined)",
+     "why_core": "The Row's wool-silk evening gowns (worn by the founders to galas) represent its quiet-formal ideal.",
+     "price_usd": null,
+     "price_source": "Mytheresa EUR 4,060 full price 2026-12-01",
+     "spec_sheet": {
+      "composition": "77% wool, 23% silk",
+      "lining": "100% silk habotai, fully lined",
+      "boning_or_corsetry": "none",
+      "closure": "Back zip",
+      "made_in": "Italy",
+      "length": "Full length, subtly flared",
+      "sleeves": "Slim, elbow length",
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/nl/en/women/the-row-stefos-wool-and-silk-gown-white-p00741447"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.5,
+       "basis": "spec",
+       "evidence": "Wool-silk cloth, silk habotai lining.",
+       "sources": [
+        "https://www.mytheresa.com/nl/en/women/the-row-stefos-wool-and-silk-gown-white-p00741447"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, loose and oversized by design.",
+       "sources": [
+        "https://www.mytheresa.com/nl/en/women/the-row-stefos-wool-and-silk-gown-white-p00741447"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Fully silk-lined, back zip.",
+       "sources": [
+        "https://www.mytheresa.com/nl/en/women/the-row-stefos-wool-and-silk-gown-white-p00741447"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size, oversized.",
+      "sleeve_and_length_options": "Elbow sleeves, full length.",
+      "closure": "Back zip.",
+      "undergarments": "Ordinary bra.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Wool-silk: warm enough for winter evenings.",
+      "alteration": "Plain flared gown with silk lining alters easily.",
+      "packability": "Wool-silk recovers from creasing better than pure silk.",
+      "where_to_try": "The Row NYC store; Bergdorf (not verified).",
+      "returns": "Mytheresa: full-price items 30-day free returns; sale items final sale (per Mytheresa pages read 2026-12-01).",
+      "caveat": "Oversized cut; can swamp a petite frame."
+     },
+     "sources": [
+      "https://www.mytheresa.com/nl/en/women/the-row-stefos-wool-and-silk-gown-white-p00741447"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.77,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "The Row is the strongest fabric story here: silk and wool-silk, silk-lined, made in Italy, with sleeves and full lengths that suit this buyer. Fit varies (one style runs small, others loose and oversized). No owner wear reports found.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 9,
+    "insider_score": 10,
+    "fullprice_score": 7,
+    "staying_power": 6,
+    "since_year": 2006,
+    "taste_score": 10,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Wide Mytheresa range at full price.",
+      "sources": [
+       "https://www.mytheresa.com/nl/en/women/the-row-merita-silk-maxi-dress-black-p01115424",
+       "https://www.mytheresa.com/nl/en/women/the-row-stefos-wool-and-silk-gown-white-p00741447"
+      ]
+     },
+     "insider": {
+      "note": "The reference quiet-luxury label (reputation).",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Three evening styles at full price on 2026-12-01 during holiday sales.",
+      "sources": [
+       "https://www.mytheresa.com/fr/en/women/the-row-jery-silk-maxi-dress-black-p00888196",
+       "https://www.mytheresa.com/nl/en/women/the-row-merita-silk-maxi-dress-black-p01115424",
+       "https://www.mytheresa.com/nl/en/women/the-row-stefos-wool-and-silk-gown-white-p00741447"
+      ]
+     },
+     "staying_power": {
+      "note": "Founded 2006 (general knowledge).",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos at all.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 8.62
+   },
+   "red_team": "Cut evidence is retailer notes only; the oversized cuts may not flatter all. Not an evening-dress specialist: fewer structured options (no boning).",
+   "positive_evidence": [
+    "Silk shells; silk linings on two of three",
+    "Long and elbow sleeves, full length",
+    "Side zip on Jery",
+    "Full price held during holiday sales"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.75,
+   "piece_spread": 0.33,
+   "pieces_in_brand_mean": [
+    "Jery silk maxi dress (long sleeves, padded shoulders)",
+    "Merita silk maxi (semi-sheer long sleeves)",
+    "Stefos wool and silk gown (elbow sleeves, silk-lined)"
+   ]
+  },
+  {
+   "brand": "Giambattista Valli",
+   "pieces": [
+    {
+     "name": "Long-sleeve floral silk chiffon maxi (V-neck, A-line)",
+     "why_core": "Romantic printed silk chiffon with volume is the Valli signature (alongside tulle ball gowns); the long-sleeved maxi version suits this buyer.",
+     "price_usd": 5100,
+     "price_source": "RTR 'Original Retail' (https://renttherunway.com/shop/designers/giambattista_valli/floral_maxi_dress)",
+     "spec_sheet": {
+      "composition": "100% silk chiffon",
+      "lining": "not stated",
+      "boning_or_corsetry": "not stated",
+      "closure": "Back zip",
+      "made_in": "'Imported'",
+      "length": "60 in shoulder to hem",
+      "sleeves": "Long",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://renttherunway.com/shop/designers/giambattista_valli/floral_maxi_dress"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.0,
+       "basis": "spec",
+       "evidence": "100% silk chiffon.",
+       "sources": [
+        "https://renttherunway.com/shop/designers/giambattista_valli/floral_maxi_dress"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "One RTR fit vote (runs small); below threshold.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR"
+      ],
+      "n": 1,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Italian sizing IT 40 to 44 on RTR; one renter says runs small.",
+      "sleeve_and_length_options": "Long sleeves, floor length.",
+      "closure": "Back zip.",
+      "undergarments": "Chiffon: lining coverage unverified; may need a slip.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Light.",
+      "alteration": "Chiffon hems are delicate work.",
+      "packability": "Chiffon creases lightly; steams fast.",
+      "where_to_try": "Valli is mainly sold through Net-a-Porter, Moda and department stores; no NYC boutique verified.",
+      "returns": "Net-a-Porter markdowns final sale.",
+      "caveat": "Thin evidence; try before buying."
+     },
+     "sources": [
+      "https://renttherunway.com/shop/designers/giambattista_valli/floral_maxi_dress"
+     ],
+     "evidenced_weight_pct": 20,
+     "quality_score_0_5": 4.0,
+     "evidence_flag": "cut_and_drape_missing"
+    },
+    {
+     "name": "Gathered floral silk chiffon gown (puffed shoulders)",
+     "why_core": "Gathered-waist printed chiffon gown: a Valli staple at Net-a-Porter.",
+     "price_usd": 6750,
+     "price_source": "Net-a-Porter US full $6,750; $2,025 (70% off, final sale) on 2026-12-01",
+     "spec_sheet": {
+      "composition": "Silk chiffon (percentage not listed)",
+      "lining": "not listed",
+      "boning_or_corsetry": "not listed",
+      "closure": "not listed",
+      "made_in": "not listed",
+      "length": "Gown",
+      "sleeves": "Puffed shoulders",
+      "mill": "not named",
+      "disclosure": 0,
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/giambattista-valli/clothing/gowns/gathered-floral-print-silk-chiffon-gown/1647597353840769"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec (editor note only)",
+       "evidence": "Lightweight silk chiffon per NAP editors; composition not listed.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/giambattista-valli/clothing/gowns/gathered-floral-print-silk-chiffon-gown/1647597353840769"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "NAP size and fit section empty.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": null,
+      "sleeve_and_length_options": "Puffed short sleeves; gown.",
+      "closure": null,
+      "undergarments": null,
+      "care": null,
+      "weight_or_warmth": null,
+      "alteration": null,
+      "packability": null,
+      "where_to_try": null,
+      "returns": "Final sale at 70% off (NAP).",
+      "caveat": "70% markdowns show how far Valli discounts: never pay full price."
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/giambattista-valli/clothing/gowns/gathered-floral-print-silk-chiffon-gown/1647597353840769"
+     ],
+     "evidenced_weight_pct": 20,
+     "quality_score_0_5": 3.5,
+     "evidence_flag": "cut_and_drape_missing"
+    },
+    {
+     "name": "Regal Garden shift (printed cotton-blend crepe, cocktail)",
+     "why_core": "Valli's printed cocktail shift is its most-reviewed piece on RTR; included for fit and finish evidence.",
+     "price_usd": null,
+     "price_source": "Not listed",
+     "spec_sheet": {
+      "composition": "44% cotton, 41% viscose, 15% nylon crepe",
+      "lining": "Fully lined",
+      "boning_or_corsetry": "none",
+      "closure": "Hidden back zip with hook and eye",
+      "made_in": "Italy",
+      "length": "Mini, 33 in shoulder to hem",
+      "sleeves": "Sleeveless",
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/GV15",
+       "https://www.renttherunway.com/pdp/items/GV15"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec + reviews n=22",
+       "evidence": "Cotton-viscose crepe; about 11 of 22 comment, mostly praising weight; no stretch.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/GV15",
+        "https://www.renttherunway.com/pdp/items/GV15"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "RTR fit votes n=11 + reviews n=22",
+       "evidence": "9 of 11 true to size. But about 13 of 22 (59%) say it is short or too short, 6 citing the front slit.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/GV15",
+        "https://www.renttherunway.com/pdp/items/GV15"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "reviews",
+       "evidence": "Fully lined, hook and eye; about 7 of 22 praise quality; 1 hem falling out, 1 bunching at waist.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/GV15",
+        "https://www.renttherunway.com/pdp/items/GV15"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.0,
+       "basis": "RTR reviews n=22",
+       "evidence": "Hem coming down 1/22 and waist bunching 1/22 (about 9% combined).",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/GV15",
+        "https://www.renttherunway.com/pdp/items/GV15"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR GV15"
+      ],
+      "n": 22,
+      "defect_mentions": {
+       "too short": "13/22",
+       "hem fell": "1/22",
+       "waist bunching": "1/22"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size; room in waist and hips; best for A to C cup.",
+      "sleeve_and_length_options": "Sleeveless mini: not for this buyer.",
+      "closure": "Hidden back zip with hook and eye.",
+      "undergarments": "Standard bra.",
+      "care": "Dry clean.",
+      "weight_or_warmth": null,
+      "alteration": "No hem to let down on a mini.",
+      "packability": null,
+      "where_to_try": "RTR.",
+      "returns": null,
+      "caveat": "Too short for most women over 60."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/GV15",
+      "https://www.renttherunway.com/pdp/items/GV15"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 3.25,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Valli evidence is thin and mixed: silk chiffon gowns with long-sleeve options, but no fit data on them; the one well-reviewed piece is a mini that most renters found too short. Net-a-Porter discounts Valli gowns as deep as 70%.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 5,
+    "insider_score": 7,
+    "fullprice_score": 2,
+    "staying_power": 6,
+    "since_year": 2005,
+    "taste_score": 7,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "NAP: only one size left of a 70%-off gown; limited range seen.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/giambattista-valli/clothing/gowns/gathered-floral-print-silk-chiffon-gown/1647597353840769"
+      ]
+     },
+     "insider": {
+      "note": "Couture-adjacent romantic label (reputation).",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "70% off at Net-a-Porter on 2026-12-01 (holiday sale).",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/giambattista-valli/clothing/gowns/gathered-floral-print-silk-chiffon-gown/1647597353840769"
+      ]
+     },
+     "staying_power": {
+      "note": "Founded 2005 (general knowledge).",
+      "sources": []
+     },
+     "taste": {
+      "note": "Volume and prints can read loud; no logos.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 5.31
+   },
+   "red_team": "Brand score rests on a cocktail mini (the only piece with cut evidence); the gowns that matter to this buyer are unevidenced.",
+   "positive_evidence": [
+    "Silk chiffon gowns with long sleeves",
+    "Made in Italy (shift); fully lined"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.25,
+   "piece_spread": 0.0,
+   "pieces_in_brand_mean": [
+    "Regal Garden shift (printed cotton-blend crepe, cocktail)"
+   ]
+  },
+  {
+   "brand": "Roland Mouret",
+   "pieces": [
+    {
+     "name": "Chafford Dress (crepe sheath, cap 'butterfly' sleeves, V-neck)",
+     "why_core": "The sculpted stretch-crepe sheath with architectural shoulders is the Mouret signature (descended from the Galaxy dress); the cap-sleeve version is the most-reviewed on RTR.",
+     "price_usd": null,
+     "price_source": "Not listed on RTR",
+     "spec_sheet": {
+      "composition": "67% polyester, 29% viscose, 4% elastane crepe",
+      "lining": "Bust section only",
+      "boning_or_corsetry": "none stated",
+      "closure": "Centre-back zip (exposed)",
+      "made_in": "'Imported'",
+      "length": "44 in shoulder to hem (knee to below knee)",
+      "sleeves": "Cap/butterfly sleeves",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/ROMO7",
+       "https://www.renttherunway.com/pdp/items/ROMO7"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec + reviews",
+       "evidence": "Thick poly-viscose stretch crepe; some give; renters call it a thicker crepe, nice material.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/ROMO7",
+        "https://www.renttherunway.com/pdp/items/ROMO7"
+       ]
+      },
+      "Cut and drape": {
+       "score": 4.0,
+       "basis": "RTR fit votes n=37 + reviews n=41",
+       "evidence": "23 of 37 true to size (62%), 10 small, 4 large. About 7 renters praise sleeves and shoulder structure; one found the sleeve exposed upper arms. Common tags: just right in chest, waist and length.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/ROMO7",
+        "https://www.renttherunway.com/pdp/items/ROMO7"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "reviews n=41",
+       "evidence": "About 3 call it very well made, shoulders meticulously made; only the bust is lined. One could not zip it alone.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/ROMO7",
+        "https://www.renttherunway.com/pdp/items/ROMO7"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 4.0,
+       "basis": "RTR reviews n=41",
+       "evidence": "No defects reported (0/41).",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/ROMO7",
+        "https://www.renttherunway.com/pdp/items/ROMO7"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR ROMO7"
+      ],
+      "n": 41,
+      "defect_mentions": {
+       "hard to zip alone": "1/41",
+       "panty lines": "1/41"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Mostly true to size; about a quarter say small; UK sizing (UK 8 = US 4).",
+      "sleeve_and_length_options": "Cap sleeves; knee to below-knee.",
+      "closure": "Back zip: help needed for some.",
+      "undergarments": "Seamless underwear (panty lines noted).",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Thick crepe; mid.",
+      "alteration": "Stretch crepe sheath: easy to take in, little to let out.",
+      "packability": "Good (stretch crepe).",
+      "where_to_try": "RTR; Mouret is sold online (Net-a-Porter, own site); no NYC store verified.",
+      "returns": "RTR purchases final.",
+      "caveat": "Partly lined; body-skimming sheath shows lines."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/ROMO7",
+      "https://www.renttherunway.com/pdp/items/ROMO7"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 3.64,
+     "evidence_flag": null
+    },
+    {
+     "name": "Amelin Dress (crepe sheath, butterfly short sleeves, crew neck)",
+     "why_core": "Same signature sheath with fuller sleeves: arm coverage.",
+     "price_usd": null,
+     "price_source": "Not listed on RTR",
+     "spec_sheet": {
+      "composition": "67% polyester, 29% viscose, 4% elastane crepe",
+      "lining": "Unlined at the bottom per a renter",
+      "boning_or_corsetry": "none",
+      "closure": "Back zip",
+      "made_in": "'Imported'",
+      "length": "41.5 in",
+      "sleeves": "Short flounced butterfly sleeves",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/ROMO8",
+       "https://www.renttherunway.com/pdp/items/ROMO8"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec + reviews n=35",
+       "evidence": "Thick crepe for 3, thin for 1; little stretch; wrinkles easily for 2 (6%).",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/ROMO8",
+        "https://www.renttherunway.com/pdp/items/ROMO8"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "RTR fit votes n=35",
+       "evidence": "Runs small: 17 of 35 (49%) small, 16 true to size, 2 large. Sleeves praised by about 6; one found arm volume excessive. Length, arms and shoulders tagged just right.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/ROMO8",
+        "https://www.renttherunway.com/pdp/items/ROMO8"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "reviews n=35",
+       "evidence": "About 3 say well made, 6 praise quality, 1 disappointed; 2 could not close the zip.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/ROMO8",
+        "https://www.renttherunway.com/pdp/items/ROMO8"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "RTR reviews n=35",
+       "evidence": "Wrinkling 2/35; no sewing defects.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/ROMO8",
+        "https://www.renttherunway.com/pdp/items/ROMO8"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR ROMO8"
+      ],
+      "n": 35,
+      "defect_mentions": {
+       "runs small": "17/35",
+       "wrinkles easily": "2/35",
+       "could not zip": "2/35"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs small: half of renters; size up.",
+      "sleeve_and_length_options": "Short flounced sleeves; knee length.",
+      "closure": "Back zip.",
+      "undergarments": "Seamless.",
+      "care": "Dry clean.",
+      "weight_or_warmth": null,
+      "alteration": "Little to let out; size up instead.",
+      "packability": "Wrinkles for some.",
+      "where_to_try": "RTR.",
+      "returns": "RTR purchases final.",
+      "caveat": "Size up."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/ROMO8",
+      "https://www.renttherunway.com/pdp/items/ROMO8"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 3.22,
+     "evidence_flag": null
+    },
+    {
+     "name": "Cannock Dress (sleeveless V-neck crepe sheath)",
+     "why_core": "Sleeveless version of the signature sheath; included as the house's most-criticised RTR style.",
+     "price_usd": null,
+     "price_source": "Not listed",
+     "spec_sheet": {
+      "composition": "67% polyester, 29% viscose, 4% elastane",
+      "lining": "Fully lined",
+      "boning_or_corsetry": "none",
+      "closure": "Exposed centre-back zip",
+      "made_in": "'Imported'",
+      "length": "42 in",
+      "sleeves": "Sleeveless (straps)",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/ROMO6",
+       "https://www.renttherunway.com/pdp/items/ROMO6"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec + reviews",
+       "evidence": "About 7 of 36 praise the fabric; thick.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/ROMO6",
+        "https://www.renttherunway.com/pdp/items/ROMO6"
+       ]
+      },
+      "Cut and drape": {
+       "score": 2.0,
+       "basis": "RTR fit votes n=33 + reviews n=36",
+       "evidence": "Runs small for 19 of 33 (58%). About 25 of 36 complain the straps are too long and not adjustable. Rated 3.0.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/ROMO6",
+        "https://www.renttherunway.com/pdp/items/ROMO6"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "reviews",
+       "evidence": "Fully lined; 3 praise seams and cut; strap design is the fault.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/ROMO6",
+        "https://www.renttherunway.com/pdp/items/ROMO6"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "RTR reviews n=36",
+       "evidence": "No manufacturing defects reported.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/ROMO6",
+        "https://www.renttherunway.com/pdp/items/ROMO6"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR ROMO6"
+      ],
+      "n": 36,
+      "defect_mentions": {
+       "straps too long": "~25/36",
+       "runs small": "19/33"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs small; straps too long for most.",
+      "sleeve_and_length_options": "Sleeveless.",
+      "closure": "Exposed back zip.",
+      "undergarments": null,
+      "care": null,
+      "weight_or_warmth": null,
+      "alteration": null,
+      "packability": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "Avoid: strap fault reported by most renters."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/ROMO6",
+      "https://www.renttherunway.com/pdp/items/ROMO6"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 2.75,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Mouret's sculpted crepe sheaths are the best-evidenced pieces in this file for cut: sleeves and shoulders draw consistent praise. The cloth is polyester-viscose stretch crepe and sizing runs small on two of three. Buy the Chafford type; avoid strap styles like the Cannock.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 5,
+    "insider_score": 6,
+    "fullprice_score": null,
+    "staying_power": 7,
+    "since_year": 1998,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Heavily rented on RTR (35 to 41 reviews per style); luxury retail not measured.",
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/ROMO8",
+       "https://www.renttherunway.com/pdp/items/ROMO8",
+       "https://www.renttherunway.com/product_reviews/ROMO7",
+       "https://www.renttherunway.com/pdp/items/ROMO7"
+      ]
+     },
+     "insider": {
+      "note": "Galaxy dress fame; reputation.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Not verified.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Sheath signature since mid-2000s (general knowledge).",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score",
+     "fullprice_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 6.23
+   },
+   "red_team": "RTR stock is past-season; current pieces could differ. Rental reviews do not test durability.",
+   "positive_evidence": [
+    "Chafford: 62% true to size (n=37), no defects in 41 reviews",
+    "Sleeve and shoulder cut praised repeatedly",
+    "Sizes to UK 18"
+   ],
+   "confidence": "medium",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.2,
+   "piece_spread": 0.89,
+   "pieces_in_brand_mean": [
+    "Chafford Dress (crepe sheath, cap 'butterfly' sleeves, V-neck)",
+    "Amelin Dress (crepe sheath, butterfly short sleeves, crew neck)",
+    "Cannock Dress (sleeveless V-neck crepe sheath)"
+   ]
+  },
+  {
+   "brand": "Safiyaa",
+   "pieces": [
+    {
+     "name": "Harley caped crepe gown",
+     "why_core": "The caped crepe gown is Safiyaa's signature (capes give arm coverage without sleeves); widely stocked.",
+     "price_usd": 2435,
+     "price_source": "Mytheresa US full $2,435; $1,948 (20% off, final sale) on 2026-12-01",
+     "spec_sheet": {
+      "composition": "92% polyester, 8% elastane; second material 100% polyester",
+      "lining": "not specified",
+      "boning_or_corsetry": "not stated",
+      "closure": "Invisible zip",
+      "made_in": "Lithuania",
+      "length": "Floor-grazing, 62 cm slit",
+      "sleeves": "Sleeveless with floor-sweeping back cape",
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/safiyaa-harley-caped-crepe-gown-pink-p01124142"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "Polyester-elastane crepe.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/safiyaa-harley-caped-crepe-gown-pink-p01124142"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, fitted, non-stretch outer layer loose; model 5'10\" in FR 36.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/safiyaa-harley-caped-crepe-gown-pink-p01124142"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size.",
+      "sleeve_and_length_options": "Cape covers the back and arms partly; floor length.",
+      "closure": "Invisible zip.",
+      "undergarments": "Square neck: ordinary or strapless bra.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": null,
+      "alteration": null,
+      "packability": "Good (polyester).",
+      "where_to_try": "Mytheresa, Harrods; US stockists not verified.",
+      "returns": "Final sale on markdown (Mytheresa).",
+      "caveat": "High slit (62 cm) under the cape."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/safiyaa-harley-caped-crepe-gown-pink-p01124142"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_score_0_5": 3.1,
+     "evidence_flag": null
+    },
+    {
+     "name": "Oria caped stretch-crepe midi",
+     "why_core": "Midi-length cape dress: the same signature in a length for weddings and dinners.",
+     "price_usd": null,
+     "price_source": "Not listed (Harrods out of stock)",
+     "spec_sheet": {
+      "composition": "92% polyester, 8% elastane",
+      "lining": "not mentioned",
+      "boning_or_corsetry": "none",
+      "closure": "Zip",
+      "made_in": "not stated",
+      "length": "Midi; cape to knee",
+      "sleeves": "Sleeveless with cape overlay",
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://harrods.com/en-gb/p/safiyaa-stretch-crepe-cape-oria-midi-dress-000000000007710861"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "Polyester-elastane crepe.",
+       "sources": [
+        "https://harrods.com/en-gb/p/safiyaa-stretch-crepe-cape-oria-midi-dress-000000000007710861"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Harrods: true to size; model UK 8 wears FR 36.",
+       "sources": [
+        "https://harrods.com/en-gb/p/safiyaa-stretch-crepe-cape-oria-midi-dress-000000000007710861"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Harrods fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size.",
+      "sleeve_and_length_options": "Cape overlay; midi.",
+      "closure": "Zip.",
+      "undergarments": null,
+      "care": "Dry clean.",
+      "weight_or_warmth": null,
+      "alteration": null,
+      "packability": "Good.",
+      "where_to_try": "Harrods (London).",
+      "returns": null,
+      "caveat": "Polyester at about $2,000+."
+     },
+     "sources": [
+      "https://harrods.com/en-gb/p/safiyaa-stretch-crepe-cape-oria-midi-dress-000000000007710861"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_score_0_5": 3.1,
+     "evidence_flag": null
+    },
+    {
+     "name": "Beverley strapless satin-chiffon cape gown (boned)",
+     "why_core": "Strapless corseted cape gown: Safiyaa's gala version.",
+     "price_usd": null,
+     "price_source": "Not listed",
+     "spec_sheet": {
+      "composition": "97% polyester, 3% elastane satin chiffon",
+      "lining": "not specified",
+      "boning_or_corsetry": "Internal boned corset",
+      "closure": "Back zip",
+      "made_in": "Turkey",
+      "length": "not specified",
+      "sleeves": "Strapless with cape",
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/gb/en/women/safiyaa-draped-chiffon-cape-gown-pink-p00826208"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "Polyester satin chiffon.",
+       "sources": [
+        "https://www.mytheresa.com/gb/en/women/safiyaa-draped-chiffon-cape-gown-pink-p00826208"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: runs large, size down; cinched waist; sizes FR 34 to 48 (UK 6 to 20).",
+       "sources": [
+        "https://www.mytheresa.com/gb/en/women/safiyaa-draped-chiffon-cape-gown-pink-p00826208"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Internal boned corset. Retailer copy only.",
+       "sources": [
+        "https://www.mytheresa.com/gb/en/women/safiyaa-draped-chiffon-cape-gown-pink-p00826208"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not evidenced within budget.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs large: size down.",
+      "sleeve_and_length_options": "Strapless with cape.",
+      "closure": "Back zip.",
+      "undergarments": "Corset built in.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": null,
+      "alteration": null,
+      "packability": null,
+      "where_to_try": "Mytheresa.",
+      "returns": "Mytheresa: full-price items 30-day free returns; sale items final sale (per Mytheresa pages read 2026-12-01).",
+      "caveat": "Sizes to UK 20, rare at this level."
+     },
+     "sources": [
+      "https://www.mytheresa.com/gb/en/women/safiyaa-draped-chiffon-cape-gown-pink-p00826208"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.03,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Safiyaa's cape gowns solve the arm-coverage problem elegantly and come in sizes to UK 20, but the cloth is polyester-elastane and production is in Lithuania or Turkey. Fit per retailers is mostly true to size.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 6,
+    "fullprice_score": 5,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Stocked at Mytheresa and Harrods; many cape styles.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/safiyaa-harley-caped-crepe-gown-pink-p01124142",
+       "https://harrods.com/en-gb/p/safiyaa-stretch-crepe-cape-oria-midi-dress-000000000007710861"
+      ]
+     },
+     "insider": {
+      "note": "Known for royal and red-carpet cape gowns (reputation).",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "20% off at Mytheresa on 2026-12-01 (holiday sale).",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/safiyaa-harley-caped-crepe-gown-pink-p01124142"
+      ]
+     },
+     "staying_power": {
+      "note": "Cape signature recurs; founding year not verified.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 6.06
+   },
+   "red_team": "No owner reviews found; fabric score is the main drag. Capes are a styling solution, not proof of build quality.",
+   "positive_evidence": [
+    "Cape designs give arm coverage",
+    "Sizes to UK 20",
+    "True to size on two of three"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.08,
+   "piece_spread": 0.07,
+   "pieces_in_brand_mean": [
+    "Harley caped crepe gown",
+    "Oria caped stretch-crepe midi",
+    "Beverley strapless satin-chiffon cape gown (boned)"
+   ]
+  }
+ ]
+}

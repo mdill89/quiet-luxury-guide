@@ -1,0 +1,670 @@
+{
+ "checked_date": "2026-11-30",
+ "fixes": [
+  {
+   "category": "heels",
+   "brand": "Roger Vivier",
+   "old_reference_item": "Belle Vivier suede pump (45mm block heel)",
+   "new_reference_item": "Viv' In The City 85 leather pump, black (Mytheresa P01216685)",
+   "heel_height_mm": 85,
+   "price_usd": 1090,
+   "price_source": "https://www.mytheresa.com/us/en/women/roger-vivier-viv-in-the-city-85-leather-pumps-black-p01216685",
+   "price_note": "Mytheresa US full retail $1,090 (checked 2026-11-30). Size & Fit lists 8.5cm heel at EU 38. Same buckle family as Belle Vivier; the house's in-band pump. Suede version also $1,090; slingback $1,145.",
+   "spec_sheet": {
+    "composition": "upper leather; lining leather; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "smooth leather, animal and tannery not stated",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown beyond leather insole and sole; pin-thin flared stiletto, pointed toe, tonal buckle",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/roger-vivier-viv-in-the-city-85-leather-pumps-black-p01216685"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Smooth leather upper with full leather lining, insole and sole; tannery not named, so not 5.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/roger-vivier-viv-in-the-city-85-leather-pumps-black-p01216685"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed: no shank, counter or heel-attachment detail on retailer or accessible brand page.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner reports for the 85mm Viv' In The City found (PurseForum RV threads checked cover flats and low heels only). Mytheresa lists true to size, which is fit guidance, not comfort evidence.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports found.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence found.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "PurseForum Roger Vivier shoes thread p82",
+     "PurseForum RV comfort/fit thread"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Both threads checked; neither has posts on Viv' In The City pumps (flats only: buckle edge pressing on the instep, patent needing 4-5 wears to break in, RV running about a half size large). Not counted toward this item."
+   },
+   "status_after_fix": "insufficient_evidence",
+   "confidence": "low",
+   "status": "replace",
+   "reason": "Belle Vivier is 45mm, outside the 70-100mm reference band. Viv' In The City 85 is the house's core buckle pump in band, in plain leather, sold at a US retailer. Materials scoreable; other criteria lack evidence, so the entry stays out of rankings until comfort or wear evidence is found."
+  },
+  {
+   "category": "heels",
+   "brand": "Ferragamo",
+   "old_reference_item": "Vara bow pump, calf leather (30mm block heel)",
+   "new_reference_item": "Vara bow pump 70 (Carla 70), kid leather, navy (product code 01L218 795026)",
+   "heel_height_mm": 70,
+   "price_usd": 1090,
+   "price_source": "https://www.ferragamo.com/shop/us/en/women/shoes/pumps/carla-70-20-795026",
+   "price_note": "Ferragamo US brand site full retail $1,090 (checked 2026-11-30); all five colorways $1,090. Heel 7 cm per brand page. Navy is kid leather; black and plum colorways are patent (brand lists 'naplak'), so the kid-leather colorway is the reference. Offered in more than one width.",
+   "spec_sheet": {
+    "composition": "upper kid leather; sole leather; lining and insole not itemized",
+    "recycled_share": "n/a",
+    "fiber_detail": "kid leather (patent 'naplak' on black/plum colorways)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "leather sole; 70mm covered heel; rounded toe; tonal Vara bow with metal buckle; otherwise undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.ferragamo.com/shop/us/en/women/shoes/pumps/carla-70-20-795026",
+     "https://www.ferragamo.com/shop/us/en/women/shoes/vara-shoes/carla-70-20-790800"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Kid leather upper and leather sole stated by the brand; lining not itemized, so the full-leather-lining anchor cannot be confirmed.",
+     "sources": [
+      "https://www.ferragamo.com/shop/us/en/women/shoes/pumps/carla-70-20-795026"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed beyond leather sole.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner reports for the 70mm version found. The existing Zappos/Nordstrom comfort evidence is for the 30mm Vara and does not transfer to a 70mm heel. Brand offers width options (a fit aid, not comfort evidence).",
+     "sources": []
+    },
+    "Durability": {
+     "score": 3.5,
+     "basis": "owner_report (sibling: 30mm Vara, flagged)",
+     "evidence": "Same house, same Vara family and leather-sole build. Zappos 30mm Vara: about 7 of 25 reviews describe long ownership with no sole or heel failures; Nordstrom 30mm Vara (125 reviews, 4.8/5): owners report repeated resoles. PurseForum: recent pairs with glue giving way and fast heel-tip wear. Heel-tip wear will differ at 70mm. Drop to null if sibling evidence is not accepted.",
+     "sources": [
+      "https://www.zappos.com/product/review/7688381",
+      "https://www.nordstrom.com/s/ferragamo-vara-pump-women/5649792?page=2",
+      "https://forum.purseblog.com/threads/do-you-feel-you-are-getting-your-moneys-worth-from-your-ferragamo-shoes.910397/page-2"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "basis": "anecdotal (sibling, flagged)",
+     "evidence": "Brand-level: no defects on Zappos page 1 for the 30mm Vara; two PurseForum quality-decline claims and scuff-prone leather. Not specific to the 70mm pump.",
+     "sources": [
+      "https://www.zappos.com/product/review/7688381",
+      "https://forum.purseblog.com/threads/do-you-feel-you-are-getting-your-moneys-worth-from-your-ferragamo-shoes.910397/page-2"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "Zappos Vara Bow Pump reviews (30mm sibling)",
+     "Nordstrom Vara Pump reviews p2 (30mm sibling, 2012-2021)",
+     "PurseForum Ferragamo value thread p2"
+    ],
+    "n": 48,
+    "defect_mentions": {
+     "glue/sole separation": 2,
+     "fast heel-tip wear": 1,
+     "scuffing": 1,
+     "rubbing/tightness or low toe box": 5,
+     "poor breathability (patent)": 1
+    },
+    "long_term_positive": 9,
+    "long_term_negative": 1,
+    "notes": "All from the 30mm Vara sibling, flagged. No reviews found for the 70mm Vara bow pump (Carla 70)."
+   },
+   "status_after_fix": "provisional (durability and finishing rest on a flagged sibling; insufficient_evidence if sibling evidence is rejected)",
+   "confidence": "low",
+   "status": "replace",
+   "reason": "The 30mm Vara is outside the 70-100mm band. The Vara bow pump on a 70mm heel is the same house icon at reference height, in leather, at US brand retail."
+  },
+  {
+   "category": "heels",
+   "brand": "Reformation",
+   "old_reference_item": "Inez pump, embossed leather (38mm block heel)",
+   "new_reference_item": "Inez High Pump, faux-eel embossed leather (3in / about 76mm heel)",
+   "heel_height_mm": 76,
+   "price_usd": 348,
+   "price_source": "https://www.thereformation.com/products/inez-high-pump/1319512.html",
+   "price_note": "Reformation US full retail $348 (checked 2026-11-30 via WebFetch; site's shoe category is behind a Cloudflare human check, not bypassed). Heel 3 in. Same Inez family as the old reference. No smooth-leather Reformation pump in band could be verified because the category page was blocked.",
+   "spec_sheet": {
+    "composition": "upper leather with faux-eel embossed finish; lining, insole and sole not itemized",
+    "recycled_share": "n/a",
+    "fiber_detail": "embossed leather (embossing usually means a corrected surface); brand says traceable leather",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Brazil (most recent run; brand notes some stock may be made elsewhere)",
+    "construction": "unknown; square toe, center seam, high vamp",
+    "disclosure": 2,
+    "sources": [
+     "https://www.thereformation.com/products/inez-high-pump/1319512.html"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Embossed (likely corrected-grain) leather upper; lining and insole not stated.",
+     "sources": [
+      "https://www.thereformation.com/products/inez-high-pump/1319512.html"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": null,
+     "basis": null,
+     "evidence": "Zoe Report editors tested only the low-heel Inez Pump and Inez Heeled Mule (comfortable after break-in); the article does not cover the 3in High Pump, so it does not transfer. No customer reviews on the product page.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "The Zoe Report Inez fitting room (2026), sibling styles only",
+     "Reformation product page (no reviews)"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Editorial tests cover the low Inez only; not counted toward the High Pump."
+   },
+   "status_after_fix": "insufficient_evidence",
+   "confidence": "low",
+   "status": "replace",
+   "reason": "The 38mm Inez is outside the band. The Inez High Pump is the brand's in-band pump in the same core family, in leather. Evidence is thin; the entry stays out of rankings until reviews appear."
+  },
+  {
+   "category": "heels",
+   "brand": "Aeyde",
+   "old_reference_item": "Corinne leather kitten-heel pump (35mm)",
+   "new_reference_item": null,
+   "price_usd": null,
+   "price_source": null,
+   "spec_sheet": null,
+   "criteria": null,
+   "review_sample": null,
+   "status": "exclude",
+   "reason": "No core leather pump in 70-100mm found. Aeyde's current pump range on its own site is low-heeled: Clara is a kitten heel, Judi a low block heel, Helia a low-cut pump, Calea a wedge; Net-a-Porter US lists Cari at 35mm. Mytheresa US's Aeyde high-heel pump category was empty. A search title pointed to a Farfetch 'aeyde 80mm pointed toe leather pumps' listing, but the URL now resolves to a generic listing without it; unverifiable and apparently discontinued. Exclude from heels.",
+   "evidence_sources": [
+    "https://www.aeyde.com/collections/pumps",
+    "https://www.aeyde.com/products/clara-black-nappa",
+    "https://www.aeyde.com/products/judi-black-nappa",
+    "https://www.net-a-porter.com/en-us/shop/product/aeyde/shoes/mid-heel/cari-leather-pumps/46376663162976802",
+    "https://www.mytheresa.com/us/en/women/designers/aeyde/shoes/pumps/high-heel-pumps"
+   ]
+  },
+  {
+   "category": "boots",
+   "brand": "Loro Piana",
+   "old_reference_item": "Open Walk ankle boot, beaver-fur lined (FAG3602), $2,950",
+   "new_reference_item": "Open Walk Ankle Boot, suede, calfskin-lined (FAE9959)",
+   "price_usd": 1250,
+   "price_source": "https://us.loropiana.com/en/shoes/woman/white-sole/open-walk-ankle-boot-FAE9959_W948.html",
+   "price_note": "Loro Piana US brand site full retail $1,250 (checked 2026-11-30); five FAE9959 colorways at $1,250 vs $2,950 for the fur-lined FAG3602. Alternative noted, not chosen: Horseriding Ankle Boot, smooth calfskin Chelsea-style, $1,900, but it belongs to a seasonal capsule (Loro Highlands), not the core line.",
+   "spec_sheet": {
+    "composition": "upper 100% suede; lining 100% calfskin (nappa per copy); sole 100% rubber; insole not stated",
+    "recycled_share": "n/a",
+    "fiber_detail": "suede, grade not stated (sibling Walk and Walk ankle boot is labelled suede calf split)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "slip-on with patented elastic opening under the tongue; flat light rubber sole; sole attachment not stated",
+    "disclosure": 2,
+    "sources": [
+     "https://us.loropiana.com/en/shoes/woman/white-sole/open-walk-ankle-boot-FAE9959_W948.html",
+     "https://us.loropiana.com/en/c/shoes/woman/boots-and-ankle-boots"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Full calfskin lining now (replacing fur), but the suede's grade is unstated and the brand's cheaper sibling uses split suede, so top grade cannot be assumed. Same score as the old entry.",
+     "sources": [
+      "https://us.loropiana.com/en/shoes/woman/white-sole/open-walk-ankle-boot-FAE9959_W948.html",
+      "https://us.loropiana.com/en/shoes/woman/boots-and-ankle-boots/walk-and-walk-ankle-boot-FSW0517_H16N.html"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Sole attachment undisclosed. Proxies conflict: an Italian repair shop (Maestri Ciccone) advertises Open Walk sole replacement, while a Styleforum reply (hearsay) says the Walk soles cannot be resoled. Not scored.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only one owner report, for the men's Walk shoe sibling: over two years of regular use with no failure. One report is too thin to score.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Brand page shows an aggregate 4.6/5 rating with no review text or count (brand-moderated); not usable alone.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "Styleforum 'Loro Piana walking shoes' thread (3 posts, sibling)",
+     "Maestri Ciccone repair blog",
+     "LP US product page rating (moderated)"
+    ],
+    "n": 2,
+    "defect_mentions": {
+     "not resoleable (claim)": 1
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "Anecdotal; men's Walk sibling. Reddit and other searches found no women's Open Walk wear reports."
+   },
+   "status_after_fix": "insufficient_evidence",
+   "confidence": "low",
+   "status": "replace",
+   "reason": "The fur-lined variant is a seasonal luxury option at more than double the price; the leather-lined suede Open Walk is the core version of the brand's signature boot. Note it is a slip-on desert-style boot, not strictly Chelsea or lace-up; LP's only smooth-leather Chelsea-type ankle boot is a capsule item."
+  },
+  {
+   "category": "boots",
+   "brand": "Hermès",
+   "old_reference_item": "Jumping boot (knee-high riding boot), $3,175 TRR est. retail",
+   "new_reference_item": "Neo ankle boot, black calfskin, Kelly turn-lock strap, flat stacked heel",
+   "price_usd": 2275,
+   "price_source": "https://www.therealreal.com/products/women/shoes/boots/hermes-neo-leather-boots-xteck",
+   "price_note": "Approximate. hermes.com US returned a Cloudflare block (not bypassed), so no brand US price could be read. $2,275 is The RealReal's estimated retail on current Neo listings (others show $2,220). Not a verified current full retail, and whether Neo is still in the current line could not be confirmed (search snippets of hermes.com US list Niki, Nomade, Jaimy, Mateo, Maureen 70 and Licol 70 ankle boots; Neo not seen). Hermès Saint Germain ankle boot is an alternative (TRR est. retail $2,330-2,360).",
+   "spec_sheet": {
+    "composition": "upper calfskin; lining not stated; sole leather with stacked heel (Fashionphile listing; TRR sole photo shows leather sole)",
+    "recycled_share": "n/a",
+    "fiber_detail": "calfskin (resale listing wording 'fine calfskin'); tannery not stated",
+    "mill": "unknown",
+    "weight_spec": "heel about 0.75-1.25 in (resale measurements)",
+    "made_in": "unknown (brand page blocked)",
+    "construction": "leather sole; stitching or welt type not verifiable at listing resolution",
+    "disclosure": 0,
+    "sources": [
+     "https://www.therealreal.com/products/women/shoes/boots/hermes-neo-leather-boots-xteck",
+     "https://www.fashionphile.com/products/hermes-calfskin-neo-ankle-boots-37-black-1419270",
+     "https://www.therealreal.com/designers/hermes/women/shoes/boots/ankle-boots"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3.5,
+     "basis": "proxy (resale listings)",
+     "evidence": "Calfskin upper and leather sole per two resale listings; lining and tannery unknown. Brand spec unavailable, so not above 3.5.",
+     "sources": [
+      "https://www.fashionphile.com/products/hermes-calfskin-neo-ankle-boots-37-black-1419270",
+      "https://www.therealreal.com/products/women/shoes/boots/hermes-neo-leather-boots-xteck"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Leather sole visible, but welt/Blake/cemented not determinable; brand page blocked.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only resale condition notes (one pair 'Good' with heavy sole wear and toe creasing; one 'Excellent' with creases and faint scuffs). Ages unknown; not systematic.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner comfort reports accessible (PurseForum Hermès boot threads blocked by Cloudflare). TRR notes Hermès boots run about a half size small (fit note only).",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "review_sample": {
+    "sources": [
+     "TRR Neo listings (6)",
+     "Fashionphile Neo listing"
+    ],
+    "n": 2,
+    "defect_mentions": {
+     "sole wear": 1,
+     "creasing/scuffs": 2
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Resale condition notes only; PurseForum threads on Neo returned Cloudflare blocks."
+   },
+   "resale_retention_pct": 32.4,
+   "resale_source": "TRR Neo listings, current asking vs est. retail: $485/$2,275, $675/$2,275, $716/$2,275, $740/$2,220, $756/$2,220, $1,116/$2,220 -> 21-50%, median 32.4%. https://www.therealreal.com/designers/hermes/women/shoes/boots/ankle-boots",
+   "status_after_fix": "insufficient_evidence",
+   "confidence": "low",
+   "status": "replace",
+   "reason": "Jumping (knee-high) is the house riding icon, but the reference spec asks for the core leather ankle boot unless the knee boot is the brand's icon in this category; the brief directs replacement. Neo is Hermès' long-running flat calfskin ankle boot and the most-listed Hermès ankle boot on resale. Evidence is resale-only because hermes.com and PurseForum block automated access."
+  },
+  {
+   "category": "boots",
+   "brand": "Prada",
+   "old_reference_item": "Monolith leather ankle boots with nylon pouch (lace-up combat, Mytheresa P01218731), $1,990",
+   "new_reference_item": "Monolith brushed leather Chelsea boots, black (1T256N_B4L_F0002_F_G055)",
+   "price_usd": 1650,
+   "price_source": "https://www.prada.com/us/en/p/monolith-brushed-leather-chelsea-boots/1T256N_B4L_F0002_F_G055",
+   "price_note": "Prada US brand site full retail $1,650 (checked 2026-11-30).",
+   "spec_sheet": {
+    "composition": "upper brushed calfskin (main material calfskin); lining leather; removable leather-covered insole; sole rubber, 55mm lug",
+    "recycled_share": "n/a",
+    "fiber_detail": "brushed (spazzolato) calfskin: a polished, finished surface",
+    "mill": "unknown",
+    "weight_spec": "boot leg 16 cm; sole 55 mm",
+    "made_in": "brand US page says 'Imported'; Mytheresa lists Monolith siblings as Made in Italy",
+    "construction": "elastic side gussets, pull tab, enamel triangle logo; sole attachment not stated",
+    "disclosure": 1,
+    "sources": [
+     "https://www.prada.com/us/en/p/monolith-brushed-leather-chelsea-boots/1T256N_B4L_F0002_F_G055"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Brushed calfskin is a heavily finished, coated-look surface (corrected/coated gate -> max 3); leather lining and leather-covered insole stated.",
+     "sources": [
+      "https://www.prada.com/us/en/p/monolith-brushed-leather-chelsea-boots/1T256N_B4L_F0002_F_G055"
+     ]
+    },
+    "Construction": {
+     "score": 2,
+     "basis": "owner_report (Monolith-family teardown, flagged)",
+     "evidence": "r/goodyearwelt owner teardown of a Prada Monolith-family boot: upper glued to the lug sole, no stitched construction, so a delaminated sole ends the boot. Brand page gives no construction detail for this SKU; flagged because the teardown model may not be this exact Chelsea.",
+     "sources": [
+      "https://lr.sudovanilla.org/r/goodyearwelt/comments/zyjpp3/what_youre_paying_for_with_designer_boots_prada"
+     ]
+    },
+    "Durability": {
+     "score": 2.5,
+     "basis": "anecdotal (family)",
+     "evidence": "Teardown owner: soft lug sole wears fast and the lug pattern crushes within a few wears. PurseForum: one two-year owner positive, one reports easy scuffing.",
+     "sources": [
+      "https://lr.sudovanilla.org/r/goodyearwelt/comments/zyjpp3/what_youre_paying_for_with_designer_boots_prada",
+      "https://forum.purseblog.com/threads/prada-boots-yes-no.1038658/page-2"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 4,
+     "basis": "anecdotal (family)",
+     "evidence": "PurseForum owners call Monolith boots light and wearable all day; sizing reports conflict.",
+     "sources": [
+      "https://forum.purseblog.com/threads/prada-boots-yes-no.1038658/page-2"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not mined; no QC reports specific to the Chelsea found.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Brushed (coated-finish) leather -> Upper max 3",
+    "Cemented construction (family teardown) -> Construction scored 2"
+   ],
+   "review_sample": {
+    "sources": [
+     "r/goodyearwelt Prada teardown (mirror)",
+     "PurseForum 'Prada Boots - Yes/No?' p.2"
+    ],
+    "n": 5,
+    "defect_mentions": {
+     "fast sole wear": 1,
+     "scuffing": 1,
+     "glued construction": 1
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 1,
+    "notes": "Same sources as the old entry; they cover the Monolith family, not only the pouch boot. Anecdotal."
+   },
+   "status_after_fix": "verified (construction evidence is family-level and flagged)",
+   "confidence": "low",
+   "status": "replace",
+   "reason": "The pouch combat boot is a mixed-material (recycled nylon pouch, fabric trim) lace-up with buckle on a platform lug, a fashion variant rather than the core ankle boot. The all-leather Monolith brushed-leather Chelsea is the plain core version of the same sole platform and is priced at Prada US. Monolith pouch boot not kept."
+  },
+  {
+   "category": "coats",
+   "brand": "Brunello Cucinelli",
+   "old_reference_item": "Hand-crafted coat in virgin wool and cashmere double cloth with monili (252MD5329893), $9,400 (CHF 7,900 incl. Swiss VAT x 1.190)",
+   "new_reference_item": "Hand-crafted coat in virgin wool and cashmere double cloth with monili (252MD5329893), unchanged item; price corrected",
+   "price_usd": 8697,
+   "price_source": "https://shop.brunellocucinelli.com/en-ch/women/ready-to-wear/coats-jackets/handcrafted-coat-252MD5329893C017.html",
+   "price_note": "No US price found. Brand en-us URL for 252MD5329893 (C01702) redirects to New Arrivals and the en-us women's coats category shows 0 products; no Mytheresa US, Net-a-Porter US, Bergdorf, Saks or Neiman listing for this coat surfaced. Converted net of Swiss VAT: CHF 7,900 / 1.081 = CHF 7308.05; x 1.190 USD/CHF (rate derived from ECB reference rates of 2026-11-30, as in coats.json) = $8696.58, rounded $8697. Closest US-retail siblings were rejected as price proxies because their cloth differs: Mytheresa US herringbone DB coat $8,600 is 87% wool/11% polyester/2% alpaca; alpaca-blend DB coat $7,500 contains polyamide; Net-a-Porter US belted wool-cashmere boucle coat lists $8,200 original but is sold out and marked down 60%.",
+   "spec_sheet": "unchanged (see coats.json and additions/brunello_coat_check.json)",
+   "criteria": {
+    "Cloth": {
+     "score": 3.5,
+     "note": "unchanged, per brunello_coat_check.json"
+    },
+    "Construction": {
+     "score": 3.5,
+     "note": "unchanged (unverified-claim cap), per brunello_coat_check.json"
+    },
+    "Durability": {
+     "score": 3.0,
+     "note": "unchanged, low confidence, per brunello_coat_check.json"
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "note": "unchanged"
+    }
+   },
+   "review_sample": "unchanged (see additions/brunello_coat_check.json)",
+   "price_check_sources": [
+    "https://shop.brunellocucinelli.com/en-us/handcraftedcoat-252MD5329893C01702.html",
+    "https://shop.brunellocucinelli.com/en-us/women/ready-to-wear/coats-jackets/",
+    "https://www.mytheresa.com/us/en/women/designers/brunello-cucinelli/clothing/coats",
+    "https://www.mytheresa.com/us/en/women/brunello-cucinelli-herringbone-wool-blend-coat-brown-p01210503",
+    "https://www.net-a-porter.com/en-us/shop/product/brunello-cucinelli/clothing/long/belted-wool-and-cashmere-blend-boucle-coat/46376663162898515"
+   ],
+   "status": "replace",
+   "reason": "Price-only fix. The old $9,400 included 8.1% Swiss VAT, which US list prices exclude. New price $8697 is the ex-VAT conversion, stated as a conversion rather than a US list price; actual US retail, if the coat is sold in the US, is unknown."
+  }
+ ],
+ "flags": [
+  {
+   "category": "heels",
+   "brand": "Larroudé",
+   "issue": "heel below band",
+   "detail": "Ines pump heel 2.5 in (about 64mm), below 70mm. Check for a 70-100mm Larroudé leather pump or exclude.",
+   "severity": "high"
+  },
+  {
+   "category": "heels",
+   "brand": "Chanel",
+   "issue": "heel height unknown",
+   "detail": "heels.json records height as unknown (brand page garbled). Verify the reference's heel is 70-100mm or re-reference/exclude.",
+   "severity": "high"
+  },
+  {
+   "category": "heels",
+   "brand": "Steve Madden",
+   "issue": "heel height unknown",
+   "detail": "Noir pump height not retrieved; verify it is within 70-100mm.",
+   "severity": "medium"
+  },
+  {
+   "category": "heels",
+   "brand": "Dior",
+   "issue": "non-leather upper",
+   "detail": "J'Adior reference upper is embroidered cotton with lambskin trim; spec is a core leather pump. Height (100mm) is in band.",
+   "severity": "medium"
+  },
+  {
+   "category": "heels",
+   "brand": "Valentino Garavani",
+   "issue": "embellished, ankle strap",
+   "detail": "Rockstud 100 has a studded ankle strap; in band (100mm, at top edge) but not a plain pump.",
+   "severity": "low"
+  },
+  {
+   "category": "heels",
+   "brand": "Hermès",
+   "issue": "materials unverified",
+   "detail": "Nicoletta 70 is in band (bottom edge) but materials were not retrieved (brand site blocks automated access).",
+   "severity": "low"
+  },
+  {
+   "category": "heels",
+   "brand": "Chanel, Saint Laurent, Miu Miu, Amina Muaddi, Paris Texas, Loewe, Dior",
+   "issue": "slingback rather than closed pump",
+   "detail": "All in band except Chanel (unknown). Open heel affects fit and comfort comparisons with closed pumps; acceptable if slingback is the house's core pump, otherwise consider closed-back siblings.",
+   "severity": "low"
+  },
+  {
+   "category": "heels",
+   "brand": "Manolo Blahnik, Amina Muaddi, Paris Texas, Loewe, Hermès (70mm); Valentino Garavani, Dior, Schutz (100mm)",
+   "issue": "at band edge",
+   "detail": "Within 70-100mm, no action needed.",
+   "severity": "info"
+  },
+  {
+   "category": "boots",
+   "brand": "Saint Laurent",
+   "issue": "heeled fashion boot",
+   "detail": "Dylan Chelsea has a 95mm heel; spec is a core leather ankle boot (Chelsea or lace-up). Consider a flat or low-heel SL Chelsea if one exists.",
+   "severity": "medium"
+  },
+  {
+   "category": "boots",
+   "brand": "Christian Louboutin",
+   "issue": "heeled fashion boot",
+   "detail": "La Pigalle 100mm stiletto ankle boot with fabric insole; not a Chelsea or lace-up.",
+   "severity": "medium"
+  },
+  {
+   "category": "boots",
+   "brand": "Gianvito Rossi",
+   "issue": "heeled side-zip boot",
+   "detail": "Sofia 70mm heeled side-zip ankle boot; heel-led brand, so acceptable only as its core boot; note in comparisons.",
+   "severity": "low"
+  },
+  {
+   "category": "boots",
+   "brand": "The Row, Khaite, Toteme, Paris Texas, By Far, Chloé",
+   "issue": "side-zip or buckle style, not Chelsea or lace-up",
+   "detail": "Plain leather ankle boots but not the Chelsea/lace-up form named in the spec; acceptable as each brand's core ankle boot, flag for comparability. Chloé Susanna is studded and buckled (embellished).",
+   "severity": "low"
+  },
+  {
+   "category": "boots",
+   "brand": "Brunello Cucinelli",
+   "issue": "embellished reference",
+   "detail": "Monili Chelsea carries monili beading at the heel; a plain BC leather Chelsea would match the spec better if available.",
+   "severity": "low"
+  },
+  {
+   "category": "boots",
+   "brand": "Frye, Isabel Marant",
+   "issue": "non-Chelsea/lace-up icon styles",
+   "detail": "Frye Harness (engineer) and Isabel Marant Dicker (slouchy, 55mm heel) are brand icons but not Chelsea or lace-up.",
+   "severity": "low"
+  },
+  {
+   "category": "boots",
+   "brand": "Celine, Isabel Marant, Clarks Originals",
+   "issue": "suede upper",
+   "detail": "Allowed by spec (note suede), but suede vs smooth leather affects Upper and Durability comparisons.",
+   "severity": "info"
+  },
+  {
+   "category": "boots",
+   "brand": "Stuart Weitzman",
+   "issue": "knee boot",
+   "detail": "5050 over-the-knee is the brand's icon, which the spec permits; no change. Unlike Hermès Jumping, which the brief directed to an ankle boot.",
+   "severity": "info"
+  },
+  {
+   "category": "boots",
+   "brand": "other boots entries",
+   "issue": "fur/shearling lining or nylon/mixed upper",
+   "detail": "Checked all 31 entries: no other reference is fur- or shearling-lined, and no other has a nylon or textile upper component. Non-leather linings already recorded: Sam Edelman (synthetic), Dr. Martens (75% textile), Toteme (fabric), Stuart Weitzman sibling bootie (leather and textile).",
+   "severity": "info"
+  }
+ ],
+ "method_notes": "WebSearch calls used: 16 of the shared 30. hermes.com, purseforum (Hermès threads) and thereformation.com category pages returned Cloudflare blocks or human checks; none were bypassed. Prices are US full retail unless stated; sibling evidence is flagged in basis fields. No existing research files were modified."
+}

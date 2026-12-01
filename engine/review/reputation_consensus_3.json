@@ -1,0 +1,271 @@
+{
+ "_meta": {
+  "reviewer": "independent blind reviewer, women's lens",
+  "date": "2026-12-01",
+  "search_calls_used": 16,
+  "scale": "same scale as reputation_consensus_2.json and reputation_flats_womens.json; existing tiers for Gucci, Jimmy Choo (boots) and The Row (ballet flats) kept unchanged",
+  "notes": "Source coverage this pass was thin for several brands (Santoni, Ferragamo, Tod's, Roger Vivier boots; Tom Ford heels; Akris, Armani, Herrera, Oscar day dresses; Brunello Cucinelli loafers). Where a reason says reviewer judgment, the tier rests on general market standing, not a retrieved source. Treat these as lower-confidence priors. No heels consensus file exists, so heel tiers use the boots/flats scale: top = category reference house."
+ },
+ "boots": {
+  "brands": {
+   "Manolo Blahnik": {
+    "tier": "strong",
+    "reason": "Editors pick its block-heel knee boots and rate the house among the most beautiful shoemakers; boots are a secondary line to its pumps, so not the reference Gianvito Rossi is.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/designer-shoe-brands-list",
+     "https://www.aol.com/khaite-row-shop-fall-best-202600083.html"
+    ]
+   },
+   "Roger Vivier": {
+    "tier": "middle",
+    "reason": "Respected heritage house praised for comfortable heels, but its reference pieces are the buckle flat and pump; boots carry little separate reputation.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/designer-shoe-brands-list"
+    ]
+   },
+   "Chanel": {
+    "tier": "strong",
+    "reason": "Quilted combat and CC boots are a recurring buy for this client with deep resale demand; caveat: priced on the name and the logo is visible. Owner evidence on long-term wear was thin this pass.",
+    "sources": [
+     "https://forum.purseblog.com/threads/chanel-combat-boots-comeback.1039221/",
+     "https://www.fashionphile.com/products/chanel-shiny-calfskin-quilted-lace-up-combat-boots-355-black-1433642"
+    ]
+   },
+   "Ferragamo": {
+    "tier": "middle",
+    "reason": "Heritage maker with solid Italian construction, but women's buyers go to it for the Vara flat, not boots; not cited in boot consensus found.",
+    "sources": [
+     "reviewer judgment; no brand-specific source found within the 16-search cap"
+    ]
+   },
+   "Aquatalia": {
+    "tier": "middle",
+    "reason": "Owners praise waterproof boots that last through years of slush and call them worth it, with fit caveats (runs small, wide shaft); a practical premium brand, not a luxury reference, like Stuart Weitzman.",
+    "sources": [
+     "https://youlookfab.com/welookfab/topic/review-aquatalia-cambria-waterproof-riding-boot%E2%80%A6",
+     "https://forum.purseblog.com/threads/i-need-help-deciding-between-aquatalia-and-many-brands-of-over-the-knee-boots.1001811/"
+    ]
+   },
+   "Santoni": {
+    "tier": "middle",
+    "reason": "Top-flight men's maker with a small women's line that does not show up in women's editor or forum boot consensus. Build note: hand-finished, often welted, among the best-built here.",
+    "sources": [
+     "reviewer judgment; no brand-specific source found within the 16-search cap"
+    ]
+   },
+   "Tod's": {
+    "tier": "middle",
+    "reason": "Its women's reputation rests on the Gommino and loafers; boots are well made and comfortable but not a category reference.",
+    "sources": [
+     "reviewer judgment; no brand-specific source found within the 16-search cap"
+    ]
+   },
+   "Gucci": {
+    "tier": "middle",
+    "reason": "Unchanged from consensus 2: Horsebit boots are desirable but priced for the logo; quality decent, not exceptional.",
+    "sources": [
+     "review/reputation_consensus_2.json"
+    ]
+   },
+   "Jimmy Choo": {
+    "tier": "middle",
+    "reason": "Unchanged from consensus 2: editors like the fit of its event boots (e.g. Karter knee boot), but it is a glamour house trading partly on name.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/designer-shoe-brands-list",
+     "review/reputation_consensus_2.json"
+    ]
+   }
+  }
+ },
+ "heels": {
+  "brands": {
+   "Tom Ford": {
+    "tier": "middle",
+    "reason": "Padlock pump sits among the market's classic designer pumps, but editors and owners almost never name Tom Ford for comfort or longevity; very high price, thin resale.",
+    "sources": [
+     "https://www.purseblog.com/guides/classic-shoes-price-heel-height-guide/",
+     "https://www.mytheresa.com/en-us/tom-ford-padlock-leather-pumps-1749238.html"
+    ]
+   },
+   "Malone Souliers": {
+    "tier": "middle",
+    "reason": "Editor-favorite London label seen on red carpets; its Maureen mule appears on comfortable-luxury-heel lists for a cushioned, arch-supporting footbed. Young house, short track record.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/designer-shoe-brands-list",
+     "https://designdash.com/design/from-hangisi-to-oasis-the-most-comfortable-luxury-heels"
+    ]
+   },
+   "Casadei": {
+    "tier": "middle",
+    "reason": "The Blade pump is a recognised classic, steel-reinforced and engineered to be walkable at 11cm, but the house is glamour-stiletto led and not a quiet-luxury reference.",
+    "sources": [
+     "https://www.purseblog.com/guides/classic-shoes-price-heel-height-guide/",
+     "https://www.whowhatwear.com/casadei-blade-shoes"
+    ]
+   }
+  }
+ },
+ "dresses_evening": {
+  "brands": {
+   "Giorgio Armani": {
+    "tier": "strong",
+    "reason": "Armani (Privé plus mainline) is the most-worn label on major red carpets in a multi-year count; understated column and beaded pieces suit this buyer. Top-tier craft sits mostly in Privé couture, so the RTW evening line is held at strong.",
+    "sources": [
+     "https://www.refinery29.com/en-us/designer-red-carpet-dresses"
+    ]
+   },
+   "Monique Lhuillier": {
+    "tier": "strong",
+    "reason": "An American gala and bridal specialist with romantic, well-built gowns; less of a society-ball reference than Oscar or Herrera.",
+    "sources": [
+     "https://www.modaoperandi.com/women/p/monique-lhuillier/strapless-column-gown/704945",
+     "reviewer judgment; no brand-specific source found within the 16-search cap"
+    ]
+   },
+   "Naeem Khan": {
+    "tier": "strong",
+    "reason": "Known for heavy hand embroidery and beading, worn by first ladies at state dinners; prices are high and the look is ornate.",
+    "sources": [
+     "https://6abc.com/archive/7138327",
+     "https://www.huffpost.com/entry/michelle-obama-germany-state-dinner_n_872880"
+    ]
+   },
+   "Elie Saab": {
+    "tier": "strong",
+    "reason": "A red-carpet staple, among the ten most-worn labels, with real couture-level embroidery; the look is glamorous and embellished rather than quiet.",
+    "sources": [
+     "https://www.refinery29.com/en-us/designer-red-carpet-dresses",
+     "https://www.thenationalnews.com/lifestyle/fashion/elie-saab-s-51-greatest-red-carpet-gowns-of-all-time-in-pictures-1.876654"
+    ]
+   },
+   "Akris": {
+    "tier": "middle",
+    "reason": "Superb fabrics and make, but evening is a secondary category for a house buyers know for day dressing; not where women shop for gowns.",
+    "sources": [
+     "https://umbrex.com/resources/fashion-brand-profiles/akris/",
+     "reviewer judgment; no brand-specific source found within the 16-search cap"
+    ]
+   }
+  }
+ },
+ "dresses_day": {
+  "brands": {
+   "Akris": {
+    "tier": "top",
+    "reason": "St. Gallen house whose double-face wool and precise cuts make it the quiet-luxury day-dress reference for professional women, on the same level as Cucinelli and Loro Piana; low logo, long wear.",
+    "sources": [
+     "https://fashionmuseum.fitnyc.edu/people/5039/akris",
+     "https://pamperherself.substack.com/p/akris-switzerlands-century-old-st",
+     "https://us.akris.com/pages/double-face-luxury-fabric"
+    ]
+   },
+   "Giorgio Armani": {
+    "tier": "strong",
+    "reason": "Fluid tailoring in excellent fabrics that wears for years; day dresses are secondary to its jackets and trousers.",
+    "sources": [
+     "reviewer judgment; no brand-specific source found within the 16-search cap"
+    ]
+   },
+   "Chanel": {
+    "tier": "strong",
+    "reason": "Couture-house make and strong resale; the house's day reference is the tweed jacket rather than the dress, and pricing is extreme.",
+    "sources": [
+     "reviewer judgment; no brand-specific source found within the 16-search cap"
+    ]
+   },
+   "Emilia Wickstead": {
+    "tier": "strong",
+    "reason": "Editors call her dresses beautifully crafted and substantial enough to last, with price matching the work; a London reference for structured, modest day dressing.",
+    "sources": [
+     "https://www.whowhatwear.com/best-investment-dresses",
+     "https://www.apartstyle.com/post/brands-like-emilia-wickstead"
+    ]
+   },
+   "Carolina Herrera": {
+    "tier": "strong",
+    "reason": "Ladylike day dresses with good make; evening is the house's reference category, day is secondary.",
+    "sources": [
+     "reviewer judgment; no brand-specific source found within the 16-search cap"
+    ]
+   },
+   "Oscar de la Renta": {
+    "tier": "strong",
+    "reason": "Well-built day and cocktail dresses for this buyer; the top reputation belongs to its evening gowns.",
+    "sources": [
+     "reviewer judgment; no brand-specific source found within the 16-search cap"
+    ]
+   }
+  }
+ },
+ "loafers": {
+  "brands": {
+   "Celine": {
+    "tier": "middle",
+    "reason": "Luco and Margaret loafers in polished bull leather get editor coverage and need some breaking in; styling is lug-sole and logo trend-led, not a loafer benchmark.",
+    "sources": [
+     "https://www.pursebop.com/luxury-loafers-that-fit-your-life-and-your-feet",
+     "https://www.aol.com/17-best-designer-loafers-brogues-154300479.html"
+    ]
+   },
+   "Dior": {
+    "tier": "middle",
+    "reason": "Boy/Code loafers use glossy brushed calfskin but run small and get a middling fit rating; logo-led and not in women's loafer consensus lists.",
+    "sources": [
+     "https://www.pursebop.com/luxury-loafers-that-fit-your-life-and-your-feet"
+    ]
+   },
+   "Loewe": {
+    "tier": "middle",
+    "reason": "Editors describe its loafers as an insider pick, but styles change (Blaze, Campo, kitten-heel penny) and none is a category reference.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-loafers",
+     "https://www.aol.com/17-best-designer-loafers-brogues-154300479.html",
+     "https://www.pursebop.com/luxury-loafers-that-fit-your-life-and-your-feet"
+    ]
+   },
+   "Brunello Cucinelli": {
+    "tier": "strong",
+    "reason": "The house's materials and finishing suit this buyer exactly, as in boots; loafers are secondary for the brand and little loafer-specific owner evidence surfaced.",
+    "sources": [
+     "reviewer judgment; no brand-specific source found within the 16-search cap"
+    ]
+   }
+  }
+ },
+ "ballet_flats": {
+  "brands": {
+   "The Row": {
+    "tier": "strong",
+    "reason": "Unchanged from flats consensus: ballet, Mary Jane and Awar flats are quiet-luxury editor staples that will not date.",
+    "sources": [
+     "https://whowhatwear.com/fashion/shoes/designer-flat-shoes",
+     "review/reputation_flats_womens.json"
+    ]
+   },
+   "Maison Margiela": {
+    "tier": "middle",
+    "reason": "The Tabi ballerina is a cult fashion icon, but the split toe is polarising, owner comfort and durability rate only moderate, and it is not a quiet-luxury classic.",
+    "sources": [
+     "https://whowhatwear.com/fashion/shoes/designer-flat-shoes",
+     "https://luxurylondon.co.uk/style/best-ballet-flats-for-women/",
+     "https://solefeed.com/guide/maison-margiela/tabi-ballet-flat"
+    ]
+   },
+   "Porselli": {
+    "tier": "strong",
+    "reason": "Milan maker since 1919 of La Scala's pointe shoes; an insider favorite for the authentic ballerina, like Le Monde Beryl. Build note: handmade, nappa upper and leather sole with a nailed heel; no half sizes; scarce outside Italy and Alex Mill collabs.",
+    "sources": [
+     "https://ensoie.com/en/product/73",
+     "https://www.alexmill.com/collections/made-in-italy-ballet-flats"
+    ]
+   },
+   "Loewe": {
+    "tier": "middle",
+    "reason": "Appears in editor flat lists mainly through Paula's Ibiza raffia Mary Janes; nice seasonal pieces, not a ballet-flat reference.",
+    "sources": [
+     "https://luxurylondon.co.uk/style/best-ballet-flats-for-women/"
+    ]
+   }
+  }
+ }
+}

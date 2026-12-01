@@ -1,0 +1,468 @@
+[
+ {
+  "cat": "coats",
+  "b": "Theory",
+  "n": "Topcoat in Double-Face Wool-Cashmere",
+  "url": null,
+  "known": {
+   "Fit notes": "True to size.",
+   "Length": "Mid-thigh."
+  }
+ },
+ {
+  "cat": "coats",
+  "b": "Mackage",
+  "n": "Mai double-face wool wrap coat (MAI-CN)",
+  "url": "https://www.mackage.com/products/mai-cn",
+  "only": "sleeve_cm"
+ },
+ {
+  "cat": "coats",
+  "b": "Mackage",
+  "n": "Kay down coat (non-fur hood)",
+  "url": "https://Backcountry.com/mackage-kay-non-fur-down-jacket-womens-mckb00p",
+  "known": {
+   "Fit notes": "Slim; size up one for sweaters.",
+   "Length": "Knee, 35 in center back."
+  }
+ },
+ {
+  "cat": "coats",
+  "b": "Stella McCartney",
+  "n": "Double-faced belted coat, camel",
+  "url": "https://www.stellamccartney.com/us/en/women/fall-2025-collection/double-faced-belted-coat-660128SPB052745.html",
+  "known": {
+   "Fit notes": "True to size, straight; Italian sizing (model 180 cm in 40)."
+  }
+ },
+ {
+  "cat": "coats",
+  "b": "Stella McCartney",
+  "n": "Double-breasted brushed wool coat, brown",
+  "url": "https://www.stellamccartney.com/us/en/women/ready-to-wear/double-breasted-brushed-wool-coat-6644903GU7652007.html",
+  "known": {
+   "Fit notes": "Regular, true to size."
+  }
+ },
+ {
+  "cat": "coats",
+  "b": "The Frankie Shop",
+  "n": "Gaia oversized double-breasted wool-blend coat",
+  "url": "https://www.mytheresa.com/us/en/women/the-frankie-shop-gaia-oversized-wool-blend-coat-black-p00878895",
+  "only": "sleeve_cm"
+ },
+ {
+  "cat": "coats",
+  "b": "The Frankie Shop",
+  "n": "Leroy wool-blend coat, brown",
+  "url": "https://www.mytheresa.com/us/en/women/the-frankie-shop-leroy-wool-blend-coat-brown-p01100651",
+  "known": {
+   "Fit notes": "Runs large: size down one; maxi length."
+  }
+ },
+ {
+  "cat": "coats",
+  "b": "Weekend Max Mara",
+  "n": "Accento wool and alpaca blend double-breasted coat",
+  "url": "https://us.maxmara.com/p-5016066206012-wkdaccento-bordeaux",
+  "known": {
+   "Fit notes": "Wide cut; usual size.",
+   "Length": "Midi."
+  }
+ },
+ {
+  "cat": "coats",
+  "b": "Weekend Max Mara",
+  "n": "Tropico wool and alpaca beaver-cloth hooded coat",
+  "url": "https://us.maxmara.com/p-5016056206002-wkdtropico-camel",
+  "known": {
+   "Fit notes": "Wide and relaxed; usual size.",
+   "Length": "Midi."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "The Row",
+  "n": "Dender pant, wool gabardine wide leg",
+  "url": "https://www.modaoperandi.com/women/p/the-row/dender-pant/707617",
+  "known": {
+   "Fit notes": "Runs large: size down one (Mytheresa). High rise, wide leg, no stretch.",
+   "Length and rise": "High rise; long wide leg."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "The Row",
+  "n": "Gala pant, double-faced cady, pull-on wide leg",
+  "url": "https://www.mytheresa.com/us/en/women/the-row-gala-cady-wide-leg-pants-white-p01160375",
+  "known": {
+   "Fit notes": "Generous cut; Who What Wear editor took S and found it fit; Mytheresa says true to size. Sits low on the hip on a thin elastic waist; very long (puddles).",
+   "Length and rise": "Low rise; very long leg, will need hemming for most women."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Loro Piana",
+  "n": "Becker Pants, virgin wool-silk barathea",
+  "url": "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html",
+  "known": {
+   "Fit notes": "Mid rise, straight leg with pressed crease; brand copy says both slim and regular fit, so expect a closer leg than LP's pleated styles. Try before buying.",
+   "Length and rise": "Mid rise; straight hem; inseam not published."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Loro Piana",
+  "n": "Kelsey Pants, wool-cashmere melton",
+  "url": "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html",
+  "known": {
+   "Fit notes": "High rise, straight leg, ankle length (brand). Sizes IT 36 to 52.",
+   "Length and rise": "High rise; ankle length by design, so do not expect to lengthen much."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Loro Piana",
+  "n": "Hector Pants, Wish wool-cashmere, pleated",
+  "url": "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html",
+  "known": {
+   "Fit notes": "High rise with front pleats, straight leg, regular fit (brand). The pleats add room at the hip, kinder than the flat-front Becker for a fuller figure.",
+   "Length and rise": "High rise; inseam not published."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Max Mara",
+  "n": "Pleated high-rise wide-leg trousers, virgin wool with stretch",
+  "url": "https://www.mytheresa.com/us/en/women/max-mara-wool-blend-wide-leg-pants-grey-p01217144",
+  "known": {
+   "Fit notes": "True to size (Mytheresa); high rise; close at the waist; slight stretch. Sizes US 0 to 16.",
+   "Length and rise": "High rise; sold unhemmed."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Max Mara",
+  "n": "Catullo wide-leg cuffed trousers, 100% virgin wool",
+  "url": "https://www.selfridges.com/US/en/cat/max-mara-catullo-wide-leg-high-rise-virgin-wool-trousers_R03966063/",
+  "known": {
+   "Fit notes": "True to size; very high 13 in rise sits at the natural waist or above; very wide leg.",
+   "Length and rise": "Rise 13 in, inside leg 34.5 in (UK 8)."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Joseph",
+  "n": "Coleman Long Gabardine Stretch Trousers",
+  "url": "https://joseph-fashion.com/en-us/products/coleman-long-gabardine-stretch-trousers-black-jf0096460010",
+  "known": {
+   "Fit notes": "Slim, mid rise; true to size (Selfridges). Two lengths, a real help for shorter women.",
+   "Length and rise": "Mid rise about 9 in; Regular and Shorter lengths."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Ralph Lauren Collection",
+  "n": "Stamford Wool Gabardine Pant, belted cuffed straight leg",
+  "url": "https://www.ralphlauren.com/women-clothing-pants/stamford-wool-gabardine-pant/0044515435.html",
+  "known": {
+   "Fit notes": "High rise, straight leg, cuffed; model 5'10\" in US 2.",
+   "Length and rise": "Rise 11.75 in (size 8); inseam 34.5 in."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Brunello Cucinelli",
+  "n": "Monili wool-blend wide-leg pants, elastic waist",
+  "url": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-wool-blend-wide-leg-pants-grey-p01186828",
+  "known": {
+   "Fit notes": "True to size per Mytheresa; mid rise; elasticated waist gives comfort without stretch in the cloth. Sizes IT 34 to 54.",
+   "Length and rise": "Mid rise; long wide leg."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Brunello Cucinelli",
+  "n": "Flared sartorial trousers, virgin wool flannel",
+  "url": "https://shop.brunellocucinelli.com/en-us/women/ready-to-wear/pants/flared-sartorial-trousers-252M038PP9106C006.html",
+  "known": {
+   "Fit notes": "Regular through the hip, opening to a flare (brand). Retailer notes on sibling BC wide-legs: one runs large (size down), another runs slightly long.",
+   "Length and rise": "Rise and inseam not published."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Khaite",
+  "n": "Dugan high-rise tapered pants, 100% wool",
+  "url": "https://www.mytheresa.com/us/en/women/khaite-dugan-high-rise-wool-wide-leg-pants-black-p01107124",
+  "known": {
+   "Fit notes": "True to size; high rise; tapered; side zip (Mytheresa).",
+   "Length and rise": "High rise."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Khaite",
+  "n": "August Pant, wool-cashmere shirting, reverse pleats",
+  "url": "https://khaite.com/collections/pants/products/august-pant-in-black-wool",
+  "known": {
+   "Fit notes": "True to size (brand); mid rise that dips at the front; menswear pleats.",
+   "Length and rise": "Mid rise; inseam not published."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Khaite",
+  "n": "Hunter Pant, black virgin wool, narrow low-slung",
+  "url": "https://khaite.com/collections/pants/products/hunter-pant-in-black-wool",
+  "known": {
+   "Fit notes": "Runs large: size down one (brand). Low on the waist; narrow leg. Sizes 0 to 12 only.",
+   "Length and rise": "Low rise; inseam not published."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Phoebe Philo",
+  "n": "Boyish Trousers, charcoal wool flannel",
+  "url": null,
+  "known": {
+   "Fit notes": "Mid-waist, straight, easy fit with a dropped rise; waist buttons let you adjust by a small amount. Usual size (model FR36). Sizes 32 and 44 out of stock on 2026-12-01.",
+   "Length and rise": "Mid-waist with dropped rise; inseam not published."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Phoebe Philo",
+  "n": "Tux Drop Trousers, black wool barathea",
+  "url": null,
+  "known": {
+   "Fit notes": "Mid-rise, wide leg with a dropped crotch; usual size (model FR36). Sold out in all sizes on 2026-12-01.",
+   "Length and rise": "Mid-rise; side length 44.5 in at FR36."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Phoebe Philo",
+  "n": "Drop Trousers, khaki/white wool crepe",
+  "url": null,
+  "known": {
+   "Fit notes": "Low rise on the hips, wide and long enough to pool at the ankle; exaggerated, relaxed fit. Usual size (model FR36). Low rise is the main issue for anyone who wants a natural waist.",
+   "Length and rise": "Low rise; long, pooling hem. Inseam not published."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Toteme",
+  "n": "Straight Suit Trousers",
+  "url": "https://toteme.com/en-us/products/straight-suit-trousers-black",
+  "known": {
+   "Fit notes": "Mid rise, straight leg, long length that pools on the shoe. Toteme says true to size; Mytheresa says size up. Sizes 30 to 44.",
+   "Length and rise": "Mid rise; long; inseam not published."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Toteme",
+  "n": "Pleated tapered trousers, recycled wool-blend",
+  "url": "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/pleated-recycled-woven-tapered-pants/1647597325595247",
+  "known": {
+   "Fit notes": "True to size; high rise; slim taper (Net-a-Porter). Pleats give room at the hip.",
+   "Length and rise": "High rise; tapered ankle."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Celine",
+  "n": "Jazz Trousers (pleated, straight)",
+  "url": "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/jazz-trousers-RP12U650D.38NO.html",
+  "known": {
+   "Fit notes": "True to size (brand); mid-rise, so it sits lower than most current wide-legs.",
+   "Length and rise": "Mid-rise; length not published."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Celine",
+  "n": "Kick-Flare Trousers",
+  "url": "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/kick-flare-trousers-RP0XA092D.38NO.html",
+  "known": {
+   "Fit notes": "Mid-rise, slim through the thigh into a kick flare; wear with the shoe height you intend before hemming.",
+   "Length and rise": "Mid-rise."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Saint Laurent",
+  "n": "Pleated wool gabardine wide-leg pants",
+  "url": "https://www.mytheresa.com/us/en/women/saint-laurent-pleated-wool-gabardine-wide-leg-pants-brown-p01180553",
+  "known": {
+   "Fit notes": "Runs small: Mytheresa advises one size up. High rise, full wide leg.",
+   "Length and rise": "High rise; sold unhemmed."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Saint Laurent",
+  "n": "Satin-trimmed grain de poudre wool wide-leg pants",
+  "url": "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/satin-trimmed-grain-de-poudre-wool-wide-leg-pants/1647597320249545",
+  "known": {
+   "Fit notes": "Runs large on Net-a-Porter's own note: take the smaller size if between.",
+   "Length and rise": "High rise."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Saint Laurent",
+  "n": "Pleated grain de poudre wool straight-leg pants",
+  "url": "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/pleated-grain-de-poudre-wool-straight-leg-pants/46376663163029921",
+  "known": {}
+ },
+ {
+  "cat": "trousers",
+  "b": "Studio Nicholson",
+  "n": "Sperro Wool Tailored Pant, melton, double reverse pleats",
+  "url": "https://www.studionicholson.com/products/sperro-wool-tailored-pant-in-black",
+  "known": {
+   "Fit notes": "Gentle taper, double pleats give hip room; no fit advice or measurements published. Sizes UK 4 to 16 (some sold out)."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Studio Nicholson",
+  "n": "Dordoni Volume Pant, peached Italian cotton twill",
+  "url": "https://www.studionicholson.com/products/dordoni-volume-pant-in-tan-aw24w",
+  "known": {
+   "Fit notes": "True to size (Incu); high waist, deep pleats, drop crotch, cropped wide leg. Sizes UK 4 to 14.",
+   "Length and rise": "High waist; cropped."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Theory",
+  "n": "Treeca Pull-On Pant in Admiral Crepe",
+  "url": "https://www.bloomingdales.com/shop/product/theory-admiral-crepe-treeca-pull-on-pant?ID=3786660",
+  "known": {
+   "Fit notes": "True to size; slim, cropped (27 in inseam), lowish 9 in rise; elastic waist is very comfortable.",
+   "Length and rise": "Rise 9 in, inseam 27 in, leg opening 14 in (size 0)."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Gabriela Hearst",
+  "n": "Rhein Flare Pant, wool-cashmere flannel",
+  "url": "https://gabrielahearst.com/products/rhein-pant-dark-navy-wool-cashmere-flannel",
+  "known": {
+   "Fit notes": "True to size; slim through the hip, flared leg; rise looks low on the published measurement despite 'high-rise' copy. Try on.",
+   "Length and rise": "Front rise 21 cm, inseam 88 cm (size 38)."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Prada",
+  "n": "Wool pants with fabric belt (wide leg, navy)",
+  "url": null,
+  "known": {
+   "Fit notes": "Menswear cut; order the 'S' (short) length if you are under about 5'6\" to avoid a heavy hem alteration.",
+   "Length and rise": "Regular and short lengths; rise not stated."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Prada",
+  "n": "Checked wool wide-leg pants (cupro-lined)",
+  "url": "https://www.mytheresa.com/us/en/women/prada-checked-wool-wide-leg-pants-grey-p01154886",
+  "known": {
+   "Fit notes": "True to size; adjustable waist helps between sizes.",
+   "Length and rise": "High rise."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Prada",
+  "n": "Pleated virgin wool straight pants",
+  "url": "https://www.mytheresa.com/us/en/women/prada-pleated-virgin-wool-straight-pants-brown-p01256129",
+  "known": {
+   "Fit notes": "True to size, high rise (Mytheresa).",
+   "Length and rise": "High rise."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "ME+EM",
+  "n": "Icon Pant (light wool tailoring, double pleat)",
+  "url": "https://www.harrods.com/en-gb/p/meem-wool-pleated-wide-leg-trousers-000000000007975663",
+  "known": {
+   "Fit notes": "Usual size; owners say ME+EM trousers run long and slightly loose.",
+   "Length and rise": "Mid rise; about 31 in inside leg (US 4)."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Weekend Max Mara",
+  "n": "Hateley stretch wool flannel trousers, elastic waist",
+  "url": "https://us.weekendmaxmara.com/p-we5136046206003-wkdhateley-medium-grey",
+  "known": {
+   "Fit notes": "Relaxed, straight, high rise, elastic waist; Weekend trousers tend to run roomy in the hip, so consider sizing down if between sizes.",
+   "Length and rise": "High rise; slightly cropped (Harrods)."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Giuliva Heritage",
+  "n": "The Janice Trousers (wool)",
+  "url": "https://www.net-a-porter.com/en-us/product/46376663162879103",
+  "known": {
+   "Fit notes": "Take your usual Italian size; brand says the flannel version runs large, so if between sizes go down. Straight leg with a pressed crease.",
+   "Length and rise": "Medium to high rise; delivered unhemmed."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Giuliva Heritage",
+  "n": "The Elsa Trousers (wool)",
+  "url": "https://www.modaoperandi.com/women/p/giuliva-heritage-collection/the-elsa-trousers-wool-windowpane/634479",
+  "known": {
+   "Fit notes": "Relaxed wide leg; no size advice published."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Victoria Beckham",
+  "n": "Alina Tailored Trouser (ponte, black)",
+  "url": "https://victoriabeckham.com/products/alina-tailored-trouser-in-black",
+  "known": {
+   "Fit notes": "Fitted: size up. Super-high waist, flare.",
+   "Length and rise": "Super-high rise; 4 cm hem allowance."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Bottega Veneta",
+  "n": "Wool Twill Pants (box pleat, wide tapered leg)",
+  "url": "https://www.bottegaveneta.com/en-us/wool-twill-pants-tarragon-A002ZYV6YC03167.html",
+  "known": {
+   "Fit notes": "Generous cut: past BV wide-legs ran large (size down advised).",
+   "Length and rise": "Mid rise."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Bottega Veneta",
+  "n": "Pleated virgin wool wide-leg pants",
+  "url": "https://www.mytheresa.com/us/en/women/bottega-veneta-pleated-virgin-wool-wide-leg-pants-beige-p01264870",
+  "known": {
+   "Fit notes": "True to size; high rise.",
+   "Length and rise": "High rise."
+  }
+ },
+ {
+  "cat": "trousers",
+  "b": "Stella McCartney",
+  "n": "High-Rise Wide-Leg Wool Pants",
+  "url": "https://www.stellamccartney.com/women/trousers-6402063CU7032011.html",
+  "known": {
+   "Fit notes": "True to size; high waist, skims hips.",
+   "Length and rise": "High rise."
+  }
+ }
+]

@@ -1,0 +1,163 @@
+{
+ "coats": {
+  "Phoebe Philo": {
+   "demand_cat": null,
+   "insider_cat": 3.5,
+   "lists_naming": 0,
+   "lists_naming_ids": [],
+   "lists_used_n": 10,
+   "lyst_hottest_products": [],
+   "lyst_brand_context": "Lyst Q2-26 hottest brands #18 (new entry); Q3-26 hottest products #6 Peak Sunglasses (eyewear, not this category); absent from Q4-25 and Q1-26. No coat or trouser in any hottest-products list.",
+   "undated_lists_naming": 0,
+   "icons": [],
+   "lists_checked": [
+    {
+     "id": "C1",
+     "url": "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats",
+     "names_phoebe_philo": false
+    },
+    {
+     "id": "C2",
+     "url": "https://www.whowhatwear.com/uk/fashion/outerwear/best-wool-coats-2026",
+     "names_phoebe_philo": false
+    },
+    {
+     "id": "C3",
+     "url": "https://www.voguescandinavia.com/articles/fashion-editor-best-winter-coats-2025",
+     "names_phoebe_philo": false
+    },
+    {
+     "id": "C4",
+     "url": "https://www.net-a-porter.com/us/en/porter/article-11e7152fe34bb960/fashion/fashion-memo/best-winter-coats",
+     "names_phoebe_philo": false
+    },
+    {
+     "id": "C5",
+     "url": "https://www.whowhatwear.com/fashion/shopping/outerwear/best-womens-coats",
+     "names_phoebe_philo": false
+    },
+    {
+     "id": "C6",
+     "url": "https://www.whowhatwear.com/fashion/outerwear/best-winter-coats-2025",
+     "names_phoebe_philo": false
+    },
+    {
+     "id": "C7",
+     "url": "https://www.hellomagazine.com/hfm/486232/designer-winter-coats-that-are-worth-the-investment/",
+     "names_phoebe_philo": false
+    },
+    {
+     "id": "C8",
+     "url": "https://fashionmagazine.com/style/best-cold-weather-coats/",
+     "names_phoebe_philo": false
+    },
+    {
+     "id": "C9",
+     "url": "https://www.net-a-porter.com/porter/article-646cc92b8c1e8d6d",
+     "names_phoebe_philo": false
+    },
+    {
+     "id": "C10",
+     "url": "https://whowhatwear.com/fashion/outerwear/best-cashmere-coats",
+     "names_phoebe_philo": false
+    }
+   ],
+   "note": "In none of the 10 dated coat lists (each fetched 2026-12-01 and searched for the name; C4 read in two parts). Formula gives 1 + 12 x 0/10 with no Lyst coat entry, so demand_cat is null per the file's method. Partly structural: Phoebe Philo is not sold on Net-a-Porter, which feeds two PORTER lists, and sells mainly direct and via Mytheresa and Dover Street Market. insider_cat 3.5 is a thin judgment: a Mar 2025 Fashionography editor pick for the Sharp Shoulder Car Coat (silk-viscose, not wool), a Dec 2025 Substack owner calling her Phoebe Philo coat an investment, and a Feb 2025 Paris try-on blogger praising the shearling Robe Coat. No named icon coat; house fame and Celine-era reputation are not carried over.",
+   "sources": [
+    "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats",
+    "https://www.whowhatwear.com/uk/fashion/outerwear/best-wool-coats-2026",
+    "https://www.voguescandinavia.com/articles/fashion-editor-best-winter-coats-2025",
+    "https://www.net-a-porter.com/us/en/porter/article-11e7152fe34bb960/fashion/fashion-memo/best-winter-coats",
+    "https://www.whowhatwear.com/fashion/shopping/outerwear/best-womens-coats",
+    "https://www.whowhatwear.com/fashion/outerwear/best-winter-coats-2025",
+    "https://www.hellomagazine.com/hfm/486232/designer-winter-coats-that-are-worth-the-investment/",
+    "https://fashionmagazine.com/style/best-cold-weather-coats/",
+    "https://www.net-a-porter.com/porter/article-646cc92b8c1e8d6d",
+    "https://whowhatwear.com/fashion/outerwear/best-cashmere-coats",
+    "https://www.lyst.co.uk/the-lyst-index/q4-25/",
+    "https://www.lyst.co.uk/the-lyst-index/q1-26/",
+    "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+    "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+    "https://thefashionography.com/fashion/editors-picks/phoebe-philos-sharp-shoulder-coat-is-worth-the-hype/",
+    "https://uniformbyalipew.substack.com/p/coat-uniform-strategy",
+    "https://rarecopy.substack.com/p/phoebe-philo-try-on-in-paris"
+   ]
+  }
+ },
+ "trousers": {
+  "Phoebe Philo": {
+   "demand_cat": null,
+   "insider_cat": null,
+   "lists_naming": 0,
+   "lists_naming_ids": [],
+   "lists_used_n": 9,
+   "lyst_hottest_products": [],
+   "lyst_brand_context": "Lyst Q2-26 hottest brands #18 (new entry); Q3-26 hottest products #6 Peak Sunglasses (eyewear, not this category); absent from Q4-25 and Q1-26. No coat or trouser in any hottest-products list.",
+   "undated_lists_naming": 0,
+   "icons": [],
+   "lists_checked": [
+    {
+     "id": "T1",
+     "url": "https://whowhatwear.com/fashion/pants-trousers/best-tailored-trousers",
+     "names_phoebe_philo": false
+    },
+    {
+     "id": "T2",
+     "url": "https://www.whowhatwear.com/fashion/pants-trousers/best-tailored-trousers-for-women",
+     "names_phoebe_philo": false
+    },
+    {
+     "id": "T3",
+     "url": "https://marieclaire.co.uk/fashion/shopping/best-tailored-trousers",
+     "names_phoebe_philo": false
+    },
+    {
+     "id": "T4",
+     "url": "https://voguescandinavia.com/articles/best-pants-for-women",
+     "names_phoebe_philo": false
+    },
+    {
+     "id": "T5",
+     "url": "https://www.whowhatwear.com/uk/best-wide-leg-pants",
+     "names_phoebe_philo": false
+    },
+    {
+     "id": "T6",
+     "url": "https://www.marieclaire.co.uk/fashion/shopping/mariko-kuo-best-work-trousers",
+     "names_phoebe_philo": false
+    },
+    {
+     "id": "T7",
+     "url": "https://luxurylondon.co.uk/style/hers/best-wide-leg-trousers-for-women/",
+     "names_phoebe_philo": false
+    },
+    {
+     "id": "T8",
+     "url": "https://www.whowhatwear.com/best-wool-trousers",
+     "names_phoebe_philo": false
+    },
+    {
+     "id": "T9",
+     "url": "https://www.net-a-porter.com/porter/article-646cc92b8c1e8d6d",
+     "names_phoebe_philo": false
+    }
+   ],
+   "note": "In none of the 9 dated trouser lists (each fetched 2026-12-01 and searched for the name). Formula gives 1 + 12 x 0/9 with no Lyst trouser entry, so demand_cat is null per the file's method. insider_cat null: no editor, investment-list or own-wardrobe mention of a Phoebe Philo trouser found (the Drop Trousers have run since Oct 2023 but no source treats them as an icon). Not sold on Net-a-Porter, which feeds the PORTER list, so absence is partly structural.",
+   "sources": [
+    "https://whowhatwear.com/fashion/pants-trousers/best-tailored-trousers",
+    "https://www.whowhatwear.com/fashion/pants-trousers/best-tailored-trousers-for-women",
+    "https://marieclaire.co.uk/fashion/shopping/best-tailored-trousers",
+    "https://voguescandinavia.com/articles/best-pants-for-women",
+    "https://www.whowhatwear.com/uk/best-wide-leg-pants",
+    "https://www.marieclaire.co.uk/fashion/shopping/mariko-kuo-best-work-trousers",
+    "https://luxurylondon.co.uk/style/hers/best-wide-leg-trousers-for-women/",
+    "https://www.whowhatwear.com/best-wool-trousers",
+    "https://www.net-a-porter.com/porter/article-646cc92b8c1e8d6d",
+    "https://www.lyst.co.uk/the-lyst-index/q4-25/",
+    "https://www.lyst.co.uk/the-lyst-index/q1-26/",
+    "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+    "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+   ]
+  }
+ }
+}

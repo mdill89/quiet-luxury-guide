@@ -1,0 +1,348 @@
+{
+ "category": "coats",
+ "checked_date": "2026-12-01",
+ "brands": [
+  {
+   "brand": "Phoebe Philo",
+   "pieces": [
+    {
+     "name": "Man's Coat, black wool-cashmere (BM20-WO0032)",
+     "why_core": "The house's longest-running wool coat: introduced with the second drop (style prefix B, 2024) and still sold in Dec 2026 in four cloths (black wool-cashmere, tobacco cashmere, bronze khaki wool-mohair, concrete wool). The black is the version a quiet-luxury buyer would choose.",
+     "price_usd": 5900,
+     "price_source": "https://us.phoebephilo.com/products/man-s-coat-black-wool-cashmere (checked 2026-12-01; same price for all four colourways)",
+     "spec_sheet": {
+      "composition": "50% cashmere, 50% wool; lining 100% cupro",
+      "cloth_weight": "not published",
+      "mill": "not named",
+      "lining": "full cupro",
+      "interlining": "not stated",
+      "construction": "double-breasted, peak lapels, inverted sleeves, dropped waist, high side vents, side pockets, bioresin buttons",
+      "made_in": "not stated on brand page",
+      "disclosure": 1,
+      "sources": [
+       "https://us.phoebephilo.com/products/man-s-coat-black-wool-cashmere",
+       "https://us.phoebephilo.com/products/man-s-coat-concrete-wool"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Black version: 50% cashmere, 50% wool, brushed; full cupro lining. Cloth weight and mill unpublished; origin not stated on the page. The concrete colourway is 70% wool, 30% polyamide and would gate at 3 (synthetic over 10%); the black and tobacco (cashmere) versions are the ones to buy.",
+       "sources": [
+        "https://us.phoebephilo.com/products/man-s-coat-black-wool-cashmere",
+        "https://us.phoebephilo.com/products/man-s-coat-concrete-wool"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "photo (brand flat and on-body) + brand size note",
+       "evidence": "Brand images: balanced double-breasted front, peak lapels lie flat, no pull across the buttons, level hem below the knee, shoulders built well past the natural shoulder, long sleeves. Brand calls the fit masculine and the sizing generous, advising the smaller size between sizes. Held at 3.5: brand-styled imagery only, no editor try-on, owner or retailer fit report.",
+       "sources": [
+        "https://us.phoebephilo.com/products/man-s-coat-black-wool-cashmere"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand copy (cap 3.5)",
+       "evidence": "Full cupro lining, inverted sleeves, dropped waist, high side vents, side pockets, bioresin buttons; flat shot shows four-button cuffs. Canvas, interfacing and hand work not disclosed; country of make not stated.",
+       "sources": [
+        "https://us.phoebephilo.com/products/man-s-coat-black-wool-cashmere"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner wear reports found for this coat or any Phoebe Philo wool coat (label launched Oct 2023). Searched PurseForum, TheFashionSpot, Reddit-style queries, Substack and editor reviews; one owner (model unnamed) only says she expects a decade of wear.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or resale condition sample for this style; brand and Mytheresa host no reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "No owner, editor wear test or resale condition report found for this style. An Editorialist editor try-on of the second drop exists but returned a bot-check page and was not accessed."
+     },
+     "guidance": {
+      "fit_notes": "Deliberately oversized man's cut with big, extended shoulders and long sleeves. Brand says sizing is generous: if between sizes, take the smaller (French sizing 34 to 44; model wears 36). Size 34 out of stock on 2026-12-01. Try on before buying; it will swamp a small frame.",
+      "weight_or_warmth": "Brushed wool-cashmere with full cupro lining; reads as a winter coat. Weight not published.",
+      "lining": "Full cupro.",
+      "length": "Below the knee on the model; garment length not published on the page.",
+      "care": "Not stated on the page; treat as professional dry clean only.",
+      "alteration": "Sleeve shortening is ordinary tailoring; extended shoulders cannot realistically be reduced.",
+      "repair": "No repair, alteration or aftercare service published (FAQ only points to the care label). A good tailor can do routine work.",
+      "where_to_try": "Dover Street Market New York (160 Lexington Ave) and Dover Street Market Los Angeles are the only US stockists on the brand's locations page; no Bergdorf, Saks, Neiman or Nordstrom listed. Online: us.phoebephilo.com and Mytheresa (213 Phoebe Philo items on 2026-12-01).",
+      "returns": "14-day return window from delivery, registered at return.phoebephilo.com; unworn with tags and original packaging; complimentary returns; no exchanges; refund to original payment within up to 10 working days; orders delivered 5 to 24 December get 30 days (us.phoebephilo.com FAQs, checked 2026-12-01).",
+      "caveat": "A man's overcoat silhouette at $5,900 with no wear record yet; the concrete colourway is 30% polyamide at the same price."
+     },
+     "sources": [
+      "https://us.phoebephilo.com/products/man-s-coat-black-wool-cashmere",
+      "https://us.phoebephilo.com/products/man-s-coat-concrete-wool",
+      "https://us.phoebephilo.com/pages/faqs",
+      "https://us.phoebephilo.com/pages/shops"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.7,
+     "evidence_flag": "brand_spec_and_photo_only",
+     "rankable": true
+    },
+    {
+     "name": "Classic Coat, black double-face cashmere-wool (CM049-WO0032)",
+     "why_core": "The house's plainest long tailored coat (third drop, prefix C, 2025) and the one closest to a traditional overcoat a conservative buyer would choose; still sold in Dec 2026.",
+     "price_usd": 5600,
+     "price_source": "https://us.phoebephilo.com/products/classic-coat-black-cashmere (checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "50% cashmere, 50% wool double-face; lining 100% viscose; pocketing 100% cotton",
+      "cloth_weight": "not published",
+      "mill": "not named",
+      "lining": "viscose (extent not stated)",
+      "interlining": "not stated",
+      "construction": "rounded sculpted shoulders, waist curve, jumbo seam lapel detail, adjustable small double-breasted fastening, flap side pockets, pressed finish",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://us.phoebephilo.com/products/classic-coat-black-cashmere"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Double-face 50% cashmere, 50% wool with pressed finish; viscose lining, cotton pocketing; made in Italy. Close-up brand photo shows a dense, softly brushed face. Weight and mill unpublished.",
+       "sources": [
+        "https://us.phoebephilo.com/products/classic-coat-black-cashmere"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "photo (brand flat and on-body) + brand size note",
+       "evidence": "Brand images: rounded, sculpted shoulder, slight waist curve, lapels flat, clean back with centre vent, hem below the knee; sleeves long on the model. Brand says take your usual size; garment length 47.0 in at FR36. No independent fit report, so held at 3.5.",
+       "sources": [
+        "https://us.phoebephilo.com/products/classic-coat-black-cashmere"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand copy (cap 3.5)",
+       "evidence": "Double-face cloth with jumbo seam detail on the lapel, adjustable small double-breasted fastening, flap side pockets, viscose lining, Italian make. Hand finishing of the double-face edges is not claimed or shown.",
+       "sources": [
+        "https://us.phoebephilo.com/products/classic-coat-black-cashmere"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner wear reports found for this coat or any Phoebe Philo wool coat (label launched Oct 2023). Searched PurseForum, TheFashionSpot, Reddit-style queries, Substack and editor reviews; one owner (model unnamed) only says she expects a decade of wear.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or resale condition sample for this style; brand and Mytheresa host no reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "No owner or editor wear reports found for this style."
+     },
+     "guidance": {
+      "fit_notes": "Take your usual size (brand; model wears FR38). Shoulders are strong and rounded, sleeves run long on the model. Sizes 32 and 44 out of stock on 2026-12-01.",
+      "weight_or_warmth": "Double-face wool-cashmere; warm for its weight. Weight not published.",
+      "lining": "Viscose.",
+      "length": "47.0 in at FR36 (brand size chart; 46.7 in at FR32 to 47.8 in at FR44).",
+      "care": "Not stated on the page beyond asking the owner to look after it; brand says pressed creases are intentional. Treat as dry clean only.",
+      "alteration": "Double-face cloth needs a specialist for hem and sleeve work.",
+      "repair": "No repair, alteration or aftercare service published (FAQ only points to the care label). A good tailor can do routine work.",
+      "where_to_try": "Dover Street Market New York (160 Lexington Ave) and Dover Street Market Los Angeles are the only US stockists on the brand's locations page; no Bergdorf, Saks, Neiman or Nordstrom listed. Online: us.phoebephilo.com and Mytheresa (213 Phoebe Philo items on 2026-12-01).",
+      "returns": "14-day return window from delivery, registered at return.phoebephilo.com; unworn with tags and original packaging; complimentary returns; no exchanges; refund to original payment within up to 10 working days; orders delivered 5 to 24 December get 30 days (us.phoebephilo.com FAQs, checked 2026-12-01).",
+      "caveat": "The most wearable Phoebe Philo coat for a classic wardrobe, but at $5,600 it is priced above a Max Mara 101801 with no track record yet."
+     },
+     "sources": [
+      "https://us.phoebephilo.com/products/classic-coat-black-cashmere",
+      "https://us.phoebephilo.com/pages/faqs",
+      "https://us.phoebephilo.com/pages/shops"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.7,
+     "evidence_flag": "brand_spec_and_photo_only",
+     "rankable": true
+    },
+    {
+     "name": "Man's Robe Coat, anthracite double-faced wool (DM162-WO3507)",
+     "why_core": "The house's belted wool robe coat (fourth drop, prefix D) and its lowest-priced wool coat; carried by both the brand and Mytheresa, so it is the most widely available.",
+     "price_usd": 4600,
+     "price_source": "https://us.phoebephilo.com/products/mans-robe-coat-anthracite-wool (checked 2026-12-01); Mytheresa US same price, no markdown",
+     "spec_sheet": {
+      "composition": "100% wool, double-faced washed; lining 100% viscose, partial",
+      "cloth_weight": "not published",
+      "mill": "not named",
+      "lining": "partial viscose",
+      "interlining": "none stated",
+      "construction": "belt fastening, front slits, side pockets",
+      "made_in": "France",
+      "disclosure": 2,
+      "sources": [
+       "https://us.phoebephilo.com/products/mans-robe-coat-anthracite-wool",
+       "https://www.mytheresa.com/us/en/women/phoebe-philo-robe-wool-coat-grey-p01134874"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "100% wool, double-faced and washed for a lofty hand (brand); partial viscose lining; made in France (brand and Mytheresa agree). No cashmere; weight unpublished.",
+       "sources": [
+        "https://us.phoebephilo.com/products/mans-robe-coat-anthracite-wool",
+        "https://www.mytheresa.com/us/en/women/phoebe-philo-robe-wool-coat-grey-p01134874"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit data + brand garment measurements",
+       "evidence": "Mytheresa US: true to size, loose fit, dropped shoulders, non-stretch; model 180 cm in FR36. Brand chart: length 49.0 in, sleeve 35.2 in, back width 19.5 in at FR36. No owner or editor fit report.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/phoebe-philo-robe-wool-coat-grey-p01134874",
+        "https://us.phoebephilo.com/products/mans-robe-coat-anthracite-wool"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand copy (cap 3.5)",
+       "evidence": "Double-faced cloth, belt fastening, front slits, side pockets, partial lining. Edge finishing method not disclosed.",
+       "sources": [
+        "https://us.phoebephilo.com/products/mans-robe-coat-anthracite-wool"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner wear reports found for this coat or any Phoebe Philo wool coat (label launched Oct 2023). Searched PurseForum, TheFashionSpot, Reddit-style queries, Substack and editor reviews; one owner (model unnamed) only says she expects a decade of wear.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or resale condition sample for this style; brand and Mytheresa host no reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Retailer fit data only (Mytheresa); no owner reports."
+     },
+     "guidance": {
+      "fit_notes": "True to size, loose, dropped shoulder (Mytheresa); brand says usual size. Belted, so no buttons to manage.",
+      "weight_or_warmth": "Washed double-faced wool with only partial lining: lighter than the two cashmere-blend coats.",
+      "lining": "Partial viscose.",
+      "length": "49.0 in at FR36 (48.6 to 49.8 in across sizes); sleeve 35.2 in at FR36.",
+      "care": "Dry clean only (brand and Mytheresa). Creases are intentional (brand).",
+      "alteration": "Double-faced, part-lined cloth: hem and sleeve work need a specialist.",
+      "repair": "No repair, alteration or aftercare service published (FAQ only points to the care label). A good tailor can do routine work.",
+      "where_to_try": "Dover Street Market New York (160 Lexington Ave) and Dover Street Market Los Angeles are the only US stockists on the brand's locations page; no Bergdorf, Saks, Neiman or Nordstrom listed. Online: us.phoebephilo.com and Mytheresa (213 Phoebe Philo items on 2026-12-01). Mytheresa US stocks this style.",
+      "returns": "14-day return window from delivery, registered at return.phoebephilo.com; unworn with tags and original packaging; complimentary returns; no exchanges; refund to original payment within up to 10 working days; orders delivered 5 to 24 December get 30 days (us.phoebephilo.com FAQs, checked 2026-12-01).",
+      "caveat": "A washed, lofty wool robe is soft but likely to show wear at cuffs and belt faster than a dense melton; no owner data either way."
+     },
+     "sources": [
+      "https://us.phoebephilo.com/products/mans-robe-coat-anthracite-wool",
+      "https://www.mytheresa.com/us/en/women/phoebe-philo-robe-wool-coat-grey-p01134874",
+      "https://us.phoebephilo.com/pages/faqs",
+      "https://us.phoebephilo.com/pages/shops"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.5,
+     "evidence_flag": "brand_spec_and_photo_only",
+     "rankable": true
+    }
+   ],
+   "brand_quality_note": "Owner evidence is essentially absent: the label is three years old, sells mostly direct, and no wear reports, teardowns or editor wear tests of these coats were found. Scores rest on full composition disclosure, brand photos and one retailer fit note, so every criterion sits at or below the 3.5 brand-copy cap except cloth. Durability and finishing are null for all three. The two cashmere-blend coats (Man's Coat black, Classic Coat) score alike; the Classic Coat is the one to try first for a classic wardrobe; avoid the polyamide concrete Man's Coat.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": "Vestiaire US: 2 coats tagged Phoebe Philo (one is actually a Celine-era coat at $2,201; one new-with-tags grey wool-cashmere belted coat asking $3,465, retail of that exact style not identified). TRR designer page failed to load. No usable retention figure.",
+    "resale_score": null,
+    "demand_score": null,
+    "insider_score": null,
+    "fullprice_score": 7,
+    "staying_power": 2.5,
+    "since_year": 2023,
+    "taste_score": 9,
+    "tackiness_penalty": 0,
+    "evidence": {
+     "resale": {
+      "note": "Too few verified listings (n=1 usable, retail unknown) to compute asking vs retail. Null.",
+      "sources": [
+       "https://us.vestiairecollective.com/women-clothing/coats/phoebe-philo/beige-wool-phoebe-philo-coat-67186784.shtml",
+       "https://us.vestiairecollective.com/women-clothing/coats/phoebe-philo/grey-wool-phoebe-philo-coat-64702419.shtml",
+       "https://www.therealreal.com/designers/phoebe-philo/women/clothing/coats"
+      ]
+     },
+     "demand": {
+      "note": "Measured separately in newhouse_des_phoebephilo.json. Context: Lyst Q2-26 hottest brands #18 (new entry); 2024 revenue GBP 11.2m with GBP 32m forecast for 2025; many coat sizes on Notify me.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+       "https://fashionunited.com/news/business/phoebe-philo-forecasts-threefold-revenue-increase-in-2025-as-growth-accelerates/2026010669849"
+      ]
+     },
+     "insider": {
+      "note": "Measured separately (category insider_cat).",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "No markdowns seen on Mytheresa US (213 items, first 60 checked) or on the brand site on 2026-12-01; not found at The Outnet or outlets. But the brand ran an unpublicised private sale to subscribers in Nov 2025 (depth not reported). Checked during holiday sale period.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/phoebe-philo",
+       "https://fashionunited.com/news/business/phoebe-philos-secret-sale-highlights-luxurys-quiet-struggle-with-excess-stock/2025112969418",
+       "https://www.theoutnet.com/en-ca/shop/designers/phoebe-philo"
+      ]
+     },
+     "staying_power": {
+      "note": "Label launched Oct 2023. Man's Coat sold since the second drop (2024) in four cloths; Classic Coat since the third drop (2025). About two years for the core coats.",
+      "sources": [
+       "https://us.phoebephilo.com/products/man-s-coat-black-wool-cashmere",
+       "https://us.phoebephilo.com/products/classic-coat-black-cashmere"
+      ]
+     },
+     "taste": {
+      "note": "No exterior logo or hardware branding on any of the three coats; recognised by cut only. The oversized man's proportions are a statement but not loud.",
+      "sources": [
+       "https://us.phoebephilo.com/products/man-s-coat-black-wool-cashmere",
+       "https://us.phoebephilo.com/products/classic-coat-black-cashmere",
+       "https://us.phoebephilo.com/products/mans-robe-coat-anthracite-wool"
+      ]
+     }
+    },
+    "confidence": "low",
+    "notes": "Holiday sale period. Category demand and insider scores live in newhouse_des_phoebephilo.json."
+   },
+   "red_team": "No long-term wear evidence exists for any Phoebe Philo coat. Prices ($4,600 to $5,900 for wool, $10,500 to $23,000 for shearling and leather) are set by designer cachet, not by demonstrated make. The Man's Coat page omits country of origin; the concrete colourway is 30% polyamide at full price; other house pieces mix synthetics at luxury prices (Mytheresa check trousers 52% polyester/48% viscose at $1,450). The company lost GBP 24.4m before tax in 2024 and ran a private sale in Nov 2025. Drop model: colours and sizes sell out and may not return. Only two US try-on points (DSM NYC and LA), 14-day returns, no exchanges, no repair service published. An editor try-on (Editorialist) and the TRR page could not be accessed (bot check, site error).",
+   "positive_evidence": [
+    "Full composition on every page; Italian (Classic Coat) and French (Robe Coat) make stated",
+    "Recurring core coat across drops (Man's Coat since 2024 in four cloths)",
+    "No exterior branding",
+    "No markdowns seen at Mytheresa or on the brand site on 2026-12-01",
+    "One owner (Dec 2025, model unnamed) calls the cloth of her Phoebe Philo coat exceptional and expects a decade of wear (anecdotal, not counted in a piece sample)"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.63,
+   "piece_spread": 0.2,
+   "owner_evidence_note": "Explicitly thin: n=0 owner reports per piece. Brand-level anecdote: https://uniformbyalipew.substack.com/p/coat-uniform-strategy (one owner, coat model not named). Sibling expert note: https://rarecopy.substack.com/p/phoebe-philo-try-on-in-paris praises the house tailoring on jackets (Feb 2025), not coats."
+  }
+ ]
+}

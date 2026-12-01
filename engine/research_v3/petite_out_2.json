@@ -1,0 +1,493 @@
+{
+ "checked": "2026-12-01",
+ "items": [
+  {
+   "cat": "coats",
+   "b": "Max Mara",
+   "n": "101801 Icon Coat (Madame), camel",
+   "smallest_size": "US 0 (brand); UK 2 at Harvey Nichols",
+   "petite_option": null,
+   "model": null,
+   "length_cm": "120 (brand; size measured not stated)",
+   "length_words": "Long; 120 cm is about 79% of a 152 cm height, so mid-calf to ankle on 5'0\"",
+   "shoulder": "dropped",
+   "waist_seam": false,
+   "alteration": "moderate",
+   "alter_note": "Hem shorten about 10-15 cm; kimono sleeves turn up. Edge stitching must be reproduced.",
+   "sources": [
+    "https://us.maxmara.com/p-1018016006001-madame-camel",
+    "https://www.harveynichols.com/max-mara/101801-icon-coat-918714-na01-sand-108052"
+   ],
+   "confidence": "medium",
+   "note": "Kimono sleeves (recorded as dropped). Internal tie belt, no waist seam. Brand page gives no model info and no size for the 120 cm figure. Oversized; Harvey Nichols says true to size."
+  },
+  {
+   "cat": "coats",
+   "b": "Loro Piana",
+   "n": "Scotty Coat, Baby Cashmere",
+   "smallest_size": "IT 36 (brand size selector 36 to 52; stock not confirmed)",
+   "petite_option": null,
+   "model": null,
+   "length_cm": null,
+   "length_words": "Thigh-length (brand)",
+   "shoulder": "dropped",
+   "waist_seam": false,
+   "alteration": "moderate",
+   "alter_note": "Thigh length likely lands near knee on 5'0\"; sleeves may need shortening, double-layer unlined edge.",
+   "sources": [
+    "https://us.loropiana.com/en/woman/coats-and-outerwear/scotty-coat-FAQ5262_8000.html",
+    "https://us.loropiana.com/en/woman/coats-and-outerwear/scotty-coat-FAQ5262_8000_36.html"
+   ],
+   "confidence": "medium",
+   "note": "Kimono sleeves, unlined, double-layered, flared; no belt (snap and leather ribbon). No cm length or model info on brand page; size guide contents not readable. No retailer listing found."
+  },
+  {
+   "cat": "coats",
+   "b": "Burberry",
+   "n": "Long Kensington Heritage Trench Coat (women's)",
+   "smallest_size": null,
+   "petite_option": "multiple lengths: Short Kensington 87 cm at UK 10 (brand)",
+   "model": "model 177 cm wears UK 10",
+   "length_cm": "107 at UK 10 (brand)",
+   "length_words": "Long; about 70% of a 152 cm height, so below the knee to mid-calf on 5'0\"",
+   "shoulder": "set-in",
+   "waist_seam": false,
+   "alteration": "moderate",
+   "alter_note": "Sleeves (move cuff straps) and possibly hem; Short version avoids hem. Do not alter shoulders.",
+   "sources": [
+    "https://us.burberry.com/long-kensington-heritage-trench-coat-p81172491",
+    "https://uk.burberry.com/short-kensington-heritage-trench-coat-p81172591"
+   ],
+   "confidence": "high",
+   "note": "Brand: true to size, structured shoulder, belted. Shoulder type inferred as set-in from structured shoulder description. Size selector did not render, so smallest size unverified. Kensington comes in 3 lengths per brand; Short (87 cm, model 180 cm in UK 10) is the petite-friendly pick."
+  },
+  {
+   "cat": "coats",
+   "b": "Ralph Lauren Collection",
+   "n": "Taylan Cashmere Coat (polo-coat cut)",
+   "smallest_size": null,
+   "petite_option": null,
+   "model": "model 178 cm wears US 4",
+   "length_cm": "125 at US 8 (49.25 in, high point of shoulder; brand)",
+   "length_words": "Brand says intended to hit mid-calf; near ankle on 5'0\"",
+   "shoulder": null,
+   "waist_seam": false,
+   "alteration": "moderate",
+   "alter_note": "Shorten hem 15+ cm on unlined coat with vent; sleeve 60 cm at US 8 has folded cuffs.",
+   "sources": [
+    "https://www.ralphlauren.com/women-clothing-coats/taylan-cashmere-coat/100101327.html"
+   ],
+   "confidence": "high",
+   "note": "Unconstructed, unlined; half belt at back (no waist seam). Smaller sizes run shorter than the US 8 figure. Only colour shown unavailable, no size list, so smallest size unknown."
+  },
+  {
+   "cat": "coats",
+   "b": "Toteme",
+   "n": "Signature wool and cashmere coat",
+   "smallest_size": "XXS (US 0) at Mytheresa",
+   "petite_option": null,
+   "model": "model 178 cm wears XS (Mytheresa); model 178 cm wears S (Selfridges)",
+   "length_cm": "127 at size S (Selfridges)",
+   "length_words": "Longline; about 84% of a 152 cm height, so ankle length on 5'0\"",
+   "shoulder": "dropped",
+   "waist_seam": false,
+   "alteration": "moderate",
+   "alter_note": "Needs 15-20 cm off hem; side slits (52 cm) must be shortened proportionally.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/toteme-signature-wool-and-cashmere-coat-black-p00611370",
+    "https://www.selfridges.com/SG/en/cat/toteme-signature-wool-and-cashmere-blend-coat_R03857993/"
+   ],
+   "confidence": "medium",
+   "note": "Mytheresa: true to size, oversized, lined. Selfridges listing assumed to be the same Signature style (shawl collar, no fastening). NAP page showed no size info."
+  },
+  {
+   "cat": "coats",
+   "b": "Celine",
+   "n": "Doubleface Cashmere Coat",
+   "smallest_size": "34 (brand)",
+   "petite_option": null,
+   "model": null,
+   "length_cm": null,
+   "length_words": null,
+   "shoulder": "dropped",
+   "waist_seam": false,
+   "alteration": "hard",
+   "alter_note": "Double-face cashmere: hem and sleeves need hand re-closing by a specialist.",
+   "sources": [
+    "https://www.celine.com/en-us/women/ready-to-wear/coats/doubleface-cashmere-coat-RM0KN6700.02AQ.html"
+   ],
+   "confidence": "medium",
+   "note": "Brand: large loose fit, dropped shoulders, suggests sizing down for a closer fit; no belt listed. No length or model info on brand page; no retailer listing found in two searches."
+  },
+  {
+   "cat": "coats",
+   "b": "The Row",
+   "n": "Hariet wool and cashmere double-breasted coat",
+   "smallest_size": "US 0 (Mytheresa)",
+   "petite_option": null,
+   "model": "model 178 cm wears US 4 (Mytheresa); model 176 cm wears US 0 (Lane Crawford)",
+   "length_cm": "118 at US 0 (back length, Lane Crawford, cashmere version)",
+   "length_words": "Falls below the knee on the 176 cm model; near ankle on 5'0\"",
+   "shoulder": "set-in",
+   "waist_seam": false,
+   "alteration": "moderate",
+   "alter_note": "Hem 10-15 cm with vent rework; padded shoulders (43 cm at US 0) may look wide on small frame.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/the-row-hariet-wool-and-cashmere-coat-grey-p01076739",
+    "https://www.lanecrawford.com/product/the-row/hariet-double-breasted-cashmere-coat/_/ELR850/product.lc",
+    "https://www.harrods.com/en-pr/p/the-row-hariet-virgin-wool-cashmere-coat-000000000007880156"
+   ],
+   "confidence": "medium",
+   "note": "Length is from the Lane Crawford Hariet in cashmere (same style, different cloth). Lane Crawford US 0: arm 44 cm, bust 104 cm. Mytheresa: true to size, oversized, silk lined, shoulder pads, back vent 50 cm."
+  },
+  {
+   "cat": "coats",
+   "b": "Khaite",
+   "n": "Deena wool wrap coat",
+   "smallest_size": "XS (US 4) at Mytheresa; XXS on a NZ stockist chart",
+   "petite_option": null,
+   "model": "model 178 cm wears XS (Mytheresa); model 178 cm wears S (Muse)",
+   "length_cm": null,
+   "length_words": null,
+   "shoulder": "dropped",
+   "waist_seam": false,
+   "alteration": "easy",
+   "alter_note": "Lined, raglan sleeves shorten easily; hem straightforward.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/khaite-deena-wool-wrap-coat-grey-p01046175",
+    "https://museboutique.co.nz/products/deena-coat-in-grey-melange"
+   ],
+   "confidence": "medium",
+   "note": "Raglan sleeves with shoulder pads (raglan recorded as dropped). Detachable belt, cupro lining, true to size. No length found at Mytheresa, Muse or via search; Endource fetch failed. Mytheresa maps XS to US 4, which conflicts with Muse chart (XS = US 0); size checking advised."
+  },
+  {
+   "cat": "coats",
+   "b": "Agnona",
+   "n": "Cashmere wrap coat, double-faced",
+   "smallest_size": "IT 38 / US 2 (Mytheresa)",
+   "petite_option": null,
+   "model": "model 178 cm wears IT 40 (Mytheresa)",
+   "length_cm": null,
+   "length_words": "Falls below the hip (Mytheresa)",
+   "shoulder": null,
+   "waist_seam": false,
+   "alteration": "moderate",
+   "alter_note": "Short length likely fine; sleeves need hand re-closing of double face.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/agnona-cashmere-wrap-coat-grey-p01217540"
+   ],
+   "confidence": "medium",
+   "note": "True to size, straight, detachable self-tie belt. Hip length is the most petite-friendly length in this set. No cm length; one search found nothing."
+  },
+  {
+   "cat": "coats",
+   "b": "Joseph",
+   "n": "Arlina Double Face \"Cashmere\" Coat",
+   "smallest_size": "FR 32 / US 0 (brand)",
+   "petite_option": null,
+   "model": "model wears FR 36 (brand; height not given)",
+   "length_cm": null,
+   "length_words": null,
+   "shoulder": null,
+   "waist_seam": false,
+   "alteration": "hard",
+   "alter_note": "Double face: hem and sleeve need hand re-closing; cuff straps add work.",
+   "sources": [
+    "https://joseph-fashion.com/en-us/products/arlina-double-face-cashmere-coat-blue-jf0096480370",
+    "https://www.net-a-porter.com/en-ae/shop/product/joseph/arlina-belted-wool-and-cashmere-blend-coat/46376663162984910"
+   ],
+   "confidence": "medium",
+   "note": "Brand: regular fit, removable belt, 80% wool 20% cashmere, sizes FR 32 to 44. NAP page sold out with no size info. Harrods 'Arline' is a different style, not used."
+  },
+  {
+   "cat": "coats",
+   "b": "Saint Laurent",
+   "n": "Double-breasted cashmere and wool long coat, camel",
+   "smallest_size": "FR 34 / US 2 (Mytheresa)",
+   "petite_option": null,
+   "model": "model 175 cm wears FR 34 (Mytheresa)",
+   "length_cm": null,
+   "length_words": "Long (title); vent 53 cm (Mytheresa)",
+   "shoulder": "oversized",
+   "waist_seam": false,
+   "alteration": "moderate",
+   "alter_note": "Hem and buttoned cuffs shortenable; padded oversized shoulders cannot be reduced.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-cashmere-and-wool-coat-beige-p01078422"
+   ],
+   "confidence": "medium",
+   "note": "True to size, loose fit, shoulder pads. NAP grey brushed DB coat seen but not confirmed as same style, so not used. Smallest FR 34 may be smallest stocked, not smallest made."
+  },
+  {
+   "cat": "coats",
+   "b": "'S Max Mara",
+   "n": "Paola wool and cashmere wrap coat with belt (SMMPAOLA)",
+   "smallest_size": "US 0 (brand)",
+   "petite_option": null,
+   "model": null,
+   "length_cm": null,
+   "length_words": "Long wrap (brand)",
+   "shoulder": "set-in",
+   "waist_seam": false,
+   "alteration": "easy",
+   "alter_note": "Silk-lined, set-in sleeves with small cuff slit; hem and sleeves standard.",
+   "sources": [
+    "https://us.maxmara.com/p-9016236306004-smmpaola-black"
+   ],
+   "confidence": "medium",
+   "note": "Regular fit, straight, matching belt. No cm length or model info on brand page; gb.maxmara search result was a listing page."
+  },
+  {
+   "cat": "coats",
+   "b": "Prada",
+   "n": "Single-breasted double cashmere and wool coat (P642TE), black",
+   "smallest_size": "36S (brand; range 36S to 50)",
+   "petite_option": null,
+   "model": "model 179 cm wears 38 (brand)",
+   "length_cm": "102 (brand 'Height'; size measured not stated)",
+   "length_words": "Knee length on model; about 67% of 152 cm, so mid-calf on 5'0\"",
+   "shoulder": null,
+   "waist_seam": false,
+   "alteration": "moderate",
+   "alter_note": "Unlined double cloth: hem edges re-closed by hand; flared hem easier than vented.",
+   "sources": [
+    "https://www.prada.com/us/en/p/single-breasted-double-cashmere-and-wool-coat/P642TE_179B_F0002_S_OOO"
+   ],
+   "confidence": "high",
+   "note": "Flared fit, straight sleeves, unlined, no belt. The 'S' suffix on 36S is printed as the smallest size; meaning not explained on page."
+  },
+  {
+   "cat": "coats",
+   "b": "Gabriela Hearst",
+   "n": "Brannick Coat, dark navy cashmere-wool",
+   "smallest_size": "IT 36 (brand variants 36 to 42)",
+   "petite_option": null,
+   "model": "model 180 cm (5'11\") wears IT 38 (brand)",
+   "length_cm": null,
+   "length_words": null,
+   "shoulder": null,
+   "waist_seam": null,
+   "alteration": "moderate",
+   "alter_note": "Lined tailored coat; hem and sleeves standard unless working cuffs.",
+   "sources": [
+    "https://gabrielahearst.com/products/brannick-coat-dark-navy-cashmere-wool",
+    "https://gabrielahearst.com/products/brannick-coat-dark-navy-cashmere-wool.json"
+   ],
+   "confidence": "low",
+   "note": "Brand: true to size, 50% cashmere 50% wool, made in Italy. No length, lining or shoulder details on page or product data; one search found no retailer listing."
+  },
+  {
+   "cat": "coats",
+   "b": "Harris Wharf London",
+   "n": "Cocoon single-breasted pressed wool coat",
+   "smallest_size": null,
+   "petite_option": null,
+   "model": "model 178 cm wears UK 8 / IT 40 (Selfridges)",
+   "length_cm": "92 at UK 8 / IT 40 (Selfridges)",
+   "length_words": "About 60% of 152 cm, so mid-calf on 5'0\"",
+   "shoulder": null,
+   "waist_seam": false,
+   "alteration": "easy",
+   "alter_note": "Cut-edge pressed wool: hem and sleeves shorten easily.",
+   "sources": [
+    "https://www.selfridges.com/CN/en/product/harris-wharf-london-cocoon-single-breasted-pressed-wool-coat_R00080911"
+   ],
+   "confidence": "high",
+   "note": "Relaxed, true to size; concealed poppers. Smallest size not shown (only UK 8 listed)."
+  },
+  {
+   "cat": "coats",
+   "b": "Brunello Cucinelli",
+   "n": "Hand-crafted coat in virgin wool and cashmere double cloth with monili",
+   "smallest_size": null,
+   "petite_option": null,
+   "model": null,
+   "length_cm": null,
+   "length_words": null,
+   "shoulder": "oversized",
+   "waist_seam": false,
+   "alteration": "hard",
+   "alter_note": "Double cloth edges need hand re-closing; half lining helps; monili trim complicates.",
+   "sources": [
+    "https://shop.brunellocucinelli.com/en-eg/women/ready-to-wear/coats-jackets/handcrafted-coat-252MD5329893C017.html"
+   ],
+   "confidence": "low",
+   "note": "Brand: slightly oversized, generous shoulders (recorded as oversized), detachable tie belt, half lined in silk-blend crepe. No sizes, length or model on the page; no retailer listing found."
+  },
+  {
+   "cat": "coats",
+   "b": "Jil Sander",
+   "n": "Single-breasted wool coat, concealed placket",
+   "smallest_size": null,
+   "petite_option": null,
+   "model": "model 178 cm wears DE 34 (Mytheresa)",
+   "length_cm": null,
+   "length_words": null,
+   "shoulder": "dropped",
+   "waist_seam": false,
+   "alteration": "easy",
+   "alter_note": "Dropped shoulder, partial lining, buttoned cuffs: hem and sleeves straightforward.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/jil-sander-wool-coat-beige-p00710428"
+   ],
+   "confidence": "medium",
+   "note": "Mytheresa: true to size, oversized, partially lined, sold out so sizes not shown. No length found."
+  },
+  {
+   "cat": "coats",
+   "b": "Fleurette",
+   "n": "TATUM shawl-collar cashmere wrap coat, black",
+   "smallest_size": "US 0 (brand)",
+   "petite_option": null,
+   "model": null,
+   "length_cm": null,
+   "length_words": null,
+   "shoulder": null,
+   "waist_seam": false,
+   "alteration": "easy",
+   "alter_note": "Wrap without buttons, optional belt: hem easy (lining unconfirmed).",
+   "sources": [
+    "https://www.fleurette.com/products/tatum-shawl-collar-wrap-coat-black",
+    "https://www.fleurette.com/products/tatum-shawl-collar-wrap-coat-black.json"
+   ],
+   "confidence": "low",
+   "note": "Made in USA of Italian cashmere; sizes 0 to 16. Size & Fit tab content not readable; no length, model or lining found. Input 'lined' not verified."
+  },
+  {
+   "cat": "coats",
+   "b": "Cinzia Rocca",
+   "n": "Wool and cashmere coat with high stand-up collar",
+   "smallest_size": "IT 36 (range 36 up; 36 to 44 out of stock at check)",
+   "petite_option": null,
+   "model": "model 178 cm wears IT 42 (brand)",
+   "length_cm": "105 (brand; size measured not stated)",
+   "length_words": "About 69% of 152 cm, so mid-calf or lower on 5'0\"",
+   "shoulder": "set-in",
+   "waist_seam": false,
+   "alteration": "easy",
+   "alter_note": "Lined, set-in sleeves, flared hem: 10-15 cm hem off is routine.",
+   "sources": [
+    "https://www.cinziarocca.com/us/collections/2110-dark-beige-wool-and-cashmere-coat-with-high-stand-up-collar.html"
+   ],
+   "confidence": "high",
+   "note": "Regular fit, flared, viscose lining, hidden buttons, no belt. Small sizes sold out in dark beige at check."
+  },
+  {
+   "cat": "coats",
+   "b": "Acne Studios",
+   "n": "Single-breasted wool coat, black",
+   "smallest_size": "DE 32 / US 0 (Mytheresa)",
+   "petite_option": null,
+   "model": "model 177 cm wears DE 34 (Mytheresa)",
+   "length_cm": null,
+   "length_words": null,
+   "shoulder": "set-in",
+   "waist_seam": null,
+   "alteration": "easy",
+   "alter_note": "Lined tailored coat; hem standard, four-button cuffs add sleeve work.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/acne-studios-single-breasted-wool-coat-black-p01215544"
+   ],
+   "confidence": "medium",
+   "note": "True to size, defined shoulder pads, cinched waist (seam not confirmed), viscose lining. Shoulder inferred set-in from tailored pads. No length; acnestudios.com results were men's or other styles."
+  },
+  {
+   "cat": "coats",
+   "b": "Theory",
+   "n": "Belted Coat in Double-Face Wool-Cashmere",
+   "smallest_size": "P (Theory's smallest letter size; brand)",
+   "petite_option": null,
+   "model": "model 180 cm (5'11\") wears S (brand)",
+   "length_cm": null,
+   "length_words": "Full length (brand)",
+   "shoulder": null,
+   "waist_seam": false,
+   "alteration": "hard",
+   "alter_note": "Unlined double face: hem and sleeves need hand re-closing.",
+   "sources": [
+    "https://www.theory.com/women/womens-outerwear/belted-coat-in-double-face-wool-cashmere/P0901416_001.html"
+   ],
+   "confidence": "medium",
+   "note": "Relaxed, true to size, self-tie belt, unlined. Style P0901416; was on sale about $283 from $755 at check. 'P' is Theory's petite-sized letter size, not a petite length."
+  },
+  {
+   "cat": "coats",
+   "b": "Mackage",
+   "n": "Mai double-face wool wrap coat (MAI-CN)",
+   "smallest_size": "XXS (brand)",
+   "petite_option": null,
+   "model": "model 180 cm wears XS (brand)",
+   "length_cm": "120 shoulder to hem (brand; size not stated, listed with model's XS)",
+   "length_words": "About 79% of 152 cm, so near ankle on 5'0\"",
+   "shoulder": null,
+   "waist_seam": false,
+   "alteration": "hard",
+   "alter_note": "Unlined double face with leather trims: specialist hem only.",
+   "sources": [
+    "https://www.mackage.com/products/mai-cn"
+   ],
+   "confidence": "high",
+   "note": "Relaxed, loose for layering, sash belt with leather loops, unlined."
+  },
+  {
+   "cat": "coats",
+   "b": "Stella McCartney",
+   "n": "Double-faced belted coat, camel",
+   "smallest_size": "IT 34 (brand; limited availability)",
+   "petite_option": null,
+   "model": "model 180 cm wears IT 40 (brand)",
+   "length_cm": null,
+   "length_words": null,
+   "shoulder": null,
+   "waist_seam": false,
+   "alteration": "hard",
+   "alter_note": "Double-faced wool: hem needs hand re-closing.",
+   "sources": [
+    "https://www.stellamccartney.com/us/en/women/fall-2025-collection/double-faced-belted-coat-660128SPB052745.html",
+    "https://www.stellamccartney.com/women/autumn-2025-collection-660128SPB052745.html"
+   ],
+   "confidence": "medium",
+   "note": "True to size, straight cut, adjustable belt, 100% wool. Size guide gives body shoulder 36 cm at IT 34, not garment length."
+  },
+  {
+   "cat": "coats",
+   "b": "The Frankie Shop",
+   "n": "Gaia oversized double-breasted wool-blend coat",
+   "smallest_size": "XXS / US 0 (Mytheresa); XS at NAP",
+   "petite_option": null,
+   "model": "model 178 cm wears XXS (Mytheresa); 183 cm wears S (NAP); 178 cm wears S (Selfridges)",
+   "length_cm": "137 at size S (Selfridges)",
+   "length_words": "About 90% of 152 cm: floor-skimming on 5'0\"",
+   "shoulder": "oversized",
+   "waist_seam": false,
+   "alteration": "easy",
+   "alter_note": "Lined: needs 20+ cm off hem; sleeves likely too.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/the-frankie-shop-gaia-oversized-wool-blend-coat-black-p00878895",
+    "https://www.net-a-porter.com/en-us/shop/product/the-frankie-shop/clothing/long/gaia-oversized-double-breasted-wool-blend-felt-coat/1647597321470239",
+    "https://www.selfridges.com/GB/en/cat/the-frankie-shop-gaia-double-breasted-wool-blend-coat_R04233037"
+   ],
+   "confidence": "medium",
+   "note": "All three retailers say true to size but cut oversized; padded broad shoulders. Selfridges length assumed same Gaia pattern. Shorten heavily or skip for 5'0\"."
+  },
+  {
+   "cat": "coats",
+   "b": "Weekend Max Mara",
+   "n": "Accento wool and alpaca blend double-breasted coat",
+   "smallest_size": "US 0 (brand)",
+   "petite_option": null,
+   "model": null,
+   "length_cm": null,
+   "length_words": null,
+   "shoulder": "dropped",
+   "waist_seam": false,
+   "alteration": "easy",
+   "alter_note": "Lined, dropped shoulder: sleeves and hem simple.",
+   "sources": [
+    "https://us.maxmara.com/p-5016066206012-wkdaccento-bordeaux"
+   ],
+   "confidence": "medium",
+   "note": "Wide fit, slightly flared, lined, no belt. No length or model info on brand page; one search found nothing."
+  }
+ ]
+}

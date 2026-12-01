@@ -1,0 +1,1200 @@
+{
+ "category": "flats_loafers",
+ "checked_date": "2026-11-30",
+ "method": "Refinement per rubric 'Build vs Refinement' shoe sub-criteria; weights 30/30/25/15; score_1_10 = 2 x weighted average over evidenced sub-criteria; basis tags photo/expert/owner_report/spec.",
+ "brands": [
+  {
+   "brand": "Loro Piana",
+   "reference_item": "Summer Charms Walk Loafer, suede (women's)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4.5,
+     "basis": "expert",
+     "evidence": "Hands-on reviewer found the suede even, blemish-free and well judged in thickness (men's sibling); brand photo of the women's pair shows a dense, uniform nap.",
+     "sources": [
+      "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/",
+      "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html",
+      "https://media.loropiana.com/PRODUCTS/HYBRIS/FSW/FSW0234/W948/D1/E7720363-D857-4D74-B231-7153474087EB_FSW0234_W948_MEDIUM.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Soft moccasin upper sits on a thick, white, rounded rubber cup sole; low and unstructured but reads sporty and slightly blunt rather than sleek.",
+     "sources": [
+      "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html",
+      "https://media.loropiana.com/PRODUCTS/HYBRIS/FSW/FSW0234/W948/D1/E7720363-D857-4D74-B231-7153474087EB_FSW0234_W948_MEDIUM.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "expert",
+     "evidence": "Reviewer notes tight, consistent stitching, neatly trimmed pieces; brand photo shows even braided panels and neat apron seam. No sole edge to finish (moulded rubber).",
+     "sources": [
+      "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/",
+      "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html",
+      "https://media.loropiana.com/PRODUCTS/HYBRIS/FSW/FSW0234/W948/D1/E7720363-D857-4D74-B231-7153474087EB_FSW0234_W948_MEDIUM.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 4,
+     "basis": "expert",
+     "evidence": "Reviewer found it very comfortable with no pinching out of the box; unstructured suede on a light rubber unit. No measured weight.",
+     "sources": [
+      "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 7.7,
+    "confidence": "medium",
+    "note": "Photographed colourway is the woven Summer Charms variant of the reference."
+   }
+  },
+  {
+   "brand": "The Row",
+   "reference_item": "Soft Leather Loafer",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Retailer profile shot shows a lustrous, even lambskin nappa with natural pleating at the apron; lamb-on-lamb with a hand-painted calf sole per retailer.",
+     "sources": [
+      "https://www.modaoperandi.com/women/p/the-row/soft-loafer/708161",
+      "https://cdn.modaoperandi.com/assets/images/products/1060207/708161/large_the-row-brown-soft-loafer.jpg?_v=1774380443"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Long, low, slim profile with a softly squared toe and very thin sole; close to the foot and quietly elegant.",
+     "sources": [
+      "https://cdn.modaoperandi.com/assets/images/products/1060207/708161/large_the-row-brown-soft-loafer.jpg?_v=1774380443"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Clean apron seam and strap edges, fine sole edge, neat stacked heel in the photo; a blogger praises clean, logo-free finishing.",
+     "sources": [
+      "https://cdn.modaoperandi.com/assets/images/products/1060207/708161/large_the-row-brown-soft-loafer.jpg?_v=1774380443",
+      "https://theglamandglitter.com/2026/02/the-row-loafers-and-the-affordable-options/"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 3.5,
+     "basis": "owner_report",
+     "evidence": "Unstructured and thin-soled (photo), but owners report tightness even after sizing down and blisters on a first walk (Ava sibling).",
+     "sources": [
+      "https://cdn.modaoperandi.com/assets/images/products/1060207/708161/large_the-row-brown-soft-loafer.jpg?_v=1774380443",
+      "https://theglamandglitter.com/2026/02/the-row-loafers-and-the-affordable-options/",
+      "https://emiliapetrarca.substack.com/p/my-conspiracy-theory-about-the-row"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 8.15,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Prada",
+   "reference_item": "Monolith brushed leather loafers",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 2.5,
+     "basis": "photo",
+     "evidence": "Spazzolato (brushed) calf: a glassy, uniform coated shine that hides the grain, close to the rubric's corrected look; an editorial piece also describes it as a heavy glossy finish.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/prada-monolith-brushed-leather-loafers-black-p00587735",
+      "https://www.mytheresa.com/image/1094/1238/100/6b/P00587735.jpg",
+      "https://www.mytheresa.com/image/1094/1238/100/6b/P00587735_d2.jpg",
+      "https://www.aol.com/why-prada-brushed-leather-loafer-140000792.html"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 2,
+     "basis": "photo",
+     "evidence": "Deliberately massive 55 mm lug sole and blunt toe; coherent as a design statement but bulky and heavy-looking, the opposite of a close, sleek loafer.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/prada-monolith-brushed-leather-loafers-black-p00587735",
+      "https://www.mytheresa.com/image/1094/1238/100/6b/P00587735.jpg",
+      "https://www.mytheresa.com/image/1094/1238/100/6b/P00587735_d2.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Apron and strap stitching is even and close to the edge, edges are cleanly sealed, the triangle plate is set straight. Sole is a moulded unit, so no sole-edge finishing to judge.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/prada-monolith-brushed-leather-loafers-black-p00587735",
+      "https://www.mytheresa.com/image/1094/1238/100/6b/P00587735.jpg",
+      "https://www.mytheresa.com/image/1094/1238/100/6b/P00587735_d2.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 1.5,
+     "basis": "spec",
+     "evidence": "Expanded rubber lug sole 55 mm high (retailer spec) on a stiff brushed calf upper; reviewers summarised by a resale guide report snugness and blisters if worn long too soon.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/prada-monolith-brushed-leather-loafers-black-p00587735",
+      "https://www.fashionphile.com/blogs/academy/a-guide-to-prada-shoes"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 4.9,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Gucci",
+   "reference_item": "Horsebit 1953 leather loafers",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "expert",
+     "evidence": "Teardown rates the hand-stained calf as very good quality; NAP close-up shows an even, supple surface with a soft sheen. Textile lining is a build issue, not a surface one.",
+     "sources": [
+      "https://www.gentlemansgazette.com/is-it-worth-gucci-loafers/",
+      "https://www.net-a-porter.com/en-us/shop/product/gucci/shoes/loafers/horsebit-1953-leather-loafers/1647597356260672",
+      "https://www.net-a-porter.com/variants/images/1647597356260672/cu/w2000_q60.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4,
+     "basis": "expert",
+     "evidence": "Reviewer calls the unchanged 1953 last slimmer and more refined than most; NAP profile shows a low, close, gently tapered shape on a thin sole.",
+     "sources": [
+      "https://www.gentlemansgazette.com/is-it-worth-gucci-loafers/",
+      "https://www.net-a-porter.com/variants/images/1647597356260672/in/w2000_q60.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3,
+     "basis": "expert",
+     "evidence": "Visible variation in hand-stitch density and slight puckering along the moc seam; edges well rounded and lightly painted. NAP close-up shows uneven puckering at the apron.",
+     "sources": [
+      "https://www.gentlemansgazette.com/is-it-worth-gucci-loafers/",
+      "https://www.net-a-porter.com/variants/images/1647597356260672/cu/w2000_q60.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 4.5,
+     "basis": "expert",
+     "evidence": "Reviewer: very thin, extremely flexible Blake sole, comfortable from the start.",
+     "sources": [
+      "https://www.gentlemansgazette.com/is-it-worth-gucci-loafers/"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 7.65,
+    "confidence": "high"
+   }
+  },
+  {
+   "brand": "Church's",
+   "reference_item": "Pembrey W polished fumé leather loafer",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 2,
+     "basis": "photo",
+     "evidence": "NAP close-up shows polished binder (fumé) leather: a mirror-like plastic coat with no visible grain; a long-running shoe blog criticises this finish and a Zappos owner says it looked cheap after a few wears.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/church-s/shoes/loafers/pembrey-w-leather-loafers/1647597348664287",
+      "https://www.net-a-porter.com/variants/images/1647597348664287/cu/w2000_q60.jpg",
+      "https://theshoesnobblog.com/downfall-of-churchs-shoes/",
+      "https://www.zappos.com/product/review/9032965"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Classic college penny on a rounded, slightly upturned toe with a substantial sole and stacked heel; well proportioned but sturdy and ordinary rather than sleek.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/1647597348664287/in/w2000_q60.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Stitch rows on apron, saddle and heel are even and close; edges cleanly sealed. Brand-level reports of off-centre details keep it below 4.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/1647597348664287/cu/w2000_q60.jpg",
+      "https://www.net-a-porter.com/variants/images/1647597348664287/in/w2000_q60.jpg",
+      "https://theshoesnobblog.com/downfall-of-churchs-shoes/"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Thick leather sole and stacked heel (photo) and a stiff coated upper; Zappos owners (n=5) nonetheless rate comfort well.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/1647597348664287/in/w2000_q60.jpg",
+      "https://www.zappos.com/product/review/9032965"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 5.65,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Hermès",
+   "reference_item": "Paris loafer (goatskin)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Resale profile photo shows an even, fine natural goatskin grain with good colour depth; an owner reports it creases very easily from first wear.",
+     "sources": [
+      "https://www.fashionphile.com/p/hermes-goatskin-womens-paris-loafers-41-acajou-1414112",
+      "https://www.fashionphile.com/cdn/shop/files/a1a9b96a690e5481a6d274b4b96a6cd4.jpg?v=1753270862&width=1946",
+      "https://glamourandgains.com/hermes-loafers-womens/"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Slim, low, almond-round toe on a very thin sole with a neat low heel; elegant, close-fitting line.",
+     "sources": [
+      "https://www.fashionphile.com/cdn/shop/files/a1a9b96a690e5481a6d274b4b96a6cd4.jpg?v=1753270862&width=1946"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Crisp contrast-painted piping along every edge, cleanly set H hardware, tidy heel seam and fine sole edge.",
+     "sources": [
+      "https://www.fashionphile.com/cdn/shop/files/a1a9b96a690e5481a6d274b4b96a6cd4.jpg?v=1753270862&width=1946"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 4,
+     "basis": "owner_report",
+     "evidence": "Owner needed no break-in (some heel friction without socks); thin sole per photo.",
+     "sources": [
+      "https://glamourandgains.com/hermes-loafers-womens/",
+      "https://www.fashionphile.com/cdn/shop/files/a1a9b96a690e5481a6d274b4b96a6cd4.jpg?v=1753270862&width=1946"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 8.25,
+    "confidence": "medium",
+    "note": "Photo is a pre-owned pair in excellent condition (creases noted)."
+   }
+  },
+  {
+   "brand": "Ferragamo",
+   "reference_item": "Varina leather ballet flat",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Mytheresa shots show a smooth, even calf with a patent cap; good but plain surface, no hand finishing visible.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/ferragamo-varina-leather-ballet-flats-black-p01090792",
+      "https://www.mytheresa.com/image/1094/1238/100/28/P01090792.jpg",
+      "https://www.mytheresa.com/image/1094/1238/100/28/P01090792_d2.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Low, clean ballerina line with a round, slightly broad toe; tidy heel cup. Pretty but conventional.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/28/P01090792_d2.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Neat contrast piping all round the topline, cleanly turned edges, leather sole with a finished tan edge and stacked heel.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/ferragamo-varina-leather-ballet-flats-black-p01090792",
+      "https://www.mytheresa.com/image/1094/1238/100/28/P01090792.jpg",
+      "https://www.mytheresa.com/image/1094/1238/100/28/P01090792_d2.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Thin sole, but about 8 of 15 comfort reviews cite narrowness or a stiff heel and about 5 mention a break-in period.",
+     "sources": [
+      "https://www.zappos.com/product/review/7688370"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 7.1,
+    "confidence": "medium",
+    "note": "Photographed colourway is two-tone; reference is black."
+   }
+  },
+  {
+   "brand": "Tod's",
+   "reference_item": "Gommino leather driving shoe",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa close-up shows a smooth, even calf with a fine natural grain and an undyed leather lining.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/tods-gommino-leather-driving-shoes-black-p01073506",
+      "https://www.mytheresa.com/image/1094/1238/100/02/P01073506.jpg",
+      "https://www.mytheresa.com/image/1094/1238/100/02/P01073506_d3.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Unstructured driver with a broad rounded toe and pebble sole wrapping the heel: soft and comfortable but casual and wide on the foot.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/tods-gommino-leather-driving-shoes-black-p01073506",
+      "https://www.mytheresa.com/image/1094/1238/100/02/P01073506.jpg",
+      "https://www.gentlemansgazette.com/tods-mocs-is-it-worth-it/"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3.5,
+     "basis": "expert",
+     "evidence": "Moc seam is hand-sewn and tight in the close-up, but the reviewer notes pronounced vertical lines at the seam and an unremarkable interior.",
+     "sources": [
+      "https://www.gentlemansgazette.com/tods-mocs-is-it-worth-it/",
+      "https://www.mytheresa.com/image/1094/1238/100/02/P01073506_d3.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 4.5,
+     "basis": "expert",
+     "evidence": "Reviewer: the pebble sole flexes about like a full leather sole; no heel or toe stiffeners.",
+     "sources": [
+      "https://www.gentlemansgazette.com/tods-mocs-is-it-worth-it/"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 7.3,
+    "confidence": "medium",
+    "note": "Mytheresa colourway photographed is a fringed Gommino variant; leather and sole match the reference."
+   }
+  },
+  {
+   "brand": "Carmina",
+   "reference_item": "Full Strap Penny Loafers 1875 Madison (calf suede)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Charles F. Stead calf suede (named tannery); brand photos show a dense, even nap and kid lining; men's teardown rates Carmina calf as high quality.",
+     "sources": [
+      "https://www.carminashoemaker.com/en/tassel-loafers-women-navy-suede-1875",
+      "https://www.carminashoemaker.com/cdnassets/women_split_toe_penny_loafer_navy_suede_1875_l.webp",
+      "https://www.carminashoemaker.com/cdnassets/women_split_toe_penny_loafer_navy_suede_1875_ladl.webp",
+      "https://www.gentlemansgazette.com/carmina-shoe-review/"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Madison last is described by the brand as roomy at toe and instep; photos show a rounded, fuller toe on a Goodyear sole. Well proportioned but not sleek. (Men's reviewer finds other Carmina lasts elegant.)",
+     "sources": [
+      "https://www.carminashoemaker.com/en/tassel-loafers-women-navy-suede-1875",
+      "https://www.carminashoemaker.com/cdnassets/women_split_toe_penny_loafer_navy_suede_1875_l.webp",
+      "https://www.carminashoemaker.com/cdnassets/women_split_toe_penny_loafer_navy_suede_1875_ladl.webp",
+      "https://www.gentlemansgazette.com/carmina-shoe-review/"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "expert",
+     "evidence": "Men's teardown: neat close-edge stitching and tidy welt and waist; brand photos show a clean welt and dark finished sole edge, with slightly loose contrast stitching on the apron.",
+     "sources": [
+      "https://www.gentlemansgazette.com/carmina-shoe-review/",
+      "https://www.carminashoemaker.com/cdnassets/women_split_toe_penny_loafer_navy_suede_1875_l.webp",
+      "https://www.carminashoemaker.com/cdnassets/women_split_toe_penny_loafer_navy_suede_1875_ladl.webp"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 2.5,
+     "basis": "expert",
+     "evidence": "Men's reviewers: firm sole, stiffer leathers and a long break-in; Goodyear with rubber-injected Alfil sole.",
+     "sources": [
+      "https://www.gentlemansgazette.com/carmina-shoe-review/",
+      "https://www.carminashoemaker.com/en/tassel-loafers-women-navy-suede-1875"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 7.55,
+    "confidence": "medium",
+    "note": "Expert evidence is from men's shoes from the same Inca factory."
+   }
+  },
+  {
+   "brand": "Sarah Flint",
+   "reference_item": "Natalie flat 10mm (black vachetta)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Brand photo shows veg-tanned vachetta with slight surface waviness and creasing at the vamp; two brand-site owners praise its smoothness.",
+     "sources": [
+      "https://www.sarahflint.com/products/natalie-black-vachettak",
+      "https://www.sarahflint.com/cdn/shop/products/Natalie_Black.png?v=1772137293&width=1946"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Slim pointed last, low topline, close heel cup, fine sole: an elegant, foot-flattering line.",
+     "sources": [
+      "https://www.sarahflint.com/products/natalie-black-vachettak",
+      "https://www.sarahflint.com/cdn/shop/products/Natalie_Black.png?v=1772137293&width=1946"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Fine piping, lined asymmetric bow, finished leather sole edge and neat stacked heel; one owner praises the stitching, no defects in the visible sample.",
+     "sources": [
+      "https://www.sarahflint.com/products/natalie-black-vachettak",
+      "https://www.sarahflint.com/cdn/shop/products/Natalie_Black.png?v=1772137293&width=1946"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "3 mm padded insole, but owners report a stiff heel counter and initial snugness (brand-moderated sample).",
+     "sources": [
+      "https://www.sarahflint.com/products/natalie-black-vachettak"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 7.7,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Le Monde Béryl",
+   "reference_item": "Luna Slipper",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Brand photo shows a soft lambskin with a fine, even natural grain and gentle sheen; deconstructed by design.",
+     "sources": [
+      "https://lemondeberyl.com/products/luna-slipper-black-leather",
+      "https://lemondeberyl.com/cdn/shop/files/LUN-LEA-BLA-02.jpg?v=1732096513"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Very low, glove-close slipper with a clean V throat and softly squared toe; refined minimal silhouette.",
+     "sources": [
+      "https://lemondeberyl.com/products/luna-slipper-black-leather",
+      "https://lemondeberyl.com/cdn/shop/files/LUN-LEA-BLA-02.jpg?v=1732096513"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Neat leather piping on the topline, clean seams, thin finished leather sole edge.",
+     "sources": [
+      "https://lemondeberyl.com/products/luna-slipper-black-leather",
+      "https://lemondeberyl.com/cdn/shop/files/LUN-LEA-BLA-02.jpg?v=1732096513"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 4.5,
+     "basis": "spec",
+     "evidence": "Deconstructed lambskin with an 8 mm heel and cushioned calf insole (brand); thin sole in photo. No owner reports.",
+     "sources": [
+      "https://lemondeberyl.com/products/luna-slipper-black-leather",
+      "https://lemondeberyl.com/cdn/shop/files/LUN-LEA-BLA-02.jpg?v=1732096513"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 8.45,
+    "confidence": "low",
+    "note": "No owner or expert evidence; brand photos only."
+   }
+  },
+  {
+   "brand": "Aeyde",
+   "reference_item": "Aldous loafer",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "NAP close-up (suede colourway) shows a nap with visible patchiness on the vamp; fine but not especially even.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/aeyde/shoes/loafers/aldous-suede-penny-loafers/46376663163112811",
+      "https://www.net-a-porter.com/variants/images/46376663163112811/cu/w2000_q60.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Low, slim profile with a gently tapered toe and thin sole; neat and modern.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/46376663163112811/in/w2000_q60.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Moc apron stitching is lumpy and irregular in the close-up; strap edges plain.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/46376663163112811/cu/w2000_q60.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Thin leather sole and soft unstructured upper visible in profile; no owner reports.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/46376663163112811/in/w2000_q60.jpg"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 6.9,
+    "confidence": "low",
+    "note": "Photographed in suede; nappa variant is also sold."
+   }
+  },
+  {
+   "brand": "Margaux",
+   "reference_item": "The Demi (nappa)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Brand photo shows a decent nappa with slightly uneven tone; 5 of 25 Zappos reviews praise the softness, while a long-term owner saw top-grain flaking on a sister model.",
+     "sources": [
+      "https://margauxny.com/products/the-demi-cognac-nappa",
+      "https://cdn.shopify.com/s/files/1/1342/4137/files/demi-cognac-nappa-3-quarter.jpg?v=1791922552",
+      "https://www.zappos.com/product/review/9484955",
+      "https://www.purewow.com/fashion/margaux-shoes-review"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3.5,
+     "basis": "owner_report",
+     "evidence": "Classic round-toe ballerina; owners say it is not bulky and is slightly narrower than Chanel's (Zappos, n=25).",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/1342/4137/files/demi-cognac-nappa-3-quarter.jpg?v=1791922552",
+      "https://www.zappos.com/product/review/9484955"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Grosgrain binding neat in photo; one Zappos owner found an off-centre, partly unglued lining.",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/1342/4137/files/demi-cognac-nappa-3-quarter.jpg?v=1791922552",
+      "https://www.zappos.com/product/review/9484955"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 4,
+     "basis": "owner_report",
+     "evidence": "Owners describe the leather and sole as very soft with almost no structure.",
+     "sources": [
+      "https://www.zappos.com/product/review/9484955"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 6.6,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Everlane",
+   "reference_item": "Made in Italy Loafer (nappa)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Brand photo shows a pebbled/tumbled grain that masks the surface; owners call it soft. Good but plain.",
+     "sources": [
+      "https://www.everlane.com/products/womens-italian-leather-loafer-black",
+      "https://www.everlane.com/cdn/shop/files/5dd3f6e6_7216.jpg?v=1769133706&width=2048"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Clean, low venetian line with a rounded toe; one owner says the heel quarters sit too high.",
+     "sources": [
+      "https://www.everlane.com/products/womens-italian-leather-loafer-black",
+      "https://www.everlane.com/cdn/shop/files/5dd3f6e6_7216.jpg?v=1769133706&width=2048"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Neat moc seam and cleanly finished black sole edge; no defects in 10 visible reviews.",
+     "sources": [
+      "https://www.everlane.com/products/womens-italian-leather-loafer-black",
+      "https://www.everlane.com/cdn/shop/files/5dd3f6e6_7216.jpg?v=1769133706&width=2048"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 3.5,
+     "basis": "owner_report",
+     "evidence": "Three owners say soft from first wear, one finds the heel stiff, two report blisters during break-in.",
+     "sources": [
+      "https://www.everlane.com/products/womens-italian-leather-loafer-black"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 6.7,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Sam Edelman",
+   "reference_item": "Loraine loafer",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 2.5,
+     "basis": "owner_report",
+     "evidence": "Owners mostly call the leather soft, but thickness varies by colour, one pair lost its top layer on day one and the lining is synthetic.",
+     "sources": [
+      "https://www.zappos.com/product/review/8828619",
+      "https://www.zappos.com/product/8828619"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Only 2 shape comments in 25 (narrow; sized-up pair looked menswear-like); a few call it glove-like. No photo inspected.",
+     "sources": [
+      "https://www.zappos.com/product/review/8828619"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "No stitching or glue defects in 25 reviews and 1 finish defect in 50; fineness of finish not inspected.",
+     "sources": [
+      "https://www.zappos.com/product/review/8828619"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 3.5,
+     "basis": "owner_report",
+     "evidence": "4 reviews praise softness, 2 report stiffness; thin sole noted for long walks.",
+     "sources": [
+      "https://www.zappos.com/product/review/8828619"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 5.85,
+    "confidence": "low",
+    "note": "No product photo could be loaded (brand and Zappos pages refused automated fetch)."
+   }
+  },
+  {
+   "brand": "Chanel",
+   "reference_item": "Cap-toe ballet flats, lambskin (G02819)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "High-resolution brand photo shows a fine, even lambskin with a soft sheen on both colours; no visible correction.",
+     "sources": [
+      "https://www.chanel.com/us/fashion/p/G02819X08000C0204/ballet-flats-lambskin/",
+      "https://www.chanel.com/images/as///f_auto,q_auto:good,dpr_1.1/w_3200/-70532223.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Low, slim ballerina with a neat round cap toe and stacked heel; elegant if slightly short and squat at the toe.",
+     "sources": [
+      "https://www.chanel.com/us/fashion/p/G02819X08000C0204/ballet-flats-lambskin/",
+      "https://www.chanel.com/images/as///f_auto,q_auto:good,dpr_1.1/w_3200/-70532223.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Clean cap seam, dense CC embroidery, grosgrain binding, rolled leather bow and fine sole edge; held below 4 by a viral 2025 case of toe pieces and soles failing within days.",
+     "sources": [
+      "https://www.chanel.com/us/fashion/p/G02819X08000C0204/ballet-flats-lambskin/",
+      "https://www.chanel.com/images/as///f_auto,q_auto:good,dpr_1.1/w_3200/-70532223.jpg",
+      "https://www.chipchick.com/2025/05/her-1300-chanel-ballet-flats-fell-apart-as-soon-as-she-wore-them-and-the-store-manager-was-rude-to-her-when-she-tried-to-return-them"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 4,
+     "basis": "owner_report",
+     "evidence": "PurseForum owners report comfort with no negatives (6 to 0); soft lambskin and thin sole.",
+     "sources": [
+      "https://forum.purseblog.com/threads/chanel-flats-worth-the-money.381360/"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 7.75,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Crockett & Jones",
+   "reference_item": "Lucy penny loafer, black calf",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Brand photo shows a deep, even, full-grain calf; brand states aniline-dyed European calf from top tanneries meant to take a polish.",
+     "sources": [
+      "https://us.crockettandjones.com/products/lucy-black-calf",
+      "https://us.crockettandjones.com/cdn/shop/files/Lucy14632A-C01L33_1200x1200.jpg?v=1719322739"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Last 613 is an almond toe designed for women; photo shows a long, sleek, close profile with a slim waist.",
+     "sources": [
+      "https://us.crockettandjones.com/products/lucy-black-calf",
+      "https://us.crockettandjones.com/cdn/shop/files/Lucy14632A-C01L33_1200x1200.jpg?v=1719322739"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Crisp butted apron seam, tight welt and sole edge; brand says the sole is wheeled, crowned and top-ironed.",
+     "sources": [
+      "https://us.crockettandjones.com/products/lucy-black-calf",
+      "https://us.crockettandjones.com/cdn/shop/files/Lucy14632A-C01L33_1200x1200.jpg?v=1719322739"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Goodyear welt with a single leather sole and stacked heel (brand); no owner reports, so judged from build only.",
+     "sources": [
+      "https://us.crockettandjones.com/products/lucy-black-calf"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 8.4,
+    "confidence": "medium",
+    "note": "Brand studio photo is retouched; no on-foot or owner evidence."
+   }
+  },
+  {
+   "brand": "Miu Miu",
+   "reference_item": "Leather ballerinas, dark brown (5F850E_034_F0003)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Brand photo shows a glazed goatskin with a natural pebble grain, not corrected; attractive but slightly shiny.",
+     "sources": [
+      "https://www.miumiu.com/us/en/p/leather-ballerinas/5F850E_034_F0003_F_D005",
+      "https://www.miumiu.com/content/dam/miumiubkg_products/5/5F8/5F850E/034F0003/5F850E_034_F0003_F_D005_SLS.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Deliberately scrunched, elasticated slipper with a round toe; close and low but the heel cup is soft and undefined.",
+     "sources": [
+      "https://www.miumiu.com/us/en/p/leather-ballerinas/5F850E_034_F0003_F_D005",
+      "https://www.miumiu.com/content/dam/miumiubkg_products/5/5F8/5F850E/034F0003/5F850E_034_F0003_F_D005_SLS.jpg",
+      "https://marieclaire.com/fashion/miu-miu-ballet-flats-review"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Visible black rubber cup sole edge, drawstring bow; neat but no fine finishing.",
+     "sources": [
+      "https://www.miumiu.com/us/en/p/leather-ballerinas/5F850E_034_F0003_F_D005",
+      "https://www.miumiu.com/content/dam/miumiubkg_products/5/5F8/5F850E/034F0003/5F850E_034_F0003_F_D005_SLS.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Very soft, flexible scrunch construction on a thin rubber sole; brand pitches it as light. No owner reports.",
+     "sources": [
+      "https://www.miumiu.com/us/en/p/leather-ballerinas/5F850E_034_F0003_F_D005",
+      "https://www.miumiu.com/content/dam/miumiubkg_products/5/5F8/5F850E/034F0003/5F850E_034_F0003_F_D005_SLS.jpg"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 7.05,
+    "confidence": "low"
+   }
+  },
+  {
+   "brand": "Alaïa",
+   "reference_item": "Leather ballet flats, black (Mytheresa P01130198)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa shots show a smooth, even, supple nappa with a soft lustre and no visible correction.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/alaia-leather-ballet-flats-black-p01130198",
+      "https://www.mytheresa.com/image/1094/1238/100/06/P01130198_d1.jpg",
+      "https://www.mytheresa.com/image/1094/1238/100/06/P01130198_d2.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Very low, softly slouched slipper with a rounded toe and gathered heel; close-fitting and graceful, slightly blob-like at the toe.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/alaia-leather-ballet-flats-black-p01130198",
+      "https://www.mytheresa.com/image/1094/1238/100/06/P01130198_d1.jpg",
+      "https://www.mytheresa.com/image/1094/1238/100/06/P01130198_d2.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Clean bound topline, tidy gathering, thin finished leather sole edge.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/alaia-leather-ballet-flats-black-p01130198",
+      "https://www.mytheresa.com/image/1094/1238/100/06/P01130198_d1.jpg",
+      "https://www.mytheresa.com/image/1094/1238/100/06/P01130198_d2.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 4.5,
+     "basis": "expert",
+     "evidence": "ELLE UK's editor-in-chief says the (crystal) sibling wears like a slipper; leather sole and slouched build per retailer.",
+     "sources": [
+      "https://ca.news.yahoo.com/rise-cult-890-ala-ballet-140030047.html",
+      "https://www.mytheresa.com/us/en/women/alaia-leather-ballet-flats-black-p01130198"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 8.15,
+    "confidence": "medium",
+    "note": "Alaïa's best-known flat is now the fishnet mesh version; this scores the leather reference only."
+   }
+  },
+  {
+   "brand": "Repetto",
+   "reference_item": "Cendrillon ballet flats, black nappa calfskin, leather sole (V086VE-410)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Brand photos show a matte nappa calf with visible grain variation and slight unevenness at the quarter; good but plain; cotton lining.",
+     "sources": [
+      "https://repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html?country=US",
+      "https://repetto.com/cdn/shop/files/V086VE-410-P1.jpg?v=1707843566",
+      "https://repetto.com/cdn/shop/files/V086VE-410-P4.jpg?v=1724321270"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "The archetypal ballerina line: very low, slim round toe, close heel, slight leather heel.",
+     "sources": [
+      "https://repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html?country=US",
+      "https://repetto.com/cdn/shop/files/V086VE-410-P1.jpg?v=1707843566",
+      "https://repetto.com/cdn/shop/files/V086VE-410-P4.jpg?v=1724321270"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Neat grosgrain binding and drawstring bow; edges tidy; one Zappos owner saw a surface flaw.",
+     "sources": [
+      "https://repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html?country=US",
+      "https://repetto.com/cdn/shop/files/V086VE-410-P1.jpg?v=1707843566",
+      "https://repetto.com/cdn/shop/files/V086VE-410-P4.jpg?v=1724321270",
+      "https://www.zappos.com/product/review/8585259"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 5,
+     "basis": "spec",
+     "evidence": "Stitch-and-turn construction, which the brand says gives a supple shoe; owners note a thin sole with little support (the flip side of flexibility).",
+     "sources": [
+      "https://repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html?country=US",
+      "https://www.zappos.com/product/review/8585259"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 7.75,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "J.M. Weston",
+   "reference_item": "180 Loafer, women's, white soft calfskin (1282FRK1801F)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Brand photos show a clean, even calf with no visible grain flaws and a full calf lining.",
+     "sources": [
+      "https://jmweston.com/products/mocassin-180-femme-cuir-lisse-blanc?country=US",
+      "https://jmweston.com/cdn/shop/products/1282FRK1801FF_2000x2000_crop_center@2x.png?v=1748419297",
+      "https://jmweston.com/cdn/shop/files/1282FRK1801FP_2000x2000_crop_center.png?v=1748419310"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Rounded, high-volume toe on a thick Goodyear sole: the men's 180 shape scaled down; classic and well balanced but substantial rather than sleek on a woman's foot.",
+     "sources": [
+      "https://jmweston.com/cdn/shop/products/1282FRK1801FF_2000x2000_crop_center@2x.png?v=1748419297",
+      "https://jmweston.com/cdn/shop/files/1282FRK1801FP_2000x2000_crop_center.png?v=1748419310"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 5,
+     "basis": "photo",
+     "evidence": "Fine, even welt stitching, crisp burnished sole edge and stacked heel, tidy apron and saddle stitching.",
+     "sources": [
+      "https://jmweston.com/cdn/shop/products/1282FRK1801FF_2000x2000_crop_center@2x.png?v=1748419297",
+      "https://jmweston.com/cdn/shop/files/1282FRK1801FP_2000x2000_crop_center.png?v=1748419310"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 2,
+     "basis": "expert",
+     "evidence": "Die Workwear: notoriously stiff, about two months of regular wear to break in (men's 180).",
+     "sources": [
+      "https://dieworkwear.com/?p=912"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 7.6,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Khaite",
+   "reference_item": "Marcy leather ballerina flat (lambskin)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Retailer profile shows a smooth, even lambskin with a light sheen.",
+     "sources": [
+      "https://www.modaoperandi.com/women/p/khaite/marcy-ballerina-2/599544",
+      "https://cdn.modaoperandi.com/assets/images/products/960225/599544/large_khaite-off-white-marcy-ballerina-2.jpg?_v=0"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "High vamp, glove-close slipper with a softly rounded toe on a very thin sole; minimal and refined.",
+     "sources": [
+      "https://www.modaoperandi.com/women/p/khaite/marcy-ballerina-2/599544",
+      "https://cdn.modaoperandi.com/assets/images/products/960225/599544/large_khaite-off-white-marcy-ballerina-2.jpg?_v=0"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Clean unpiped topline and fine sole edge in the single profile shot; too little detail visible to score higher.",
+     "sources": [
+      "https://www.modaoperandi.com/women/p/khaite/marcy-ballerina-2/599544",
+      "https://cdn.modaoperandi.com/assets/images/products/960225/599544/large_khaite-off-white-marcy-ballerina-2.jpg?_v=0"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Paper-thin sole and unstructured lambskin in photo; editor's note calls it walkable. No owner reports.",
+     "sources": [
+      "https://www.modaoperandi.com/women/p/khaite/marcy-ballerina-2/599544",
+      "https://cdn.modaoperandi.com/assets/images/products/960225/599544/large_khaite-off-white-marcy-ballerina-2.jpg?_v=0"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 7.9,
+    "confidence": "low",
+    "note": "Khaite's current Marcy is mesh/crystal; this scores the leather version (now heavily marked down)."
+   }
+  },
+  {
+   "brand": "Roger Vivier",
+   "reference_item": "Belle Vivier ballerinas, black nappa leather",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Level Shoes close-up shows a fine, tight-grained, even nappa with leather lining.",
+     "sources": [
+      "https://us.levelshoes.com/roger-vivier-belle-vivier-ballerinas-black-leather-women-ballerinas-hmtj3v",
+      "https://assets.levelshoes.com/cdn-cgi/image/width=1440,height=2016,quality=90,format=webp/media/catalog/product/r/v/rvw7594104091t-b999_1.jpg?ts=20241228030525",
+      "https://assets.levelshoes.com/cdn-cgi/image/width=1440,height=2016,quality=90,format=webp/media/catalog/product/r/v/rvw7594104091t-b999_5.jpg?ts=20241228030525"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Long, low line with a crisp squared toe and small slanted heel; elastic topline sits close to the foot.",
+     "sources": [
+      "https://assets.levelshoes.com/cdn-cgi/image/width=1440,height=2016,quality=90,format=webp/media/catalog/product/r/v/rvw7594104091t-b999_1.jpg?ts=20241228030525",
+      "https://assets.levelshoes.com/cdn-cgi/image/width=1440,height=2016,quality=90,format=webp/media/catalog/product/r/v/rvw7594104091t-b999_5.jpg?ts=20241228030525"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Clean turned edges, finished natural leather sole edge, polished buckle set straight.",
+     "sources": [
+      "https://assets.levelshoes.com/cdn-cgi/image/width=1440,height=2016,quality=90,format=webp/media/catalog/product/r/v/rvw7594104091t-b999_5.jpg?ts=20241228030525"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Thin sole and soft gathered nappa in profile; no owner reports.",
+     "sources": [
+      "https://assets.levelshoes.com/cdn-cgi/image/width=1440,height=2016,quality=90,format=webp/media/catalog/product/r/v/rvw7594104091t-b999_1.jpg?ts=20241228030525"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 8.3,
+    "confidence": "low"
+   }
+  },
+  {
+   "brand": "Manolo Blahnik",
+   "reference_item": "Maysale suede point-toe flat (brown)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "NAP close-up shows a fine, even suede nap and a glossy leather lining.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/pointed-toe-flats/maysale-suede-point-toe-flats/1647597338642787",
+      "https://www.net-a-porter.com/variants/images/1647597338642787/cu/w2000_q60.jpg",
+      "https://www.net-a-porter.com/variants/images/1647597338642787/in/w2000_q60.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 5,
+     "basis": "photo",
+     "evidence": "Long, sharp, low point-toe last with a slim waist and neat covered heel: the most elegant profile in the set.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/1647597338642787/in/w2000_q60.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Tightly turned topline, precise stitching on the covered buckle, clean sole and heel edges.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/1647597338642787/cu/w2000_q60.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 4.5,
+     "basis": "owner_report",
+     "evidence": "Very thin sole (photo); a stylist calls the Maysale comfortable despite looking pinchy.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/1647597338642787/in/w2000_q60.jpg",
+      "https://farfetch.com/style-guide/how-to/manolo-blahnik-shoes-a-styling-size-fit-guide"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 9.0,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "G.H. Bass",
+   "reference_item": "Women's Whitney Weejuns Penny Loafer, black leather",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 2,
+     "basis": "photo",
+     "evidence": "Brand photo shows a glossy coated finish with puckering at the vamp; reviewers found corrected grain on a men's pair.",
+     "sources": [
+      "https://www.ghbass.com/products/women-whitney-weejuns-penny-loafer-black?country=US",
+      "https://www.ghbass.com/cdn/shop/files/product_14333433_whitney_20wj_lm_black_001-001-064_main_sq_gy.jpg?v=1795683780&width=1946",
+      "https://www.reviewed.com/style/features/bass-weejuns-review-penny-loafer",
+      "https://www.gentlemansgazette.com/weejuns-penny-loafers-review/"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Classic Weejun proportions: moderately slim but with a blunt toe; ordinary.",
+     "sources": [
+      "https://www.ghbass.com/products/women-whitney-weejuns-penny-loafer-black?country=US",
+      "https://www.ghbass.com/cdn/shop/files/product_14333433_whitney_20wj_lm_black_001-001-064_main_sq_gy.jpg?v=1795683780&width=1946"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 2.5,
+     "basis": "expert",
+     "evidence": "Gentleman's Gazette: uneven stitch spacing, asymmetric beef rolls, a small seam tear on a new pair; Reviewed also notes uneven stitching. Close-up shows chunky, irregular apron stitches.",
+     "sources": [
+      "https://www.gentlemansgazette.com/weejuns-penny-loafers-review/",
+      "https://www.reviewed.com/style/features/bass-weejuns-review-penny-loafer",
+      "https://www.ghbass.com/cdn/shop/files/product_14333433_whitney_20wj_lm_black_001-001-064_main_sq_gy.jpg?v=1795683780&width=1946"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Unlined Blake build; reviewers find it comfortable out of the box, but 3-4 of 25 Zappos owners report stiff leather or a long break-in.",
+     "sources": [
+      "https://www.zappos.com/product/review/8905599",
+      "https://www.reviewed.com/style/features/bass-weejuns-review-penny-loafer"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 5.15,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Valentino Garavani",
+   "reference_item": "Rockstud Kidskin Ballerinas, black (WS0QQ0WZD_0NO)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "On-foot brand photo shows a smooth, even kidskin; good but unremarkable surface.",
+     "sources": [
+      "https://www.valentino.com/en-us/product-rockstud-kidskin-ballerinas-WS0QQ0WZD_0NO",
+      "https://valentino-cdn.thron.com/delivery/public/image/valentino/539b32d9-21e7-4536-8394-d564fa49d285/ihqstx/std/1600x0/Rockstud-Kidskin-Ballerinas?quality=90&format=auto"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Sharp, long pointed last sits close, but the caged stud straps break the line and read busy rather than quiet.",
+     "sources": [
+      "https://www.valentino.com/en-us/product-rockstud-kidskin-ballerinas-WS0QQ0WZD_0NO",
+      "https://valentino-cdn.thron.com/delivery/public/image/valentino/539b32d9-21e7-4536-8394-d564fa49d285/ihqstx/std/1600x0/Rockstud-Kidskin-Ballerinas?quality=90&format=auto"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Studs evenly spaced and toe cap set cleanly; painted red edge lining visible at the straps.",
+     "sources": [
+      "https://www.valentino.com/en-us/product-rockstud-kidskin-ballerinas-WS0QQ0WZD_0NO",
+      "https://valentino-cdn.thron.com/delivery/public/image/valentino/539b32d9-21e7-4536-8394-d564fa49d285/ihqstx/std/1600x0/Rockstud-Kidskin-Ballerinas?quality=90&format=auto"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 2,
+     "basis": "owner_report",
+     "evidence": "PurseBlog commenters: one needed a year to break the flats in, another tolerates them only 1-2 hours.",
+     "sources": [
+      "https://www.purseblog.com/valentino/ultimate-shoe-guide-valentino-rockstud"
+     ]
+    },
+    "evidenced_weight": 1.0,
+    "score_1_10": 6.55,
+    "confidence": "medium"
+   }
+  }
+ ]
+}

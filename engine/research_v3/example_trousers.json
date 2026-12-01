@@ -1,0 +1,342 @@
+{
+ "category": "trousers",
+ "brands": [
+  {
+   "brand": "Loro Piana",
+   "pieces": [
+    {
+     "name": "Becker Pants, virgin wool-silk barathea (FRW1315)",
+     "why_core": "LP's sharpest classic tailored trouser in its own woven cloth; the v2 reference and the house's dress-trouser archetype (darted crease, horn button, covered-button welts).",
+     "price_usd": 2400,
+     "price_source": "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html",
+     "spec_sheet": {
+      "composition": "83% virgin wool, 17% silk barathea; cashmere zibeline side panel; pockets lined in silk; no full lining stated",
+      "mill": "Loro Piana (house is a vertically integrated weaver; cloth not separately attributed on page)",
+      "made_in": "Italy",
+      "construction": "Zip fly, metal hook and horn button; darts with pressed crease; welt back pockets with fabric-covered buttons",
+      "disclosure": 2,
+      "sources": [
+       "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4.5,
+       "basis": "spec+in-house mill",
+       "evidence": "Dense wool-silk barathea from a house that weaves its own cloth. Not 5: weight unstated and a 17% silk face can shine at wear points.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html"
+       ]
+      },
+      "Cut and drape": {
+       "score": 4,
+       "basis": "photo (brand on-body)",
+       "evidence": "Brand on-body image read in refinement pass: slim straight leg, crease unbroken to a clean break, flat waistband with no fly pull. Held at 4 because it is brand-styled imagery only, with no editor try-on or owner fit report; brand copy calls it both slim and regular fit.",
+       "sources": [
+        "https://media.loropiana.com/PRODUCTS/HYBRIS/FRW/FRW1315/8000/L3/E2CD6DC0-1742-4B94-ACE7-CE4AF25BC119_FRW1315_8000_MEDIUM.jpg",
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand copy (cap 3.5)",
+       "evidence": "Silk pocketing, horn button with hook, covered-button welts. Inlays, waistband build and hand work not disclosed.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports found on this or a sibling LP trouser.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand page shows 4.7/5 with no count and no text reviews; one unverified Trustpilot report of unnamed LP pants losing stitching within two weeks. Too thin to score.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html",
+        "https://se.trustpilot.com/review/www.loropiana.com"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html",
+       "https://se.trustpilot.com/review/www.loropiana.com"
+      ],
+      "n": 1,
+      "defect_mentions": {
+       "seam failure (style unknown)": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Anecdotal (n under 20); brand star rating has no count or text."
+     },
+     "guidance": {
+      "fit_notes": "Mid rise, straight leg with pressed crease; brand copy says both slim and regular fit, so expect a closer leg than LP's pleated styles. Try before buying.",
+      "care": "Professional dry cleaning; brand asks not to wear two days running so the fibres recover; store folded with cedar.",
+      "weight_or_warmth": "Mid-weight barathea; three-season. Weight not published.",
+      "lining": "Pockets lined in silk; body lining not stated.",
+      "length_and_rise": "Mid rise; straight hem; inseam not published.",
+      "alteration": "Plain straight hem is simple to shorten; waist alteration possible via centre-back seam in principle, inlay not disclosed.",
+      "repair": "Not published; a good tailor can re-stitch seams and replace hooks.",
+      "where_to_try": "Loro Piana boutiques (store locator on us.loropiana.com; NYC Madison Avenue flagship, not re-verified this pass). Department-store stock of these exact styles not verified.",
+      "returns": "Free returns within 30 days of receipt on us.loropiana.com; complimentary shipping (seen 2026-12-01 on Kelsey page).",
+      "caveat": "Beautiful dress cloth, but 17% silk can shine at seat and knees with heavy wear; not a daily workhorse at $2,400."
+     },
+     "sources": [
+      "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html",
+      "https://media.loropiana.com/PRODUCTS/HYBRIS/FRW/FRW1315/8000/L3/E2CD6DC0-1742-4B94-ACE7-CE4AF25BC119_FRW1315_8000_MEDIUM.jpg"
+     ],
+     "quality_preview": {
+      "quality_1_5": 4.07,
+      "quality_1_10": 8.13,
+      "evidenced_weight_pct": 75
+     }
+    },
+    {
+     "name": "Kelsey Pants, wool-cashmere melton (FRW1546)",
+     "why_core": "Recurring LP pattern: offered on the US site in several cloths (wool-cashmere melton in two colours, Pecora Nera) and priced at the house's entry point for wool trousers.",
+     "price_usd": 2150,
+     "price_source": "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html",
+     "spec_sheet": {
+      "composition": "90% wool, 10% cashmere melton; unlined",
+      "mill": "Loro Piana house cloth (not separately attributed)",
+      "made_in": "Italy",
+      "construction": "Zip with horn buttons; straight pockets with ticket pocket; back welt pockets; belt loops; unlined",
+      "disclosure": 2,
+      "sources": [
+       "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html",
+       "https://us.loropiana.com/en/c/woman/trousers-and-shorts"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4.5,
+       "basis": "spec+in-house mill",
+       "evidence": "Wool-cashmere melton from LP's own cloth range: dense, warm and soft. Not 5: melton is a felted winter cloth that keeps a softer crease than a worsted, and weight is unstated.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only brand copy (high rise, straight leg, ankle length, regular fit). No try-on, retailer fit note or owner fit report found; not scored from copy.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand copy (cap 3.5)",
+       "evidence": "Horn buttons, ticket pocket, back welts, belt loops; unlined (normal for melton). Internals undisclosed.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand page shows 4.8/5 with no count or text. Not scored.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Star rating without count or text not counted."
+     },
+     "guidance": {
+      "fit_notes": "High rise, straight leg, ankle length (brand). Sizes IT 36 to 52.",
+      "care": "Professional dry cleaning; brand asks not to wear two days running so the fibres recover; store folded with cedar.",
+      "weight_or_warmth": "Melton: warm winter trouser; unlined, so may feel scratchy on bare skin for sensitive wearers (not reported, a property of melton).",
+      "lining": "Unlined.",
+      "length_and_rise": "High rise; ankle length by design, so do not expect to lengthen much.",
+      "alteration": "Ankle length leaves little to let down; shortening is easy.",
+      "repair": "Not published; standard tailor repairs.",
+      "where_to_try": "Loro Piana boutiques (store locator on us.loropiana.com; NYC Madison Avenue flagship, not re-verified this pass). Department-store stock of these exact styles not verified.",
+      "returns": "Free returns within 30 days of receipt on us.loropiana.com; complimentary shipping (seen 2026-12-01 on Kelsey page).",
+      "caveat": "A cosy winter trouser rather than a sharp one; ankle length suits a loafer, not a heel."
+     },
+     "sources": [
+      "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html",
+      "https://us.loropiana.com/en/c/woman/trousers-and-shorts"
+     ],
+     "quality_preview": {
+      "quality_1_5": 4.1,
+      "quality_1_10": 8.2,
+      "evidenced_weight_pct": 50
+     }
+    },
+    {
+     "name": "Hector Pants, Wish wool-cashmere, pleated (FRW0337)",
+     "why_core": "LP's pleated tailored trouser in Wish wool, the house's own premium wool; two Hector listings on the US site.",
+     "price_usd": 2250,
+     "price_source": "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html",
+     "spec_sheet": {
+      "composition": "90% virgin wool (Wish), 10% cashmere; pockets lined in silk",
+      "mill": "Loro Piana house cloth (Wish is an LP fibre name; micron not stated)",
+      "made_in": "Italy",
+      "construction": "Waist pleats; zip fly with concealed metal hook and horn button; welt pockets; horn-button back pocket; belt loops",
+      "disclosure": 2,
+      "sources": [
+       "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html",
+       "https://us.loropiana.com/en/c/woman/trousers-and-shorts"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4.5,
+       "basis": "spec+in-house mill",
+       "evidence": "Wish wool with cashmere in a mouline stripe; house cloth. Not 5: weight and micron unstated; cashmere content softens the crease.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand copy only (high rise, waist pleats, straight leg). No independent fit data found.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand copy (cap 3.5)",
+       "evidence": "Concealed hook, horn buttons, silk pocketing, pleats. Internals undisclosed.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand page rating is 3.4/5, notably lower than siblings, but with no count or text; flagged, not scored.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "3.4/5 star rating with unknown count; reason unknown."
+     },
+     "guidance": {
+      "fit_notes": "High rise with front pleats, straight leg, regular fit (brand). The pleats add room at the hip, kinder than the flat-front Becker for a fuller figure.",
+      "care": "Professional dry cleaning; brand asks not to wear two days running so the fibres recover; store folded with cedar.",
+      "weight_or_warmth": "Not published; wool-cashmere suiting, likely three-season.",
+      "lining": "Pockets in silk; body lining not stated.",
+      "length_and_rise": "High rise; inseam not published.",
+      "alteration": "Straight hem shortens easily; pleated front limits how far the waist can be taken in without rebalancing pleats.",
+      "repair": "Not published.",
+      "where_to_try": "Loro Piana boutiques (store locator on us.loropiana.com; NYC Madison Avenue flagship, not re-verified this pass). Department-store stock of these exact styles not verified.",
+      "returns": "Free returns within 30 days of receipt on us.loropiana.com; complimentary shipping (seen 2026-12-01 on Kelsey page).",
+      "caveat": "The brand's own page shows a weak 3.4 rating with no explanation; try on rather than order blind."
+     },
+     "sources": [
+      "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html"
+     ],
+     "quality_preview": {
+      "quality_1_5": 4.1,
+      "quality_1_10": 8.2,
+      "evidenced_weight_pct": 50
+     }
+    }
+   ],
+   "brand_quality_note": "Best cloth in the group (LP weaves its own), but nothing beyond the brand's own page and photos supports cut, construction or wear. Becker is the best-evidenced and most classic; Hector carries an unexplained 3.4 rating.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 10,
+    "fullprice_score": 8,
+    "staying_power": 7,
+    "since_year": 1924,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "No trouser resale market data; null and dropped.",
+      "sources": []
+     },
+     "demand": {
+      "note": "EUR 2.4bn sales 2023 with controlled production; not in Lyst top 20 (carried from desirability_8b).",
+      "sources": [
+       "https://fashionunited.com/news/fashion/loro-pianas-quiet-ascent-to-become-lvmhs-hermes/2025031465003"
+      ]
+     },
+     "insider": {
+      "note": "Defining quiet-luxury house (Luxe Digital, SCMP).",
+      "sources": [
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "No public sales; rare modest clearance per 2025 blog; not on The Outnet. All three pieces at full price on us.loropiana.com on 2026-12-01 (holiday period).",
+      "sources": [
+       "https://apartstyle.com/post/does-loro-piana-have-sales",
+       "https://theoutnet.com/en-us/designers",
+       "https://us.loropiana.com/en/c/woman/trousers-and-shorts"
+      ]
+     },
+     "staying_power": {
+      "note": "Brand since 1924 (founding-year proxy); trouser patterns recur across seasons (Kelsey in several cloths).",
+      "sources": [
+       "https://us.loropiana.com/en/c/woman/trousers-and-shorts"
+      ]
+     },
+     "taste": {
+      "note": "No exterior branding on any of the three trousers.",
+      "sources": [
+       "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html",
+       "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html",
+       "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "score_preview": 7.88,
+    "score_note": "Weighted over present components (resale null, dropped); taste penalty applied only if taste <= 5."
+   },
+   "red_team": "July 2025 Milan court placed LP under judicial administration over unauthorised subcontractors (jackets, not trousers): Made in Italy does not prove in-house make. Hector shows a 3.4/5 brand rating. One Trustpilot seam-failure report on unnamed pants. Prices of $2,150 to $2,400 buy cloth, not proven construction.",
+   "positive_evidence": "House-woven cloth with full composition and Italian origin on every page; free 30-day returns; no sales culture.",
+   "confidence": "medium",
+   "status": "ranked",
+   "brand_quality_preview": {
+    "mean_1_10": 8.18,
+    "spread": 0.07,
+    "note": "Mean of evidenced weighted averages per piece; null criteria excluded, so compare with evidenced_weight_pct."
+   },
+   "cut_evidenced_pieces": 1
+  }
+ ]
+}

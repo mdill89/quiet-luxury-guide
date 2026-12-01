@@ -1,0 +1,460 @@
+{
+  "handbags": {
+    "brands": {
+      "Hermès": {
+        "tier": "top",
+        "reason": "The benchmark for leather, hand saddle stitching and long-term wear. Resale retention is the highest of any major house, and key models resell above retail.",
+        "sources": [
+          "https://www.tannerleatherstein.com/blogs/tanners-newsleather/ranking-luxury-handbag-brands-what-luxury-really-means-today",
+          "https://bd.fashionnetwork.com/news/Hermes-handbags-continue-to-retain-most-value-at-resale-bottega-veneta-climbs,1344603.html",
+          "https://fashionunited.com/news/retail/second-hand-the-row-follows-close-behind-hermes-and-goyard-with-97-percent-retention-rate/2025121169605",
+          "https://www.whowhatwear.com/best-designer-bags"
+        ]
+      },
+      "The Row": {
+        "tier": "strong",
+        "reason": "The editor favorite for logo-free leather. Rebag puts average bag retention near 97%, in its top bracket. Owner reports on long-term wear are still thin next to Hermès.",
+        "sources": [
+          "https://fashionunited.com/news/retail/second-hand-the-row-follows-close-behind-hermes-and-goyard-with-97-percent-retention-rate/2025121169605",
+          "https://www.journalduluxe.fr/fr/business/hermes-the-row-marques-marche-secondaire",
+          "https://www.whowhatwear.com/best-designer-bags"
+        ]
+      },
+      "Loro Piana": {
+        "tier": "strong",
+        "reason": "Owners rate the leather very highly, and forum posters name it as a Hermès-level alternative. Bale and Extra owners criticize the shape and the open top, and no long-wear or resale data was found.",
+        "sources": [
+          "https://forum.purseblog.com/threads/loro-piana-bale-bag.1059487/",
+          "https://forum.purseblog.com/threads/what-brand-is-comparable-to-hermes-quality.1029808"
+        ]
+      },
+      "Chanel": {
+        "tier": "strong",
+        "reason": "Caviar holds up for over a decade and resale retention is among the best (about 75% per Rebag). Owners report uneven quilting and stitching at current prices, so the worth-it case is weaker than the build.",
+        "sources": [
+          "https://bd.fashionnetwork.com/news/Hermes-handbags-continue-to-retain-most-value-at-resale-bottega-veneta-climbs,1344603.html",
+          "https://forum.purseblog.com/threads/chanel-bag-price-quality-worth-it.1057885",
+          "https://forum.purseblog.com/threads/what-brand-is-comparable-to-hermes-quality.1029808",
+          "https://www.tannerleatherstein.com/blogs/tanners-newsleather/ranking-luxury-handbag-brands-what-luxury-really-means-today"
+        ]
+      },
+      "Loewe": {
+        "tier": "strong",
+        "reason": "Leather sourcing and Spanish workshops are rated near the top. Owners say the Puzzle is soft and durable over years. Resale trails The Row only slightly.",
+        "sources": [
+          "https://www.tannerleatherstein.com/blogs/tanners-newsleather/ranking-luxury-handbag-brands-what-luxury-really-means-today",
+          "https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817",
+          "https://www.journalduluxe.fr/fr/business/hermes-the-row-marques-marche-secondaire"
+        ]
+      },
+      "Bottega Veneta": {
+        "tier": "strong",
+        "reason": "Intrecciato craftsmanship is rated near the top, and resale is climbing. Owners describe 2004-2018 pieces as impeccable but report less consistency since, so some prefer pre-loved.",
+        "sources": [
+          "https://www.tannerleatherstein.com/blogs/tanners-newsleather/ranking-luxury-handbag-brands-what-luxury-really-means-today",
+          "https://forum.purseblog.com/threads/what-brand-is-comparable-to-hermes-quality.1029808",
+          "https://bd.fashionnetwork.com/news/Hermes-handbags-continue-to-retain-most-value-at-resale-bottega-veneta-climbs,1344603.html",
+          "https://www.whowhatwear.com/best-designer-bags"
+        ]
+      },
+      "Phoebe Philo": {
+        "tier": "no consensus",
+        "reason": "The label is too new for a track record. Critics widely call the prices extreme, and early comments predict weak resale. No owner durability reports yet.",
+        "sources": [
+          "https://www.purseblog.com/phoebe-philo/is-phoebe-philo-the-ultimate-quiet-luxury-bag-brand/"
+        ]
+      },
+      "Celine": {
+        "tier": "strong",
+        "reason": "Owners say Phantom and Luggage bags wear well. Resale demand is high (strong Phantom figures, overall retention on par with Prada and Bottega). Leather is good but is not singled out as best in class.",
+        "sources": [
+          "https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817",
+          "https://www.journalduluxe.fr/fr/business/hermes-the-row-marques-marche-secondaire",
+          "https://bd.fashionnetwork.com/news/Hermes-handbags-continue-to-retain-most-value-at-resale-bottega-veneta-climbs,1344603.html"
+        ]
+      },
+      "Louis Vuitton": {
+        "tier": "strong",
+        "reason": "Coated canvas is extremely durable in owner reports, and resale retention is high (about 80%). It is logo-heavy, and entry-level leather quality is uneven, so this rating rests on build and resale, not on leather.",
+        "sources": [
+          "https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817",
+          "https://bd.fashionnetwork.com/news/Hermes-handbags-continue-to-retain-most-value-at-resale-bottega-veneta-climbs,1344603.html",
+          "https://www.tannerleatherstein.com/blogs/tanners-newsleather/ranking-luxury-handbag-brands-what-luxury-really-means-today"
+        ]
+      },
+      "Dior": {
+        "tier": "middle",
+        "reason": "Editors favor it for heritage designs and the Lady Dior sells steadily. Little is said about its leather or build, and owners mention scratching. No strong retention data.",
+        "sources": [
+          "https://www.whowhatwear.com/best-designer-bags",
+          "https://forum.purseblog.com/threads/chanel-bag-price-quality-worth-it.1057885",
+          "https://www.fashionphile.com/blogs/academy/2025-resale-report"
+        ]
+      },
+      "Delvaux": {
+        "tier": "strong",
+        "reason": "Forum regulars name it among the few houses comparable to Hermès, and it offers an in-house bag spa. Owners call the bags well made. Resale is thin and illiquid.",
+        "sources": [
+          "https://forum.purseblog.com/threads/what-brand-is-comparable-to-hermes-quality.1029808",
+          "https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817"
+        ]
+      },
+      "Alaïa": {
+        "tier": "no consensus",
+        "reason": "The Le Teckel is an editor-driven trend bag. No owner or resale-desk evidence on its leather or wear was found.",
+        "sources": [
+          "https://whowhatwear.com/fashion/luxury/alaia-le-teckel-khaite-simona-bag-trend"
+        ]
+      },
+      "Khaite": {
+        "tier": "no consensus",
+        "reason": "Owner evidence is thin and mixed: one owner reports scratch-resistant leather after 10 months, and another thread is titled underwhelmed. Not yet a resale category.",
+        "sources": [
+          "https://forum.purseblog.com/threads/khaite-handbag-quality.1066729/",
+          "https://forum.purseblog.com/threads/khaite-bag-underwhelmed.1068636/"
+        ]
+      },
+      "Polène": {
+        "tier": "middle",
+        "reason": "Sturdy, decent leather for the price, and owners treat it as a value pick rather than heirloom quality. Little resale.",
+        "sources": [
+          "https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817",
+          "https://forum.purseblog.com/threads/minimalist-low-key-bags-polene-leo-et-violette-etc.1021441"
+        ]
+      },
+      "Miu Miu": {
+        "tier": "middle",
+        "reason": "Trend-led. Resale is currently very strong (Rebag about 104%), but that reflects hype, not construction. Editors buy it for fun, not longevity.",
+        "sources": [
+          "https://fashionunited.com/news/retail/second-hand-the-row-follows-close-behind-hermes-and-goyard-with-97-percent-retention-rate/2025121169605",
+          "https://www.whowhatwear.com/best-designer-bags"
+        ]
+      },
+      "Saint Laurent": {
+        "tier": "weak",
+        "reason": "Quality is rated weak for the price, and the brand is widely available and logo-driven. Some owners like the soft quilted Icare.",
+        "sources": [
+          "https://www.tannerleatherstein.com/blogs/tanners-newsleather/ranking-luxury-handbag-brands-what-luxury-really-means-today",
+          "https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817"
+        ]
+      },
+      "Valextra": {
+        "tier": "strong",
+        "reason": "Forum posters name the Milan leather house as an alternative to Hermès for leather and finishing. Resale is thin, and owner wear reports are few.",
+        "sources": [
+          "https://forum.purseblog.com/threads/what-brand-is-comparable-to-hermes-quality.1029808"
+        ]
+      },
+      "Mark Cross": {
+        "tier": "no consensus",
+        "reason": "Owners complain mainly about how the Grace Box works (it opens forward and is small). There is no clear verdict on the leather. Resale prices are low.",
+        "sources": [
+          "https://forum.purseblog.com/threads/help-me-decide-mark-cross-grace-box-vs-launer-traviata.1064300"
+        ]
+      },
+      "Métier": {
+        "tier": "no consensus",
+        "reason": "Editors praise the Italian leather and construction, but no owner, repair or resale evidence was found.",
+        "sources": [
+          "https://sheerluxe.com/fashion/designer/4-quiet-luxury-bag-brands-everyone-should-know"
+        ]
+      },
+      "Gucci": {
+        "tier": "weak",
+        "reason": "It ranks low on quality and exclusivity because of discounting and overexposure. One owner reports a strap that came apart and was refused repair. The Jackie and Bamboo are classic exceptions.",
+        "sources": [
+          "https://www.tannerleatherstein.com/blogs/tanners-newsleather/ranking-luxury-handbag-brands-what-luxury-really-means-today",
+          "https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817"
+        ]
+      },
+      "Mansur Gavriel": {
+        "tier": "middle",
+        "reason": "Owners call the bags well made, and the raw vegetable-tanned totes take heavy use. It is a contemporary brand with little resale.",
+        "sources": [
+          "https://forum.purseblog.com/threads/quality-of-mansur-gavriel.910428/"
+        ]
+      },
+      "Launer": {
+        "tier": "strong",
+        "reason": "Forum posters name it among Hermès-comparable makers, and owners find the Traviata light and practical. Long-wear and resale evidence is thin.",
+        "sources": [
+          "https://forum.purseblog.com/threads/what-brand-is-comparable-to-hermes-quality.1029808",
+          "https://forum.purseblog.com/threads/help-me-decide-mark-cross-grace-box-vs-launer-traviata.1064300"
+        ]
+      },
+      "Goyard": {
+        "tier": "strong",
+        "reason": "Resale is the strongest of any house (Rebag about 123%), and the canvas is durable. But the core range is coated canvas, which caps it on leather, and it relies on recognition.",
+        "sources": [
+          "https://fashionunited.com/news/retail/second-hand-the-row-follows-close-behind-hermes-and-goyard-with-97-percent-retention-rate/2025121169605",
+          "https://www.tannerleatherstein.com/blogs/tanners-newsleather/ranking-luxury-handbag-brands-what-luxury-really-means-today"
+        ]
+      },
+      "Chloé": {
+        "tier": "middle",
+        "reason": "Forum regulars call it underrated, but owners say icons like the Paddington are heavy with hardware. Resale is modest.",
+        "sources": [
+          "https://forum.purseblog.com/threads/chloe-is-the-most-underrated-brand-right-now.1043558",
+          "https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817"
+        ]
+      },
+      "Strathberry": {
+        "tier": "middle",
+        "reason": "Owners report solid quality and good service at a contemporary price. It is not a resale or heirloom brand.",
+        "sources": [
+          "https://forum.purseblog.com/threads/minimalist-low-key-bags-polene-leo-et-violette-etc.1021441"
+        ]
+      },
+      "Fendi": {
+        "tier": "no consensus",
+        "reason": "The Baguette ranks among the most-shopped resale bags, but no source rates Fendi's leather or construction.",
+        "sources": [
+          "https://www.fashionphile.com/blogs/academy/2025-resale-report"
+        ]
+      },
+      "Balenciaga": {
+        "tier": "middle",
+        "reason": "Older City bags have lasted well, and resale is on par with Prada and Celine. It is trend-led, and demand swings with the designer.",
+        "sources": [
+          "https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817",
+          "https://bd.fashionnetwork.com/news/Hermes-handbags-continue-to-retain-most-value-at-resale-bottega-veneta-climbs,1344603.html",
+          "https://www.fashionphile.com/blogs/academy/2025-resale-report"
+        ]
+      },
+      "Prada": {
+        "tier": "middle",
+        "reason": "Quality is rated average for the price, but its nylon is very durable and the Re-Edition holds value. Editors trust its consistency.",
+        "sources": [
+          "https://www.tannerleatherstein.com/blogs/tanners-newsleather/ranking-luxury-handbag-brands-what-luxury-really-means-today",
+          "https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817",
+          "https://www.whowhatwear.com/designer-bags-that-hold-their-value"
+        ]
+      },
+      "Ferragamo": {
+        "tier": "middle",
+        "reason": "Craftsmanship is rated high and prices are fair, and posters name it as a Hermès alternative. Resale and desirability are weak, so its build is better than its standing.",
+        "sources": [
+          "https://www.tannerleatherstein.com/blogs/tanners-newsleather/ranking-luxury-handbag-brands-what-luxury-really-means-today",
+          "https://forum.purseblog.com/threads/what-brand-is-comparable-to-hermes-quality.1029808"
+        ]
+      }
+    },
+    "missing": [
+      "Moynat (named among Hermès-comparable leather houses)",
+      "Tod's (owners report bags lasting many years without failures)",
+      "Faure Le Page (named as a Hermès alternative)",
+      "Givenchy (Antigona and Pandora report good long-term wear)",
+      "Savette (editor quiet-luxury pick for Italian craft)",
+      "DeMellier (contemporary benchmark alongside Polène and Strathberry)"
+    ],
+    "sources_used": [
+      "https://www.tannerleatherstein.com/blogs/tanners-newsleather/ranking-luxury-handbag-brands-what-luxury-really-means-today",
+      "https://forum.purseblog.com/threads/what-brand-is-comparable-to-hermes-quality.1029808",
+      "https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817",
+      "https://bd.fashionnetwork.com/news/Hermes-handbags-continue-to-retain-most-value-at-resale-bottega-veneta-climbs,1344603.html",
+      "https://fashionunited.com/news/retail/second-hand-the-row-follows-close-behind-hermes-and-goyard-with-97-percent-retention-rate/2025121169605",
+      "https://www.journalduluxe.fr/fr/business/hermes-the-row-marques-marche-secondaire",
+      "https://www.fashionphile.com/blogs/academy/2025-resale-report",
+      "https://www.whowhatwear.com/best-designer-bags",
+      "https://www.whowhatwear.com/designer-bags-that-hold-their-value"
+    ]
+  },
+  "cashmere_knit": {
+    "brands": {
+      "Loro Piana": {
+        "tier": "top",
+        "reason": "Uses the finest fibre in the market (baby cashmere at about 13.5-14.5 microns). Knitwear writers and testers single it out on fibre quality, while noting a marketing premium in the price.",
+        "sources": [
+          "https://fashionista.com/2023/12/knitwear-fabric-content-sweater-shopping-guide",
+          "https://pamperherself.substack.com/p/old-money-elites-15-italian-cashmere",
+          "https://www.apetogentleman.com/best-luxury-knitwear-brands/",
+          "https://wallpaper.com/fashion-beauty/worlds-best-knitwear-brands"
+        ]
+      },
+      "Brunello Cucinelli": {
+        "tier": "top",
+        "reason": "Uses top-tier Cariaggi yarn and gets softness without over-milling it, so pieces last. Heavier and flatter knits than Loro Piana.",
+        "sources": [
+          "https://threadreaderapp.com/thread/1896637497297543659",
+          "https://pamperherself.substack.com/p/old-money-elites-15-italian-cashmere",
+          "https://www.apetogentleman.com/best-luxury-knitwear-brands/"
+        ]
+      },
+      "Lisa Yang": {
+        "tier": "middle",
+        "reason": "Design and consistency are well regarded. Some lines are blends (boucle with nylon), and the brand does not disclose its fibre source or mill.",
+        "sources": [
+          "https://pamperherself.substack.com/p/lisa-yang-11-types-of-cashmere-knitting"
+        ]
+      },
+      "Khaite": {
+        "tier": "strong",
+        "reason": "Editors consistently praise how soft and well made the cashmere is. Prices are very high and there is no pilling data from owners, so it is strong on hand but less certain on value.",
+        "sources": [
+          "https://marieclaire.co.uk/fashion/best-cashmere-jumpers",
+          "https://www.marieclaire.com/fashion/best-designer-sweaters/",
+          "https://realstyle.therealreal.com/?p=33818874"
+        ]
+      },
+      "Jenni Kayne": {
+        "tier": "middle",
+        "reason": "Testers report a dense knit that pills less than peers and fits well, and they say durability justifies the price. Mongolian cashmere, contemporary tier.",
+        "sources": [
+          "https://www.purewow.com/fashion/best-cashmere-sweaters",
+          "https://jolynneshane.com/the-best-cashmere-reviews-comparison.html",
+          "https://www.whowhatwear.com/best-cashmere-sweaters"
+        ]
+      },
+      "Johnstons of Elgin": {
+        "tier": "strong",
+        "reason": "One of the few vertically integrated Scottish mills, taking raw fibre through to finished garments. Uses finer hair and a durable bare finish, and owners say pieces last. Well priced for the quality.",
+        "sources": [
+          "https://www.countryandtownhouse.com/style/fashion/british-cashmere",
+          "https://fashionista.com/2023/12/knitwear-fabric-content-sweater-shopping-guide",
+          "https://threadreaderapp.com/thread/1896637497297543659",
+          "https://www.mumsnet.com/talk/style_and_beauty/4365206-cashmere-jumpers-differences-between-brands"
+        ]
+      },
+      "Barrie": {
+        "tier": "strong",
+        "reason": "A Hawick mill owned by Chanel, praised for finer fibre, precise finishing and intarsia, and each garment's wash is judged on its own. Owners rate it beautiful but expensive.",
+        "sources": [
+          "https://wallpaper.com/fashion-beauty/worlds-best-knitwear-brands",
+          "https://www.apetogentleman.com/best-luxury-knitwear-brands/",
+          "https://forum.purseblog.com/threads/recommendations-for-high-quality-cashmere.1060416/page-5",
+          "https://threadreaderapp.com/thread/1896637497297543659"
+        ]
+      },
+      "Prada": {
+        "tier": "no consensus",
+        "reason": "No owner or tester evidence on Prada's own cashmere was found. It is not regarded as a knit specialist.",
+        "sources": []
+      },
+      "Ralph Lauren": {
+        "tier": "middle",
+        "reason": "Editors praise the softness and classic cable knits. Quality varies widely between lines, and there is no pilling data.",
+        "sources": [
+          "https://www.whowhatwear.com/fashion/jumpers-sweaters/viral-cashmere-sweaters-winter-2025",
+          "https://www.marieclaire.com/fashion/best-designer-sweaters/"
+        ]
+      },
+      "Vince": {
+        "tier": "middle",
+        "reason": "Testers report a dense, weighty knit with little pilling after three years. A good contemporary buy, especially on sale.",
+        "sources": [
+          "https://jolynneshane.com/the-best-cashmere-reviews-comparison.html",
+          "https://www.whowhatwear.com/best-cashmere-sweaters"
+        ]
+      },
+      "Max Mara": {
+        "tier": "no consensus",
+        "reason": "Known for cashmere coat cloth (some from Lanificio Colombo). No owner or tester verdict on its knitwear was found.",
+        "sources": [
+          "https://pamperherself.substack.com/p/old-money-elites-15-italian-cashmere"
+        ]
+      },
+      "Gabriela Hearst": {
+        "tier": "no consensus",
+        "reason": "No owner or tester evidence on its cashmere knits was found.",
+        "sources": []
+      },
+      "The Row": {
+        "tier": "strong",
+        "reason": "Editors describe a knit with real weight and tension that justifies the cost. Prices are extreme and some styles are wool blends, and there is no pilling data.",
+        "sources": [
+          "https://www.whowhatwear.com/fashion/shopping/the-row-cashmere",
+          "https://realstyle.therealreal.com/?p=33818874"
+        ]
+      },
+      "Chinti and Parker": {
+        "tier": "no consensus",
+        "reason": "Praised for playful, design-led knits made partly in London. No fibre, mill or durability evidence was found.",
+        "sources": [
+          "https://www.countryandtownhouse.com/style/fashion/british-cashmere"
+        ]
+      },
+      "Toteme": {
+        "tier": "middle",
+        "reason": "Minimal knits that resale editors say can be worn for years. No fibre-grade or pilling evidence.",
+        "sources": [
+          "https://realstyle.therealreal.com/?p=33818874"
+        ]
+      },
+      "Guest in Residence": {
+        "tier": "middle",
+        "reason": "Testers find it warm but light with little pilling over time, and editors call it heirloom-grade. Sources and mills are not well documented.",
+        "sources": [
+          "https://www.whowhatwear.com/fashion/jumpers-sweaters/viral-cashmere-sweaters-winter-2025",
+          "https://marieclaire.co.uk/fashion/best-cashmere-jumpers"
+        ]
+      },
+      "Allude": {
+        "tier": "no consensus",
+        "reason": "No owner, tester or editor evidence was found.",
+        "sources": []
+      },
+      "N.Peal": {
+        "tier": "middle",
+        "reason": "Works directly with Mongolian cashmere for consistent, cleanly finished knits. Mid-priced and heavily marked down, with no mill disclosed.",
+        "sources": [
+          "https://www.apetogentleman.com/best-luxury-knitwear-brands/",
+          "https://riseandfall.co/blogs/news/best-luxury-cashmere-brands-compared",
+          "https://forum.purseblog.com/threads/recommendations-for-high-quality-cashmere.1060416/page-5"
+        ]
+      },
+      "Pringle of Scotland": {
+        "tier": "no consensus",
+        "reason": "Heritage Scottish name, but the only current quality comment is one positive owner remark.",
+        "sources": [
+          "https://www.mumsnet.com/talk/style_and_beauty/4365206-cashmere-jumpers-differences-between-brands"
+        ]
+      },
+      "Malo": {
+        "tier": "no consensus",
+        "reason": "Florentine cashmere house relaunched in 2025. Praised for archive stitches and flat ribbing, but there is little owner evidence and changes of ownership add uncertainty.",
+        "sources": [
+          "https://elitetraveler.com/style/high-quality-cashmere",
+          "https://pamperherself.substack.com/p/old-money-elites-15-italian-cashmere"
+        ]
+      },
+      "Extreme Cashmere": {
+        "tier": "middle",
+        "reason": "Design-led Mongolian cashmere in one-size shapes. Forum owners recommend it, but no testing of fibre or pilling was found.",
+        "sources": [
+          "https://elitetraveler.com/style/high-quality-cashmere",
+          "https://wallpaper.com/fashion-beauty/worlds-best-knitwear-brands",
+          "https://forum.purseblog.com/threads/recommendations-for-high-quality-cashmere.1060416/page-5"
+        ]
+      },
+      "Hermès": {
+        "tier": "no consensus",
+        "reason": "No owner or tester evidence on Hermès knitwear was found (its cashmere fabric comes partly from Colombo).",
+        "sources": [
+          "https://pamperherself.substack.com/p/old-money-elites-15-italian-cashmere"
+        ]
+      }
+    },
+    "missing": [
+      "William Lockie (Hawick maker, tight consistent knitting)",
+      "The Elder Statesman (hand-made, tightly controlled quality)",
+      "Begg x Co (15.5-micron Scottish cashmere)",
+      "Brora (British reference, mixed owner durability)",
+      "Piacenza 1733 (in-house Biella production, long fibre)",
+      "Sa Su Phi (praised as flat and durable)",
+      "Cruciani (fine lustrous base layers)",
+      "Naadam (value reference tested against most lists)"
+    ],
+    "sources_used": [
+      "https://threadreaderapp.com/thread/1896637497297543659",
+      "https://pamperherself.substack.com/p/old-money-elites-15-italian-cashmere",
+      "https://fashionista.com/2023/12/knitwear-fabric-content-sweater-shopping-guide",
+      "https://www.apetogentleman.com/best-luxury-knitwear-brands/",
+      "https://wallpaper.com/fashion-beauty/worlds-best-knitwear-brands",
+      "https://www.countryandtownhouse.com/style/fashion/british-cashmere",
+      "https://www.purewow.com/fashion/best-cashmere-sweaters",
+      "https://jolynneshane.com/the-best-cashmere-reviews-comparison.html",
+      "https://realstyle.therealreal.com/?p=33818874",
+      "https://marieclaire.co.uk/fashion/best-cashmere-jumpers"
+    ]
+  }
+}

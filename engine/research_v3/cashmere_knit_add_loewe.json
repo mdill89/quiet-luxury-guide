@@ -1,0 +1,264 @@
+{
+ "category": "cashmere_knit",
+ "checked_date": "2026-12-01",
+ "brands": [
+  {
+   "brand": "Loewe",
+   "pieces": [
+    {
+     "name": "Sweater in cashmere, Anagram crewneck with intarsia trims (S359Y14KJ1)",
+     "piece_no": 1,
+     "why_core": "Loewe is not a cashmere house and sells very little pure cashmere: of seven pages of women's knitwear on the US site on 2026-12-01, only this crew and one cashmere-silk polo contain cashmere. An Anagram-embroidered cashmere crew has recurred across seasons (Harrods has carried cashmere Anagram sweaters in several seasons), so this is the nearest thing to a core cashmere sweater.",
+     "item_type": "crewneck",
+     "price_usd": 1990,
+     "price_source": "https://www.loewe.com/usa/en/women/womenswear/knitwear?page=6 (US brand site listing, burgundy and light blue multicolour $1,990, checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "cashmere (brand, no percentage); Harrods lists 98% cashmere, 1% polyester, 1% polypropylene for a light-blue Cashmere Anagram Sweater that is probably the same style (synthetics likely the embroidery)",
+      "fiber_detail": "grade, micron and staple not stated",
+      "mill": "not named",
+      "made_in": null,
+      "construction": "round neck, ribbed collar, cuffs and hem, contrast intarsia at collar, hem and back, Anagram embroidery on chest (brand)",
+      "garment_weight_g": null,
+      "weight_descriptor": "medium weight (brand)",
+      "ply": null,
+      "gauge": null,
+      "disclosure": 1,
+      "sources": [
+       "https://www.loewe.com/usa/en/women/womenswear/knitwear/sweater-in-cashmere/S359Y14KJ1-7266.html",
+       "https://www.harrods.com/en-us/p/loewe-cashmere-anagram-sweater-000000000007932152"
+      ]
+     },
+     "criteria": {
+      "Fiber": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Pure cashmere body (brand; Harrods 98% with 2% synthetics likely in the embroidery). Grade, micron and origin unstated, so held at the brand-copy cap of 3.5.",
+       "sources": [
+        "https://www.loewe.com/usa/en/women/womenswear/knitwear/sweater-in-cashmere/S359Y14KJ1-7266.html",
+        "https://www.harrods.com/en-us/p/loewe-cashmere-anagram-sweater-000000000007932152"
+       ]
+      },
+      "Yarn and knit": {
+       "score": null,
+       "basis": null,
+       "evidence": "Ply, gauge and weight in grams unpublished; no specialist or owner comment found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports found. Searched: Loewe cashmere sweater pilling, Loewe knitwear quality; results gave only generic cashmere articles.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC reports or close-up assessment.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "defect_rates": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "No owner or editor sample. Brand, Harrods, NAP and Mytheresa host no reviews."
+     },
+     "guidance": {
+      "weight_or_warmth": "Medium weight (brand).",
+      "softness_itch": null,
+      "pilling": null,
+      "fit_notes": "Regular fit, regular length (brand). Harrods model 178 cm wears XS.",
+      "care": "Harrods label: do not wash (dry clean).",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": "Casa Loewe SoHo flagship, NYC; other US Loewe boutiques.",
+      "returns": "loewe.com/usa: free online returns, holiday orders until Jan 15 (product page).",
+      "caveat": "A logo sweater with contrast trims, not a plain cashmere crew; nothing independent is known about how it wears.",
+      "sources": [
+       "https://www.loewe.com/usa/en/women/womenswear/knitwear/sweater-in-cashmere/S359Y14KJ1-7266.html",
+       "https://www.harrods.com/en-us/p/loewe-cashmere-anagram-sweater-000000000007932152",
+       "https://us.fashionnetwork.com/news/Loewe-reopens-flagship-store-in-Soho-NYC,1440785.html"
+      ]
+     },
+     "sources": [
+      "https://www.loewe.com/usa/en/women/womenswear/knitwear/sweater-in-cashmere/S359Y14KJ1-7266.html",
+      "https://www.loewe.com/usa/en/women/womenswear/knitwear?page=6",
+      "https://www.harrods.com/en-us/p/loewe-cashmere-anagram-sweater-000000000007932152"
+     ],
+     "evidenced_weight_pct": 35,
+     "quality_score_0_5": 3.5,
+     "rankable": false,
+     "evidence_flag": "under 50% of weight evidenced",
+     "rule_flags": []
+    },
+    {
+     "name": "Double L polo sweater in cashmere and silk (S540Y14KHJ)",
+     "piece_no": 2,
+     "why_core": "The other cashmere knit on the US site, in three colours (dark navy, red, white), from the first collections of the new creative directors; also carried by Mytheresa US. It replaces the earlier asymmetric cashmere polo that NAP now has sold out at 40% off.",
+     "item_type": "polo sweater",
+     "price_usd": 2600,
+     "price_source": "https://www.loewe.com/usa/en/women/womenswear/knitwear?page=5 (US brand site $2,600, checked 2026-12-01); same at Mytheresa US: https://www.mytheresa.com/us/en/women/loewe-double-l-cashmere-and-silk-blend-polo-sweater-white-p01212709",
+     "spec_sheet": {
+      "composition": "67% cashmere, 28% silk, 4% polyamide, 1% elastane (Mytheresa)",
+      "fiber_detail": "grade not stated",
+      "mill": "not named",
+      "made_in": "Italy (Mytheresa)",
+      "construction": "lightweight double-face knit, polo collar, Double L chest embroidery, dropped shoulders, oversized below-hip length (brand, Mytheresa)",
+      "garment_weight_g": null,
+      "weight_descriptor": "lightweight double face (brand)",
+      "ply": null,
+      "gauge": null,
+      "disclosure": 2,
+      "sources": [
+       "https://www.loewe.com/usa/en/women/womenswear/knitwear/polo-sweater-in-cashmere-and-silk-blend/S540Y14KHJ-9602.html",
+       "https://www.mytheresa.com/us/en/women/loewe-double-l-cashmere-and-silk-blend-polo-sweater-white-p01212709"
+      ]
+     },
+     "criteria": {
+      "Fiber": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Two-thirds cashmere with 28% silk and 5% synthetics for stretch; a luxury blend but not pure cashmere, grade unstated. Scored below a pure-cashmere spec.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/loewe-double-l-cashmere-and-silk-blend-polo-sweater-white-p01212709"
+       ]
+      },
+      "Yarn and knit": {
+       "score": null,
+       "basis": null,
+       "evidence": "Double-face knit claimed by the brand; no gauge, ply or independent assessment.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports. Silk blends can snag; not evidenced for this piece.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC reports.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "defect_rates": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "weight_or_warmth": "Lightweight (brand).",
+      "softness_itch": null,
+      "pilling": null,
+      "fit_notes": "Oversized with dropped shoulders, falls below the hip; true to size, slight stretch (Mytheresa). Model 178 cm wears S.",
+      "care": "Dry clean only (Mytheresa).",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": "Casa Loewe SoHo flagship, NYC; Mytheresa US online.",
+      "returns": "loewe.com/usa: free online returns, holiday orders until Jan 15 (product page).",
+      "caveat": "Oversized and branded at the chest; $2,600 for a two-thirds cashmere blend.",
+      "sources": [
+       "https://www.loewe.com/usa/en/women/womenswear/knitwear/polo-sweater-in-cashmere-and-silk-blend/S540Y14KHJ-9602.html",
+       "https://www.mytheresa.com/us/en/women/loewe-double-l-cashmere-and-silk-blend-polo-sweater-white-p01212709",
+       "https://us.fashionnetwork.com/news/Loewe-reopens-flagship-store-in-Soho-NYC,1440785.html"
+      ]
+     },
+     "sources": [
+      "https://www.loewe.com/usa/en/women/womenswear/knitwear/polo-sweater-in-cashmere-and-silk-blend/S540Y14KHJ-9602.html",
+      "https://www.loewe.com/usa/en/women/womenswear/knitwear?page=5",
+      "https://www.mytheresa.com/us/en/women/loewe-double-l-cashmere-and-silk-blend-polo-sweater-white-p01212709",
+      "https://www.net-a-porter.com/en-us/shop/product/loewe/clothing/v-neck/asymmetric-cashmere-polo-sweater/1647597350663933"
+     ],
+     "evidenced_weight_pct": 35,
+     "quality_score_0_5": 3.0,
+     "rankable": false,
+     "evidence_flag": "under 50% of weight evidenced",
+     "rule_flags": [
+      "blend: 67% cashmere"
+     ]
+    }
+   ],
+   "brand_quality_score_0_5": null,
+   "piece_spread": null,
+   "pieces_in_mean": 0,
+   "brand_quality_note": "Only composition is evidenced: a pure-cashmere Anagram crew and a cashmere-silk polo. No gauge, weight, owner or specialist evidence was found for either, so Loewe cashmere is not rankable. Loewe's knitwear is mostly wool, cotton and viscose; cashmere is a sideline.",
+   "desirability": {
+    "brand": "Loewe",
+    "resale_pct": 34,
+    "resale_source": "https://us.vestiairecollective.com/women-clothing/knitwear/loewe/ (Vestiaire US asking prices, 6 cashmere listings on page 1, median about $755, against current retail of $1,990 to $2,600; per-listing retail unknown)",
+    "resale_score": 3.4,
+    "demand_score": 6,
+    "insider_score": 4,
+    "fullprice_score": 3,
+    "taste_score": 6,
+    "tackiness_penalty": 0,
+    "momentum": null,
+    "staying_power": 3,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": true,
+    "score": 4.33,
+    "evidence": {
+     "resale": {
+      "note": "About 34% of retail, rough: Vestiaire asking prices for 6 Loewe cashmere knits ($247 to $1,150, median about $755) against about $2,200 retail. Asking, not sold; brand-knit level. Score as pct/10.",
+      "sources": [
+       "https://us.vestiairecollective.com/women-clothing/knitwear/loewe/"
+      ]
+     },
+     "demand": {
+      "note": "Loewe in the Lyst Index top 20 every quarter Q4-25 to Q3-26 (#13, #16, #17, #17 per the handbags pass), but that demand is bag-led; no knitwear-specific demand, sell-out or waitlist evidence found. Scored like other bag-led houses (Prada 7 with #1).",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+       "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+       "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+      ]
+     },
+     "insider": {
+      "note": "On TRR's quiet-luxury brand list (brand-level), but not cited as a cashmere reference anywhere found; cashmere is a small part of its knitwear.",
+      "sources": [
+       "https://resources.therealreal.com/quiet-luxury-brands-to-know/"
+      ]
+     },
+     "fullprice": {
+      "note": "Loewe's own US site had knitwear at 40% off on 2026-12-01; NAP US had the earlier asymmetric cashmere polo at 40% off (sold out); Woodbury Common outlet (earlier pass). Current cashmere pieces at full price. Checked during holiday sales.",
+      "sources": [
+       "https://www.loewe.com/usa/en/women/womenswear/knitwear?page=5",
+       "https://www.net-a-porter.com/en-us/shop/product/loewe/clothing/v-neck/asymmetric-cashmere-polo-sweater/1647597350663933",
+       "https://www.premiumoutlets.com/outlet/woodbury-common/stores"
+      ]
+     },
+     "taste": {
+      "note": "Both pieces carry a visible chest logo (Anagram or Double L) and the crew has contrast intarsia trims: recognisable rather than anonymous.",
+      "sources": [
+       "https://www.loewe.com/usa/en/women/womenswear/knitwear/sweater-in-cashmere/S359Y14KJ1-7266.html",
+       "https://www.mytheresa.com/us/en/women/loewe-double-l-cashmere-and-silk-blend-polo-sweater-white-p01212709"
+      ]
+     },
+     "staying_power": {
+      "note": "Cashmere styles turn over each season; an Anagram cashmere sweater has recurred at Harrods. Creative-director change in 2025.",
+      "sources": [
+       "https://harrods.com/en-gb/p/loewe-cashmere-anagram-asymmetric-sweater-000000000007303471",
+       "https://fashionunited.com/news/fashion/mccollough-and-hernandez-embrace-andersons-legacy-in-their-debut-for-loewe/2025100368573"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "Composition of piece 1 comes partly from a Harrods listing that is probably, not certainly, the same style. Loewe's own site, which sells both pieces, was running 40% markdowns on other knitwear the same day. Both pieces are logo-led. No evidence of where the knitting is done for piece 1.",
+   "positive_evidence": [
+    "Piece 1 is essentially pure cashmere (98% per Harrods)",
+    "Piece 2 made in Italy with clear composition and retailer fit data (Mytheresa)"
+   ],
+   "confidence": "low",
+   "status": "not_enough_evidence"
+  }
+ ]
+}

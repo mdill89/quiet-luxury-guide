@@ -1,0 +1,1285 @@
+{
+ "category": "boots",
+ "checked_date": "2026-11-30",
+ "method_note": "Refinement scored from retailer/brand product photos viewed at full resolution, named reviewers and owner reports, per rubric 'Build vs Refinement' shoes sub-criteria. score_1_10 = 2 x weighted average of evidenced sub-criteria (weights 30/30/25/15, renormalised); null if under half the weight is evidenced. Where the photographed colourway differs from the reference item it is stated in the evidence.",
+ "brands": [
+  {
+   "brand": "R.M. Williams",
+   "reference_item": "Comfort Craftsman boot, chestnut yearling leather, comfort rubber sole",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "expert",
+     "evidence": "Permanent Style judges the yearling leather unable to polish or look as refined as Northampton calf; the brand shot shows an even, uniformly pigmented semi-gloss. Stridewise notes soft, finely grained yearling that creased within a week.",
+     "sources": [
+      "https://www.permanentstyle.com/2023/03/rm-williams-craftsman-boots-review.html",
+      "https://stridewise.com/r-m-williams-comfort-craftsman-review/",
+      "https://res.cloudinary.com/rmwdam/image/upload/f_auto,q_auto,dpr_auto/w_1000/products/images_png/B543Y_FCP01/B543Y.41FCP_Comfort-Craftsman-Boot_1?_i=AG"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3.5,
+     "basis": "expert",
+     "evidence": "Permanent Style finds the subtle square toe more elegant than expected and Stridewise calls the profile slim and clean, but the boot is on a unisex men's-sized last and Permanent Style calls the thick rubber sole cumbersome.",
+     "sources": [
+      "https://www.permanentstyle.com/2023/03/rm-williams-craftsman-boots-review.html",
+      "https://stridewise.com/r-m-williams-comfort-craftsman-review/"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "One-piece upper with no side seams, even double-row gore stitching and welt stitching set close to the upper (Stridewise notes this avoids a chunky look); Permanent Style flags plastic toe and heel stiffeners inside.",
+     "sources": [
+      "https://res.cloudinary.com/rmwdam/image/upload/f_auto,q_auto,dpr_auto/w_1000/products/images_png/B543Y_FCP01/B543Y.41FCP_Comfort-Craftsman-Boot_1?_i=AG",
+      "https://stridewise.com/r-m-williams-comfort-craftsman-review/",
+      "https://www.permanentstyle.com/2023/03/rm-williams-craftsman-boots-review.html"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 3.5,
+     "basis": "expert",
+     "evidence": "Both reviewers report no break-in thanks to soft leather and a seamless upper, but Permanent Style calls the thick rubber sole cumbersome.",
+     "sources": [
+      "https://stridewise.com/r-m-williams-comfort-craftsman-review/",
+      "https://www.permanentstyle.com/2023/03/rm-williams-craftsman-boots-review.html"
+     ]
+    },
+    "score_1_10": 7.25,
+    "evidenced_weight": 1.0,
+    "confidence": "high"
+   }
+  },
+  {
+   "brand": "Paraboot",
+   "reference_item": "Avoriaz women's ankle boot, Black Silk (smooth) leather",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Brand side shot: smooth black leather with an even, slightly waxy matte surface; good and robust but plain.",
+     "sources": [
+      "https://www.paraboot.com/wp-content/uploads/2025/06/07fdfec6-2bf0-480d-b968-e81405b9015c.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 2,
+     "basis": "photo",
+     "evidence": "Traditional round-toe mountain boot with padded collar on a thick lugged sole and wide Norwegian welt; sturdy and chunky rather than elegant.",
+     "sources": [
+      "https://www.paraboot.com/wp-content/uploads/2025/06/07fdfec6-2bf0-480d-b968-e81405b9015c.jpg",
+      "https://www.paraboot.com/en/women/ankle-boots/avoriaz-jannu-inter-25-norv-noire-lisse-noir-5/"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Precise, evenly spaced Norwegian split-welt stitching running cleanly around the forepart, neat quarter seams and well-set speed hooks.",
+     "sources": [
+      "https://www.paraboot.com/wp-content/uploads/2025/06/07fdfec6-2bf0-480d-b968-e81405b9015c.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 6.53,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Thursday Boot Co.",
+   "reference_item": "Women's Duchess Chelsea boot, black full-grain leather",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Brand 3/4 shot: matte black leather with visible, slightly uneven pore texture; serviceable but plain.",
+     "sources": [
+      "https://thursdayboots.com/cdn/shop/products/1024x1024-Women-Duchess-Black-3.4_1024x1024.jpg?v=1591640518"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Almond toe and a neat Chelsea shaft on a low stacked heel; tidy proportions, slightly heavy sole line.",
+     "sources": [
+      "https://thursdayboots.com/cdn/shop/products/1024x1024-Women-Duchess-Black-3.4_1024x1024.jpg?v=1591640518"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Even gore stitching, but a blunt, flush cemented sole edge with no welt or edge definition; standard.",
+     "sources": [
+      "https://thursdayboots.com/cdn/shop/products/1024x1024-Women-Duchess-Black-3.4_1024x1024.jpg?v=1591640518",
+      "https://stridewise.com/thursdays-duchess-boot-review/"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Independent reviewer reports some break-in and a narrow flat toe box; foam/Poron cushioning, average for a Chelsea.",
+     "sources": [
+      "https://stridewise.com/thursdays-duchess-boot-review/"
+     ]
+    },
+    "score_1_10": 6.3,
+    "evidenced_weight": 1.0,
+    "confidence": "high"
+   }
+  },
+  {
+   "brand": "Frye",
+   "reference_item": "Harness 8R women's boot, black oiled leather",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Brand side shot: oiled black leather with a flat, matte, uniform look; rugged rather than refined.",
+     "sources": [
+      "https://www.thefryecompany.com/cdn/shop/files/harness-8r-womens_99fc5a04986f05a70e1428d378644355a__black_1_1445x.jpg?v=1776737965"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 2,
+     "basis": "photo",
+     "evidence": "Blunt square toe, wide straight 8in shaft, heavy harness strap and ring; workwear proportions that read bulky on foot.",
+     "sources": [
+      "https://www.thefryecompany.com/cdn/shop/files/harness-8r-womens_99fc5a04986f05a70e1428d378644355a__black_1_1445x.jpg?v=1776737965"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Functional heavy stitching on pull straps, riveted harness hardware, thick welt edge; sound but coarse rather than fine.",
+     "sources": [
+      "https://www.thefryecompany.com/cdn/shop/files/harness-8r-womens_99fc5a04986f05a70e1428d378644355a__black_1_1445x.jpg?v=1776737965"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 2,
+     "basis": "owner_report",
+     "evidence": "About 10 of 25 Zappos reviewers mention a stiff break-in; one two-year owner says they never stopped pinching.",
+     "sources": [
+      "https://www.zappos.com/product/review/7203014"
+     ]
+    },
+    "score_1_10": 5.1,
+    "evidenced_weight": 1.0,
+    "confidence": "high"
+   }
+  },
+  {
+   "brand": "The Row",
+   "reference_item": "Zipped Boot 1, black calf leather",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa main and side shots: smooth black calf with even, soft natural sheen and light, regular creasing; no plasticky coating visible. Owner thread calls the leather good.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/c5/P00409181.jpg",
+      "https://www.mytheresa.com/image/1094/1238/100/c5/P00409181_d2.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 2.5,
+     "basis": "photo",
+     "evidence": "Clean round toe and smooth one-piece-looking vamp, but the upper sits on a 3.5cm rubber platform cupsole with a stepped 5.5cm block heel; profile is deliberately chunky rather than sleek.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/c5/P00409181_d2.jpg",
+      "https://www.mytheresa.com/us/en/women/the-row-zipped-1-leather-ankle-boots-black-p00409181"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Neat, even double topstitch along the front zip channel and a tidy V-shaped vamp termination; molded cupsole edge is clean with no visible glue line; back seam and heel counter stitch regular.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/c5/P00409181.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 2,
+     "basis": "owner_report",
+     "evidence": "PurseForum owner describes the boot as heavy though comfortable; platform rubber unit adds bulk.",
+     "sources": [
+      "https://forum.purseblog.com/threads/anyone-own-the-row-zipped-1-leather-ankle-boots.1065799"
+     ]
+    },
+    "score_1_10": 6.25,
+    "evidenced_weight": 1.0,
+    "confidence": "high"
+   }
+  },
+  {
+   "brand": "Khaite",
+   "reference_item": "Marfa leather ankle boots, black",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Mytheresa back and side shots: supple black calf with fine natural grain and soft, irregular creasing at the vamp and shaft, a slightly waxy hand-finished look rather than a uniform coated surface.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/44/P00805026_d1.jpg",
+      "https://www.mytheresa.com/image/1094/1238/100/44/P00805026_d3.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 5,
+     "basis": "photo",
+     "evidence": "Long, low, slim last with an elongated narrow square toe, a close-fitting shaft and a 2.5cm cut-under Cuban heel; very sleek side profile and clean heel cup.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/44/P00805026_d3.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Fine, even stitch lines on the curved shaft seam and back seam, bound topline, slim leather sole with a clean, tight edge and leather-covered heel; no visible glue line.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/44/P00805026_d1.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 4,
+     "basis": "owner_report",
+     "evidence": "Thin leather sole and unstructured shaft; owner of the sibling Dallas found it wearable all day after short break-in and notes the leather stretched.",
+     "sources": [
+      "https://thegraydetails.com/?p=27111",
+      "https://www.mytheresa.com/us/en/women/khaite-marfa-leather-ankle-boots-black-p00805026"
+     ]
+    },
+    "score_1_10": 8.9,
+    "evidenced_weight": 1.0,
+    "confidence": "high"
+   }
+  },
+  {
+   "brand": "Gianvito Rossi",
+   "reference_item": "Sofia leather ankle boots, black (70mm)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: smooth black calf with an even satin sheen, taut over the toe with no visible grain correction, wrinkling or coating gloss.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/b9/P01256533.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 5,
+     "basis": "photo",
+     "evidence": "Long, finely pointed toe, slim close-fitting shaft with a scalloped topline and a curved 70mm tapered heel; refined, well-proportioned profile.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/b9/P01256533.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Very clean construction lines: invisible side seams with a single fine curved seam, cleanly turned scalloped topline, thin tight sole edge and neat heel tip; no glue or stitch irregularities visible.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/b9/P01256533.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 9.35,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Saint Laurent",
+   "reference_item": "Dylan leather Chelsea boots, black (95mm)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: high-gloss polished calf with uniform mirror shine and broad crease highlights; reads as a heavily finished, coated box/brushed calf rather than a natural surface.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/9a/P01193531.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Sharp snip toe on a long last, tall straight shaft and a 95mm stacked block heel; striking and well balanced for a western Chelsea, though heavier in line than a dress boot.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/9a/P01193531.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Even single-needle topstitch along shaft panels and gore, neat pull tabs, crisp squared sole edge with a defined welt line and a clean stacked heel.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/9a/P01193531.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 2.5,
+     "basis": "owner_report",
+     "evidence": "PurseForum owners: soles thin enough to cause soreness standing, and one pair took about two years to soften; stiff for the style.",
+     "sources": [
+      "https://forum.purseblog.com/threads/has-anyone-tried-saint-laurents-boots-booties.1084127/"
+     ]
+    },
+    "score_1_10": 7.25,
+    "evidenced_weight": 1.0,
+    "confidence": "high"
+   }
+  },
+  {
+   "brand": "Celine",
+   "reference_item": "Triomphe Rangers Chelsea boot in suede calfskin",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "24S detail shot: chocolate suede calf with a fine, even, dense nap and consistent colour across panels.",
+     "sources": [
+      "https://www.24s.com/static/images/mqzvMQQqqMeJ5oaVH9JFShqbAF4=/fit-in/555x625/f0fdc9a6a5cd477a8c3f2636600075fa"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 2,
+     "basis": "photo",
+     "evidence": "Rounded toe on a thick lugged platform with a chunky stepped heel; heavy, utilitarian profile.",
+     "sources": [
+      "https://www.24s.com/static/images/1-g03I0_kgvKtcKcuyBipBm05U0=/fit-in/555x625/d452ec93cae540a9b8e1674f3052ef68"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Even contrast topstitching around gores and strap, pointed strap cleanly finished, gold buckle neatly set, thin leather welt visible above the lug sole.",
+     "sources": [
+      "https://www.24s.com/static/images/mqzvMQQqqMeJ5oaVH9JFShqbAF4=/fit-in/555x625/f0fdc9a6a5cd477a8c3f2636600075fa",
+      "https://www.24s.com/static/images/1-g03I0_kgvKtcKcuyBipBm05U0=/fit-in/555x625/d452ec93cae540a9b8e1674f3052ef68"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 6.59,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Chloé",
+   "reference_item": "Susanna studded leather ankle boots, black",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Smooth lamb with soft, even sheen and slight surface creasing; good but plain, and largely covered by studs and straps.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/ae/P00274101.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Rounded almond toe on a low 4cm Cuban heel; serviceable proportions but a wide, busy profile with three buckled straps and stud fields.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/ae/P00274101.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Studs evenly set in a symmetrical pattern, painted strap edges, metal heel-trim band and neat sole edge; one PurseForum owner had a zip that kept separating on a new pair.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/ae/P00274101.jpg",
+      "https://forum.purseblog.com/threads/the-ultimate-chloe-susan-susanna-suzanna-studded-boots-thread.764167/page-150"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Owners describe the lambskin as snug at first and stretching in width; hardware and studs add weight; no stiffness complaints.",
+     "sources": [
+      "https://forum.purseblog.com/threads/the-ultimate-chloe-susan-susanna-suzanna-studded-boots-thread.764167/page-148"
+     ]
+    },
+    "score_1_10": 6.55,
+    "evidenced_weight": 1.0,
+    "confidence": "high"
+   }
+  },
+  {
+   "brand": "Bottega Veneta",
+   "reference_item": "Lug leather ankle boots, black",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: smooth, slightly matte calf with natural tonal variation and soft creasing at the vamp; no plastic-looking topcoat. One PurseBlog commenter found the leather on the sibling Tire felt cheap.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/fc/P00415114.jpg",
+      "https://www.purseblog.com/bottega-veneta/the-bottega-veneta-boots-ive-been-wearing-on-repeat"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 1.5,
+     "basis": "photo",
+     "evidence": "Deliberately bulbous round toe on an oversized double-layer lug platform; tall straight shaft. Bulky by design, the opposite of a sleek last.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/fc/P00415114.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Even topstitching on the gore and back seam, neat fabric pull loops, cleanly molded lug unit with crisp joins; no visible glue lines.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/fc/P00415114.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 2,
+     "basis": "owner_report",
+     "evidence": "PurseBlog editor found the sibling Tire boot very stiff and tight out of the box; massive lug unit makes the Lug heavy for an ankle boot.",
+     "sources": [
+      "https://www.purseblog.com/bottega-veneta/the-bottega-veneta-boots-ive-been-wearing-on-repeat"
+     ]
+    },
+    "score_1_10": 5.65,
+    "evidenced_weight": 1.0,
+    "confidence": "high"
+   }
+  },
+  {
+   "brand": "Prada",
+   "reference_item": "Monolith leather ankle boots with nylon pouch, black",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 2.5,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: high-gloss brushed calf with a uniform, coated, slightly plastic sheen on toe cap and quarters, paired with nylon. r/goodyearwelt teardown owner found the leather unremarkable.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/68/P01218731.jpg",
+      "https://lr.sudovanilla.org/r/goodyearwelt/comments/zyjpp3/what_youre_paying_for_with_designer_boots_prada"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 1.5,
+     "basis": "photo",
+     "evidence": "Combat boot on an exaggerated deep-cleated Monolith platform with a strapped nylon pouch; bulky, heavy-looking proportions.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/68/P01218731.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 2.5,
+     "basis": "expert",
+     "evidence": "Photo shows a neat toe-cap seam, but a teardown on r/goodyearwelt describes glued sole attachment and calls the stitching density amateurish.",
+     "sources": [
+      "https://lr.sudovanilla.org/r/goodyearwelt/comments/zyjpp3/what_youre_paying_for_with_designer_boots_prada",
+      "https://www.mytheresa.com/image/1094/1238/100/68/P01218731.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 3.5,
+     "basis": "owner_report",
+     "evidence": "Despite the size, PurseForum owners call them light and wearable all day; teardown notes a very soft, light sole compound.",
+     "sources": [
+      "https://forum.purseblog.com/threads/prada-boots-yes-no.1038658/page-2",
+      "https://lr.sudovanilla.org/r/goodyearwelt/comments/zyjpp3/what_youre_paying_for_with_designer_boots_prada"
+     ]
+    },
+    "score_1_10": 4.7,
+    "evidenced_weight": 1.0,
+    "confidence": "high"
+   }
+  },
+  {
+   "brand": "Blundstone",
+   "reference_item": "#500 Original Chelsea boot (stout brown)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 2,
+     "basis": "owner_report",
+     "evidence": "5 of 25 Zappos reviewers describe the leather as thin, painted or plastic-like; no grade disclosed. (Zappos gallery showed a suede colourway, not the stout brown reference.)",
+     "sources": [
+      "https://www.zappos.com/product/review/7472340/page/4/start/6",
+      "https://www.zappos.com/p/product/7472340"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 2,
+     "basis": "photo",
+     "evidence": "Blunt round toe, wide elastic gores and a thick molded PU sole with embossed branding; utilitarian, broad profile.",
+     "sources": [
+      "https://m.media-amazon.com/images/I/61vHBK1H1ZL._AC_SR768,1024_.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 2.5,
+     "basis": "photo",
+     "evidence": "Molded-on PU sole with no edge finishing to speak of; serviceable single-needle stitching around gores.",
+     "sources": [
+      "https://m.media-amazon.com/images/I/61vHBK1H1ZL._AC_SR768,1024_.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Generally comfortable out of the box per Zappos reviewers, though several note a stiff or narrow fit.",
+     "sources": [
+      "https://www.zappos.com/product/review/7472340/page/4/start/6"
+     ]
+    },
+    "score_1_10": 4.55,
+    "evidenced_weight": 1.0,
+    "confidence": "low"
+   }
+  },
+  {
+   "brand": "Dr. Martens Made in England",
+   "reference_item": "1460 Vintage Made in England boot, black Quilon leather",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 2.5,
+     "basis": "photo",
+     "evidence": "Retailer shot: Quilon has a waxy satin surface that reads better than standard DM Smooth, but retailer spec confirms corrected grain and owners call it stiff.",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/2577/9994/products/dr-martens-made-in-england-vintage-1460-boots-black-quilon-dr-martens-boots-22578966397122.jpg?v=1628699311",
+      "https://jeanstore.co.uk/products/dr-martens-made-in-england-vintage-1460-boots-black-quilon"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 1.5,
+     "basis": "photo",
+     "evidence": "Bulbous round toe on the thick AirWair cushioned sole with protruding welt; heavy, workwear proportions.",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/2577/9994/products/dr-martens-made-in-england-vintage-1460-boots-black-quilon-dr-martens-boots-22578966397122.jpg?v=1628699311"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Even yellow welt stitch and triple-row quarter stitching are clean in the photo; one Fedora Lounge owner found an edge fold on his MIE pair and better stitching on Asian-made pairs.",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/2577/9994/products/dr-martens-made-in-england-vintage-1460-boots-black-quilon-dr-martens-boots-22578966397122.jpg?v=1628699311",
+      "https://thefedoralounge.com/threads/dr-martens.34261/post-3129706"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 2,
+     "basis": "owner_report",
+     "evidence": "Forum owners describe Quilon as stiff and the MIE last as narrow; heavy PVC sole.",
+     "sources": [
+      "https://thefedoralounge.com/threads/dr-martens.34261/post-3129706"
+     ]
+    },
+    "score_1_10": 4.5,
+    "evidenced_weight": 1.0,
+    "confidence": "high"
+   }
+  },
+  {
+   "brand": "Tricker's",
+   "reference_item": "Paula Chelsea boot, black Ecopel leather",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Brand describes Ecopel as a smooth, consistent grain with soft natural sheen and deep lustre; a brand journal photo of a burgundy Chelsea suggests a high-gloss finished surface. No close-up of the black Paula obtained.",
+     "sources": [
+      "https://trickers.com/products/paula-chelsea-boot-black-ecopel",
+      "https://cdn.shopify.com/s/files/1/0719/9237/7642/files/9.jpg?v=1749132195"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Brand states last 6230 with a rounder country toe; storm welt and commando-type sole visible in the brand journal photo give a sturdy, chunky profile.",
+     "sources": [
+      "https://trickers.com/products/paula-chelsea-boot-black-ecopel",
+      "https://cdn.shopify.com/s/files/1/0719/9237/7642/files/9.jpg?v=1749132195"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Brand journal photo shows neat brogue punching along the quarter seam, clean gore insets and storm welt; image is low resolution and may be a sibling colourway.",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/0719/9237/7642/files/9.jpg?v=1749132195"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 6.59,
+    "evidenced_weight": 0.85,
+    "confidence": "low"
+   }
+  },
+  {
+   "brand": "Crockett & Jones",
+   "reference_item": "Poppy Chelsea boot, black calf (617 last)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Brand editorial shot: black calf with a deep, even, mirror-capable polish and fine, tight grain; brand specifies calf from European tanneries.",
+     "sources": [
+      "https://us.crockettandjones.com/cdn/shop/files/THE-ARTICLE-FULL_WIDTH-CONTENT-IMAGE-DESKTOP-his-hers-poppy.jpg?v=1641981752&v=25322",
+      "https://www.crockettandjones.com/products/poppy-black-calf"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Dedicated women's 617 last with a slim almond toe and neat shaft, but set on an oversized cleated Vibram sole with storm welt, which thickens the profile.",
+     "sources": [
+      "https://us.crockettandjones.com/cdn/shop/files/THE-ARTICLE-FULL_WIDTH-CONTENT-IMAGE-DESKTOP-his-hers-poppy.jpg?v=1641981752&v=25322",
+      "https://us.crockettandjones.com/blogs/the-article/his-hers-chelsea-11-poppy"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Crisp storm welt with fine, even welt stitching, clean gore insets and neat back pull tabs; precise symmetry across the pair.",
+     "sources": [
+      "https://us.crockettandjones.com/cdn/shop/files/THE-ARTICLE-FULL_WIDTH-CONTENT-IMAGE-DESKTOP-his-hers-poppy.jpg?v=1641981752&v=25322"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Brand specifies a lightweight cleated Vibram sole and says the calf softens with wear, but Goodyear storm-welted construction is inherently stiffer than a cemented boot; average for the style.",
+     "sources": [
+      "https://us.crockettandjones.com/blogs/the-article/his-hers-chelsea-11-poppy"
+     ]
+    },
+    "score_1_10": 7.65,
+    "evidenced_weight": 1.0,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Grenson",
+   "reference_item": "Nanette hiker boot, black leather",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Retailer lists smooth Colorado leather with tonal suede panels and a tan leather lining; no close-up photo obtained.",
+     "sources": [
+      "https://allsole.com/p/womens-footwear-boots/grenson-women-s-nanette-leather-hiking-lace-up-boots-black/11719892",
+      "https://coggles.com/p/womens-footwear-boots/grenson-women-s-nanette-leather-hiking-lace-up-boots-black/11719892"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 2,
+     "basis": "spec",
+     "evidence": "Hiker silhouette on a Goodyear-welted commando sole that the retailer itself calls chunky; utilitarian rather than sleek.",
+     "sources": [
+      "https://allsole.com/p/womens-footwear-boots/grenson-women-s-nanette-leather-hiking-lace-up-boots-black/11719892"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "Weight and flexibility": {
+     "score": 4,
+     "basis": "owner_report",
+     "evidence": "Retailer describes the commando sole as lightweight and a verified reviewer calls the boots super lightweight.",
+     "sources": [
+      "https://allsole.com/p/womens-footwear-boots/grenson-women-s-nanette-leather-hiking-lace-up-boots-black/11719892"
+     ]
+    },
+    "score_1_10": 6.0,
+    "evidenced_weight": 0.75,
+    "confidence": "low"
+   }
+  },
+  {
+   "brand": "Clarks Originals",
+   "reference_item": "Women's Desert Boot, suede",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Zappos gallery (beeswax colourway, not the suede reference): mottled waxy pull-up leather with uneven tone; specialist review says the boot is unlined single-layer leather. Honest and characterful but rustic.",
+     "sources": [
+      "https://m.media-amazon.com/images/I/71CG8uM5n3L._AC_SR920,736_.jpg",
+      "https://www.gentlemansgazette.com/?p=98371"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 2.5,
+     "basis": "photo",
+     "evidence": "Rounded, slightly bulbous toe on a thick crepe sole with a soft, unstructured shaft; casual and somewhat shapeless.",
+     "sources": [
+      "https://m.media-amazon.com/images/I/71CG8uM5n3L._AC_SR920,736_.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 2.5,
+     "basis": "photo",
+     "evidence": "Visible stitchdown edge stitch, raw cut quarter edges and a rough crepe sole edge; functional rather than refined.",
+     "sources": [
+      "https://m.media-amazon.com/images/I/71CG8uM5n3L._AC_SR920,736_.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 4,
+     "basis": "expert",
+     "evidence": "Specialist review describes an unlined single-layer upper on a crepe sole, which is light and flexible; owners' complaints are about lack of arch support, not stiffness.",
+     "sources": [
+      "https://www.gentlemansgazette.com/?p=98371",
+      "https://www.zappos.com/product/review/7553055"
+     ]
+    },
+    "score_1_10": 5.75,
+    "evidenced_weight": 1.0,
+    "confidence": "low"
+   }
+  },
+  {
+   "brand": "Sam Edelman",
+   "reference_item": "Petty Chelsea bootie",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 2.5,
+     "basis": "photo",
+     "evidence": "Zappos side shot: smooth leather with a uniform, coated, slightly plastic sheen.",
+     "sources": [
+      "https://m.media-amazon.com/images/I/71D8FenJtQL._AC_SR920,736_.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Round toe, short low-cut shaft and a low Cuban heel; inoffensive, ordinary proportions.",
+     "sources": [
+      "https://m.media-amazon.com/images/I/71D8FenJtQL._AC_SR920,736_.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Neat elastic gore piping and back zip, metal logo plate on a synthetic heel block; standard cemented finish. Two of 25 reviewers report the heel chipping or breaking.",
+     "sources": [
+      "https://m.media-amazon.com/images/I/71D8FenJtQL._AC_SR920,736_.jpg",
+      "https://zappos.com/product/review/7843317"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 5.65,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Stuart Weitzman",
+   "reference_item": "The 5050 over-the-knee boot (icon); ankle reference noted: 5050 Bold bootie",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Zappos 3/4 shot: soft leather lower with natural creasing and an even sheen; the back of the shaft is a stretch panel rather than leather.",
+     "sources": [
+      "https://m.media-amazon.com/images/I/71UowMtwkfL._AC_SR768,1024_.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Slim, leg-hugging tall shaft on a round-toe flat with low stacked heel; clean, elongating line.",
+     "sources": [
+      "https://m.media-amazon.com/images/I/71UowMtwkfL._AC_SR768,1024_.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Clean seams on the leather lower, but the stretch back panel shows visible binding at the topline; Zappos reviewers report back-panel rips at 3 to 3.5 months.",
+     "sources": [
+      "https://m.media-amazon.com/images/I/71UowMtwkfL._AC_SR768,1024_.jpg",
+      "https://www.zappos.com/product/review/7648138/page/14"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 4,
+     "basis": "owner_report",
+     "evidence": "Most 5-star Zappos reviews praise all-day wear; stretch shaft makes it supple; main complaint is pulling them on.",
+     "sources": [
+      "https://www.zappos.com/product/review/7648138/page/1/start/20"
+     ]
+    },
+    "score_1_10": 7.2,
+    "evidenced_weight": 1.0,
+    "confidence": "high"
+   }
+  },
+  {
+   "brand": "Hermès",
+   "reference_item": "Jumping boot (riding boot)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Vestiaire resale listing (worn pair): smooth black calf with rich depth and soft, natural creasing on the shaft; no corrected or coated look. Owners note box leather is stiffer than swift.",
+     "sources": [
+      "https://images.vestiairecollective.com/images/resized/w=1024,q=75,f=auto,/produit/black-leather-jumping-hermes-boots-66405373-1_1.jpg",
+      "https://forum.purseblog.com/threads/hermes-jumping-boots.1022282"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Classic riding-boot last with a slim almond-round toe, straight close shaft and low stacked heel; elegant and proportionate. Some owners find the calf tight or shaft tall.",
+     "sources": [
+      "https://images.vestiairecollective.com/images/resized/w=1024,q=75,f=auto,/produit/black-leather-jumping-hermes-boots-66405373-1_1.jpg",
+      "https://forum.purseblog.com/threads/hermes-jumping-boots.1022282"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Fine even seams, Touret buckle strap cleanly set, neat welt edge and leather heel stack on the resale pair.",
+     "sources": [
+      "https://images.vestiairecollective.com/images/resized/w=1024,q=75,f=auto,/produit/black-leather-jumping-hermes-boots-66405373-1_1.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "PurseForum owners: easy to break in and wearable for a full day, but box leather is stiff and the boots are hard to pull off.",
+     "sources": [
+      "https://forum.purseblog.com/threads/hermes-jumping-boots.1022282"
+     ]
+    },
+    "score_1_10": 7.7,
+    "evidenced_weight": 1.0,
+    "confidence": "high"
+   }
+  },
+  {
+   "brand": "Loro Piana",
+   "reference_item": "Open Walk ankle boot (women's, beaver-fur lined version)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Brand side shot (medium resolution): pale suede with a fine, even nap and uniform colour; brand lists 100% suede without grade, and the sibling Walk and Walk is labelled split suede.",
+     "sources": [
+      "https://media.loropiana.com/HYBRIS/FAG/FAG3602/402E3CE6-70B9-4915-A972-8912A80B26B6/FAG3602_A760_MEDIUM.jpg",
+      "https://us.loropiana.com/en/shoes/woman/boots-and-ankle-boots/walk-and-walk-ankle-boot-FSW0517_H16N.html"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Low moccasin-style chukka with a rounded toe, fur collar and flat cupped rubber sole; tidy and soft but casual, not a sleek last.",
+     "sources": [
+      "https://media.loropiana.com/HYBRIS/FAG/FAG3602/402E3CE6-70B9-4915-A972-8912A80B26B6/FAG3602_A760_MEDIUM.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Apron seam hand-stitched with waxed yarn per brand, evenly spaced in the photo; clean cupsole join. Medium-resolution image limits closer inspection.",
+     "sources": [
+      "https://media.loropiana.com/HYBRIS/FAG/FAG3602/402E3CE6-70B9-4915-A972-8912A80B26B6/FAG3602_A760_MEDIUM.jpg",
+      "https://us.loropiana.com/en/shoes/woman/white-sole/open-walk-ankle-boot-FAG3602_A760.html"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 7.0,
+    "evidenced_weight": 0.85,
+    "confidence": "low"
+   }
+  },
+  {
+   "brand": "Brunello Cucinelli",
+   "reference_item": "Monili leather Chelsea boots, black",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: glossy black calf with depth and an even, polished finish; smooth with light natural creasing, not plasticky.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/0d/P01175360.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 2.5,
+     "basis": "photo",
+     "evidence": "Plain round toe on a thick lugged rubber sole in contrasting brown; tidy shaft but chunky overall profile.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/0d/P01175360.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Fine, even topstitching around the flannel-look gore panels, neat leather pull tabs, Monili bead band set cleanly at the heel counter, clean cupsole seam.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/0d/P01175360.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 6.94,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Isabel Marant",
+   "reference_item": "Dicker suede ankle boots, brown",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: khaki suede with an uneven, patchy nap and visible tonal blotching; casual, slightly rough surface rather than a fine, even suede.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/42/P00211167.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Rounded almond toe, loose slouchy shaft and a 5.5cm stacked western heel; relaxed proportions, ordinary rather than sleek.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/42/P00211167.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Raw-cut, unbound topline exposing the tan lining edge, western overlay topstitching serviceable but loose, thin painted sole edge; casual finishing.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/42/P00211167.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 4,
+     "basis": "owner_report",
+     "evidence": "PurseForum owners describe the Dicker as comfortable and soft from early wear, with a low heel; several wore them almost daily.",
+     "sources": [
+      "https://forum.purseblog.com/threads/isabel-marant-boots-thread.656263/page-258"
+     ]
+    },
+    "score_1_10": 6.3,
+    "evidenced_weight": 1.0,
+    "confidence": "high"
+   }
+  },
+  {
+   "brand": "Toteme",
+   "reference_item": "Leather ankle boots (Bark), black",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: fine-grained smooth leather with a soft, even matte sheen and no visible coating or correction.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/ad/P01230160.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Minimal slim last with a softly squared toe, close-fitting shaft and a 1.5cm flat heel; clean and refined, if flat in profile.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/ad/P01230160.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Seamless vamp, neatly set back zip, clean topline edge and a thin, tight sole edge; minimal visible stitching, no glue marks.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/ad/P01230160.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Retailer notes very thin soles; flat, unstructured boot on a leather and rubber sole, so light and flexible for the style.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/toteme-leather-ankle-boots-black-p01230160"
+     ]
+    },
+    "score_1_10": 8.0,
+    "evidenced_weight": 1.0,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Paris Texas",
+   "reference_item": "Bettina 25 leather ankle boots, brown",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: smooth calf with a uniform high sheen and very regular surface; good but reads somewhat coated rather than natural.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/c5/P01078542.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Elongated narrow square-pointed toe, slim close shaft and a sculpted 25mm angular heel; sleek, well-proportioned low profile.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/c5/P01078542.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Fine, even topstitch on the centre vamp seam and side seams, clean bound topline, very thin tight sole edge; no glue lines visible.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/c5/P01078542.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 8.0,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Aeyde",
+   "reference_item": "Caspar leather Chelsea boots, black",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: smooth calf with fine visible natural grain and a soft semi-gloss; even and not plasticky.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/78/P01229936.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Classic almond-round toe, slim tall Chelsea shaft and a low stacked heel; well proportioned and neat, conventional rather than distinctive.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/78/P01229936.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Even topstitching around the gores, neat leather pull loops, crisp inked sole edge and cleanly stacked heel.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/78/P01229936.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 8.0,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Christian Louboutin",
+   "reference_item": "La Pigalle leather ankle boots, black (100mm)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: smooth black calf with an even, soft sheen and clean taut toe; no visible correction.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/67/P01265527.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Sharply pointed Pigalle toe, low-cut shootie topline and a fine 100mm stiletto; very sleek and well balanced for the style.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/67/P01265527.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Minimal seaming, neatly bound topline, discreet inside zip, very thin sole edge and lacquered red sole cleanly meeting the heel.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/67/P01265527.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 8.35,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "By Far",
+   "reference_item": "Sofia black leather ankle boot",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Brand side shot: lamb nappa with a soft sheen and light surface wrinkling on the shaft; supple but thin-looking, good rather than exceptional.",
+     "sources": [
+      "https://byfar.com/cdn/shop/files/SofiaBlackLeather_1_1800x1800.jpg?v=1769681341"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Softly squared toe, slim sock-like shaft and a 5cm leather-covered block heel; neat, well-proportioned and modern.",
+     "sources": [
+      "https://byfar.com/cdn/shop/files/SofiaBlackLeather_1_1800x1800.jpg?v=1769681341"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Minimal seaming with a clean curved quarter seam, cleanly covered block heel and a thin natural-tan sole edge; tidy but simple.",
+     "sources": [
+      "https://byfar.com/cdn/shop/files/SofiaBlackLeather_1_1800x1800.jpg?v=1769681341"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 7.35,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Larroudé",
+   "reference_item": "Milan Flat Bootie, black water-resistant leather",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Brand on-model shot: water-resistant nappa with a uniform semi-gloss, treated-looking surface; plain.",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/0425/9810/5254/files/L353-MILA-BLAC-1350.jpg?v=1767114103",
+      "https://larroude.com/products/black-milan-flat-bootie-water-resistant-leather"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Round toe, short pull-on shaft and a 1cm flat heel; neat, slim enough on foot but ordinary.",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/0425/9810/5254/files/L353-MILA-BLAC-1350.jpg?v=1767114103"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Detachable buckle strap with gold hardware, simple topstitching and a thin rubber sole; tidy but standard (on-model image limits close inspection).",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/0425/9810/5254/files/L353-MILA-BLAC-1350.jpg?v=1767114103"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 6.35,
+    "evidenced_weight": 0.85,
+    "confidence": "low"
+   }
+  },
+  {
+   "brand": "Vince",
+   "reference_item": "Rue leather Chelsea boots, black",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Net-a-Porter side shot: smooth black leather with a uniform, slightly coated sheen; plain.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/1647597315441101/in/w2000_q60.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 2.5,
+     "basis": "photo",
+     "evidence": "Round toe, short shaft and a lugged rubber commando-style sole; ordinary, slightly chunky casual profile.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/1647597315441101/in/w2000_q60.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Neat topstitching and piped topline around the gore; rubber sole unit with a plain cemented join; standard.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/1647597315441101/in/w2000_q60.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 5.65,
+    "evidenced_weight": 0.85,
+    "confidence": "low"
+   }
+  }
+ ]
+}

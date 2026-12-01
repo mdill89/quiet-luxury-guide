@@ -1,0 +1,1740 @@
+{
+ "category": "boots",
+ "job": "boots_add",
+ "checked_date": "2026-12-01",
+ "method_note": "Rubric v3 boots weights. Scores RAW 0-5 with n beside outcome criteria; no pre-shrinkage. quality_1_10_raw = 2 x weighted mean of evidenced criteria; pieces under 50% evidenced weight are recorded but excluded from the brand mean. Comfort only with an editor wear test or 3+ owner reports on that piece; single sources with n under 20 held within 0.5 of 3. Complaints are rates (mentions/n read), counted only against the piece concerned; brand-level forum reports go in notes. Construction undisclosed -> null; brand or retailer copy alone caps at 3.5. Mill/tannery disclosure never moves a score. Finishing null where no close-up photo was assessed. Desirability: demand_cat by the boots formula in research_v3/shoe_desirability_cat.json (none of these brands except Manolo is named in its 9 lists, so 1.0); resale carried brand-level from research/desirability_8b heels or flats where boot resale was not measured (flagged per brand). Full-price checks fell in the Black Friday / Cyber Monday 2026 sale period. Search budget: 26 WebSearch calls shared with heels_add.",
+ "weights": {
+  "Upper and lining leather": 20,
+  "Construction": 30,
+  "Comfort and wear": 20,
+  "Durability": 20,
+  "Finishing and silhouette": 10
+ },
+ "brands": [
+  {
+   "brand": "Manolo Blahnik",
+   "pieces": [
+    {
+     "name": "Calasso 90 leather ankle boot (slouch shaft, block heel)",
+     "why_core": "The Calasso family is Manolo's most-stocked boot: about 8 Calasso listings on Mytheresa's Manolo boot page (the most of any style name), sold in ankle, mid-calf and knee (Calassohi) versions in leather and suede.",
+     "price_usd": 1350,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/ankle/calasso-90-leather-ankle-boots/15546005221838538",
+     "spec_sheet": {
+      "upper": "lamb nappa / lamb leather",
+      "lining": "kid leather (brand) / leather (Mytheresa)",
+      "sole": "leather and rubber outsole, leather insole",
+      "construction": "unknown",
+      "heel_mm": 90,
+      "shaft_height": "ankle, soft ruched slouch shaft (no measurement)",
+      "closure": "pull-on per photos and retailer copy; no zip stated",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/ankle/calasso-90-leather-ankle-boots/15546005221838538",
+       "https://www.mytheresa.com/us/en/women/manolo-blahnik-calasso-leather-ankle-boots-black-p00608643",
+       "https://www.manoloblahnik.com/us/calasso-67749.html"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Lamb nappa upper over a kid-leather lining, leather insole (brand and Mytheresa). Soft lamb is supple but scuffs more easily than calf.",
+       "sources": [
+        "https://www.manoloblahnik.com/us/calasso-67749.html",
+        "https://www.mytheresa.com/us/en/women/manolo-blahnik-calasso-leather-ankle-boots-black-p00608643"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction undisclosed on every page read (no welt, stitch, shank or counter detail); not assumed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No editor wear test or owner reports on the Calasso found. PurseForum Manolo sizing thread page read had no boot posts (n=0).",
+       "sources": [
+        "https://forum.purseblog.com/threads/manolo-blahnik-sizing.301673/page-16"
+       ],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports found.",
+       "sources": [],
+       "n": 0
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 90,
+      "shaft_height_and_calf": "Ankle with a slouchy gathered shaft; calf not an issue.",
+      "closure": "Pull-on (no zip stated); the soft slouch shaft is easier to step into than a fitted pull-on, but check in store.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Brand says true to size; Mytheresa says slightly small and suggests half a size up. Conflicting, so try on.",
+      "sole_grip": "Leather and rubber outsole: some rubber at the tread helps on wet pavement; still a 90mm heel, not a winter-walking boot.",
+      "weight": null,
+      "resolable": "Not disclosed; a cobbler can replace heel tips and add a half-sole.",
+      "rubber_sole_option": "Partly rubber already; cobbler can add a full rubber half-sole.",
+      "where_to_try": "Manolo Blahnik boutiques and US department stores (not verified this pass); Net-a-Porter and Mytheresa online.",
+      "returns": null,
+      "caveat": "Elegant and soft, but a 90mm block heel; for stability she should look for the lower Calasso heights the line also offers (not priced this pass).",
+      "fit_notes": "Conflicting: brand true to size, Mytheresa slightly small.",
+      "care": "Lamb leather: cream and protect; avoid salt.",
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/ankle/calasso-90-leather-ankle-boots/15546005221838538",
+      "https://www.mytheresa.com/us/en/women/manolo-blahnik-calasso-leather-ankle-boots-black-p00608643",
+      "https://www.manoloblahnik.com/us/calasso-67749.html",
+      "https://www.mytheresa.com/us/en/women/designers/manolo-blahnik/shoes/boots",
+      "https://forum.purseblog.com/threads/manolo-blahnik-sizing.301673/page-16"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 8.0,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Calassohi 90 leather knee boot",
+     "why_core": "Knee-high version of the Calasso, carried at Net-a-Porter in leather and suede and at The Outnet in several colors: the tall boot of the core family.",
+     "price_usd": null,
+     "price_source": "https://www.theoutnet.com/en-us/shop/product/manolo-blahnik/boots/blockheel/calassohi-90-leather-knee-boots/1647597346111519",
+     "price_note": "US full price not read; The Outnet (off-price) carries it, price not shown in the fetch.",
+     "spec_sheet": {
+      "upper": "100% leather",
+      "lining": "not stated",
+      "sole": "leather and rubber",
+      "construction": "unknown",
+      "heel_mm": 90,
+      "shaft_height": "knee (boot length 42 cm per The Outnet; ankle 35 cm)",
+      "closure": "pull-on (no zip mentioned)",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.theoutnet.com/en-us/shop/product/manolo-blahnik/boots/blockheel/calassohi-90-leather-knee-boots/1647597346111519"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Leather upper; lining not stated (The Outnet).",
+       "sources": [
+        "https://www.theoutnet.com/en-us/shop/product/manolo-blahnik/boots/blockheel/calassohi-90-leather-knee-boots/1647597346111519"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction undisclosed on every page read (no welt, stitch, shank or counter detail); not assumed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No editor wear test or owner reports found.",
+       "sources": [],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports found.",
+       "sources": [],
+       "n": 0
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 90,
+      "shaft_height_and_calf": "Knee height; calf circumference not published (ankle 35 cm). Try on if calves are full.",
+      "closure": "Pull-on, no zip listed: a tall pull-on is the hardest closure in this set to get on and off, especially seated or with stiff hips.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "True to size per The Outnet.",
+      "sole_grip": "Leather and rubber outsole; 90mm block heel.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "The Outnet (off-price, online) and Net-a-Porter; US boutique stock not verified.",
+      "returns": null,
+      "caveat": "Beautiful line, but a tall pull-on at 90mm is a poor match for ease of dressing and stability.",
+      "fit_notes": "True to size (retailer).",
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.theoutnet.com/en-us/shop/product/manolo-blahnik/boots/blockheel/calassohi-90-leather-knee-boots/1647597346111519",
+      "https://www.net-a-porter.com/en-ad/shop/product/manolo-blahnik/shoes/knee-high/calassohi-90-suede-knee-boots/46376663163049888"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 7.0,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Spec sheets are strong (lamb nappa over kid lining, made in Italy) but no construction disclosure, wear test or owner reports were found for any Manolo boot, so neither piece reaches half the quality weight.",
+   "desirability": {
+    "resale_pct": 32,
+    "resale_scope": "brand-level shoes (TRR Manolo shoes, carried from research/desirability_8b/heels.json), not boot-specific",
+    "resale_source": "https://www.therealreal.com/designers/manolo-blahnik/women/shoes/shoes",
+    "resale_score": 2.93,
+    "demand_score": 5.0,
+    "insider_score": 7,
+    "demand_basis": "demand_cat/insider_cat (research_v3/shoe_desirability_cat.json)",
+    "fullprice_score": 4,
+    "staying_power": 6,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "Named in 3 of 9 dated editor boot lists (brands_outside_list_but_named) -> 1 + 12 x 3/9 = 5.0.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "insider": {
+      "note": "Judgment: blind consensus names Manolo the reference maker for elegant boots and a Bergdorf boot-floor anchor; heels insider_cat is 10 but boots are secondary for the house.",
+      "sources": [
+       "review/reputation_consensus_2.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Manolo shoes 30-50% off at NAP and Mytheresa sale (2026-11-30, holiday period); Calassohi stocked at The Outnet.",
+      "sources": [
+       "research/desirability_8b/heels.json",
+       "https://www.theoutnet.com/en-us/shop/product/manolo-blahnik/boots/blockheel/calassohi-90-leather-knee-boots/1647597346111519"
+      ]
+     },
+     "staying_power": {
+      "note": "Calasso has many listings across lengths and colors; launch year not found.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/manolo-blahnik/shoes/boots"
+      ]
+     },
+     "taste": {
+      "note": "Plain leather, no external logo.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/manolo-blahnik-calasso-leather-ankle-boots-black-p00608643"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "No construction or wear evidence at all; the core boots sit at 90mm, so the house's reputation for boots may rest on heeled styles a stability-first buyer should skip. Pull-on closures with no zip listed.",
+   "positive_evidence": "Fine materials (lamb nappa, kid lining), Italian made, discreet design; brand page says true to size.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Roger Vivier",
+   "pieces": [
+    {
+     "name": "Viv' Rangers brushed-leather Chelsea boot (strass buckle band)",
+     "why_core": "Viv' Rangers is Roger Vivier's boot line: Chelsea, ankle and biker versions carried at Mytheresa, Net-a-Porter, Harrods, Selfridges and David Jones, all with the buckle band.",
+     "price_usd": 1945,
+     "price_source": "https://www.mytheresa.com/en-us/roger-vivier-viv-rangers-brushed-leather-chelsea-boots-1923330.html",
+     "spec_sheet": {
+      "upper": "brushed calf leather",
+      "lining": "leather and fabric",
+      "sole": "rubber outsole, leather insole",
+      "construction": "unknown",
+      "heel_mm": 35,
+      "platform_mm": 20,
+      "shaft_height": "ankle (Chelsea)",
+      "closure": "pull-on, elastic side gores, pull tabs",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/en-us/roger-vivier-viv-rangers-brushed-leather-chelsea-boots-1923330.html",
+       "https://harrods.com/en-gb/p/roger-vivier-leather-viv-rangers-chelsea-boots-000000000007671016"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Brushed (corrected-grain, glossy) calf upper with a part-fabric lining (Mytheresa). Brushed calf resists scuffs but creases sharply.",
+       "sources": [
+        "https://www.mytheresa.com/en-us/roger-vivier-viv-rangers-brushed-leather-chelsea-boots-1923330.html"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction undisclosed on every page read (no welt, stitch, shank or counter detail); not assumed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear test or owner reports found.",
+       "sources": [],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports found.",
+       "sources": [],
+       "n": 0
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 35,
+      "shaft_height_and_calf": "Ankle Chelsea; calf not an issue.",
+      "closure": "Pull-on with elastic gores and pull tabs: no zip; needs a firm pull, easier with a shoehorn.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "True to size (Mytheresa).",
+      "sole_grip": "Rubber outsole on a low 35mm heel with 20mm platform: the most stable and grippy RV option; tread pattern not described.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": "Rubber as standard.",
+      "where_to_try": "Roger Vivier Madison Avenue boutique (not verified this pass); Mytheresa, Net-a-Porter online.",
+      "returns": null,
+      "caveat": "Low and stable, but nearly $2,000 for a Chelsea whose build is undisclosed; the crystal buckle is the statement.",
+      "fit_notes": "True to size (retailer).",
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.mytheresa.com/en-us/roger-vivier-viv-rangers-brushed-leather-chelsea-boots-1923330.html",
+      "https://harrods.com/en-gb/p/roger-vivier-leather-viv-rangers-chelsea-boots-000000000007671016"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 7.0,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Viv' Ranger buckled patent-leather Chelsea (gold buckle strap)",
+     "why_core": "The plainer metal-buckle version of the same Viv' Rangers family; second most-listed RV boot variant at Net-a-Porter.",
+     "price_usd": 1625,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/ankle/viv-ranger-embellished-patent-leather-chelsea-boots/24092600056997187",
+     "spec_sheet": {
+      "upper": "patent leather",
+      "lining": "not stated",
+      "sole": "not stated",
+      "construction": "unknown",
+      "heel_mm": 25,
+      "shaft_height": "ankle (Chelsea)",
+      "closure": "pull-on; elastic inserts and an elasticated buckle strap",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/ankle/viv-ranger-embellished-patent-leather-chelsea-boots/24092600056997187"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Patent leather upper; lining and sole not stated (NAP). Patent cracks at flex points with age.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/ankle/viv-ranger-embellished-patent-leather-chelsea-boots/24092600056997187"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction undisclosed on every page read (no welt, stitch, shank or counter detail); not assumed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear test or owner reports found.",
+       "sources": [],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports found.",
+       "sources": [],
+       "n": 0
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 25,
+      "shaft_height_and_calf": "Ankle; calf not an issue.",
+      "closure": "Pull-on with elastic inserts; no zip.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "sole_grip": "Sole material not stated; check before winter.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Net-a-Porter online; RV boutique not verified.",
+      "returns": null,
+      "caveat": "Patent is hard to keep crease-free on a flexing Chelsea.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/ankle/viv-ranger-embellished-patent-leather-chelsea-boots/24092600056997187"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 6.0,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "RV's boots are essentially one family (Viv' Rangers). Specs are adequate (calf or patent, Italy) but nothing on construction, comfort or durability was found, so it cannot be scored.",
+   "desirability": {
+    "resale_pct": 24,
+    "resale_scope": "brand-level heels (Poshmark sold n=28, carried from research/desirability_8b/heels.json), not boot-specific",
+    "resale_source": "https://poshmark.com/brand/Roger_Vivier-Women-Shoes-Heels?availability=sold_out",
+    "resale_score": 2.0,
+    "demand_score": 1.0,
+    "insider_score": 5,
+    "demand_basis": "demand_cat formula applied (0 of 9 boot lists); insider carried from heels 8b",
+    "fullprice_score": 3,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 7,
+    "evidence": {
+     "demand": {
+      "note": "Not named in any of the 9 dated boot lists and not in brands_outside_list_but_named -> 1.0 by formula. The blind consensus says RV is named in NAP boot edits; that conflicts and is flagged.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json",
+       "review/reputation_consensus_2.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Mytheresa-exclusive Viv Desert boot 70% off (EUR 1,095 to 328), checked in holiday sale period.",
+      "sources": [
+       "https://www.mytheresa.com/int/en/women/roger-vivier-viv-desert-leather-ankle-boots-brown-p00570605"
+      ]
+     },
+     "taste": {
+      "note": "Crystal or gold buckle band is a signature rather than a logo, but louder on a boot than on the pump.",
+      "sources": [
+       "https://www.mytheresa.com/en-us/roger-vivier-viv-rangers-brushed-leather-chelsea-boots-1923330.html"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "No independent evidence on any RV boot; prices near $2,000 for undisclosed construction. Deep markdowns on RV boots at Mytheresa.",
+   "positive_evidence": "Low heels (25 to 35mm) and rubber soles on the core Chelsea make it a practical shape for an older buyer.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Chanel",
+   "pieces": [
+    {
+     "name": "Lace-up CC cap-toe combat boot (calfskin or lambskin/calfskin)",
+     "why_core": "Chanel's recurring boot: the lace-up combat boot with a stitched CC on the cap toe appears season after season (Fashionphile resale listings dated 2019 and 2024, plus quilted, tweed and tall versions).",
+     "price_usd": null,
+     "price_source": null,
+     "price_note": "Current US retail not readable (chanel.com product pages redirect). Used pairs sold on Fashionphile at $1,595 (2024, Excellent) and $1,115 (2019, Very Good).",
+     "spec_sheet": {
+      "upper": "calfskin, or lambskin and calfskin (quilted versions)",
+      "lining": "not stated",
+      "sole": "rubber (2024 pair)",
+      "construction": "unknown",
+      "heel_mm": 38,
+      "shaft_height": "about 5 in (12.7 cm), ankle",
+      "closure": "full-length laces (resale listings); side zip not stated",
+      "made_in": "not stated on pages read (Chanel shoes are generally Italian made; not verified)",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://www.fashionphile.com/products/chanel-lambskin-calfskin-quilted-lace-up-combat-boots-405-black-1894209",
+       "https://www.fashionphile.com/products/chanel-calfskin-lace-up-cc-combat-boots-40-black-1768327"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec+photo",
+       "evidence": "Calfskin or lamb/calf uppers; lining not stated. Resale listings note creasing on the vamp (both pairs).",
+       "sources": [
+        "https://www.fashionphile.com/products/chanel-lambskin-calfskin-quilted-lace-up-combat-boots-405-black-1894209",
+        "https://www.fashionphile.com/products/chanel-calfskin-lace-up-cc-combat-boots-40-black-1768327"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction undisclosed on every page read (no welt, stitch, shank or counter detail); not assumed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports on the combat boot specifically. PurseForum boot posts concern the motorcycle boot (kept in a separate note, rule 2).",
+       "sources": [
+        "https://forum.purseblog.com/threads/do-chanel-shoes-run-true-to-size.5476/page-21"
+       ],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "One resold 2019 pair in Very Good condition with frayed stitching and worn soles (n=1, wear history unknown).",
+       "sources": [
+        "https://www.fashionphile.com/products/chanel-calfskin-lace-up-cc-combat-boots-40-black-1768327"
+       ],
+       "n": 1
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Fashionphile resale listings (condition notes)"
+      ],
+      "n": 2,
+      "defect_mentions": {
+       "creasing": 2,
+       "frayed stitching": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 38,
+      "shaft_height_and_calf": "Ankle, about 5 in shaft.",
+      "closure": "Full-length laces: tie and untie each time unless there is a side zip (not stated on pages read). Fiddly for stiff fingers.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Chanel boots run narrow in the toe for some owners (PurseForum, about the motorcycle boot; n=3, anecdotal).",
+      "sole_grip": "Rubber sole on the 2024 pair; low 38mm stacked heel. Lug depth not described.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": "Rubber as standard (2024 pair).",
+      "where_to_try": "Chanel boutiques in NYC (not verified this pass); Chanel shoes are generally not sold on chanel.com in the US (not verified this pass).",
+      "returns": null,
+      "caveat": "Strong resale, but laces and a narrow last; check for a side zip before buying.",
+      "fit_notes": "Narrow last reported for Chanel boots generally (anecdotal).",
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.fashionphile.com/products/chanel-lambskin-calfskin-quilted-lace-up-combat-boots-405-black-1894209",
+      "https://www.fashionphile.com/products/chanel-calfskin-lace-up-cc-combat-boots-40-black-1768327",
+      "https://www.fashionphile.com/products/chanel-calfskin-quilted-logo-lace-up-tall-combat-boots-39-black-1869145",
+      "https://forum.purseblog.com/threads/do-chanel-shoes-run-true-to-size.5476/page-21"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 7.0,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Quilted / zip-across motorcycle (biker) boot",
+     "why_core": "Chanel's other repeat boot shape in owner discussion; PurseForum owners discuss pairs bought new and one owned about 10 years. Seasonal colorways; current version not verified.",
+     "price_usd": null,
+     "price_source": null,
+     "spec_sheet": {
+      "upper": "leather (lamb or calf; not verified)",
+      "lining": "not stated",
+      "sole": "not stated",
+      "construction": "unknown",
+      "heel_mm": null,
+      "shaft_height": "ankle to mid-calf (varies by season)",
+      "closure": "zip across (one owner)",
+      "made_in": "not stated",
+      "mill": "unknown",
+      "disclosure": 0,
+      "sources": [
+       "https://forum.purseblog.com/threads/do-chanel-shoes-run-true-to-size.5476/page-21"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": null,
+       "basis": null,
+       "evidence": "No spec sheet read for a current pair.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction undisclosed on every page read (no welt, stitch, shank or counter detail); not assumed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 2.5,
+       "basis": "anecdotal",
+       "evidence": "3 owners: 1 found the toe box too narrow to walk around town and returned them; 1 still finds hers snug after about 10 years (narrow last) but keeps them; 1 narrow-footed owner returned a pair because her foot swam in the width. n=3, undated thread, held near 3.",
+       "sources": [
+        "https://forum.purseblog.com/threads/do-chanel-shoes-run-true-to-size.5476/page-21"
+       ],
+       "n": 3
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "One owner has worn a pair about 10 years (n=1).",
+       "sources": [
+        "https://forum.purseblog.com/threads/do-chanel-shoes-run-true-to-size.5476/page-21"
+       ],
+       "n": 1
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "PurseForum 'Do Chanel shoes run true to size' p.21"
+      ],
+      "n": 3,
+      "defect_mentions": {
+       "narrow toe box": 2,
+       "too wide": 1
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": null,
+      "shaft_height_and_calf": null,
+      "closure": "Zip across (one owner report).",
+      "toe_box_room": "Narrow for 2 of 3 owners.",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Owners went half a size up and it was still tight at the toe; try in a boutique.",
+      "sole_grip": null,
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Chanel boutiques only.",
+      "returns": null,
+      "caveat": "Fit is the risk: a narrow last that does not stretch much.",
+      "fit_notes": "Narrow last (2 of 3 owners).",
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://forum.purseblog.com/threads/do-chanel-shoes-run-true-to-size.5476/page-21"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 5.0,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Chanel boots are seasonal and hard to evidence: no current spec sheet or US price could be read, and owner reports are about fit only. Not enough to score.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_scope": "boot resale percentage not computed (retail unknown); used combat boots sold on Fashionphile at $1,115-1,595",
+    "resale_source": "https://www.fashionphile.com/products/chanel-lambskin-calfskin-quilted-lace-up-combat-boots-405-black-1894209",
+    "resale_score": null,
+    "demand_score": 1.0,
+    "insider_score": 7,
+    "demand_basis": "demand_cat formula applied (0 of 9 boot lists); insider judgment",
+    "fullprice_score": 9,
+    "staying_power": 8,
+    "since_year": null,
+    "taste_score": 7,
+    "evidence": {
+     "demand": {
+      "note": "Not named in any of the 9 dated boot lists -> 1.0 by formula. Likely undercounts Chanel, whose shoes are not sold online for editors to link; flagged for the gate.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "resale": {
+      "note": "Fashionphile sold-out listings: 2024 combat boots $1,595 (Excellent), 2019 pair $1,115 (Very Good). Without retail, no percentage.",
+      "sources": [
+       "https://www.fashionphile.com/products/chanel-lambskin-calfskin-quilted-lace-up-combat-boots-405-black-1894209",
+       "https://www.fashionphile.com/products/chanel-calfskin-lace-up-cc-combat-boots-40-black-1768327"
+      ]
+     },
+     "fullprice": {
+      "note": "Classics not discounted; seasonal markdowns limited (carried from heels 8b).",
+      "sources": [
+       "research/desirability_8b/heels.json"
+      ]
+     },
+     "taste": {
+      "note": "Stitched CC on the cap toe: visible but small branding.",
+      "sources": [
+       "https://www.fashionphile.com/products/chanel-lambskin-calfskin-quilted-lace-up-combat-boots-405-black-1894209"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "Every Chanel boot claim here is resale or forum evidence; the demand formula gives 1.0 because editors rarely link Chanel shoes. Narrow last reported.",
+   "positive_evidence": "Used combat boots resell for over $1,000, which suggests strong demand and durable uppers; rubber sole and low stacked heel.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Ferragamo",
+   "pieces": [
+    {
+     "name": "Gancini bootie (calf, 60mm stacked block heel)",
+     "why_core": "Ferragamo's boots change each season; the Gancini-hardware bootie is the recurring house shape (also sold as a Gancini Chelsea at Bloomingdale's).",
+     "price_usd": 1350,
+     "price_source": "https://us.levelshoes.com/salvatore-ferragamo-gancini-booties-black-calf-leather-women-high-heels-5yttor.html",
+     "spec_sheet": {
+      "upper": "calf leather",
+      "lining": "not specified",
+      "sole": "not specified",
+      "construction": "unknown",
+      "heel_mm": 60,
+      "shaft_height": "ankle",
+      "closure": "inside zip",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://us.levelshoes.com/salvatore-ferragamo-gancini-booties-black-calf-leather-women-high-heels-5yttor.html"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Calf upper; lining material not given (Level Shoes).",
+       "sources": [
+        "https://us.levelshoes.com/salvatore-ferragamo-gancini-booties-black-calf-leather-women-high-heels-5yttor.html"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction undisclosed on every page read (no welt, stitch, shank or counter detail); not assumed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No piece-level reports. One PurseForum owner says a metal logo inside unnamed Ferragamo booties dug into her ankle (style not identified, kept as a brand note).",
+       "sources": [
+        "https://forum.purseblog.com/threads/do-you-feel-you-are-getting-your-moneys-worth-from-your-ferragamo-shoes.910397/page-7"
+       ],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No piece-level reports.",
+       "sources": [],
+       "n": 0
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 60,
+      "shaft_height_and_calf": "Ankle.",
+      "closure": "Inside zip: the easiest closure in this set to get on and off.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "True to size (Level Shoes).",
+      "sole_grip": "Sole material not stated; ask, and have a cobbler add rubber if leather.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Ferragamo Fifth Avenue store and US department stores (not verified this pass).",
+      "returns": null,
+      "caveat": "Check the inside of the shaft for metal hardware that can rub the ankle (one owner report on Ferragamo booties).",
+      "fit_notes": "True to size (retailer).",
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://us.levelshoes.com/salvatore-ferragamo-gancini-booties-black-calf-leather-women-high-heels-5yttor.html",
+      "https://forum.purseblog.com/threads/do-you-feel-you-are-getting-your-moneys-worth-from-your-ferragamo-shoes.910397/page-7"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 7.0,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Torris knee-length block-heel boot (calf, side zip)",
+     "why_core": "Ferragamo's current tall boot at Nordstrom Rack; a plain side-zip calf riding-style shape that recurs in the line. Seasonal name.",
+     "price_usd": null,
+     "price_source": "https://www.nordstromrack.com/s/ferragamo-torris-knee-length-boot-women/8812027",
+     "price_note": "Sold out; no price shown. Sister style Oreste bootie listed at $1,450 compare-at, selling at $230 (Rack).",
+     "spec_sheet": {
+      "upper": "calfskin",
+      "lining": "leather",
+      "sole": "leather",
+      "construction": "unknown",
+      "heel_mm": null,
+      "shaft_height": "knee",
+      "closure": "side zip",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://www.nordstromrack.com/s/ferragamo-torris-knee-length-boot-women/8812027"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Calf upper, leather lining, leather sole (Nordstrom Rack).",
+       "sources": [
+        "https://www.nordstromrack.com/s/ferragamo-torris-knee-length-boot-women/8812027"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction undisclosed on every page read (no welt, stitch, shank or counter detail); not assumed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews (0 on Rack page).",
+       "sources": [
+        "https://www.nordstromrack.com/s/ferragamo-torris-knee-length-boot-women/8812027"
+       ],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": [],
+       "n": 0
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": null,
+      "shaft_height_and_calf": "Knee; calf circumference not published.",
+      "closure": "Side zip: easy on and off.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "sole_grip": "Leather sole: slippery on wet pavement and ice until a cobbler adds a rubber half-sole.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": "Cobbler can add a rubber half-sole.",
+      "where_to_try": "Nordstrom Rack online (sold out on 2026-12-01).",
+      "returns": null,
+      "caveat": "Sold out and off-price; the leather sole needs rubber before winter.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.nordstromrack.com/s/ferragamo-torris-knee-length-boot-women/8812027"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 8.0,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Ferragamo's boot line is seasonal and almost unreviewed at retail; specs are sound (calf, leather lining, Italy) but nothing else is evidenced.",
+   "desirability": {
+    "resale_pct": 18,
+    "resale_scope": "brand-level heels (Poshmark sold n=9, carried from research/desirability_8b/heels.json), not boot-specific",
+    "resale_source": "https://poshmark.com/brand/Salvatore_Ferragamo-Women-Shoes?availability=sold_out",
+    "resale_score": 2.0,
+    "demand_score": 1.0,
+    "insider_score": 5,
+    "demand_basis": "demand_cat formula applied (0 of 9 boot lists); insider carried from heels 8b",
+    "fullprice_score": 2,
+    "staying_power": 6,
+    "since_year": null,
+    "taste_score": 6,
+    "evidence": {
+     "demand": {
+      "note": "0 of 9 dated boot lists -> 1.0.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Oreste bootie at Nordstrom Rack $230 vs $1,450 compare-at; Torris also at Rack (holiday period).",
+      "sources": [
+       "https://www.nordstromrack.com/s/ferragamo-oreste-leather-bootie-women/8811993",
+       "https://www.nordstromrack.com/s/ferragamo-torris-knee-length-boot-women/8812027"
+      ]
+     },
+     "taste": {
+      "note": "Gancini hardware is a visible logo motif.",
+      "sources": [
+       "https://us.levelshoes.com/salvatore-ferragamo-gancini-booties-black-calf-leather-women-high-heels-5yttor.html"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "Heavy off-price presence; boots are seasonal, so there is no stable core to recommend. One owner found the flat riding boots very uncomfortable (2 PurseForum boot posters, brand note only).",
+   "positive_evidence": "One PurseForum owner reports Ferragamo shoes worn for 30 years and handed down; side and inside zips make the boots easy to put on.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Aquatalia",
+   "pieces": [
+    {
+     "name": "Ulyssa weatherproof bootie (leather, 1.5 in heel, side zip)",
+     "why_core": "Long-listed full-price Nordstrom style (Nordstrom item 4699226, 60 reviews), the low weatherproof bootie that is Aquatalia's core offer.",
+     "price_usd": 495,
+     "price_source": "https://www.nordstrom.com/s/aquatalia-ulyssa-weatherproof-bootie-women/4699226",
+     "spec_sheet": {
+      "upper": "leather (weatherproofed)",
+      "lining": "leather",
+      "sole": "synthetic",
+      "construction": "unknown (cemented synthetic sole likely; not stated)",
+      "heel_mm": 38,
+      "shaft_height": "5.25 in (13 cm)",
+      "closure": "side zip",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.nordstrom.com/s/aquatalia-ulyssa-weatherproof-bootie-women/4699226"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Weatherproofed leather upper over a full leather lining, made in Italy (Nordstrom).",
+       "sources": [
+        "https://www.nordstrom.com/s/aquatalia-ulyssa-weatherproof-bootie-women/4699226"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction undisclosed on every page read (no welt, stitch, shank or counter detail); not assumed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 3.5,
+       "basis": "owner_reports",
+       "evidence": "38 reviews read across two retailers. Nordstrom (13 of 60 read; 4.3 stars, 75% five-star, 7% one-star): 6 of 13 comfortable, 2 of 13 stiff and sore at the ankle, 3 of 13 narrow, 1 of 13 heel slip. Zappos 'Ulyssaa' (25 of 26 read; 65% five-star, 4% one-star; 81% say true to size and width): 6 of 25 comfortable, 4 of 25 not (no padding, sore after minutes, not walkable), 1 of 25 a hard spot that eased by day 2. Comfort complaints about 6 of 38 (16%), praise 12 of 38.",
+       "sources": [
+        "https://www.nordstrom.com/s/aquatalia-ulyssa-weatherproof-bootie-women/4699226",
+        "https://zappos.com/product/review/8957856"
+       ],
+       "n": 38
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "On this style: 1 of 38 says a pair lasted at least 5 years (Zappos), 1 says they last (no time), 1 of 38 calls the pair flimsy (Nordstrom). Two more cite 10+ years from earlier Aquatalia pairs of unnamed styles (brand note, rule 2). Too thin to score.",
+       "sources": [
+        "https://www.nordstrom.com/s/aquatalia-ulyssa-weatherproof-bootie-women/4699226",
+        "https://zappos.com/product/review/8957856"
+       ],
+       "n": 38
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Nordstrom Ulyssa reviews (13 of 60 read)",
+       "Zappos Ulyssaa reviews (25 of 26 read)"
+      ],
+      "n": 38,
+      "defect_mentions": {
+       "narrow": 6,
+       "runs large": 6,
+       "uncomfortable / no padding": 4,
+       "stiff at ankle": 2,
+       "heel slip": 1,
+       "unsteady on ice": 1,
+       "flimsy": 1,
+       "cold feet": 1
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 38,
+      "shaft_height_and_calf": "Ankle, 5.25 in shaft.",
+      "closure": "Side zip: easy on and off.",
+      "toe_box_room": "Narrow for 6 of 38 reviewers; 3 say it suits wide feet.",
+      "cushioning": "Thin: 1 of 25 Zappos reviewers says there is no padding; room for a slim insole is limited if narrow.",
+      "break_in": "Stiff at the ankle or ball of foot at first for 3 of 38; one says it eased by day 2.",
+      "sizing_advice": "Split: Nordstrom and Zappos fit data say true to size and width (81% on Zappos), but 6 of 38 found it large and 6 of 38 narrow. Order usual size and half down, keep the better one.",
+      "sole_grip": "Synthetic sole with weatherproofed upper; 4 of 25 Zappos reviewers praise it in wet weather, but 1 found the sole unsteady on ice. Good for rain and slush, not for icy pavement without ice grips.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": "Synthetic sole as standard.",
+      "where_to_try": "Nordstrom (full-price stores and online); Aquatalia also sells at Nordstrom Rack.",
+      "returns": "Nordstrom free returns (policy not re-read this pass).",
+      "caveat": "A practical, low, side-zip weather boot; narrow for some, thinly cushioned, not for ice, and not warm on its own in deep cold (1 report).",
+      "fit_notes": "True to size per Nordstrom; narrow profile.",
+      "care": "Weatherproofed: wipe clean; re-proof suede versions.",
+      "repair": "Cemented synthetic sole: a cobbler can patch, full resole uncertain.",
+      "alteration": null
+     },
+     "sources": [
+      "https://www.nordstrom.com/s/aquatalia-ulyssa-weatherproof-bootie-women/4699226",
+      "https://zappos.com/product/review/8957856"
+     ],
+     "evidenced_weight": 0.4,
+     "quality_1_10_raw": 7.5,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Rhumba 2 weatherproof tall boot (leather, 88mm heel, partial side zip)",
+     "why_core": "Rhumba is one of Aquatalia's longest-running names (now in its second version); the tall dress-weather boot of the line.",
+     "price_usd": 695,
+     "price_source": "https://www.nordstromrack.com/s/aquatalia-rhumba-2-weatherproof-boot-women/4996294",
+     "price_note": "Rack compare-at $695; selling at $160.53 (76% off) on 2026-12-01.",
+     "spec_sheet": {
+      "upper": "leather (weatherproofed)",
+      "lining": "leather and textile",
+      "sole": "synthetic",
+      "construction": "unknown",
+      "heel_mm": 88,
+      "shaft_height": "16.5 in (42 cm), calf circumference 14 in (narrow)",
+      "closure": "partial side zip",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.nordstromrack.com/s/aquatalia-rhumba-2-weatherproof-boot-women/4996294"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Weatherproofed leather upper; lining leather and textile (Rack).",
+       "sources": [
+        "https://www.nordstromrack.com/s/aquatalia-rhumba-2-weatherproof-boot-women/4996294"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction undisclosed on every page read (no welt, stitch, shank or counter detail); not assumed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 3.5,
+       "basis": "owner_reports",
+       "evidence": "6 of 9 Rack reviews read (4.8 stars overall): 5 of 6 call them comfortable, one wore them 10+ hours; 1 of 6 found the upper calf tight. Small single source, capped at 3.5.",
+       "sources": [
+        "https://www.nordstromrack.com/s/aquatalia-rhumba-2-weatherproof-boot-women/4996294"
+       ],
+       "n": 6
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "One reviewer has owned a pair for years (n=1).",
+       "sources": [
+        "https://www.nordstromrack.com/s/aquatalia-rhumba-2-weatherproof-boot-women/4996294"
+       ],
+       "n": 6
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Nordstrom Rack Rhumba 2 reviews (6 of 9 read)"
+      ],
+      "n": 6,
+      "defect_mentions": {
+       "tight calf": 1
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 88,
+      "shaft_height_and_calf": "16.5 in shaft, 14 in calf: narrow; full calves size up or skip.",
+      "closure": "Partial side zip: easier than a pull-on, but the top of the shaft still has to pass the calf.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "sole_grip": "Synthetic sole, weatherproofed upper; 88mm heel reduces stability on ice.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Nordstrom Rack online (off-price); Nordstrom for current Aquatalia tall boots.",
+      "returns": null,
+      "caveat": "Comfortable for a heeled boot, but 88mm and a narrow 14 in calf.",
+      "fit_notes": "Narrow calf.",
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.nordstromrack.com/s/aquatalia-rhumba-2-weatherproof-boot-women/4996294"
+     ],
+     "evidenced_weight": 0.4,
+     "quality_1_10_raw": 7.0,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Owner reports on comfort are positive but small; leather uppers and linings, made in Italy. Construction and finishing undisclosed, so neither piece reaches half the quality weight on its own. Brand-level PurseForum owners (thread started 2009, 7 owners) praise waterproofing and warmth, and one notes narrow sizing and tight calves on tall styles (brand note, not scored).",
+   "desirability": {
+    "resale_pct": null,
+    "resale_scope": "not checked",
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 1.0,
+    "insider_score": 4,
+    "demand_basis": "demand_cat formula applied (0 of 9 boot lists); insider judgment",
+    "fullprice_score": 2,
+    "staying_power": 7,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "demand": {
+      "note": "0 of 9 dated boot lists -> 1.0; a department-store comfort brand, not an editor brand.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "insider": {
+      "note": "Judgment: blind consensus calls it a long-running favorite of mature luxury buyers for winter comfort; absent from editor lists.",
+      "sources": [
+       "review/reputation_consensus_2.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Rhumba 2 at Nordstrom Rack 76% off; many Aquatalia styles at Rack (holiday period).",
+      "sources": [
+       "https://www.nordstromrack.com/s/aquatalia-rhumba-2-weatherproof-boot-women/4996294"
+      ]
+     },
+     "staying_power": {
+      "note": "PurseForum Aquatalia thread dates to 2009; Rhumba name in its second version.",
+      "sources": [
+       "https://forum.purseblog.com/threads/aquatalia.878276/post-25672944",
+       "https://www.nordstromrack.com/s/aquatalia-rhumba-2-weatherproof-boot-women/4996294"
+      ]
+     },
+     "taste": {
+      "note": "No logo; plain weather-friendly shapes.",
+      "sources": [
+       "https://www.nordstrom.com/s/aquatalia-ulyssa-weatherproof-bootie-women/4699226"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "Synthetic soles and undisclosed (likely cemented) construction mean limited resoling; heavy off-price presence; narrow last and narrow calves; one report of cold feet.",
+   "positive_evidence": "The most practical boot added here for an older buyer: side zips, low heels, weatherproofed leather, Italian made, and owners across 2009 to 2026 praise dry feet and comfort.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Santoni",
+   "pieces": [
+    {
+     "name": "Suede low-heel ankle boot with rib-knit shaft (40mm block heel)",
+     "why_core": "Santoni has no long-running women's boot style; this is the one Santoni women's boot sold full price at Nordstrom this season. Chosen as the representative current piece; say so.",
+     "price_usd": 1200,
+     "price_source": "https://www.nordstrom.com/s/womens-suede-low-heel-ankle-boot/8091000",
+     "spec_sheet": {
+      "upper": "suede with Santoni velatura hand-shading; stretch rib-knit shaft",
+      "lining": "leather",
+      "sole": "chunky rubber",
+      "construction": "unknown",
+      "heel_mm": 40,
+      "shaft_height": "ankle with knit sock shaft",
+      "closure": "pull-on with rear pull tab (no zip listed)",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.nordstrom.com/s/womens-suede-low-heel-ankle-boot/8091000"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Hand-shaded suede and a knit shaft over a leather lining (Nordstrom). Knit shafts pill and stretch with wear.",
+       "sources": [
+        "https://www.nordstrom.com/s/womens-suede-low-heel-ankle-boot/8091000"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction undisclosed on every page read (no welt, stitch, shank or counter detail); not assumed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "0 reviews on Nordstrom.",
+       "sources": [
+        "https://www.nordstrom.com/s/womens-suede-low-heel-ankle-boot/8091000"
+       ],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": [],
+       "n": 0
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 40,
+      "shaft_height_and_calf": "Knit sock shaft stretches over any calf.",
+      "closure": "Pull-on with a pull tab; the knit shaft makes it easier than a leather pull-on.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "sole_grip": "Chunky rubber sole with a low 40mm block heel: stable and grippy in principle; no reports.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Nordstrom online; Santoni Madison Avenue boutique (not verified this pass).",
+      "returns": null,
+      "caveat": "Not a core style and unreviewed; Santoni's reputation rests on men's shoes.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.nordstrom.com/s/womens-suede-low-heel-ankle-boot/8091000"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 7.0,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Fortune suede ankle boot (faux-fur edging)",
+     "why_core": "Second current Santoni women's boot at a major retailer (Harrods); also seasonal.",
+     "price_usd": 860,
+     "price_source": "https://www.harrods.com/en-do/p/santoni-suede-fortune-ankle-boots-000000000007770551",
+     "price_note": "Harrods USD display price.",
+     "spec_sheet": {
+      "upper": "suede",
+      "lining": "leather",
+      "sole": "synthetic rubber",
+      "construction": "unknown",
+      "heel_mm": null,
+      "shaft_height": "cropped ankle",
+      "closure": "not stated",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.harrods.com/en-do/p/santoni-suede-fortune-ankle-boots-000000000007770551"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Suede upper, leather lining (Harrods).",
+       "sources": [
+        "https://www.harrods.com/en-do/p/santoni-suede-fortune-ankle-boots-000000000007770551"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction undisclosed on every page read (no welt, stitch, shank or counter detail); not assumed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": [],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": [],
+       "n": 0
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": null,
+      "shaft_height_and_calf": null,
+      "closure": null,
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "sole_grip": "Synthetic rubber sole.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Harrods (UK, online).",
+      "returns": null,
+      "caveat": "Seasonal; unreviewed.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.harrods.com/en-do/p/santoni-suede-fortune-ankle-boots-000000000007770551"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 7.0,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Santoni's women's boots are seasonal and unreviewed; no construction detail was found despite the house's men's welted reputation. Not enough to score; the women's line should not borrow the men's reputation.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_scope": "not checked",
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 1.0,
+    "insider_score": 4,
+    "demand_basis": "demand_cat formula applied (0 of 9 boot lists); insider judgment",
+    "fullprice_score": 2,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "demand": {
+      "note": "0 of 9 dated boot lists -> 1.0.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Italist women's Santoni boots 37-53% off (holiday period).",
+      "sources": [
+       "https://www.italist.com/us/women/shoes/boots/chelsea/14688936/14856627/santoni"
+      ]
+     },
+     "taste": {
+      "note": "No logos; hand-shaded leathers.",
+      "sources": [
+       "https://www.nordstrom.com/s/womens-suede-low-heel-ankle-boot/8091000"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "The blind consensus credits Santoni with hand-finished women's boots at a high construction standard, but no women's boot page read discloses construction; the reputation is men's.",
+   "positive_evidence": "Hand-shaded suede, leather linings, Italian made, low rubber-soled shapes.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Tod's",
+   "pieces": [
+    {
+     "name": "Gomma leather Chelsea boot (lug sole, Gommino pebbles at heel)",
+     "why_core": "Tod's main women's boot: the lug-sole Chelsea in leather and suede, stocked at Net-a-Porter and Mytheresa across seasons (Mytheresa product codes from about 2023 and 2025).",
+     "price_usd": 1095,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/tod-s/shoes/ankle/gomma-leather-chelsea-boots/46376663162854937",
+     "spec_sheet": {
+      "upper": "calf leather",
+      "lining": "leather",
+      "sole": "rubber lug, leather insole",
+      "construction": "unknown",
+      "heel_mm": 45,
+      "platform_mm": 30,
+      "shaft_height": "ankle (Chelsea)",
+      "closure": "pull-on, elastic gores",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/tods-gomma-leather-chelsea-boots-brown-p00834013",
+       "https://www.net-a-porter.com/en-us/shop/product/tod-s/shoes/ankle/gomma-leather-chelsea-boots/46376663162854937"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Calf upper, leather lining, leather insole (Mytheresa).",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/tods-gomma-leather-chelsea-boots-brown-p00834013"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction undisclosed on every page read (no welt, stitch, shank or counter detail); not assumed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear test or owner reports found.",
+       "sources": [],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": [],
+       "n": 0
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 45,
+      "shaft_height_and_calf": "Ankle Chelsea.",
+      "closure": "Pull-on, elastic gores: no zip.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Mytheresa says it runs large; try one size smaller.",
+      "sole_grip": "Rubber lug sole: the best grip among the added boots on wet pavement and light snow (inferred from sole type; no reports).",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": "Rubber lug as standard.",
+      "where_to_try": "Tod's Madison Avenue boutique (not verified this pass); Net-a-Porter, Mytheresa.",
+      "returns": null,
+      "caveat": "Grippy and low, but runs large and is a pull-on.",
+      "fit_notes": "Runs large (Mytheresa).",
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/tods-gomma-leather-chelsea-boots-brown-p00834013",
+      "https://www.net-a-porter.com/en-us/shop/product/tod-s/shoes/ankle/gomma-leather-chelsea-boots/46376663162854937"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 8.0,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Gommino shearling-lined suede Chelsea boot",
+     "why_core": "Winter version of the Tod's Chelsea with shearling lining and Gommino heel details; current season at Mytheresa.",
+     "price_usd": 1245,
+     "price_source": "https://www.mytheresa.com/us/en/women/tods-gommino-suede-chelsea-boots-black-p01113232",
+     "price_note": "$1,245 list; $996 on Mytheresa sale (20% off) on 2026-12-01.",
+     "spec_sheet": {
+      "upper": "suede calf",
+      "lining": "shearling",
+      "sole": "rubber, shearling insole",
+      "construction": "unknown",
+      "heel_mm": 60,
+      "platform_mm": 20,
+      "shaft_height": "ankle (Chelsea)",
+      "closure": "pull-on, elastic gores",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/tods-gommino-suede-chelsea-boots-black-p01113232"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Suede upper over a shearling lining and insole (Mytheresa).",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/tods-gommino-suede-chelsea-boots-black-p01113232"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction undisclosed on every page read (no welt, stitch, shank or counter detail); not assumed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": [],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": [],
+       "n": 0
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 60,
+      "shaft_height_and_calf": null,
+      "closure": "Pull-on, elastic gores.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "True to size (Mytheresa); shearling lining takes up room.",
+      "sole_grip": "Rubber sole; tread not described.",
+      "weight": "Warm (shearling).",
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Mytheresa online; Tod's boutiques.",
+      "returns": null,
+      "caveat": "Warm, but suede and shearling need care in salt and slush.",
+      "fit_notes": null,
+      "care": "Suede: protector spray; brush after wet.",
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/tods-gommino-suede-chelsea-boots-black-p01113232"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 8.0,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Good spec sheets (calf or suede, leather or shearling lining, rubber soles, Italy) but no construction disclosure or owner reports for Tod's boots. Not enough to score.",
+   "desirability": {
+    "resale_pct": 22,
+    "resale_scope": "brand-level flats (Poshmark sold n=16, carried from research/desirability_8b/flats_loafers.json), not boot-specific",
+    "resale_source": "https://poshmark.com/brand/Tod's-Women-Shoes?availability=sold_out",
+    "resale_score": 2.0,
+    "demand_score": 1.0,
+    "insider_score": 5,
+    "demand_basis": "demand_cat formula applied (0 of 9 boot lists); insider judgment",
+    "fullprice_score": 3,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 7,
+    "evidence": {
+     "demand": {
+      "note": "0 of 9 dated boot lists -> 1.0.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Gommino suede Chelsea 20% off at Mytheresa; Tod's 20-40% off at Mytheresa/NAP (holiday period).",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/tods-gommino-suede-chelsea-boots-black-p01113232",
+       "research/desirability_8b/flats_loafers.json"
+      ]
+     },
+     "taste": {
+      "note": "Gommino pebbles at the heel and T-ring hardware: recognizable but small.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/tod-s/shoes/ankle/gomma-leather-chelsea-boots/46376663162854937",
+       "https://www.mytheresa.com/us/en/women/tods-gomma-leather-chelsea-boots-brown-p00834013"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "Mytheresa says the Gomma runs large; no wear evidence of any kind. Tod's boots are secondary to its loafers.",
+   "positive_evidence": "Rubber lug soles and low heels (45 to 60mm) give good grip and stability; shearling-lined option for cold.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  }
+ ]
+}

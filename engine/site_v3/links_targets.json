@@ -1,0 +1,2643 @@
+{
+ "targets": [
+  {
+   "cat": "handbags",
+   "b": "The Row",
+   "n": "Soft Margaux 10 Bag in calfskin",
+   "url": "https://www.therow.com/products/soft-margaux-10-deep-brown-ans-1",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "The Row",
+   "n": "Medium N/S Park Tote in calfskin",
+   "url": "https://www.therow.com/products/medium-n-s-park-tote-black-4",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Loro Piana",
+   "n": "Extra Pocket L19 in calfskin",
+   "url": "https://us.loropiana.com/en/woman/leather-goods/extra-pocket/extra-pocket-l19-FLW0200_5OAA.html",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "Loro Piana",
+   "n": "Extra Bag L27 in smooth calfskin",
+   "url": "https://us.loropiana.com/en/woman/leather-goods/cross-body-and-shoulder-bags/extra-bag-l27-FAN3462_706S.html",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Loro Piana",
+   "n": "Small Bale bag in grained calfskin",
+   "url": "https://us.loropiana.com/en/woman/leather-goods/bucket/small-bale-bag-FAN8964_D0Q6.html",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Loewe",
+   "n": "Small Puzzle Edge bag in classic calfskin",
+   "url": "https://www.loewe.com/usa/en/women/bags/puzzle/small-puzzle-edge-bag-in-classic-calfskin/A510P60X41-1100.html",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "Loewe",
+   "n": "Medium Flamenco clutch in nappa calfskin",
+   "url": "https://www.loewe.com/usa/en/women/bags/flamenco/medium-flamenco-clutch-in-nappa-calfskin/A411FC1XD4-1100.html",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Loewe",
+   "n": "Small Hammock bag in classic calfskin",
+   "url": "https://www.loewe.com/usa/en/women/bags/hammock/small-hammock-bag-in-classic-calfskin/387.30.S35-2530.html",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Bottega Veneta",
+   "n": "Medium Andiamo (Intrecciato lambskin)",
+   "url": "https://www.bottegaveneta.com/en-us/medium-andiamo-fondant-766016VCPP12272.html",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "Bottega Veneta",
+   "n": "Small Jodie in Intrecciato lambskin",
+   "url": "https://www.bottegaveneta.com/en-us/small-jodie-black-690225VCPP01229.html",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Phoebe Philo",
+   "n": "Gig Bag (full size) in black calf leather",
+   "url": "https://www.mytheresa.com/us/en/women/phoebe-philo-gig-leather-shoulder-bag-black-p01115025",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Celine",
+   "n": "Small 16 Bag in satinated calfskin",
+   "url": "https://www.24s.com/en-us/medium-16-bag-insatiny-calfskin-leather-celine_CELSEQKE",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "Celine",
+   "n": "Teen Triomphe bag in shiny calfskin",
+   "url": "https://www.24s.com/en-us/teen-triomphe-bag-in-shiny-calfskin-with-enamel-closure-celine_CEL7P793BCK",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Louis Vuitton",
+   "n": "Capucines MM in Taurillon leather",
+   "url": "https://us.louisvuitton.com/eng-us/products/capucines-mm-capucines-nvprod5210011v/M12785",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "Louis Vuitton",
+   "n": "Alma BB in Epi leather",
+   "url": "https://us.louisvuitton.com/eng-us/products/alma-bb-epi-nvprod6380017v/M14853",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Delvaux",
+   "n": "Brillant PM in Box Calf, Black/Doré",
+   "url": "https://us.delvaux.com/en/products/handbags/brillant-pm-p-box-calf-black-dore-6",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "Delvaux",
+   "n": "Tempête MM in Crispy Calf",
+   "url": "https://www.mytheresa.com/us/en/women/delvaux-tempete-mm-leather-tote-bag-beige-p01063874",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Alaïa",
+   "n": "Le Teckel Medium Bag in Goatskin, black",
+   "url": "https://www.maison-alaia.com/en-us/product/shoulder-bags/le-teckel-medium-bag-in-leather-AA1S06033CA212999.html",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "Alaïa",
+   "n": "Mina 25 bag in perforated Vienne calfskin (black)",
+   "url": "https://www.maison-alaia.com/en-us/product/cross-body-bags/mina-25-bag-in-perforated-vienne-calfskin-AA1S06725I251999.html",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Khaite",
+   "n": "Medium Lotus Tote in Black Pebbled Leather",
+   "url": "https://khaite.com/collections/handbags/products/lotus-medium-tote-in-black-pebbled-leather",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "Khaite",
+   "n": "Cate Bag in tan smooth calfskin",
+   "url": "https://khaite.com/collections/handbags/products/cate-bag-in-tan-leather",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Polène",
+   "n": "Numéro Un in textured calfskin",
+   "url": "https://eng.polene-paris.com/products/numero-un-bruyere",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "Polène",
+   "n": "Numéro Neuf in textured calf leather",
+   "url": "https://eng.polene-paris.com/products/numero-neuf-textured-camel",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Polène",
+   "n": "Cyme tote in textured calf leather",
+   "url": "https://eng.polene-paris.com/products/cyme-textured-black",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Miu Miu",
+   "n": "Wander matelassé nappa leather hobo bag",
+   "url": "https://miumiu.com/us/en/bags/miu_wander.mobile.html",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "Miu Miu",
+   "n": "Beau tote in vintage-effect lambskin (brown)",
+   "url": "https://www.mytheresa.com/us/en/women/miu-miu-beau-leather-shoulder-bag-brown-p01106281",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Saint Laurent",
+   "n": "Sac de Jour Small in supple grained calfskin",
+   "url": "https://www.bloomingdales.com/shop/product/saint-laurent-sac-de-jour-supple-small-handbag?ID=5031513",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "Saint Laurent",
+   "n": "Le 5 à 7 Hobo in smooth calfskin (structured hobo; Soft Hobo variant also sold)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/bags/shoulder-bags/le-5-a-7-leather-shoulder-bag/46376663163015090",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Valextra",
+   "n": "Iside Top Handle Medium Bag, Black, Millepunte calf",
+   "url": "https://valextra.com/en-us/products/iside-top-handle-medium-bag-wbes0056028loc99nn",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "Valextra",
+   "n": "Brera Crossbody Micro Bag, Millepunte calf, black",
+   "url": "https://valextra.com/en-us/products/brera-crossbody-micro-bag-wbbr0088028loc99pd",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Mark Cross",
+   "n": "Grace 21 (Grace Box) in smooth calf",
+   "url": "https://www.markcross.com/products/grace-box-dover-box-black",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "Mark Cross",
+   "n": "Jane in vacchetta calfskin, black",
+   "url": "https://www.markcross.com/products/jane-vacchetta-black",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Métier",
+   "n": "Incognito 36 leather tote",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/metier/bags/tote-bags/incognito-36-leather-tote/1647597336411400",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "Métier",
+   "n": "Private Eye in Soft Grain calfskin, black",
+   "url": "https://us.metier.com/products/private-eye-soft-grain-leather-black",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Métier",
+   "n": "Vérité City in Soft Grain calfskin, black (the line was earlier sold as Perriand City)",
+   "url": "https://us.metier.com/products/verite-city-soft-grain-black",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Gucci",
+   "n": "Gucci Bamboo 1947 Medium top-handle bag (calf leather)",
+   "url": "https://www.mytheresa.com/us/en/women/gucci-gucci-bamboo-1947-medium-top-handle-bag-black-p01151157",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "Gucci",
+   "n": "Jackie 1961 Medium in smooth leather, black",
+   "url": "https://www.mytheresa.com/us/en/women/gucci-gucci-jackie-medium-leather-shoulder-bag-black-p00971147",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Mansur Gavriel",
+   "n": "Small Tote in vegetable-tanned leather",
+   "url": "https://mansurgavriel.com/products/black-small-tote-flamma",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "Mansur Gavriel",
+   "n": "Everyday Soft Tote in calf, Black/Flamma",
+   "url": "https://www.mansurgavriel.com/products/everyday-soft-tote-black-flamma",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Chloé",
+   "n": "Marcie shoulder bag in grained calf",
+   "url": "https://chloe.com/us/hand-bag_cod45880664uw.html",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Strathberry",
+   "n": "The Strathberry Midi Tote (smooth calf)",
+   "url": "https://us.strathberry.com/collections/sale/products/the-strathberry-midi-tote-black",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "Strathberry",
+   "n": "Mosaic bag in grained calf",
+   "url": "https://us.strathberry.com/products/mosaic-bag-black",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Fendi",
+   "n": "Baguette Black leather bag (8BR600AT57F15ZW), calfskin with embossed FF motif",
+   "url": "https://www.fendi.com/us-en/woman/bags/baguette-black-leather-bag-8br600at57f15zw",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "Fendi",
+   "n": "Peekaboo ISeeU Medium in calf leather (8BN321A6V3F1CK0)",
+   "url": "https://www.fendi.com/us-en/woman/peekaboo-iseeu-medium-beige-leather-bag-8bn321a6v3f1ck0",
+   "headline": false
+  },
+  {
+   "cat": "handbags",
+   "b": "Balenciaga",
+   "n": "Rodeo Handbag Medium in Black, smooth calfskin",
+   "url": "https://www.balenciaga.com/en-us/rodeo-handbag-medium-black-7897722AA4V1000.html",
+   "headline": true
+  },
+  {
+   "cat": "handbags",
+   "b": "Ferragamo",
+   "n": "Medium Hug leather top-handle bag, black calfskin",
+   "url": "https://www.mytheresa.com/us/en/women/ferragamo-hug-leather-tote-bag-black-p01070496",
+   "headline": true
+  },
+  {
+   "cat": "handbags_under",
+   "b": "Savette",
+   "n": "Symmetry Pochette in smooth calf leather",
+   "url": "https://www.mytheresa.com/us/en/women/savette-symmetry-pochette-leather-trimmed-tote-bag-black-p01019069",
+   "headline": true
+  },
+  {
+   "cat": "handbags_under",
+   "b": "Tod's",
+   "n": "T Timeless Medium tote (Timeless shopping bag) in grained calf",
+   "url": "https://www.mytheresa.com/us/en/women/tods-timeless-medium-leather-tote-black-p00588246",
+   "headline": true
+  },
+  {
+   "cat": "handbags_under",
+   "b": "Tod's",
+   "n": "Di Bag Folio Small in smooth calf",
+   "url": "https://www.mytheresa.com/us/en/women/tods-di-bag-folio-leather-shoulder-bag-black-p01155136",
+   "headline": false
+  },
+  {
+   "cat": "handbags_under",
+   "b": "Mulberry",
+   "n": "Bayswater in Heavy Grain leather",
+   "url": "https://www.nordstrom.com/s/bayswater-leather-satchel/5894437?page=2",
+   "headline": true
+  },
+  {
+   "cat": "handbags_under",
+   "b": "Liffner (formerly Little Liffner)",
+   "n": "Pushlock Pouch in calf leather",
+   "url": "https://www.modaoperandi.com/women/p/little-liffner/pushlock-pouch-2/714861",
+   "headline": true
+  },
+  {
+   "cat": "handbags_under",
+   "b": "Liffner (formerly Little Liffner)",
+   "n": "Sprout Tote Large in leather",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/liffner/bags/tote-bags/sprout-large-leather-tote/46376663162883546",
+   "headline": false
+  },
+  {
+   "cat": "handbags_under",
+   "b": "DeMellier",
+   "n": "The Midi New York in small-grain calf",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/demellier/bags/tote-bags/new-york-midi-textured-leather-tote/1647597314670248",
+   "headline": false
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Loro Piana",
+   "n": "Parksville Turtleneck, Baby Cashmere",
+   "url": "https://us.loropiana.com/en/woman/knitwear/parksville-turtleneck-FRW1173_W000.html",
+   "headline": true
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Loro Piana",
+   "n": "Parksville Crewneck, Baby Cashmere",
+   "url": "https://us.loropiana.com/en/woman/knitwear/parksville-crewneck-FAM9054_100B.html",
+   "headline": false
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Brunello Cucinelli",
+   "n": "Cashmere sweater, crewneck",
+   "url": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-cashmere-sweater-beige-p01186849",
+   "headline": true
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Khaite",
+   "n": "Mae cashmere sweater",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/khaite/clothing/round-neck/mae-cashmere-sweater/46376663162956126",
+   "headline": true
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Khaite",
+   "n": "Scarlet cashmere cardigan",
+   "url": "https://www.mytheresa.com/us/en/women/khaite-scarlet-cashmere-blend-cardigan-grey-p00455302",
+   "headline": false
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Johnstons of Elgin",
+   "n": "Iris Classic Cashmere Cardigan, women's",
+   "url": "https://johnstonsofelgin.com/en-us/products/iris-classic-black-cashmere-cardigan",
+   "headline": true
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Johnstons of Elgin",
+   "n": "Lunan Classic Cashmere Crew Jumper",
+   "url": "https://johnstonsofelgin.com/en-us/products/lunan-classic-rose-pink-cashmere-crew-jumper",
+   "headline": false
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "The Row",
+   "n": "Noler cashmere sweater (crewneck)",
+   "url": "https://www.mytheresa.com/us/en/women/the-row-noler-cashmere-sweater-brown-p01149641",
+   "headline": true
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "The Row",
+   "n": "Kensington cashmere turtleneck",
+   "url": "https://www.mytheresa.com/us/en/women/the-row-kensington-cashmere-turtleneck-sweater-black-p00558062",
+   "headline": false
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Lisa Yang",
+   "n": "The Mable Sweater",
+   "url": "https://www.mytheresa.com/us/en/women/lisa-yang-mable-cashmere-sweater-blue-p01134482",
+   "headline": true
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Ralph Lauren",
+   "n": "The Iconic Cable-Knit Cashmere Sweater, women's",
+   "url": "https://www.ralphlauren.com/women-clothing-sweaters/the-iconic-cable-knit-cashmere-sweater/0046014775.html",
+   "headline": true
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Ralph Lauren",
+   "n": "Cable-Knit Cashmere Crewneck Cardigan, women's",
+   "url": "https://www.ralphlauren.com/women-clothing-sweaters/cable-knit-cashmere-crewneck-cardigan/648888.html",
+   "headline": false
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Toteme",
+   "n": "Cashmere sweater, crewneck",
+   "url": "https://www.mytheresa.com/us/en/women/toteme-cashmere-sweater-grey-p01136684",
+   "headline": true
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Toteme",
+   "n": "Cashmere cardigan, Dark Grey Melange",
+   "url": "https://www.mytheresa.com/us/en/women/toteme-cashmere-cardigan-grey-p01136686",
+   "headline": false
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Jenni Kayne",
+   "n": "Cashmere Leni Crewneck",
+   "url": "https://www.jennikayne.com/products/cashmere-leni-crewneck-burgundy",
+   "headline": true
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Jenni Kayne",
+   "n": "Cashmere Cocoon Cardigan",
+   "url": "https://jennikayne.com/products/cashmere-cocoon-cardigan-cinnamon",
+   "headline": false
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Vince",
+   "n": "Plush Cashmere Crew Neck Sweater",
+   "url": "https://www.mytheresa.com/us/en/women/vince-cashmere-sweater-beige-p01058959",
+   "headline": true
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Vince",
+   "n": "Boiled Cashmere Funnel Neck Sweater",
+   "url": "https://www.bloomingdales.com/shop/product/vince-boiled-cashmere-funnel-neck-sweater?ID=4603388",
+   "headline": false
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Prada",
+   "n": "Cashmere crew-neck sweater",
+   "url": "https://www.mytheresa.com/us/en/women/prada-cashmere-sweater-grey-p01165119",
+   "headline": true
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Phoebe Philo",
+   "n": "V Neck Sweater, grey wool-cashmere",
+   "url": "https://www.mytheresa.com/us/en/women/phoebe-philo-wool-and-cashmere-sweater-beige-p01134835",
+   "headline": false
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Max Mara",
+   "n": "Cinema cashmere sweater (crewneck)",
+   "url": "https://www.mytheresa.com/us/en/women/max-mara-cinema-cashmere-sweater-beige-p01090301",
+   "headline": true
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Max Mara",
+   "n": "Meana cashmere turtleneck",
+   "url": "https://www.mytheresa.com/us/en/women/max-mara-meana-cashmere-sweater-white-p01090276",
+   "headline": false
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Gabriela Hearst",
+   "n": "Lawrence Knit Sweater in Ivory Welfat Cashmere",
+   "url": "https://www.gabrielahearst.com/products/lawrence-ivr-aw22",
+   "headline": true
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Gabriela Hearst",
+   "n": "Wigman Knit Turtleneck Sweater in Cashmere (Deep Olive)",
+   "url": "https://gabrielahearst.com/products/wigman-knit-turtleneck-sweater-deep-olive-cashmere",
+   "headline": false
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Burberry",
+   "n": "Cashmere Sweater, crewneck with knitted Knight motif",
+   "url": "https://www.saksfifthavenue.com/product/burberry-cashmere-sweater-0400028085410.html",
+   "headline": true
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Burberry",
+   "n": "Check Cashmere Cardigan, Sand IP Check intarsia",
+   "url": "https://www.saksfifthavenue.com/product/burberry-check-cashmere-cardigan-0400027135923.html",
+   "headline": false
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Allude",
+   "n": "Cashmere Rib Cardigan, V-neck tie (Harrods)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/allude/clothing/v-neck/ribbed-cashmere-cardigan/46376663163119090",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Max Mara",
+   "n": "101801 Icon Coat (Madame), camel",
+   "url": "https://us.maxmara.com/p-1018016006001-madame-camel",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "Max Mara",
+   "n": "Ludmilla Icon Coat, double cashmere",
+   "url": "https://us.maxmara.com/p-1016056106068-ludmilla-camel",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Max Mara",
+   "n": "Manuela Icon Coat, camel hair wrap",
+   "url": "https://us.maxmara.com/p-1016066206001-manuela-camel",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Loro Piana",
+   "n": "Scotty Coat, Baby Cashmere",
+   "url": "https://us.loropiana.com/en/woman/coats-and-outerwear/scotty-coat-FAQ5262_8000.html",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "Loro Piana",
+   "n": "Francesca Coat, Cashmere Double",
+   "url": "https://us.loropiana.com/en/woman/coats-and-outerwear/francesca-coat-FRW0543_W000.html",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Burberry",
+   "n": "Long Kensington Heritage Trench Coat (women's)",
+   "url": "https://us.burberry.com/long-kensington-heritage-trench-coat-p81172491",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "Burberry",
+   "n": "Short Chelsea Heritage Trench Coat",
+   "url": "https://us.burberry.com/chelsea-heritage-trench-coat-p80592591",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Ralph Lauren Collection",
+   "n": "Taylan Cashmere Coat (polo-coat cut)",
+   "url": "https://www.ralphlauren.com/women-clothing-coats/taylan-cashmere-coat/100101327.html",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "Ralph Lauren Collection",
+   "n": "Leonarda Cashmere Wrap Coat, camel",
+   "url": "https://www.ralphlauren.com/women-clothing-coats/leonarda-cashmere-wrap-coat/100047486.html",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Ralph Lauren Collection",
+   "n": "Logan Double-Faced Wool-Cashmere Peacoat, midnight",
+   "url": "https://www.ralphlauren.com/women-clothing-coats/logan-double-faced-wool-cashmere-peacoat/100047483.html",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Toteme",
+   "n": "Signature wool and cashmere coat",
+   "url": "https://www.mytheresa.com/us/en/women/toteme-signature-wool-and-cashmere-coat-black-p00611370",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "Toteme",
+   "n": "Signature cotton-blend trench coat",
+   "url": "https://www.mytheresa.com/us/en/women/toteme-signature-cotton-blend-trench-coat-beige-p00628184",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Celine",
+   "n": "Doubleface Cashmere Coat",
+   "url": "https://www.celine.com/en-us/women/ready-to-wear/coats/doubleface-cashmere-coat-RM0KN6700.02AQ.html",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "Celine",
+   "n": "DB Crombie, wool-cashmere (RM0FY0W68)",
+   "url": "https://www.celine.com/en-us/women/ready-to-wear/coats/db-crombie-RM0FY0W68.02BG.html",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Celine",
+   "n": "Long Slim DB Coat in Wool (RM0H84L07)",
+   "url": "https://www.celine.com/en-us/women/ready-to-wear/coats/long-slim-db-coat-in-wool-RM0H84L07.38NO.html",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Phoebe Philo",
+   "n": "Man's Robe Coat, anthracite double-faced wool",
+   "url": "https://www.mytheresa.com/us/en/women/phoebe-philo-robe-wool-coat-grey-p01134874",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Agnona",
+   "n": "Cashmere wrap coat, double-faced",
+   "url": "https://www.mytheresa.com/us/en/women/agnona-cashmere-wrap-coat-grey-p01217540",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "Saint Laurent",
+   "n": "Double-breasted cashmere and wool long coat, camel",
+   "url": "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-cashmere-and-wool-coat-beige-p01078422",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "Saint Laurent",
+   "n": "Double-breasted wool trench coat, brown",
+   "url": "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-wool-trench-coat-brown-p01228708",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "The Row",
+   "n": "Hariet wool and cashmere double-breasted coat",
+   "url": "https://www.mytheresa.com/us/en/women/the-row-hariet-wool-and-cashmere-coat-grey-p01076739",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "The Row",
+   "n": "Polli double-breasted wool-blend coat",
+   "url": "https://www.mytheresa.com/us/en/women/the-row-polli-wool-blend-coat-black-p00741435",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Khaite",
+   "n": "Deena wool wrap coat",
+   "url": "https://www.mytheresa.com/us/en/women/khaite-deena-wool-wrap-coat-grey-p01046175",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "Khaite",
+   "n": "Lea Coat, black double-face wool wrap",
+   "url": "https://www.khaite.com/products/lea-coat-in-black",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Joseph",
+   "n": "Arlina Double Face \"Cashmere\" Coat",
+   "url": "https://joseph-fashion.com/en-us/products/arlina-double-face-cashmere-coat-blue-jf0096480370",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "Joseph",
+   "n": "Dona Oversized Double Face \"Cashmere\" Coat",
+   "url": "https://joseph-fashion.com/en-us/products/dona-double-face-cashmere-coat-black-jf0100420010",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Joseph",
+   "n": "Franco Double Face \"Cashmere\" Coat",
+   "url": "https://joseph-fashion.com/en-us/products/franco-double-face-cashmere-coat-purple-jf0100430132",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "'S Max Mara",
+   "n": "Paola wool and cashmere wrap coat with belt (SMMPAOLA)",
+   "url": "https://us.maxmara.com/p-9016236306004-smmpaola-black",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "'S Max Mara",
+   "n": "Poldo virgin wool double-face wrap coat",
+   "url": "https://www.mytheresa.com/us/en/women/s-max-mara-poldo-virgin-wool-coat-black-p00582280",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Gabriela Hearst",
+   "n": "Brannick Coat, dark navy cashmere-wool",
+   "url": "https://gabrielahearst.com/products/brannick-coat-dark-navy-cashmere-wool",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "Harris Wharf London",
+   "n": "Long Volcano Coat, pressed wool",
+   "url": "https://www.shopbop.com/women-long-volcano-coat-pressed/vp/v=1/1565608506.htm",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Brunello Cucinelli",
+   "n": "Herringbone wool-blend double-breasted coat",
+   "url": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-herringbone-wool-blend-coat-brown-p01210503",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Jil Sander",
+   "n": "Single-breasted wool coat, concealed placket",
+   "url": "https://www.mytheresa.com/us/en/women/jil-sander-wool-coat-beige-p00710428",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "Jil Sander",
+   "n": "Double-breasted virgin wool coat",
+   "url": "https://www.mytheresa.com/us/en/women/jil-sander-virgin-wool-coat-grey-p01196106",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Fleurette",
+   "n": "TATUM shawl-collar cashmere wrap coat, black",
+   "url": "https://www.fleurette.com/products/tatum-shawl-collar-wrap-coat-black",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "Fleurette",
+   "n": "SUTTON wrap coat, Italian wool",
+   "url": "https://www.fleurette.com/products/sutton-wrap-coat-vicuna",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Cinzia Rocca",
+   "n": "Wool and cashmere coat with high stand-up collar",
+   "url": "https://www.cinziarocca.com/us/collections/2110-dark-beige-wool-and-cashmere-coat-with-high-stand-up-collar.html",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "Cinzia Rocca",
+   "n": "Long double-breasted wool and cashmere coat",
+   "url": "https://www.cinziarocca.com/us/collections/1725-long-double-breasted-black-coat-in-wool-and-cashmere.html",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Acne Studios",
+   "n": "Single-breasted wool coat, black",
+   "url": "https://www.mytheresa.com/us/en/women/acne-studios-single-breasted-wool-coat-black-p01215544",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "Acne Studios",
+   "n": "Double-breasted wool coat, black",
+   "url": "https://www.acnestudios.com/us/en/double-breasted-wool-coat-black/A90542-900.html?g=woman",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Mackage",
+   "n": "Mai double-face wool wrap coat (MAI-CN)",
+   "url": "https://www.mackage.com/products/mai-cn",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "Mackage",
+   "n": "Kay down coat (non-fur hood)",
+   "url": "https://Backcountry.com/mackage-kay-non-fur-down-jacket-womens-mckb00p",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Stella McCartney",
+   "n": "Double-faced belted coat, camel",
+   "url": "https://www.stellamccartney.com/us/en/women/fall-2025-collection/double-faced-belted-coat-660128SPB052745.html",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "Stella McCartney",
+   "n": "Double-breasted brushed wool coat, brown",
+   "url": "https://www.stellamccartney.com/us/en/women/ready-to-wear/double-breasted-brushed-wool-coat-6644903GU7652007.html",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "The Frankie Shop",
+   "n": "Gaia oversized double-breasted wool-blend coat",
+   "url": "https://www.mytheresa.com/us/en/women/the-frankie-shop-gaia-oversized-wool-blend-coat-black-p00878895",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "The Frankie Shop",
+   "n": "Leroy wool-blend coat, brown",
+   "url": "https://www.mytheresa.com/us/en/women/the-frankie-shop-leroy-wool-blend-coat-brown-p01100651",
+   "headline": false
+  },
+  {
+   "cat": "coats",
+   "b": "Weekend Max Mara",
+   "n": "Accento wool and alpaca blend double-breasted coat",
+   "url": "https://us.maxmara.com/p-5016066206012-wkdaccento-bordeaux",
+   "headline": true
+  },
+  {
+   "cat": "coats",
+   "b": "Weekend Max Mara",
+   "n": "Tropico wool and alpaca beaver-cloth hooded coat",
+   "url": "https://us.maxmara.com/p-5016056206002-wkdtropico-camel",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "The Row",
+   "n": "Dender pant, wool gabardine wide leg",
+   "url": "https://www.modaoperandi.com/women/p/the-row/dender-pant/707617",
+   "headline": true
+  },
+  {
+   "cat": "trousers",
+   "b": "The Row",
+   "n": "Gala pant, double-faced cady, pull-on wide leg",
+   "url": "https://www.mytheresa.com/us/en/women/the-row-gala-cady-wide-leg-pants-blue-p01160374",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Loro Piana",
+   "n": "Becker Pants, virgin wool-silk barathea",
+   "url": "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html",
+   "headline": true
+  },
+  {
+   "cat": "trousers",
+   "b": "Loro Piana",
+   "n": "Kelsey Pants, wool-cashmere melton",
+   "url": "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Loro Piana",
+   "n": "Hector Pants, Wish wool-cashmere, pleated",
+   "url": "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Max Mara",
+   "n": "Pleated high-rise wide-leg trousers, virgin wool with stretch",
+   "url": "https://www.mytheresa.com/us/en/women/max-mara-wool-blend-wide-leg-pants-grey-p01217144",
+   "headline": true
+  },
+  {
+   "cat": "trousers",
+   "b": "Max Mara",
+   "n": "Catullo wide-leg cuffed trousers, 100% virgin wool",
+   "url": "https://www.selfridges.com/US/en/cat/max-mara-catullo-wide-leg-high-rise-virgin-wool-trousers_R03966063/",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Joseph",
+   "n": "Morissey Tailoring Wool Stretch Trousers",
+   "url": "https://joseph-fashion.com/en-us/products/morissey-tailoring-wool-stretch-trousers-black-jf0100160010",
+   "headline": true
+  },
+  {
+   "cat": "trousers",
+   "b": "Joseph",
+   "n": "Coleman Long Gabardine Stretch Trousers",
+   "url": "https://joseph-fashion.com/en-us/products/coleman-long-gabardine-stretch-trousers-black-jf0096460010",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Ralph Lauren Collection",
+   "n": "Dean Wool Gabardine Pant",
+   "url": "https://www.ralphlauren.com/women-clothing-pants/dean-wool-gabardine-pant/100034124.html",
+   "headline": true
+  },
+  {
+   "cat": "trousers",
+   "b": "Ralph Lauren Collection",
+   "n": "Stamford Wool Gabardine Pant, belted cuffed straight leg",
+   "url": "https://www.ralphlauren.com/women-clothing-pants/stamford-wool-gabardine-pant/0044515435.html",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Brunello Cucinelli",
+   "n": "Monili wool-blend wide-leg pants, elastic waist",
+   "url": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-wool-blend-wide-leg-pants-grey-p01186828",
+   "headline": true
+  },
+  {
+   "cat": "trousers",
+   "b": "Brunello Cucinelli",
+   "n": "Flared sartorial trousers, virgin wool flannel",
+   "url": "https://shop.brunellocucinelli.com/en-us/women/ready-to-wear/pants/flared-sartorial-trousers-252M038PP9106C006.html",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Khaite",
+   "n": "Dugan high-rise tapered pants, 100% wool",
+   "url": "https://www.mytheresa.com/us/en/women/khaite-dugan-high-rise-wool-wide-leg-pants-black-p01107124",
+   "headline": true
+  },
+  {
+   "cat": "trousers",
+   "b": "Khaite",
+   "n": "August Pant, wool-cashmere shirting, reverse pleats",
+   "url": "https://khaite.com/collections/pants/products/august-pant-in-black-wool",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Khaite",
+   "n": "Hunter Pant, black virgin wool, narrow low-slung",
+   "url": "https://khaite.com/collections/pants/products/hunter-pant-in-black-wool",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Toteme",
+   "n": "Straight Suit Trousers",
+   "url": "https://toteme.com/en-us/products/straight-suit-trousers-black",
+   "headline": true
+  },
+  {
+   "cat": "trousers",
+   "b": "Toteme",
+   "n": "Pleated tapered trousers, recycled wool-blend",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/pleated-recycled-woven-tapered-pants/1647597325595247",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Celine",
+   "n": "Jazz Trousers (pleated, straight)",
+   "url": "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/jazz-trousers-RP12U650D.38NO.html",
+   "headline": true
+  },
+  {
+   "cat": "trousers",
+   "b": "Celine",
+   "n": "Kick-Flare Trousers",
+   "url": "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/kick-flare-trousers-RP0XA092D.38NO.html",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Saint Laurent",
+   "n": "Pleated wool gabardine wide-leg pants",
+   "url": "https://www.mytheresa.com/us/en/women/saint-laurent-pleated-wool-gabardine-wide-leg-pants-brown-p01180553",
+   "headline": true
+  },
+  {
+   "cat": "trousers",
+   "b": "Saint Laurent",
+   "n": "Satin-trimmed grain de poudre wool wide-leg pants",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/satin-trimmed-grain-de-poudre-wool-wide-leg-pants/1647597320249545",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Saint Laurent",
+   "n": "Pleated grain de poudre wool straight-leg pants",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/pleated-grain-de-poudre-wool-straight-leg-pants/46376663163029921",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Theory",
+   "n": "Treeca Pant in Good Wool, slim cropped",
+   "url": "https://www.theory.com/treeca-pant-in-good-wool/N0201217.html",
+   "headline": true
+  },
+  {
+   "cat": "trousers",
+   "b": "Theory",
+   "n": "Treeca Pull-On Pant in Admiral Crepe",
+   "url": "https://www.bloomingdales.com/shop/product/theory-admiral-crepe-treeca-pull-on-pant?ID=3786660",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Gabriela Hearst",
+   "n": "Norman Wide-leg Pant, RWS wool suiting, self-belt",
+   "url": "https://gabrielahearst.com/products/norman-pant-black-recycled-virgin-wool",
+   "headline": true
+  },
+  {
+   "cat": "trousers",
+   "b": "Gabriela Hearst",
+   "n": "Rhein Flare Pant, wool-cashmere flannel",
+   "url": "https://gabrielahearst.com/products/rhein-pant-dark-navy-wool-cashmere-flannel",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Prada",
+   "n": "Checked wool wide-leg pants (cupro-lined)",
+   "url": "https://www.mytheresa.com/us/en/women/prada-checked-wool-wide-leg-pants-grey-p01154886",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Prada",
+   "n": "Pleated virgin wool straight pants",
+   "url": "https://www.mytheresa.com/us/en/women/prada-pleated-virgin-wool-straight-pants-brown-p01256129",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "ME+EM",
+   "n": "Icon Pant (light wool tailoring, double pleat)",
+   "url": "https://www.meandem.com/us/wide-leg-double-pleat-trouser-charcoal",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Weekend Max Mara",
+   "n": "Hateley stretch wool flannel trousers, elastic waist",
+   "url": "https://us.weekendmaxmara.com/p-we5136046206003-wkdhateley-medium-grey",
+   "headline": true
+  },
+  {
+   "cat": "trousers",
+   "b": "Giuliva Heritage",
+   "n": "The Janice Trousers (wool)",
+   "url": "https://www.net-a-porter.com/en-us/product/46376663162879103",
+   "headline": true
+  },
+  {
+   "cat": "trousers",
+   "b": "Giuliva Heritage",
+   "n": "The Elsa Trousers (wool)",
+   "url": "https://www.modaoperandi.com/women/p/giuliva-heritage-collection/the-elsa-trousers-wool-windowpane/634479",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Victoria Beckham",
+   "n": "Alina Trouser (100% wool colourways)",
+   "url": "https://www.mytheresa.com/us/en/women/victoria-beckham-alina-virgin-wool-flared-pants-burgundy-p01177398",
+   "headline": true
+  },
+  {
+   "cat": "trousers",
+   "b": "Bottega Veneta",
+   "n": "Wool grain de poudre straight pants",
+   "url": "https://www.bottegaveneta.com/en-us/wool-grain-de-poudre-pants-double-black-A003XTV66I01010.html",
+   "headline": true
+  },
+  {
+   "cat": "trousers",
+   "b": "Bottega Veneta",
+   "n": "Wool Twill Pants (box pleat, wide tapered leg)",
+   "url": "https://www.bottegaveneta.com/en-us/wool-twill-pants-tarragon-A002ZYV6YC03167.html",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Bottega Veneta",
+   "n": "Pleated virgin wool wide-leg pants",
+   "url": "https://www.mytheresa.com/us/en/women/bottega-veneta-pleated-virgin-wool-wide-leg-pants-beige-p01264870",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Stella McCartney",
+   "n": "High-Rise Wide-Leg Wool Pants",
+   "url": "https://www.stellamccartney.com/women/trousers-6402063CU7032011.html",
+   "headline": true
+  },
+  {
+   "cat": "trousers",
+   "b": "Stella McCartney",
+   "n": "Wool and silk wide-leg pants",
+   "url": "https://www.mytheresa.com/us/en/women/stella-mccartney-wool-and-silk-wide-leg-pants-brown-p01210000",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "The Frankie Shop",
+   "n": "Gelso pleated wide-leg trousers",
+   "url": "https://www.mytheresa.com/us/en/women/the-frankie-shop-gelso-wide-leg-pants-beige-p01174620",
+   "headline": true
+  },
+  {
+   "cat": "trousers",
+   "b": "The Frankie Shop",
+   "n": "Bea pleated suit pants",
+   "url": "https://www.modaoperandi.com/women/p/the-frankie-shop/bea-suit-pants/737491",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "The Frankie Shop",
+   "n": "Layton pleated wool-blend suit pants",
+   "url": "https://www.modaoperandi.com/women/p/the-frankie-shop/layton-wool-blend-suit-pants/554500",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Reiss",
+   "n": "Coleta wool pinstripe wide-leg suit trouser",
+   "url": "https://www.reiss.com/us/en/style/sv294265/915454",
+   "headline": true
+  },
+  {
+   "cat": "trousers",
+   "b": "Vince",
+   "n": "Drop Waist Pleated Trouser",
+   "url": "https://www.nordstromrack.com/s/vince-drop-waist-pleated-trouser/9144218",
+   "headline": false
+  },
+  {
+   "cat": "trousers",
+   "b": "Vince",
+   "n": "High Waist Wide Leg Trouser",
+   "url": "https://www.nordstrom.com/s/vince-high-waist-wide-leg-trouser/8938064",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Khaite",
+   "n": "Danielle Jean (Prescott), rigid 100% cotton",
+   "url": "https://khaite.com/collections/denim/products/danielle-jean-in-prescott",
+   "headline": true
+  },
+  {
+   "cat": "denim",
+   "b": "Khaite",
+   "n": "Kerrie Jean (Benson), rigid mid-rise barrel/bowed wide leg",
+   "url": "https://khaite.com/collections/denim/products/kerrie-jean-in-benson",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Khaite",
+   "n": "Danielle Stretch Jean (Benson), high-rise stovepipe",
+   "url": "https://khaite.com/products/danielle-jean-in-benson",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Citizens of Humanity",
+   "n": "Daphne Crop High Rise Stovepipe (Checkmate)",
+   "url": "https://citizensofhumanity.com/collections/straight-narrow/products/daphne-crop-high-rise-stovepipe-in-peppercorn",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Re/Done",
+   "n": "70s High Rise Rigid Stove Pipe",
+   "url": "https://www.shopbop.com/high-rise-rigid-stove-pipe/vp/v=1/1585501078.htm",
+   "headline": true
+  },
+  {
+   "cat": "denim",
+   "b": "Re/Done",
+   "n": "90s High Rise Loose",
+   "url": "https://www.shopbop.com/90s-high-rise-loose-re/vp/v=1/1505806027.htm",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Levi's Made in Japan",
+   "n": "Women's '70s 501 Jeans, Made in Japan, dark wash",
+   "url": "https://www.levi.com/US/en_US/clothing/women/jeans/straight/1970s-501-original-womens-jeans/p/004TF0000",
+   "headline": true
+  },
+  {
+   "cat": "denim",
+   "b": "Levi's Made in Japan",
+   "n": "Made in Japan Barrel Women's Jeans",
+   "url": "https://www.levi.com/US/en_US/made-in-japan/made-in-japan/made-in-japan-barrel-womens-jeans/p/A58890005",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Agolde",
+   "n": "Ren High Rise Wide Leg (Chapter, rigid)",
+   "url": "https://agolde.com/products/ren-high-rise-wide-leg-chapter",
+   "headline": true
+  },
+  {
+   "cat": "denim",
+   "b": "Agolde",
+   "n": "90's Pinch Waist High Rise Straight (Stage, rigid)",
+   "url": "https://agolde.com/products/90s-pinch-waist-high-rise-straight-stage",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Toteme",
+   "n": "Twisted Seam high-rise straight-leg jeans (the 'Original')",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/twisted-seam-high-rise-straight-leg-jeans/1647597357658872",
+   "headline": true
+  },
+  {
+   "cat": "denim",
+   "b": "Toteme",
+   "n": "Classic Cut high-rise straight-leg organic jeans",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/plus-net-sustain-classic-cut-high-rise-straight-leg-organic-jeans/29419655932728928",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "The Row",
+   "n": "Carlyl Jean (mid-rise slim straight), indigo/black",
+   "url": "https://www.therow.com/products/carlyl-jean-indigo",
+   "headline": true
+  },
+  {
+   "cat": "denim",
+   "b": "The Row",
+   "n": "Riaco Jean (mid-rise cropped straight), white/blue",
+   "url": "https://www.mytheresa.com/us/en/women/the-row-riaco-mid-rise-straight-jeans-white-p01221585",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "The Row",
+   "n": "Eglitta Jean (mid-rise wide leg), blue",
+   "url": "https://www.mytheresa.com/us/en/women/the-row-eglitta-mid-rise-wide-leg-jeans-blue-p00741441",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Celine",
+   "n": "Straight Jeans 001 in cotton denim (Glacier Blue), mid-rise straight",
+   "url": "https://www.celine.com/en-us/women/ready-to-wear/jeans/straight-jeans-001-in-cotton-denim-RP0Z7789D.GNQ2.html",
+   "headline": true
+  },
+  {
+   "cat": "denim",
+   "b": "Celine",
+   "n": "Highwaisted Boyfriend Jeans (Glacier Blue)",
+   "url": "https://www.celine.com/en-us/women/ready-to-wear/jeans/highwaisted-boyfriend-jeans-RP0HY789D.GNQ2.html",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Celine",
+   "n": "Jolene Jeans in cotton denim (Union Wash), mid-rise wide leg",
+   "url": "https://www.celine.com/en-us/women/ready-to-wear/jeans/jolene-jeans-in-cotton-denim-RP055930F.07UW.html",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Brunello Cucinelli",
+   "n": "Monili straight jeans, blue, mid-rise with elasticated waistband",
+   "url": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-straight-jeans-blue-p01259010",
+   "headline": true
+  },
+  {
+   "cat": "denim",
+   "b": "Brunello Cucinelli",
+   "n": "Monili wide-leg jeans, Grey Sand",
+   "url": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-wide-leg-jeans-grey-p01274041",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Brunello Cucinelli",
+   "n": "Straight jeans, mid-rise, blue",
+   "url": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-straight-jeans-blue-p01143622",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Paige",
+   "n": "Sarah Straight (high-rise straight, stretch)",
+   "url": "https://paige.com/products/women-sarah-straight-ankle-familia",
+   "headline": true
+  },
+  {
+   "cat": "denim",
+   "b": "Frame",
+   "n": "The Cigarette (Regent), low-rise slim straight",
+   "url": "https://frame-store.com/products/the-cigarette-1048889-regn",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Frame",
+   "n": "Le Slim Palazzo, high-rise wide leg",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/frame/clothing/wide-leg/le-slim-palazzo-high-rise-wide-leg-jeans/1647597354414910",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Still Here",
+   "n": "Childhood Jean (Milk / Classic Blue), high-rise straight",
+   "url": "https://www.shopbop.com/childhood-milk-still-here/vp/v=1/1586573609.htm",
+   "headline": true
+  },
+  {
+   "cat": "denim",
+   "b": "Still Here",
+   "n": "Side-adjuster wide/barrel jean",
+   "url": "https://www.shopbop.com/childhood-milk-still-here/vp/v=1/1586573609.htm",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "A.P.C.",
+   "n": "New Sailor Jeans, straight cropped",
+   "url": "https://www.apc-us.com/collections/women-jeans/products/new-sailor-jeans-cohtd-f09131_ial",
+   "headline": true
+  },
+  {
+   "cat": "denim",
+   "b": "A.P.C.",
+   "n": "Women's Standard Jeans, raw indigo selvedge",
+   "url": "https://www.apc-us.com/products/petit-standard-w-cozzi-m09002_iai",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Saint Laurent",
+   "n": "Faded straight jeans, mid-rise straight",
+   "url": "https://www.mytheresa.com/us/en/women/saint-laurent-faded-straight-jeans-blue-p01128222",
+   "headline": true
+  },
+  {
+   "cat": "denim",
+   "b": "Saint Laurent",
+   "n": "V-Waist wide-leg jeans, 50s Blue",
+   "url": "https://www.mytheresa.com/us/en/women/saint-laurent-v-waist-wide-leg-jeans-blue-p01078581",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Saint Laurent",
+   "n": "'70s jeans, Dark Night Blue Rinse, slight bootcut",
+   "url": "https://www.mytheresa.com/us/en/women/saint-laurent-70s-straight-jeans-blue-p01207092",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Rag & Bone",
+   "n": "Harlow Ankle Straight, Flexi Denim",
+   "url": "https://www.rag-bone.com/p/harlow-ankle-straight-jean-WDD24F2934N5BL.html",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Acne Studios",
+   "n": "2021F Regular fit jeans (Trafalgar mid blue), mid-waist wide straight",
+   "url": "https://www.acnestudios.com/us/en/acne-studios-2021f-mid-blue-trafalgar/A00577-863.html",
+   "headline": true
+  },
+  {
+   "cat": "denim",
+   "b": "Acne Studios",
+   "n": "2009F Regular fit jeans (Deep Dive), mid-low waist slim straight",
+   "url": "https://www.acnestudios.com/us/en/acne-studios-2009f-deep-dive/A00603-838.html",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Mother",
+   "n": "The Rambler Zip Ankle, high-rise straight",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/mother/clothing/straight-leg/the-rambler-zip-ankle-cropped-straight-leg-jeans/1647597358006957",
+   "headline": false
+  },
+  {
+   "cat": "denim",
+   "b": "Moussy Vintage",
+   "n": "MV Wiley mid-rise straight (Fall '25)",
+   "url": "https://www.modaoperandi.com/women/p/moussy-vintage/mv-wiley-straight/696462",
+   "headline": true
+  },
+  {
+   "cat": "denim",
+   "b": "Moussy Vintage",
+   "n": "MV Clarksville Rigid Straight (light wash)",
+   "url": "https://www.modaoperandi.com/women/p/moussy-vintage/mv-clarksville-straight/689280",
+   "headline": false
+  },
+  {
+   "cat": "dresses_day",
+   "b": "The Row",
+   "n": "Ribbed wool knit maxi dress (Danielas / ribbed-knit maxi family)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/the-row/danielas-ribbed-wool-blend-maxi-dress/1647597317180980",
+   "headline": true
+  },
+  {
+   "cat": "dresses_day",
+   "b": "The Row",
+   "n": "Vadira bonded-wool midi sheath (belted, silk lined)",
+   "url": "https://www.mytheresa.com/us/en/women/the-row-vadira-wool-midi-dress-beige-p01115431",
+   "headline": false
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Loro Piana",
+   "n": "Manon boucle belted day dress",
+   "url": "https://us.loropiana.com/en/woman/dresses/manon-dress-FAP7706_402F_38.html",
+   "headline": false
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Brunello Cucinelli",
+   "n": "Monili-trim viscose-linen midi dress (lined)",
+   "url": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-midi-dress-beige-p01143584",
+   "headline": true
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Brunello Cucinelli",
+   "n": "Belted Monili-neck cotton poplin maxi dress",
+   "url": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-cotton-maxi-dress-blue-p00931515",
+   "headline": false
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Alaïa",
+   "n": "Knitted pleated wool fit-and-flare midi dress",
+   "url": "https://www.mytheresa.com/us/en/women/alaia-knitted-wool-midi-dress-grey-p01112242",
+   "headline": true
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Alaïa",
+   "n": "Front-zip ruffled knit midi dress",
+   "url": "https://www.mytheresa.com/us/en/women/alaia-ruffled-knit-midi-dress-black-p00700685",
+   "headline": false
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Akris",
+   "n": "Double-face wool flannel sheath dress (jewel neck, midi, flared asymmetric hem)",
+   "url": "https://www.nordstrom.com/s/double-face-wool-flannel-sheath-dress/8263662",
+   "headline": true
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Akris",
+   "n": "Long-sleeve wool-blend sheath dress (jewel neck, barrel sleeves)",
+   "url": "https://www.nordstrom.com/s/long-sleeve-wool-blend-sheath-dress/8431867",
+   "headline": false
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Akris",
+   "n": "Mock-neck double-face wool dress, 3/4 sleeves (belted, silk lined)",
+   "url": "https://us.akris.com/collections/sheath-dress/products/mock-neck-double-face-wool-3-4-length-sleeve-dress-aquamarine",
+   "headline": false
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Jil Sander",
+   "n": "Wool polo dress (lined)",
+   "url": "https://www.mytheresa.com/us/en/women/jil-sander-wool-polo-dress-black-p01045486",
+   "headline": true
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Khaite",
+   "n": "Margo merino wool maxi dress",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/khaite/clothing/maxi-dresses/margo-merino-wool-maxi-dress/46376663162958306",
+   "headline": false
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Carolina Herrera",
+   "n": "Pleated stretch-cotton midi shirt dress (button front)",
+   "url": "https://modaoperandi.com/women/p/carolina-herrera/pleated-cotton-blend-midi-shirt-dress/530584",
+   "headline": false
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Max Mara",
+   "n": "Doppia gathered jersey maxi dress",
+   "url": "https://www.mytheresa.com/us/en/women/max-mara-doppia-gathered-maxi-dress-black-p01090702",
+   "headline": false
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Emilia Wickstead",
+   "n": "Harmoni midi dress (wool-blend crêpe, fitted bodice, full skirt)",
+   "url": "https://www.mytheresa.com/us/en/women/emilia-wickstead-harmoni-midi-dress-blue-p01149035",
+   "headline": true
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Emilia Wickstead",
+   "n": "Meryl flared stretch-crêpe midi (sleeveless)",
+   "url": "https://www.mytheresa.com/us/en/women/emilia-wickstead-meryl-gathered-midi-dress-purple-p01180860",
+   "headline": false
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Toteme",
+   "n": "Cotton jersey shirt dress",
+   "url": "https://www.mytheresa.com/us/en/women/toteme-cotton-jersey-shirt-dress-white-p01192871",
+   "headline": true
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Gabriela Hearst",
+   "n": "Amor / Ardor ribbed cashmere-silk polo midi dress",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/midi-dresses/ardor-ribbed-cashmere-and-silk-blend-midi-dress/1647597337192128",
+   "headline": true
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Gabriela Hearst",
+   "n": "Bradley wool, silk and cashmere polo midi dress",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/midi-dresses/bradley-wool-silk-and-cashmere-blend-midi-dress/46376663162950634",
+   "headline": false
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Ulla Johnson",
+   "n": "Ida long-sleeve ruched jersey maxi dress",
+   "url": "https://www.modaoperandi.com/women/p/ulla-johnson/ida-dress/704465",
+   "headline": false
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Staud",
+   "n": "Wells Dress (cotton poplin corset-bodice midi, spaghetti strap)",
+   "url": "https://www.mytheresa.com/us/en/women/staud-wells-cotton-poplin-midi-dress-red-p01074645",
+   "headline": true
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Vince",
+   "n": "Satin V-Neck Slip Dress (Naia Renew acetate satin)",
+   "url": "https://www.nordstromrack.com/s/vince-satin-slipdress/7558038",
+   "headline": true
+  },
+  {
+   "cat": "dresses_day",
+   "b": "St. John",
+   "n": "Darlene A-line dress in Legacy Crepe Knit",
+   "url": "https://stjohnknits.com/products/k11p061-darlene-dress-in-legacy-crepe-knit-pnyy",
+   "headline": false
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Reformation",
+   "n": "Everett Linen Dress (fully lined linen midi)",
+   "url": "https://www.bloomingdales.com/shop/product/reformation-everett-linen-dress?ID=5564293",
+   "headline": false
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Valentino",
+   "n": "Cady Couture silk sheath gown (slip-on)",
+   "url": "https://www.modaoperandi.com/women/p/valentino/cady-couture-silk-gown/555661",
+   "headline": true
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Valentino",
+   "n": "Cady Couture midi wrap dress (snap front, high collar)",
+   "url": "https://www.mytheresa.com/us/en/women/valentino-cady-couture-midi-dress-purple-p01166001",
+   "headline": false
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Valentino",
+   "n": "Cady Couture gown with three-quarter sleeves",
+   "url": "https://www.mytheresa.com/us/en/women/valentino-cady-couture-gown-red-p01108295",
+   "headline": false
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Alaïa",
+   "n": "Knit skater dress (fit-and-flare)",
+   "url": "https://www.mytheresa.com/us/en/women/alaia-skater-minidress-white-p01018663",
+   "headline": true
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Alaïa",
+   "n": "Long-sleeve knit minidress (wool blend, flared skirt)",
+   "url": "https://www.mytheresa.com/us/en/women/alaia-knit-minidress-black-p00495498",
+   "headline": false
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Alaïa",
+   "n": "Knitted square-neck minidress (viscose)",
+   "url": "https://www.mytheresa.com/us/en/women/alaia-knitted-minidress-blue-p01047453",
+   "headline": false
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Saint Laurent",
+   "n": "Long-sleeve silk-blend midi dress (oversized shoulder)",
+   "url": "https://www.mytheresa.com/us/en/women/saint-laurent-silk-blend-midi-dress-pink-p01110760",
+   "headline": true
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Saint Laurent",
+   "n": "Wool maxi dress (crew neck, side slits)",
+   "url": "https://www.mytheresa.com/us/en/women/saint-laurent-wool-maxi-dress-red-p01128207",
+   "headline": false
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Oscar de la Renta",
+   "n": "Embroidered fringed column gown (Resort '27)",
+   "url": "https://www.modaoperandi.com/women/p/oscar-de-la-renta/embroidered-fringed-gown/756708",
+   "headline": false
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Monique Lhuillier",
+   "n": "Chantilly Lace Long-Sleeve Gown (main Monique Lhuillier collection)",
+   "url": "https://www.modaoperandi.com/women/p/monique-lhuillier/chantilly-lace-long-sleeve-gown/767144",
+   "headline": true
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "The Row",
+   "n": "Stefos wool and silk gown (elbow sleeves, silk-lined)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/the-row/clothing/gowns/stefos-wool-and-silk-blend-crepe-gown/18706561955417830",
+   "headline": false
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "The Row",
+   "n": "Jery silk maxi dress (long sleeves, padded shoulders)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/the-row/clothing/midi-dresses/jery-wool-and-silk-blend-maxi-dress/1647597319851974",
+   "headline": false
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Safiyaa",
+   "n": "Harley caped crepe gown",
+   "url": "https://www.mytheresa.com/us/en/women/safiyaa-harley-caped-crepe-gown-pink-p01124142",
+   "headline": true
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Safiyaa",
+   "n": "Oria caped stretch-crepe midi",
+   "url": "https://www.mytheresa.com/us/en/women/safiyaa-oria-caped-crepe-midi-dress-green-p01124159",
+   "headline": false
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Elie Saab",
+   "n": "Caped cady gown (silk-blend, boned)",
+   "url": "https://www.mytheresa.com/us/en/women/elie-saab-caped-cady-gown-burgundy-p01061107",
+   "headline": true
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Elie Saab",
+   "n": "Belted velvet gown (strapless, internal corset)",
+   "url": "https://www.mytheresa.com/us/en/women/elie-saab-belted-velvet-gown-black-p01103882",
+   "headline": false
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Naeem Khan",
+   "n": "Pearl-Embellished Crepe Gown (long-sleeve column)",
+   "url": "https://www.modaoperandi.com/women/p/naeem-khan/pearl-embellished-crepe-gown/657219",
+   "headline": false
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Khaite",
+   "n": "Catto one-shoulder crepe maxi (internal corset)",
+   "url": "https://www.mytheresa.com/us/en/women/khaite-catto-crepe-maxi-dress-black-p01046164",
+   "headline": true
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Khaite",
+   "n": "Malik maxi dress (viscose with silk organza hem)",
+   "url": "https://www.mytheresa.com/us/en/women/khaite-malik-maxi-dress-black-p01046193",
+   "headline": false
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Khaite",
+   "n": "Roxanne crepe midi (draped turtleneck, belted)",
+   "url": "https://www.mytheresa.com/us/en/women/khaite-roxanne-crepe-midi-dress-black-p01183361",
+   "headline": false
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Giambattista Valli",
+   "n": "Gathered floral silk chiffon gown (puffed shoulders)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/giambattista-valli/clothing/gowns/gathered-floral-print-silk-chiffon-gown/1647597353840769",
+   "headline": true
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Akris",
+   "n": "Cloud Silk Gown (jewel-neck silk column)",
+   "url": "https://www.nordstrom.com/s/cloud-silk-gown/8517809",
+   "headline": true
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Akris",
+   "n": "Sheer silk georgette shift (short sleeve, slip-lined)",
+   "url": "https://www.nordstrom.com/s/sheer-silk-georgette-shift-dress/7961890",
+   "headline": false
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Akris",
+   "n": "Fuego Negro print gown in silk crêpe",
+   "url": "https://akris.com/en-us/products/fw26-panel-gown-in-printed-georgette-coffe-vicuna",
+   "headline": false
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Bottega Veneta",
+   "n": "Gathered crepe-jersey maxi dress (long sleeves, high neck)",
+   "url": "https://www.mytheresa.com/us/en/women/bottega-veneta-asymmetric-gathered-maxi-dress-green-p01151694",
+   "headline": true
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Rachel Gilbert",
+   "n": "Minah Gown (Rachel Gilbert; strapless sculpted satin column with slit)",
+   "url": "https://www.modaoperandi.com/women/p/rachel-gilbert/strapless-minah-gown/578445",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Manolo Blahnik",
+   "n": "BB 70 pump, kid leather",
+   "url": "https://www.mytheresa.com/us/en/women/manolo-blahnik-bb-leather-pumps-brown-p01262297",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Manolo Blahnik",
+   "n": "Carolyne 50 slingback",
+   "url": "https://www.mytheresa.com/us/en/women/manolo-blahnik-carolyne-leather-slingback-pumps-beige-p01262198",
+   "headline": false
+  },
+  {
+   "cat": "heels",
+   "b": "Manolo Blahnik",
+   "n": "Maysale 50 buckle pump, suede",
+   "url": "https://www.mytheresa.com/us/en/women/manolo-blahnik-maysale-suede-pumps-brown-p01262196",
+   "headline": false
+  },
+  {
+   "cat": "heels",
+   "b": "Gianvito Rossi",
+   "n": "Gianvito 70 leather pump",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/gianvito-rossi/shoes/mid-heel/gianvito-70-leather-pumps/1647597321400062",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Gianvito Rossi",
+   "n": "Gianvito 85 leather pump",
+   "url": "https://www.mytheresa.com/us/en/women/gianvito-rossi-gianvito-leather-pumps-blue-p01256993",
+   "headline": false
+  },
+  {
+   "cat": "heels",
+   "b": "Roger Vivier",
+   "n": "Belle Vivier 45 pump (calf or suede)",
+   "url": "https://www.mytheresa.com/us/en/women/roger-vivier-belle-vivier-leather-pumps-black-p00244960",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Roger Vivier",
+   "n": "Viv' In The City 85 pump",
+   "url": "https://www.mytheresa.com/us/en/women/roger-vivier-viv-in-the-city-85-leather-pumps-black-p01216685",
+   "headline": false
+  },
+  {
+   "cat": "heels",
+   "b": "Prada",
+   "n": "Pointed leather pump 85",
+   "url": "https://www.mytheresa.com/us/en/women/prada-leather-pumps-black-p01094263",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Prada",
+   "n": "Leather slingback 85",
+   "url": "https://www.mytheresa.com/us/en/women/prada-leather-slingback-pumps-black-p01070824",
+   "headline": false
+  },
+  {
+   "cat": "heels",
+   "b": "Gucci",
+   "n": "Signora 85 Horsebit pump",
+   "url": "https://www.mytheresa.com/us/en/women/gucci-signora-85-horsebit-leather-pumps-burgundy-p01154786",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Gucci",
+   "n": "Horsebit leather loafer pump 60",
+   "url": "https://www.mytheresa.com/us/en/women/gucci-horsebit-leather-loafer-pumps-black-p01063111",
+   "headline": false
+  },
+  {
+   "cat": "heels",
+   "b": "Saint Laurent",
+   "n": "Jeanne 75 leather slingback",
+   "url": "https://www.mytheresa.com/us/en/women/saint-laurent-jeanne-75-leather-slingback-pumps-black-p01086679",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Saint Laurent",
+   "n": "Jeanne 90 leather slingback",
+   "url": "https://www.mytheresa.com/us/en/women/saint-laurent-jeanne-75-leather-slingback-pumps-black-p01086680",
+   "headline": false
+  },
+  {
+   "cat": "heels",
+   "b": "Christian Louboutin",
+   "n": "Kate 85 pump, lamb nappa",
+   "url": "https://us.christianlouboutin.com/us_en/kate-black-3191415bk01.html",
+   "headline": false
+  },
+  {
+   "cat": "heels",
+   "b": "Sarah Flint",
+   "n": "Perfect Pump 85, calf",
+   "url": "https://www.sarahflint.com/products/perfect-pump-85-black-calf",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Sarah Flint",
+   "n": "Perfect Round Toe Pump 70, suede",
+   "url": "https://sarahflint.com/products/perfect-round-toe-pump-70-black-suede",
+   "headline": false
+  },
+  {
+   "cat": "heels",
+   "b": "Sarah Flint",
+   "n": "Perfect Kitten Pump 50, calf",
+   "url": "https://www.sarahflint.com/products/perfect-kitten-pump-50-black-calf",
+   "headline": false
+  },
+  {
+   "cat": "heels",
+   "b": "Ferragamo",
+   "n": "Vara 70 bow pump (Carla 70), kid leather",
+   "url": "https://www.ferragamo.com/shop/us/en/women/shoes/pumps/carla-70-20-795026",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Aquazzura",
+   "n": "Bow Tie 85 suede pump",
+   "url": "https://www.mytheresa.com/us/en/women/aquazzura-bow-tie-85-suede-pumps-blue-p01097541",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Jimmy Choo",
+   "n": "Romy 85 suede pump",
+   "url": "https://us.jimmychoo.com/en/women/shoes/romy-85/navy-suede-pointy-toe-pumps--ROMY85SUE040014.html",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Jimmy Choo",
+   "n": "Romy 60 suede pump",
+   "url": "https://www.mytheresa.com/us/en/women/jimmy-choo-romy-60-suede-pumps-burgundy-p01071181",
+   "headline": false
+  },
+  {
+   "cat": "heels",
+   "b": "Tom Ford",
+   "n": "85 patent-leather pump (pointed toe, ankle strap)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/tom-ford/shoes/mid-heel/85-patent-leather-pumps/46376663163051938",
+   "headline": false
+  },
+  {
+   "cat": "heels",
+   "b": "Valentino Garavani",
+   "n": "Rockstud caged pump 65 (Rockstud Strappy Pointed Toe Pump), patent leather",
+   "url": "https://www.nordstrom.com/s/rockstud-strappy-pointed-toe-pump-women/3139048",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Valentino Garavani",
+   "n": "Rockstud ankle-strap pump 100, leather",
+   "url": "https://www.mytheresa.com/us/en/women/valentino-garavani-rockstud-leather-pumps-black-p01179761",
+   "headline": false
+  },
+  {
+   "cat": "heels",
+   "b": "Stuart Weitzman",
+   "n": "Stuart 85 pump",
+   "url": "https://www.stuartweitzman.com/products/stuart-85-pump/SA273.html",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Stuart Weitzman",
+   "n": "Stuart Power Slingback 75",
+   "url": "https://www.nordstrom.com/s/stuart-weitzman-stuart-power-slingback-75-pump-women/8746498",
+   "headline": false
+  },
+  {
+   "cat": "heels",
+   "b": "Larroudé",
+   "n": "Ines pump 64 (2.5in stiletto, instep and ankle straps), box leather",
+   "url": "https://larroude.com/products/black-ines-pump-leather",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Larroudé",
+   "n": "Ari platform pump 114 (1.5in platform, ankle strap), velvet",
+   "url": "https://larroude.com/collections/pumps/products/black-ari-pump-velvet",
+   "headline": false
+  },
+  {
+   "cat": "heels",
+   "b": "Bottega Veneta",
+   "n": "Allegra square-toe pump 90 (curved block heel), leather",
+   "url": "https://www.nordstrom.com/s/lucy-square-toe-pump-women/8867385",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Malone Souliers",
+   "n": "Maureen 85 calf pump (curved cross straps, pointed toe)",
+   "url": "https://us.levelshoes.com/malone-souliers-maureen-pumps-black-calf-leather-women-pumps-dxnapz",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Malone Souliers",
+   "n": "Marion 85 leather slingback pump (buckle)",
+   "url": "https://www.malonesouliers.com/en-us/products/marion-85mm-blush-leather-slingback-heels",
+   "headline": false
+  },
+  {
+   "cat": "heels",
+   "b": "Casadei",
+   "n": "Blade calf pump (stainless-steel blade heel, 115mm)",
+   "url": "https://us.levelshoes.com/casadei-blade-pumps-pink-calf-leather-women-stiletto-heels-751ptg.html",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Amina Muaddi",
+   "n": "Holli slingback pump 70, leather (martini heel)",
+   "url": "https://www.mytheresa.com/us/en/women/amina-muaddi-holli-70-leather-slingback-pumps-black-p01055002",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Amina Muaddi",
+   "n": "Begum pump 70, leather (martini heel)",
+   "url": "https://www.mytheresa.com/us/en/women/amina-muaddi-holli-70-leather-slingback-pumps-black-p01055002",
+   "headline": false
+  },
+  {
+   "cat": "heels",
+   "b": "Schutz",
+   "n": "Lou pump 100, suede",
+   "url": "https://www.zappos.com/p/womens-schutz-lou/product/9357512",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Schutz",
+   "n": "Scarlett mid slingback sandal 76, leather",
+   "url": "https://www.nordstrom.com/s/scarlett-mid-slingback-sandal-women/8349484",
+   "headline": false
+  },
+  {
+   "cat": "heels",
+   "b": "Paris Texas",
+   "n": "Lidia slingback pump 70, leather",
+   "url": "https://www.mytheresa.com/us/en/women/paris-texas-lidia-70-leather-slingback-pumps-white-p01143866",
+   "headline": true
+  },
+  {
+   "cat": "heels",
+   "b": "Paris Texas",
+   "n": "Lidia pump 105, patent",
+   "url": "https://www.mytheresa.com/us/en/women/paris-texas-lidia-70-leather-slingback-pumps-white-p01143866",
+   "headline": false
+  },
+  {
+   "cat": "loafers",
+   "b": "Gucci",
+   "n": "Jordaan horsebit loafer (women's, calf)",
+   "url": "https://www.nordstrom.com/s/gucci-jordaan-bit-loafer-women/7839283",
+   "headline": true
+  },
+  {
+   "cat": "loafers",
+   "b": "Gucci",
+   "n": "Horsebit 1953 loafer (calf)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/gucci/shoes/loafers/horsebit-1953-leather-loafers/1647597356260672",
+   "headline": false
+  },
+  {
+   "cat": "loafers",
+   "b": "Loro Piana",
+   "n": "Summer Charms Walk loafer (suede)",
+   "url": "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html",
+   "headline": true
+  },
+  {
+   "cat": "loafers",
+   "b": "Tod's",
+   "n": "Gommino driving shoe (calf or suede)",
+   "url": "https://www.mytheresa.com/us/en/women/tods-gommino-leather-driving-shoes-black-p01073506",
+   "headline": true
+  },
+  {
+   "cat": "loafers",
+   "b": "Saint Laurent",
+   "n": "Le Loafer penny slipper, leather (gathered toe, Cassandre plaque)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/shoes/loafers/le-loafer-logo-embellished-slip-ons/46376663162979529",
+   "headline": true
+  },
+  {
+   "cat": "loafers",
+   "b": "Jamie Haller",
+   "n": "The Penny Loafer (leather)",
+   "url": "https://www.shopbop.com/penny-loafer-jamie-haller/vp/v=1/1539362619.htm",
+   "headline": true
+  },
+  {
+   "cat": "loafers",
+   "b": "The Row",
+   "n": "Soft Leather Loafer",
+   "url": "https://www.therow.com/products/soft-loafer-black-4",
+   "headline": true
+  },
+  {
+   "cat": "loafers",
+   "b": "Sarah Flint",
+   "n": "Judy loafer (pebbled calf)",
+   "url": "https://www.sarahflint.com/products/judy-loafer-black-pebbled-leather",
+   "headline": true
+  },
+  {
+   "cat": "loafers",
+   "b": "Bottega Veneta",
+   "n": "Astaire knot loafer, calf",
+   "url": "https://www.mytheresa.com/us/en/women/bottega-veneta-astaire-knot-leather-loafers-brown-p01099512",
+   "headline": true
+  },
+  {
+   "cat": "loafers",
+   "b": "Prada",
+   "n": "Brushed leather penny loafer (low heel, rubber sole)",
+   "url": "https://www.mytheresa.com/us/en/women/prada-leather-penny-loafers-black-p01125540",
+   "headline": true
+  },
+  {
+   "cat": "loafers",
+   "b": "Prada",
+   "n": "Monolith brushed leather loafer (lug sole)",
+   "url": "https://www.mytheresa.com/us/en/women/prada-monolith-brushed-leather-loafers-black-p00587735",
+   "headline": false
+  },
+  {
+   "cat": "loafers",
+   "b": "J.M. Weston",
+   "n": "180 moccasin loafer, women's, calf",
+   "url": "https://jmweston.com/products/mocassin-180-femme-cuir-lisse-blanc?country=US",
+   "headline": true
+  },
+  {
+   "cat": "loafers",
+   "b": "Ferragamo",
+   "n": "Maryan Gancini moc-toe loafer",
+   "url": "https://www.nordstrom.com/s/ferragamo-maryan-soft-loafer/8979946",
+   "headline": true
+  },
+  {
+   "cat": "loafers",
+   "b": "Church's",
+   "n": "Pembrey W loafer (polished fumé calf)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/church-s/shoes/loafers/pembrey-w-leather-loafers/1647597348664237",
+   "headline": true
+  },
+  {
+   "cat": "loafers",
+   "b": "Aeyde",
+   "n": "Aldous penny loafer (nappa or suede)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/aeyde/shoes/loafers/aldous-suede-penny-loafers/46376663163112811",
+   "headline": true
+  },
+  {
+   "cat": "loafers",
+   "b": "Crockett & Jones",
+   "n": "Lucy penny loafer, black calf (women's, Last 613)",
+   "url": "https://us.crockettandjones.com/products/lucy-black-calf",
+   "headline": true
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Alaïa",
+   "n": "Fishnet (mesh) ballet flat with buckle strap",
+   "url": "https://www.mytheresa.com/us/en/women/alaia-suede-trimmed-fishnet-ballet-flats-brown-p01045937",
+   "headline": true
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Alaïa",
+   "n": "Leather ballet flat with strap (calf, leather sole)",
+   "url": "https://www.mytheresa.com/us/en/women/alaia-leather-ballet-flats-black-p01130198",
+   "headline": false
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Le Monde Béryl",
+   "n": "Luna slipper",
+   "url": "https://lemondeberyl.com/products/luna-slipper-black-leather?country=US",
+   "headline": true
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Miu Miu",
+   "n": "Satin ballet flats (leather sole)",
+   "url": "https://www.mytheresa.com/us/en/women/miu-miu-satin-ballet-flats-black-p00744558",
+   "headline": true
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Miu Miu",
+   "n": "Leather ballerinas with elasticated bow (goatskin, 5F850E)",
+   "url": "https://www.miumiu.com/us/en/p/leather-ballerinas/5F850E_034_F0003_F_D005",
+   "headline": false
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "The Row",
+   "n": "Ava ballet flat",
+   "url": "https://www.mytheresa.com/us/en/women/the-row-ava-leather-ballet-flats-black-p00409170",
+   "headline": true
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Loro Piana",
+   "n": "Rebecca ballet flat (calfskin)",
+   "url": "https://us.loropiana.com/en/shoes/woman/rebecca/rebecca-ballet-flat-FSW0274_8000.html",
+   "headline": true
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Ferragamo",
+   "n": "Varina ballet flat (calf / patent cap)",
+   "url": "https://www.nordstrom.com/s/ferragamo-varina-leather-flat-women/2950723",
+   "headline": true
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Manolo Blahnik",
+   "n": "Hangisi flat (satin, crystal buckle, pointed toe)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/pointed-toe-flats/hangisi-crystal-embellished-satin-point-toe-flats/34480784411988189",
+   "headline": true
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Manolo Blahnik",
+   "n": "Maysale flat (suede, point toe, Pilgrim buckle)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/pointed-toe-flats/maysale-suede-point-toe-flats/1647597338642787",
+   "headline": false
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Repetto",
+   "n": "Cendrillon ballerina, nappa calf, leather sole (V086VE)",
+   "url": "https://repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html?country=US",
+   "headline": true
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Roger Vivier",
+   "n": "Belle Vivier ballerina, nappa leather (square toe, metal buckle)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/ballet-flats/belle-vivier-patent-leather-ballet-flats/19971654706666285",
+   "headline": true
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Roger Vivier",
+   "n": "Gommettine buckled ballerina, leather (pointed toe)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/pointed-toe-flats/gommettine-buckled-leather-ballet-flats/17957409489836323",
+   "headline": false
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Sarah Flint",
+   "n": "Natalie flat 10 mm (vachetta calf)",
+   "url": "https://www.sarahflint.com/products/natalie-black-vachettak",
+   "headline": true
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Khaite",
+   "n": "Marcy flat (mesh with nappa lambskin trim)",
+   "url": "https://khaite.com/products/marcy-flat-in-black-nude",
+   "headline": true
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Valentino Garavani",
+   "n": "Rockstud caged kidskin ballerina",
+   "url": "https://www.valentino.com/en-us/product-rockstud-kidskin-ballerinas-WS0QQ0WZD_0NO",
+   "headline": false
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Loewe",
+   "n": "Pebble Soft ballerina (nappa lambskin)",
+   "url": "https://www.loewe.com/usa/en/women/shoes/flats/pebble-soft-ballerina-in-nappa-lambskin/L815466X46-1100.html",
+   "headline": true
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Loewe",
+   "n": "Petal Anagram leather ballet flat",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/loewe/shoes/ballet-flats/petal-anagram-leather-ballet-flats/46376663163103481",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "The Row",
+   "n": "Zipped Boot I (leather or suede)",
+   "url": "https://www.mytheresa.com/us/en/women/the-row-zipped-boot-1-suede-boots-brown-p00606230",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Loro Piana",
+   "n": "Open Walk ankle boot (suede, calfskin-lined)",
+   "url": "https://us.loropiana.com/en/shoes/woman/white-sole/open-walk-ankle-boot-FAE9959_W948.html",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Loro Piana",
+   "n": "Walk and Walk ankle boot (suede)",
+   "url": "https://us.loropiana.com/en/shoes/woman/boots-and-ankle-boots/walk-and-walk-ankle-boot-FSW0517_H16N.html",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "Khaite",
+   "n": "Marfa ankle boot",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/khaite/marfa-leather-ankle-boots/1647597309753223",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Khaite",
+   "n": "Dallas ankle boot (50mm)",
+   "url": "https://khaite.com/products/dallas-ankle-boot-in-coffee",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "Gianvito Rossi",
+   "n": "Sofia 70 ankle boot",
+   "url": "https://www.mytheresa.com/us/en/women/gianvito-rossi-sofia-leather-ankle-boots-black-p01256533",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Gianvito Rossi",
+   "n": "Glen knee-high suede boot (60 and 85)",
+   "url": "https://www.modaoperandi.com/women/p/gianvito-rossi/gianvito-rossi-glen-boots/726027",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "Saint Laurent",
+   "n": "Jill 75 knee-high boot",
+   "url": "https://www.mytheresa.com/us/en/women/saint-laurent-jill-75-leather-knee-high-boots-black-p01086687",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Saint Laurent",
+   "n": "Jill 30 ankle boot",
+   "url": "https://www.mytheresa.com/us/en/women/saint-laurent-jill-30-suede-ankle-boots-brown-p01086689",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "Manolo Blahnik",
+   "n": "Calasso 90 leather ankle boot (slouch shaft, block heel)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/ankle/calasso-90-leather-ankle-boots/15546005221838538",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Manolo Blahnik",
+   "n": "Calassohi 90 leather knee boot",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/knee-high/calassohi-90-suede-knee-boots/46376663163049888",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "Brunello Cucinelli",
+   "n": "Monili Chelsea boot (calf or suede, lug rubber sole)",
+   "url": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-chelsea-leather-ankle-boots-black-p01175360",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Paraboot",
+   "n": "Avoriaz women's lace-up ankle boot",
+   "url": "https://www.paraboot.com/en/women/ankle-boots/avoriaz-jannu-inter-25-norv-noire-lisse-noir-5/",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Bottega Veneta",
+   "n": "Lug ankle boot",
+   "url": "https://www.mytheresa.com/us/en/women/bottega-veneta-lug-leather-ankle-boots-black-p00415114",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Jimmy Choo",
+   "n": "Caly knee boot 65 (suede)",
+   "url": "https://us.jimmychoo.com/en/women/shoes/caly-knee-boot-65/chocolate-suede-knee-high-boots-CALYKB65SUE025623.html",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "Crockett & Jones",
+   "n": "Poppy Chelsea boot (617 last)",
+   "url": "https://us.crockettandjones.com/products/poppy-black-calf",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Frye",
+   "n": "Harness 8R",
+   "url": "https://www.thefryecompany.com/products/harness-8r-womens-black",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "R.M. Williams",
+   "n": "Comfort Craftsman boot (yearling, rubber sole)",
+   "url": "https://www.rmwilliams.com/comfort-craftsman-boot-chestnut-yearling-leather.html?lang=en_US",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Toteme",
+   "n": "Flat leather ankle boot (Bark)",
+   "url": "https://www.mytheresa.com/us/en/women/toteme-leather-ankle-boots-black-p01230160",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "Aeyde",
+   "n": "Henry leather knee boot (calf, 45 mm)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/aeyde/shoes/knee-high/henry-leather-knee-boots/1647597310357195",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Aeyde",
+   "n": "Caspar leather Chelsea boot",
+   "url": "https://www.mytheresa.com/us/en/women/aeyde-caspar-leather-chelsea-boots-black-p01229936",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "Santoni",
+   "n": "Suede low-heel ankle boot with rib-knit shaft (40mm block heel)",
+   "url": "https://www.nordstrom.com/s/womens-suede-low-heel-ankle-boot/8091000",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Santoni",
+   "n": "Fortune suede ankle boot (faux-fur edging)",
+   "url": "https://www.harrods.com/en-us/p/santoni-suede-fortune-ankle-boots-000000000007557713",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "Gucci",
+   "n": "Horsebit leather knee boot (85 mm)",
+   "url": "https://www.mytheresa.com/us/en/women/gucci-leather-knee-high-boots-burgundy-p01062960",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Gucci",
+   "n": "Horsebit suede knee boot (75 mm block, side zip)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/gucci/shoes/knee-high/horsebit-detailed-suede-knee-boots/46376663162962056",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "Aquatalia",
+   "n": "Ulyssa weatherproof bootie (leather, 1.5 in heel, side zip)",
+   "url": "https://www.nordstrom.com/s/aquatalia-ulyssa-weatherproof-bootie-women/4699226",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Aquatalia",
+   "n": "Rhumba 2 weatherproof tall boot (leather, 88mm heel, partial side zip)",
+   "url": "https://www.nordstrom.com/s/aquatalia-rhumba-weatherproof-knee-high-boot-women/8503583",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "Celine",
+   "n": "Margaret boot (women's, calf)",
+   "url": "https://www.24s.com/en-us/margaret-boots-in-calfskin-celine_CELHF8YN",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Celine",
+   "n": "Triomphe Rangers Chelsea boot",
+   "url": "https://www.24s.com/en-us/celine-triomphe-rangers-chelsea-boot-in-suede-calfskin-celine_CEL5M4X7BRW",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "Stuart Weitzman",
+   "n": "5050 over-the-knee boot (nappa front, stretch back)",
+   "url": "https://www.shopbop.com/5050-gisele-knee-hight-boot/vp/v=1/1525445820.htm",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Christian Louboutin",
+   "n": "Miss Z Botta 80 knee boot",
+   "url": "https://us.christianlouboutin.com/us_en/miss-z-botta-cafe-32504177164.html",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Christian Louboutin",
+   "n": "La Pigalle leather ankle boot (100 mm)",
+   "url": "https://www.mytheresa.com/us/en/women/christian-louboutin-la-pigalle-leather-ankle-boots-black-p01265527",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "Roger Vivier",
+   "n": "Viv' Ranger buckled patent-leather Chelsea (gold buckle strap)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/ankle/viv-ranger-embellished-patent-leather-chelsea-boots/24092600056997187",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "Tod's",
+   "n": "Gomma leather Chelsea boot (lug sole, Gommino pebbles at heel)",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/tod-s/shoes/ankle/gomma-leather-chelsea-boots/46376663162854937",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Tod's",
+   "n": "Gommino shearling-lined suede Chelsea boot",
+   "url": "https://www.mytheresa.com/us/en/women/tods-gommino-suede-chelsea-boots-black-p01113232",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "Grenson",
+   "n": "Nanette leather hiker boot (black)",
+   "url": "https://grenson.com/us/nanette-womens-black-hiker-boots-commando-sole.html",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Paris Texas",
+   "n": "Jane 60 western knee boot",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/paris-texas/shoes/knee-high/jane-60-leather-knee-boots/46376663162893170",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Paris Texas",
+   "n": "Bettina 25 leather ankle boot",
+   "url": "https://www.mytheresa.com/us/en/women/paris-texas-bettina-25-leather-ankle-boots-brown-p01078542",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "Ferragamo",
+   "n": "Gancini bootie (calf, 60mm stacked block heel)",
+   "url": "https://us.levelshoes.com/salvatore-ferragamo-gancini-booties-black-calf-leather-women-high-heels-5yttor.html",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Ferragamo",
+   "n": "Torris knee-length block-heel boot (calf, side zip)",
+   "url": "https://www.nordstromrack.com/s/ferragamo-torris-knee-length-boot-women/8812027",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "Chloé",
+   "n": "Susanna studded ankle boot",
+   "url": "https://www.mytheresa.com/us/en/women/chloe-susanna-studded-leather-ankle-boots-black-p00274101",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Isabel Marant",
+   "n": "Dicker suede ankle boot (55 mm stacked heel)",
+   "url": "https://www.mytheresa.com/us/en/women/isabel-marant-dicker-suede-ankle-boots-brown-p00211167",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Prada",
+   "n": "Monolith leather ankle boot with nylon pouch",
+   "url": "https://www.mytheresa.com/us/en/women/prada-monolith-leather-ankle-boots-black-p01218731",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Larroudé",
+   "n": "Kate knee boot (suede or kidskin, 90 mm stiletto)",
+   "url": "https://www.shopbop.com/kate-boots-larroude/vp/v=1/1561317698.htm",
+   "headline": true
+  },
+  {
+   "cat": "boots",
+   "b": "Larroudé",
+   "n": "Milan flat bootie (water-resistant leather)",
+   "url": "https://larroude.com/collections/boots/products/black-milan-flat-bootie-water-resistant-leather",
+   "headline": false
+  },
+  {
+   "cat": "boots",
+   "b": "Vince",
+   "n": "Rue leather Chelsea boot",
+   "url": "https://www.net-a-porter.com/en-us/shop/product/vince/shoes/ankle/rue-leather-chelsea-boots/1647597315441101",
+   "headline": false
+  }
+ ]
+}

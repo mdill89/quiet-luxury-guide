@@ -1,0 +1,3317 @@
+{
+ "category": "boots",
+ "job": "boots_a",
+ "checked_date": "2026-12-01",
+ "method_note": "Rubric v3 boots weights: Upper and lining leather 20, Construction 30, Comfort and wear 20, Durability 20, Finishing and silhouette 10. Outcome criteria (comfort, durability) from owner samples use shrinkage score = 3.5 + (raw-3.5)*n/(n+20); raw_score and n kept beside each. 3.5 is an assumed category median; pipeline may substitute the measured median. Editor wear tests and specialist teardowns are tier-1 evidence and are not shrunk, but sibling-style or men's-version tests are flagged. Complaints are rates (mentions/n) and counted only against the piece they concern. Brand copy alone caps construction/fit claims at 3.5. Mill or tannery disclosure is transparency only and never deducted. Desirability carries demand_cat and insider_cat from research_v3/shoe_desirability_cat.json plus resale/full-price/taste/staying power from research/desirability_8b/boots.json.",
+ "brands": [
+  {
+   "brand": "R.M. Williams",
+   "pieces": [
+    {
+     "name": "Comfort Craftsman boot (yearling, rubber sole)",
+     "why_core": "The brand's best-selling boot for decades and the one most owners mean by 'an RMW'; sold unisex in brand (UK-style) sizing with three widths.",
+     "price_usd": 589,
+     "price_source": "https://www.rmwilliams.com/comfort-craftsman-boot-chestnut-yearling-leather.html?lang=en_US",
+     "spec_sheet": {
+      "upper": "full-grain yearling leather, one piece with single back seam",
+      "lining": "not stated by brand",
+      "sole": "rubber (Comfort); leather-sole Classic Craftsman also sold",
+      "construction": "Goodyear welt; Texon board and foam insole (leather insole only on leather-sole build); teardown reports leatherboard heel stack and synthetic shank",
+      "shaft_height": "ankle (about 5 in; brand does not state)",
+      "heel_mm": null,
+      "closure": "pull-on, elastic side gussets, front and back pull tabs",
+      "made_in": "Australia (Adelaide)",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.rmwilliams.com/comfort-craftsman-boot-chestnut-yearling-leather.html?lang=en_US",
+       "https://www.thenewdaily.com.au/finance/consumer/2024/08/18/rm-williams-quality"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "expert",
+       "evidence": "Full-grain yearling, one piece. Permanent Style finds it softer and less polishable than Northampton calf; a 2024 YouTube teardown measured new-pair leather at about 1 to 1.5 mm against 1.7 mm on an older pair, with lower puncture strength. Lining undisclosed.",
+       "sources": [
+        "https://www.rmwilliams.com/comfort-craftsman-boot-chestnut-yearling-leather.html?lang=en_US",
+        "https://www.permanentstyle.com/2023/03/rm-williams-craftsman-boots-review.html",
+        "https://www.thenewdaily.com.au/finance/consumer/2024/08/18/rm-williams-quality"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "expert",
+       "evidence": "Genuine Goodyear welt, fully resoleable. But the rubber-sole build uses a Texon board and foam insole, and a teardown found a recycled-leatherboard heel stack and synthetic shank; brand confirmed the leatherboard heel. Welted but not the top anchor.",
+       "sources": [
+        "https://www.rmwilliams.com/comfort-craftsman-boot-chestnut-yearling-leather.html?lang=en_US",
+        "https://www.thenewdaily.com.au/finance/consumer/2024/08/18/rm-williams-quality"
+       ]
+      },
+      "Comfort and wear": {
+       "score": 4,
+       "basis": "expert",
+       "evidence": "Two wear tests (Permanent Style; Stridewise, worn walking around Brooklyn): no break-in needed, soft leather and seamless upper, good arch and heel support. Both are men's testers on the unisex boot; no women's owner sample of 3+ found.",
+       "sources": [
+        "https://www.permanentstyle.com/2023/03/rm-williams-craftsman-boots-review.html",
+        "https://stridewise.com/r-m-williams-comfort-craftsman-review/"
+       ],
+       "n_owner": 0
+      },
+      "Durability": {
+       "score": 4,
+       "basis": "proxy",
+       "evidence": "Authorised repairer documents routine leather and rubber resoles and Craftsman restorations; elastic gussets stretch loose over years and are replaceable. Yearling creases within a week but finely (Stridewise). Post-2020 thinner-leather claim rests on one teardown, so it sits in the caveat, not the score.",
+       "sources": [
+        "https://soleheeled.com.au/case-studies/rm-williams-elastic-gusset-replacement",
+        "https://soleheeled.com.au/case-studies/rm-williams-boot-full-leather-resole",
+        "https://stridewise.com/r-m-williams-comfort-craftsman-review/",
+        "https://www.thenewdaily.com.au/finance/consumer/2024/08/18/rm-williams-quality"
+       ]
+      },
+      "Finishing and silhouette": {
+       "score": 3.5,
+       "basis": "expert",
+       "evidence": "Subtle square toe more elegant than expected (Permanent Style), slim clean profile (Stridewise), but men's-sized unisex last and a thick rubber sole Permanent Style calls cumbersome; pull tabs peek out of trouser hems.",
+       "sources": [
+        "https://www.permanentstyle.com/2023/03/rm-williams-craftsman-boots-review.html",
+        "https://stridewise.com/r-m-williams-comfort-craftsman-review/"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Permanent Style wear test",
+       "Stridewise wear test",
+       "SoleHeeled repair case studies",
+       "The New Daily on 2024 teardown"
+      ],
+      "n": 2,
+      "defect_mentions": {
+       "elastic gusset stretch (repairer)": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Expert tests, not an owner sample; no women's owner sample found within budget."
+     },
+     "guidance": {
+      "repair": "Brand factory repair service in Adelaide (Stridewise: about $50 to $225; standard resole about $165; earlier research: 12 to 14 week turnaround). Any good welt cobbler can resole; elastic gussets can be replaced when they go slack.",
+      "where_to_try": "R.M. Williams stores in the US (New York has a Manhattan store; brand also sells through Nordstrom online). Store list not re-verified this pass.",
+      "returns": "Brand site: online purchases returned free within 90 days (US site banner, checked 2026-12-01); exchanges for online orders in store.",
+      "care": "Smooth yearling: brush, condition, polish. Suede: suede brush and protector spray.",
+      "heel_height_mm": "low block heel, about 20 to 25 mm (not stated by brand)",
+      "shaft_height_and_calf": "Ankle height; the shaft sits close at the ankle so very slim trousers tuck, wide ones go over.",
+      "closure_and_ease": "Pull-on with front and back tabs. With arthritis in the hands or a stiff back, pulling a snug new Chelsea on is the hardest part; a long-handled shoehorn helps, and the gussets loosen with wear.",
+      "toe_box": "Moderate, slightly squared toe; three widths (F, G, H).",
+      "cushioning": "Foam-backed insole on the Comfort build (the reason for 'Comfort').",
+      "break_in": "Little or none per both wear tests.",
+      "sizing_advice": "Brand (UK-style) sizing: roughly half a size below US boot size, or a full size below US 'true' size (Stridewise). Sold in men's sizes; women usually go about 1.5 to 2 sizes down from US women's. Get measured in a store.",
+      "sole_grip": "Flat oil-resistant rubber with a fine pattern; good on dry and wet pavement per Stridewise; not a lug sole, so not an ice boot.",
+      "weight": "Not measured; moderate.",
+      "resolable": "Yes, Goodyear welt; brand factory or any welt cobbler.",
+      "rubber_sole_option": "Comfort build is rubber; leather-sole Classic Craftsman can be converted by a cobbler.",
+      "fit_notes": "Unisex last in men's sizes; women with narrow heels may get heel lift. Try F width first.",
+      "caveat": "A true repairable classic, but sizing is confusing and a 2024 teardown says leather got thinner after 2020."
+     },
+     "sources": [
+      "https://www.rmwilliams.com/comfort-craftsman-boot-chestnut-yearling-leather.html?lang=en_US",
+      "https://www.permanentstyle.com/2023/03/rm-williams-craftsman-boots-review.html",
+      "https://stridewise.com/r-m-williams-comfort-craftsman-review/",
+      "https://www.thenewdaily.com.au/finance/consumer/2024/08/18/rm-williams-quality"
+     ],
+     "evidenced_weight_pct": 100,
+     "weighted_score_evidenced": 3.7,
+     "include_in_brand_mean": true
+    },
+    {
+     "name": "Adelaide boot (women's Chelsea, rubber sole)",
+     "why_core": "The brand's dedicated women's Chelsea, on a feminine last with a lower profile and tapered heel; the women's counterpart of the Craftsman, sold in yearling and suede.",
+     "price_usd": null,
+     "price_source": "US price not retrievable (US product page failed to load, 2026-12-01); AU and UK retailers list it.",
+     "spec_sheet": {
+      "upper": "yearling leather, single piece",
+      "lining": "leather",
+      "sole": "welted rubber sole (leather-sole and Cuban-heel versions also sold)",
+      "construction": "welted (retailer; welt type not named), Texon board insole with porous sock",
+      "shaft_height": "lower than the Craftsman, ends at the ankle",
+      "heel_mm": null,
+      "closure": "pull-on, elastic gussets",
+      "made_in": "Australia",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://afarley.co.uk/products/rm-williams-boots-ladies-adelaide-rubber-sole-black",
+       "https://www.rmwilliams.com.au/adelaide-boot-rubber-sole-black-yearling-leather.html?lang=en_AU"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Yearling single-piece upper with leather lining per UK stockist. Same leather family as the Craftsman, so the same polish and thickness reservations apply.",
+       "sources": [
+        "https://afarley.co.uk/products/rm-williams-boots-ladies-adelaide-rubber-sole-black"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Welted with Texon board insole per stockist; same Adelaide workshop. Brand and retailer copy only, so capped at 3.5.",
+       "sources": [
+        "https://afarley.co.uk/products/rm-williams-boots-ladies-adelaide-rubber-sole-black"
+       ]
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No editor wear test or 3+ owner reports found on the Adelaide itself.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No piece-specific wear reports. Brand repair service applies to it.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not assessed from photos this pass; brand copy describes a lower, more feminine line than the Craftsman.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "No owner sample reached."
+     },
+     "guidance": {
+      "repair": "Brand factory repair service in Adelaide (Stridewise: about $50 to $225; standard resole about $165; earlier research: 12 to 14 week turnaround). Any good welt cobbler can resole; elastic gussets can be replaced when they go slack.",
+      "where_to_try": "R.M. Williams stores in the US (New York has a Manhattan store; brand also sells through Nordstrom online). Store list not re-verified this pass.",
+      "returns": "Brand site: online purchases returned free within 90 days (US site banner, checked 2026-12-01); exchanges for online orders in store.",
+      "care": "Smooth yearling: brush, condition, polish. Suede: suede brush and protector spray.",
+      "heel_height_mm": "low tapered heel (not stated; Cuban-heel version is higher)",
+      "shaft_height_and_calf": "Lower ankle line than the Craftsman.",
+      "closure_and_ease": "Pull-on Chelsea; same hand and back strain warning as the Craftsman.",
+      "toe_box": "Rounded feminine toe (stockist).",
+      "cushioning": "Porous sock over Texon board (stockist); less padding than the Comfort Craftsman is likely, not confirmed.",
+      "break_in": null,
+      "sizing_advice": "Boxes are labelled in Australian sizing (stockist); get measured.",
+      "sole_grip": "Rubber sole with rubber heel grip; not a lug.",
+      "weight": null,
+      "resolable": "Yes, welted.",
+      "rubber_sole_option": "Rubber-sole version is standard; leather-sole version can take a cobbler rubber half-sole.",
+      "fit_notes": "Women's last, so a better heel fit than the unisex Craftsman is likely; not owner-verified.",
+      "caveat": "The women's-cut choice, but there is almost no independent wear evidence on it."
+     },
+     "sources": [
+      "https://afarley.co.uk/products/rm-williams-boots-ladies-adelaide-rubber-sole-black"
+     ],
+     "evidenced_weight_pct": 50,
+     "weighted_score_evidenced": 3.5,
+     "include_in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Two pieces; the Craftsman is far better evidenced. Brand mean uses only evidenced criteria. Buy the Comfort Craftsman if the fit works; the Adelaide is the women's-last alternative with thin evidence.",
+   "desirability": {
+    "resale_pct": 25,
+    "resale_source": [
+     "https://poshmark.com/brand/R.M._Williams-Women-Shoes?availability=sold_out"
+    ],
+    "resale_score": 2.0,
+    "demand_score": 1.0,
+    "insider_score": 6.5,
+    "demand_basis": "demand_cat and insider_cat: within-category editor-list consensus (research_v3/shoe_desirability_cat.json)",
+    "icons": [
+     "Comfort Craftsman / Millicent"
+    ],
+    "fullprice_score": 6,
+    "staying_power": 9,
+    "since_year": 1966,
+    "taste_score": 8,
+    "evidence": {
+     "resale": {
+      "note": "25% of retail. Poshmark sold RMW women's n=41 (median 25%).",
+      "sources": [
+       "https://poshmark.com/brand/R.M._Williams-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. Australian Army parade boot since 2013; owned by Tattarang since 2020.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://en.wikipedia.org/wiki/R._M._Williams_(company)"
+      ]
+     },
+     "insider": {
+      "note": "Heritage credibility; not cited in women's quiet-luxury lists fetched.",
+      "sources": [
+       "https://whowhatwear.com/quiet-luxury-shoes"
+      ]
+     },
+     "fullprice": {
+      "note": "No markdown evidence collected; brand sells mostly direct. Neutral-positive, flagged.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Plain Chelsea recognised by its one-piece upper and shape; small branded pull tab.",
+      "sources": []
+     },
+     "demand_cat": {
+      "note": "Named in 0 of 9 dated lists; Millicent in WWW UK Chelsea edit (2023, outside window). Heritage icon status icon named in the brief; not source-verified in this pass.",
+      "sources": [
+       "https://whowhatwear.com/uk/best-chelsea-boots"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "Unisex men's-sized last; Texon and leatherboard components at $589; one 2024 teardown alleges post-2020 cheapening (single expert source, brand partly confirmed the materials).",
+   "positive_evidence": "Two independent wear tests report no break-in and real comfort; factory resole service; good flat rubber grip.",
+   "confidence": "medium",
+   "status": "ranked",
+   "brand_score_evidenced_0_5": 3.6,
+   "piece_spread": 0.2
+  },
+  {
+   "brand": "Paraboot",
+   "pieces": [
+    {
+     "name": "Avoriaz women's lace-up ankle boot",
+     "why_core": "Brand calls it the icon of its women's boot range, from the 1990s archive; permanent in black, brown and off-white.",
+     "price_usd": 540,
+     "price_source": "https://www.paraboot.com/en/women/boots",
+     "spec_sheet": {
+      "upper": "smooth leather (Lisse)",
+      "lining": "leather",
+      "sole": "Paraboot natural latex rubber, notched for grip",
+      "construction": "Norwegian stitch (split welt)",
+      "shaft_height": "ankle, padded collar",
+      "heel_mm": null,
+      "closure": "lace-up, 4 eyelets plus 4 speed hooks, gusseted tongue",
+      "made_in": "France",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.paraboot.com/en/women/ankle-boots/avoriaz-jannu-inter-25-norv-noire-lisse-noir-5/",
+       "https://www.paraboot.com/?p=547692",
+       "https://www.paraboot.com/en/women/boots"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Smooth leather upper, full leather lining; leather grade not named. Photo shows even waxy matte surface.",
+       "sources": [
+        "https://www.paraboot.com/en/women/ankle-boots/avoriaz-jannu-inter-25-norv-noire-lisse-noir-5/",
+        "https://www.paraboot.com/wp-content/uploads/2025/06/07fdfec6-2bf0-480d-b968-e81405b9015c.jpg"
+       ]
+      },
+      "Construction": {
+       "score": 4.5,
+       "basis": "spec+expert",
+       "evidence": "Norwegian stitched with in-house moulded latex soles (brand; Gear Patrol explainer confirms in-house soles and stitched welts). Insole undisclosed; Norwegian stitching visible in photos. Not a teardown, so held below 5.",
+       "sources": [
+        "https://www.paraboot.com/en/women/ankle-boots/avoriaz-jannu-inter-25-norv-noire-lisse-noir-5/",
+        "https://gearpatrol.com/2020/02/18/paraboot-explainer/"
+       ]
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No editor wear test or 3+ women's owner reports on the Avoriaz found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": 4,
+       "basis": "proxy",
+       "evidence": "Stitched welt with factory resole service; specialist writer reports three decades of wear on a men's sibling. No women's Avoriaz wear sample.",
+       "sources": [
+        "https://gearpatrol.com/2020/02/18/paraboot-explainer/",
+        "https://fashionunited.com/news/business/made-in-france-paraboots-117-year-legacy-of-durable-and-repairable-shoes/2025060466394"
+       ]
+      },
+      "Finishing and silhouette": {
+       "score": 3,
+       "basis": "photo",
+       "evidence": "Precise Norwegian stitching and neat hooks (4.5), but a chunky mountain-boot shape on a thick lugged sole (2). Averaged.",
+       "sources": [
+        "https://www.paraboot.com/wp-content/uploads/2025/06/07fdfec6-2bf0-480d-b968-e81405b9015c.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "No women's owner sample found within budget."
+     },
+     "guidance": {
+      "repair": "Factory resoling at Saint-Jean-de-Moirans (about EUR 200, FashionUnited 2025); a Norwegian-welt specialist cobbler can also resole.",
+      "where_to_try": "Paraboot store in New York (SoHo; not re-verified this pass); otherwise menswear specialists. Few US department stores stock the women's line.",
+      "returns": "Not checked this pass.",
+      "care": "Smooth leather: brush and cream; the house's own latex soles need nothing.",
+      "heel_height_mm": "low (about 30 mm including sole; not stated)",
+      "shaft_height_and_calf": "Ankle with padded collar; no calf issue.",
+      "closure_and_ease": "Lace-up with speed hooks: the easiest of all closures to open wide, but tying needs nimble fingers; elastic or zip laces are an option.",
+      "toe_box": "Round, roomy hiking-style toe.",
+      "cushioning": "Not stated; latex sole is resilient.",
+      "break_in": null,
+      "sizing_advice": "Women's sizes run UK 2 to 8.5 only (earlier research). Paraboot generally runs about true to UK size; not verified for this model.",
+      "sole_grip": "Notched natural latex rubber designed for outdoor grip; the best wet-pavement sole of this group on paper. Latex can harden in deep cold; not an ice cleat.",
+      "weight": "Heavy for an ankle boot (sole and welt); not measured.",
+      "resolable": "Yes, factory or Norwegian-welt cobbler.",
+      "rubber_sole_option": "Rubber as standard.",
+      "fit_notes": "Narrow-ish size range; women above UK 8.5 cannot buy it.",
+      "caveat": "Built like a mountain boot, so it looks and feels sturdy rather than slender."
+     },
+     "sources": [
+      "https://www.paraboot.com/en/women/ankle-boots/avoriaz-jannu-inter-25-norv-noire-lisse-noir-5/",
+      "https://www.paraboot.com/?p=547692",
+      "https://www.paraboot.com/en/women/boots",
+      "https://gearpatrol.com/2020/02/18/paraboot-explainer/",
+      "https://fashionunited.com/news/business/made-in-france-paraboots-117-year-legacy-of-durable-and-repairable-shoes/2025060466394"
+     ],
+     "evidenced_weight_pct": 80,
+     "weighted_score_evidenced": 4.06,
+     "include_in_brand_mean": true
+    },
+    {
+     "name": "Valdaine women's Chelsea boot",
+     "why_core": "The women's Chelsea in the permanent range (black smooth leather); presented by the brand as its contemporary take on the Chelsea.",
+     "price_usd": 495,
+     "price_source": "https://www.paraboot.com/en/women/boots",
+     "spec_sheet": {
+      "upper": "smooth leather (Black Silk)",
+      "lining": null,
+      "sole": "rubber",
+      "construction": "not stated on listing (brand states Norwegian or Goodyear for its range generally)",
+      "shaft_height": "ankle",
+      "heel_mm": null,
+      "closure": "pull-on, elastic side panels",
+      "made_in": "France (brand range; not confirmed for this model)",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://www.paraboot.com/en/women/boots",
+       "https://www.paraboot.com/?p=547692"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Smooth leather; lining not stated.",
+       "sources": [
+        "https://www.paraboot.com/en/women/boots"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction not stated for this model.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear evidence.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear evidence.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not assessed.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "repair": "Factory resoling at Saint-Jean-de-Moirans (about EUR 200, FashionUnited 2025); a Norwegian-welt specialist cobbler can also resole.",
+      "where_to_try": "Paraboot store in New York (SoHo; not re-verified this pass); otherwise menswear specialists. Few US department stores stock the women's line.",
+      "returns": "Not checked this pass.",
+      "care": "Smooth leather: brush and cream; the house's own latex soles need nothing.",
+      "heel_height_mm": null,
+      "closure_and_ease": "Pull-on Chelsea; harder than laces for stiff hands or a bad back.",
+      "sole_grip": "Rubber (type not stated).",
+      "resolable": "Likely (stitched house construction) but unconfirmed for this model.",
+      "rubber_sole_option": "Rubber as standard.",
+      "fit_notes": null,
+      "caveat": "Too little evidence to recommend over the Avoriaz."
+     },
+     "sources": [
+      "https://www.paraboot.com/en/women/boots",
+      "https://www.paraboot.com/?p=547692"
+     ],
+     "evidenced_weight_pct": 20,
+     "weighted_score_evidenced": 3.5,
+     "include_in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Only the Avoriaz is evidenced enough to score; Valdaine recorded for completeness and should not drive the brand score (evidence weight under half).",
+   "desirability": {
+    "resale_pct": 38,
+    "resale_source": [
+     "https://poshmark.com/brand/Paraboot-Women-Shoes?availability=sold_out"
+    ],
+    "resale_score": 3.73,
+    "demand_score": 1.0,
+    "insider_score": 5.5,
+    "demand_basis": "demand_cat and insider_cat: within-category editor-list consensus (research_v3/shoe_desirability_cat.json)",
+    "icons": [],
+    "fullprice_score": 5,
+    "staying_power": 7,
+    "since_year": null,
+    "taste_score": 7,
+    "evidence": {
+     "resale": {
+      "note": "38% of retail. Poshmark sold Paraboot n=23 after dropping 10 dealer listings at ~77% (median 38%).",
+      "sources": [
+       "https://poshmark.com/brand/Paraboot-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Cult French maker in menswear canon; not on women's quiet-luxury lists fetched.",
+      "sources": [
+       "https://whowhatwear.com/quiet-luxury-shoes"
+      ]
+     },
+     "fullprice": {
+      "note": "Some women's colours on clearance at $347 on brand site (earlier research).",
+      "sources": [
+       "research/desirability.json (shoes; sources inside)"
+      ]
+     },
+     "taste": {
+      "note": "Norwegian-welt silhouette; small branded heel label.",
+      "sources": []
+     },
+     "demand_cat": {
+      "note": "Named in 0 of 9; heritage maker with little women's-editorial coverage.",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "Little women's-specific evidence; Avoriaz is a hiking silhouette many luxury buyers will find clumpy; limited US try-on.",
+   "positive_evidence": "Stitched welt, in-house latex soles, French-made, factory resole programme at a mid price.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_score_evidenced_0_5": 4.06,
+   "piece_spread": 0
+  },
+  {
+   "brand": "Frye",
+   "pieces": [
+    {
+     "name": "Harness 8R",
+     "why_core": "Frye's signature harness boot, sold since the 1970s in essentially this form.",
+     "price_usd": 468,
+     "price_source": "https://www.zappos.com/p/womens-frye-harness-8r-w-black-leather/product/7203014/color/72",
+     "spec_sheet": {
+      "upper": "oiled Italian leather",
+      "lining": "unlined, leather footbed",
+      "sole": "rubber",
+      "construction": "Goodyear welt",
+      "shaft_height": "8 in",
+      "heel_mm": "about 38 mm stacked (Frye spec family; not re-checked)",
+      "closure": "pull-on, side pull loops, harness strap",
+      "made_in": "imported (not named; most Frye now Leon, Mexico per Patina Project)",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://www.thefryecompany.com/products/harness-8r-womens-black",
+       "https://www.patinaproject.com/frye"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Oiled Italian leather, unlined by design; rugged, matte.",
+       "sources": [
+        "https://www.thefryecompany.com/products/harness-8r-womens-black"
+       ]
+      },
+      "Construction": {
+       "score": 4.5,
+       "basis": "spec+owner",
+       "evidence": "Goodyear welt with rubber sole per brand and Zappos; owners report resoling.",
+       "sources": [
+        "https://www.thefryecompany.com/products/harness-8r-womens-black",
+        "https://www.zappos.com/product/review/7203014"
+       ]
+      },
+      "Comfort and wear": {
+       "score": 3.5,
+       "basis": "anecdotal",
+       "evidence": "Zappos n=25: break-in or stiffness 10/25 (40%), runs large 8/25 (32%); one 2-year owner never stopped pinching. Comfort arrives after break-in for most.",
+       "sources": [
+        "https://www.zappos.com/product/review/7203014"
+       ],
+       "raw_score": 3.5,
+       "n": 25
+      },
+      "Durability": {
+       "score": 3.78,
+       "basis": "anecdotal",
+       "evidence": "Zappos n=25: zero sole, welt or leather failures (0%); owners at 3 and about 15 years.",
+       "sources": [
+        "https://www.zappos.com/product/review/7203014"
+       ],
+       "raw_score": 4,
+       "n": 25
+      },
+      "Finishing and silhouette": {
+       "score": 2.5,
+       "basis": "photo+owner",
+       "evidence": "No defects in 25 reviews, but bulky workwear proportions and coarse heavy hardware.",
+       "sources": [
+        "https://www.zappos.com/product/review/7203014",
+        "https://www.thefryecompany.com/products/harness-8r-womens-black"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Zappos Harness 8R reviews (346 total, 25 read)"
+      ],
+      "n": 25,
+      "defect_mentions": {
+       "break-in": 10,
+       "runs large": 8,
+       "runs narrow": 3,
+       "heel slip": 2
+      },
+      "rates": {
+       "break-in": 0.4,
+       "runs large": 0.32
+      },
+      "long_term_positive": 2,
+      "long_term_negative": 1
+     },
+     "guidance": {
+      "repair": "Goodyear welted; any welt cobbler can resole (one Zappos owner on her third resole of a decades-old Campus).",
+      "where_to_try": "Frye stores (including New York) and Nordstrom; Zappos for free-return home try-on.",
+      "returns": "Zappos: free returns within 365 days (long-standing Zappos policy; not re-checked this pass).",
+      "care": "Oiled and crunch leathers: brush, condition; they patina and scuff, which is the intended look.",
+      "heel_height_mm": "about 38 mm stacked",
+      "shaft_height_and_calf": "8 in, wide straight shaft; roomy for most calves.",
+      "closure_and_ease": "Pull-on with loops; Zappos owners describe a hard instep when new. Not for arthritic hands or a bad back until broken in.",
+      "toe_box": "Blunt square, roomy.",
+      "cushioning": "Lightly cushioned leather footbed.",
+      "break_in": "Weeks; 40% of sampled owners mention it.",
+      "sizing_advice": "About a third say it runs large: consider half a size down.",
+      "sole_grip": "Rubber, moderate tread; better than leather in wet.",
+      "weight": "Heavy.",
+      "resolable": "Yes.",
+      "rubber_sole_option": "Rubber standard.",
+      "fit_notes": "Runs large, stiff at the instep at first.",
+      "caveat": "Will last for years, but it is a heavy biker boot that needs breaking in."
+     },
+     "sources": [
+      "https://www.thefryecompany.com/products/harness-8r-womens-black",
+      "https://www.zappos.com/product/review/7203014"
+     ],
+     "evidenced_weight_pct": 100,
+     "weighted_score_evidenced": 3.76,
+     "include_in_brand_mean": true
+    },
+    {
+     "name": "Campus 14L",
+     "why_core": "Frye's best-known tall riding boot, sold since the late 1960s; over 1,000 Zappos reviews.",
+     "price_usd": 497.95,
+     "price_source": "https://www.zappos.com/p/womens-frye-campus-14l/product/7165047",
+     "spec_sheet": {
+      "upper": "crunch leather",
+      "lining": "smooth leather",
+      "sole": "leather with rubber heel tab",
+      "construction": "Goodyear welt",
+      "shaft_height": "14 in",
+      "calf_circumference": "15 in",
+      "heel_mm": 44,
+      "closure": "pull-on, hidden inner pull straps",
+      "weight": "1 lb 9 oz (size 9B, per Zappos)",
+      "made_in": "imported (not named)",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.zappos.com/p/womens-frye-campus-14l/product/7165047"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec+owner",
+       "evidence": "Crunch leather upper with smooth leather lining; owners describe leather softening and patinating; no cracking reports in sample.",
+       "sources": [
+        "https://www.zappos.com/p/womens-frye-campus-14l/product/7165047",
+        "https://www.zappos.com/product/review/7165047/page/1/start/21"
+       ]
+      },
+      "Construction": {
+       "score": 4.5,
+       "basis": "spec+owner",
+       "evidence": "Goodyear welted with leather sole (Zappos); a long-term owner reports two to three resoles.",
+       "sources": [
+        "https://www.zappos.com/p/womens-frye-campus-14l/product/7165047",
+        "https://www.zappos.com/product/review/7165047/page/1/start/21"
+       ]
+      },
+      "Comfort and wear": {
+       "score": 3.78,
+       "basis": "anecdotal",
+       "evidence": "Zappos page n=25 (of 1,094 reviews, 74% five-star): comfortable 9/25 (36%); stiff break-in 9/25 (36%) that eases; hard to pull on at first 4/25 (16%). Fit survey 72% moderate arch support.",
+       "sources": [
+        "https://www.zappos.com/product/review/7165047/page/1/start/21",
+        "https://www.zappos.com/p/womens-frye-campus-14l/product/7165047"
+       ],
+       "raw_score": 4,
+       "n": 25
+      },
+      "Durability": {
+       "score": 4.06,
+       "basis": "anecdotal",
+       "evidence": "n=25: no leather or sole failures (0%); owners at about 7 and about 40 years, one resoled two to three times.",
+       "sources": [
+        "https://www.zappos.com/product/review/7165047/page/1/start/21"
+       ],
+       "raw_score": 4.5,
+       "n": 25
+      },
+      "Finishing and silhouette": {
+       "score": 3.5,
+       "basis": "owner",
+       "evidence": "One scratchy top seam in 25; classic straight riding-boot line; crunch leather is casual.",
+       "sources": [
+        "https://www.zappos.com/product/review/7165047/page/1/start/21"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Zappos Campus 14L reviews (1,094 total; 25 read)"
+      ],
+      "n": 25,
+      "defect_mentions": {
+       "runs large": 7,
+       "break-in": 9,
+       "hard to pull on": 4,
+       "scratchy top seam": 1
+      },
+      "rates": {
+       "runs large": 0.28,
+       "break-in": 0.36,
+       "hard to pull on": 0.16
+      },
+      "long_term_positive": 2,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "repair": "Goodyear welted; any welt cobbler can resole (one Zappos owner on her third resole of a decades-old Campus).",
+      "where_to_try": "Frye stores (including New York) and Nordstrom; Zappos for free-return home try-on.",
+      "returns": "Zappos: free returns within 365 days (long-standing Zappos policy; not re-checked this pass).",
+      "care": "Oiled and crunch leathers: brush, condition; they patina and scuff, which is the intended look.",
+      "heel_height_mm": 44,
+      "shaft_height_and_calf": "14 in shaft, 15 in calf (size 9); slim calves may find it wide, full calves may need stretching.",
+      "closure_and_ease": "Pull-on tall boot with no zip: hard with arthritis or a bad back, and 16% of sampled owners found them hard to get on when new. A boot jack and pull hooks help taking off.",
+      "toe_box": "Round, moderate.",
+      "cushioning": "Leather insole, little padding; 72% call arch support moderate.",
+      "break_in": "Stiff for the first weeks (36%).",
+      "sizing_advice": "57% true to size, but 28% of sampled reviews say size down half to one.",
+      "sole_grip": "Leather sole with rubber heel tab: slippery on wet stone and ice until a cobbler adds a rubber half-sole.",
+      "weight": "1 lb 9 oz per boot (size 9).",
+      "resolable": "Yes, Goodyear welt.",
+      "rubber_sole_option": "Cobbler can add a rubber half-sole or full rubber sole.",
+      "fit_notes": "Runs large; wide shaft.",
+      "caveat": "A durable classic, but a pull-on tall boot with a leather sole is the wrong choice if getting boots on or icy pavements worry you."
+     },
+     "sources": [
+      "https://www.zappos.com/p/womens-frye-campus-14l/product/7165047",
+      "https://www.zappos.com/product/review/7165047/page/1/start/21"
+     ],
+     "evidenced_weight_pct": 100,
+     "weighted_score_evidenced": 4.07,
+     "include_in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Both pieces well evidenced by large Zappos samples; consistent welted build. Campus is the better-finished, more versatile buy; Harness is heavier.",
+   "desirability": {
+    "resale_pct": 36,
+    "resale_source": [
+     "https://poshmark.com/brand/Frye-Women-Shoes?availability=sold_out"
+    ],
+    "resale_score": 3.47,
+    "demand_score": 1.0,
+    "insider_score": 4.5,
+    "demand_basis": "demand_cat and insider_cat: within-category editor-list consensus (research_v3/shoe_desirability_cat.json)",
+    "icons": [
+     "Harness",
+     "Campus"
+    ],
+    "fullprice_score": 5,
+    "staying_power": 7,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "resale": {
+      "note": "36% of retail. Poshmark sold Frye boots n=14 (median 36%; Harness n=4 at 30%).",
+      "sources": [
+       "https://poshmark.com/brand/Frye-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Not cited.",
+      "sources": [
+       "https://whowhatwear.com/quiet-luxury-shoes"
+      ]
+     },
+     "fullprice": {
+      "note": "$468 on brand site and Zappos with no markdown at check (earlier research).",
+      "sources": [
+       "research/desirability.json (shoes; sources inside)"
+      ]
+     },
+     "taste": {
+      "note": "Harness ring hardware is a signature, not a logo.",
+      "sources": []
+     },
+     "demand_cat": {
+      "note": "Named in 0 of 9 dated lists; appears in the undated ELLE boot-brands list.",
+      "sources": [
+       "https://www.aol.com/articles/fall-most-stylish-boots-start-031700462.html"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "Production moved from Massachusetts (closed 2003) to Mexico; country not named on listings. Low luxury desirability.",
+   "positive_evidence": "Goodyear welt and multi-decade owner reports on both pieces; low defect rates in samples.",
+   "confidence": "medium",
+   "status": "ranked",
+   "brand_score_evidenced_0_5": 3.92,
+   "piece_spread": 0.31
+  },
+  {
+   "brand": "The Row",
+   "pieces": [
+    {
+     "name": "Zipped Boot I (leather or suede)",
+     "why_core": "The Row's defining boot: launched 2019, restocked repeatedly and still sold in 2026 in leather and suede; the boot editors and resellers associate with the brand. Only one core boot identified; the rest of the range rotates by season.",
+     "price_usd": 1490,
+     "price_source": "https://www.therow.com/en-ap/products/zipped-boot-i-brown ; https://www.mytheresa.com/us/en/women/the-row-zipped-1-leather-ankle-boots-black-p00409181",
+     "spec_sheet": {
+      "upper": "calf leather (black) or goatskin suede (brown)",
+      "lining": "leather (Mytheresa, leather version)",
+      "sole": "rubber platform cupsole (brand page also calls it crepe on suede version)",
+      "construction": "undisclosed (moulded cupsole visible; no welt)",
+      "shaft_height": "ankle",
+      "heel_mm": 50,
+      "platform_mm": "about 35 (photo estimate, earlier research)",
+      "closure": "front zip",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.therow.com/en-ap/products/zipped-boot-i-brown",
+       "https://www.mytheresa.com/us/en/women/the-row-zipped-1-leather-ankle-boots-black-p00409181"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec+photo",
+       "evidence": "Calf upper with full leather lining and insole; photo shows soft natural sheen without a plasticky coat; owner calls the leather good.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/the-row-zipped-1-leather-ankle-boots-black-p00409181",
+        "https://forum.purseblog.com/threads/anyone-own-the-row-zipped-1-leather-ankle-boots.1065799"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Build undisclosed; moulded rubber cupsole suggests cemented, but no teardown or cobbler report confirms it.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": "below_threshold",
+       "evidence": "Not scored: only 2 PurseForum owners on this piece (tight at the zip for minutes then fine; heavy but very comfortable; about half a size large). A WWW editor-at-large in her fourth season calls her The Row boots her most comfortable, after two wears to break in, but the article does not name the style.",
+       "sources": [
+        "https://forum.purseblog.com/threads/anyone-own-the-row-zipped-1-leather-ankle-boots.1065799",
+        "https://whowhatwear.com/best-designer-boots"
+       ],
+       "n_owner": 2
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No piece-level wear evidence; the editor's four seasons are on an unnamed The Row boot.",
+       "sources": [
+        "https://whowhatwear.com/best-designer-boots"
+       ]
+      },
+      "Finishing and silhouette": {
+       "score": 3,
+       "basis": "photo",
+       "evidence": "Neat double topstitch and clean cupsole edge (3.5), but a deliberately chunky platform profile (2.5).",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/c5/P00409181.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "PurseForum Zipped 1 thread"
+      ],
+      "n": 2,
+      "defect_mentions": {
+       "tight at first": 2,
+       "heavy": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Below the 3-owner threshold for comfort."
+     },
+     "guidance": {
+      "heel_height_mm": 50,
+      "shaft_height_and_calf": "Ankle; snug around the ankle and lower calf, front of shin may press at first.",
+      "closure_and_ease": "Front zip: the easiest closure in this set for stiff hands or a bad back; the foot goes straight in.",
+      "toe_box": "Round, moderate.",
+      "cushioning": "Thick rubber platform; no insole detail.",
+      "break_in": "Minutes to a couple of wears (owners and editor).",
+      "sizing_advice": "About half a size large per one owner; consider half down unless adding an insole.",
+      "sole_grip": "Thick treaded rubber; good for wet pavement; heavy platform raises ankle-roll risk slightly versus a flat sole.",
+      "weight": "Heavy (owner).",
+      "resolable": "Unknown; cupsoles are usually replaced only by specialist sole-swap cobblers.",
+      "rubber_sole_option": "Rubber standard.",
+      "fit_notes": "Snug ankle, slightly long.",
+      "care": "Leather: cream; suede: brush and protect.",
+      "weight_or_warmth": "Heavy, warm-weather unfriendly.",
+      "repair": "No brand repair programme found.",
+      "where_to_try": "The Row stores in New York (Madison Ave) and Los Angeles; Bergdorf Goodman.",
+      "returns": "Not checked this pass.",
+      "caveat": "Easy front zip and grippy sole, but heavy, and the build behind the price is undisclosed."
+     },
+     "sources": [
+      "https://www.therow.com/en-ap/products/zipped-boot-i-brown",
+      "https://www.mytheresa.com/us/en/women/the-row-zipped-1-leather-ankle-boots-black-p00409181",
+      "https://forum.purseblog.com/threads/anyone-own-the-row-zipped-1-leather-ankle-boots.1065799",
+      "https://www.whowhatwear.com/the-row-zip-up-boots",
+      "https://whowhatwear.com/best-designer-boots"
+     ],
+     "evidenced_weight_pct": 30,
+     "weighted_score_evidenced": 3.67,
+     "include_in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "One core boot. Evidence covers upper and finishing only (30% of weight): below half the quality weight, so not enough evidence to rank on quality.",
+   "desirability": {
+    "resale_pct": 53.6,
+    "resale_source": [
+     "https://www.therealreal.com/designers/the-row/women/shoes/boots"
+    ],
+    "resale_score": 5.36,
+    "demand_score": 5.0,
+    "insider_score": 8.5,
+    "demand_basis": "demand_cat and insider_cat: within-category editor-list consensus (research_v3/shoe_desirability_cat.json)",
+    "icons": [],
+    "fullprice_score": 5,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 10,
+    "evidence": {
+     "resale": {
+      "note": "53.6% of retail. TRR The Row boots asking median 53.6% (n=40, range 24-89%).",
+      "sources": [
+       "https://www.therealreal.com/designers/the-row/women/shoes/boots"
+      ]
+     },
+     "demand": {
+      "note": "Lyst top 20 every quarter 2025-26 (#14 Q3-26); TRR 2026 most-searched brands.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "research/desirability.json (shoes; sources inside)"
+      ]
+     },
+     "insider": {
+      "note": "Defining quiet-luxury name (TRR, WWW lists).",
+      "sources": [
+       "https://resources.therealreal.com/quiet-luxury-brands-to-know/",
+       "https://www.whowhatwear.com/quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "Mytheresa sale and Outnet presence; rarely on sale per WWW.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/sale/shoes",
+       "https://www.theoutnet.com/en-tw/shop/mens/designers/the-row/shoes",
+       "https://whowhatwear.com/the-row-sale"
+      ]
+     },
+     "taste": {
+      "note": "No external branding.",
+      "sources": []
+     },
+     "demand_cat": {
+      "note": "Named in 3 of 9. An editor-at-large is in her fourth season with her pair and calls them her most comfortable boots (WWW, 2024).",
+      "sources": [
+       "https://www.whowhatwear.com/uk/best-designer-boots",
+       "https://www.whowhatwear.com/fashion/shoes/best-boot-shopping-fall-winter-2026",
+       "https://www.net-a-porter.com/porter/article-b92ce9c6e92fdaac/fashion/fashion-memo/best-ankle-boots",
+       "https://whowhatwear.com/best-designer-boots"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "Price set by brand position, not by disclosed build. Heavy.",
+   "positive_evidence": "Front zip, long-running style, strong resale (about 54% TRR) and editor loyalty.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_score_evidenced_0_5": 3.67,
+   "piece_spread": 0
+  },
+  {
+   "brand": "Khaite",
+   "pieces": [
+    {
+     "name": "Marfa ankle boot",
+     "why_core": "The house's best-known ankle boot, carried season after season by Net-a-Porter and Mytheresa; editors name it beside the Dallas.",
+     "price_usd": 1350,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/khaite/marfa-leather-ankle-boots/1647597309753223",
+     "spec_sheet": {
+      "upper": "calf leather",
+      "lining": "leather",
+      "sole": "leather",
+      "construction": "undisclosed",
+      "shaft_height": "ankle",
+      "heel_mm": 25,
+      "closure": null,
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/khaite-marfa-leather-ankle-boots-black-p00805026",
+       "https://www.net-a-porter.com/en-us/shop/product/khaite/marfa-leather-ankle-boots/1647597309753223"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4.5,
+       "basis": "spec+photo",
+       "evidence": "Full leather upper, lining, insole and sole; close-ups show supple calf with fine natural grain and soft irregular creasing rather than a coated surface.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/khaite-marfa-leather-ankle-boots-black-p00805026",
+        "https://www.mytheresa.com/image/1094/1238/100/44/P00805026_d1.jpg"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed by brand and retailers.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No editor wear test or 3+ owner reports on the Marfa found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No Marfa wear evidence (sibling Dallas evidence kept on the Dallas).",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 4.5,
+       "basis": "photo",
+       "evidence": "Long slim last, narrow square toe, close shaft, cut-under 25 mm Cuban heel; fine even stitching and tight sole edge.",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/44/P00805026_d3.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "care": "Smooth calf: cream and polish; suede: brush and protector.",
+      "repair": "No brand repair programme found; a good cobbler can resole leather soles and add rubber half-soles.",
+      "where_to_try": "Khaite stores (New York SoHo and Madison Ave area; LA); Bergdorf Goodman, Saks, Neiman Marcus.",
+      "returns": "Not checked this pass.",
+      "heel_height_mm": 25,
+      "shaft_height_and_calf": "Ankle, close-fitting.",
+      "closure_and_ease": "Not stated by retailers; check in store.",
+      "toe_box": "Narrow squared toe; tight for bunions.",
+      "cushioning": "Thin leather sole, little cushioning.",
+      "break_in": "NAP: leather softens with wear.",
+      "sizing_advice": "Mytheresa: runs slightly large.",
+      "sole_grip": "Leather sole: slippery on wet stone and ice; ask a cobbler for a rubber half-sole before winter.",
+      "weight": "Light.",
+      "resolable": "Leather sole can be replaced by a cobbler (stitch type unknown).",
+      "rubber_sole_option": "Cobbler half-sole.",
+      "fit_notes": "Slim, elegant fit.",
+      "caveat": "Beautiful line, but a thin leather sole that needs rubber before icy weather."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/khaite-marfa-leather-ankle-boots-black-p00805026",
+      "https://www.net-a-porter.com/en-us/shop/product/khaite/marfa-leather-ankle-boots/1647597309753223"
+     ],
+     "evidenced_weight_pct": 30,
+     "weighted_score_evidenced": 4.5,
+     "include_in_brand_mean": true
+    },
+    {
+     "name": "Dallas ankle boot (50mm)",
+     "why_core": "Khaite's signature western boot (ankle and knee versions), the style editors own; Who What Wear's editor-in-chief and a senior editor both own it.",
+     "price_usd": 1250,
+     "price_source": "https://khaite.com/products/dallas-ankle-boot-in-coffee (full price; on brand-site markdown to $750 at check 2026-12-01)",
+     "spec_sheet": {
+      "upper": "calfskin (suede or smooth; brand page inconsistent calf vs lamb)",
+      "lining": null,
+      "sole": null,
+      "construction": "undisclosed",
+      "shaft_height": "mid-calf on this version",
+      "heel_mm": 50,
+      "closure": "pull-on with embroidered pull straps",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://khaite.com/products/dallas-ankle-boot-in-coffee"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec+owner",
+       "evidence": "Calf suede or smooth calf; owners describe soft leather that stretches to the foot.",
+       "sources": [
+        "https://khaite.com/products/dallas-ankle-boot-in-coffee",
+        "https://thegraydetails.com/?p=27111",
+        "https://whowhatwear.com/best-designer-boots"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": "below_threshold",
+       "evidence": "Not scored: one long-term blogger owner (black leather, 2+ years) finds them all-day comfortable after a tight start; WWW editors own the style but give no comfort test.",
+       "sources": [
+        "https://thegraydetails.com/?p=27111",
+        "https://whowhatwear.com/best-designer-boots"
+       ],
+       "n_owner": 1
+      },
+      "Durability": {
+       "score": null,
+       "basis": "below_threshold",
+       "evidence": "One owner reports still in great shape after 2+ years of regular wear (n=1).",
+       "sources": [
+        "https://thegraydetails.com/?p=27111"
+       ],
+       "n_owner": 1
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not assessed from photos this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "The Gray Details 2+ year review",
+       "WWW editors (ownership only)"
+      ],
+      "n": 1,
+      "defect_mentions": {
+       "tight at first": 1
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "care": "Smooth calf: cream and polish; suede: brush and protector.",
+      "repair": "No brand repair programme found; a good cobbler can resole leather soles and add rubber half-soles.",
+      "where_to_try": "Khaite stores (New York SoHo and Madison Ave area; LA); Bergdorf Goodman, Saks, Neiman Marcus.",
+      "returns": "Not checked this pass.",
+      "heel_height_mm": 50,
+      "shaft_height_and_calf": "Mid-calf western shaft.",
+      "closure_and_ease": "Pull-on with pull straps: hard with arthritic hands or a bad back.",
+      "toe_box": "Pointed-to-almond western toe.",
+      "cushioning": null,
+      "break_in": "Short; tight at first, then stretches (owner).",
+      "sizing_advice": "Conflicting: brand says true to size; one owner found the leather version slightly small; Mytheresa says the suede version runs large (try half down). Try on.",
+      "sole_grip": "Not stated; check for leather sole.",
+      "weight": null,
+      "resolable": "Unknown.",
+      "rubber_sole_option": "Cobbler half-sole if leather-soled.",
+      "fit_notes": "Sizing varies by leather; try both.",
+      "caveat": "The editors' boot, but a pull-on with conflicting size advice."
+     },
+     "sources": [
+      "https://khaite.com/products/dallas-ankle-boot-in-coffee",
+      "https://thegraydetails.com/?p=27111",
+      "https://www.mytheresa.com/gb/en/women/khaite-dallas-suede-cowboy-boots-brown-p00717950",
+      "https://whowhatwear.com/best-designer-boots"
+     ],
+     "evidenced_weight_pct": 20,
+     "weighted_score_evidenced": 4.0,
+     "include_in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Evidence covers leather and finishing only; construction undisclosed and comfort below threshold on both pieces. Below half the quality weight: not enough evidence to rank on quality, despite top desirability (on all 9 editor boot lists).",
+   "desirability": {
+    "resale_pct": 49.4,
+    "resale_source": [
+     "https://www.therealreal.com/designers/khaite/women/shoes/boots",
+     "https://poshmark.com/brand/KHAITE-Women-Shoes?availability=sold_out"
+    ],
+    "resale_score": 4.94,
+    "demand_score": 10.0,
+    "insider_score": 9,
+    "demand_basis": "demand_cat and insider_cat: within-category editor-list consensus (research_v3/shoe_desirability_cat.json)",
+    "icons": [
+     "Khaite Dallas",
+     "Nevada",
+     "Ona"
+    ],
+    "fullprice_score": 3,
+    "staying_power": 3,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "49.4% of retail. TRR Khaite boots asking median 49.4% (n=47); Poshmark sold Khaite boots n=20 at 54% agrees.",
+      "sources": [
+       "https://www.therealreal.com/designers/khaite/women/shoes/boots",
+       "https://poshmark.com/brand/KHAITE-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Khaite new at #20 Lyst Q3-26.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "TRR singles out Khaite boots as high-end without logos; on WWW quiet-luxury lists.",
+      "sources": [
+       "https://resources.therealreal.com/quiet-luxury-brands-to-know/",
+       "https://www.whowhatwear.com/quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "Mytheresa sale, NAP 30%.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/sale/shoes",
+       "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+      ]
+     },
+     "taste": {
+      "note": "Plain boot.",
+      "sources": []
+     },
+     "demand_cat": {
+      "note": "Named in 9 of 9, the only brand on every list. WWW's editor-in-chief and a senior editor own the Dallas (2024 editor survey), and Khaite leads the undated ELLE boot-brands list.",
+      "sources": [
+       "https://www.whowhatwear.com/uk/best-designer-boots",
+       "https://www.net-a-porter.com/porter/article-896ea3ee8e89b01d",
+       "https://www.marieclaire.com/fashion/g29716633/best-boot-brands-women/",
+       "https://www.whowhatwear.com/fashion/shoes/best-boot-shopping-fall-winter-2026",
+       "https://www.whowhatwear.com/uk/best-designer-shoes",
+       "https://www.hellomagazine.com/hfm/417356/best-designer-black-boots/",
+       "https://www.net-a-porter.com/porter/article-b92ce9c6e92fdaac/fashion/fashion-memo/best-ankle-boots",
+       "https://luxurylondon.co.uk/style/accessories/best-knee-high-boots-for-women/",
+       "https://graziadaily.co.uk/fashion/shopping/best-knee-high-boots-women/",
+       "https://whowhatwear.com/best-designer-boots",
+       "https://www.aol.com/articles/fall-most-stylish-boots-start-031700462.html"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "Heavy markdowns (Dallas at $750 on brand site; NAP 30%); construction undisclosed at $1,250 to $1,350.",
+   "positive_evidence": "Leather quality and line are excellent in close-ups; one 2+ year owner positive; editor consensus.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_score_evidenced_0_5": 4.25,
+   "piece_spread": 0.5
+  },
+  {
+   "brand": "Gianvito Rossi",
+   "pieces": [
+    {
+     "name": "Sofia 70 ankle boot",
+     "why_core": "Permanent pointed ankle boot in the brand's 70mm comfort band, sold in several leathers.",
+     "price_usd": 1395,
+     "price_source": "https://www.mytheresa.com/us/en/women/gianvito-rossi-sofia-leather-ankle-boots-black-p01256533",
+     "spec_sheet": {
+      "upper": "leather",
+      "lining": "leather",
+      "sole": "leather and rubber, leather insole",
+      "construction": "undisclosed",
+      "shaft_height": "ankle",
+      "heel_mm": 70,
+      "closure": "side zip",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/gianvito-rossi-sofia-leather-ankle-boots-black-p01256533"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4.5,
+       "basis": "spec+photo",
+       "evidence": "Full leather upper, lining and insole; close-up shows smooth taut calf with even satin sheen.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/gianvito-rossi-sofia-leather-ankle-boots-black-p01256533",
+        "https://www.mytheresa.com/image/1094/1238/100/b9/P01256533.jpg"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear test or owner sample on the Sofia.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 5,
+       "basis": "photo",
+       "evidence": "Long fine pointed toe, slim shaft with scalloped topline, curved 70mm heel; invisible seams and tight sole edge.",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/b9/P01256533.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "care": "Suede: brush and protector; calf: cream.",
+      "repair": "No brand repair programme found; cobbler for heel tips and half-soles.",
+      "where_to_try": "Gianvito Rossi boutique in New York (Madison Ave; not re-verified), Bergdorf Goodman, Saks, Neiman Marcus, Bloomingdale's (Glen listed).",
+      "returns": "Bloomingdale's lists free returns on the Glen; others not checked.",
+      "heel_height_mm": 70,
+      "shaft_height_and_calf": "Ankle, slim.",
+      "closure_and_ease": "Side zip: easy on and off.",
+      "toe_box": "Long sharp point; narrow (pumps from this house draw toe-crush complaints).",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Mytheresa: true to size.",
+      "sole_grip": "Leather sole with rubber insert; better than all-leather, still not for ice.",
+      "weight": "Light.",
+      "resolable": "Cobbler half-sole and heel tips.",
+      "rubber_sole_option": "Cobbler half-sole.",
+      "fit_notes": "Narrow, close fit.",
+      "caveat": "A 70mm pointed heel: elegant, but a balance and toe-room compromise for daily walking."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/gianvito-rossi-sofia-leather-ankle-boots-black-p01256533"
+     ],
+     "evidenced_weight_pct": 30,
+     "weighted_score_evidenced": 4.67,
+     "include_in_brand_mean": true
+    },
+    {
+     "name": "Glen knee-high suede boot (60 and 85)",
+     "why_core": "The brand's long-running suede knee boot, sold in 60mm and 85mm heels and over-the-knee 'Cuissard' versions across Harrods, Selfridges, Net-a-Porter and Bloomingdale's.",
+     "price_usd": null,
+     "price_source": "US full price not captured: NAP Glen Cuissard 85 $2,650 full ($1,855 on 30% markdown, 2026-12-01); Selfridges Glen 60 from EUR 570 (likely markdown).",
+     "spec_sheet": {
+      "upper": "suede",
+      "lining": "leather",
+      "sole": "leather",
+      "construction": "undisclosed",
+      "shaft_height": "knee (Cuissard: over the knee, adjustable slouch)",
+      "heel_mm": "60 or 85 (Glen 60 heel 2.3 in per Selfridges)",
+      "closure": "pull-on, no zip (Glen 60, Selfridges)",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.selfridges.com/IT/en/product/gianvito-rossi-glen-60-knee-high-suede-boots_R04198373/",
+       "https://www.net-a-porter.com/en-us/shop/product/gianvito-rossi/shoes/over-the-knee/glen-cuissard-85-suede-over-the-knee-boots/46376663163145946"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Suede upper with full leather lining and leather sole.",
+       "sources": [
+        "https://www.selfridges.com/IT/en/product/gianvito-rossi-glen-60-knee-high-suede-boots_R04198373/"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only retailer copy ('comfortable lift'); no test.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/gianvito-rossi/shoes/over-the-knee/glen-cuissard-85-suede-over-the-knee-boots/46376663163145946"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not assessed.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "care": "Suede: brush and protector; calf: cream.",
+      "repair": "No brand repair programme found; cobbler for heel tips and half-soles.",
+      "where_to_try": "Gianvito Rossi boutique in New York (Madison Ave; not re-verified), Bergdorf Goodman, Saks, Neiman Marcus, Bloomingdale's (Glen listed).",
+      "returns": "Bloomingdale's lists free returns on the Glen; others not checked.",
+      "heel_height_mm": "60 or 85",
+      "shaft_height_and_calf": "Knee-high, slim stretch-free suede; calf circumference not published.",
+      "closure_and_ease": "Pull-on knee boot with no zip: one of the hardest boots to get on with arthritis or a bad back.",
+      "sole_grip": "Leather sole: slippery when wet; needs a rubber half-sole.",
+      "resolable": "Cobbler half-sole and heel tips.",
+      "rubber_sole_option": "Cobbler half-sole.",
+      "caveat": "Pull-on tall suede with a leather sole: lovely in a car-to-door life, impractical on icy sidewalks."
+     },
+     "sources": [
+      "https://www.selfridges.com/IT/en/product/gianvito-rossi-glen-60-knee-high-suede-boots_R04198373/",
+      "https://www.net-a-porter.com/en-us/shop/product/gianvito-rossi/shoes/over-the-knee/glen-cuissard-85-suede-over-the-knee-boots/46376663163145946"
+     ],
+     "evidenced_weight_pct": 20,
+     "weighted_score_evidenced": 4.0,
+     "include_in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Only leather and finishing evidenced (photos, specs). Not enough evidence to rank on quality.",
+   "desirability": {
+    "resale_pct": 17,
+    "resale_source": [
+     "https://poshmark.com/brand/Gianvito_Rossi-Women-Shoes?availability=sold_out",
+     "https://www.therealreal.com/designers/gianvito-rossi/women/shoes/shoes"
+    ],
+    "resale_score": 2.0,
+    "demand_score": 5.0,
+    "insider_score": 7,
+    "demand_basis": "demand_cat and insider_cat: within-category editor-list consensus (research_v3/shoe_desirability_cat.json)",
+    "icons": [
+     "Tokio",
+     "Wylie/Levy"
+    ],
+    "fullprice_score": 3,
+    "staying_power": 4,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "17% of retail. Brand-level: Poshmark sold GR n=26 (median 17%); TRR GR shoes asking ~25% (n=12).",
+      "sources": [
+       "https://poshmark.com/brand/Gianvito_Rossi-Women-Shoes?availability=sold_out",
+       "https://www.therealreal.com/designers/gianvito-rossi/women/shoes/shoes"
+      ]
+     },
+     "demand": {
+      "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Plexi pump on TRR investment heels; boots not cited.",
+      "sources": [
+       "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+      ]
+     },
+     "fullprice": {
+      "note": "Many GR boots 20-40% off at Mytheresa; NAP 30-50%.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/sale/shoes",
+       "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+      ]
+     },
+     "taste": {
+      "note": "Plain boot.",
+      "sources": []
+     },
+     "demand_cat": {
+      "note": "Named in 3 of 9 and in the undated ELLE boot-brands list.",
+      "sources": [
+       "https://www.whowhatwear.com/uk/best-designer-boots",
+       "https://www.net-a-porter.com/porter/article-896ea3ee8e89b01d",
+       "https://www.net-a-porter.com/porter/article-b92ce9c6e92fdaac/fashion/fashion-memo/best-ankle-boots",
+       "https://www.aol.com/articles/fall-most-stylish-boots-start-031700462.html"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "Deep and frequent markdowns (NAP 30% on Glen, Mytheresa 20 to 40%); low resale (about 17% brand-level).",
+   "positive_evidence": "Best-in-group silhouette and leather finish in close-ups; side-zip Sofia is easy to put on.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_score_evidenced_0_5": 4.33,
+   "piece_spread": 0.67
+  },
+  {
+   "brand": "Saint Laurent",
+   "pieces": [
+    {
+     "name": "Jill 75 knee-high boot",
+     "why_core": "Jill is the house's current permanent boot family (ankle 30, 75, 95 and knee-high), named as an icon in editor boot lists; the 75 knee boot is the wearable-height tall version.",
+     "price_usd": 2350,
+     "price_source": "https://www.ysl.com/en-us/shop-women/shoes/boots (US site lists Jill smooth leather at $2,350; exact height of that listing not stated). Mytheresa Jill 75 knee: EUR 1,640 (https://www.mytheresa.com/int/en/women/saint-laurent-jill-75-leather-knee-high-boots-black-p01086687)",
+     "spec_sheet": {
+      "upper": "calf leather",
+      "lining": "leather",
+      "sole": "leather and rubber, leather insole",
+      "construction": "undisclosed",
+      "shaft_height": "42 cm (16.5 in) at EU 38",
+      "shaft_width": "37 cm (14.5 in) at widest, EU 38",
+      "heel_mm": 75,
+      "closure": "not stated",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/int/en/women/saint-laurent-jill-75-leather-knee-high-boots-black-p01086687",
+       "https://www.ysl.com/en-us/shop-women/shoes/boots"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Calf upper with leather lining and insole.",
+       "sources": [
+        "https://www.mytheresa.com/int/en/women/saint-laurent-jill-75-leather-knee-high-boots-black-p01086687"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed for Jill. A men's Wyatt owner reports Blake stitching on that sibling; not applied here.",
+       "sources": [
+        "https://www.thefedoralounge.com/threads/quality-of-saint-laurent-wyatt-harness-boots.110285/"
+       ]
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No Jill-specific wear test or owner sample found. General Saint Laurent boot comments (run small, thin soles) are kept in the brand note, not scored here.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None found for Jill.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not assessed from photos this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "care": "Calf: cream and polish; suede: brush.",
+      "repair": "No brand resole programme found; a cobbler can replace leather soles on Blake-stitched boots and add rubber half-soles.",
+      "where_to_try": "Saint Laurent boutiques (New York Madison Ave and SoHo; Beverly Hills), Bergdorf Goodman, Saks, Neiman Marcus, Bloomingdale's (Jill listed).",
+      "returns": "Not checked this pass.",
+      "heel_height_mm": 75,
+      "shaft_height_and_calf": "16.5 in shaft, 14.5 in widest width at EU 38: a slim-to-average calf.",
+      "closure_and_ease": "Not stated; confirm a zip before buying if bending or hand strength is an issue.",
+      "toe_box": "Pointed (Jill family); narrow.",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Mytheresa: true to size. Owners of other SL boots say the house runs small (brand-level, not Jill-specific).",
+      "sole_grip": "Leather with rubber: better than bare leather, still slick on ice.",
+      "weight": null,
+      "resolable": "Leather sole replaceable by a cobbler (construction unknown).",
+      "rubber_sole_option": "Cobbler half-sole.",
+      "fit_notes": "Slim calf.",
+      "caveat": "At $2,350 the build is undisclosed and there is no wear evidence for this boot."
+     },
+     "sources": [
+      "https://www.mytheresa.com/int/en/women/saint-laurent-jill-75-leather-knee-high-boots-black-p01086687",
+      "https://www.ysl.com/en-us/shop-women/shoes/boots"
+     ],
+     "evidenced_weight_pct": 20,
+     "weighted_score_evidenced": 4.0,
+     "include_in_brand_mean": true
+    },
+    {
+     "name": "Jill 30 ankle boot",
+     "why_core": "The low-heel member of the Jill family; included because a 30mm block heel with a zip suits the buyer this guide serves.",
+     "price_usd": null,
+     "price_source": "Out of stock at Harrods 2026-12-01; no US price captured.",
+     "spec_sheet": {
+      "upper": "calfskin (suede version also sold)",
+      "lining": "leather",
+      "sole": "leather",
+      "construction": "undisclosed",
+      "shaft_height": "ankle",
+      "heel_mm": 30,
+      "closure": "zip",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.harrods.com/en-gb/p/saint-laurent-leather-jill-ankle-boots-30-000000000007889896"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Calfskin upper, leather lining and sole.",
+       "sources": [
+        "https://www.harrods.com/en-gb/p/saint-laurent-leather-jill-ankle-boots-30-000000000007889896"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not assessed.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "care": "Calf: cream and polish; suede: brush.",
+      "repair": "No brand resole programme found; a cobbler can replace leather soles on Blake-stitched boots and add rubber half-soles.",
+      "where_to_try": "Saint Laurent boutiques (New York Madison Ave and SoHo; Beverly Hills), Bergdorf Goodman, Saks, Neiman Marcus, Bloomingdale's (Jill listed).",
+      "returns": "Not checked this pass.",
+      "heel_height_mm": 30,
+      "closure_and_ease": "Zip: easy on and off.",
+      "sole_grip": "All-leather sole: slippery when wet until a rubber half-sole is added.",
+      "resolable": "Leather sole replaceable.",
+      "rubber_sole_option": "Cobbler half-sole.",
+      "caveat": "The sensible-height Jill, but no wear evidence at all."
+     },
+     "sources": [
+      "https://www.harrods.com/en-gb/p/saint-laurent-leather-jill-ankle-boots-30-000000000007889896"
+     ],
+     "evidenced_weight_pct": 20,
+     "weighted_score_evidenced": 4.0,
+     "include_in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank. Brand-level owner notes (not scored, not piece-specific): PurseForum owners of various SL women's boots (n=2) say they run half to a full size small, soles are thin, and one pair took about two years to soften; men's Wyatt owners report Blake stitching and a run of zip failures around 2015 to 2017. The earlier reference piece (Dylan 95) is no longer on the US site.",
+   "brand_level_notes_sources": [
+    "https://forum.purseblog.com/threads/has-anyone-tried-saint-laurents-boots-booties.1084127/",
+    "https://www.thefedoralounge.com/threads/quality-of-saint-laurent-wyatt-harness-boots.110285/"
+   ],
+   "desirability": {
+    "resale_pct": 30.0,
+    "resale_source": [
+     "https://www.therealreal.com/designers/saint-laurent/women/shoes/boots"
+    ],
+    "resale_score": 2.67,
+    "demand_score": 6.5,
+    "insider_score": 6.5,
+    "demand_basis": "demand_cat and insider_cat: within-category editor-list consensus (research_v3/shoe_desirability_cat.json)",
+    "icons": [
+     "Jill",
+     "Niki"
+    ],
+    "fullprice_score": 6,
+    "staying_power": 4,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "resale": {
+      "note": "30.0% of retail. TRR SL boots asking median 30% (n=35).",
+      "sources": [
+       "https://www.therealreal.com/designers/saint-laurent/women/shoes/boots"
+      ]
+     },
+     "demand": {
+      "note": "SL #1-5 Lyst through 2026; revenue -8% 2025.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://moodiedavittreport.com/kering-group-posts-slide-in-full-year-sales-and-profits-but-second-half-improvement-offers-positive-signals"
+      ]
+     },
+     "insider": {
+      "note": "SL shoes appear on WWW quiet-luxury shoes list; not a quiet-luxury brand.",
+      "sources": [
+       "https://whowhatwear.com/quiet-luxury-shoes"
+      ]
+     },
+     "fullprice": {
+      "note": "Brand-level: carried by Mytheresa but absent from its shoe sale on 2026-11-30.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/shoes",
+       "https://www.mytheresa.com/us/en/women/sale/shoes"
+      ]
+     },
+     "taste": {
+      "note": "Plain heeled Chelsea.",
+      "sources": []
+     },
+     "demand_cat": {
+      "note": "Named in 4 of 9.",
+      "sources": [
+       "https://www.whowhatwear.com/uk/best-designer-boots",
+       "https://www.net-a-porter.com/porter/article-896ea3ee8e89b01d",
+       "https://www.net-a-porter.com/porter/article-b92ce9c6e92fdaac/fashion/fashion-memo/best-ankle-boots",
+       "https://luxurylondon.co.uk/style/accessories/best-knee-high-boots-for-women/"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "$2,350 to $2,400 for undisclosed construction; resale about 30%.",
+   "positive_evidence": "Calf and leather linings throughout; a 30mm zip version exists.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_score_evidenced_0_5": 4.0,
+   "piece_spread": 0.0
+  },
+  {
+   "brand": "Celine",
+   "pieces": [
+    {
+     "name": "Triomphe Rangers Chelsea boot",
+     "why_core": "Celine's lug-soled Chelsea with the Triomphe pull tab, sold across several seasons in suede and calf; it is the boot the house's current shoe range is built around.",
+     "price_usd": 1515,
+     "price_source": "https://www.24s.com/en-us/celine-triomphe-rangers-chelsea-boot-in-suede-calfskin-celine_CEL5M4X7BRW (price at earlier check; listing no longer available 2026-12-01)",
+     "spec_sheet": {
+      "upper": "suede calfskin",
+      "lining": "calfskin",
+      "sole": "rubber lug outsole on leather welt",
+      "construction": "stitched leather welt on rubber outsole (retailer); welt type not named",
+      "shaft_height": "ankle",
+      "heel_mm": 50,
+      "closure": "pull-on, elastic sides, buckle strap, pull tab",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.24s.com/en-us/celine-triomphe-rangers-chelsea-boot-in-suede-calfskin-celine_CEL5M4X7BRW"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec+photo",
+       "evidence": "Suede calf with full calfskin lining; dense, even nap in close-up.",
+       "sources": [
+        "https://www.24s.com/en-us/celine-triomphe-rangers-chelsea-boot-in-suede-calfskin-celine_CEL5M4X7BRW"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Retailer lists a leather welt on a rubber outsole, consistent with a stitched welt; welt type and insole undisclosed. Copy cap 3.5.",
+       "sources": [
+        "https://www.24s.com/en-us/celine-triomphe-rangers-chelsea-boot-in-suede-calfskin-celine_CEL5M4X7BRW"
+       ]
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear evidence.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear evidence.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 3,
+       "basis": "photo",
+       "evidence": "Even topstitching and neat buckle (4) on a heavy lug platform profile (2).",
+       "sources": [
+        "https://www.24s.com/en-us/celine-triomphe-rangers-chelsea-boot-in-suede-calfskin-celine_CEL5M4X7BRW"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "care": "Suede: brush and protector; calf: cream.",
+      "repair": "Celine boutiques take repairs (not verified this pass); the stitched leather welt suggests a cobbler can resole.",
+      "where_to_try": "Celine boutiques (New York Madison Ave and SoHo, Beverly Hills, Miami Design District); Celine shoes are not wholesaled to Mytheresa.",
+      "returns": "Not checked this pass.",
+      "heel_height_mm": 50,
+      "closure_and_ease": "Pull-on Chelsea: harder with arthritic hands or a bad back.",
+      "toe_box": "Round.",
+      "sizing_advice": "24S: true to size.",
+      "sole_grip": "Rubber lug: good on wet pavement; best winter grip of the luxury-house boots here.",
+      "weight": "Heavy lug (not measured).",
+      "resolable": "Probably (welted); not confirmed.",
+      "rubber_sole_option": "Rubber standard.",
+      "caveat": "Grippy and well lined, but a pull-on with a heavy sole."
+     },
+     "sources": [
+      "https://www.24s.com/en-us/celine-triomphe-rangers-chelsea-boot-in-suede-calfskin-celine_CEL5M4X7BRW"
+     ],
+     "evidenced_weight_pct": 60,
+     "weighted_score_evidenced": 3.58,
+     "include_in_brand_mean": true
+    },
+    {
+     "name": "Margaret boot (women's, calf)",
+     "why_core": "Ankle boot in the Margaret line (the house's quiet signature, also a loafer); low heel and side zip.",
+     "price_usd": null,
+     "price_source": "https://www.24s.com/en-ie/margaret-boots-in-calfskin-celine_CELHF8YN (EUR 990; no US price captured)",
+     "spec_sheet": {
+      "upper": "calfskin",
+      "lining": "calfskin",
+      "sole": "rubber outsole on leather welt, leather insole",
+      "construction": "stitched leather welt (retailer)",
+      "shaft_height": "ankle",
+      "heel_mm": 35,
+      "closure": "side zip",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.24s.com/en-ie/margaret-boots-in-calfskin-celine_CELHF8YN"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Calfskin upper and full calfskin lining, leather insole.",
+       "sources": [
+        "https://www.24s.com/en-ie/margaret-boots-in-calfskin-celine_CELHF8YN"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Leather welt with rubber outsole per retailer; copy cap.",
+       "sources": [
+        "https://www.24s.com/en-ie/margaret-boots-in-calfskin-celine_CELHF8YN"
+       ]
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear evidence.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear evidence.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not assessed.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "care": "Suede: brush and protector; calf: cream.",
+      "repair": "Celine boutiques take repairs (not verified this pass); the stitched leather welt suggests a cobbler can resole.",
+      "where_to_try": "Celine boutiques (New York Madison Ave and SoHo, Beverly Hills, Miami Design District); Celine shoes are not wholesaled to Mytheresa.",
+      "returns": "Not checked this pass.",
+      "heel_height_mm": 35,
+      "closure_and_ease": "Side zip: easy on and off.",
+      "toe_box": "Round.",
+      "sizing_advice": null,
+      "sole_grip": "Rubber outsole: good in wet.",
+      "resolable": "Probably (welted).",
+      "rubber_sole_option": "Rubber standard.",
+      "caveat": "On paper the most sensible luxury-house boot here (35mm, zip, rubber, welted), but nobody has reported wearing it."
+     },
+     "sources": [
+      "https://www.24s.com/en-ie/margaret-boots-in-calfskin-celine_CELHF8YN"
+     ],
+     "evidenced_weight_pct": 50,
+     "weighted_score_evidenced": 3.7,
+     "include_in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Only spec evidence (leather and construction, 50% weight on both pieces). Ranked provisionally on specs; comfort and durability unknown. The Margaret is the better fit for this buyer on paper.",
+   "desirability": {
+    "resale_pct": 33.0,
+    "resale_source": [
+     "https://www.therealreal.com/designers/celine/women/shoes/boots"
+    ],
+    "resale_score": 3.07,
+    "demand_score": 3.5,
+    "insider_score": 6,
+    "demand_basis": "demand_cat and insider_cat: within-category editor-list consensus (research_v3/shoe_desirability_cat.json)",
+    "icons": [],
+    "fullprice_score": 7,
+    "staying_power": 3,
+    "since_year": null,
+    "taste_score": 4,
+    "evidence": {
+     "resale": {
+      "note": "33.0% of retail. TRR Celine boots asking median 33% (n=78).",
+      "sources": [
+       "https://www.therealreal.com/designers/celine/women/shoes/boots"
+      ]
+     },
+     "demand": {
+      "note": "Celine rising on Lyst: #20 Q1-26, #15 Q2-26, #10 Q3-26.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "On WWW quiet-luxury brand list (updated 2026), Margaret loafer cited.",
+      "sources": [
+       "https://www.whowhatwear.com/quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "Celine shoes not carried by Mytheresa and not on its sale; no markdown evidence found.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/shoes",
+       "https://www.mytheresa.com/us/en/women/sale/shoes"
+      ]
+     },
+     "taste": {
+      "note": "Metal Triomphe logo hardware on the side: prominent logo hardware.",
+      "sources": []
+     },
+     "demand_cat": {
+      "note": "Named in 2 of 9.",
+      "sources": [
+       "https://www.whowhatwear.com/fashion/shoes/best-boot-shopping-fall-winter-2026",
+       "https://www.hellomagazine.com/hfm/417356/best-designer-black-boots/"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "Triomphe Rangers listing gone at 24S; resale about 33%; Philo-era boots are what collectors want, not current ones.",
+   "positive_evidence": "Only luxury house here whose retailer specs state a stitched welt and full calfskin lining on both pieces.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_score_evidenced_0_5": 3.64,
+   "piece_spread": 0.12
+  },
+  {
+   "brand": "Chloé",
+   "pieces": [
+    {
+     "name": "Susanna studded ankle boot",
+     "why_core": "The house's signature boot for over a decade, with a PurseForum thread past 150 pages.",
+     "price_usd": 1470,
+     "price_source": "https://www.mytheresa.com/us/en/women/chloe-susanna-studded-leather-ankle-boots-black-p00274101",
+     "spec_sheet": {
+      "upper": "lambskin",
+      "lining": "leather",
+      "sole": "leather",
+      "construction": "undisclosed",
+      "shaft_height": "ankle",
+      "heel_mm": 40,
+      "closure": "inner side zip plus decorative buckled straps",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/chloe-susanna-studded-leather-ankle-boots-black-p00274101"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Lambskin upper with leather lining, insole and sole; lamb scuffs more readily than calf.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/chloe-susanna-studded-leather-ankle-boots-black-p00274101"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 3.5,
+       "basis": "anecdotal",
+       "evidence": "PurseForum owners n=6: snug at first, leather stretches in width; no pain reports. Sizing inconsistent (4/6 discuss it, from half down to true size).",
+       "sources": [
+        "https://forum.purseblog.com/threads/the-ultimate-chloe-susan-susanna-suzanna-studded-boots-thread.764167/page-150",
+        "https://forum.purseblog.com/threads/the-ultimate-chloe-susan-susanna-suzanna-studded-boots-thread.764167/page-148"
+       ],
+       "raw_score": 3.5,
+       "n": 6
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No long-term reports in the pages read.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 3,
+       "basis": "photo+owner",
+       "evidence": "Evenly set studs and neat edges; 1 of 6 owners had a new zip that kept separating (17%, n=6, anecdotal); busy, wide profile.",
+       "sources": [
+        "https://forum.purseblog.com/threads/the-ultimate-chloe-susan-susanna-suzanna-studded-boots-thread.764167/page-150",
+        "https://www.mytheresa.com/us/en/women/chloe-susanna-studded-leather-ankle-boots-black-p00274101"
+       ],
+       "raw_score": 3.5,
+       "n": 6
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "PurseForum Susanna thread pp.148, 150"
+      ],
+      "n": 6,
+      "defect_mentions": {
+       "zip separating": 1,
+       "sizing inconsistency": 4
+      },
+      "rates": {
+       "zip": 0.17
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "repair": "Cobbler for heels, half-soles and zips.",
+      "where_to_try": "Chloe boutiques (New York Madison Ave area; not re-verified), Saks, Neiman Marcus, Nordstrom.",
+      "returns": "Not checked this pass.",
+      "heel_height_mm": 40,
+      "closure_and_ease": "Inner zip: easy on and off; the straps are decorative.",
+      "toe_box": "Rounded almond, snug at first.",
+      "cushioning": null,
+      "break_in": "Short; lambskin stretches in width.",
+      "sizing_advice": "Inconsistent: owners range from half down to true size; try on.",
+      "sole_grip": "Leather sole: slippery on wet and ice; add a rubber half-sole.",
+      "weight": "Studs add weight.",
+      "resolable": "Leather sole replaceable by a cobbler.",
+      "rubber_sole_option": "Cobbler half-sole.",
+      "care": "Lambskin scuffs: cream gently; studs need checking.",
+      "fit_notes": "Stretches in width.",
+      "caveat": "Comfortable low heel with a zip, but studs and buckles are loud for quiet luxury."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/chloe-susanna-studded-leather-ankle-boots-black-p00274101",
+      "https://forum.purseblog.com/threads/the-ultimate-chloe-susan-susanna-suzanna-studded-boots-thread.764167/page-150",
+      "https://forum.purseblog.com/threads/the-ultimate-chloe-susan-susanna-suzanna-studded-boots-thread.764167/page-148"
+     ],
+     "evidenced_weight_pct": 50,
+     "weighted_score_evidenced": 3.4,
+     "include_in_brand_mean": true
+    },
+    {
+     "name": "Betty rain boot",
+     "why_core": "Chloe's rubber rain boot (product code suggests a 2022 launch; still sold 2026) in ankle and mid-calf versions, sold every autumn.",
+     "price_usd": 710,
+     "price_source": "https://www.chloe.com/en-us/p/shoes/boots/CHC22A239Z2001.html (full price; on markdown to $417 at check 2026-12-01)",
+     "spec_sheet": {
+      "upper": "rubber",
+      "lining": "elastane",
+      "sole": "rubber",
+      "construction": "moulded rubber (one-piece)",
+      "shaft_height": "mid-calf (not stated)",
+      "heel_mm": 70,
+      "heel_to_toe_drop_mm": 50,
+      "closure": "oversized inner zip",
+      "made_in": "Romania",
+      "mill": "n/a",
+      "disclosure": 2,
+      "sources": [
+       "https://www.chloe.com/en-us/p/shoes/boots/CHC22A239Z2001.html"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 2,
+       "basis": "spec",
+       "evidence": "Rubber upper with elastane lining: no leather; fine for a rain boot but low against a leather-boot anchor.",
+       "sources": [
+        "https://www.chloe.com/en-us/p/shoes/boots/CHC22A239Z2001.html"
+       ]
+      },
+      "Construction": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "Moulded rubber: waterproof but not repairable or resoleable.",
+       "sources": [
+        "https://www.chloe.com/en-us/p/shoes/boots/CHC22A239Z2001.html"
+       ]
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear evidence.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear evidence.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not assessed.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "repair": "Cobbler for heels, half-soles and zips.",
+      "where_to_try": "Chloe boutiques (New York Madison Ave area; not re-verified), Saks, Neiman Marcus, Nordstrom.",
+      "returns": "Not checked this pass.",
+      "heel_height_mm": 70,
+      "closure_and_ease": "Inner zip: easy.",
+      "sole_grip": "Rubber; tread not described. A 70mm heel on a rain boot raises fall risk on wet ground.",
+      "weight": null,
+      "resolable": "No.",
+      "rubber_sole_option": "Rubber standard.",
+      "sizing_advice": "French sizing, 'European fit'; whole sizes 35 to 41.",
+      "care": "Wipe clean.",
+      "caveat": "A pretty rain boot, but $710 for moulded rubber made in Romania, and on a 70mm heel."
+     },
+     "sources": [
+      "https://www.chloe.com/en-us/p/shoes/boots/CHC22A239Z2001.html"
+     ],
+     "evidenced_weight_pct": 50,
+     "weighted_score_evidenced": 2.3,
+     "include_in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Susanna carries most of the evidence; Betty is a rubber rain boot judged against a leather-boot scale, so the brand mean should be read with that caveat. Construction undisclosed on Susanna.",
+   "desirability": {
+    "resale_pct": 16,
+    "resale_source": [
+     "https://poshmark.com/brand/Chloe-Women-Shoes-Ankle_Boots_&_Booties?availability=sold_out"
+    ],
+    "resale_score": 2.0,
+    "demand_score": 3.5,
+    "insider_score": 6,
+    "demand_basis": "demand_cat and insider_cat: within-category editor-list consensus (research_v3/shoe_desirability_cat.json)",
+    "icons": [
+     "Susanna"
+    ],
+    "fullprice_score": 3,
+    "staying_power": 6,
+    "since_year": null,
+    "taste_score": 6,
+    "evidence": {
+     "resale": {
+      "note": "16% of retail. Poshmark sold Chloé ankle boots n=35 (median 16%).",
+      "sources": [
+       "https://poshmark.com/brand/Chloe-Women-Shoes-Ankle_Boots_&_Booties?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Chloé #9 Lyst Q3-26.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Not on quiet-luxury lists (Rebecca sandal on woman&home only).",
+      "sources": [
+       "https://www.womanandhome.com/us/fashion/best-quiet-luxury-shoes/"
+      ]
+     },
+     "fullprice": {
+      "note": "Mytheresa sale and NAP 30-70% (2026-11-30).",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/sale/shoes",
+       "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+      ]
+     },
+     "taste": {
+      "note": "Studs and buckles: embellished statement, no logo.",
+      "sources": []
+     },
+     "demand_cat": {
+      "note": "Named in 2 of 9.",
+      "sources": [
+       "https://www.net-a-porter.com/porter/article-896ea3ee8e89b01d",
+       "https://www.net-a-porter.com/porter/article-b92ce9c6e92fdaac/fashion/fashion-memo/best-ankle-boots"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "Low resale (about 16%), heavy markdowns (Betty 41% off on brand site), lambskin upper on the icon.",
+   "positive_evidence": "Low 40mm heel with an inner zip; long-lived icon with a large owner community.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_score_evidenced_0_5": 2.85,
+   "piece_spread": 1.1
+  },
+  {
+   "brand": "Bottega Veneta",
+   "pieces": [
+    {
+     "name": "Lug ankle boot",
+     "why_core": "The Daniel Lee-era hero boot (AW20), still on Mytheresa in 2026 at full price.",
+     "price_usd": 1450,
+     "price_source": "https://www.mytheresa.com/us/en/women/bottega-veneta-lug-leather-ankle-boots-black-p00415114",
+     "spec_sheet": {
+      "upper": "calf leather",
+      "lining": "leather",
+      "sole": "rubber lug unit, leather insole",
+      "construction": "undisclosed (moulded lug unit)",
+      "shaft_height": "ankle",
+      "heel_mm": 55,
+      "platform_mm": 30,
+      "closure": "pull-on, elastic side panels and pull tabs",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/bottega-veneta-lug-leather-ankle-boots-black-p00415114"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec+photo+owner",
+       "evidence": "Calf with full leather lining; photo shows natural matte calf. One Lug owner (PurseBlog comment) found the leather and construction cheap-feeling (n=1).",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/bottega-veneta-lug-leather-ankle-boots-black-p00415114",
+        "https://www.purseblog.com/bottega-veneta/the-bottega-veneta-boots-ive-been-wearing-on-repeat"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No Lug-specific wear test or 3+ owners; the PurseBlog editor test concerns the Tire and is kept there.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 2.5,
+       "basis": "photo",
+       "evidence": "Clean moulded unit and even topstitching (3.5), but a deliberately bulbous toe on an oversized lug (1.5).",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/fc/P00415114.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "PurseBlog comment (Lug owner)"
+      ],
+      "n": 1,
+      "defect_mentions": {
+       "cheap feel": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "care": "Calf: cream; wipe the rubber unit.",
+      "repair": "Bottega Veneta boutiques offer repairs (not verified this pass); moulded lug units are not resoleable by ordinary cobblers.",
+      "where_to_try": "Bottega Veneta boutiques (New York Madison Ave and SoHo, Beverly Hills), Bergdorf Goodman, Saks (Tire listed), Neiman Marcus.",
+      "returns": "Not checked this pass.",
+      "heel_height_mm": 55,
+      "shaft_height_and_calf": "Ankle; narrow at the ankle (Mytheresa).",
+      "closure_and_ease": "Pull-on with elastic panels; retailer calls it easy on-off, but a narrow ankle opening is harder with stiff hands.",
+      "toe_box": "Round, roomy at the toe.",
+      "sizing_advice": "Mytheresa: slightly large, try half a size down; narrow fit.",
+      "sole_grip": "Deep rubber lug: good on wet and packed snow.",
+      "weight": "Heavy.",
+      "resolable": "No (moulded unit).",
+      "rubber_sole_option": "Rubber standard.",
+      "caveat": "Grippy but heavy and narrow, and the look is of its 2020 moment."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/bottega-veneta-lug-leather-ankle-boots-black-p00415114",
+      "https://www.purseblog.com/bottega-veneta/the-bottega-veneta-boots-ive-been-wearing-on-repeat"
+     ],
+     "evidenced_weight_pct": 30,
+     "weighted_score_evidenced": 3.17,
+     "include_in_brand_mean": true
+    },
+    {
+     "name": "Tire Chelsea boot",
+     "why_core": "The house's other permanent rubber-soled Chelsea since 2020-21, at Saks, Harrods and Selfridges in multiple colours.",
+     "price_usd": null,
+     "price_source": "https://www.selfridges.com/IT/en/product/bottega-veneta-tire-leather-chelsea-boots_R03831060/ (EUR 1,290; no US price captured)",
+     "spec_sheet": {
+      "upper": "leather",
+      "lining": "leather",
+      "sole": "retailer lists leather sole with rubber-stamped textured outsole (copy is inconsistent)",
+      "construction": "undisclosed",
+      "shaft_height": "ankle",
+      "heel_mm": "flatform 56 (2.2 in)",
+      "closure": "pull-on, elastic side panels",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.selfridges.com/IT/en/product/bottega-veneta-tire-leather-chelsea-boots_R03831060/"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Leather upper and lining; type not named.",
+       "sources": [
+        "https://www.selfridges.com/IT/en/product/bottega-veneta-tire-leather-chelsea-boots_R03831060/"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 3.5,
+       "basis": "expert",
+       "evidence": "PurseBlog editor wear test (indoor, then short walks, then a full day with subway stairs): stiff and tight at first and heavy, comfortable once broken in. Two commenters wear theirs often and love them.",
+       "sources": [
+        "https://www.purseblog.com/bottega-veneta/the-bottega-veneta-boots-ive-been-wearing-on-repeat"
+       ],
+       "n_owner": 2
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No long-term evidence (a commenter's question on durability went unanswered).",
+       "sources": [
+        "https://www.purseblog.com/bottega-veneta/the-bottega-veneta-boots-ive-been-wearing-on-repeat"
+       ]
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not assessed.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "PurseBlog editor review and comments"
+      ],
+      "n": 3,
+      "defect_mentions": {
+       "stiff break-in": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "care": "Calf: cream; wipe the rubber unit.",
+      "repair": "Bottega Veneta boutiques offer repairs (not verified this pass); moulded lug units are not resoleable by ordinary cobblers.",
+      "where_to_try": "Bottega Veneta boutiques (New York Madison Ave and SoHo, Beverly Hills), Bergdorf Goodman, Saks (Tire listed), Neiman Marcus.",
+      "returns": "Not checked this pass.",
+      "heel_height_mm": "56 mm flatform",
+      "closure_and_ease": "Pull-on; stiff when new, so hard on hands and back for the first weeks.",
+      "break_in": "Several wears, building up gradually (editor).",
+      "sizing_advice": "Runs at least half a size large (editor).",
+      "sole_grip": "Textured rubber-stamped outsole; not a lug.",
+      "weight": "Heavy at first (editor).",
+      "resolable": "Unknown.",
+      "rubber_sole_option": null,
+      "caveat": "Comfortable once broken in, but the break-in is real and it runs large."
+     },
+     "sources": [
+      "https://www.selfridges.com/IT/en/product/bottega-veneta-tire-leather-chelsea-boots_R03831060/",
+      "https://www.purseblog.com/bottega-veneta/the-bottega-veneta-boots-ive-been-wearing-on-repeat"
+     ],
+     "evidenced_weight_pct": 40,
+     "weighted_score_evidenced": 3.5,
+     "include_in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Thin: one editor test (Tire), specs, photos. Construction undisclosed on both. Evidence below half the weight: not enough to rank.",
+   "desirability": {
+    "resale_pct": 38.7,
+    "resale_source": [
+     "https://www.therealreal.com/designers/bottega-veneta/women/shoes/boots"
+    ],
+    "resale_score": 3.83,
+    "demand_score": 2.5,
+    "insider_score": 6,
+    "demand_basis": "demand_cat and insider_cat: within-category editor-list consensus (research_v3/shoe_desirability_cat.json)",
+    "icons": [],
+    "fullprice_score": 7,
+    "staying_power": 4,
+    "since_year": 2020,
+    "taste_score": 7,
+    "evidence": {
+     "resale": {
+      "note": "38.7% of retail. TRR BV boots asking median 38.7% (n=36).",
+      "sources": [
+       "https://www.therealreal.com/designers/bottega-veneta/women/shoes/boots"
+      ]
+     },
+     "demand": {
+      "note": "BV #11 Lyst Q3-26; revenue flat 2025.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://moodiedavittreport.com/kering-group-posts-slide-in-full-year-sales-and-profits-but-second-half-improvement-offers-positive-signals"
+      ]
+     },
+     "insider": {
+      "note": "Logo-free positioning; BV mules on WWW quiet-luxury shoes list.",
+      "sources": [
+       "https://whowhatwear.com/quiet-luxury-shoes"
+      ]
+     },
+     "fullprice": {
+      "note": "Brand-level: carried by Mytheresa but absent from its shoe sale on 2026-11-30.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/shoes",
+       "https://www.mytheresa.com/us/en/women/sale/shoes"
+      ]
+     },
+     "taste": {
+      "note": "Chunky lug silhouette is the signature; trend-dated to 2020-21.",
+      "sources": []
+     },
+     "demand_cat": {
+      "note": "Named in 1 of 9.",
+      "sources": [
+       "https://www.whowhatwear.com/uk/best-designer-boots"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "Lug owner calls it cheap-feeling; moulded soles are not resoleable; trend-driven shapes.",
+   "positive_evidence": "Full leather linings; good grip on the Lug; Tire comfortable after break-in per editor.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_score_evidenced_0_5": 3.33,
+   "piece_spread": 0.33
+  },
+  {
+   "brand": "Prada",
+   "pieces": [
+    {
+     "name": "Monolith brushed leather Chelsea boot",
+     "why_core": "The Monolith line (since about 2019) is Prada's signature boot; the brushed Chelsea is the plain permanent version.",
+     "price_usd": 1650,
+     "price_source": "https://www.prada.com/us/en/p/monolith-brushed-leather-chelsea-boots/1T256N_B4L_F0002_F_G055",
+     "spec_sheet": {
+      "upper": "brushed calfskin",
+      "lining": "leather",
+      "sole": "55 mm Monolith lug rubber sole; removable leather-covered insole",
+      "construction": "cemented per an owner teardown of a Monolith boot (style in the teardown not confirmed as this one)",
+      "shaft_height": "16 cm",
+      "heel_mm": "55 mm sole unit",
+      "closure": "pull-on, elastic gussets and pull tab",
+      "made_in": "'Imported' on US site; Italy on Mytheresa listings of the line",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://www.prada.com/us/en/p/monolith-brushed-leather-chelsea-boots/1T256N_B4L_F0002_F_G055",
+       "https://lr.sudovanilla.org/r/goodyearwelt/comments/zyjpp3/what_youre_paying_for_with_designer_boots_prada"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3,
+       "basis": "spec+photo",
+       "evidence": "Brushed (heavily finished, coated) calf; leather lining; photos show a uniform plasticky shine on the line.",
+       "sources": [
+        "https://www.prada.com/us/en/p/monolith-brushed-leather-chelsea-boots/1T256N_B4L_F0002_F_G055",
+        "https://www.mytheresa.com/us/en/women/prada-monolith-leather-ankle-boots-black-p01218731"
+       ]
+      },
+      "Construction": {
+       "score": 2.5,
+       "basis": "owner_teardown",
+       "evidence": "Teardown of a Prada Monolith boot found the upper glued to the sole, no stitched construction, so sole failure ends the boot. Same sole system across the line; style in teardown not confirmed as the Chelsea, hence 2.5 not 2.",
+       "sources": [
+        "https://lr.sudovanilla.org/r/goodyearwelt/comments/zyjpp3/what_youre_paying_for_with_designer_boots_prada"
+       ]
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No Chelsea-specific reports; the PurseForum thread mostly does not name the style.",
+       "sources": [
+        "https://forum.purseblog.com/threads/prada-boots-yes-no.1038658/page-2"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No Chelsea-specific reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 2,
+       "basis": "photo",
+       "evidence": "Coated brushed finish and an exaggerated lug platform; neat seams.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/prada-monolith-leather-ankle-boots-black-p01218731"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "care": "Brushed calf: wipe and use a neutral cream; brushed finish scuffs and is hard to restore.",
+      "repair": "Prada boutiques for repairs (not verified); cemented sole units are rarely worth replacing.",
+      "where_to_try": "Prada boutiques (New York Fifth Ave, SoHo; Beverly Hills), Saks, Neiman Marcus, Nordstrom.",
+      "returns": "Not checked this pass.",
+      "heel_height_mm": "55 mm sole unit (lug platform)",
+      "shaft_height_and_calf": "16 cm shaft.",
+      "closure_and_ease": "Pull-on Chelsea: hard with arthritic hands or a bad back; removable insole helps fit an orthotic.",
+      "toe_box": "Round, roomy.",
+      "cushioning": "Removable leather-covered insole.",
+      "sizing_advice": "PurseForum Monolith owners split: one says slightly large, one wide-footed owner sized up; try on.",
+      "sole_grip": "Deep lug rubber: good on wet and snow; PurseForum owner recommends them for Canadian winters (style unspecified).",
+      "weight": "Owners say lighter than it looks.",
+      "resolable": "Effectively no (cemented).",
+      "rubber_sole_option": "Rubber standard.",
+      "caveat": "Grippy and lighter than it looks, but cemented, coated, and pull-on."
+     },
+     "sources": [
+      "https://www.prada.com/us/en/p/monolith-brushed-leather-chelsea-boots/1T256N_B4L_F0002_F_G055",
+      "https://lr.sudovanilla.org/r/goodyearwelt/comments/zyjpp3/what_youre_paying_for_with_designer_boots_prada",
+      "https://forum.purseblog.com/threads/prada-boots-yes-no.1038658/page-2"
+     ],
+     "evidenced_weight_pct": 60,
+     "weighted_score_evidenced": 2.58,
+     "include_in_brand_mean": true
+    },
+    {
+     "name": "Monolith leather ankle boot with nylon pouch",
+     "why_core": "The best-known Monolith combat boot (lace-up with Re-Nylon pouch), sold since the late 2010s.",
+     "price_usd": 1990,
+     "price_source": "https://www.mytheresa.com/us/en/women/prada-monolith-leather-ankle-boots-black-p01218731",
+     "spec_sheet": {
+      "upper": "leather and recycled nylon pouch",
+      "lining": "leather",
+      "sole": "rubber Monolith lug, leather insole",
+      "construction": "cemented (owner teardown of a Monolith boot)",
+      "shaft_height": "ankle",
+      "heel_mm": "lug platform",
+      "closure": "lace-up (side zip not confirmed)",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/prada-monolith-leather-ankle-boots-black-p01218731",
+       "https://lr.sudovanilla.org/r/goodyearwelt/comments/zyjpp3/what_youre_paying_for_with_designer_boots_prada"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3,
+       "basis": "spec+expert",
+       "evidence": "Leather with nylon pouch, full leather lining; teardown found the leather unremarkable; an owner reports easy scuffing.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/prada-monolith-leather-ankle-boots-black-p01218731",
+        "https://lr.sudovanilla.org/r/goodyearwelt/comments/zyjpp3/what_youre_paying_for_with_designer_boots_prada",
+        "https://forum.purseblog.com/threads/prada-boots-yes-no.1038658/page-2"
+       ]
+      },
+      "Construction": {
+       "score": 2,
+       "basis": "owner_teardown",
+       "evidence": "Glued sole, no stitching; stitching density on the upper called amateurish.",
+       "sources": [
+        "https://lr.sudovanilla.org/r/goodyearwelt/comments/zyjpp3/what_youre_paying_for_with_designer_boots_prada"
+       ]
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": "below_threshold",
+       "evidence": "Only one PurseForum owner names this style (very comfortable despite stiff leather); others do not name a style.",
+       "sources": [
+        "https://forum.purseblog.com/threads/prada-boots-yes-no.1038658/page-2"
+       ],
+       "n_owner": 1
+      },
+      "Durability": {
+       "score": 3.41,
+       "basis": "anecdotal",
+       "evidence": "Teardown owner: soft sole wore fast, lugs crushed after a few wears; one owner reports a scuff from indoor wear. n=2, so shrunk toward the median.",
+       "sources": [
+        "https://lr.sudovanilla.org/r/goodyearwelt/comments/zyjpp3/what_youre_paying_for_with_designer_boots_prada",
+        "https://forum.purseblog.com/threads/prada-boots-yes-no.1038658/page-2"
+       ],
+       "raw_score": 2.5,
+       "n": 2
+      },
+      "Finishing and silhouette": {
+       "score": 2,
+       "basis": "photo+expert",
+       "evidence": "Coated finish, bulky combat shape; teardown criticises stitching.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/prada-monolith-leather-ankle-boots-black-p01218731",
+        "https://lr.sudovanilla.org/r/goodyearwelt/comments/zyjpp3/what_youre_paying_for_with_designer_boots_prada"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "r/goodyearwelt teardown (mirror)",
+       "PurseForum Prada boots p.2"
+      ],
+      "n": 2,
+      "defect_mentions": {
+       "fast sole wear": 1,
+       "scuffing": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 1
+     },
+     "guidance": {
+      "care": "Brushed calf: wipe and use a neutral cream; brushed finish scuffs and is hard to restore.",
+      "repair": "Prada boutiques for repairs (not verified); cemented sole units are rarely worth replacing.",
+      "where_to_try": "Prada boutiques (New York Fifth Ave, SoHo; Beverly Hills), Saks, Neiman Marcus, Nordstrom.",
+      "returns": "Not checked this pass.",
+      "closure_and_ease": "Lace-up: opens wide but needs nimble fingers.",
+      "sizing_advice": "Conflicting; wide feet size up.",
+      "sole_grip": "Deep lug: good grip, but soft compound wears fast.",
+      "weight": "Light for its size (owners).",
+      "resolable": "No.",
+      "rubber_sole_option": "Rubber standard.",
+      "caveat": "Most expensive boot in this set and the least repairable."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/prada-monolith-leather-ankle-boots-black-p01218731",
+      "https://lr.sudovanilla.org/r/goodyearwelt/comments/zyjpp3/what_youre_paying_for_with_designer_boots_prada",
+      "https://forum.purseblog.com/threads/prada-boots-yes-no.1038658/page-2"
+     ],
+     "evidenced_weight_pct": 80,
+     "weighted_score_evidenced": 2.6,
+     "include_in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Construction evidence is negative and specific (glued, not stitched). Comfort below threshold on both pieces. Buy for the look, not for longevity.",
+   "desirability": {
+    "resale_pct": 21,
+    "resale_source": [
+     "https://poshmark.com/brand/Prada-Women-Shoes-Ankle_Boots_&_Booties?availability=sold_out"
+    ],
+    "resale_score": 2.0,
+    "demand_score": 3.5,
+    "insider_score": 7.5,
+    "demand_basis": "demand_cat and insider_cat: within-category editor-list consensus (research_v3/shoe_desirability_cat.json)",
+    "icons": [
+     "Monolith"
+    ],
+    "fullprice_score": 7,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 3,
+    "evidence": {
+     "resale": {
+      "note": "21% of retail. Poshmark sold Prada ankle boots n=20 (median 21%; one Monolith at 35%).",
+      "sources": [
+       "https://poshmark.com/brand/Prada-Women-Shoes-Ankle_Boots_&_Booties?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Prada #1 Lyst Q3-26.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.theindustry.fashion/miu-miu-powers-prada-group-growth-with-35-sales-surge/"
+      ]
+     },
+     "insider": {
+      "note": "Prada classics on Tatler list; Monolith boot not cited.",
+      "sources": [
+       "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment"
+      ]
+     },
+     "fullprice": {
+      "note": "Brand-level: carried by Mytheresa but absent from its shoe sale on 2026-11-30.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/shoes",
+       "https://www.mytheresa.com/us/en/women/sale/shoes"
+      ]
+     },
+     "taste": {
+      "note": "Nylon pouch with enamel triangle logo plus lug sole: prominent logo hardware, trend-led.",
+      "sources": []
+     },
+     "demand_cat": {
+      "note": "Named in 2 of 9. A WWW editor wears vintage Prada boots as her go-to tall boots (2024).",
+      "sources": [
+       "https://www.whowhatwear.com/uk/best-designer-boots",
+       "https://www.whowhatwear.com/fashion/shoes/best-boot-shopping-fall-winter-2026",
+       "https://whowhatwear.com/best-designer-boots"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "The teardown is one pair and one owner; style within the Monolith line not confirmed.",
+   "positive_evidence": "Owners call them lighter and more comfortable than they look; strong grip.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_score_evidenced_0_5": 2.59,
+   "piece_spread": 0.02
+  },
+  {
+   "brand": "Tricker's",
+   "pieces": [
+    {
+     "name": "Paula Chelsea boot",
+     "why_core": "Core women's Chelsea in the permanent range, in several leathers, on the dedicated women's last 6230.",
+     "price_usd": 776.36,
+     "price_source": "https://trickers.com/products/paula-chelsea-boot-black-ecopel",
+     "spec_sheet": {
+      "upper": "Ecopel leather (lower-impact tannage); deerskin and nubuck versions",
+      "lining": null,
+      "sole": "rubber (commando type)",
+      "construction": "storm welt (brand); Goodyear welt is the house method",
+      "shaft_height": "ankle",
+      "heel_mm": null,
+      "closure": "pull-on, elastic sides, pull tabs",
+      "made_in": "Northampton, England",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://trickers.com/products/paula-chelsea-boot-black-ecopel",
+       "https://cdn.shopify.com/s/files/1/0719/9237/7642/files/9.jpg?v=1749132195"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Ecopel leather; lining not stated.",
+       "sources": [
+        "https://trickers.com/products/paula-chelsea-boot-black-ecopel"
+       ]
+      },
+      "Construction": {
+       "score": 4,
+       "basis": "spec+photo",
+       "evidence": "Storm welt on rubber sole, Northampton-made; welt visible in brand photo. Brand copy plus photo, not a teardown.",
+       "sources": [
+        "https://trickers.com/products/paula-chelsea-boot-black-ecopel",
+        "https://cdn.shopify.com/s/files/1/0719/9237/7642/files/9.jpg?v=1749132195"
+       ]
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No women's wear evidence. Brand says the fit is forgiving and moulds quickly (copy only).",
+       "sources": [
+        "https://trickers.com/pages/womens-fit-guide"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No women's wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 3,
+       "basis": "photo",
+       "evidence": "Neat welt and gores (4) on a round country toe and chunky sole (2.5).",
+       "sources": [
+        "https://cdn.shopify.com/s/files/1/0719/9237/7642/files/9.jpg?v=1749132195"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "care": "Calf: cream and polish; Ecopel: cream.",
+      "repair": "Tricker's factory repair service (repairs page linked from fit guide; cost not captured); any Goodyear cobbler can resole.",
+      "where_to_try": "Few US stockists for the women's line; Tricker's London stores; buy online with care. Not verified in US department stores.",
+      "returns": "Not checked this pass.",
+      "closure_and_ease": "Pull-on Chelsea: harder with arthritic hands or a bad back.",
+      "toe_box": "Rounder country toe (last 6230).",
+      "sizing_advice": "Standard UK women's sizing (US 6 = Tricker's 4.5); Width Fit 4 (US B) on most styles.",
+      "sole_grip": "Commando-type rubber: good wet grip; stiff at first.",
+      "weight": "Heavy for a Chelsea.",
+      "resolable": "Yes.",
+      "rubber_sole_option": "Rubber standard.",
+      "caveat": "Built like a country boot: sturdy and resoleable, not sleek."
+     },
+     "sources": [
+      "https://trickers.com/products/paula-chelsea-boot-black-ecopel",
+      "https://trickers.com/pages/womens-fit-guide",
+      "https://cdn.shopify.com/s/files/1/0719/9237/7642/files/9.jpg?v=1749132195"
+     ],
+     "evidenced_weight_pct": 60,
+     "weighted_score_evidenced": 3.67,
+     "include_in_brand_mean": true
+    },
+    {
+     "name": "Silvia country dealer boot",
+     "why_core": "Tricker's other permanent women's boot, a dealer (Chelsea-type) boot on the same women's last; 27 brand-site reviews averaging 4.9.",
+     "price_usd": null,
+     "price_source": "https://trickers.com/products/silvia-country-dealer-boot-black (GBP 595; no US price captured)",
+     "spec_sheet": {
+      "upper": "calf leather",
+      "lining": null,
+      "sole": "full rubber Commando (Itshide)",
+      "construction": "storm welt",
+      "shaft_height": "ankle",
+      "heel_mm": null,
+      "closure": "pull-on, two elastic panels, pull tabs",
+      "made_in": "Northampton, England",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://trickers.com/products/silvia-country-dealer-boot-black"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Calf upper; lining not stated.",
+       "sources": [
+        "https://trickers.com/products/silvia-country-dealer-boot-black"
+       ]
+      },
+      "Construction": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Storm-welted with Commando sole, made in Northampton; brand copy, house method well known. Held at 4.",
+       "sources": [
+        "https://trickers.com/products/silvia-country-dealer-boot-black"
+       ]
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": "not_read",
+       "evidence": "27 brand-site reviews average 4.9 but the text did not load, so no comfort count possible.",
+       "sources": [
+        "https://trickers.com/products/silvia-country-dealer-boot-black"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not assessed.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Tricker's site reviews (27, text not read)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "care": "Calf: cream and polish; Ecopel: cream.",
+      "repair": "Tricker's factory repair service (repairs page linked from fit guide; cost not captured); any Goodyear cobbler can resole.",
+      "where_to_try": "Few US stockists for the women's line; Tricker's London stores; buy online with care. Not verified in US department stores.",
+      "returns": "Not checked this pass.",
+      "closure_and_ease": "Pull-on.",
+      "sizing_advice": "Brand: true to UK size.",
+      "sole_grip": "Commando rubber; brand says it needs breaking in but grips well.",
+      "resolable": "Yes.",
+      "rubber_sole_option": "Rubber standard.",
+      "caveat": "Sizes UK 3 to 8 only, and half the run was sold out at check."
+     },
+     "sources": [
+      "https://trickers.com/products/silvia-country-dealer-boot-black",
+      "https://trickers.com/pages/womens-fit-guide"
+     ],
+     "evidenced_weight_pct": 50,
+     "weighted_score_evidenced": 3.8,
+     "include_in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Construction is the brand's strength and the only well-evidenced criterion; no women's wear evidence. Evidence weight about half: borderline.",
+   "desirability": {
+    "resale_pct": 30,
+    "resale_source": [
+     "https://poshmark.com/brand/Tricker's-Women-Shoes?availability=sold_out"
+    ],
+    "resale_score": 2.67,
+    "demand_score": 1.0,
+    "insider_score": 5,
+    "demand_basis": "demand_cat and insider_cat: within-category editor-list consensus (research_v3/shoe_desirability_cat.json)",
+    "icons": [],
+    "fullprice_score": 5,
+    "staying_power": 6,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "30% of retail. Poshmark sold Tricker's n=18 (median 30%).",
+      "sources": [
+       "https://poshmark.com/brand/Tricker's-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Northampton heritage, menswear canon; not on women's lists.",
+      "sources": [
+       "https://whowhatwear.com/quiet-luxury-shoes"
+      ]
+     },
+     "fullprice": {
+      "note": "No markdown evidence collected.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Plain Chelsea.",
+      "sources": []
+     },
+     "demand_cat": {
+      "note": "Named in 0 of 9.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "No independent women's reviews; lining undisclosed; chunky last.",
+   "positive_evidence": "Storm-welted, Northampton-made, women's last, factory repairs, at well under luxury-house prices.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_score_evidenced_0_5": 3.73,
+   "piece_spread": 0.13
+  },
+  {
+   "brand": "Crockett & Jones",
+   "pieces": [
+    {
+     "name": "Poppy Chelsea boot (617 last)",
+     "why_core": "The brand's classic women's Chelsea and one of the first styles on its dedicated women's 617 last.",
+     "price_usd": 950,
+     "price_source": "https://us.crockettandjones.com/products/poppy-black-calf",
+     "spec_sheet": {
+      "upper": "black calf (European tanneries)",
+      "lining": null,
+      "sole": "Vibram lightweight cleated rubber",
+      "construction": "Goodyear welted with storm welt",
+      "shaft_height": "ankle",
+      "heel_mm": null,
+      "closure": "pull-on, elastic sides",
+      "made_in": "Northampton, England",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://us.crockettandjones.com/products/poppy-black-calf",
+       "https://us.crockettandjones.com/blogs/the-article/his-hers-chelsea-11-poppy"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec+photo",
+       "evidence": "Fine calf with deep, even polish in brand photo; lining not stated.",
+       "sources": [
+        "https://us.crockettandjones.com/products/poppy-black-calf"
+       ]
+      },
+      "Construction": {
+       "score": 4,
+       "basis": "spec+photo",
+       "evidence": "Goodyear welted with storm welt, Northampton; welt visible in brand editorial photo. Brand copy plus photo.",
+       "sources": [
+        "https://us.crockettandjones.com/products/poppy-black-calf",
+        "https://us.crockettandjones.com/blogs/the-article/his-hers-chelsea-11-poppy"
+       ]
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear test or owner sample. Brand article says the leather loosens nicely with repeated pulling on (copy).",
+       "sources": [
+        "https://us.crockettandjones.com/blogs/the-article/his-hers-chelsea-11-poppy"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No women's wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 3.5,
+       "basis": "photo",
+       "evidence": "Slim soft-almond women's last and crisp welt and gores (4.5), on an oversized cleated sole (3).",
+       "sources": [
+        "https://us.crockettandjones.com/blogs/the-article/his-hers-chelsea-11-poppy"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "care": "Calf: cream and polish; use shoe trees.",
+      "repair": "Crockett & Jones factory refurbishment service (house-wide; cost not captured this pass); any Goodyear cobbler can resole.",
+      "where_to_try": "Crockett & Jones store in New York (Madison Ave; not re-verified this pass).",
+      "returns": "Not checked this pass.",
+      "closure_and_ease": "Pull-on; the brand says it loosens with use, but new pairs are firm. Hard with arthritis or a bad back at first.",
+      "toe_box": "Elongated soft almond; D width (standard).",
+      "sizing_advice": "UK sizes 3 to 8 in halves, D fitting; brand urges a fitting in person.",
+      "sole_grip": "Vibram cleated rubber: good wet grip; light for a welted boot.",
+      "weight": "Brand calls the sole lightweight.",
+      "resolable": "Yes, Goodyear.",
+      "rubber_sole_option": "Rubber standard.",
+      "caveat": "The most elegant welted Chelsea here, but there are no women's wear reports and the US try-on is New York only."
+     },
+     "sources": [
+      "https://us.crockettandjones.com/products/poppy-black-calf",
+      "https://us.crockettandjones.com/blogs/the-article/his-hers-chelsea-11-poppy"
+     ],
+     "evidenced_weight_pct": 60,
+     "weighted_score_evidenced": 3.92,
+     "include_in_brand_mean": true
+    },
+    {
+     "name": "Rachel Chelsea boot (black wax calf)",
+     "why_core": "Featured by the brand as one of its 'super models' of the women's collection.",
+     "price_usd": null,
+     "price_source": "US product page failed to load 2026-12-01.",
+     "spec_sheet": {
+      "upper": "black wax calf",
+      "lining": null,
+      "sole": null,
+      "construction": "not stated on page read (house method is Goodyear)",
+      "shaft_height": "ankle",
+      "heel_mm": null,
+      "closure": "pull-on (brand: slips on and off in seconds)",
+      "made_in": "England (house)",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://www.crockettandjones.com/blogs/the-article/the-super-models-womens-collection"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only 'wax calf' known.",
+       "sources": [
+        "https://www.crockettandjones.com/blogs/the-article/the-super-models-womens-collection"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not stated for this style.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not assessed.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "care": "Calf: cream and polish; use shoe trees.",
+      "repair": "Crockett & Jones factory refurbishment service (house-wide; cost not captured this pass); any Goodyear cobbler can resole.",
+      "where_to_try": "Crockett & Jones store in New York (Madison Ave; not re-verified this pass).",
+      "returns": "Not checked this pass.",
+      "closure_and_ease": "Pull-on.",
+      "caveat": "Recorded for completeness; too little known to recommend."
+     },
+     "sources": [
+      "https://www.crockettandjones.com/blogs/the-article/the-super-models-womens-collection"
+     ],
+     "evidenced_weight_pct": 0,
+     "weighted_score_evidenced": null,
+     "include_in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Poppy carries the brand; Rachel is unevidenced. Construction and leather evidenced from brand copy and photos only (50% weight).",
+   "desirability": {
+    "resale_pct": 15,
+    "resale_source": [
+     "https://poshmark.com/brand/Crockett_&_Jones-Women-Shoes?availability=sold_out"
+    ],
+    "resale_score": 2.0,
+    "demand_score": 1.0,
+    "insider_score": 5,
+    "demand_basis": "demand_cat and insider_cat: within-category editor-list consensus (research_v3/shoe_desirability_cat.json)",
+    "icons": [],
+    "fullprice_score": 5,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "15% of retail. Poshmark sold C&J boots n=8 (median 15%).",
+      "sources": [
+       "https://poshmark.com/brand/Crockett_&_Jones-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Menswear canon; not on women's lists.",
+      "sources": [
+       "https://whowhatwear.com/quiet-luxury-shoes"
+      ]
+     },
+     "fullprice": {
+      "note": "No markdown evidence collected.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Plain Chelsea.",
+      "sources": []
+     },
+     "demand_cat": {
+      "note": "Named in 0 of 9.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "No independent women's evidence; resale about 15%.",
+   "positive_evidence": "Goodyear storm welt, Vibram cleated sole, dedicated women's last, Northampton.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_score_evidenced_0_5": 3.92,
+   "piece_spread": 0
+  }
+ ],
+ "scoring_note": "evidenced_weight_pct = share of boots quality weight with a non-null score. A piece is included in the brand mean only if at least 50% is evidenced (if no piece reaches 50%, the brand is not_enough_evidence). weighted_score_evidenced re-normalises over evidenced criteria only and is a convenience for the pipeline, not a final score."
+}

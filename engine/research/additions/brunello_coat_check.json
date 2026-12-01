@@ -1,0 +1,127 @@
+{
+  "brand": "Brunello Cucinelli",
+  "category": "coats",
+  "checked_date": "2026-11-30",
+  "reference_item": "Hand-crafted coat in virgin wool and cashmere double cloth with monili (252MD5329893)",
+  "refinement": {
+    "Cut and drape": {
+      "score": 4.0,
+      "basis": "photo (close sibling, not the reference item)",
+      "evidence": "Mytheresa flat and on-body shots of the current-season BC double-breasted herringbone coat (six buttons, flap pockets, notched lapel, four-button cuff): balanced front, lapels lie flat with a soft natural roll, relaxed dropped shoulder falls cleanly, hem level. Lane Crawford shots of a BC 100% cashmere double-breasted peak-lapel coat show the same relaxed, dropped-shoulder block. Consistent with the reference coat's stated slightly oversized cut. Not 4.5: no images or owner fit reports for the reference coat itself.",
+      "sources": [
+        "https://www.mytheresa.com/us/en/women/brunello-cucinelli-herringbone-wool-blend-coat-brown-p01210503",
+        "https://www.lanecrawford.com/product/brunello-cucinelli/double-breasted-cashmere-coat/_/EIW273/product.lc",
+        "https://shop.brunellocucinelli.com/en-eg/women/ready-to-wear/coats-jackets/handcrafted-coat-252MD5329893C017.html"
+      ]
+    },
+    "Tailoring finish": {
+      "score": 4.0,
+      "basis": "photo (close sibling) + spec",
+      "evidence": "3x zoom of the Mytheresa herringbone sibling: herringbone matched across collar and both lapels, clean pressed lapel edges with a soft unpressed roll line, even button placement; dark lining sits flat at the neck with a hanger loop. No visible pick stitching; buttonholes and under-collar not visible at web resolution, so hand work cannot be confirmed from images. Brand claim of hand-crafting does not lift the score.",
+      "sources": [
+        "https://www.mytheresa.com/us/en/women/brunello-cucinelli-herringbone-wool-blend-coat-brown-p01210503",
+        "https://shop.brunellocucinelli.com/en-eg/women/ready-to-wear/coats-jackets/handcrafted-coat-252MD5329893C017.html"
+      ]
+    },
+    "Hand and surface of cloth": {
+      "score": 4.0,
+      "basis": "photo (sibling cloths) + spec",
+      "evidence": "NAP close-up of a BC wool-cashmere bouclé coat: dense, even surface with fine milled fuzz and no loose or snagged loops. Lane Crawford detail of a BC 100% cashmere DB coat: uniform brushed face (low resolution, 314x432). Reference cloth is described by the brand as a plush two-layer double cloth, but no close-up of it was obtainable and no independent reviewer describes its handle. Not 4.5 because the observed cloths are not the reference cloth.",
+      "sources": [
+        "https://www.net-a-porter.com/variants/images/46376663162898515/cu/w1000_q80.jpg",
+        "https://www.net-a-porter.com/en-at/shop/product/brunello-cucinelli/clothing/long/belted-wool-and-cashmere-blend-boucle-coat/46376663162898515",
+        "https://media.lanecrawford.com/E/I/W/EIW273_4_l.jpg",
+        "https://shop.brunellocucinelli.com/en-eg/women/ready-to-wear/coats-jackets/handcrafted-coat-252MD5329893C017.html"
+      ]
+    },
+    "Details and lining": {
+      "score": 4.5,
+      "basis": "spec + photo (sibling)",
+      "evidence": "Reference coat: horn buttons, half lining in silk-blend crepe (appropriate for a double cloth, which needs no full lining), detachable tie belt, monili trim. Sibling photos show horn-look buttons and a neatly set lining with hanger loop. Not 5: lining is partial and its fiber split is not stated.",
+      "sources": [
+        "https://shop.brunellocucinelli.com/en-eg/women/ready-to-wear/coats-jackets/handcrafted-coat-252MD5329893C017.html",
+        "https://www.mytheresa.com/us/en/women/brunello-cucinelli-herringbone-wool-blend-coat-brown-p01210503",
+        "https://media.lanecrawford.com/E/I/W/EIW273_4_l.jpg"
+      ]
+    },
+    "score_1_10": 8.15,
+    "evidenced_subcriteria": 4,
+    "rankable": true,
+    "confidence": "low",
+    "notes": "All photo evidence is from close siblings (same brand, season and silhouette family), not the reference 252MD5329893: the brand page no longer renders in the US/CH (CH URL now 404) and no retailer or resale listing of this exact coat was found. Rankable on 4/4 evidenced sub-criteria but confidence stays low. Previous provisional score (8.3, 2 sub-criteria, brand copy only) moves to 8.15. A detail shot of the reference coat's edges and buttonholes is the single most useful missing item."
+  },
+  "criteria_updates": {
+    "Cloth": {
+      "score": 3.5,
+      "basis": "spec",
+      "anchor_before_mill_penalty": 4.0,
+      "gates": [
+        "none fired (no synthetics; 90/10 virgin wool/cashmere)",
+        "mill undisclosed -> minus 0.5 (revised rule)"
+      ],
+      "evidence": "Unchanged at 3.5. Composition 90% virgin wool / 10% cashmere, woven as a double cloth (two layers joined by fine threads per brand copy). No woven-cloth mill is documented. Cariaggi Lanificio is a long-standing Cucinelli cashmere supplier in which Cucinelli bought 43% in 2022 (later 24.5% alongside Chanel), but BoF and FashionUnited describe Cariaggi as a yarn/cashmere maker; no source ties it to coat cloth or to this coat, and the one source that implies broader supply is an unsourced Substack. Brand IR names no cloth suppliers. So the shared-supply-chain exception does not apply and the mill penalty stands. Anchor stays at 4 rather than 4.5 because density/pill resistance of the reference cloth is claimed, not observed.",
+      "sources": [
+        "https://shop.brunellocucinelli.com/en-eg/women/ready-to-wear/coats-jackets/handcrafted-coat-252MD5329893C017.html",
+        "https://fashionunited.com/executive/report/brunello-cucinelli-buys-43-percent-stake-in-cashmere-supplier-cariaggi-lanificio/2022031646541",
+        "https://www.businessoffashion.com/news/luxury/chanel-and-brunello-cucinelli-to-take-stake-in-italian-yarn-manufacturer/",
+        "https://pamperherself.substack.com/p/cariaggi-cashemre-yarn-brunello-cucinellis",
+        "https://investor.brunellocucinelli.com/en/business-model/the-business-model"
+      ],
+      "red_team": "Current BC wool-blend coat siblings on Mytheresa US include 11% polyester (herringbone, $8,600) and 25% polyamide (alpaca blend, $7,500). They are not the reference, but BC's coat line is not uniformly pure natural fiber; the reference 90/10 is the cleaner composition."
+    },
+    "Construction": {
+      "score": 3.5,
+      "basis": "spec (brand claim), capped",
+      "anchor_before_cap": 4.5,
+      "gates": [
+        "Unverified-claim rule: hand work rests only on brand copy -> max 3.5"
+      ],
+      "evidence": "Down from 4.5. The anchor reading is still about 4.5 (brand states hand-crafted with hand-finished cloth; horn buttons; silk-blend half lining; double cloth, which normally needs hand-closed edges). Corroboration searched and not found: no teardown, no interior photos showing hand stitching, no owner report on BC women's coat construction, and no press describing how BC outerwear is sewn. Independent press (FashionNetwork, WWD, Mar 2024) confirms BC bought Sartoria Eugubina in Gubbio, a 70-person high-end tailoring workshop and existing BC supplier; that shows tailoring capability, not this coat's production. BC's own IR says manufacturing goes to about 400 independent workshops (mostly Umbria, all Italy), roughly 60% manual; that is a brand source and generic. So the cap applies on the rule as written. Note parity: Max Mara 101801 also sits at 3.5.",
+      "sources": [
+        "https://shop.brunellocucinelli.com/en-eg/women/ready-to-wear/coats-jackets/handcrafted-coat-252MD5329893C017.html",
+        "https://fr.fashionnetwork.com/news/premiumContent,1619496.html",
+        "https://www.pressreader.com/usa/wwd-digital-daily/20240329/281487871356809",
+        "https://investor.brunellocucinelli.com/en/business-model/the-business-model"
+      ]
+    },
+    "Durability": {
+      "score": 3.0,
+      "basis": "proxy (resale condition notes) + owner_report, anecdotal",
+      "evidence": "Thin, mixed, and from siblings. TRR: BC 100% virgin wool hooded short coat graded Good with moderate pilling throughout; BC 96/4 wool-cashmere hooded knee coat graded Very Good with only minor cuff discoloration (ages unknown for both). PurseForum: one owner of several BC outerwear pieces rates them above Max Mara overall but gives no wear duration for wool coats. No long-term (6+ month) report for a BC wool or wool-cashmere tailored coat found. n=3, so average anchor and low confidence. Previous null is defensible too; 3.0 is offered only because some resale evidence now exists.",
+      "review_sample": {
+        "sources": [
+          "TRR condition notes (2 wool coats)",
+          "PurseForum BC jacket thread"
+        ],
+        "n": 3,
+        "defect_mentions": {
+          "pilling": 1,
+          "discoloration": 1,
+          "seam_button_failure": 0,
+          "shape_loss": 0
+        },
+        "long_term_positive": 0,
+        "long_term_negative": 0
+      },
+      "sources": [
+        "https://www.therealreal.com/products/women/clothing/coats/brunello-cucinelli-virgin-wool-coat-xrb9e",
+        "https://www.therealreal.com/products/women/clothing/coats/brunello-cucinelli-wool-coat-xv0sr",
+        "https://forum.purseblog.com/threads/keep-or-not-brunello-jacket.1078585/",
+        "https://www.therealreal.com/designers/brunello-cucinelli/women/clothing/coats"
+      ]
+    }
+  },
+  "max_mara_parity": {
+    "recommendation": "Do not score them equally yet. Keep Max Mara 4.0 vs BC 3.5 on Cloth, but treat the gap as an evidence gap, not a quality finding: raise BC's anchor to 4.5 (Cloth 4.0) if a close-up of the reference double cloth shows density and surface comparable to the 101801 close-up.",
+    "reason": "Max Mara's extra half point rests on two things: a documented finishing process (NAP copy says the cloth is felted in 73 steps) and a close-up of the actual 101801 cloth showing a dense, even nap. BC has a documented cloth-structure premium of its own (a two-layer double cloth), which is an equivalent in kind and arguably more labor-intensive, so the process half of Max Mara's case is matched. The observation half is not: no close-up of the BC reference cloth was obtainable, and sibling close-ups are different cloths. Both processes rest on brand or retailer copy. Caveat on the Max Mara side: The Week attributes 73 to the coat's production stages overall, while NAP attributes it to felting, so the felting figure itself is not cleanly corroborated.",
+    "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/max-mara/clothing/long/madame-101801-icon-double-breasted-wool-and-cashmere-blend-coat/665933303132717",
+      "https://theweek.com/uk/89033/max-mara-a-glimpse-inside-the-iconic-brand-s-manufacture",
+      "https://shop.brunellocucinelli.com/en-eg/women/ready-to-wear/coats-jackets/handcrafted-coat-252MD5329893C017.html"
+    ]
+  },
+  "net_effect": "Construction 4.5 -> 3.5 (cap now applied correctly); Cloth 3.5 unchanged; Durability null -> 3.0 (low confidence); Refinement now rankable at 8.15 (was unrankable 8.3), confidence low. The missing-evidence penalty on Refinement is removed, but the Construction correction cuts the other way, so BC is unlikely to climb meaningfully from 6th on current evidence.",
+  "red_team": "BC coats appear at heavy markdowns (NAP BC bouclé coat 60% off; BC piece seen on The Outnet, now delisted) and TRR resale of BC coats around 9-21% of est. retail in this pass (e.g. $1,145 vs $5,500; $1,525 vs $17,600). These bear on desirability, not build quality. Brand copy says made in Solomeo, while BC's IR says production goes to about 400 external workshops; Made in Italy holds, but 'Solomeo' is the design/HQ origin rather than necessarily the sewing location.",
+  "access_notes": "BC brand pages: en-us redirects to New Arrivals, en-ch returns 404; only the en-eg page renders (text only, no images). TRR and Mytheresa readable in browser only; curl blocked by proxy (403). No CAPTCHA encountered.",
+  "searches_used": 10
+}

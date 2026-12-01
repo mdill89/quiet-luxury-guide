@@ -1,0 +1,984 @@
+{
+ "meta": {
+  "date": "2026-11-30",
+  "method": "Triangulated Lyst Q3-26 brand/product ranking, The RealReal 2026 resale report and Rebag/RetailBoss retention data, editor roundups (Who What Wear, Marie Claire, W, PureWow, HerWorld, luxe.digital) and expert canon. Entries citing 'expert canon (reviewer knowledge...)' were not web-verified this pass.",
+  "pending_suggested_additions_treated_as_included": true
+ },
+ "categories": {
+  "cashmere_knit": {
+   "add": [
+    {
+     "brand": "Ralph Lauren (Collection / Polo)",
+     "why": "Cable-knit cashmere crew is a category icon; Ralph Lauren is #8 on Lyst Q3-26. Missing a top-10 demand brand with an iconic knit.",
+     "signals": [
+      "market demand",
+      "editorial canon"
+     ],
+     "tier": "luxury / premium",
+     "suggested_reference_item": "Polo Ralph Lauren Cable-Knit Cashmere Sweater (crew)",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    {
+     "brand": "Malo",
+     "why": "Italian cashmere specialist (Florence/Campi Bisenzio), long a mill-level quality benchmark alongside Loro Piana and Cucinelli. Experts would expect it in a quality matrix.",
+     "signals": [
+      "expert canon"
+     ],
+     "tier": "ultra-luxury",
+     "suggested_reference_item": "Malo cashmere crewneck",
+     "sources": [
+      "expert canon (reviewer knowledge, not web-verified this pass)"
+     ]
+    },
+    {
+     "brand": "Pringle of Scotland",
+     "why": "Hawick heritage knitter, one of the original Scottish cashmere benchmarks. Completes the Scottish set with Johnstons, Barrie and William Lockie.",
+     "signals": [
+      "expert canon",
+      "editorial canon"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Pringle of Scotland classic cashmere crew",
+     "sources": [
+      "expert canon (reviewer knowledge, not web-verified this pass)"
+     ]
+    },
+    {
+     "brand": "Allude",
+     "why": "German cashmere label stocked as a core cashmere line at Net-a-Porter and Mytheresa. Fills the luxury tier between Extreme Cashmere and Max Mara.",
+     "signals": [
+      "market demand (retailer assortment)",
+      "expert canon"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Allude cashmere crewneck",
+     "sources": [
+      "expert canon (reviewer knowledge, not web-verified this pass)"
+     ]
+    },
+    {
+     "brand": "Reformation",
+     "why": "Fantino cashmere crew recurs in editor value lists. Strong mass-premium demand.",
+     "signals": [
+      "editorial canon",
+      "market demand"
+     ],
+     "tier": "premium / contemporary",
+     "suggested_reference_item": "Reformation Fantino Cashmere Sweater",
+     "sources": [
+      "https://www.purewow.com/fashion/best-cashmere-sweaters"
+     ]
+    },
+    {
+     "brand": "Banana Republic",
+     "why": "Recurring editor value pick. Adds a mainstream mid-price anchor next to J.Crew.",
+     "signals": [
+      "editorial canon"
+     ],
+     "tier": "value-quality",
+     "suggested_reference_item": "Banana Republic Lightweight Cashmere Crew-Neck Sweater",
+     "sources": [
+      "https://www.purewow.com/fashion/best-cashmere-sweaters"
+     ]
+    }
+   ],
+   "remove": [
+    {
+     "brand": "Miu Miu (planned)",
+     "why": "Low priority, not a removal. It is a demand brand, not a cashmere benchmark, and some of its crews are blends, so confirm the reference item is 100% cashmere."
+    }
+   ],
+   "tier_gaps": "Value tier is well covered (Quince, Uniqlo, Everlane, Naadam, J.Crew). Scottish/Italian specialists are thin without Malo and Pringle. Luxury specialist labels between $600 and $1,200 (Allude) are missing."
+  },
+  "tees_and_tops": {
+   "add": [
+    {
+     "brand": "Éterne",
+     "why": "LA premium-basics label named by both W Magazine and Who What Wear as an editor go-to tee.",
+     "signals": [
+      "editorial canon x2",
+      "market demand"
+     ],
+     "tier": "premium / contemporary",
+     "suggested_reference_item": "Éterne Fitted Crewneck T-Shirt",
+     "sources": [
+      "https://www.wmagazine.com/fashion/best-white-t-shirts-editor-picks",
+      "https://whowhatwear.com/best-t-shirts-for-women"
+     ]
+    },
+    {
+     "brand": "Skims",
+     "why": "Its cotton jersey tees are in multiple editor lists and sell at mass scale. Missing a demand leader.",
+     "signals": [
+      "editorial canon x2",
+      "market demand"
+     ],
+     "tier": "premium / contemporary",
+     "suggested_reference_item": "Skims Cotton Jersey T-Shirt",
+     "sources": [
+      "https://www.wmagazine.com/fashion/best-white-t-shirts-editor-picks",
+      "https://whowhatwear.com/best-t-shirts-for-women"
+     ]
+    },
+    {
+     "brand": "Jil Sander",
+     "why": "Jil Sander+ 3-pack tee is the luxury-minimalist cult tee and a fit/fabric benchmark at luxury price.",
+     "signals": [
+      "expert canon",
+      "editorial canon"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Jil Sander+ Organic Cotton T-Shirt (3-pack)",
+     "sources": [
+      "expert canon (reviewer knowledge, not web-verified this pass)"
+     ]
+    },
+    {
+     "brand": "Madewell",
+     "why": "Vintage Tee recurs in editor lists. Volume value brand.",
+     "signals": [
+      "editorial canon x2"
+     ],
+     "tier": "value-quality",
+     "suggested_reference_item": "Madewell Northside Vintage Tee",
+     "sources": [
+      "https://www.wmagazine.com/fashion/best-white-t-shirts-editor-picks",
+      "https://whowhatwear.com/best-t-shirts-for-women"
+     ]
+    },
+    {
+     "brand": "Petit Bateau",
+     "why": "French heritage cotton tee, an editor perennial for decades. Value-quality benchmark.",
+     "signals": [
+      "expert canon",
+      "editorial canon"
+     ],
+     "tier": "value-quality",
+     "suggested_reference_item": "Petit Bateau women's crew neck cotton tee",
+     "sources": [
+      "expert canon (reviewer knowledge, not web-verified this pass)"
+     ]
+    },
+    {
+     "brand": "Kule",
+     "why": "W Magazine pick. The Modern Tee is a cult NYC basic.",
+     "signals": [
+      "editorial canon"
+     ],
+     "tier": "premium / contemporary",
+     "suggested_reference_item": "Kule The Modern T-Shirt",
+     "sources": [
+      "https://www.wmagazine.com/fashion/best-white-t-shirts-editor-picks"
+     ]
+    },
+    {
+     "brand": "Gap",
+     "why": "Modern Crewneck tee is a Who What Wear top pick. Mass value anchor alongside Uniqlo.",
+     "signals": [
+      "editorial canon",
+      "market demand"
+     ],
+     "tier": "value-quality",
+     "suggested_reference_item": "Gap Modern Crewneck T-Shirt",
+     "sources": [
+      "https://whowhatwear.com/best-t-shirts-for-women"
+     ]
+    }
+   ],
+   "remove": [
+    {
+     "brand": "Frame",
+     "why": "The reference is a V-neck with no plain core crew, so it does not compare like-for-like. Swap to a crew tee (e.g. Le Mid Rise crew) or drop."
+    }
+   ],
+   "tier_gaps": "Ultra-luxury and luxury are covered (Loro Piana, Cucinelli, The Row, Khaite). Luxury designer-house tees (Jil Sander) are missing. Contemporary is under-represented relative to market demand (Éterne, Skims, Kule)."
+  },
+  "trousers": {
+   "add": [
+    {
+     "brand": "Victoria Beckham",
+     "why": "Tailoring-led luxury house, named in Who What Wear's designer-trousers investment piece. Experts treat it as a reference for women's trousers.",
+     "signals": [
+      "editorial canon",
+      "expert canon"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Victoria Beckham Wide-Leg Trouser (wool)",
+     "sources": [
+      "https://whowhatwear.com/best-designer-trousers"
+     ]
+    },
+    {
+     "brand": "Reiss",
+     "why": "UK premium tailoring staple (Who What Wear). Fills the gap between Theory and Massimo Dutti.",
+     "signals": [
+      "editorial canon",
+      "market demand"
+     ],
+     "tier": "premium / contemporary",
+     "suggested_reference_item": "Reiss tailored wool wide-leg trouser",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/pants-trousers/best-tailored-trousers-for-women"
+     ]
+    },
+    {
+     "brand": "ME+EM",
+     "why": "Recurs in Who What Wear trouser and coat lists. Fast-growing premium tailoring.",
+     "signals": [
+      "editorial canon x2"
+     ],
+     "tier": "premium / contemporary",
+     "suggested_reference_item": "ME+EM Pleated Balloon Trouser / wool tailored trouser",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/pants-trousers/best-tailored-trousers-for-women",
+      "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats"
+     ]
+    },
+    {
+     "brand": "Reformation",
+     "why": "Mason Pant is a high-demand editor pick.",
+     "signals": [
+      "editorial canon",
+      "market demand"
+     ],
+     "tier": "premium / contemporary",
+     "suggested_reference_item": "Reformation Mason Pant",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/pants-trousers/best-tailored-trousers-for-women"
+     ]
+    },
+    {
+     "brand": "Stella McCartney",
+     "why": "Savile Row-trained tailoring heritage, in Who What Wear's designer-trousers piece.",
+     "signals": [
+      "editorial canon",
+      "expert canon"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Stella McCartney wide-leg wool trousers",
+     "sources": [
+      "https://whowhatwear.com/best-designer-trousers"
+     ]
+    },
+    {
+     "brand": "Bottega Veneta",
+     "why": "Lyst #11, named in Who What Wear's designer-trousers intro. Luxury-house peer to the planned Prada, Celine and Saint Laurent.",
+     "signals": [
+      "market demand",
+      "editorial canon"
+     ],
+     "tier": "ultra-luxury",
+     "suggested_reference_item": "Bottega Veneta high-rise wide-leg wool trousers",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://whowhatwear.com/best-designer-trousers"
+     ]
+    },
+    {
+     "brand": "Zara",
+     "why": "Most-cited fast-fashion trouser in editor lists. Value floor below COS and Mango.",
+     "signals": [
+      "editorial canon",
+      "market demand"
+     ],
+     "tier": "value-quality",
+     "suggested_reference_item": "Zara ZW Collection darted trousers",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/pants-trousers/best-tailored-trousers-for-women"
+     ]
+    }
+   ],
+   "remove": [
+    {
+     "brand": "Giuliva Heritage (duplicate)",
+     "why": "Appears both as a brand entry and in suggested_additions. Dedupe."
+    },
+    {
+     "brand": "Ralph Lauren Collection (duplicate)",
+     "why": "Same duplication. Dedupe."
+    }
+   ],
+   "tier_gaps": "Value tier is thin, with only COS and Massimo Dutti below $200. Add Zara and optionally Uniqlo. UK premium tailoring (Reiss, ME+EM) is absent."
+  },
+  "denim": {
+   "add": [
+    {
+     "brand": "Rag & Bone",
+     "why": "Long-standing NYC premium denim staple. Recurs in denim-brand guides and is a department-store core.",
+     "signals": [
+      "editorial canon",
+      "market demand"
+     ],
+     "tier": "premium / contemporary",
+     "suggested_reference_item": "Rag & Bone Featherweight Logan / Miramar wide-leg (or a rigid straight)",
+     "sources": [
+      "expert canon (reviewer knowledge, not web-verified this pass)"
+     ]
+    },
+    {
+     "brand": "Paige",
+     "why": "Nordstrom/Saks denim-wall anchor. Fills a premium-stretch archetype absent from the list.",
+     "signals": [
+      "market demand",
+      "editorial canon"
+     ],
+     "tier": "premium / contemporary",
+     "suggested_reference_item": "Paige Sarah Straight",
+     "sources": [
+      "expert canon (reviewer knowledge, not web-verified this pass)"
+     ]
+    },
+    {
+     "brand": "Brunello Cucinelli",
+     "why": "Ultra-luxury peer to Loro Piana and The Row in jeans. Uses Japanese/Italian denim.",
+     "signals": [
+      "expert canon",
+      "market demand"
+     ],
+     "tier": "ultra-luxury",
+     "suggested_reference_item": "Brunello Cucinelli straight-leg jeans",
+     "sources": [
+      "expert canon (reviewer knowledge, not web-verified this pass)"
+     ]
+    },
+    {
+     "brand": "Everlane",
+     "why": "Way-High / Curvy '90s Cheeky jeans are a recurring editor value pick. Second value anchor beside Madewell.",
+     "signals": [
+      "editorial canon"
+     ],
+     "tier": "value-quality",
+     "suggested_reference_item": "Everlane The '90s Cheeky Jean",
+     "sources": [
+      "expert canon (reviewer knowledge, not web-verified this pass)"
+     ]
+    },
+    {
+     "brand": "Gap",
+     "why": "Mass value staple, with heavy editorial coverage of 90s Loose / Stride jeans. Value floor.",
+     "signals": [
+      "market demand",
+      "editorial canon"
+     ],
+     "tier": "value-quality",
+     "suggested_reference_item": "Gap High Rise '90s Loose Jean",
+     "sources": [
+      "expert canon (reviewer knowledge, not web-verified this pass)"
+     ]
+    },
+    {
+     "brand": "Good American",
+     "why": "Nordstrom best-seller tier. Named in Grazia's investment-jeans guide.",
+     "signals": [
+      "market demand",
+      "editorial canon"
+     ],
+     "tier": "premium / contemporary",
+     "suggested_reference_item": "Good American Good '90s Jean",
+     "sources": [
+      "https://graziamagazine.com/us/articles/best-jeans-for-women-to-invest-in/"
+     ]
+    },
+    {
+     "brand": "Moussy Vintage",
+     "why": "Japanese-made women's denim that enthusiasts treat as a fabric/wash benchmark. Covers the women's selvedge/Japanese gap better than Iron Heart.",
+     "signals": [
+      "expert canon"
+     ],
+     "tier": "luxury / premium",
+     "suggested_reference_item": "Moussy Vintage straight jean",
+     "sources": [
+      "expert canon (reviewer knowledge, not web-verified this pass)"
+     ]
+    },
+    {
+     "brand": "Saint Laurent",
+     "why": "Luxury designer jean with strong demand (Lyst top 5). Peer to the pending Celine.",
+     "signals": [
+      "market demand"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Saint Laurent straight jean (rigid)",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    }
+   ],
+   "remove": [
+    {
+     "brand": "Iron Heart",
+     "why": "Its 21oz men's/unisex slim cut is not a women's reference item and distorts the matrix. Replace it with Levi's Made in Japan, RRL women's or Moussy Vintage for the selvedge benchmark."
+    }
+   ],
+   "tier_gaps": "Ultra-luxury rests on Loro Piana and The Row, with Celine pending; add Brunello. The premium-stretch archetype (Paige, Good American) is missing even though it leads department-store sales. The value tier has only Levi's, Madewell and Abercrombie."
+  },
+  "coats": {
+   "add": [
+    {
+     "brand": "Joseph",
+     "why": "Named twice by Who What Wear (Franco coat, Double Face Cashmere Walmer). A core outerwear house at Net-a-Porter.",
+     "signals": [
+      "editorial canon x2",
+      "market demand"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Joseph Double Face Cashmere Walmer Coat",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats",
+      "https://www.whowhatwear.com/designer-coats-to-invest-in"
+     ]
+    },
+    {
+     "brand": "Acne Studios",
+     "why": "Double-breasted belted coat is a recurring investment pick.",
+     "signals": [
+      "editorial canon",
+      "market demand"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Acne Studios double-breasted belted wool coat",
+     "sources": [
+      "https://www.whowhatwear.com/designer-coats-to-invest-in"
+     ]
+    },
+    {
+     "brand": "COS",
+     "why": "Double-faced wool coat is the #1 pick in Who What Wear's long-coat roundup. COS also sells the #2 Lyst Q3-26 product, a bag, which shows brand heat.",
+     "signals": [
+      "editorial canon",
+      "market demand"
+     ],
+     "tier": "value-quality",
+     "suggested_reference_item": "COS Double-Faced Wool Long Coat",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    {
+     "brand": "The Frankie Shop",
+     "why": "Gaia coat appears twice in Who What Wear's long-coat list.",
+     "signals": [
+      "editorial canon",
+      "market demand"
+     ],
+     "tier": "premium / contemporary",
+     "suggested_reference_item": "The Frankie Shop Gaia Oversized Double-breasted Coat",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats"
+     ]
+    },
+    {
+     "brand": "Ralph Lauren Collection",
+     "why": "Lyst #8. Camel polo coat is a category icon.",
+     "signals": [
+      "market demand",
+      "expert canon"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Ralph Lauren Collection camel cashmere polo coat",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    {
+     "brand": "Fleurette",
+     "why": "US cashmere coat specialist that enthusiasts cite as a construction/fabric benchmark at below-designer price.",
+     "signals": [
+      "expert canon"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Fleurette double-face cashmere wrap coat",
+     "sources": [
+      "expert canon (reviewer knowledge, not web-verified this pass)"
+     ]
+    },
+    {
+     "brand": "Zara",
+     "why": "Mass value floor that appears repeatedly in editor coat lists.",
+     "signals": [
+      "editorial canon",
+      "market demand"
+     ],
+     "tier": "value-quality",
+     "suggested_reference_item": "Zara long wool coat with high neck",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats"
+     ]
+    },
+    {
+     "brand": "Stella McCartney",
+     "why": "Iconic Stella Belted coat is an editor pick. Luxury tailoring reference.",
+     "signals": [
+      "editorial canon"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Stella McCartney Iconic Stella belted wool coat",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats"
+     ]
+    }
+   ],
+   "remove": [],
+   "tier_gaps": "Well covered from ultra-luxury to value. The missing pieces are London/Paris contemporary-luxury outerwear houses (Joseph, Acne) and a camel polo-coat archetype (Ralph Lauren)."
+  },
+  "handbags": {
+   "add": [
+    {
+     "brand": "Dior",
+     "why": "Lady Dior and Saddle are icons. Lyst #6, and Dior archive searches on The RealReal are up 158% under Jonathan Anderson. A top-10 house is missing.",
+     "signals": [
+      "market demand",
+      "resale",
+      "editorial canon"
+     ],
+     "tier": "ultra-luxury",
+     "suggested_reference_item": "Lady Dior Medium (lambskin cannage)",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://fashionunited.com/news/business/luxury-resale-market-outpaces-primary-market-driven-by-gen-z-and-millennials/2026082574247"
+     ]
+    },
+    {
+     "brand": "Miu Miu",
+     "why": "Lyst #3, #4 most-searched on The RealReal, and Wander/Arcadie searches up about 190%.",
+     "signals": [
+      "market demand",
+      "resale"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Miu Miu Wander matelassé hobo / Arcadie",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://fashionunited.com/news/business/luxury-resale-market-outpaces-primary-market-driven-by-gen-z-and-millennials/2026082574247",
+      "https://retailboss.co/top-10-designer-handbag-brands-consumer-demand-resale-value-2026/"
+     ]
+    },
+    {
+     "brand": "Fendi",
+     "why": "Baguette resale price rose about 10x since 2016. A canonical icon bag.",
+     "signals": [
+      "resale",
+      "editorial canon"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Fendi Baguette (leather)",
+     "sources": [
+      "https://fashionunited.com/news/business/luxury-resale-market-outpaces-primary-market-driven-by-gen-z-and-millennials/2026082574247"
+     ]
+    },
+    {
+     "brand": "Ferragamo",
+     "why": "Hug bag is a named RealReal 'next it bag', with searches up 355% QoQ. Brand is already used in other categories.",
+     "signals": [
+      "resale",
+      "market demand"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Ferragamo Hug (medium)",
+     "sources": [
+      "https://fashionunited.com/news/fashion/the-next-it-bags-according-to-resale-shoppers/2026082574253"
+     ]
+    },
+    {
+     "brand": "Balenciaga",
+     "why": "Rodeo is Lyst's #8 product in Q3-26, and Balenciaga is in The RealReal's top-10 searches.",
+     "signals": [
+      "market demand",
+      "resale"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Balenciaga Rodeo (medium)",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://fashionunited.com/news/business/luxury-resale-market-outpaces-primary-market-driven-by-gen-z-and-millennials/2026082574247",
+      "https://fashionunited.com/news/fashion/the-next-it-bags-according-to-resale-shoppers/2026082574253"
+     ]
+    },
+    {
+     "brand": "Chloé",
+     "why": "Lyst #9. Paddington/Marcie revival.",
+     "signals": [
+      "market demand",
+      "editorial canon"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Chloé Paddington / Marcie",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    {
+     "brand": "Phoebe Philo",
+     "why": "Gig is a named RealReal 'next it bag'. Peak Sunglasses is Lyst's #6 product.",
+     "signals": [
+      "resale",
+      "market demand"
+     ],
+     "tier": "ultra-luxury",
+     "suggested_reference_item": "Phoebe Philo Gig",
+     "sources": [
+      "https://fashionunited.com/news/fashion/the-next-it-bags-according-to-resale-shoppers/2026082574253",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    {
+     "brand": "Alaïa",
+     "why": "Le Teckel is an it-bag in RealReal coverage. Already planned in heels.",
+     "signals": [
+      "resale",
+      "editorial canon"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Alaïa Le Teckel",
+     "sources": [
+      "https://fashionunited.com/news/fashion/the-next-it-bags-according-to-resale-shoppers/2026082574253"
+     ]
+    }
+   ],
+   "remove": [
+    {
+     "brand": "Goyard (pending)",
+     "why": "Keep as a resale benchmark, but the coated-canvas body is not a like-for-like leather comparison. Use the Saigon (leather) as the reference or flag the canvas."
+    }
+   ],
+   "tier_gaps": "Ultra-luxury and luxury lack Dior, Miu Miu and Fendi, the clearest misses in the whole audit. Contemporary/value is well covered (Polène, Strathberry, Coach, Longchamp, Cuyana)."
+  },
+  "flats_loafers": {
+   "add": [
+    {
+     "brand": "Alaïa",
+     "why": "Mesh/crystal ballet flats are the defining luxury flat of 2024-26 and appear in every designer-flats list.",
+     "signals": [
+      "editorial canon",
+      "market demand",
+      "resale"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Alaïa Ballet Flat in leather (or mesh)",
+     "sources": [
+      "https://www.herworld.com/style/fashion/best-designer-flats-quiet-luxury"
+     ]
+    },
+    {
+     "brand": "Repetto",
+     "why": "Paris ballet-flat maker (Cendrillon, BB). The construction benchmark for ballet flats.",
+     "signals": [
+      "expert canon",
+      "editorial canon"
+     ],
+     "tier": "premium",
+     "suggested_reference_item": "Repetto Cendrillon ballerina",
+     "sources": [
+      "expert canon (reviewer knowledge, not web-verified this pass)"
+     ]
+    },
+    {
+     "brand": "J.M. Weston",
+     "why": "Limoges maker. The 180 Moccasin is a Goodyear-welted loafer benchmark, offered in women's sizes.",
+     "signals": [
+      "expert canon"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "J.M. Weston 180 Moccasin",
+     "sources": [
+      "expert canon (reviewer knowledge, not web-verified this pass)"
+     ]
+    },
+    {
+     "brand": "Khaite",
+     "why": "Marcy ballerina is in designer-flats lists, and Khaite is new to Lyst's top 20 (#20).",
+     "signals": [
+      "editorial canon",
+      "market demand"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Khaite Marcy leather ballet flat",
+     "sources": [
+      "https://www.herworld.com/style/fashion/best-designer-flats-quiet-luxury",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    {
+     "brand": "Roger Vivier",
+     "why": "Belle Vivier / buckle flats are canonical luxury flats.",
+     "signals": [
+      "editorial canon",
+      "expert canon"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Roger Vivier Belle Vivier ballerina",
+     "sources": [
+      "https://www.herworld.com/style/fashion/best-designer-flats-quiet-luxury"
+     ]
+    },
+    {
+     "brand": "Manolo Blahnik",
+     "why": "Maysale flat is a cult item.",
+     "signals": [
+      "editorial canon"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Manolo Blahnik Maysale flat",
+     "sources": [
+      "https://www.herworld.com/style/fashion/best-designer-flats-quiet-luxury"
+     ]
+    },
+    {
+     "brand": "G.H. Bass",
+     "why": "Weejuns are the original penny loafer. Value heritage anchor below Sam Edelman in quality and heritage.",
+     "signals": [
+      "expert canon",
+      "editorial canon"
+     ],
+     "tier": "value-quality",
+     "suggested_reference_item": "G.H. Bass Whitney Weejuns",
+     "sources": [
+      "expert canon (reviewer knowledge, not web-verified this pass)"
+     ]
+    },
+    {
+     "brand": "Valentino Garavani",
+     "why": "Rockstud flats appear in designer-flats lists. Lower priority.",
+     "signals": [
+      "editorial canon"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Valentino Rockstud ballet flat",
+     "sources": [
+      "https://www.herworld.com/style/fashion/best-designer-flats-quiet-luxury"
+     ]
+    }
+   ],
+   "remove": [
+    {
+     "brand": "Aurelien or Skolyx (pending)",
+     "why": "Men's-focused DTC loafer brands with weak women's presence and only a single source. Drop unless a women's reference exists."
+    }
+   ],
+   "tier_gaps": "Ballet flats are under-represented relative to loafers: no Repetto, no Alaïa. Goodyear loafer benchmarks lack the French maker (Weston)."
+  },
+  "heels": {
+   "add": [
+    {
+     "brand": "Maison Margiela",
+     "why": "Tabi heels are a named 2026 It-heel. Strong resale and editorial presence.",
+     "signals": [
+      "editorial canon",
+      "market demand"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Maison Margiela Tabi pump",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/shopping/luxury/designer-it-heels-spring-2026"
+     ]
+    },
+    {
+     "brand": "Miu Miu",
+     "why": "Lyst #3 brand, with core slingbacks/pumps. Planned in flats but not in heels.",
+     "signals": [
+      "market demand"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Miu Miu leather slingback pump",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    {
+     "brand": "Amina Muaddi",
+     "why": "Martini-glass heel is a defining contemporary-luxury heel and frequent Lyst product.",
+     "signals": [
+      "market demand",
+      "editorial canon"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Amina Muaddi Gilda / Begum pump",
+     "sources": [
+      "expert canon (reviewer knowledge, not web-verified this pass)"
+     ]
+    },
+    {
+     "brand": "Paris Texas",
+     "why": "Contemporary-luxury heel and boot brand, named in Marie Claire's boot-brand list. Bridges Aeyde and Aquazzura.",
+     "signals": [
+      "editorial canon",
+      "market demand"
+     ],
+     "tier": "premium / contemporary",
+     "suggested_reference_item": "Paris Texas Lidia / Holly pump",
+     "sources": [
+      "https://www.marieclaire.com/fashion/g29716633/best-boot-brands-women/"
+     ]
+    },
+    {
+     "brand": "Schutz",
+     "why": "Nordstrom contemporary staple, named in Marie Claire's boot-brand list. Fills the $100-200 tier above Steve Madden.",
+     "signals": [
+      "market demand",
+      "editorial canon"
+     ],
+     "tier": "premium / value",
+     "suggested_reference_item": "Schutz Lou pump / Cendi sandal",
+     "sources": [
+      "https://www.marieclaire.com/fashion/g29716633/best-boot-brands-women/"
+     ]
+    },
+    {
+     "brand": "Loewe",
+     "why": "Toy pump / comic heels are a recurring designer-heel story. Lyst #17.",
+     "signals": [
+      "market demand"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Loewe Toy pump",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    {
+     "brand": "Reformation",
+     "why": "Inez pump is an editor wishlist heel and a value-contemporary reference.",
+     "signals": [
+      "editorial canon"
+     ],
+     "tier": "premium / contemporary",
+     "suggested_reference_item": "Reformation Inez Pump",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/shopping/reformation-inez-pump"
+     ]
+    }
+   ],
+   "remove": [
+    {
+     "brand": "Brunello Cucinelli (planned)",
+     "why": "Weak heel credentials, not a category player. Keep only if a classic pump exists; otherwise drop."
+    },
+    {
+     "brand": "heels.json suggested_additions",
+     "why": "Data bug: the file's suggested_additions is a copy of the flats_loafers list (Crockett & Jones, Chanel flat, Aurelien/Skolyx). Clear it."
+    }
+   ],
+   "tier_gaps": "Well spanned once planned brands land. Contemporary $150-$400 is thin (only Larroudé, Sam Edelman, Steve Madden). Paris Texas, Schutz and Reformation fill it."
+  },
+  "boots": {
+   "add": [
+    {
+     "brand": "Aeyde",
+     "why": "Neil and other ankle boots are in ankle-boot roundups. A leading DTC Italian-made contemporary boot.",
+     "signals": [
+      "editorial canon",
+      "market demand"
+     ],
+     "tier": "premium / contemporary",
+     "suggested_reference_item": "Aeyde Neil ankle boot",
+     "sources": [
+      "https://luxe.digital/style/best-ankle-boots-women/"
+     ]
+    },
+    {
+     "brand": "Paris Texas",
+     "why": "In Marie Claire's boot-brand list. Nina ankle and Lavinia knee boots are cult items.",
+     "signals": [
+      "editorial canon",
+      "market demand"
+     ],
+     "tier": "premium / contemporary",
+     "suggested_reference_item": "Paris Texas Nina leather ankle boot",
+     "sources": [
+      "https://www.marieclaire.com/fashion/g29716633/best-boot-brands-women/"
+     ]
+    },
+    {
+     "brand": "By Far",
+     "why": "Named in both Marie Claire and luxe.digital boot lists.",
+     "signals": [
+      "editorial canon x2"
+     ],
+     "tier": "premium / contemporary",
+     "suggested_reference_item": "By Far Este / Colette ankle boot",
+     "sources": [
+      "https://www.marieclaire.com/fashion/g29716633/best-boot-brands-women/",
+      "https://luxe.digital/style/best-ankle-boots-women/"
+     ]
+    },
+    {
+     "brand": "Toteme",
+     "why": "Western/Chelsea and block-heel boots are best-sellers for the quiet-luxury customer. Brand is already in five categories.",
+     "signals": [
+      "market demand",
+      "editorial canon"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Toteme Chelsea boot (or Western boot)",
+     "sources": [
+      "expert canon (reviewer knowledge, not web-verified this pass)"
+     ]
+    },
+    {
+     "brand": "Larroudé",
+     "why": "Named in Marie Claire's boot-brand list (Kate knee boot). Already planned in heels.",
+     "signals": [
+      "editorial canon"
+     ],
+     "tier": "premium / contemporary",
+     "suggested_reference_item": "Larroudé Kate knee-high boot",
+     "sources": [
+      "https://www.marieclaire.com/fashion/g29716633/best-boot-brands-women/"
+     ]
+    },
+    {
+     "brand": "Christian Louboutin",
+     "why": "Eloise and other ankle boots in luxury roundups. Lyst-level demand house.",
+     "signals": [
+      "editorial canon",
+      "market demand"
+     ],
+     "tier": "luxury",
+     "suggested_reference_item": "Christian Louboutin Eloise ankle boot",
+     "sources": [
+      "https://luxe.digital/style/best-ankle-boots-women/"
+     ]
+    },
+    {
+     "brand": "Vince",
+     "why": "Nordstrom/department-store Chelsea and ankle boot staple. Accessible-premium anchor.",
+     "signals": [
+      "market demand"
+     ],
+     "tier": "premium / contemporary",
+     "suggested_reference_item": "Vince leather Chelsea boot",
+     "sources": [
+      "expert canon (reviewer knowledge, not web-verified this pass)"
+     ]
+    },
+    {
+     "brand": "Clarks",
+     "why": "Desert boot is a heritage value benchmark (in Marie Claire's list as the Wallabee).",
+     "signals": [
+      "editorial canon",
+      "expert canon"
+     ],
+     "tier": "value-quality",
+     "suggested_reference_item": "Clarks Originals Desert Boot (women's)",
+     "sources": [
+      "https://www.marieclaire.com/fashion/g29716633/best-boot-brands-women/"
+     ]
+    }
+   ],
+   "remove": [
+    {
+     "brand": "Tricker's",
+     "why": "Women's range is thin and mostly unisex/men's lasts. Keep only if a women's ankle boot is available at US retail; Crockett & Jones women's covers Northampton."
+    },
+    {
+     "brand": "Thursday",
+     "why": "Keep, but confirm the women's line (Duchess Chelsea) rather than the men's."
+    }
+   ],
+   "tier_gaps": "Heritage welted (R.M. Williams, Paraboot, C&J) and ultra-luxury are strong. Contemporary $300-700 fashion boots (Aeyde, Paris Texas, By Far, Toteme) are entirely missing. Value has Blundstone, Dr. Martens and Sam Edelman; Clarks adds a heritage desert boot."
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "coats": {
+  "brands": {
+   "Loewe": {
+    "tier": "no consensus",
+    "reason": "Editors feature it for statement pieces like brushed mohair check coats, but it is absent from editor and owner lists of benchmark coat makers. No owner durability or resale evidence found.",
+    "sources": [
+     "https://sheerluxe.com/ultraluxe/ladies-designer-coats",
+     "https://www.whowhatwear.com/best-designer-coats"
+    ]
+   },
+   "Phoebe Philo": {
+    "tier": "no consensus",
+    "reason": "Too new for a track record. One editor praises the cut and weight of a $5,600 coat; a forum poster who handled the line called a shearling coat cheap-feeling. Sources are thin and split.",
+    "sources": [
+     "https://thefashionography.com/fashion/editors-picks/phoebe-philos-sharp-shoulder-coat-is-worth-the-hype/",
+     "https://forum.purseblog.com/threads/phoebe-philo-is-launching-her-own-brand-backed-by-lvmh.1044176/page-12"
+    ]
+   },
+   "Hermès": {
+    "tier": "no consensus",
+    "reason": "Uses 100% double-faced cashmere, but several Hermès owners report their cashmere coats pill or fuzz while their knits hold up. Not named on editor coat-brand lists. Evidence thin and mixed.",
+    "sources": [
+     "https://forum.purseblog.com/threads/do-you-feel-that-the-disparity-in-quality-is-not-noticeable.1069309",
+     "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-427",
+     "https://www.hermes.com/us/en/product/cashmere-coat-with-shawl-collar-H6H0113DA0234/"
+    ]
+   }
+  }
+ },
+ "trousers": {
+  "brands": {
+   "Phoebe Philo": {
+    "tier": "no consensus",
+    "reason": "The debut zip trousers were widely praised by reviewers for design, but sizing stops at US 12 and no owner evidence on fabric or wear exists. One forum poster found the line's quality unimpressive.",
+    "sources": [
+     "https://amyodell.substack.com/p/heads-explode-over-phoebe-philos",
+     "https://forum.purseblog.com/threads/phoebe-philo-is-launching-her-own-brand-backed-by-lvmh.1044176/page-12"
+    ]
+   },
+   "Hermès": {
+    "tier": "no consensus",
+    "reason": "Uses good cloths (wool flannel, wool and silk), but some styles are scuba wool with polyamide. No editor or owner verdict on Hermès trousers was found; owner RTW threads discuss fit only.",
+    "sources": [
+     "https://www.hermes.com/us/en/product/saint-germain-fitted-wool-pants-H665020H281/",
+     "https://www.hermes.com/us/en/product/high-waisted-pants-H6E0416DG02/",
+     "https://forum.purseblog.com/threads/hermes-rtw.920133/page-113"
+    ]
+   }
+  }
+ },
+ "cashmere_knit": {
+  "brands": {
+   "Loewe": {
+    "tier": "no consensus",
+    "reason": "Design-led knits, often mohair or wool blends rather than pure cashmere. No owner, tester or knitwear-writer evidence on fibre grade, pilling or wear was found.",
+    "sources": [
+     "https://www.net-a-porter.com/en-au/shop/product/loewe/clothing/round-neck/plus-luis-wain-knitted-wool-blend-sweater/46376663162958433"
+    ]
+   },
+   "Phoebe Philo": {
+    "tier": "no consensus",
+    "reason": "Knitwear coverage is limited to launch pricing (about $1,100 sweaters). No owner or tester evidence on fibre, pilling or wear.",
+    "sources": [
+     "https://amyodell.substack.com/p/heads-explode-over-phoebe-philos"
+    ]
+   },
+   "Burberry": {
+    "tier": "no consensus",
+    "reason": "Its cashmere scarves are woven in a Scottish mill and well regarded, but no owner or tester verdict on its knitwear was found, and the range includes cashmere blends.",
+    "sources": [
+     "https://wallpaper.com/fashion/burberry-cashmere-scarf",
+     "https://in.burberry.com/cashmere-blend-sweater-p81058271"
+    ]
+   }
+  }
+ }
+}

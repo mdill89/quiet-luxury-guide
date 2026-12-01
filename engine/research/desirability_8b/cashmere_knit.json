@@ -1,0 +1,1598 @@
+{
+ "category": "cashmere_knit",
+ "checked_date": "2026-11-30",
+ "method": "Step 8b REVISION weights: resale 25, demand incl. hype 25, insider 20, full-price 15, taste 15. score is null where resale is null (no reweighting; pipeline imputes). score_excl_resale_normalized = the four non-resale components reweighted to 0-10, for ranking only. Full-price evidence is brand-level unless stated: presence in The Outnet women's designer A-Z, Mytheresa women's sale designer facet (all categories and bags), and Woodbury Common Premium Outlets store directory, all checked 2026-11-30 during Black Friday/Cyber Monday, plus markdown notes from earlier research waves. Insider evidence is brand-level: WWW quiet-luxury brands (upd. Aug 2026), Luxe Digital (upd. Nov 2026), Luxury Columnist (Aug 2026), PurseBlog, Bloomberg Linea (Oct 2026), Fortune (2023), TRR (2024), SCMP (2024), WWW quiet-luxury bag lists. since_year marked 'unverified' rests on widely reported launch years not re-checked this pass.",
+ "brands": [
+  {
+   "brand": "Loro Piana",
+   "resale_score": 3.6,
+   "demand_score": 5.5,
+   "insider_score": 10,
+   "fullprice_score": 7,
+   "taste_score": 10,
+   "momentum": 4,
+   "staying_power": 7,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": 6.83,
+   "score_excl_resale_normalized": 7.9,
+   "evidence": {
+    "resale": {
+     "note": "37% of retail; TRR 13 sweaters, asking vs est. retail 21-62%, median about 37%; one Parksville at 62%.",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "demand": {
+     "note": "No Lyst presence; LVMH fashion -5% organic Q3-26 (LP not broken out); LP opened a new knitwear centre in 2026 (capacity investment). Deep TRR supply.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/business/lvmh-q3-organic-revenue-growth-slows-amid-china-downturn/2026101375147"
+     ]
+    },
+    "insider": {
+     "note": "Defining name for cashmere in Luxury Columnist, Luxe Digital, Bloomberg Linea, Fortune, TRR, SCMP.",
+     "sources": [
+      "https://luxurycolumnist.com/quiet-luxury-brands/",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://bloomberglinea.com/estilo-de-vida/de-loro-piana-a-the-row-10-marcas-de-lujo-silencioso-que-dominan-en-2026/",
+      "https://fortune.com/2023/07/24/stealth-wealth-clothing-succession",
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/",
+      "https://www.scmp.com/magazines/style/fashion/trends/article/3281717/how-build-wardrobe-classic-timeless-essentials-women-covet-brunello-cucinelli-loro-piana-and-row"
+     ]
+    },
+    "fullprice": {
+     "note": "No Outnet or Mytheresa sale presence; Woodbury Common outlet store exists. Brand-level.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores"
+     ]
+    },
+    "taste": {
+     "note": "Plain baby-cashmere crew; no external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Cashmere house for a century; resale only mid-30s.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Brunello Cucinelli",
+   "resale_score": 2.7,
+   "demand_score": 6,
+   "insider_score": 9,
+   "fullprice_score": 4,
+   "taste_score": 10,
+   "momentum": 6,
+   "staying_power": 6,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": 6.08,
+   "score_excl_resale_normalized": 7.2,
+   "evidence": {
+    "resale": {
+     "note": "30% of retail; TRR 8 sweaters, 19-64%, median about 30%.",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "demand": {
+     "note": "Revenue +13.3% cc 9M-26; guidance raised to 12%; no Lyst presence.",
+     "sources": [
+      "https://fashionunited.com/news/business/brunello-cucinelli-raises-2026-revenue-forecast/2026101575212",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "Luxury Columnist (cashmere sweaters), Luxe Digital, PurseBlog, Fortune, SCMP.",
+     "sources": [
+      "https://luxurycolumnist.com/quiet-luxury-brands/",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.purseblog.com/buzz-worthy/is-loro-piana-not-quiet-anymore",
+      "https://fortune.com/2023/07/24/stealth-wealth-clothing-succession",
+      "https://www.scmp.com/magazines/style/fashion/trends/article/3281717/how-build-wardrobe-classic-timeless-essentials-women-covet-brunello-cucinelli-loro-piana-and-row"
+     ]
+    },
+    "fullprice": {
+     "note": "On The Outnet, Mytheresa sale and Woodbury outlet store. Brand-level.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores"
+     ]
+    },
+    "taste": {
+     "note": "Plain crew, no external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Sustained company growth; resale weak.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Barrie",
+   "resale_score": null,
+   "demand_score": 4,
+   "insider_score": 5,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 4,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 5.27,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 Q4-25 to Q3-26; no most-searched or sell-out evidence (desirability.json).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "Chanel-owned Scottish knitter; not on fetched quiet-luxury lists.",
+     "sources": []
+    },
+    "fullprice": {
+     "note": "Barrie in Mytheresa sale facet.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale"
+     ]
+    },
+    "taste": {
+     "note": "Plain oversized crew; earlier research notes most Barrie styles carry logo/motif, this one does not.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Niche.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "The Row",
+   "resale_score": 3.5,
+   "demand_score": 8,
+   "insider_score": 10,
+   "fullprice_score": 5,
+   "taste_score": 10,
+   "momentum": 8,
+   "staying_power": 7,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": 7.12,
+   "score_excl_resale_normalized": 8.33,
+   "evidence": {
+    "resale": {
+     "note": "36% of retail; TRR 9 sweaters, 24-72%, median about 36%.",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "demand": {
+     "note": "Lyst top 20 all four quarters; TRR top-ten most-searched brand.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "#1 WWW, Luxury Columnist (cashmere), Luxe Digital, PurseBlog, Bloomberg Linea, Fortune, TRR, SCMP.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxurycolumnist.com/quiet-luxury-brands/",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.purseblog.com/buzz-worthy/is-loro-piana-not-quiet-anymore",
+      "https://bloomberglinea.com/estilo-de-vida/de-loro-piana-a-the-row-10-marcas-de-lujo-silencioso-que-dominan-en-2026/",
+      "https://fortune.com/2023/07/24/stealth-wealth-clothing-succession",
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/",
+      "https://www.scmp.com/magazines/style/fashion/trends/article/3281717/how-build-wardrobe-classic-timeless-essentials-women-covet-brunello-cucinelli-loro-piana-and-row"
+     ]
+    },
+    "fullprice": {
+     "note": "RTW on Mytheresa sale (up to 50%); no outlet, not on The Outnet.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Brand demand sustained 4 quarters; resale mid.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Gabriela Hearst",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 7,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 5.27,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 Q4-25 to Q3-26; no most-searched or sell-out evidence (desirability.json).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "Luxury Columnist (cashmere, bags).",
+     "sources": [
+      "https://luxurycolumnist.com/quiet-luxury-brands/"
+     ]
+    },
+    "fullprice": {
+     "note": "On The Outnet and Mytheresa sale; deep markdowns.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale"
+     ]
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Steady niche.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Khaite",
+   "resale_score": null,
+   "demand_score": 6.5,
+   "insider_score": 8,
+   "fullprice_score": 4,
+   "taste_score": 10,
+   "momentum": 6,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": true,
+   "score": null,
+   "score_excl_resale_normalized": 7.1,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "New at #20 Lyst Q3-26; TRR says items go out of stock after celebrity wear.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/"
+     ]
+    },
+    "insider": {
+     "note": "WWW, Luxe Digital, Luxury Columnist (cashmere), PurseBlog, Bloomberg Linea, Fortune, TRR.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://luxurycolumnist.com/quiet-luxury-brands/",
+      "https://www.purseblog.com/buzz-worthy/is-loro-piana-not-quiet-anymore",
+      "https://bloomberglinea.com/estilo-de-vida/de-loro-piana-a-the-row-10-marcas-de-lujo-silencioso-que-dominan-en-2026/",
+      "https://fortune.com/2023/07/24/stealth-wealth-clothing-succession",
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/"
+     ]
+    },
+    "fullprice": {
+     "note": "On The Outnet and Mytheresa sale.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale"
+     ]
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Lyst entry is new.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Max Mara",
+   "resale_score": null,
+   "demand_score": 4,
+   "insider_score": 7,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 4,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 5.8,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "No knit demand evidence; brand not in Lyst top 20.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "Brand on WWW, Luxe Digital, Luxury Columnist lists (coats-led, not knit).",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://luxurycolumnist.com/quiet-luxury-brands/"
+     ]
+    },
+    "fullprice": {
+     "note": "On The Outnet, Mytheresa sale, Woodbury outlet store.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores"
+     ]
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Brand steady; knit not a demand driver.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Johnstons of Elgin",
+   "resale_score": null,
+   "demand_score": 3.5,
+   "insider_score": 5,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 5.1,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 Q4-25 to Q3-26; no most-searched or sell-out evidence (desirability.json).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "Heritage Scottish mill; not on fetched lists.",
+     "sources": []
+    },
+    "fullprice": {
+     "note": "Not in Outnet, Mytheresa sale or Woodbury directories; own sale cadence not verified.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Mill since 1797 (brand), item continuity unsourced.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Extreme Cashmere",
+   "resale_score": null,
+   "demand_score": 4.5,
+   "insider_score": 6,
+   "fullprice_score": 4,
+   "taste_score": 8,
+   "momentum": 5,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 5.5,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 Q4-25 to Q3-26; no most-searched or sell-out evidence (desirability.json).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "Brand on WWW 2025 and Marie Claire cashmere lists (desirability.json); editor favourite.",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "fullprice": {
+     "note": "Extreme Cashmere in Mytheresa sale facet.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale"
+     ]
+    },
+    "taste": {
+     "note": "Small numbered label; otherwise plain.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Steady editorial demand.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Toteme",
+   "resale_score": null,
+   "demand_score": 5,
+   "insider_score": 7,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 4,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 5.93,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20, falling in Q2-26 highlights.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "WWW, Luxe Digital, Luxury Columnist, PurseBlog, TRR.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://luxurycolumnist.com/quiet-luxury-brands/",
+      "https://www.purseblog.com/buzz-worthy/is-loro-piana-not-quiet-anymore",
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/"
+     ]
+    },
+    "fullprice": {
+     "note": "On The Outnet and Mytheresa sale.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale"
+     ]
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Steady, cooling.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "N.Peal",
+   "resale_score": null,
+   "demand_score": 3.5,
+   "insider_score": 5,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 4.9,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 Q4-25 to Q3-26; no most-searched or sell-out evidence (desirability.json).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "Luxury Columnist (cashmere sweaters).",
+     "sources": [
+      "https://luxurycolumnist.com/quiet-luxury-brands/"
+     ]
+    },
+    "fullprice": {
+     "note": "Not in Outnet/Mytheresa/Woodbury; brand-level promotions not verified this pass.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Brand since 1936; steady.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Lisa Yang",
+   "resale_score": null,
+   "demand_score": 4,
+   "insider_score": 5,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 4,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 5.27,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 Q4-25 to Q3-26; no most-searched or sell-out evidence (desirability.json).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "Marie Claire best cashmere (Kenny sweater) per desirability.json; not on brand lists.",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "fullprice": {
+     "note": "Lisa Yang in Mytheresa sale facet.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale"
+     ]
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Steady.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Guest in Residence",
+   "resale_score": null,
+   "demand_score": 4.5,
+   "insider_score": 4,
+   "fullprice_score": 3,
+   "taste_score": 8,
+   "momentum": 5,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 4.77,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 Q4-25 to Q3-26; no most-searched or sell-out evidence (desirability.json).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "Two cashmere editorial lists (desirability.json); celebrity-founded.",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "fullprice": {
+     "note": "On The Outnet.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Small branding detail on some styles; plain crew.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Young brand.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Chinti and Parker",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 3,
+   "fullprice_score": 2,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 4.0,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 Q4-25 to Q3-26; no most-searched or sell-out evidence (desirability.json).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "Not cited.",
+     "sources": []
+    },
+    "fullprice": {
+     "note": "On The Outnet; frequent 50% markdowns (earlier research).",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Steady niche.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Vince",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 6,
+   "fullprice_score": 2,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 4.8,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 Q4-25 to Q3-26; no most-searched or sell-out evidence (desirability.json).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "Luxury Columnist (cashmere sweaters) and Bloomberg Linea quiet-luxury list.",
+     "sources": [
+      "https://luxurycolumnist.com/quiet-luxury-brands/",
+      "https://bloomberglinea.com/estilo-de-vida/de-loro-piana-a-the-row-10-marcas-de-lujo-silencioso-que-dominan-en-2026/"
+     ]
+    },
+    "fullprice": {
+     "note": "On The Outnet, Mytheresa sale and Woodbury outlet directory.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Long-running contemporary.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "White + Warren",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 2,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 3.93,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 Q4-25 to Q3-26; no most-searched or sell-out evidence (desirability.json).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "Not cited.",
+     "sources": []
+    },
+    "fullprice": {
+     "note": "Brand-level promotions not verified.",
+     "sources": []
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Steady.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Naadam",
+   "resale_score": null,
+   "demand_score": 4,
+   "insider_score": 3,
+   "fullprice_score": 2,
+   "taste_score": 9,
+   "momentum": 4,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 4.33,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Original Cashmere Sweater pick #1 on Marie Claire list (desirability.json); not on Lyst.",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "insider": {
+     "note": "Value-cashmere editorial; not quiet-luxury canon.",
+     "sources": []
+    },
+    "fullprice": {
+     "note": "On The Outnet; promo-driven DTC (not quantified).",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Steady DTC.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Everlane",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 3,
+   "fullprice_score": 1,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 3.8,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 Q4-25 to Q3-26; no most-searched or sell-out evidence (desirability.json).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "#14 on WWW affordable quiet-luxury list.",
+     "sources": [
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "40% off sitewide and 80% off final sale at check (denim research, same date).",
+     "sources": []
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Steady mass.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "& Other Stories",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 2,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 3.93,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 Q4-25 to Q3-26; no most-searched or sell-out evidence (desirability.json).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "Not cited.",
+     "sources": []
+    },
+    "fullprice": {
+     "note": "Seasonal sales (not quantified); not sold in US.",
+     "sources": []
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Mass seasonal.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Quince",
+   "resale_score": null,
+   "demand_score": 4.5,
+   "insider_score": 3,
+   "fullprice_score": 5,
+   "taste_score": 9,
+   "momentum": 5,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 5.1,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Exact item on Marie Claire best cashmere list (desirability.json); not on Lyst.",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "insider": {
+     "note": "Value positioning; not quiet-luxury canon.",
+     "sources": []
+    },
+    "fullprice": {
+     "note": "Everyday-low-price model; no outlet or multi-brand sale presence; sale cadence not verified.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Rapid growth, short history.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Jenni Kayne",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 4,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 3,
+   "since_year": 2026,
+   "since_year_source": "Item launched 2026 (cashmere_knit.json red team)",
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 4.67,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 Q4-25 to Q3-26; no most-searched or sell-out evidence (desirability.json).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "California minimalist positioning; not on fetched lists.",
+     "sources": []
+    },
+    "fullprice": {
+     "note": "Not in Outnet/Mytheresa/Woodbury; sale cadence not verified.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "New item.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Prada",
+   "resale_score": null,
+   "demand_score": 7,
+   "insider_score": 5,
+   "fullprice_score": 5,
+   "taste_score": 6,
+   "momentum": 8,
+   "staying_power": 7,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 5.87,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Prada #1 Lyst Q3-26 but brand retail only +1% Q3, +2% 9M; demand bag-led.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/business/prada-delivers-resilient-nine-month-results-with-net-revenues-of-4-54-billion-euros/2026102275343"
+     ]
+    },
+    "insider": {
+     "note": "Passing mention in WWW affordable quiet-luxury piece only.",
+     "sources": [
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "RTW on Mytheresa sale; Prada in Woodbury outlet directory.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Knit triangle logo (small) per spec.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Brand in Lyst top 10 four quarters.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Celine",
+   "resale_score": null,
+   "demand_score": 6.5,
+   "insider_score": 8,
+   "fullprice_score": 7,
+   "taste_score": 5,
+   "momentum": 7,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 6.7,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Lyst #20 to #10 over 2026 (rising, sneaker-led).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "WWW top-3, Luxe Digital, Luxury Columnist (coats/bags).",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://luxurycolumnist.com/quiet-luxury-brands/"
+     ]
+    },
+    "fullprice": {
+     "note": "Not wholesaled (Mytheresa sells only eyewear); Celine outlet at Woodbury.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores"
+     ]
+    },
+    "taste": {
+     "note": "Small embroidered red Caleche/logo motif on a black crew.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Rising for three quarters only.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Chanel",
+   "resale_score": null,
+   "demand_score": 8,
+   "insider_score": 6,
+   "fullprice_score": 10,
+   "taste_score": 3,
+   "momentum": 9,
+   "staying_power": 6,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": true,
+   "score": null,
+   "score_excl_resale_normalized": 6.87,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Chanel #1 Lyst Q1/Q2-26, #2 Q3-26 (brand-level); RTW named main 2025 driver.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://www.theindustry.fashion/chanel-sees-revenues-rise-following-year-of-exceptional-creative-momentum/"
+     ]
+    },
+    "insider": {
+     "note": "Establishment canon, absent from quiet-luxury lists.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://luxurycolumnist.com/quiet-luxury-brands/"
+     ]
+    },
+    "fullprice": {
+     "note": "No sales, no outlets, no multi-brand sale presence.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Seasonal logo-structured knit per spec (cashmere_knit.json): logo as dominant design.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Brand decades-long; this is a seasonal piece.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Miu Miu",
+   "resale_score": null,
+   "demand_score": 7,
+   "insider_score": 4,
+   "fullprice_score": 6,
+   "taste_score": 3,
+   "momentum": 8,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": true,
+   "score": null,
+   "score_excl_resale_normalized": 5.2,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Lyst top 4 every quarter, but retail -3% in Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/business/prada-delivers-resilient-nine-month-results-with-net-revenues-of-4-54-billion-euros/2026102275343"
+     ]
+    },
+    "insider": {
+     "note": "Hype-led; not cited in quiet-luxury coverage.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "RTW on Mytheresa sale; no Woodbury outlet.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Appliquéd chest logo is the main design element.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Brand hot 3 years, slowing.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Ralph Lauren",
+   "resale_score": null,
+   "demand_score": 8,
+   "insider_score": 7,
+   "fullprice_score": 3,
+   "taste_score": 8,
+   "momentum": 8,
+   "staying_power": 8,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 6.73,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Lyst #4 to #8 across 2026; Polo quarter-zip knit was #1 Lyst product Q4-25; Q2 FY27 revenue +9% with AUR growth.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://www.just-style.com/newsletters/ralph-lauren-q2-result"
+     ]
+    },
+    "insider": {
+     "note": "#7 WWW, #2 Luxe Digital, PurseBlog quiet-luxury lists.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.purseblog.com/buzz-worthy/is-loro-piana-not-quiet-anymore"
+     ]
+    },
+    "fullprice": {
+     "note": "Site-wide 30% promotion at check (earlier research), Polo outlet at Woodbury, Collection on The Outnet; RL also flags off-price reductions.",
+     "sources": [
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print",
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.just-style.com/newsletters/ralph-lauren-q2-result"
+     ]
+    },
+    "taste": {
+     "note": "Iconic cable is the signature; minimal or no exterior logo.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Cable cashmere is a long-running RL archetype; launch year unsourced.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Malo",
+   "resale_score": null,
+   "demand_score": 2.5,
+   "insider_score": 4,
+   "fullprice_score": 2,
+   "taste_score": 9,
+   "momentum": 2,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 4.1,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst; storefront 40% markdowns.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Italian cashmere house; not on fetched lists.",
+     "sources": []
+    },
+    "fullprice": {
+     "note": "Brand storefront broad 40% markdowns at check (earlier research).",
+     "sources": []
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Thin demand.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Pringle of Scotland",
+   "resale_score": null,
+   "demand_score": 2.5,
+   "insider_score": 3,
+   "fullprice_score": 2,
+   "taste_score": 7,
+   "momentum": 2,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 3.43,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst; core crew on 30% sale plus promo code.",
+     "sources": []
+    },
+    "insider": {
+     "note": "Heritage name; not on lists.",
+     "sources": []
+    },
+    "fullprice": {
+     "note": "30% sale plus promo code on reference at check.",
+     "sources": []
+    },
+    "taste": {
+     "note": "Small embroidered lion emblem typical of the line (not verified on reference).",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Heritage brand, weak current demand.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Allude",
+   "resale_score": null,
+   "demand_score": 2.5,
+   "insider_score": 3,
+   "fullprice_score": 2,
+   "taste_score": 9,
+   "momentum": 2,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 3.83,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst; NAP UK crew at 70% off.",
+     "sources": []
+    },
+    "insider": {
+     "note": "Not cited.",
+     "sources": []
+    },
+    "fullprice": {
+     "note": "NAP UK Allude crew at 70% off (earlier research).",
+     "sources": []
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Thin demand.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Reformation",
+   "resale_score": null,
+   "demand_score": 5,
+   "insider_score": 3,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 6,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 5.07,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Q3-26 net revenue +19.1%, FY26 guidance raised to +20-21%; not in Lyst top 20.",
+     "sources": [
+      "https://fashionunited.com/news/business/sustainable-fashion-brand-reformation-lifts-full-year-2026-financial-outlook/2026110675595",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "#12 on WWW affordable quiet-luxury list.",
+     "sources": [
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "On The Outnet; sale section exists (not quantified).",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Growth is strong but recent for cashmere.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Banana Republic",
+   "resale_score": null,
+   "demand_score": 2.5,
+   "insider_score": 1,
+   "fullprice_score": 1,
+   "taste_score": 9,
+   "momentum": 2,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 3.1,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst; reference at 40% off list at check.",
+     "sources": []
+    },
+    "insider": {
+     "note": "Not cited.",
+     "sources": []
+    },
+    "fullprice": {
+     "note": "Persistent 40% markdowns; Banana Republic outlet at Woodbury.",
+     "sources": [
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Mass, discount-led.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  }
+ ]
+}

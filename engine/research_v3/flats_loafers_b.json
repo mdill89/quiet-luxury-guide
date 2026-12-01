@@ -1,0 +1,2748 @@
+{
+ "category": "flats_loafers",
+ "job": "flats_loafers_b",
+ "checked_date": "2026-12-01",
+ "method_note": "Rubric v3 flats weights: Upper and lining leather 20, Construction 25, Comfort and wear 30 (required), Durability 15, Finishing and silhouette 10. quality_1_10 = 2 x weighted mean of evidenced criteria. Comfort counted only with an editor wear test or 3+ owner reports on that piece (men's same-model reports flagged). Outcome criteria (comfort, durability) from owner samples are shrunk: median + (raw - median) x n/(n+20), with the category median ASSUMED at 3.0 pending a category-wide computation; raw_score and n are kept. Complaints are rates and only against the piece concerned. Brand copy alone caps at 3.5. Mill or tannery not named is a transparency note, never a deduction. Construction undisclosed stays null. Desirability: resale 20, demand 25 (demand_cat), insider 20 (insider_cat), full-price 15, staying power 10, taste 10, weighted over non-null components, minus the taste penalty. Prices checked 2026-11-30/12-01 during holiday sales.",
+ "brands": [
+  {
+   "brand": "Chanel",
+   "pieces": [
+    {
+     "name": "Two-tone cap-toe ballet flat, lambskin (G02819)",
+     "why_core": "The house's signature flat: the 1957 two-tone slingback reinterpreted as a ballet pump in 1985 (New York Times, Jul 2026) and made every season since; #9 Lyst hottest product Q3-26. Chanel also sells loafers and Mary Janes, but they rotate; this is the one permanent flat, so it is used alone.",
+     "price_usd": 1075,
+     "price_source": "https://www.chanel.com/us/fashion/p/G02819X08000C0204/ballet-flats-lambskin/ (brand US site, viewed 2026-11-30; a May 2025 report cites $1,300 for a black pair, a 2019 owner paid $750)",
+     "spec_sheet": {
+      "upper": "lambskin with contrasting cap toe (grosgrain or patent depending on colourway), stitched CC",
+      "lining": "not disclosed",
+      "sole": "leather sole with a small rubber-faced stacked heel (owners and cobblers on PurseForum)",
+      "construction": "not disclosed; soft unstructured slipper build",
+      "made_in": "not shown on brand page (Italy per resale tags; not verified)",
+      "heel_mm": 10,
+      "mill": "not named (transparency note only, no deduction)",
+      "disclosure": 1,
+      "sources": [
+       "https://www.chanel.com/us/fashion/p/G02819X08000C0204/ballet-flats-lambskin/",
+       "https://forum.purseblog.com/threads/sole-guard-for-chanel-shoes.1013088/",
+       "https://www.fashionphile.com/blogs/academy/chanel-ballet-flats-a-guide-to-finding-the-right-fit"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec+photo",
+       "evidence": "Lambskin upper, fine and even in brand close-ups; lining undisclosed. Soft and quick to mould, but scuffs and stretches (Fashionphile: lambskin can give up to half a size).",
+       "sources": [
+        "https://www.chanel.com/us/fashion/p/G02819X08000C0204/ballet-flats-lambskin/",
+        "https://www.fashionphile.com/blogs/academy/chanel-ballet-flats-a-guide-to-finding-the-right-fit"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Method not disclosed by Chanel or any retailer; only the leather sole and part-rubber heel are known from owners. Not scored.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 3.39,
+       "basis": "owner_report",
+       "evidence": "PurseForum 'worth the money' thread: 5 owners of leather pairs call them very comfortable or lightweight, including after years of wear; 1 negative concerns a clear PVC pair (different piece, excluded). Owner blog (2019) also positive. NYT (Jul 2026): a wearer with plantar fasciitis manages in a pair with gel insoles (some current pairs have them). Fashionphile warns the cap toe can feel snug at the toes. Thin sole, no stated cushioning.",
+       "sources": [
+        "https://forum.purseblog.com/threads/chanel-flats-worth-the-money.381360/",
+        "https://elaine-nitta-7obm.squarespace.com/blog/2019/4/2/chanel-ballet-flats-review-are-they-really-worth-it",
+        "https://www.fashionphile.com/blogs/academy/chanel-ballet-flats-a-guide-to-finding-the-right-fit",
+        "https://www.thestar.com.my/lifestyle/style/2026/07/25/how-one-fashion-house-made-ballet-flats-a-high-low-wardrobe-staple"
+       ],
+       "raw_score": 4.5,
+       "n": 7,
+       "shrinkage": "median 3.0 + (raw - median) x n/(n+20)"
+      },
+      "Durability": {
+       "score": 3.0,
+       "basis": "owner_report",
+       "evidence": "Mixed, normal ballet-flat wear: owners say leather soles and heel tips wear quickly and most add a cobbler rubber half sole; one says they last for years with care; one viral 2025 case of a sole peeling within days (n=1, not a rate). Resale listings show worn insoles. Rate of early failure cannot be computed (n about 8 reports).",
+       "sources": [
+        "https://forum.purseblog.com/threads/chanel-flats-worth-the-money.381360/",
+        "https://forum.purseblog.com/threads/sole-guard-for-chanel-shoes.1013088/",
+        "https://www.chipchick.com/2025/05/her-1300-chanel-ballet-flats-fell-apart-as-soon-as-she-wore-them-and-the-store-manager-was-rude-to-her-when-she-tried-to-return-them"
+       ],
+       "raw_score": 3.0,
+       "n": 8,
+       "shrinkage": "median 3.0 + (raw - median) x n/(n+20)"
+      },
+      "Finishing and silhouette": {
+       "score": 4.0,
+       "basis": "photo",
+       "evidence": "Brand close-ups: clean cap seam, dense CC embroidery, neat grosgrain binding and fine sole edge; low slim line with a round cap toe that reads short rather than elongating.",
+       "sources": [
+        "https://www.chanel.com/us/fashion/p/G02819X08000C0204/ballet-flats-lambskin/"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "PurseForum Chanel flats thread",
+       "PurseForum sole guard thread",
+       "owner blog 2019",
+       "ChipChick 2025"
+      ],
+      "n": 10,
+      "defect_mentions": {
+       "fast leather-sole/heel wear": 3,
+       "sole peeling early": 1
+      },
+      "long_term_positive": 2,
+      "long_term_negative": 0,
+      "notes": "PurseForum thread is older (prices quoted at $350-425, so roughly 2008-2012); a current-production wear sample was not found. Rates not meaningful at this n."
+     },
+     "guidance": {
+      "heel_height_mm": 10,
+      "toe_box_room": "Round toe, but the stiff cap can press on the big toe; snug at the front.",
+      "cushioning": "Little: thin leather sole; some recent pairs have gel insoles (NYT 2026), so ask in boutique.",
+      "arch_support": "None.",
+      "break_in": "Lambskin needs little; it softens and can loosen up to half a size.",
+      "sizing_advice": "French sizing runs small: most go half to one size up from US size. Two widths: plain number (regular) and C (medium wider), marked on the sole or box.",
+      "slip_risk_of_sole": "High on wet pavement: leather sole.",
+      "resolable": "Yes by a good cobbler (heel tips and leather sole); Chanel's own repair service is paid.",
+      "cobbler_rubber_sole": "Yes, widely done: owners add a Vibram or similar rubber half sole to the front only; cobblers advise against covering the already part-rubber heel.",
+      "fit_notes": "Lambskin gives; do not size so it is snug-loose at purchase.",
+      "care": "Wipe; keep lambskin away from rain; a rubber half sole protects the leather sole.",
+      "where_to_try": "Chanel boutiques (New York: 57th Street, SoHo, Madison) and Chanel shoe salons in some Saks, Neiman Marcus and Bergdorf stores (stock not verified). Not sold online by retailers.",
+      "returns": "Not verified for chanel.com; a 2025 boutique case shows worn pairs are refused, so try on carefully indoors.",
+      "caveat": "Lovely soft leather but no cushioning and a slippery leather sole: budget for a rubber half sole and a cushioned insert.",
+      "sources": [
+       "https://www.fashionphile.com/blogs/academy/chanel-ballet-flats-a-guide-to-finding-the-right-fit",
+       "https://forum.purseblog.com/threads/sole-guard-for-chanel-shoes.1013088/",
+       "https://www.chipchick.com/2025/05/her-1300-chanel-ballet-flats-fell-apart-as-soon-as-she-wore-them-and-the-store-manager-was-rude-to-her-when-she-tried-to-return-them"
+      ]
+     },
+     "sources": [
+      "https://www.chanel.com/us/fashion/p/G02819X08000C0204/ballet-flats-lambskin/",
+      "https://forum.purseblog.com/threads/chanel-flats-worth-the-money.381360/",
+      "https://forum.purseblog.com/threads/sole-guard-for-chanel-shoes.1013088/",
+      "https://www.fashionphile.com/blogs/academy/chanel-ballet-flats-a-guide-to-finding-the-right-fit",
+      "https://www.chipchick.com/2025/05/her-1300-chanel-ballet-flats-fell-apart-as-soon-as-she-wore-them-and-the-store-manager-was-rude-to-her-when-she-tried-to-return-them",
+      "https://elaine-nitta-7obm.squarespace.com/blog/2019/4/2/chanel-ballet-flats-review-are-they-really-worth-it",
+      "https://www.thestar.com.my/lifestyle/style/2026/07/25/how-one-fashion-house-made-ballet-flats-a-high-low-wardrobe-staple"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_1_10": 6.85,
+     "quality_note": "2 x weighted mean over evidenced criteria (75% of weight)."
+    }
+   ],
+   "brand_quality_note": "One core piece. Comfort is consistently liked by owners but the sample is old and small; construction is undisclosed. Buy for the leather and the silhouette, then add a rubber half sole.",
+   "desirability": {
+    "resale_pct": 62,
+    "resale_source": "Poshmark sold Chanel ballet flats n=15, median 62%; Fashionphile pair 81% (desirability_8b)",
+    "resale_score": 6.2,
+    "demand_score": 3.0,
+    "insider_score": 9,
+    "fullprice_score": 9,
+    "staying_power": 9,
+    "since_year": 1985,
+    "taste_score": 6,
+    "evidence": {
+     "demand": {
+      "note": "demand_cat 3.0: named in 1 of 14 dated editor lists, but #9 Lyst hottest product Q3-26. Boutique-only, so list counts understate it (method note in shoe_desirability_cat).",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "insider_cat 9: named icon.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Classics not discounted; not wholesaled online (8b).",
+      "sources": [
+       "https://view.asiae.co.kr/en/article/2026073114344032809"
+      ]
+     },
+     "staying_power": {
+      "note": "Ballet pump since 1985 (NYT, Jul 2026).",
+      "sources": [
+       "https://www.thestar.com.my/lifestyle/style/2026/07/25/how-one-fashion-house-made-ballet-flats-a-high-low-wardrobe-staple"
+      ]
+     },
+     "taste": {
+      "note": "Small stitched CC on the toe: visible but restrained logo.",
+      "sources": [
+       "https://www.chanel.com/us/fashion/p/G02819X08000C0204/ballet-flats-lambskin/"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "taste_penalty": 0,
+    "score_1_10": 6.64,
+    "components_used": [
+     "demand_score",
+     "fullprice_score",
+     "insider_score",
+     "resale_score",
+     "staying_power",
+     "taste_score"
+    ]
+   },
+   "red_team": "Thin, old owner sample; construction never disclosed; price up from about $750 (2019) to $1,075, with new Blazy-era versions over $1,450 (NYT 2026); a 2025 early-failure case where return was refused.",
+   "positive_evidence": "Owners who have worn them for years praise softness and lightness; strong resale (about 62%).",
+   "confidence": "medium",
+   "evidenced_weight_pct_by_piece": [
+    75
+   ],
+   "brand_quality_1_10": 6.85,
+   "quality_spread": null,
+   "pieces_scored": 1,
+   "status": "ranked"
+  },
+  {
+   "brand": "Aeyde",
+   "pieces": [
+    {
+     "name": "Aldous penny loafer (nappa or suede)",
+     "why_core": "The brand's long-running loafer, named in several editor loafer lists; carried every season at Net-a-Porter.",
+     "price_usd": 595,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/aeyde/shoes/loafers/aldous-suede-penny-loafers/46376663163112811 (NAP US, suede, checked 2026-11-30; UK nappa GBP 390 at Flannels)",
+     "spec_sheet": {
+      "upper": "nappa or kid suede",
+      "lining": "leather",
+      "sole": "leather",
+      "construction": "not disclosed",
+      "made_in": "Italy (brand claim)",
+      "heel_mm": null,
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.flannels.com/aeyde-womens-aldous-nappa-leather-loafer-237580",
+       "https://www.net-a-porter.com/en-us/shop/product/aeyde/shoes/loafers/aldous-suede-penny-loafers/46376663163112811"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Nappa upper, full leather lining, leather sole (Flannels).",
+       "sources": [
+        "https://www.flannels.com/aeyde-womens-aldous-nappa-leather-loafer-237580"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No Aldous owner or editor wear reports found (searched Nordstrom, Zappos, editor tests).",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 3.0,
+       "basis": "photo",
+       "evidence": "NAP close-up: slim low profile and tapered toe, but lumpy, uneven moc stitching and some patchiness in the suede.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/aeyde/shoes/loafers/aldous-suede-penny-loafers/46376663163112811"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None found."
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": "Tapered toe; not reported.",
+      "cushioning": "Not stated; thin leather sole.",
+      "arch_support": "None stated.",
+      "break_in": null,
+      "sizing_advice": null,
+      "slip_risk_of_sole": "Leather sole: slippery when wet.",
+      "resolable": "Unknown method; a cobbler can add a rubber half sole to any leather-soled loafer.",
+      "cobbler_rubber_sole": "Yes (half sole).",
+      "fit_notes": null,
+      "care": "Suede: protective spray.",
+      "where_to_try": "Bloomingdale's and Nordstrom carry Aeyde in some seasons; no NYC boutique verified.",
+      "returns": "Net-a-Porter US: free returns within 28 days (standard policy, not re-checked).",
+      "caveat": "Pretty and fairly priced for the category, but no one has reported how it wears.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/aeyde/shoes/loafers/aldous-suede-penny-loafers/46376663163112811"
+      ]
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/aeyde/shoes/loafers/aldous-suede-penny-loafers/46376663163112811",
+      "https://www.flannels.com/aeyde-womens-aldous-nappa-leather-loafer-237580"
+     ],
+     "evidenced_weight_pct": 30,
+     "quality_1_10": null,
+     "quality_note": "Comfort and wear (required) not evidenced on this piece; not scored."
+    },
+    {
+     "name": "Uma nappa ballet flat",
+     "why_core": "The brand's plain leather ballerina, sold in many colours and textures across seasons (Uma, Uma eyelet, Uma calf-hair).",
+     "price_usd": null,
+     "price_source": "https://www.flannels.com/aeyde-womens-uma-nappa-leather-ballet-pumps-231990 (GBP 345 full price at Flannels; US full retail for Aeyde ballet flats runs about $456 to $572 on Lyst listings; Uma US price not confirmed)",
+     "spec_sheet": {
+      "upper": "Italian nappa",
+      "lining": "leather",
+      "sole": "leather",
+      "construction": "not disclosed",
+      "made_in": "Italy (footbed stamp)",
+      "heel_mm": null,
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.flannels.com/aeyde-womens-uma-nappa-leather-ballet-pumps-231990",
+       "https://www.lyst.com/shoes/aeyde-uma-leather-flats-1/"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Nappa upper, full leather lining, leather sole; retailer says it softens quickly.",
+       "sources": [
+        "https://www.flannels.com/aeyde-womens-uma-nappa-leather-ballet-pumps-231990"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "One ELLE editor wears a sibling Aeyde ballet flat (Gabriella) every day and praises it (n=1, sibling); retailer says little break-in. Below threshold.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not photo-checked this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.aol.com/18-editor-loved-ballet-flats-130000182.html"
+      ],
+      "n": 1,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Sibling style only."
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": "Round toe.",
+      "cushioning": "Not stated; likely none (unlined-feel slipper with leather sole).",
+      "arch_support": "None stated.",
+      "break_in": "Retailer: very little.",
+      "sizing_advice": "Retailer: nappa version runs large, consider a size down.",
+      "slip_risk_of_sole": "Leather sole: slippery when wet.",
+      "resolable": "Unknown.",
+      "cobbler_rubber_sole": "Yes (half sole).",
+      "fit_notes": "Runs large (retailer).",
+      "care": "Leather protective spray before wear.",
+      "where_to_try": "Not verified in US stores.",
+      "returns": "Depends on retailer; Nordstrom Rack listings of Aeyde are final sale.",
+      "caveat": "Little wear evidence; fit runs large.",
+      "sources": [
+       "https://www.flannels.com/aeyde-womens-uma-nappa-leather-ballet-pumps-231990",
+       "https://www.aol.com/18-editor-loved-ballet-flats-130000182.html"
+      ]
+     },
+     "sources": [
+      "https://www.flannels.com/aeyde-womens-uma-nappa-leather-ballet-pumps-231990",
+      "https://www.lyst.com/shoes/aeyde-uma-leather-flats-1/",
+      "https://www.aol.com/18-editor-loved-ballet-flats-130000182.html"
+     ],
+     "evidenced_weight_pct": 20,
+     "quality_1_10": null,
+     "quality_note": "Comfort and wear (required) not evidenced on this piece; not scored."
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank: no piece has comfort evidence. Materials are honest (leather throughout, made in Italy), but wear is undocumented.",
+   "desirability": {
+    "resale_pct": 24,
+    "resale_source": "Poshmark sold Aeyde flats/loafers n=13, median 24% (desirability_8b)",
+    "resale_score": 2.0,
+    "demand_score": 7.0,
+    "insider_score": 5,
+    "fullprice_score": 3,
+    "staying_power": 3,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "demand_cat 7.0: named in 7 of 14 editor lists, often as the lower-priced designer pick.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "insider": {
+      "note": "insider_cat 5: no icon style.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "fullprice": {
+      "note": "NAP sale tiles 40-70% off (2026-11-30, holiday sale period); Nordstrom Rack at 76% off.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+      ]
+     },
+     "staying_power": {
+      "note": "Styles rotate; launch years not found.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No exterior logo.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "taste_penalty": 0,
+    "score_1_10": 4.8,
+    "components_used": [
+     "demand_score",
+     "fullprice_score",
+     "insider_score",
+     "resale_score",
+     "staying_power",
+     "taste_score"
+    ]
+   },
+   "red_team": "Heavy markdowns; ballet styles rename often (Uma, Delia, Ellie, Matti, Gabriella), so owner evidence never accumulates on one style.",
+   "positive_evidence": "Full leather build at about half the price of the big houses; editors like it.",
+   "confidence": "low",
+   "evidenced_weight_pct_by_piece": [
+    30,
+    20
+   ],
+   "brand_quality_1_10": null,
+   "quality_spread": null,
+   "pieces_scored": 0,
+   "status": "not_enough_evidence"
+  },
+  {
+   "brand": "Crockett & Jones",
+   "pieces": [
+    {
+     "name": "Lucy penny loafer, black calf (women's, Last 613)",
+     "why_core": "The main women's loafer in the brand's small women's collection; the only women's style with a stable listing on the US site.",
+     "price_usd": 920,
+     "price_source": "https://us.crockettandjones.com/products/lucy-black-calf (brand US site, checked 2026-11-30)",
+     "spec_sheet": {
+      "upper": "full-grain European calf",
+      "lining": "not stated (C&J calf linings are standard on welted shoes; not verified for Lucy)",
+      "sole": "single leather sole, open channel",
+      "construction": "Goodyear welted (brand-wide statement for Northampton-made shoes)",
+      "made_in": "Northampton, England",
+      "heel_mm": null,
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://us.crockettandjones.com/products/lucy-black-calf",
+       "https://eu.crockettandjones.com/blogs/the-article/a-guide-to-fitting"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4.0,
+       "basis": "spec+photo",
+       "evidence": "Full-grain aniline-dyed European calf that takes polish; deep even finish in photos.",
+       "sources": [
+        "https://us.crockettandjones.com/products/lucy-black-calf"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Goodyear welt and leather sole: the most repairable build for a loafer, but the evidence is brand copy only, so capped at 3.5.",
+       "sources": [
+        "https://us.crockettandjones.com/products/lucy-black-calf",
+        "https://eu.crockettandjones.com/blogs/the-article/a-guide-to-fitting"
+       ]
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No women's owner or editor reports found; men's Styleforum and Permanent Style reviews are of men's lasts and not counted.",
+       "sources": []
+      },
+      "Durability": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Brand states welted shoes can be resoled at the factory without harming the upper, and swaps to Dainite or City rubber soles are routine. No wear reports, so capped at 3.5.",
+       "sources": [
+        "https://eu.crockettandjones.com/blogs/the-article/a-guide-to-fitting"
+       ]
+      },
+      "Finishing and silhouette": {
+       "score": 4.5,
+       "basis": "photo",
+       "evidence": "Crisp apron seam, tight welt, wheeled and crowned sole edge; long almond-toe women's last.",
+       "sources": [
+        "https://us.crockettandjones.com/products/lucy-black-calf"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "No women's reviews found."
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": "Almond toe on a women's last; men's E fitting is roomy, women's width not stated.",
+      "cushioning": "Firm: leather insole over cork filler, which moulds over weeks (standard for welted shoes, not product-stated).",
+      "arch_support": "Some shank support typical of welted shoes; not stated.",
+      "break_in": "Expect a firm start; brand says heel slip in loafers usually means the shoe is not yet broken in.",
+      "sizing_advice": "Brand: US size minus one for UK size; ask the fitting team.",
+      "slip_risk_of_sole": "Leather sole: slippery when new and wet.",
+      "resolable": "Yes, factory resoling and refurbishment by repair enquiry.",
+      "cobbler_rubber_sole": "Yes; Dainite or City rubber resole offered by the factory.",
+      "fit_notes": "Fit in person if at all possible.",
+      "care": "Shoe trees, polish.",
+      "where_to_try": "Crockett & Jones Madison Avenue shop, New York (women's stock limited).",
+      "returns": "Brand US site policy not verified.",
+      "caveat": "Built to last decades, but heavier and stiffer than a ballet flat and no woman's wear report exists.",
+      "sources": [
+       "https://us.crockettandjones.com/products/lucy-black-calf",
+       "https://eu.crockettandjones.com/blogs/the-article/a-guide-to-fitting"
+      ]
+     },
+     "sources": [
+      "https://us.crockettandjones.com/products/lucy-black-calf",
+      "https://eu.crockettandjones.com/blogs/the-article/a-guide-to-fitting"
+     ],
+     "evidenced_weight_pct": 70,
+     "quality_1_10": null,
+     "quality_note": "Comfort and wear (required) not evidenced on this piece; not scored."
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank: the build is the best-documented type (Goodyear, factory resoling), but comfort, which is required, has no women's evidence.",
+   "desirability": {
+    "resale_pct": 15,
+    "resale_source": "Poshmark sold C&J flats n=8, median 15% (desirability_8b)",
+    "resale_score": 2.0,
+    "demand_score": 1.0,
+    "insider_score": 4.5,
+    "fullprice_score": null,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "demand_cat 1.0: in 0 of 14 lists (heritage maker, structurally absent from edits).",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "insider": {
+      "note": "insider_cat 4.5.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Not checked; null per rubric.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Brand since 1879; Lucy launch year not found.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Unbranded.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "taste_penalty": 0,
+    "score_1_10": 3.47,
+    "components_used": [
+     "demand_score",
+     "insider_score",
+     "resale_score",
+     "staying_power",
+     "taste_score"
+    ]
+   },
+   "red_team": "Women's line is a small afterthought to a men's maker; no women's wear evidence; product page does not itself repeat the welt.",
+   "positive_evidence": "Factory resoling and rubber resole options are documented.",
+   "confidence": "low",
+   "evidenced_weight_pct_by_piece": [
+    70
+   ],
+   "brand_quality_1_10": null,
+   "quality_spread": null,
+   "pieces_scored": 0,
+   "status": "not_enough_evidence"
+  },
+  {
+   "brand": "Miu Miu",
+   "pieces": [
+    {
+     "name": "Leather ballerinas with elasticated bow (goatskin, 5F850E)",
+     "why_core": "The house's long-running scrunched leather ballerina, the shape behind its ballet-flat revival; sold every season on the US site.",
+     "price_usd": 1120,
+     "price_source": "https://www.miumiu.com/us/en/p/leather-ballerinas/5F850E_034_F0003_F_D005 (brand US site, checked 2026-11-30)",
+     "spec_sheet": {
+      "upper": "goatskin",
+      "lining": "not stated",
+      "sole": "rubber",
+      "construction": "not disclosed (soft slipper with rubber cup-style sole)",
+      "made_in": "'Imported' on brand US page; sibling SKU made in Italy at Mytheresa",
+      "heel_mm": null,
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.miumiu.com/us/en/p/leather-ballerinas/5F850E_034_F0003_F_D005",
+       "https://www.mytheresa.com/us/en/women/miu-miu-logo-leather-ballet-flats-beige-p00832996"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.0,
+       "basis": "spec+photo",
+       "evidence": "Goatskin upper, leather insole; lining undisclosed. Glazed natural grain, slightly shiny in photos.",
+       "sources": [
+        "https://www.miumiu.com/us/en/p/leather-ballerinas/5F850E_034_F0003_F_D005"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed; only the rubber sole is stated.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "One WWW UK editor has worn Miu Miu ballet pumps for about six years and ranks them among her most comfortable shoes, but the model is not confirmed (n=1). PurseForum comfort threads on Miu Miu flats would not load. Below threshold.",
+       "sources": [
+        "https://whowhatwear.com/fashion/designer-flat-shoes"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Same single editor says her pair still holds up after about six years (n=1, model unconfirmed).",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 3.5,
+       "basis": "photo",
+       "evidence": "Deliberately gathered slipper with a soft, undefined heel cup and visible black rubber sole edge; neat but not fine.",
+       "sources": [
+        "https://www.miumiu.com/us/en/p/leather-ballerinas/5F850E_034_F0003_F_D005"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://whowhatwear.com/fashion/designer-flat-shoes",
+       "https://marieclaire.com/fashion/miu-miu-ballet-flats-review"
+      ],
+      "n": 1,
+      "defect_mentions": {},
+      "long_term_positive": 1,
+      "long_term_negative": 0,
+      "notes": "Thin; forum threads blocked."
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": "Round toe; elastic bow gives some adjustability across the top.",
+      "cushioning": "Little: thin rubber sole, no stated padding.",
+      "arch_support": "None stated. Podiatrist (Grazia US, Jul 2026): ballet flats generally lack arch support and shock absorption; size up half if adding an insole.",
+      "break_in": "Soft goatskin, little expected; not reported.",
+      "sizing_advice": "Mytheresa notes a leather sibling runs slightly large: consider half a size down.",
+      "slip_risk_of_sole": "Low to moderate: rubber sole grips better than leather.",
+      "resolable": "Not as a traditional resole; a cobbler can patch a rubber sole.",
+      "cobbler_rubber_sole": "Already rubber.",
+      "fit_notes": "Runs slightly large (sibling).",
+      "care": "Wipe; avoid soaking.",
+      "where_to_try": "Miu Miu boutiques (New York Madison Ave, SoHo); Bergdorf Goodman (stock not verified).",
+      "returns": "Brand site policy not verified.",
+      "caveat": "Most fashion-led flat here; rubber sole is practical, but $1,120 buys a lightly built slipper with no documented wear record.",
+      "sources": [
+       "https://www.miumiu.com/us/en/p/leather-ballerinas/5F850E_034_F0003_F_D005",
+       "https://www.mytheresa.com/us/en/women/miu-miu-logo-leather-ballet-flats-beige-p00832996",
+       "https://graziamagazine.com/us/articles/podiatrists-and-celebrity-stylists-agree-here-are-the-only-13-ballet-flats-worth-buying-this-summer-25497/"
+      ]
+     },
+     "sources": [
+      "https://www.miumiu.com/us/en/p/leather-ballerinas/5F850E_034_F0003_F_D005",
+      "https://www.mytheresa.com/us/en/women/miu-miu-logo-leather-ballet-flats-beige-p00832996",
+      "https://whowhatwear.com/fashion/designer-flat-shoes"
+     ],
+     "evidenced_weight_pct": 30,
+     "quality_1_10": null,
+     "quality_note": "Comfort and wear (required) not evidenced on this piece; not scored."
+    },
+    {
+     "name": "Satin ballet flats (leather sole)",
+     "why_core": "The satin ballerina is the version most editors picture as the Miu Miu ballet flat; recurring each season.",
+     "price_usd": null,
+     "price_source": "https://www.mytheresa.com/us/en/women/miu-miu-satin-ballet-flats-black-p00744558 (US price not shown on page; Who What Wear lists Miu Miu satin ballerinas at $950, 2023 and 2025; current US price not verified)",
+     "spec_sheet": {
+      "upper": "satin (fabric)",
+      "lining": "not stated",
+      "sole": "leather; leather insole",
+      "construction": "not disclosed",
+      "made_in": "Italy",
+      "heel_mm": null,
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/miu-miu-satin-ballet-flats-black-p00744558"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "Satin fabric upper: delicate, marks and frays; not leather. Scored low for an everyday shoe.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/miu-miu-satin-ballet-flats-black-p00744558"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 3.13,
+       "basis": "editor long-term wear",
+       "evidence": "Three editors wear their own satin Miu Miu ballerinas: Marie Claire's Halie LeSavage (owned since Feb 2023) says her feet felt good through a 15,000-step fashion-week day; a Who What Wear editor says hers fit comfortably; WWW's editorial director wears hers nearly as often as her favourite mules (2023). n=3, all positive; shrunk toward the median.",
+       "sources": [
+        "https://www.marieclaire.com/fashion/celebrity-style/olivia-rodrigo-miu-miu-ballet-flats-american-express-concert",
+        "https://www.whowhatwear.com/smart-designer-shoe-purchases"
+       ],
+       "raw_score": 4.0,
+       "n": 3,
+       "shrinkage": "median 3.0 + (raw - median) x n/(n+20)"
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "A 2025 PurseForum owner worried about leather soles outdoors; brand help desk advised against an added protective sole. No wear outcomes reported.",
+       "sources": [
+        "https://forum.purseblog.com/threads/miu-miu-satin-ballerinas-protective-sole.1078296/"
+       ]
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not photo-checked.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.marieclaire.com/fashion/celebrity-style/olivia-rodrigo-miu-miu-ballet-flats-american-express-concert",
+       "https://www.whowhatwear.com/smart-designer-shoe-purchases",
+       "https://forum.purseblog.com/threads/miu-miu-satin-ballerinas-protective-sole.1078296/"
+      ],
+      "n": 4,
+      "defect_mentions": {
+       "satin soiling concern": "1/4"
+      },
+      "long_term_positive": 2,
+      "long_term_negative": 0,
+      "notes": "Editors' own pairs; one WWW editor bought hers secondhand. A WWW editor's 2016 cloth Miu Miu flats still in rotation about a decade later (different piece, noted only)."
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": "Round toe.",
+      "cushioning": "None to speak of.",
+      "arch_support": "None.",
+      "break_in": null,
+      "sizing_advice": "Mytheresa: runs slightly large, try half a size down.",
+      "slip_risk_of_sole": "High: leather sole.",
+      "resolable": "Leather sole can take a thin rubber half sole; brand discourages it.",
+      "cobbler_rubber_sole": "Possible (half sole); owners split on whether it upsets the balance.",
+      "fit_notes": "Runs slightly large.",
+      "care": "Satin stains and scuffs; keep dry.",
+      "where_to_try": "Miu Miu boutiques.",
+      "returns": "Mytheresa US: returns within 30 days (standard policy, not re-checked).",
+      "caveat": "Editors walk all day in them, but satin on a leather sole marks easily and slips on wet pavement.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/miu-miu-satin-ballet-flats-black-p00744558",
+       "https://forum.purseblog.com/threads/miu-miu-satin-ballerinas-protective-sole.1078296/",
+       "https://www.marieclaire.com/fashion/celebrity-style/olivia-rodrigo-miu-miu-ballet-flats-american-express-concert"
+      ]
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/miu-miu-satin-ballet-flats-black-p00744558",
+      "https://forum.purseblog.com/threads/miu-miu-satin-ballerinas-protective-sole.1078296/",
+      "https://www.marieclaire.com/fashion/celebrity-style/olivia-rodrigo-miu-miu-ballet-flats-american-express-concert",
+      "https://www.whowhatwear.com/smart-designer-shoe-purchases"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_1_10": 5.76,
+     "quality_note": "2 x weighted mean over evidenced criteria (50% of weight)."
+    }
+   ],
+   "brand_quality_note": "Ranked on the satin ballerina only (three editors' long-term wear, all positive). The leather elastic ballerina has no comfort evidence. Quality is held down by the fabric upper and undisclosed construction.",
+   "desirability": {
+    "resale_pct": 37,
+    "resale_source": "TRR Miu Miu ballet flats, median asking about 37% (additions)",
+    "resale_score": 3.6,
+    "demand_score": 5.5,
+    "insider_score": 7.5,
+    "fullprice_score": 7,
+    "staying_power": 6,
+    "since_year": null,
+    "taste_score": 6,
+    "evidence": {
+     "demand": {
+      "note": "demand_cat 5.5: named in 5 of 14 editor lists.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "insider": {
+      "note": "insider_cat 7.5; named icon.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Not in Mytheresa sale filter 2026-11-30; brand-site policy not verified.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Ballerinas long in the line; the current revival dates to 2022. Since-year not verified.",
+      "sources": [
+       "https://marieclaire.com/fashion/miu-miu-ballet-flats-review"
+      ]
+     },
+     "taste": {
+      "note": "Small embossed logo on upper, printed on insole.",
+      "sources": [
+       "https://www.miumiu.com/us/en/p/leather-ballerinas/5F850E_034_F0003_F_D005"
+      ]
+     }
+    },
+    "confidence": "low",
+    "taste_penalty": 0,
+    "score_1_10": 5.84,
+    "components_used": [
+     "demand_score",
+     "fullprice_score",
+     "insider_score",
+     "resale_score",
+     "staying_power",
+     "taste_score"
+    ]
+   },
+   "red_team": "Rubber-soled slipper at $1,120; country of origin only 'Imported' on US page; fashion cycle risk.",
+   "positive_evidence": "One editor's pair has lasted about six years and remains a comfort favourite.",
+   "confidence": "low",
+   "evidenced_weight_pct_by_piece": [
+    30,
+    50
+   ],
+   "brand_quality_1_10": 5.76,
+   "quality_spread": null,
+   "pieces_scored": 1,
+   "status": "ranked"
+  },
+  {
+   "brand": "Alaïa",
+   "pieces": [
+    {
+     "name": "Fishnet (mesh) ballet flat with buckle strap",
+     "why_core": "The house's current icon flat (debuted 2022, crystal and fishnet versions); the version on the brand US site in most colours.",
+     "price_usd": 990,
+     "price_source": "https://www.mytheresa.com/us/en/women/alaia-suede-trimmed-fishnet-ballet-flats-brown-p01045937 (Mytheresa US $990; brand US site fishnet $990, Moda Operandi $990)",
+     "spec_sheet": {
+      "upper": "fishnet mesh (fabric) with goat suede or calf trim",
+      "lining": "leather",
+      "sole": "rubber; fabric insole (Mytheresa)",
+      "construction": "not disclosed",
+      "made_in": "Italy (Mytheresa) or France (Moda Operandi), varies by colourway",
+      "heel_mm": null,
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/alaia-suede-trimmed-fishnet-ballet-flats-brown-p01045937",
+       "https://www.modaoperandi.com/women/p/alaia/ballerines-fishnet/743948",
+       "https://www.maison-alaia.com/us/en/women/shoes/ballerinas"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "Mesh fabric upper with leather trim and leather lining; mesh is breathable but not leather and its snag resistance is unreported. Fabric insole.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/alaia-suede-trimmed-fishnet-ballet-flats-brown-p01045937"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 3.2,
+       "basis": "owner_report (fishnet and crystal-fishnet variants, same build; flagged)",
+       "evidence": "Three wearers: a NYC CFO commutes in her two pairs, subway stairs included (Marie Claire); ELLE UK's editor-in-chief says the crystal mesh version wears like a slipper (Evening Standard 2024); a Substack writer calls her crystal pair, worn about two years, her most comfortable shoe, good for walking all of Central Park, with a roomier toe box (Jul 2025). All positive; n=3, shrunk toward the median.",
+       "sources": [
+        "https://www.inkl.com/news/fashion-s-cult-collected-alaia-ballet-flat-isn-t-going-anywhere-yet",
+        "https://ca.news.yahoo.com/rise-cult-890-ala-ballet-140030047.html",
+        "https://thisistimeless.substack.com/p/ballet-flats"
+       ],
+       "raw_score": 4.5,
+       "n": 3,
+       "shrinkage": "median 3.0 + (raw - median) x n/(n+20)"
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports on mesh snagging, sole wear or stretching.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not photo-checked this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.inkl.com/news/fashion-s-cult-collected-alaia-ballet-flat-isn-t-going-anywhere-yet",
+       "https://ca.news.yahoo.com/rise-cult-890-ala-ballet-140030047.html",
+       "https://thisistimeless.substack.com/p/ballet-flats"
+      ],
+      "n": 3,
+      "defect_mentions": {},
+      "long_term_positive": 1,
+      "long_term_negative": 0,
+      "notes": "All positive; one about two years of wear. The Substack owner says lining and insole are leather; Mytheresa lists a fabric insole for the suede-trim fishnet."
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": "Roomier than most ballet flats (owner); mesh gives across the toes.",
+      "cushioning": "Thin, but owners describe a flexible, sneaker-like feel on the rubber sole; no stated padding.",
+      "arch_support": "None stated.",
+      "break_in": "Mesh needs little.",
+      "sizing_advice": "Mytheresa: true to size; half sizes go down.",
+      "slip_risk_of_sole": "Low to moderate: rubber sole.",
+      "resolable": "Not resolable in the traditional sense.",
+      "cobbler_rubber_sole": "Already rubber.",
+      "fit_notes": "Buckle strap holds the foot; helpful against heel slip.",
+      "care": "Spot clean; mesh can catch on jewellery and Velcro.",
+      "where_to_try": "Alaïa boutique New York (Madison Ave), Bergdorf Goodman, Saks (stock not verified).",
+      "returns": "Mytheresa US: returns within 30 days (standard policy, not re-checked).",
+      "caveat": "Cult status and real breathability, but a fabric shoe at $990 whose long-term wear is undocumented.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/alaia-suede-trimmed-fishnet-ballet-flats-brown-p01045937",
+       "https://www.inkl.com/news/fashion-s-cult-collected-alaia-ballet-flat-isn-t-going-anywhere-yet"
+      ]
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/alaia-suede-trimmed-fishnet-ballet-flats-brown-p01045937",
+      "https://www.modaoperandi.com/women/p/alaia/ballerines-fishnet/743948",
+      "https://www.inkl.com/news/fashion-s-cult-collected-alaia-ballet-flat-isn-t-going-anywhere-yet",
+      "https://ca.news.yahoo.com/rise-cult-890-ala-ballet-140030047.html"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_1_10": 5.84,
+     "quality_note": "2 x weighted mean over evidenced criteria (50% of weight)."
+    },
+    {
+     "name": "Leather ballet flat with strap (calf, leather sole)",
+     "why_core": "The all-leather version of the same last, the choice for a buyer who wants the shape without mesh.",
+     "price_usd": 1190,
+     "price_source": "https://www.mytheresa.com/us/en/women/alaia-leather-ballet-flats-black-p01130198 (Mytheresa US, checked 2026-11-30; plain leather not on brand US site today)",
+     "spec_sheet": {
+      "upper": "leather",
+      "lining": "leather",
+      "sole": "leather; leather insole",
+      "construction": "not disclosed",
+      "made_in": "Italy",
+      "heel_mm": null,
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/alaia-leather-ballet-flats-black-p01130198"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4.0,
+       "basis": "spec",
+       "evidence": "Leather upper, lining, insole and sole.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/alaia-leather-ballet-flats-black-p01130198"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports on the leather version.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not photo-checked.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": "Round toe.",
+      "cushioning": "None stated.",
+      "arch_support": "None stated.",
+      "break_in": null,
+      "sizing_advice": "Mytheresa: true to size; half sizes go down.",
+      "slip_risk_of_sole": "High: leather sole.",
+      "resolable": "Leather sole can be half-soled by a cobbler.",
+      "cobbler_rubber_sole": "Yes (half sole).",
+      "fit_notes": null,
+      "care": "Standard leather care.",
+      "where_to_try": "Alaïa New York boutique (stock not verified).",
+      "returns": "Mytheresa US 30 days (not re-checked).",
+      "caveat": "Better-built on paper than the mesh, but nobody has reported wearing it.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/alaia-leather-ballet-flats-black-p01130198"
+      ]
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/alaia-leather-ballet-flats-black-p01130198"
+     ],
+     "evidenced_weight_pct": 20,
+     "quality_1_10": null,
+     "quality_note": "Comfort and wear (required) not evidenced on this piece; not scored."
+    }
+   ],
+   "brand_quality_note": "Ranked on the fishnet flat alone: three wearers, all positive on comfort, but the mesh upper caps material quality and durability is unknown. The leather version has no wear evidence.",
+   "desirability": {
+    "resale_pct": 64,
+    "resale_source": "TRR Alaïa ballet flats, median asking about 64% (additions)",
+    "resale_score": 6.4,
+    "demand_score": 5.5,
+    "insider_score": 8,
+    "fullprice_score": 7,
+    "staying_power": 3,
+    "since_year": 2022,
+    "taste_score": 8,
+    "evidence": {
+     "demand": {
+      "note": "demand_cat 5.5 (5 of 14 lists); NAP buyer said they could not keep it in stock despite reorders; Lyst ballerine sales up 152% (Marie Claire).",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json",
+       "https://www.inkl.com/news/fashion-s-cult-collected-alaia-ballet-flat-isn-t-going-anywhere-yet"
+      ]
+     },
+     "insider": {
+      "note": "insider_cat 8: the ballet-flat leader of the cycle.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Not in Mytheresa sale filter or NAP sale page 1 (2026-11-30).",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Debuted May 2022; young icon.",
+      "sources": [
+       "https://www.inkl.com/news/fashion-s-cult-collected-alaia-ballet-flat-isn-t-going-anywhere-yet"
+      ]
+     },
+     "taste": {
+      "note": "No logo; recognised by the mesh.",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "taste_penalty": 0,
+    "score_1_10": 6.41,
+    "components_used": [
+     "demand_score",
+     "fullprice_score",
+     "insider_score",
+     "resale_score",
+     "staying_power",
+     "taste_score"
+    ]
+   },
+   "red_team": "Trend-dependent: icon only since 2022; mesh durability unknown; leather version dropped from brand site.",
+   "positive_evidence": "Strong resale (about 64%) and editor devotion; rubber sole on the mesh version.",
+   "confidence": "low",
+   "evidenced_weight_pct_by_piece": [
+    50,
+    20
+   ],
+   "brand_quality_1_10": 5.84,
+   "quality_spread": null,
+   "pieces_scored": 1,
+   "status": "ranked"
+  },
+  {
+   "brand": "Repetto",
+   "pieces": [
+    {
+     "name": "Cendrillon ballerina, nappa calf, leather sole (V086VE)",
+     "why_core": "Repetto's defining flat, sewn by the stitch-and-turn method the house developed for dance shoes; made in France. Repetto's other flats (Lili, Sophia) are variations, so one piece is used.",
+     "price_usd": 425,
+     "price_source": "https://repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html?country=US (brand site, US selected, 2026-11-30; EU EUR 295, so US pays about 32% more)",
+     "spec_sheet": {
+      "upper": "nappa calfskin",
+      "lining": "cotton",
+      "sole": "leather (rubber-sole option sold); cowhide leather insole",
+      "construction": "stitch-and-turn (cousu-retourne): sewn inside out then turned",
+      "made_in": "France",
+      "heel_mm": 10,
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html?country=US",
+       "https://www.repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Nappa calf upper and leather insole; cotton lining is a step below leather at this price.",
+       "sources": [
+        "https://repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html?country=US"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Stitch-and-turn with a sewn leather sole: the correct, flexible build for a true ballerina, but brand-stated only, so capped at 3.5. No stiffener or shank by design.",
+       "sources": [
+        "https://www.repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html",
+        "https://www.zappos.com/product/review/8585259"
+       ]
+      },
+      "Comfort and wear": {
+       "score": 3.14,
+       "basis": "owner_report",
+       "evidence": "Zappos Cendrillon (35 reviews, about 4.4 stars; 25 read, suede and other materials, same construction): 7 of 25 (28%) call them comfortable; 6 of 25 (24%) note no arch support; 2 say no blisters; 1 notes no grip.",
+       "sources": [
+        "https://www.zappos.com/product/review/8585259"
+       ],
+       "raw_score": 3.25,
+       "n": 25,
+       "shrinkage": "median 3.0 + (raw - median) x n/(n+20)"
+      },
+      "Durability": {
+       "score": 3.28,
+       "basis": "owner_report",
+       "evidence": "Zappos: 1 rip (4%), one expects 1 to 2 years under heavy use, owners resole Repetto 2 to 3 times; one fits rubber soles before first wear. No sole-separation pattern.",
+       "sources": [
+        "https://www.zappos.com/product/review/8585259"
+       ],
+       "raw_score": 3.5,
+       "n": 25,
+       "shrinkage": "median 3.0 + (raw - median) x n/(n+20)"
+      },
+      "Finishing and silhouette": {
+       "score": 3.5,
+       "basis": "owner_report+photo",
+       "evidence": "Zappos: one surface flaw in 25 (4%); classic low-cut slipper with drawstring bow and binding.",
+       "sources": [
+        "https://www.zappos.com/product/review/8585259",
+        "https://repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html?country=US"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.zappos.com/product/review/8585259"
+      ],
+      "n": 25,
+      "defect_mentions": {
+       "no arch support": "6/25 (24%)",
+       "runs small": "8/25 (32%)",
+       "rip": "1/25 (4%)",
+       "surface flaw": "1/25 (4%)",
+       "no grip": "1/25 (4%)"
+      },
+      "long_term_positive": 2,
+      "long_term_negative": 0,
+      "notes": "Mixed materials on one review page; leather-sole nappa is the reference."
+     },
+     "guidance": {
+      "heel_height_mm": 10,
+      "toe_box_room": "Close, low-cut slipper; drawstring lets you snug the opening. Some report a narrow toe.",
+      "cushioning": "Essentially none: a dance-shoe build with a thin sole.",
+      "arch_support": "None (24% of reviewers say so). Grazia podiatrist: ballet flats lack support; add a slim insert and size up half.",
+      "break_in": "Minimal; supple from the start.",
+      "sizing_advice": "About a third of reviewers say it runs small: most go half a size up.",
+      "slip_risk_of_sole": "High on the leather sole; a rubber-sole version is sold.",
+      "resolable": "Yes, owners report 2 to 3 resoles; needs a cobbler familiar with turned shoes.",
+      "cobbler_rubber_sole": "Yes, or buy the rubber-sole version.",
+      "fit_notes": "Runs small; drawstring helps a narrow heel.",
+      "care": "Leather care; avoid rain on leather soles.",
+      "where_to_try": "Repetto New York boutique (SoHo, not re-verified); Zappos stocks some colours.",
+      "returns": "Zappos: free returns within 365 days (standard policy, not re-checked).",
+      "caveat": "The authentic Parisian ballerina at a fair price, but it is a slipper: no support and little grip unless you choose the rubber sole.",
+      "sources": [
+       "https://www.zappos.com/product/review/8585259",
+       "https://repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html?country=US",
+       "https://graziamagazine.com/us/articles/podiatrists-and-celebrity-stylists-agree-here-are-the-only-13-ballet-flats-worth-buying-this-summer-25497/"
+      ]
+     },
+     "sources": [
+      "https://repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html?country=US",
+      "https://www.repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html",
+      "https://www.zappos.com/product/review/8585259"
+     ],
+     "evidenced_weight_pct": 100,
+     "quality_1_10": 6.72,
+     "quality_note": "2 x weighted mean over evidenced criteria (100% of weight)."
+    }
+   ],
+   "brand_quality_note": "Ranked on one core piece with a solid owner sample (n=25). Honest, repairable, made in France; comfort is typical of an unstructured ballerina.",
+   "desirability": {
+    "resale_pct": 30,
+    "resale_source": "TRR Repetto women's shoes median asking about 30% (additions)",
+    "resale_score": 2.7,
+    "demand_score": 2.0,
+    "insider_score": 6,
+    "fullprice_score": null,
+    "staying_power": 8,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "demand_cat 2.0 (1 of 14 lists).",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "insider": {
+      "note": "insider_cat 6: heritage ballet maker; Cendrillon icon.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Not checked; null.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Decades-old model; exact launch year not verified in this pass.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No exterior logo.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "taste_penalty": 0,
+    "score_1_10": 4.64,
+    "components_used": [
+     "demand_score",
+     "insider_score",
+     "resale_score",
+     "staying_power",
+     "taste_score"
+    ]
+   },
+   "red_team": "US price about 32% over EU; cotton lining; runs small.",
+   "positive_evidence": "Made in France, sewn construction, resolable, rubber-sole option.",
+   "confidence": "medium",
+   "evidenced_weight_pct_by_piece": [
+    100
+   ],
+   "brand_quality_1_10": 6.72,
+   "quality_spread": null,
+   "pieces_scored": 1,
+   "status": "ranked"
+  },
+  {
+   "brand": "J.M. Weston",
+   "pieces": [
+    {
+     "name": "180 moccasin loafer, women's, calf",
+     "why_core": "Weston's signature loafer since the 1940s and the reference French penny loafer for specialists; the women's line is built around it (31 colours). Weston's other women's styles are few, so one piece is used.",
+     "price_usd": 1070,
+     "price_source": "https://jmweston.com/products/mocassin-180-femme-cuir-lisse-blanc?country=US (brand site, US selected, checked 2026-11-30; EU EUR 870)",
+     "spec_sheet": {
+      "upper": "soft calfskin",
+      "widths": "D, E (women's, brand EU page)",
+      "lining": "calfskin",
+      "sole": "vegetable-tanned leather sole (Bastin tannery, named by the brand)",
+      "construction": "Goodyear welted moccasin",
+      "made_in": "Limoges, France",
+      "heel_mm": null,
+      "mill": "Bastin named for the sole (transparency plus; no deduction for the unnamed upper tannery)",
+      "disclosure": 3,
+      "sources": [
+       "https://jmweston.com/products/mocassin-180-femme-cuir-lisse-blanc?country=US"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4.5,
+       "basis": "spec+expert",
+       "evidence": "Calf upper with full calf lining; Permanent Style notes the quality of leather and stitching.",
+       "sources": [
+        "https://jmweston.com/products/mocassin-180-femme-cuir-lisse-blanc?country=US",
+        "https://www.permanentstyle.com/?p=114087"
+       ]
+      },
+      "Construction": {
+       "score": 4.5,
+       "basis": "spec+expert",
+       "evidence": "Goodyear welt with a long-tanned leather sole, made in Limoges; brand says soles can be changed several times; specialists (Die Workwear, Permanent Style) treat it as the benchmark welted loafer.",
+       "sources": [
+        "https://jmweston.com/products/mocassin-180-femme-cuir-lisse-blanc?country=US",
+        "https://dieworkwear.com/?p=912",
+        "https://www.permanentstyle.com/?p=114087"
+       ]
+      },
+      "Comfort and wear": {
+       "score": 3.17,
+       "basis": "expert+owner_report (men's 180, flagged)",
+       "evidence": "Permanent Style (Aug-Sep 2026): of 9 commenting owners, 6 find them comfortable once fitted (one after a rigid break-in), 2 negative (width never eased; low heel counter makes fit hard). Die Workwear: notoriously stiff, about two months to break in, sizing tricky. High rounded toe 'wall' gives toe room; men's come in six widths, but the women's white calf 180 lists only D and E. All reports are on the men's 180; the women's is the same pattern on a women's scale, unverified.",
+       "sources": [
+        "https://www.permanentstyle.com/?p=114087",
+        "https://dieworkwear.com/?p=912"
+       ],
+       "raw_score": 3.5,
+       "n": 10,
+       "shrinkage": "median 3.0 + (raw - median) x n/(n+20)"
+      },
+      "Durability": {
+       "score": 3.5,
+       "basis": "spec+owner_report",
+       "evidence": "Resolable Goodyear welt and a brand resoling service; two PS commenters say the soles are very hard-wearing (n=2). Owner evidence thin, so held at 3.5.",
+       "sources": [
+        "https://jmweston.com/products/mocassin-180-femme-cuir-lisse-blanc?country=US",
+        "https://www.permanentstyle.com/?p=114087"
+       ]
+      },
+      "Finishing and silhouette": {
+       "score": 4.5,
+       "basis": "expert",
+       "evidence": "Permanent Style singles out the leather and stitching; the 180's high-walled, compact shape is the classic French loafer line.",
+       "sources": [
+        "https://www.permanentstyle.com/?p=114087"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.permanentstyle.com/?p=114087",
+       "https://dieworkwear.com/?p=912"
+      ],
+      "n": 10,
+      "defect_mentions": {
+       "tight width that never eased": "1/10",
+       "hard to fit heel": "1/10",
+       "stiff long break-in": "1/10 (expert)"
+      },
+      "long_term_positive": 2,
+      "long_term_negative": 1,
+      "notes": "Men's 180 owners; one commenter has worn many pairs for about 27 years."
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": "Unusually roomy at the toes (high rounded front), close at the sides.",
+      "cushioning": "Firm: leather sole and insole, no padding.",
+      "arch_support": "Modest; firm welted base, no arch cookie.",
+      "break_in": "Long and stiff: experts say up to two months of regular wear.",
+      "sizing_advice": "Specialists usually go about half a size down from other brands, but it varies by foot shape. Women's 180 comes in D and E widths only (brand EU page), fewer than the men's six; use the brand's measuring tool and fit in store.",
+      "slip_risk_of_sole": "Leather sole: slippery when new and wet.",
+      "resolable": "Yes, several times, including by Weston.",
+      "cobbler_rubber_sole": "Yes, a rubber half sole or full rubber resole is standard on welted shoes.",
+      "fit_notes": "Heel counter is low; heel slip is the common fitting problem.",
+      "care": "Shoe trees and polish; calf takes a shine.",
+      "where_to_try": "J.M. Weston boutique, Madison Avenue, New York (stock and women's sizes not verified).",
+      "returns": "Brand US online policy not verified; buy where exchanges are possible (Die Workwear advice).",
+      "caveat": "Will outlast every other flat here, but it is stiff and hard to fit: buy only after an in-store fitting and accept weeks of break-in.",
+      "sources": [
+       "https://www.permanentstyle.com/?p=114087",
+       "https://dieworkwear.com/?p=912",
+       "https://jmweston.com/products/mocassin-180-femme-cuir-lisse-blanc?country=US",
+       "https://eu.jmweston.com/en/products/mocassin-180-femme-cuir-lisse-blanc"
+      ]
+     },
+     "sources": [
+      "https://jmweston.com/products/mocassin-180-femme-cuir-lisse-blanc?country=US",
+      "https://eu.jmweston.com/en/products/mocassin-180-femme-cuir-lisse-blanc",
+      "https://www.permanentstyle.com/?p=114087",
+      "https://dieworkwear.com/?p=912"
+     ],
+     "evidenced_weight_pct": 100,
+     "quality_1_10": 7.9,
+     "quality_note": "2 x weighted mean over evidenced criteria (100% of weight)."
+    }
+   ],
+   "brand_quality_note": "Ranked on one core piece. Best-built flat in this set; comfort is the trade-off (long break-in, exacting fit). Comfort evidence is from men's 180 owners.",
+   "desirability": {
+    "resale_pct": 19,
+    "resale_source": "TRR J.M. Weston women's shoes, 2 listings with est. retail (thin)",
+    "resale_score": 2.0,
+    "demand_score": 1.0,
+    "insider_score": 6,
+    "fullprice_score": null,
+    "staying_power": 9,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "demand_cat 1.0: in 0 of 14 lists; heritage makers are structurally absent from edits (list coverage, not demand).",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "insider": {
+      "note": "insider_cat 6; specialists treat the 180 as the reference French loafer.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json",
+       "https://www.permanentstyle.com/?p=114087"
+      ]
+     },
+     "fullprice": {
+      "note": "Not checked; null.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Brand marks the 180's 80th anniversary; exact launch year not verified here.",
+      "sources": [
+       "https://jmweston.com/pages/les-80-ans-du-mocassin-180"
+      ]
+     },
+     "taste": {
+      "note": "No logo.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "taste_penalty": 0,
+    "score_1_10": 4.29,
+    "components_used": [
+     "demand_score",
+     "insider_score",
+     "resale_score",
+     "staying_power",
+     "taste_score"
+    ]
+   },
+   "red_team": "Comfort evidence is men's; break-in is long; US price about 13% above EU; resale thin.",
+   "positive_evidence": "Named sole tannery, Goodyear welt, made in Limoges, two widths for women (D, E).",
+   "confidence": "medium",
+   "evidenced_weight_pct_by_piece": [
+    100
+   ],
+   "brand_quality_1_10": 7.9,
+   "quality_spread": null,
+   "pieces_scored": 1,
+   "status": "ranked"
+  },
+  {
+   "brand": "Khaite",
+   "pieces": [
+    {
+     "name": "Marcy flat (mesh with nappa lambskin trim)",
+     "why_core": "Khaite's recurring ballet flat since about 2023, now mostly in mesh and crystal versions; the plain-leather Marcy has left the brand site. Khaite's loafers rotate (Colt launched 2026), so one piece is used.",
+     "price_usd": 790,
+     "price_source": "https://khaite.com/products/marcy-flat-in-black-nude (brand US site, checked 2026-12-01; leather Marcy was $880 at Moda Operandi, now sold out)",
+     "spec_sheet": {
+      "upper": "polyamide mesh with nappa lambskin",
+      "lining": "not stated",
+      "sole": "not stated",
+      "construction": "not disclosed",
+      "made_in": "Italy",
+      "heel_mm": null,
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://khaite.com/products/marcy-flat-in-black-nude",
+       "https://www.modaoperandi.com/women/p/khaite/marcy-ballerina-2/599544"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "Mostly polyamide mesh with lambskin trim; lining not stated.",
+       "sources": [
+        "https://khaite.com/products/marcy-flat-in-black-nude"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or editor wear reports found; ELLE lists it with brand-style claims only.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not photo-checked.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": "Round toe, high vamp.",
+      "cushioning": "Not stated.",
+      "arch_support": "Not stated.",
+      "break_in": null,
+      "sizing_advice": "Brand: runs large, take half a size down.",
+      "slip_risk_of_sole": "Unknown sole.",
+      "resolable": "Unknown.",
+      "cobbler_rubber_sole": "Unknown.",
+      "fit_notes": "Runs large.",
+      "care": "Mesh: spot clean.",
+      "where_to_try": "Khaite New York (SoHo) store; Bergdorf Goodman (not verified).",
+      "returns": "Brand policy not verified.",
+      "caveat": "Spec sheet is thin and it discounts heavily; wait for markdown or skip.",
+      "sources": [
+       "https://khaite.com/products/marcy-flat-in-black-nude"
+      ]
+     },
+     "sources": [
+      "https://khaite.com/products/marcy-flat-in-black-nude",
+      "https://www.modaoperandi.com/women/p/khaite/marcy-ballerina-2/599544",
+      "https://www.whowhatwear.com/fashion/celebrity-style/khaite-colt-loafers-trend-sarah-pidgeon-2026"
+     ],
+     "evidenced_weight_pct": 20,
+     "quality_1_10": null,
+     "quality_note": "Comfort and wear (required) not evidenced on this piece; not scored."
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank: thin specs and no wear evidence.",
+   "desirability": {
+    "resale_pct": 42,
+    "resale_source": "TRR Khaite flats median asking 42% (additions)",
+    "resale_score": 4.2,
+    "demand_score": 4.5,
+    "insider_score": 5.5,
+    "fullprice_score": 3,
+    "staying_power": 3,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "demand_cat 4.5 (4 of 14 lists).",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "insider": {
+      "note": "insider_cat 5.5, no icon.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Marcy variants 40-70% off at Moda, NAP and others (holiday period).",
+      "sources": [
+       "https://www.modaoperandi.com/women/p/khaite/marcy-ballerina-2/599544"
+      ]
+     },
+     "staying_power": {
+      "note": "Styles rotate.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No exterior branding.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "taste_penalty": 0,
+    "score_1_10": 4.71,
+    "components_used": [
+     "demand_score",
+     "fullprice_score",
+     "insider_score",
+     "resale_score",
+     "staying_power",
+     "taste_score"
+    ]
+   },
+   "red_team": "Deep markdowns; leather version dropped; mesh.",
+   "positive_evidence": "Made in Italy; clean, logo-free design.",
+   "confidence": "low",
+   "evidenced_weight_pct_by_piece": [
+    20
+   ],
+   "brand_quality_1_10": null,
+   "quality_spread": null,
+   "pieces_scored": 0,
+   "status": "not_enough_evidence"
+  },
+  {
+   "brand": "Roger Vivier",
+   "pieces": [
+    {
+     "name": "Belle Vivier ballerina, nappa leather (square toe, metal buckle)",
+     "why_core": "The house signature since 1965, essentially unchanged (NAP), the flat most associated with the brand.",
+     "price_usd": 960,
+     "price_source": "https://us.levelshoes.com/roger-vivier-belle-vivier-ballerinas-black-leather-women-ballerinas-hmtj3v (Level Shoes US, nappa, 2026-11-30; NAP patent $920)",
+     "spec_sheet": {
+      "upper": "nappa leather with elastic piping",
+      "lining": "leather",
+      "sole": "not stated",
+      "construction": "not disclosed",
+      "made_in": "Italy",
+      "heel_mm": 25,
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://us.levelshoes.com/roger-vivier-belle-vivier-ballerinas-black-leather-women-ballerinas-hmtj3v",
+       "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/ballet-flats/belle-vivier-patent-leather-ballet-flats/19971654706666285"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4.0,
+       "basis": "spec",
+       "evidence": "Nappa upper, full leather lining.",
+       "sources": [
+        "https://us.levelshoes.com/roger-vivier-belle-vivier-ballerinas-black-leather-women-ballerinas-hmtj3v"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports naming the Belle Vivier ballerina; RV flat owners on PurseForum (n=6, other or unnamed models) are mixed: 2 comfortable, 4 with rubbing, stiffness or buckle pressure. Not counted against this piece.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 4.0,
+       "basis": "photo+retailer",
+       "evidence": "A 1965 silhouette unchanged since; square toe and flat metal buckle, clean nappa (retailer photos).",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/ballet-flats/belle-vivier-patent-leather-ballet-flats/19971654706666285",
+        "https://us.levelshoes.com/roger-vivier-belle-vivier-ballerinas-black-leather-women-ballerinas-hmtj3v"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://forum.purseblog.com/threads/roger-vivier-comfort-fit.1041006/",
+       "https://forum.purseblog.com/threads/roger-vivier-shoes.752773/page-82"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Brand-level forum reports kept in a separate note: of 6 RV-flat owners, 2 positive, 4 negative (bunion rub, patent stiffness, buckle pressure, wide look)."
+     },
+     "guidance": {
+      "heel_height_mm": 25,
+      "toe_box_room": "Low-cut vamp; owners with bunions say the front cut rubs, and it can make a wide foot look wider.",
+      "cushioning": "None stated; thin sole.",
+      "arch_support": "None stated.",
+      "break_in": "Leather softens and becomes comfortable; patent stays stiff (owners: about 4 to 5 wears).",
+      "sizing_advice": "Owners split between true to size and about half a size large (heel slip); try on.",
+      "slip_risk_of_sole": "Leather sole: slippery when wet (sole not specified by retailers).",
+      "resolable": "A cobbler can half-sole; method unknown.",
+      "cobbler_rubber_sole": "Yes (half sole).",
+      "fit_notes": "The buckle edge can press on the top of the foot when walking (1 owner, Trompette).",
+      "care": "Patent: avoid heat and humidity.",
+      "where_to_try": "Roger Vivier boutique, Madison Avenue, New York; Bergdorf Goodman (stock not verified).",
+      "returns": "Net-a-Porter US: free returns within 28 days (standard policy, not re-checked).",
+      "caveat": "Elegant and timeless, but low-cut and unforgiving of bunions; choose leather over patent.",
+      "sources": [
+       "https://forum.purseblog.com/threads/roger-vivier-comfort-fit.1041006/",
+       "https://forum.purseblog.com/threads/roger-vivier-shoes.752773/page-82",
+       "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/ballet-flats/belle-vivier-patent-leather-ballet-flats/19971654706666285"
+      ]
+     },
+     "sources": [
+      "https://us.levelshoes.com/roger-vivier-belle-vivier-ballerinas-black-leather-women-ballerinas-hmtj3v",
+      "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/ballet-flats/belle-vivier-patent-leather-ballet-flats/19971654706666285"
+     ],
+     "evidenced_weight_pct": 30,
+     "quality_1_10": null,
+     "quality_note": "Comfort and wear (required) not evidenced on this piece; not scored."
+    },
+    {
+     "name": "Gommettine buckled ballerina, leather (pointed toe)",
+     "why_core": "RV's softer, lower-priced everyday flat, worn by owners in multiples.",
+     "price_usd": 795,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/pointed-toe-flats/gommettine-buckled-leather-ballet-flats/17957409489836323 (NAP US, 2026-12-01)",
+     "spec_sheet": {
+      "upper": "Italian leather (patent in some colourways)",
+      "lining": "not stated",
+      "sole": "not stated",
+      "construction": "not disclosed",
+      "made_in": "not stated",
+      "heel_mm": null,
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/pointed-toe-flats/gommettine-buckled-leather-ballet-flats/17957409489836323"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Leather upper; lining undisclosed.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/pointed-toe-flats/gommettine-buckled-leather-ballet-flats/17957409489836323"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "Two owners: one with three pairs says leather stretches and grows comfortable, patent stays stiff; a past owner of about a dozen pairs liked them until the low sides showed off a bunion. n=2, below threshold.",
+       "sources": [
+        "https://forum.purseblog.com/threads/roger-vivier-comfort-fit.1041006/"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not photo-checked.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://forum.purseblog.com/threads/roger-vivier-comfort-fit.1041006/"
+      ],
+      "n": 2,
+      "defect_mentions": {
+       "low-cut sides vs bunion": "1/2"
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": "Low-cut vamp; owners with bunions say the front cut rubs, and it can make a wide foot look wider.",
+      "cushioning": "None stated; thin sole.",
+      "arch_support": "None stated.",
+      "break_in": "Leather softens and becomes comfortable; patent stays stiff (owners: about 4 to 5 wears).",
+      "sizing_advice": "Owners split between true to size and about half a size large (heel slip); try on.",
+      "slip_risk_of_sole": "Leather sole: slippery when wet (sole not specified by retailers).",
+      "resolable": "A cobbler can half-sole; method unknown.",
+      "cobbler_rubber_sole": "Yes (half sole).",
+      "fit_notes": "The buckle edge can press on the top of the foot when walking (1 owner, Trompette).",
+      "care": "Patent: avoid heat and humidity.",
+      "where_to_try": "Roger Vivier boutique, Madison Avenue, New York; Bergdorf Goodman (stock not verified).",
+      "returns": "Net-a-Porter US: free returns within 28 days (standard policy, not re-checked).",
+      "caveat": "Elegant and timeless, but low-cut and unforgiving of bunions; choose leather over patent.",
+      "sources": [
+       "https://forum.purseblog.com/threads/roger-vivier-comfort-fit.1041006/",
+       "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/pointed-toe-flats/gommettine-buckled-leather-ballet-flats/17957409489836323"
+      ]
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/pointed-toe-flats/gommettine-buckled-leather-ballet-flats/17957409489836323",
+      "https://forum.purseblog.com/threads/roger-vivier-comfort-fit.1041006/"
+     ],
+     "evidenced_weight_pct": 20,
+     "quality_1_10": null,
+     "quality_note": "Comfort and wear (required) not evidenced on this piece; not scored."
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank: no piece reaches the comfort threshold. Brand-level forum reports lean negative for bunions and patent.",
+   "desirability": {
+    "resale_pct": 17,
+    "resale_source": "TRR RV ballet flats median asking about 17% (additions)",
+    "resale_score": 2.0,
+    "demand_score": 2.0,
+    "insider_score": 7,
+    "fullprice_score": 5,
+    "staying_power": 9,
+    "since_year": 1965,
+    "taste_score": 7,
+    "evidence": {
+     "demand": {
+      "note": "demand_cat 2.0 (1 of 14 lists).",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "insider": {
+      "note": "insider_cat 7; buckle is a named icon.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "fullprice": {
+      "note": "In Mytheresa seasonal sale filter.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Belle Vivier since 1965 (NAP).",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/ballet-flats/belle-vivier-patent-leather-ballet-flats/19971654706666285"
+      ]
+     },
+     "taste": {
+      "note": "No logo; buckle hardware.",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "taste_penalty": 0,
+    "score_1_10": 4.65,
+    "components_used": [
+     "demand_score",
+     "fullprice_score",
+     "insider_score",
+     "resale_score",
+     "staying_power",
+     "taste_score"
+    ]
+   },
+   "red_team": "Weak resale; brand site blocks automated access; forum comfort mixed.",
+   "positive_evidence": "Sixty-year continuity of the Belle Vivier; leather lined.",
+   "confidence": "low",
+   "evidenced_weight_pct_by_piece": [
+    30,
+    20
+   ],
+   "brand_quality_1_10": null,
+   "quality_spread": null,
+   "pieces_scored": 0,
+   "status": "not_enough_evidence"
+  },
+  {
+   "brand": "Manolo Blahnik",
+   "pieces": [
+    {
+     "name": "Hangisi flat (satin, crystal buckle, pointed toe)",
+     "why_core": "The flat version of the house's most famous shoe; sold continuously in satin colours and the brand's best-known flat.",
+     "price_usd": 1395,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/ballet-flats/hangisi-embellished-glittered-satin-point-toe-flats/1647597286939993 (NAP US glittered-satin version, full price $1,395, seen at 50% off and sold out 2026-12-01; plain satin US price not verified)",
+     "spec_sheet": {
+      "upper": "satin (silk or blend not stated) with crystal-embellished buckle",
+      "lining": "not stated",
+      "sole": "not stated (leather on Manolo flats generally; unverified)",
+      "construction": "not disclosed",
+      "made_in": "Italy (Manolo flats on NAP; not shown on this page)",
+      "heel_mm": null,
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/ballet-flats/hangisi-embellished-glittered-satin-point-toe-flats/1647597286939993"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "Satin upper: elegant but marks, frays and stains; not a leather shoe.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/ballet-flats/hangisi-embellished-glittered-satin-point-toe-flats/1647597286939993"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 3.0,
+       "basis": "owner_report (borderline)",
+       "evidence": "PurseForum Hangisi thread (2021): one owner with a bunion found the almond toe box rubbed at first, then very comfortable and loosening after a few wears; another bought calf flats half a size up and still found the toe box tight; a third advises at least half a size up plus a soft insole. A Hangisi mule-flat owner's heel-slip complaint is a different piece and excluded.",
+       "sources": [
+        "https://forum.purseblog.com/threads/manolo-blahnik-hangisi-owners-and-lovers-come-in.362461/page-35",
+        "https://forum.purseblog.com/threads/manolo-blahnik-hangisi-owners-and-lovers-come-in.362461/page-36",
+        "https://forum.purseblog.com/threads/manolo-blahnik-hangisi-owners-and-lovers-come-in.362461/page-37"
+       ],
+       "raw_score": 3.0,
+       "n": 3,
+       "shrinkage": "median 3.0 + (raw - median) x n/(n+20)"
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports on satin wear, crystals or soles.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 4.5,
+       "basis": "photo+editorial",
+       "evidence": "Long pointed last and the jewelled buckle are the brand's signature; line is exceptionally elegant.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/ballet-flats/hangisi-embellished-glittered-satin-point-toe-flats/1647597286939993"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://forum.purseblog.com/threads/manolo-blahnik-hangisi-owners-and-lovers-come-in.362461/page-35",
+       "https://forum.purseblog.com/threads/manolo-blahnik-hangisi-owners-and-lovers-come-in.362461/page-36",
+       "https://forum.purseblog.com/threads/manolo-blahnik-hangisi-owners-and-lovers-come-in.362461/page-37"
+      ],
+      "n": 3,
+      "defect_mentions": {
+       "tight toe box": "1/3"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Thin and mostly sizing talk."
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": "Pointed but with an almond-shaped toe box that owners say eases with wear; tight for wide feet at first.",
+      "cushioning": "None stated; owners add a soft insole.",
+      "arch_support": "None.",
+      "break_in": "A few wears; satin gives a little.",
+      "sizing_advice": "Most go half a size up; Manolo runs narrow (Farfetch guide).",
+      "slip_risk_of_sole": "Likely leather sole: slippery (unverified).",
+      "resolable": "A cobbler can half-sole.",
+      "cobbler_rubber_sole": "Yes (half sole).",
+      "fit_notes": "Narrow; heel slip reported on the mule version.",
+      "care": "Satin: keep dry; crystals can loosen (not reported).",
+      "where_to_try": "Manolo Blahnik boutique, West 54th Street, New York; Bergdorf Goodman, Saks, Neiman Marcus shoe salons (stock not verified).",
+      "returns": "Varies by store; NAP US free returns within 28 days (standard policy, not re-checked).",
+      "caveat": "An evening and occasion flat: satin and a narrow point make it a poor everyday walker.",
+      "sources": [
+       "https://farfetch.com/style-guide/how-to/manolo-blahnik-shoes-a-styling-size-fit-guide",
+       "https://forum.purseblog.com/threads/manolo-blahnik-hangisi-owners-and-lovers-come-in.362461/page-36"
+      ]
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/ballet-flats/hangisi-embellished-glittered-satin-point-toe-flats/1647597286939993",
+      "https://forum.purseblog.com/threads/manolo-blahnik-hangisi-owners-and-lovers-come-in.362461/page-35",
+      "https://forum.purseblog.com/threads/manolo-blahnik-hangisi-owners-and-lovers-come-in.362461/page-36",
+      "https://forum.purseblog.com/threads/manolo-blahnik-hangisi-owners-and-lovers-come-in.362461/page-37",
+      "https://farfetch.com/style-guide/how-to/manolo-blahnik-shoes-a-styling-size-fit-guide"
+     ],
+     "evidenced_weight_pct": 60,
+     "quality_1_10": 6.17,
+     "quality_note": "2 x weighted mean over evidenced criteria (60% of weight)."
+    },
+    {
+     "name": "Maysale flat (suede, point toe, Pilgrim buckle)",
+     "why_core": "In the line since 1991 (NAP), the house's everyday flat.",
+     "price_usd": 985,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/pointed-toe-flats/maysale-suede-point-toe-flats/1647597338642787 (NAP US full price, checked 2026-11-30)",
+     "spec_sheet": {
+      "upper": "suede",
+      "lining": "not stated",
+      "sole": "not stated",
+      "construction": "not disclosed",
+      "made_in": "Italy",
+      "heel_mm": null,
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/pointed-toe-flats/maysale-suede-point-toe-flats/1647597338642787"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Suede upper; lining undisclosed.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/pointed-toe-flats/maysale-suede-point-toe-flats/1647597338642787"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "One stylist calls it comfortable despite a pinched look (Farfetch); n=1.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not photo-checked this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://farfetch.com/style-guide/how-to/manolo-blahnik-shoes-a-styling-size-fit-guide"
+      ],
+      "n": 1,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": "Pointed; narrow.",
+      "cushioning": "Not stated.",
+      "arch_support": "None stated.",
+      "break_in": null,
+      "sizing_advice": "Manolo runs narrow; many go half a size up (Farfetch).",
+      "slip_risk_of_sole": "Unknown sole.",
+      "resolable": "Unknown.",
+      "cobbler_rubber_sole": "Likely (half sole).",
+      "fit_notes": "Narrow.",
+      "care": "Suede protector.",
+      "where_to_try": "Manolo Blahnik New York boutique; Bergdorf, Saks.",
+      "returns": "NAP US 28 days (not re-checked).",
+      "caveat": "Marked down often; wait for sale if you buy.",
+      "sources": [
+       "https://farfetch.com/style-guide/how-to/manolo-blahnik-shoes-a-styling-size-fit-guide",
+       "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/pointed-toe-flats/maysale-suede-point-toe-flats/1647597338642787"
+      ]
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/pointed-toe-flats/maysale-suede-point-toe-flats/1647597338642787",
+      "https://farfetch.com/style-guide/how-to/manolo-blahnik-shoes-a-styling-size-fit-guide"
+     ],
+     "evidenced_weight_pct": 20,
+     "quality_1_10": null,
+     "quality_note": "Comfort and wear (required) not evidenced on this piece; not scored."
+    }
+   ],
+   "brand_quality_note": "Ranked on the Hangisi flat alone (borderline comfort sample of 3). Silhouette is the reason to buy; it is not a walking flat.",
+   "desirability": {
+    "resale_pct": 26,
+    "resale_source": "TRR Manolo flats median asking about 26% (additions)",
+    "resale_score": 2.1,
+    "demand_score": 3.5,
+    "insider_score": 6.5,
+    "fullprice_score": 4,
+    "staying_power": 8,
+    "since_year": 1991,
+    "taste_score": 8,
+    "evidence": {
+     "demand": {
+      "note": "demand_cat 3.5 (3 of 14 lists).",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "insider": {
+      "note": "insider_cat 6.5; Maysale and Hangisi named icons.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "fullprice": {
+      "note": "NAP sale 30-50% off on several Manolo flats including a Hangisi flat at 50% (holiday period).",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/ballet-flats/hangisi-embellished-glittered-satin-point-toe-flats/1647597286939993"
+      ]
+     },
+     "staying_power": {
+      "note": "Maysale since 1991 (NAP).",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/pointed-toe-flats/maysale-suede-point-toe-flats/1647597338642787"
+      ]
+     },
+     "taste": {
+      "note": "No logo.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "taste_penalty": 0,
+    "score_1_10": 4.79,
+    "components_used": [
+     "demand_score",
+     "fullprice_score",
+     "insider_score",
+     "resale_score",
+     "staying_power",
+     "taste_score"
+    ]
+   },
+   "red_team": "Satin uppers; narrow fit; frequent markdowns; very thin wear evidence.",
+   "positive_evidence": "Owner with a bunion found the Hangisi flat comfortable after a few wears.",
+   "confidence": "low",
+   "evidenced_weight_pct_by_piece": [
+    60,
+    20
+   ],
+   "brand_quality_1_10": 6.17,
+   "quality_spread": null,
+   "pieces_scored": 1,
+   "status": "ranked"
+  },
+  {
+   "brand": "Valentino Garavani",
+   "pieces": [
+    {
+     "name": "Rockstud pointed-toe ballet flat with ankle strap, leather",
+     "why_core": "The original Rockstud flat (line since 2010), the most-discussed Valentino flat on PurseForum.",
+     "price_usd": 890,
+     "price_source": "Net-a-Porter US full price $890, seen at 50% off (additions research, 2026-11-30)",
+     "spec_sheet": {
+      "upper": "leather with platinum-finish studs",
+      "lining": "not stated",
+      "sole": "leather (owners discuss adding protective soles)",
+      "construction": "not disclosed",
+      "made_in": "Italy",
+      "heel_mm": null,
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.purseblog.com/valentino/ultimate-shoe-guide-valentino-rockstud",
+       "https://forum.purseblog.com/threads/do-you-add-protective-soles-to-your-valentino-rockstuds.942946/"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Leather upper; lining undisclosed. One 2016 owner's matte-leather flats scratched and peeled after three wears (n=1; Harrods repaired them).",
+       "sources": [
+        "https://forum.purseblog.com/threads/never-buying-valentino-again-very-upset.940603/"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 2.87,
+       "basis": "owner_report",
+       "evidence": "PurseBlog guide commenters: one needed a full year to break in the flats; another tolerates them only 1 to 2 hours. PurseForum sizing thread: non-caged flats run large and barely stay on; a reply recommends full cushioned insoles because the flats lack support. n=3, all negative or qualified.",
+       "sources": [
+        "https://www.purseblog.com/valentino/ultimate-shoe-guide-valentino-rockstud",
+        "https://forum.purseblog.com/threads/valentino-shoe-sizing-questions-advice-here.559245/page-11"
+       ],
+       "raw_score": 2.0,
+       "n": 3,
+       "shrinkage": "median 3.0 + (raw - median) x n/(n+20)"
+      },
+      "Durability": {
+       "score": 2.88,
+       "basis": "owner_report",
+       "evidence": "PurseForum protective-sole thread (about 15 posts): several owners say the pointed sole tip wears down after one or a few wears and the toe creases without a protective sole; most add a cobbler sole early. One 2016 peeling case. Rates not computable; pattern is consistent.",
+       "sources": [
+        "https://forum.purseblog.com/threads/do-you-add-protective-soles-to-your-valentino-rockstuds.942946/",
+        "https://forum.purseblog.com/threads/never-buying-valentino-again-very-upset.940603/"
+       ],
+       "raw_score": 2.5,
+       "n": 6,
+       "shrinkage": "median 3.0 + (raw - median) x n/(n+20)"
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not photo-checked this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.purseblog.com/valentino/ultimate-shoe-guide-valentino-rockstud",
+       "https://forum.purseblog.com/threads/valentino-shoe-sizing-questions-advice-here.559245/page-11",
+       "https://forum.purseblog.com/threads/do-you-add-protective-soles-to-your-valentino-rockstuds.942946/",
+       "https://forum.purseblog.com/threads/never-buying-valentino-again-very-upset.940603/"
+      ],
+      "n": 9,
+      "defect_mentions": {
+       "tip wear after 1-2 wears": "several of ~6 posters",
+       "long break-in or short wear tolerance": "2/3",
+       "runs large/heel slip": "1/3",
+       "leather peeling": "1"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 1,
+      "notes": "Older threads (2014-2016 era)."
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": "Pointed and narrow.",
+      "cushioning": "None; owners add full cushioned insoles.",
+      "arch_support": "None.",
+      "break_in": "Long; one owner took a year.",
+      "sizing_advice": "Non-caged flats run large; caged and strapped versions hold the foot better. Wide feet go half up for closed styles.",
+      "slip_risk_of_sole": "Leather sole: slippery; tip wears fast.",
+      "resolable": "A cobbler can add a protective sole and metal tip; done routinely.",
+      "cobbler_rubber_sole": "Yes, recommended before or soon after first wear.",
+      "fit_notes": "Heel slip in non-strapped versions.",
+      "care": "Studs catch on fabric.",
+      "where_to_try": "Valentino boutiques (Fifth Avenue); Saks, Neiman Marcus, Bergdorf (stock not verified).",
+      "returns": "NAP US 28 days (not re-checked).",
+      "caveat": "Recognisable and often discounted, but owners describe a hard break-in and fast sole wear.",
+      "sources": [
+       "https://www.purseblog.com/valentino/ultimate-shoe-guide-valentino-rockstud",
+       "https://forum.purseblog.com/threads/valentino-shoe-sizing-questions-advice-here.559245/page-11",
+       "https://forum.purseblog.com/threads/do-you-add-protective-soles-to-your-valentino-rockstuds.942946/"
+      ]
+     },
+     "sources": [
+      "https://www.purseblog.com/valentino/ultimate-shoe-guide-valentino-rockstud",
+      "https://forum.purseblog.com/threads/valentino-shoe-sizing-questions-advice-here.559245/page-11",
+      "https://forum.purseblog.com/threads/do-you-add-protective-soles-to-your-valentino-rockstuds.942946/",
+      "https://forum.purseblog.com/threads/never-buying-valentino-again-very-upset.940603/"
+     ],
+     "evidenced_weight_pct": 65,
+     "quality_1_10": 5.82,
+     "quality_note": "2 x weighted mean over evidenced criteria (65% of weight)."
+    },
+    {
+     "name": "Rockstud caged kidskin ballerina",
+     "why_core": "The round-toe caged version sold on the US site; straps keep it on.",
+     "price_usd": 1190,
+     "price_source": "https://www.valentino.com/en-us/product-rockstud-kidskin-ballerinas-WS0QQ0WZD_0NO (brand US site, 2026-11-30)",
+     "spec_sheet": {
+      "upper": "kidskin with studs and metal toe cap",
+      "lining": "not stated",
+      "sole": "not stated",
+      "construction": "not disclosed",
+      "made_in": "Italy",
+      "heel_mm": 5,
+      "mill": "not named",
+      "disclosure": 1,
+      "sources": [
+       "https://www.valentino.com/en-us/product-rockstud-kidskin-ballerinas-WS0QQ0WZD_0NO"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Kidskin upper; lining undisclosed.",
+       "sources": [
+        "https://www.valentino.com/en-us/product-rockstud-kidskin-ballerinas-WS0QQ0WZD_0NO"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "One owner says the caged flats never slip off (n=1).",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None piece-specific.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not photo-checked.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://forum.purseblog.com/threads/valentino-shoe-sizing-questions-advice-here.559245/page-11"
+      ],
+      "n": 1,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "heel_height_mm": 5,
+      "toe_box_room": "Round toe with a metal cap: no give at the toe.",
+      "cushioning": "None stated.",
+      "arch_support": "None stated.",
+      "break_in": null,
+      "sizing_advice": "Italian sizing; owners advise buying in Italian sizes.",
+      "slip_risk_of_sole": "Unknown sole.",
+      "resolable": "Unknown.",
+      "cobbler_rubber_sole": "Likely.",
+      "fit_notes": "Cage straps hold the foot well.",
+      "care": "Studs catch.",
+      "where_to_try": "Valentino Fifth Avenue.",
+      "returns": "Brand policy not verified.",
+      "caveat": "Metal toe cap and studs: a statement, not an easy flat.",
+      "sources": [
+       "https://www.valentino.com/en-us/product-rockstud-kidskin-ballerinas-WS0QQ0WZD_0NO",
+       "https://forum.purseblog.com/threads/valentino-shoe-sizing-questions-advice-here.559245/page-11"
+      ]
+     },
+     "sources": [
+      "https://www.valentino.com/en-us/product-rockstud-kidskin-ballerinas-WS0QQ0WZD_0NO"
+     ],
+     "evidenced_weight_pct": 20,
+     "quality_1_10": null,
+     "quality_note": "Comfort and wear (required) not evidenced on this piece; not scored."
+    }
+   ],
+   "brand_quality_note": "Ranked on the pointed-toe Rockstud flat; evidence is small but uniformly negative on break-in and sole wear.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 1.0,
+    "insider_score": 5,
+    "fullprice_score": 2,
+    "staying_power": 7,
+    "since_year": 2010,
+    "taste_score": 4,
+    "evidence": {
+     "demand": {
+      "note": "demand_cat 1.0 (0 of 14 dated lists); Rockstud searches spiked after Devil Wears Prada 2 (Fashionphile).",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "insider": {
+      "note": "insider_cat 5.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Own US site has a sale section; NAP Rockstud flats 50% off.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Rockstud since 2010 (brand history; not re-verified).",
+      "sources": []
+     },
+     "taste": {
+      "note": "Studs read as prominent branding: taste 4, penalty 0.75.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "taste_penalty": 0.75,
+    "score_1_10": 2.56,
+    "components_used": [
+     "demand_score",
+     "fullprice_score",
+     "insider_score",
+     "staying_power",
+     "taste_score"
+    ]
+   },
+   "red_team": "Heavy discounting; studs are loud; owners report fast tip wear.",
+   "positive_evidence": "Strapped and caged versions stay on the foot.",
+   "confidence": "low",
+   "evidenced_weight_pct_by_piece": [
+    65,
+    20
+   ],
+   "brand_quality_1_10": 5.82,
+   "quality_spread": null,
+   "pieces_scored": 1,
+   "status": "ranked"
+  },
+  {
+   "brand": "Saint Laurent",
+   "pieces": [
+    {
+     "name": "Le Loafer penny slipper, leather (gathered toe, Cassandre plaque)",
+     "why_core": "The most-named designer loafer of the cycle: in 8 of 14 editor lists and #2 Lyst hottest product Q3-25. Saint Laurent's other flats rotate, so one piece is used.",
+     "price_usd": 1100,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/shoes/loafers/le-loafer-logo-embellished-slip-ons/46376663162979529 (NAP US, checked 2026-12-01; eel version $1,350; UK shiny creased leather GBP 880)",
+     "spec_sheet": {
+      "upper": "leather (calf; eel and suede versions)",
+      "lining": "leather",
+      "sole": "leather; leather insole",
+      "construction": "not disclosed (soft slipper build)",
+      "made_in": "Italy",
+      "heel_mm": null,
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/en-us/saint-laurent-le-loafer-leather-penny-loafers-2160066.html",
+       "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/shoes/loafers/le-loafer-logo-embellished-slip-ons/46376663162979529"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4.0,
+       "basis": "spec",
+       "evidence": "Leather upper, lining, insole and sole (Mytheresa).",
+       "sources": [
+        "https://www.mytheresa.com/en-us/saint-laurent-le-loafer-leather-penny-loafers-2160066.html"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No editor wear test or owner reports found (Who What Wear features it without wear notes; a sneaker retailer's blog makes untested claims, not counted).",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 3.5,
+       "basis": "retailer photo",
+       "evidence": "Soft gathered toe and low slipper line are elegant; gold Cassandre plaque at the penny slot is the visible logo.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/shoes/loafers/le-loafer-logo-embellished-slip-ons/46376663162979529"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.whowhatwear.com/ysl-loafers"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "No owner sample found in 4 searches."
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": "Round, gathered toe.",
+      "cushioning": "Not stated; unpadded slipper.",
+      "arch_support": "None stated.",
+      "break_in": "Soft leather slipper: expected short (not verified).",
+      "sizing_advice": "Mytheresa: true to size, European sizing.",
+      "slip_risk_of_sole": "Leather sole: slippery when wet.",
+      "resolable": "A cobbler can half-sole.",
+      "cobbler_rubber_sole": "Yes (half sole).",
+      "fit_notes": "Slipper cut: heel slip risk for narrow heels (general, not reported).",
+      "care": "Leather care; suede and eel need protection.",
+      "where_to_try": "Saint Laurent Madison Avenue and SoHo; Bergdorf, Saks, Neiman Marcus (stock not verified).",
+      "returns": "NAP US free returns within 28 days (standard, not re-checked).",
+      "caveat": "The fashion loafer of the moment with a gold logo plaque; nobody has reported how it wears.",
+      "sources": [
+       "https://www.mytheresa.com/en-us/saint-laurent-le-loafer-leather-penny-loafers-2160066.html",
+       "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/shoes/loafers/le-loafer-logo-embellished-slip-ons/46376663162979529"
+      ]
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/shoes/loafers/le-loafer-logo-embellished-slip-ons/46376663162979529",
+      "https://www.mytheresa.com/en-us/saint-laurent-le-loafer-leather-penny-loafers-2160066.html",
+      "https://www.whowhatwear.com/ysl-loafers"
+     ],
+     "evidenced_weight_pct": 30,
+     "quality_1_10": null,
+     "quality_note": "Comfort and wear (required) not evidenced on this piece; not scored."
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank: full leather spec, but no comfort or wear evidence for Le Loafer.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 8.0,
+    "insider_score": 6.5,
+    "fullprice_score": null,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 5,
+    "evidence": {
+     "demand": {
+      "note": "Heavily named outside the list (shoe_desirability_cat): Le Loafer in 8 of 14 lists; #2 Lyst hottest product Q3-25 (outside the bonus window). demand_cat = 1 + 12 x 8/14 = 7.9, rounded to 8.0.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "insider": {
+      "note": "Judgment 6.5: a named icon of the current cycle, but a trend loafer from a logo house rather than a connoisseur pick.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Not checked; null.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Launch year not verified; null.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Gold Cassandre plaque on the strap: visible logo, taste 5 (penalty 0.25).",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/shoes/loafers/le-loafer-logo-embellished-slip-ons/46376663162979529"
+      ]
+     }
+    },
+    "confidence": "low",
+    "taste_penalty": 0.25,
+    "score_1_10": 6.66,
+    "components_used": [
+     "demand_score",
+     "insider_score",
+     "taste_score"
+    ]
+   },
+   "red_team": "Trend-led; logo plaque; resale and markdown not checked.",
+   "positive_evidence": "All-leather build made in Italy.",
+   "confidence": "low",
+   "evidenced_weight_pct_by_piece": [
+    30
+   ],
+   "brand_quality_1_10": null,
+   "quality_spread": null,
+   "pieces_scored": 0,
+   "status": "not_enough_evidence"
+  },
+  {
+   "brand": "Bottega Veneta",
+   "pieces": [
+    {
+     "name": "Astaire knot loafer, calf",
+     "why_core": "BV's main women's loafer across the last few seasons and the BV flat most named in editor lists (with Silenzio and James). One piece used; the others were not researched for budget reasons.",
+     "price_usd": 1100,
+     "price_source": "https://www.fwrd.com/v/astaire-loafers (FWRD US $1,100 brown; black $1,200; Level Shoes US $1,375 duties included)",
+     "spec_sheet": {
+      "upper": "calf leather with knot across the instep",
+      "lining": "leather",
+      "sole": "leather with rubber tip; low stacked heel",
+      "construction": "not disclosed",
+      "made_in": "Italy",
+      "heel_mm": null,
+      "mill": "not named",
+      "disclosure": 2,
+      "sources": [
+       "https://us.levelshoes.com/bottega-veneta-astaire-loafers-brown-calf-leather-women-loafers-abybpm",
+       "https://www.fwrd.com/v/astaire-loafers"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4.0,
+       "basis": "spec",
+       "evidence": "Calf upper, leather lining.",
+       "sources": [
+        "https://us.levelshoes.com/bottega-veneta-astaire-loafers-brown-calf-leather-women-loafers-abybpm"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or editor wear reports found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "None; the rubber toe tip helps the commonest wear point.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not photo-checked.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": ""
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": "Almond toe.",
+      "cushioning": "Not stated.",
+      "arch_support": "Not stated.",
+      "break_in": null,
+      "sizing_advice": "Level Shoes: true to size.",
+      "slip_risk_of_sole": "Leather sole with rubber tip: moderate.",
+      "resolable": "A cobbler can half-sole.",
+      "cobbler_rubber_sole": "Yes.",
+      "fit_notes": "True to size (retailer).",
+      "care": "Leather care.",
+      "where_to_try": "Bottega Veneta Madison Avenue; Bergdorf, Saks, Nordstrom (stock not verified).",
+      "returns": "FWRD and Nordstrom offer free returns (standard policies, not re-checked).",
+      "caveat": "Discreet and well specified, but no wear record yet.",
+      "sources": [
+       "https://us.levelshoes.com/bottega-veneta-astaire-loafers-brown-calf-leather-women-loafers-abybpm",
+       "https://www.fwrd.com/v/astaire-loafers"
+      ]
+     },
+     "sources": [
+      "https://www.fwrd.com/v/astaire-loafers",
+      "https://us.levelshoes.com/bottega-veneta-astaire-loafers-brown-calf-leather-women-loafers-abybpm"
+     ],
+     "evidenced_weight_pct": 20,
+     "quality_1_10": null,
+     "quality_note": "Comfort and wear (required) not evidenced on this piece; not scored."
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6.0,
+    "insider_score": 7,
+    "fullprice_score": 7,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "Heavily named outside the list: 6 of 14 lists (Astaire, Silenzio, James): demand_cat = 1 + 12 x 6/14 = 6.1, rounded to 6.0.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "insider": {
+      "note": "Judgment 7: logo-free, editor quiet-luxury favourite.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Brand-level: no BV shoes on markdown in Nordstrom Cyber Sale or Mytheresa sale (heels_b check, 2026-12-01).",
+      "sources": [
+       "research_v3/heels_b.json"
+      ]
+     },
+     "staying_power": {
+      "note": "Loafer styles rotate; null.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logo.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "taste_penalty": 0,
+    "score_1_10": 6.93,
+    "components_used": [
+     "demand_score",
+     "fullprice_score",
+     "insider_score",
+     "taste_score"
+    ]
+   },
+   "red_team": "Styles rotate quickly, so owner evidence rarely builds up.",
+   "positive_evidence": "Leather-lined, rubber toe tip, made in Italy.",
+   "confidence": "low",
+   "evidenced_weight_pct_by_piece": [
+    20
+   ],
+   "brand_quality_1_10": null,
+   "quality_spread": null,
+   "pieces_scored": 0,
+   "status": "not_enough_evidence"
+  }
+ ]
+}

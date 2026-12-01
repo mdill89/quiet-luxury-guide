@@ -1,0 +1,1567 @@
+{
+ "category": "Flats and loafers",
+ "checked_date": "2026-11-30",
+ "brands": [
+  {
+   "brand": "Loro Piana",
+   "line": "main line (White Sole)",
+   "reference_item": "Summer Charms Walk Loafer, suede (women's)",
+   "item_type": "loafer (moccasin-style, rubber sole)",
+   "price_usd": 1190,
+   "price_source": "https://us.loropiana.com/en/shoes/woman/white-sole/summer-walk-loafer-FAI1392_1230.html",
+   "price_note": "Brand US site, checked 2026-11-30. Entry suede Summer Charms Walk is $1,190; other suede colourways $1,575 (e.g. https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html). The plain women's Summer Walk (FAI1392) shows no live price; first pass left it null.",
+   "made_in": "Italy (product page)",
+   "maker": "Loro Piana (Porto Sant'Elpidio shoe factory per Gentleman's Gazette; not stated per product)",
+   "specs": "suede upper; leather lining; leather insole; slip-resistant moulded rubber sole; photos show no visible outsole or sidewall stitching",
+   "spec_sheet": {
+    "composition": "upper 100% suede; lining leather; insole leather; sole rubber",
+    "recycled_share": "n/a",
+    "fiber_detail": "'Silky Suede' (brand); tannery not named",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "undisclosed by brand; product close-up shows a moulded rubber unit sole with no visible stitch line on sole or sidewall (proxy: cemented)",
+    "disclosure": 2,
+    "sources": [
+     "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html",
+     "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4.5,
+     "basis": "spec",
+     "evidence": "Hands-on review found the suede even, blemish-free and well judged in thickness; current women's model is fully leather-lined with a leather insole. Tannery not named, so not 5.",
+     "sources": [
+      "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/",
+      "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html"
+     ]
+    },
+    "Construction": {
+     "score": 2.5,
+     "basis": "proxy",
+     "evidence": "Proxy: brand close-up of the women's sole shows a moulded rubber unit with no stitch channel or sidewall stitching, consistent with a cemented sole; brand states no method and the expert reviewer could not verify claims of Blake. Judged as a boat-shoe style, the upper work is neat but the sole is not conventionally resoleable.",
+     "sources": [
+      "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html",
+      "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/"
+     ]
+    },
+    "Durability": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "Expert: uppers strong but rubber sole not built for daily street wear. A reader's 2014 pair still looks new apart from a yellowed sole. Suede stretches noticeably (boutique advises sizing down). All men's version.",
+     "sources": [
+      "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/",
+      "https://styleforum.net/threads/loro-piana-walking-shoes-thoughts-reviews.346260/post-12050951"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 4.5,
+     "basis": "owner_report",
+     "evidence": "Expert found them very comfortable with no pinching or chafing out of the box (but no more so than other unlined summer loafers). One owner report from the user: has worn Loro Piana men's shoes and found them very nice (men's, not the women's reference). Runs large; size down.",
+     "sources": [
+      "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/",
+      "owner report (user, men's Loro Piana shoes)"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 4.5,
+     "basis": "proxy",
+     "evidence": "Tight, consistent stitching, neatly trimmed pieces, even nap; no QC complaints found.",
+     "sources": [
+      "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Construction: cemented sole (photo proxy) -> max 3"
+   ],
+   "insufficient_evidence": false,
+   "status": "verified",
+   "review_sample": {
+    "sources": [
+     "Gentleman's Gazette (expert, men's)",
+     "Styleforum thread (2 posts)",
+     "user owner report (men's)"
+    ],
+    "n": 4,
+    "defect_mentions": {
+     "suede stretching": 2,
+     "sole yellowing": 1
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "No women's retailer reviews found. Owner report counted once, flagged men's."
+   },
+   "red_team": "Expert verdict: excellent materials but not 2-3x better than peers at a fraction of the price; brand discloses no construction. Price ladder from $725-1,000 (2023, men's) to $1,190-1,575 (2026, women's charms model). No sole-separation reports found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Step 7 calibration check: Upper 4.5 meets the materials presumption; overall quality lands above every contemporary brand scored here (Sam Edelman, Margaux, Everlane), so no anomaly. It trails Carmina and Crockett & Jones because it is a cemented boat-shoe build. Evidence holds; no adjustment made. The user's positive men's experience is recorded as one owner report and does not move the upper or construction scores."
+  },
+  {
+   "brand": "The Row",
+   "line": "main line",
+   "reference_item": "Soft Leather Loafer",
+   "item_type": "loafer (unstructured)",
+   "price_usd": 1250,
+   "price_source": "https://www.modaoperandi.com/women/p/the-row/soft-loafer/708161",
+   "price_note": "Full retail $1,250 (Moda Operandi; same at Net-a-Porter US https://www.net-a-porter.com/en-us/shop/product/the-row/shoes/loafers/leather-loafers/1647597318709908). Carried from first pass, checked 2026-11-30.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "lambskin nappa upper; lambskin lining; hand-painted calfskin sole; method undisclosed; pleated slipper-loafer",
+   "spec_sheet": {
+    "composition": "upper lambskin; lining lambskin; sole calfskin",
+    "recycled_share": "n/a",
+    "fiber_detail": "lamb nappa",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown method; leather sole",
+    "disclosure": 2,
+    "sources": [
+     "https://www.modaoperandi.com/women/p/the-row/soft-loafer/708161"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Full lambskin upper and lining with calf sole; soft but less abrasion-resistant than calf; tannery unnamed.",
+     "sources": [
+      "https://www.modaoperandi.com/women/p/the-row/soft-loafer/708161"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Method undisclosed (first pass gave a placeholder 3; removed per v2).",
+     "sources": [
+      "https://www.modaoperandi.com/women/p/the-row/soft-loafer/708161"
+     ]
+    },
+    "Durability": {
+     "score": 2.5,
+     "basis": "anecdotal",
+     "evidence": "Writer reports scuffed soles after one 1.3-mile walk in the sibling Ava flat and a friend's Row sandals breaking within weeks; a blogger with several pairs of one loafer says they hold up.",
+     "sources": [
+      "https://emiliapetrarca.substack.com/p/my-conspiracy-theory-about-the-row",
+      "https://theglamandglitter.com/2026/02/the-row-loafers-and-the-affordable-options/"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "Blisters on a first walk (Ava sibling); tight even after sizing down per a blogger.",
+     "sources": [
+      "https://emiliapetrarca.substack.com/p/my-conspiracy-theory-about-the-row",
+      "https://theglamandglitter.com/2026/02/the-row-loafers-and-the-affordable-options/"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Clean, logo-free finishing praised; inconsistent sizing reported.",
+     "sources": [
+      "https://theglamandglitter.com/2026/02/the-row-loafers-and-the-affordable-options/"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "insufficient_evidence": false,
+   "status": "provisional",
+   "review_sample": {
+    "sources": [
+     "Substack (Petrarca)",
+     "theglamandglitter.com"
+    ],
+    "n": 3,
+    "defect_mentions": {
+     "sole scuffing": 1,
+     "early breakage (sandal)": 1,
+     "blisters": 1,
+     "sizing": 1
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "Partly sibling models (Ava, sandals); flagged."
+   },
+   "red_team": "Maker undisclosed. Durability complaints are from a 2025-26 Substack and concern siblings. Price far above what disclosed specs justify. Core range rotates (Ava, Soft, Enzo).",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Lamb-on-lamb slipper with an undisclosed build; most of the price is design."
+  },
+  {
+   "brand": "Prada",
+   "line": "main line",
+   "reference_item": "Monolith brushed leather loafers",
+   "item_type": "loafer (lug sole)",
+   "price_usd": 1320,
+   "price_source": "https://www.mytheresa.com/us/en/women/prada-monolith-brushed-leather-loafers-black-p00587735",
+   "price_note": "Mytheresa US incl. duties (first pass); prada.com Belgium EUR 990 (https://www.prada.com/be/en/p/brushed-leather-monolith-loafers/1D649M_B4L_F0002_F_B055). Classic non-lug loafer cited at $1,200.",
+   "made_in": "Italy (retailer)",
+   "maker": "unknown (Prada group)",
+   "specs": "brushed (spazzolato) calf upper; leather lining; removable leather-covered insole; expanded rubber lug sole 55mm; method undisclosed",
+   "spec_sheet": {
+    "composition": "upper calf (brushed); lining leather; insole leather-covered, removable; sole expanded rubber",
+    "recycled_share": "n/a",
+    "fiber_detail": "spazzolato calf (heavily finished)",
+    "mill": "unknown",
+    "weight_spec": "sole 55mm",
+    "made_in": "Italy",
+    "construction": "unknown; moulded lug unit",
+    "disclosure": 2,
+    "sources": [
+     "https://www.prada.com/be/en/p/brushed-leather-monolith-loafers/1D649M_B4L_F0002_F_B055",
+     "https://www.mytheresa.com/us/en/women/prada-monolith-brushed-leather-loafers-black-p00587735"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Calf with full leather lining, but spazzolato is a heavy glossy finish that hides grain; tannery unnamed.",
+     "sources": [
+      "https://www.prada.com/be/en/p/brushed-leather-monolith-loafers/1D649M_B4L_F0002_F_B055",
+      "https://www.aol.com/why-prada-brushed-leather-loafer-140000792.html"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed; first-pass placeholder removed.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports; first-pass default 3 removed per Step 4.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "Resale guide summarises reviewer reports: snug when new, blisters if worn too long too soon.",
+     "sources": [
+      "https://www.fashionphile.com/blogs/academy/a-guide-to-prada-shoes"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No product-specific QC evidence (first pass cited a group-level Miu Miu statement; removed).",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "insufficient_evidence": false,
+   "status": "provisional",
+   "review_sample": {
+    "sources": [
+     "Fashionphile guide (aggregated)"
+    ],
+    "n": 1,
+    "defect_mentions": {
+     "blisters/break-in": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Very thin."
+   },
+   "red_team": "CNN (Dec 2025) cites Prada Group (Miu Miu) apparel failures, not shoes. PurseForum thread on some Prada bags made in China; unverified claim some Prada sneakers made in Vietnam. Nothing loafer-specific.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Downgraded from medium: two first-pass scores were defaults without evidence."
+  },
+  {
+   "brand": "Gucci",
+   "line": "main line",
+   "reference_item": "Horsebit 1953 leather loafers",
+   "item_type": "loafer",
+   "price_usd": 1090,
+   "price_source": "https://www.net-a-porter.com/en-us/shop/product/gucci/shoes/loafers/horsebit-1953-leather-loafers/1647597356260672",
+   "price_note": "Net-a-Porter US full retail. Was $670 (2018, Gentleman's Gazette) and $920 at Gucci.com per Marie Claire (undated); about +63% since 2018.",
+   "made_in": "Italy",
+   "maker": "unknown (Florence-area production)",
+   "specs": "calf upper with hand-sewn moc toe; textile lining (modern version); leather insole without heel padding; thin Blake-stitched leather sole; glued heel",
+   "spec_sheet": {
+    "composition": "upper calf; lining textile (fibre unstated); insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "calf",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "Blake-stitched thin leather sole; glued heel; factory resoling 2-3 months",
+    "disclosure": 2,
+    "sources": [
+     "https://www.gentlemansgazette.com/is-it-worth-gucci-loafers/"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Teardown rated the calf very good but found the leather lining replaced by textile; gate caps at 3.",
+     "sources": [
+      "https://www.gentlemansgazette.com/is-it-worth-gucci-loafers/"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Blake with a thin leather sole and glued heel; resoleable via the factory. Not a well-executed Blake by the style standard because the sole is thin and cut short at the toe.",
+     "sources": [
+      "https://www.gentlemansgazette.com/is-it-worth-gucci-loafers/",
+      "https://www.styleforum.net/threads/gucci-1953-horsebit-loafer.384113/"
+     ]
+    },
+    "Durability": {
+     "score": 2.5,
+     "basis": "anecdotal",
+     "evidence": "Thin sole limits life; owners report toe scuffing on dark colours and recommend toe taps; a PurseForum owner saw soles crumble after hours (Brixton sibling); insole peeling reported.",
+     "sources": [
+      "https://www.styleforum.net/threads/gucci-1953-horsebit-loafer.384113/",
+      "https://forum.purseblog.com/threads/gucci-loafer-fail-help.960496/",
+      "https://www.theindustry.fashion/gucci-has-it-sacrificed-its-quality-in-pursuit-of-the-quirky/"
+     ]
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "No usable comfort sample; teardown notes no heel padding.",
+     "sources": [
+      "https://www.gentlemansgazette.com/is-it-worth-gucci-loafers/"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Uneven hand-stitch density and puckering in teardown; one owner had a defective pair replaced.",
+     "sources": [
+      "https://www.gentlemansgazette.com/is-it-worth-gucci-loafers/",
+      "https://www.styleforum.net/threads/gucci-1953-horsebit-loafer.384113/"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Non-leather (textile) lining -> Upper max 3 (synthetic-lining gate applied by analogy; fibre unstated)"
+   ],
+   "insufficient_evidence": false,
+   "status": "verified",
+   "review_sample": {
+    "sources": [
+     "Styleforum thread",
+     "PurseForum",
+     "TheIndustry.fashion",
+     "Gentleman's Gazette teardown"
+    ],
+    "n": 9,
+    "defect_mentions": {
+     "toe scuffing": 2,
+     "thin/short sole": 2,
+     "sole crumbling (sibling)": 1,
+     "insole peeling": 1,
+     "defective pair": 1
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 2,
+    "notes": "Anecdotal; teardown is 2018."
+   },
+   "red_team": "Lining downgraded leather to textile while price rose about 63% since 2018. Insole peeling and value complaints (2019). Gucci replaced one defective pair.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Confirmed first-pass finding: textile lining on a thin Blake sole at $1,090."
+  },
+  {
+   "brand": "Church's",
+   "line": "women's main line",
+   "reference_item": "Pembrey W polished fumé leather loafer",
+   "item_type": "loafer",
+   "price_usd": 1100,
+   "price_source": "https://www.net-a-porter.com/en-us/shop/product/church-s/shoes/loafers/pembrey-w-leather-loafers/1647597348664287",
+   "price_note": "Net-a-Porter US full retail $1,100 (seen $660 on sale). La Garçonne $1,120 incl. duties.",
+   "made_in": "England per one Zappos reviewer; retailer lists 'Imported' (unconfirmed)",
+   "maker": "Church's (Prada Group)",
+   "specs": "polished fumé calf upper; unlined; branded leather insole; Blake construction; leather sole with stacked heel",
+   "spec_sheet": {
+    "composition": "upper polished calf; unlined; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "polished fumé (heavily finished) calf",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "unconfirmed (England per a reviewer)",
+    "construction": "Blake, leather insole, leather sole",
+    "disclosure": 2,
+    "sources": [
+     "https://www.net-a-porter.com/en-us/shop/product/church-s/shoes/loafers/pembrey-w-leather-loafers/1647597348664287",
+     "https://lagarconne.com/products/fw25ch001-churchs-pembrey-loafer"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Polished fumé is a glossy corrected-type finish long criticised at Church's; unlined; tannery unnamed.",
+     "sources": [
+      "https://lagarconne.com/products/fw25ch001-churchs-pembrey-loafer",
+      "https://theshoesnobblog.com/downfall-of-churchs-shoes/"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Blake with leather insole and leather sole; resoleable on a Blake machine. Not Goodyear like the men's classics, but a sound loafer build.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/church-s/shoes/loafers/pembrey-w-leather-loafers/1647597348664287"
+     ]
+    },
+    "Durability": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "Brand-level commenters report soles wearing through in months and cracking leather, others long-lived classics; no Pembrey long-term reports.",
+     "sources": [
+      "https://theshoesnobblog.com/downfall-of-churchs-shoes/"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 4,
+     "basis": "anecdotal",
+     "evidence": "Zappos (n=5): 4 rate comfort 5/5, none negative; true to size, snug for narrow feet.",
+     "sources": [
+      "https://www.zappos.com/product/review/9032965"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "One Zappos owner says finish looked cheap after a few wears; brand-level reports of crooked lacing and off-centre details.",
+     "sources": [
+      "https://www.zappos.com/product/review/9032965",
+      "https://theshoesnobblog.com/downfall-of-churchs-shoes/"
+     ]
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "status": "verified",
+   "review_sample": {
+    "sources": [
+     "Zappos Pembrey (5)",
+     "Shoe Snob comments (brand-level)"
+    ],
+    "n": 5,
+    "defect_mentions": {
+     "cheap-looking finish": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Product-level n=5."
+   },
+   "red_team": "Prada-owned since 1999; 40-50% price rise in 2021; some production moved to Italy; unverified claim uppers made abroad. Long-running decline threads.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Confirmed: women's Pembrey is Blake-made and unlined, not Goodyear."
+  },
+  {
+   "brand": "Hermès",
+   "line": "core line",
+   "reference_item": "Paris loafer (goatskin)",
+   "item_type": "loafer",
+   "price_usd": 1450,
+   "price_source": "https://baguseek.com/complete-guide-to-hermes-loafers",
+   "price_note": "hermes.com blocked automated fetch. 2026 guide lists $1,450-1,500; BagUSeek tracker showed $1,300 on 2025-07-17 (https://baguseek.com/hermes/product/us/en/paris-loafer-H172368ZA02390); a 2025 buyer paid $1,375. Low-confidence price.",
+   "made_in": "Italy (resale listing)",
+   "maker": "unknown Italian contractor",
+   "specs": "goatskin upper (calfskin on some colours); goatskin lining and insole; rubber sole with leather heel (resale listing); H hardware; 1.7cm heel",
+   "spec_sheet": {
+    "composition": "upper goatskin; lining and insole goatskin; sole rubber with leather heel",
+    "recycled_share": "n/a",
+    "fiber_detail": "goatskin; calf on white colourway",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy (1stdibs listing)",
+    "construction": "unknown method",
+    "disclosure": 2,
+    "sources": [
+     "https://baguseek.com/hermes/product/us/en/paris-loafer-H172368ZA02390",
+     "https://www.1stdibs.com/fashion/accessories/shoes/hermes-paris-loafers/id-v_19209512"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Goatskin upper with full goatskin lining and insole. Owner notes the leather creases very easily from first wear; tannery unnamed.",
+     "sources": [
+      "https://www.1stdibs.com/fashion/accessories/shoes/hermes-paris-loafers/id-v_19209512",
+      "https://glamourandgains.com/hermes-loafers-womens/"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Construction method undisclosed by brand and retailers; resale listings show rubber sole only.",
+     "sources": []
+    },
+    "Durability": {
+     "score": 3,
+     "basis": "proxy",
+     "evidence": "Worn resale listings show vamp creasing, sole scuffs, and in one case moderately misshapen uppers. No long-term owner reports.",
+     "sources": [
+      "https://www.fashionphile.com/p/hermes-goatskin-womens-paris-loafers-41-acajou-1414112",
+      "https://www.therealreal.com/products/details/HERMES-PARIS-LEATHER-LOAFERS-PJQIF"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "One owner needed no break-in but had heel friction without socks; a 2026 guide calls the fit narrow and polarising.",
+     "sources": [
+      "https://glamourandgains.com/hermes-loafers-womens/",
+      "https://baguseek.com/complete-guide-to-hermes-loafers"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence either way. A PurseForum thread on Hermès sole scuffing exists but could not be fetched.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "insufficient_evidence": false,
+   "status": "provisional",
+   "review_sample": {
+    "sources": [
+     "glamourandgains.com owner",
+     "baguseek guide",
+     "Fashionphile + TheRealReal resale condition notes"
+    ],
+    "n": 4,
+    "defect_mentions": {
+     "easy creasing": 2,
+     "sole scuffs": 1,
+     "misshapen uppers": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Tiny sample."
+   },
+   "red_team": "Women's shoes are made in Italy, not France. Price rose roughly $1,300 (Jul 2025) to $1,450+ (2026). Goatskin rather than calf on most colours. Rubber sole. Unfetchable PurseForum thread titled 'Hermès shoes sole scuffing and deteriorating'.",
+   "resale_retention_pct": 50,
+   "resale_source": "Fashionphile sold excellent-condition Paris loafer at $725 vs ~$1,450 retail (https://www.fashionphile.com/p/hermes-goatskin-womens-paris-loafers-41-acajou-1414112)",
+   "confidence": "low",
+   "notes": "Switched reference from Nova to Paris loafer (the long-running core model). Price and construction are both soft."
+  },
+  {
+   "brand": "Ferragamo",
+   "line": "core line",
+   "reference_item": "Varina leather ballet flat",
+   "item_type": "ballet flat",
+   "price_usd": 850,
+   "price_source": "https://www.mytheresa.com/us/en/women/ferragamo-varina-leather-ballet-flats-black-p01090792",
+   "price_note": "Mytheresa US full retail $850 (shown 20% off); ferragamo.com did not load. Checked 2026-11-30.",
+   "made_in": "Italy",
+   "maker": "Ferragamo (Florence-area production; factory not named)",
+   "specs": "calf/nappa upper; leather lining; leather insole; rubber sole; grosgrain bow with logo plate; width C",
+   "spec_sheet": {
+    "composition": "upper calf leather and nappa; lining leather; insole leather; sole rubber",
+    "recycled_share": "n/a",
+    "fiber_detail": "calf / nappa",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown method; rubber outsole",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/ferragamo-varina-leather-ballet-flats-black-p01090792"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Calf upper with full leather lining and leather insole; tannery unnamed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/ferragamo-varina-leather-ballet-flats-black-p01090792"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Attachment method undisclosed; rubber sole on current version.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/ferragamo-varina-leather-ballet-flats-black-p01090792"
+     ]
+    },
+    "Durability": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Zappos sample: about 4 repeat buyers describe long life over years; one sole chipped after first wear; no peeling or cracking.",
+     "sources": [
+      "https://www.zappos.com/product/review/7688370"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "Split sample: roughly 7 comfort-positive vs 8 negative (narrow, pinching, stiff heel); about 5 mention a break-in period.",
+     "sources": [
+      "https://www.zappos.com/product/review/7688370"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "One sole defect; one long-time owner dislikes a redesigned sole. No other QC mentions.",
+     "sources": [
+      "https://www.zappos.com/product/review/7688370"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "insufficient_evidence": false,
+   "status": "provisional",
+   "review_sample": {
+    "sources": [
+     "Zappos Varina (53 reviews, ~4.6; 24 read)"
+    ],
+    "n": 24,
+    "defect_mentions": {
+     "sole chip": 1,
+     "stretching needed": 2,
+     "blisters": 1,
+     "slippery sole": 2
+    },
+    "long_term_positive": 4,
+    "long_term_negative": 0,
+    "notes": "Reviews span older leather-sole versions; current version has a rubber sole."
+   },
+   "red_team": "A 2025 strategy blog argues customers perceive declining quality (opinion, no shoe defects). A five-pair owner notes the sole was redesigned and likes it less. No made-in issues found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Switched reference from 'Vara pump or Varina (TBD)' to the Varina flat, since a core flat exists."
+  },
+  {
+   "brand": "Tod's",
+   "line": "core line",
+   "reference_item": "Gommino leather driving shoe",
+   "item_type": "driving moccasin",
+   "price_usd": 995,
+   "price_source": "https://www.mytheresa.com/us/en/women/tods-gommino-leather-driving-shoes-black-p01073506",
+   "price_note": "Mytheresa US full retail $995 (shown 30% off); tods.com did not load. Gentleman's Gazette cited $495 for the men's Gommino years earlier.",
+   "made_in": "Italy",
+   "maker": "Tod's (Marche, in-house)",
+   "specs": "calf upper (shrunken calf on some); undyed leather lining; leather sock over rubber wedge; leather sole with 133 rubber pebbles; hand-sewn moc vamp; not resoleable",
+   "spec_sheet": {
+    "composition": "upper calf leather; lining leather; insole leather over rubber wedge; sole leather with rubber pebbles",
+    "recycled_share": "n/a",
+    "fiber_detail": "calf",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "hand-sewn moccasin vamp, not a full moccasin; pebble sole; not resoleable",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/tods-gommino-leather-driving-shoes-black-p01073506",
+     "https://www.gentlemansgazette.com/tods-mocs-is-it-worth-it/"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Calf upper with full undyed leather lining that does not bleed; tannery unnamed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/tods-gommino-leather-driving-shoes-black-p01073506",
+      "https://www.gentlemansgazette.com/tods-mocs-is-it-worth-it/"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Judged as a driver: hand-sewn vamp, but not a true moccasin, rubber wedge under the sock, and the pebble sole cannot be repaired once holed (expert review of men's sibling).",
+     "sources": [
+      "https://www.gentlemansgazette.com/tods-mocs-is-it-worth-it/"
+     ]
+    },
+    "Durability": {
+     "score": 2.5,
+     "basis": "anecdotal",
+     "evidence": "Expert: thin sole wears fast and the shoe loses shape; effectively disposable. Counter-report: 3 years of near-daily mostly indoor wear with no failures.",
+     "sources": [
+      "https://www.gentlemansgazette.com/tods-mocs-is-it-worth-it/",
+      "https://www.permanentstyle.com/2012/01/how-great-things-age-tods-driving-shoes.html"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 4,
+     "basis": "anecdotal",
+     "evidence": "Cushy wedge, softens over time; runs large (retailer advises half size down).",
+     "sources": [
+      "https://www.permanentstyle.com/2012/01/how-great-things-age-tods-driving-shoes.html",
+      "https://www.mytheresa.com/us/en/women/tods-gommino-leather-driving-shoes-black-p01073506"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "basis": "proxy",
+     "evidence": "Expert notes pronounced vertical lines at the moc seam and an unremarkable interior for the price.",
+     "sources": [
+      "https://www.gentlemansgazette.com/tods-mocs-is-it-worth-it/"
+     ]
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "status": "verified",
+   "review_sample": {
+    "sources": [
+     "Gentleman's Gazette (men's, expert)",
+     "Permanent Style (men's, 3-year owner)",
+     "Mytheresa fit note"
+    ],
+    "n": 2,
+    "defect_mentions": {
+     "sole wear": 1,
+     "shape loss/stretch": 1
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "All long-term evidence is men's version; flagged."
+   },
+   "red_team": "Price roughly doubled versus the $495 the expert cited, with no construction change reported. Not resoleable by design. Wear evidence is men's.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Unstructured driver judged against its style per Step 6b; the deduction is for the non-repairable sole, not for lacking a welt."
+  },
+  {
+   "brand": "Carmina",
+   "line": "women's core line (Goodyear-welted loafers)",
+   "reference_item": "Full Strap Penny Loafers 1875 Madison (calf suede)",
+   "item_type": "loafer",
+   "price_usd": 410,
+   "price_source": "https://www.carminashoemaker.com/en/tassel-loafers-women-navy-suede-1875",
+   "price_note": "Brand site EUR 376 incl. Spanish VAT, converted at 1 EUR = 1.0891 USD (x-rates.com, 2026-12-01 UTC) = $410. Ex-VAT export price would be about EUR 311 ($338) before US duty. No US-dollar brand price found. Cheaper core loafers (1465 Luz, 1930 Xim) are EUR 310.",
+   "made_in": "Spain (Inca, Mallorca; brand page)",
+   "maker": "Carmina own factory, Inca",
+   "specs": "Charles F. Stead calf suede upper; kid leather lining; Goodyear welt; Alfil sole (leather with micro-injected rubber, page wording inconsistent); Madison 20 last",
+   "spec_sheet": {
+    "composition": "upper calf suede; lining kid leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "reverse calf suede",
+    "mill": "Charles F. Stead, Leeds (brand page)",
+    "weight_spec": "n/a",
+    "made_in": "Spain (Inca, Mallorca)",
+    "construction": "Goodyear welt per product page; leather insole, all-leather heel, taped seams per men's teardown (shared factory); composite heel counter",
+    "disclosure": 3,
+    "sources": [
+     "https://www.carminashoemaker.com/en/tassel-loafers-women-navy-suede-1875",
+     "https://www.gentlemansgazette.com/carmina-shoe-review/"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4.5,
+     "basis": "spec",
+     "evidence": "Brand names the tannery (Charles F. Stead suede) and a full kid-leather lining. Suede rather than box calf on this colourway; vitello versions exist.",
+     "sources": [
+      "https://www.carminashoemaker.com/en/tassel-loafers-women-navy-suede-1875"
+     ]
+    },
+    "Construction": {
+     "score": 4.5,
+     "basis": "spec",
+     "evidence": "Goodyear welt stated on the product page. Men's cutaway from the same factory shows leather insole, solid leather heel, extensive seam taping, but a cork-glue filler and composite counter. Rubber-injected Alfil sole is a minor deduction.",
+     "sources": [
+      "https://www.carminashoemaker.com/en/tassel-loafers-women-navy-suede-1875",
+      "https://www.gentlemansgazette.com/carmina-shoe-review/"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No women's long-term wear reports found (Reddit blocked to fetch). Men's teardown predicts long life but that is inference, so null per Step 4.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "No women's review sample. Men's reviewers note a stiff, long break-in and inconsistent fit; brand says the Madison last is roomy at toe and instep. Not scored.",
+     "sources": [
+      "https://www.gentlemansgazette.com/carmina-shoe-review/"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 4,
+     "basis": "proxy",
+     "evidence": "Proxy: men's teardown from the same Inca factory rates finishing above average for price (neat close-edge stitching, clean welt and heel). Flags sizing inconsistency and weak customer service.",
+     "sources": [
+      "https://www.gentlemansgazette.com/carmina-shoe-review/"
+     ]
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "status": "verified",
+   "review_sample": {
+    "sources": [
+     "carminashoemaker.com (0 reviews on women's loafer pages)",
+     "gentlemansgazette.com (men's, expert)"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No women's consumer reviews retrievable; r/goodyearwelt has a Carmina women's derby review thread but Reddit could not be fetched."
+   },
+   "red_team": "Not every Carmina women's loafer is Goodyear-welted: the cheapest core models (1465 Luz, 1930 Xim, EUR 310) are Blake-stitched in Varik, which the brand describes as calf with a synthetic coating. The site-wide 'all Goodyear' claim is therefore inaccurate. Men's reviewers report poor customer service on returns and price adjustments. No outsourcing evidence; production in Inca.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Reference chosen as the Goodyear model; if the Blake/Varik 1465 Luz is used instead, Upper falls to about 3 (coated leather) and Construction to about 4 (Blake, resoleable). Construction and finishing partly borrowed from men's teardown (same factory), flagged."
+  },
+  {
+   "brand": "Sarah Flint",
+   "line": "core line",
+   "reference_item": "Natalie flat 10mm (black vachetta)",
+   "item_type": "pointed flat",
+   "price_usd": 375,
+   "price_source": "https://www.sarahflint.com/products/natalie-black-vachettak",
+   "price_note": "Brand US site full retail $375 (shown on final sale, checked 2026-11-30).",
+   "made_in": "Italy (handcrafted, brand)",
+   "maker": "unknown",
+   "specs": "vegetable-tanned calf upper; leather lining; leather insole with 3mm extra padding; leather outsole with full rubber forepart; method undisclosed",
+   "spec_sheet": {
+    "composition": "upper vegetable-tanned calf; lining leather; insole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "vachetta (veg-tan calf)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown method; leather insole; leather sole with rubber forepart; resoleable per owner",
+    "disclosure": 2,
+    "sources": [
+     "https://www.sarahflint.com/products/natalie-black-vachettak",
+     "https://www.sarahflint.com/pages/faq"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Veg-tanned calf upper with full leather lining and leather insole; tannery not named.",
+     "sources": [
+      "https://www.sarahflint.com/products/natalie-black-vachettak"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Method undisclosed on product page and FAQ. A 7-year owner had a Natalie resoled, which shows repairability but not the build.",
+     "sources": [
+      "https://www.sarahflint.com/pages/faq",
+      "https://sasforshort.com/sarah-flint-review/"
+     ]
+    },
+    "Durability": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Owner of 7+ years calls the Natalie one of her most-worn pairs and resoled it once. One brand-site reviewer says soles wear out quickly. Affiliate-supported review, so discounted.",
+     "sources": [
+      "https://sasforshort.com/sarah-flint-review/",
+      "https://www.sarahflint.com/products/natalie-black-vachettak"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Brand-site reviews split: many call them comfortable after break-in; several report a stiff heel counter, blisters or cuts. Long-term owner praises arch support.",
+     "sources": [
+      "https://www.sarahflint.com/products/natalie-black-vachettak",
+      "https://sasforshort.com/sarah-flint-review/"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "No finishing defects found in the sample; owner reports consistent fit across pairs bought years apart. Sample is small and brand-moderated.",
+     "sources": [
+      "https://sasforshort.com/sarah-flint-review/"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "insufficient_evidence": false,
+   "status": "provisional",
+   "review_sample": {
+    "sources": [
+     "sarahflint.com (725 reviews, ~4.65, moderated; summary + visible reviews)",
+     "sasforshort.com 7-year owner"
+    ],
+    "n": 8,
+    "defect_mentions": {
+     "fast sole wear": 1,
+     "stiff heel/blisters/cuts": 3
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "n under 20; anecdotal."
+   },
+   "red_team": "No construction or sourcing disclosure beyond 'Italy'. Heavy, frequent discounting (25-46% off) suggests list price is not the clearing price. No outsourcing or decline reports found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Spec sheet is better than most DTC peers (full leather lining and insole) but the method is not disclosed."
+  },
+  {
+   "brand": "Le Monde Béryl",
+   "line": "core line",
+   "reference_item": "Luna Slipper",
+   "item_type": "flat (slipper)",
+   "price_usd": 470,
+   "price_source": "https://lagarconne.com/products/ss24lb005-le-monde-beryl-suede-luna-slipper",
+   "price_note": "La Garçonne US $470 incl. duties for the suede version (sold out). Brand site: leather version GBP 410 = $535 at 1 GBP = 1.3048 USD (x-rates.com, 2026-12-01 UTC): https://lemondeberyl.com/products/luna-slipper-black-leather.",
+   "made_in": "Italy (handcrafted, brand)",
+   "maker": "unknown",
+   "specs": "deconstructed lambskin or goat suede upper; leather piping; cushioned calf leather insole; leather sole with rubber heel (suede version); lining and method undisclosed",
+   "spec_sheet": {
+    "composition": "upper lambskin (leather) or 100% goat suede; insole calf leather; lining unknown",
+    "recycled_share": "n/a",
+    "fiber_detail": "lamb nappa / goat suede",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown; deconstructed slipper",
+    "disclosure": 2,
+    "sources": [
+     "https://lemondeberyl.com/products/luna-slipper-black-leather",
+     "https://lagarconne.com/products/ss24lb005-le-monde-beryl-suede-luna-slipper"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Soft lambskin or goat suede with a calf insole; lining and tannery not disclosed. Soft skins trade abrasion resistance for feel.",
+     "sources": [
+      "https://lemondeberyl.com/products/luna-slipper-black-leather",
+      "https://lagarconne.com/products/ss24lb005-le-monde-beryl-suede-luna-slipper"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports found; brand care guide says leather soles wear and suggests adding rubber soles (not wear evidence).",
+     "sources": [
+      "https://lemondeberyl.com/pages/care-guide"
+     ]
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "No reviews found; brand says it fits small.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "insufficient_evidence": true,
+   "status": "insufficient_evidence",
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No retailer or forum reviews located; Reddit unfetchable."
+   },
+   "red_team": "No construction disclosure. Care guide frames sole wear and surface marks as expected, not defects. No outsourcing reports found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Excluded from rankings until wear or construction evidence is found."
+  },
+  {
+   "brand": "Aeyde",
+   "line": "core line",
+   "reference_item": "Aldous loafer",
+   "item_type": "loafer",
+   "price_usd": 595,
+   "price_source": "https://www.net-a-porter.com/en-us/shop/product/aeyde/shoes/loafers/aldous-suede-penny-loafers/46376663163112811",
+   "price_note": "Net-a-Porter US $595 for suede (checked 2026-11-30). UK nappa GBP 390 at Flannels (https://www.flannels.com/aeyde-womens-aldous-nappa-leather-loafer-237580). aeyde.com did not load.",
+   "made_in": "Italy (per brand, first pass; not shown on retailer pages)",
+   "maker": "unknown",
+   "specs": "nappa or suede upper; leather lining; leather sole; method undisclosed",
+   "spec_sheet": {
+    "composition": "upper nappa leather or suede; lining leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "nappa / kid suede",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy (brand claim, unverified on retailer pages)",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.flannels.com/aeyde-womens-aldous-nappa-leather-loafer-237580",
+     "https://www.net-a-porter.com/en-us/shop/product/aeyde/shoes/loafers/aldous-suede-penny-loafers/46376663163112811"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Nappa upper with full leather lining and leather sole per UK retailer; tannery not named.",
+     "sources": [
+      "https://www.flannels.com/aeyde-womens-aldous-nappa-leather-loafer-237580"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No Aldous wear reports found.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only 3 brand-level reviews of other models (flats). Not scored.",
+     "sources": [
+      "https://thingtesting.com/brands/aeyde/reviews"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "insufficient_evidence": true,
+   "status": "insufficient_evidence",
+   "review_sample": {
+    "sources": [
+     "Thingtesting (3 brand-level reviews, not Aldous)"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No Aldous-specific reviews found."
+   },
+   "red_team": "Reviewer criticised lack of sustainability/sourcing information. No QC or outsourcing reports found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Excluded from rankings until wear evidence is found."
+  },
+  {
+   "brand": "Margaux",
+   "line": "core line",
+   "reference_item": "The Demi (nappa)",
+   "item_type": "ballet flat",
+   "price_usd": 290,
+   "price_source": "https://margauxny.com/products/the-demi-cognac-nappa",
+   "price_note": "Brand US site full retail $290 (shown on 20% sale, checked 2026-11-30).",
+   "made_in": "Spain (handmade, family-owned factory per brand and PureWow)",
+   "maker": "unnamed family-owned Spanish factory",
+   "specs": "Italian nappa upper; grosgrain trim; 5mm foam-padded insole; flexible leather sole; lining and method undisclosed",
+   "spec_sheet": {
+    "composition": "upper nappa leather; lining unknown",
+    "recycled_share": "n/a",
+    "fiber_detail": "Italian nappa (care guide)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Spain",
+    "construction": "unknown method; 5mm foam footbed; flexible leather outsole; some styles use unstructured sacchetto build (PureWow, not confirmed for Demi)",
+    "disclosure": 2,
+    "sources": [
+     "https://margauxny.com/products/the-demi-cognac-nappa",
+     "https://www.purewow.com/fashion/margaux-shoes-review"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Italian nappa upper; tannery and lining material not stated. A long-term owner had top-grain flaking on a sister model after one toe stub.",
+     "sources": [
+      "https://margauxny.com/products/the-demi-cognac-nappa",
+      "https://www.purewow.com/fashion/margaux-shoes-review"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Method undisclosed. Owner reports the Demi can be resoled by a cobbler (about $80), but that does not establish the attachment method.",
+     "sources": [
+      "https://www.purewow.com/fashion/margaux-shoes-review"
+     ]
+    },
+    "Durability": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "Five-year owner: Demi outsole wore through with daily use; resole expected every 3-4 years with heavy walking; feels newer soles are flimsier. Zappos page sample had no sole or peeling defects.",
+     "sources": [
+      "https://www.purewow.com/fashion/margaux-shoes-review",
+      "https://www.zappos.com/product/review/9484955"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 4,
+     "basis": "review_mining",
+     "evidence": "About 24 of 50 Zappos reviews praise out-of-box comfort; 1 negative (narrow, no arch support); no blister reports. Main complaint is heel slipping (9 of 50) and sizing.",
+     "sources": [
+      "https://www.zappos.com/product/review/9484955",
+      "https://margauxny.com/products/the-demi-cognac-nappa",
+      "https://www.zappos.com/product/review/9484955/page/3"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "One Zappos buyer found an off-centre, partly unglued lining; sizing varies by colour and model per a long-term owner.",
+     "sources": [
+      "https://www.zappos.com/product/review/9484955",
+      "https://www.purewow.com/fashion/margaux-shoes-review"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "insufficient_evidence": false,
+   "status": "provisional",
+   "review_sample": {
+    "sources": [
+     "Zappos (489 reviews, avg ~4.5; 50 read over 2 pages)",
+     "margauxny.com (1,632 reviews, 4.76, moderated)",
+     "PureWow 5-year owner review"
+    ],
+    "n": 51,
+    "defect_mentions": {
+     "sole wear-through": 1,
+     "lining glue/off-centre": 1,
+     "stretching": 2,
+     "heel slip": 9,
+     "top-grain flaking (sister model)": 1
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 1,
+    "notes": "The same long-term owner is both positive overall and reports sole wear; counted once each way."
+   },
+   "red_team": "Long-term owner suspects cost-cutting: later designs feel flimsier than the original stiff soles. No made-in ambiguity found. Frequent 20% promotions.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Comfort-first DTC flat. Value proposition rests on padding and sizing range, not construction."
+  },
+  {
+   "brand": "Everlane",
+   "line": "Made in Italy footwear",
+   "reference_item": "Made in Italy Loafer (nappa)",
+   "item_type": "loafer",
+   "price_usd": 328,
+   "price_source": "https://www.everlane.com/products/womens-italian-leather-loafer-black",
+   "price_note": "Brand US site, regular $328 (shown 50% off, checked 2026-11-30).",
+   "made_in": "Italy (Santa Maria a Monte, brand page)",
+   "maker": "factory linked on brand page (unnamed in text)",
+   "specs": "100% nappa leather upper; moccasin stitching; 18mm stacked leather heel; LWG-approved leather trader; lining and sole unstated",
+   "spec_sheet": {
+    "composition": "upper 100% nappa leather; lining unknown",
+    "recycled_share": "n/a",
+    "fiber_detail": "nappa; sourced via LWG-approved trader",
+    "mill": "unknown (trader, not tannery)",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "'traditional moccasin stitching'; sole attachment unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.everlane.com/products/womens-italian-leather-loafer-black"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Nappa upper via an LWG-certified trader; lining and tannery not disclosed.",
+     "sources": [
+      "https://www.everlane.com/products/womens-italian-leather-loafer-black"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Moccasin-stitched vamp stated; sole attachment undisclosed.",
+     "sources": [
+      "https://www.everlane.com/products/womens-italian-leather-loafer-black"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only one reviewer cites a decade-old Everlane loafer (different, older model). Insufficient.",
+     "sources": [
+      "https://www.everlane.com/products/womens-italian-leather-loafer-black"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "16 brand-site reviews: several comfortable from first wear; others report blisters and stiff heels during break-in; runs large.",
+     "sources": [
+      "https://www.everlane.com/products/womens-italian-leather-loafer-black"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "No defects in 16 moderated reviews; one collar-height fit complaint.",
+     "sources": [
+      "https://www.everlane.com/products/womens-italian-leather-loafer-black"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "insufficient_evidence": false,
+   "status": "provisional",
+   "review_sample": {
+    "sources": [
+     "everlane.com (16 reviews, 4.44, moderated)"
+    ],
+    "n": 16,
+    "defect_mentions": {
+     "blisters/break-in": 2
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "Brand-moderated, small n."
+   },
+   "red_team": "Brand discloses a leather trader rather than a tannery. Heavy discounting (50%). No QC complaints found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Reference fixed to the Made in Italy Loafer (first pass was TBD)."
+  },
+  {
+   "brand": "Sam Edelman",
+   "line": "core line",
+   "reference_item": "Loraine loafer",
+   "item_type": "loafer",
+   "price_usd": 150,
+   "price_source": "https://www.zappos.com/product/8828619",
+   "price_note": "Zappos list $149.95 (on sale $89.97, checked 2026-11-30); samedelman.com did not load.",
+   "made_in": "Imported (country not named)",
+   "maker": "unknown",
+   "specs": "leather upper (varies by colour; some textile); synthetic lining; padded leather-and-foam footbed; rubber outsole (copy also mentions leather sole); horsebit; 1/2in heel",
+   "spec_sheet": {
+    "composition": "upper leather or textile; lining synthetic; footbed leather and foam; outsole rubber",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather type unstated",
+    "mill": "unknown",
+    "weight_spec": "10 oz (size 9.5M)",
+    "made_in": "Imported",
+    "construction": "unknown",
+    "disclosure": 1,
+    "sources": [
+     "https://www.zappos.com/product/8828619"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Leather upper of unstated grade over a synthetic lining; gate caps at 3. Reviewers note thickness varies by colour; one silver pair lost its top layer on day one.",
+     "sources": [
+      "https://www.zappos.com/product/8828619",
+      "https://www.zappos.com/product/review/8828619"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Method undisclosed (likely cemented, unverified).",
+     "sources": []
+    },
+    "Durability": {
+     "score": 3.5,
+     "basis": "review_mining",
+     "evidence": "50 reviews read: 1 peeling defect, no sole separation; 4 long-term positives including daily wear for years. Pages read skew 5-star, so treat as an upper bound.",
+     "sources": [
+      "https://www.zappos.com/product/review/8828619",
+      "https://www.zappos.com/product/review/8828619/page/14"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 4,
+     "basis": "review_mining",
+     "evidence": "About 32 of 50 reviews praise comfort; about 4 cite a tight instep or stiffness; thin sole noted for long walks.",
+     "sources": [
+      "https://www.zappos.com/product/review/8828619",
+      "https://www.zappos.com/product/review/8828619/page/14"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "basis": "review_mining",
+     "evidence": "One finish defect in 50; leather feel varies by colourway.",
+     "sources": [
+      "https://www.zappos.com/product/review/8828619"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Synthetic lining -> Upper max 3",
+    "Construction undisclosed -> null"
+   ],
+   "insufficient_evidence": false,
+   "status": "provisional",
+   "review_sample": {
+    "sources": [
+     "Zappos (2,098 reviews, ~4.5; 50 read across 2 pages)"
+    ],
+    "n": 50,
+    "defect_mentions": {
+     "top-grain peeling": 1
+    },
+    "long_term_positive": 4,
+    "long_term_negative": 0,
+    "notes": "Second page sampled was all 5-star; positive skew likely."
+   },
+   "red_team": "Country of origin not disclosed ('Imported'). Product copy contradicts spec (leather sole vs rubber outsole). Permanent discounting (40% off).",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Contemporary benchmark. Note that null Construction is excluded from re-weighting, which flatters it versus brands whose construction was scored."
+  },
+  {
+   "brand": "Chanel",
+   "line": "core line (Emblematics)",
+   "reference_item": "Cap-toe ballet flats, lambskin (G02819)",
+   "item_type": "ballet flat",
+   "price_usd": 1075,
+   "price_source": "https://www.chanel.com/us/fashion/p/G02819X08000C0204/ballet-flats-lambskin/",
+   "price_note": "Brand US site suggested retail $1,075 (viewed 2026-11-30). A May 2025 report cites $1,300 for black flats; a 2019 owner cites $750.",
+   "made_in": "unknown (not shown on brand page)",
+   "maker": "unknown",
+   "specs": "lambskin upper with black cap toe and stitched CC; 0.4in stacked heel; lining, sole material and method undisclosed",
+   "spec_sheet": {
+    "composition": "upper lambskin; lining unknown",
+    "recycled_share": "n/a",
+    "fiber_detail": "lambskin",
+    "mill": "unknown",
+    "weight_spec": "heel 0.4in",
+    "made_in": "unknown",
+    "construction": "unknown",
+    "disclosure": 1,
+    "sources": [
+     "https://www.chanel.com/us/fashion/p/G02819X08000C0204/ballet-flats-lambskin/"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Lambskin upper only; lining undisclosed. Lambskin is soft but scuffs easily.",
+     "sources": [
+      "https://www.chanel.com/us/fashion/p/G02819X08000C0204/ballet-flats-lambskin/"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Durability": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "Viral 2025 case of soles peeling and toe pieces breaking after under 1,000 steps; PurseForum owners split (leather soles wear fast vs last for years with care); resale listings show worn soles and insoles.",
+     "sources": [
+      "https://www.chipchick.com/2025/05/her-1300-chanel-ballet-flats-fell-apart-as-soon-as-she-wore-them-and-the-store-manager-was-rude-to-her-when-she-tried-to-return-them",
+      "https://forum.purseblog.com/threads/chanel-flats-worth-the-money.381360/",
+      "https://www.fashionphile.com/products/chanel-lambskin-cap-toe-cc-ballerina-flats-36-beige-black-1875120"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 4,
+     "basis": "anecdotal",
+     "evidence": "PurseForum: 6 comfort-positive, 0 negative; owner blog advises half size up for wide feet; separate thread on slippery soles.",
+     "sources": [
+      "https://forum.purseblog.com/threads/chanel-flats-worth-the-money.381360/",
+      "https://elaine-nitta-7obm.squarespace.com/blog/2019/4/2/chanel-ballet-flats-review-are-they-really-worth-it"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "One documented early-failure case with refusal of return; otherwise no systematic QC data.",
+     "sources": [
+      "https://www.chipchick.com/2025/05/her-1300-chanel-ballet-flats-fell-apart-as-soon-as-she-wore-them-and-the-store-manager-was-rude-to-her-when-she-tried-to-return-them"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "insufficient_evidence": false,
+   "status": "provisional",
+   "review_sample": {
+    "sources": [
+     "PurseForum 'worth the money' thread",
+     "PurseForum 'designer shoes worth it'",
+     "owner blog",
+     "ChipChick viral case",
+     "Fashionphile condition notes"
+    ],
+    "n": 13,
+    "defect_mentions": {
+     "sole peeling/disintegration": 1,
+     "fast leather-sole wear": 1,
+     "worn soles/insoles on resale": 1
+    },
+    "long_term_positive": 3,
+    "long_term_negative": 0,
+    "notes": "Anecdotal."
+   },
+   "red_team": "Viral 2025 failure case and store refusal of return; Chanel discloses only the upper material; price up about 43% vs 2019 ($750 to $1,075). Paid CHANEL & moi repair service exists.",
+   "resale_retention_pct": 81,
+   "resale_source": "Fashionphile used lambskin cap-toe flats at $875 vs $1,075 retail (https://www.fashionphile.com/products/chanel-lambskin-cap-toe-cc-ballerina-flats-36-beige-black-1875120)",
+   "confidence": "medium",
+   "notes": "Added per suggested additions. Lowest disclosure (1/3) in the set."
+  },
+  {
+   "brand": "Crockett & Jones",
+   "line": "women's collection",
+   "reference_item": "Lucy penny loafer, black calf",
+   "item_type": "loafer",
+   "price_usd": 920,
+   "price_source": "https://us.crockettandjones.com/products/lucy-black-calf",
+   "price_note": "Brand US site $920 (checked 2026-11-30); UK GBP 615.",
+   "made_in": "England (Northampton; brand states all Goodyear-welted shoes are made there)",
+   "maker": "Crockett & Jones, Northampton",
+   "specs": "full-grain European calf upper; single leather sole with open stitching (meta says bark-tanned); Last 613; lining not stated; Goodyear welt per brand-wide statement",
+   "spec_sheet": {
+    "composition": "upper calf; lining unknown; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "full-grain European calf",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Northampton, England",
+    "construction": "Goodyear welt (brand-wide statement; not on product text); single leather sole, open stitching",
+    "disclosure": 2,
+    "sources": [
+     "https://us.crockettandjones.com/products/lucy-black-calf",
+     "https://www.crockettandjones.com/products/lucy-black-calf"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Full-grain European calf; lining and tannery not stated for this model.",
+     "sources": [
+      "https://us.crockettandjones.com/products/lucy-black-calf"
+     ]
+    },
+    "Construction": {
+     "score": 4.5,
+     "basis": "spec",
+     "evidence": "Goodyear-welted leather sole with open channel stitching, made in Northampton; product text does not itself repeat 'Goodyear', so not 5.",
+     "sources": [
+      "https://us.crockettandjones.com/products/lucy-black-calf",
+      "https://us.crockettandjones.com/blogs/the-article/ss19-womens-collection"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No women's wear reports found.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "No women's review sample.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Not assessed.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "status": "verified",
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Men's Styleforum thread exists but not mined (men's)."
+   },
+   "red_team": "Women's product page does not itself say Goodyear; meta text conflicts on sole tannage. No outsourcing reports found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Added per suggested additions. Verified on two criteria only; quality will rest on materials and construction."
+  }
+ ],
+ "suggested_additions": [
+  {
+   "brand": "Crockett & Jones (women's)",
+   "why": "Added as a brand entry this pass (Lucy, Goodyear, Northampton, $920)."
+  },
+  {
+   "brand": "Chanel",
+   "why": "Added as a brand entry this pass (G02819 cap-toe flat, $1,075)."
+  },
+  {
+   "brand": "Aurelien or Skolyx",
+   "why": "Named by Gentleman's Gazette as much cheaper alternatives to the Loro Piana Summer Walk with similar sole and leather feel; useful value comparators."
+  }
+ ]
+}

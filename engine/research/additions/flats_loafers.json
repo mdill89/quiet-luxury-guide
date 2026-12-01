@@ -1,0 +1,1494 @@
+{
+ "category": "Flats and loafers",
+ "checked_date": "2026-11-30",
+ "brands": [
+  {
+   "brand": "Miu Miu",
+   "line": "main line",
+   "reference_item": "Leather ballerinas, dark brown (5F850E_034_F0003)",
+   "item_type": "ballet flat (elasticated, bow)",
+   "price_usd": 1120,
+   "price_source": "https://www.miumiu.com/us/en/p/leather-ballerinas/5F850E_034_F0003_F_D005",
+   "price_note": "Brand US site, checked 2026-11-30. Leather chosen over satin per brief. Sibling nappa ballet flats are $1,120 to $1,220 on the same listing page. The 2022-launch ballet flat was $950 (Marie Claire), a different SKU.",
+   "made_in": "'Imported' on brand US page; Mytheresa lists a sibling Miu Miu leather ballet flat as made in Italy",
+   "maker": "unknown (Prada Group)",
+   "specs": "goatskin upper with elasticated bow; leather insole; rubber sole; embossed logo on upper, screen-printed logo on insole; lining not stated",
+   "spec_sheet": {
+    "composition": "upper goatskin (main material); insole leather; sole rubber; lining not stated",
+    "recycled_share": "n/a",
+    "fiber_detail": "goatskin; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "'Imported' (brand US page); sibling SKU 'Italy' at Mytheresa",
+    "construction": "undisclosed; rubber sole stated",
+    "disclosure": 1,
+    "sources": [
+     "https://www.miumiu.com/us/en/p/leather-ballerinas/5F850E_034_F0003_F_D005",
+     "https://www.mytheresa.com/us/en/women/miu-miu-logo-leather-ballet-flats-beige-p00832996"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Goatskin upper and leather insole disclosed; lining and tannery not disclosed, so anchored at 3 (good leather, unspecified). A sibling Mytheresa SKU is lamb leather with leather lining and leather sole, not the reference.",
+     "sources": [
+      "https://www.miumiu.com/us/en/p/leather-ballerinas/5F850E_034_F0003_F_D005",
+      "https://www.mytheresa.com/us/en/women/miu-miu-logo-leather-ballet-flats-beige-p00832996"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Construction undisclosed (gate: null). Rubber sole stated; attachment method unknown.",
+     "sources": [
+      "https://www.miumiu.com/us/en/p/leather-ballerinas/5F850E_034_F0003_F_D005"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports reachable (PurseForum blocked by Cloudflare; Reddit API blocked).",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only a fit note (sibling runs slightly large, size down half) at Mytheresa; no comfort reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No evidence found this wave; not scored.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "insufficient_evidence": true,
+   "status": "insufficient_evidence",
+   "review_sample": {
+    "sources": [
+     "https://marieclaire.com/fashion/miu-miu-ballet-flats-review"
+    ],
+    "n": 1,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Marie Claire 'Worth It' piece covers style and sell-outs, not wear. Forum sources blocked this wave."
+   },
+   "red_team": "Brand US page says only 'Imported', not a country. Price for a Miu Miu ballet flat rose from $950 (2022 model, Marie Claire) to $1,120-1,220 for current models (different SKUs, so not a like-for-like rise). Rubber sole on a $1,120 flat. No QC complaints found, but forum access was blocked.",
+   "resale_retention_pct": 37,
+   "resale_source": "https://www.therealreal.com/designers/miu-miu/women/shoes/flats",
+   "confidence": "low",
+   "notes": "Only materials evidenced; excluded from rankings until construction or wear evidence is found. The rubric Step 7 calibration (Loro Piana / Brunello Cucinelli) does not apply to shoes.",
+   "desirability": {
+    "resale_pct": 37,
+    "resale_source": "TRR Miu Miu ballet flats: 16 of 32 listings show est. retail; asking 13-95%, median about 37% (asking prices, mixed models). https://www.therealreal.com/designers/miu-miu/women/shoes/flats",
+    "resale_level": "brand-category",
+    "resale_score": 3.6,
+    "demand_evidence": "Miu Miu in Lyst top 4 every quarter checked: #1 Q2-25, #2 Q3-25, #2 Q4-25, #4 Q1-26, #2 Q2-26, #3 Q3-26. Ballet-flat searches +751% YoY (Fashionphile 2026, category-level). 2022 ballet flat sold out quickly (Marie Claire).",
+    "demand_sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.fashionphile.com/blogs/academy/2026-resale-report",
+     "https://marieclaire.com/fashion/miu-miu-ballet-flats-review"
+    ],
+    "demand_score": 9,
+    "insider_evidence": "Hype-led brand rather than quiet-luxury canon; no stealth-wealth coverage fetched. Scored mid.",
+    "insider_score": 5,
+    "full_price_evidence": "Not in Mytheresa sale designer filter (2026-11-30); not stocked at NAP. Brand-site sale policy not verified.",
+    "full_price_score": 7,
+    "taste_evidence": "Logo embossed on upper (small) and printed on insole: small discreet logo.",
+    "taste_score": 6,
+    "icon_evidence": "Marie Claire 'Worth It' review; Who What Wear named Miu Miu satin ballet flats a coming It shoe.",
+    "icon_sources": [
+     "https://marieclaire.com/fashion/miu-miu-ballet-flats-review",
+     "https://whowhatwear.com/miu-miu-satin-ballet-flats"
+    ],
+    "icon_score": 7,
+    "score": 6.1,
+    "score_if_resale_floor": null,
+    "profile": "quiet_luxury_revision (resale 25, demand 25, insider 20, full-price 15, taste 15; reweighted over non-null components)",
+    "hype_score_step8": 6.2,
+    "momentum": 9,
+    "staying_power": 6,
+    "since_year": 2022,
+    "since_year_source": "https://marieclaire.com/fashion/miu-miu-ballet-flats-review",
+    "trend_volatility": true,
+    "confidence": "low",
+    "notes": "Current ballet-flat line dates from FW22 (Marie Claire); Miu Miu made earlier ballet flats from at least 2016, but that is a predecessor style, not this item. Momentum is brand-level and very high; staying power is held to 6 because the item is about 4 years old and resale is weak. trend_volatility true: the flat is a 2022 trend item even though the brand is steady.",
+    "other_sources": []
+   }
+  },
+  {
+   "brand": "Alaïa",
+   "line": "main line",
+   "reference_item": "Leather ballet flats, black (Mytheresa P01130198)",
+   "item_type": "ballet flat",
+   "price_usd": 1190,
+   "price_source": "https://www.mytheresa.com/us/en/women/alaia-leather-ballet-flats-black-p01130198",
+   "price_note": "Mytheresa US full price, checked 2026-11-30. Brand US site lists no plain leather ballet flat today, only fishnet (mesh) styles: Ballet Flats in Fishnet $990; fishnet with croc-embossed calfskin $1,190; strass fishnet $1,490; metallic mesh $1,570.",
+   "made_in": "Italy (Mytheresa)",
+   "maker": "unknown",
+   "specs": "leather upper, leather lining, leather insole, leather sole; round toe; palladium hardware",
+   "spec_sheet": {
+    "composition": "upper leather; lining leather; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather type and tannery not named",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/alaia-leather-ballet-flats-black-p01130198",
+     "https://www.maison-alaia.com/us/en/women/shoes/ballerinas"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Full leather build: leather upper, lining, insole and sole. Leather type and tannery not disclosed, so not 5.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/alaia-leather-ballet-flats-black-p01130198"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Construction method undisclosed (gate: null).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/alaia-leather-ballet-flats-black-p01130198"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports found; Editorialist review page returned empty.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": 4,
+     "basis": "anecdotal",
+     "evidence": "ELLE UK editor-in-chief says the crystal flat wears like a slipper (sibling: crystal/mesh version, n=1). Mytheresa: true to size, half sizes go down.",
+     "sources": [
+      "https://ca.news.yahoo.com/rise-cult-890-ala-ballet-140030047.html",
+      "https://www.mytheresa.com/us/en/women/alaia-leather-ballet-flats-black-p01130198"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No evidence found this wave; not scored.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "insufficient_evidence": false,
+   "status": "provisional",
+   "review_sample": {
+    "sources": [
+     "https://ca.news.yahoo.com/rise-cult-890-ala-ballet-140030047.html",
+     "https://www.mytheresa.com/us/en/women/alaia-leather-ballet-flats-black-p01130198"
+    ],
+    "n": 1,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Anecdotal single editor report on a sibling (crystal version). Mesh variant: the fishnet flat is the brand's current core (from $990); the crystal flat launched May 2022 in mesh (GBP 750) and leather (GBP 890)."
+   },
+   "red_team": "The plain leather ballet flat is no longer on the brand US site; the line has shifted to fishnet/mesh variants. Mesh variants trade durability for breathability (no wear data found). No QC complaints found.",
+   "resale_retention_pct": 64,
+   "resale_source": "https://www.therealreal.com/designers/alaia/women/shoes/flats",
+   "confidence": "low",
+   "notes": "MESH VARIANT: Alaïa's best-known flat today is the fishnet (mesh) ballet flat (brand US $990). Mesh uppers are not leather and should not inherit the leather Upper score. Step 7 calibration not applicable to shoes.",
+   "desirability": {
+    "resale_pct": 64,
+    "resale_source": "TRR Alaïa ballet flats: 10 of 23 listings show est. retail; asking 14-74%, median about 64% (asking prices, mixed leather/mesh). https://www.therealreal.com/designers/alaia/women/shoes/flats",
+    "resale_level": "brand-category",
+    "resale_score": 6.4,
+    "demand_evidence": "Alaïa in Lyst top 20 at #12 (Q2-25, 'signs of decline') and #18 (Q3-25); absent from top 20 Q4-25 to Q3-26. 2024: crystal flat repeatedly sold out; NAP reported +400% searches over six months.",
+    "demand_sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://ca.news.yahoo.com/rise-cult-890-ala-ballet-140030047.html"
+    ],
+    "demand_score": 6,
+    "insider_evidence": "Design-led couture house worn by senior editors (ELLE UK EIC in Evening Standard piece); no explicit quiet-luxury coverage fetched.",
+    "insider_score": 7,
+    "full_price_evidence": "Not in Mytheresa sale designer filter; not on NAP shoes-sale page 1 (2026-11-30).",
+    "full_price_score": 7,
+    "taste_evidence": "No external logo; recognised by silhouette and fishnet/mesh treatment.",
+    "taste_score": 8,
+    "icon_evidence": "Evening Standard 'rise of the cult' feature on the Alaïa ballet shoe (2024).",
+    "icon_sources": [
+     "https://ca.news.yahoo.com/rise-cult-890-ala-ballet-140030047.html"
+    ],
+    "icon_score": 7,
+    "score": 6.8,
+    "score_if_resale_floor": null,
+    "profile": "quiet_luxury_revision (resale 25, demand 25, insider 20, full-price 15, taste 15; reweighted over non-null components)",
+    "hype_score_step8": 6.4,
+    "momentum": 4,
+    "staying_power": 5,
+    "since_year": 2022,
+    "since_year_source": "https://ca.news.yahoo.com/rise-cult-890-ala-ballet-140030047.html",
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "Demand peaked 2023-2025 and is fading on Lyst; resale still strong. since_year 2022 is for the crystal/mesh flat family (Evening Standard); the plain leather reference may differ.",
+    "other_sources": []
+   }
+  },
+  {
+   "brand": "Repetto",
+   "line": "main line",
+   "reference_item": "Cendrillon ballet flats, black nappa calfskin, leather sole (V086VE-410)",
+   "item_type": "ballet flat (stitch-and-turn)",
+   "price_usd": 425,
+   "price_source": "https://repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html?country=US",
+   "price_note": "Brand site with US country selected, checked 2026-11-30: $425. Same item EUR 295 on the EU page (= $321 at 1.0894, ECB 2026-11-30), so US pays about a 32% premium. Level Shoes US lists a leather Cendrillon at $338.",
+   "made_in": "France (brand page)",
+   "maker": "Repetto (own workshop, Saint-Médard-d'Excideuil not stated on page)",
+   "specs": "nappa calfskin upper; cotton lining; cowhide leather insole; leather sole (rubber option); 1 cm leather-covered heel; stitch-and-turn (cousu-retourné) construction",
+   "spec_sheet": {
+    "composition": "upper calfskin nappa; lining cotton; insole cowhide leather; sole leather; heel leather-covered",
+    "recycled_share": "n/a",
+    "fiber_detail": "nappa calfskin; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "heel 1 cm",
+    "made_in": "France",
+    "construction": "stitch-and-turn (cousu-retourné): sole stitched inside out to the upper, then turned; method developed by Rose Repetto in 1947",
+    "disclosure": 2,
+    "sources": [
+     "https://repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html?country=US",
+     "https://www.repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html",
+     "https://repetto.com/en/products/cendrillon-ballerinas-iconic-pink-v086v-899-en"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Nappa calfskin upper and leather insole, but cotton (textile) lining and no tannery. Not synthetic, so no gate; textile lining keeps it below 4.",
+     "sources": [
+      "https://repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html?country=US",
+      "https://www.repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html"
+     ]
+    },
+    "Construction": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Stitch-and-turn with leather sole: a sewn (not glued) build that is the correct construction for an unstructured ballerina and gives flexibility. Resoleable per owner report (2-3 resoles). Not 5: soft build has no structure or stiffener and resoles need a specialist.",
+     "sources": [
+      "https://www.repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html",
+      "https://repetto.com/en/products/cendrillon-ballerinas-iconic-pink-v086v-899-en",
+      "https://www.zappos.com/product/review/8585259"
+     ]
+    },
+    "Durability": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Zappos (25 of 35 reviews read): 1 small rip between material and sole; 2 owners report years of Repetto wear and 2-3 resoles (brand-level); 1 projects 1-2 years under heavy use. No sole-separation pattern.",
+     "sources": [
+      "https://www.zappos.com/product/review/8585259"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "Zappos: 6 of 25 note little or no arch support or grip; 3 fit complaints (toe gap, narrow toe, tight); none report blisters and 2 say none. Typical thin-soled ballerina.",
+     "sources": [
+      "https://www.zappos.com/product/review/8585259"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Zappos: 1 surface flaw (patent indentation), 1 small rip; no stitching complaints.",
+     "sources": [
+      "https://www.zappos.com/product/review/8585259"
+     ]
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "status": "verified",
+   "review_sample": {
+    "sources": [
+     "https://www.zappos.com/product/review/8585259"
+    ],
+    "n": 25,
+    "defect_mentions": {
+     "no arch support/grip": 6,
+     "fit discomfort": 3,
+     "sole rip": 1,
+     "surface flaw": 1,
+     "fragile fabric variants": 2
+    },
+    "long_term_positive": 2,
+    "long_term_negative": 0,
+    "notes": "Zappos suede Cendrillon page (sibling material, same construction), 25 of 35 reviews visible; average about 4.4. Only one independent review source reachable this wave (Reddit and PurseForum blocked), so confidence capped at medium."
+   },
+   "red_team": "US price ($425) is about 32% above the EU price converted. Cotton lining at this price. Rubber-sole and 'vegan' variants exist; this entry covers leather-sole nappa only. No decline reports found.",
+   "resale_retention_pct": 30,
+   "resale_source": "https://www.therealreal.com/designers/repetto/women/shoes",
+   "confidence": "medium",
+   "notes": "Stitch-and-turn noted per brief: the shoe is sewn inside out and turned, the traditional pointe-shoe method; judged against the style it is a proper build. Step 7 calibration not applicable to shoes.",
+   "desirability": {
+    "resale_pct": 30,
+    "resale_source": "TRR Repetto women's shoes: 98 listings with est. retail, median asking about 30% (60 active, 38 sold; mostly ballet flats). https://www.therealreal.com/designers/repetto/women/shoes",
+    "resale_level": "brand",
+    "resale_score": 2.7,
+    "demand_evidence": "Not in Lyst top 20 in any quarter checked (Q2-25 to Q3-26). Ballet-flat category searches +751% (Fashionphile 2026).",
+    "demand_sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+    ],
+    "demand_score": 4,
+    "insider_evidence": "Heritage Parisian dance house; no quiet-luxury or department-store positioning evidence fetched.",
+    "insider_score": 4,
+    "full_price_evidence": "Not stocked at NAP/Mytheresa; brand-site markdown policy not checked. Not scored.",
+    "full_price_score": null,
+    "taste_evidence": "No external logo; recognised by the bow and binding.",
+    "taste_score": 9,
+    "icon_evidence": "No editorial best-of list fetched this wave.",
+    "icon_sources": [],
+    "icon_score": null,
+    "score": 4.5,
+    "score_if_resale_floor": null,
+    "profile": "quiet_luxury_revision (resale 25, demand 25, insider 20, full-price 15, taste 15; reweighted over non-null components)",
+    "hype_score_step8": 3.3,
+    "momentum": 4,
+    "staying_power": 8,
+    "since_year": null,
+    "since_year_source": "https://repetto.com/en/products/cendrillon-ballerinas-iconic-pink-v086v-899-en",
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "since_year left null: brand page says the Cendrillon was made at Brigitte Bardot's request but gives no year (commonly dated 1956; not verified here). Staying power 8 rests on continuous production since the Bardot era; resale trend not available.",
+    "other_sources": []
+   }
+  },
+  {
+   "brand": "J.M. Weston",
+   "line": "main line (Women's Icons)",
+   "reference_item": "180 Loafer, women's, white soft calfskin (1282FRK1801F)",
+   "item_type": "penny loafer (moccasin)",
+   "price_usd": 1070,
+   "price_source": "https://jmweston.com/products/mocassin-180-femme-cuir-lisse-blanc?country=US",
+   "price_note": "Brand site with United States selected, checked 2026-11-30: $1,070 USD. EU price EUR 870 (= $948 at 1.0894, ECB), so US pays about 13% more. White calf colourway; 31 colours listed.",
+   "made_in": "Limoges, France (brand page)",
+   "maker": "J.M. Weston (Limoges factory); sole leather from Bastin tannery",
+   "specs": "soft calfskin upper; calfskin lining; Goodyear welted; vegetable-tanned leather sole from Bastin (long tannage); widths A to F offered",
+   "spec_sheet": {
+    "composition": "upper calfskin; lining calfskin; insole leather (logo hot-stamped); sole vegetable-tanned leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "soft calfskin upper (tannery not named); sole leather from Tannerie Bastin, long vegetable tannage",
+    "mill": "Bastin (sole leather)",
+    "weight_spec": "n/a",
+    "made_in": "Limoges, France",
+    "construction": "Goodyear welted; resoleable several times (brand)",
+    "disclosure": 3,
+    "sources": [
+     "https://jmweston.com/products/mocassin-180-femme-cuir-lisse-blanc?country=US"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4.5,
+     "basis": "spec",
+     "evidence": "Calfskin upper with full calfskin lining; a named tannery (Bastin) is disclosed for the sole, not the upper, so not 5.",
+     "sources": [
+      "https://jmweston.com/products/mocassin-180-femme-cuir-lisse-blanc?country=US"
+     ]
+    },
+    "Construction": {
+     "score": 5,
+     "basis": "spec",
+     "evidence": "Goodyear welted with vegetable-tanned Bastin leather sole; brand states soles can be changed several times. Top of anchor for a loafer.",
+     "sources": [
+      "https://jmweston.com/products/mocassin-180-femme-cuir-lisse-blanc?country=US"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Brand claims repeated resoles, but no owner wear reports were reachable this wave (Styleforum thread not fetched; Permanent Style fetch failed).",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": 2.5,
+     "basis": "owner_report",
+     "evidence": "Die Workwear: notoriously stiff, about two months of regular wear to break in, and sizing is tricky (buy where exchanges are possible). Men's 180, flagged. Wide width range (A to F) helps fit.",
+     "sources": [
+      "https://dieworkwear.com/?p=912",
+      "https://jmweston.com/products/mocassin-180-femme-cuir-lisse-blanc?country=US"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No evidence found this wave; not scored.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "status": "verified",
+   "review_sample": {
+    "sources": [
+     "https://dieworkwear.com/?p=912"
+    ],
+    "n": 1,
+    "defect_mentions": {
+     "stiff break-in": 1,
+     "tricky sizing": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Expert, men's version. Anecdotal; confidence capped."
+   },
+   "red_team": "US price about 13% above converted EU price. No decline or outsourcing reports found; production stated as Limoges. Break-in is a known cost.",
+   "resale_retention_pct": 19,
+   "resale_source": "https://www.therealreal.com/designers/j-m-weston/women/shoes",
+   "confidence": "medium",
+   "notes": "Construction and leather are the best-documented in this batch. Step 7 calibration not applicable to shoes.",
+   "desirability": {
+    "resale_pct": 19,
+    "resale_source": "TRR J.M. Weston women's shoes: 5 sold listings, only 2 with est. retail (21%, 18%). Very thin sample. https://www.therealreal.com/designers/j-m-weston/women/shoes",
+    "resale_level": "brand",
+    "resale_score": 2.0,
+    "demand_evidence": "Not in Lyst top 20 Q2-25 to Q3-26. Permanent Style ran a 180-fit feature in Sep 2026 (search result; page not fetched).",
+    "demand_sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.permanentstyle.com/2026/09/what-jm-weston-180s-tell-us-about-shoe-fit.html"
+    ],
+    "demand_score": 4,
+    "insider_evidence": "Specialist menswear canon (Die Workwear, Permanent Style) treats the 180 as the reference French loafer; well regarded in France and Japan (Die Workwear).",
+    "insider_score": 8,
+    "full_price_evidence": "Women's 180 not stocked at NAP/Mytheresa; no markdown evidence gathered. Not scored.",
+    "full_price_score": null,
+    "taste_evidence": "No external logo; only the small seagull emblem on the strap.",
+    "taste_score": 9,
+    "icon_evidence": "Brand calls it an icon (80th anniversary page); no women's editorial best-of list fetched.",
+    "icon_sources": [
+     "https://jmweston.com/pages/les-80-ans-du-mocassin-180"
+    ],
+    "icon_score": 5,
+    "score": 5.2,
+    "score_if_resale_floor": null,
+    "profile": "quiet_luxury_revision (resale 25, demand 25, insider 20, full-price 15, taste 15; reweighted over non-null components)",
+    "hype_score_step8": 3.3,
+    "momentum": 3,
+    "staying_power": 9,
+    "since_year": 1946,
+    "since_year_source": "https://jmweston.com/pages/les-80-ans-du-mocassin-180",
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "Resale % rests on 2 data points; treat as indicative.",
+    "other_sources": []
+   }
+  },
+  {
+   "brand": "Khaite",
+   "line": "main line",
+   "reference_item": "Marcy leather ballerina flat (lambskin)",
+   "item_type": "ballet flat",
+   "price_usd": 880,
+   "price_source": "https://www.modaoperandi.com/women/p/khaite/marcy-ballerina-2/599544",
+   "price_note": "Full retail $880 from Moda Operandi (sold out; shown at 70% off, $264). The plain leather Marcy is not on the brand site today; brand lists Marcy in mesh ($790) and crystal-embellished ($950).",
+   "made_in": "Italy (Moda Operandi; brand site for mesh/crystal Marcy)",
+   "maker": "unknown",
+   "specs": "100% lambskin (composition as given by retailer); round toe, high vamp; lining, insole, sole not stated",
+   "spec_sheet": {
+    "composition": "upper 100% lambskin; lining/insole/sole not stated",
+    "recycled_share": "n/a",
+    "fiber_detail": "lambskin; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.modaoperandi.com/women/p/khaite/marcy-ballerina-2/599544",
+     "https://khaite.com/products/marcy-flat-in-black-nude"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Lambskin upper; lining and tannery undisclosed. Lambskin is soft but scuffs easily.",
+     "sources": [
+      "https://www.modaoperandi.com/women/p/khaite/marcy-ballerina-2/599544"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed (gate: null).",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No evidence found this wave; not scored.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only fit notes (mesh Marcy runs large, size down half) on brand page.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No evidence found this wave; not scored.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "insufficient_evidence": true,
+   "status": "insufficient_evidence",
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No reviews found."
+   },
+   "red_team": "Heavy markdowns: leather Marcy 70% off at Moda Operandi; Marcy variants 40-51% off at NAP and others via Lyst. Plain leather version dropped from brand site. Brand page for the crystal Marcy lists polyamide (mesh) as the material.",
+   "resale_retention_pct": 42,
+   "resale_source": "https://www.therealreal.com/designers/khaite/women/shoes/flats",
+   "confidence": "low",
+   "notes": "The Marcy's core today is mesh, not leather. Excluded from rankings until construction or wear evidence exists. Step 7 not applicable.",
+   "desirability": {
+    "resale_pct": 42,
+    "resale_source": "TRR Khaite flats: 67 listings with est. retail, median asking 42% (mesh Marcy-type often 50-78%, leather flats lower). https://www.therealreal.com/designers/khaite/women/shoes/flats",
+    "resale_level": "brand-category",
+    "resale_score": 4.2,
+    "demand_evidence": "Khaite entered Lyst top 20 at #20 in Q3-26 (new), driven by Danielle jeans; absent from top 20 Q2-25 to Q2-26.",
+    "demand_sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 6,
+    "insider_evidence": "Stocked across top luxury retailers (Moda, NAP, Mytheresa, Harrods); no explicit quiet-luxury article fetched this wave.",
+    "insider_score": 6,
+    "full_price_evidence": "Marcy variants marked down 40-70% (Moda 70%, NAP 50%, others 40-51% via Lyst); Khaite on NAP shoes-sale page 1.",
+    "full_price_score": 3,
+    "taste_evidence": "No external branding; branded insole only.",
+    "taste_score": 9,
+    "icon_evidence": "No editorial best-of list fetched.",
+    "icon_sources": [],
+    "icon_score": null,
+    "score": 5.5,
+    "score_if_resale_floor": null,
+    "profile": "quiet_luxury_revision (resale 25, demand 25, insider 20, full-price 15, taste 15; reweighted over non-null components)",
+    "hype_score_step8": 5.0,
+    "momentum": 6,
+    "staying_power": 3,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": true,
+    "confidence": "low",
+    "notes": "since_year unknown (Marcy launch date not found; Lyst listing dated 2025 is a listing date only).",
+    "other_sources": [
+     "https://www.lyst.com/shoes/khaite-marcy-flats-2/",
+     "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+    ]
+   }
+  },
+  {
+   "brand": "Roger Vivier",
+   "line": "main line",
+   "reference_item": "Belle Vivier ballerinas, black nappa leather",
+   "item_type": "ballet flat (square toe, metal buckle)",
+   "price_usd": 960,
+   "price_source": "https://us.levelshoes.com/roger-vivier-belle-vivier-ballerinas-black-leather-women-ballerinas-hmtj3v",
+   "price_note": "Level Shoes US, duties included, checked 2026-11-30. Brand US site returned Access Denied (not bypassed). NAP US lists Belle Vivier patent ballet flats at $920.",
+   "made_in": "Italy (Level Shoes)",
+   "maker": "unknown",
+   "specs": "nappa leather upper with elastic piping; leather lining; square toe; gold-tone buckle; NAP lists 25 mm slanted heel on patent version",
+   "spec_sheet": {
+    "composition": "upper nappa leather; lining leather; insole and sole not stated",
+    "recycled_share": "n/a",
+    "fiber_detail": "nappa; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "heel about 25 mm (NAP, patent version)",
+    "made_in": "Italy",
+    "construction": "undisclosed",
+    "disclosure": 1,
+    "sources": [
+     "https://us.levelshoes.com/roger-vivier-belle-vivier-ballerinas-black-leather-women-ballerinas-hmtj3v",
+     "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/ballet-flats/belle-vivier-patent-leather-ballet-flats/19971654706666285"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Nappa upper with full leather lining; tannery undisclosed.",
+     "sources": [
+      "https://us.levelshoes.com/roger-vivier-belle-vivier-ballerinas-black-leather-women-ballerinas-hmtj3v"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed (gate: null).",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No evidence found this wave; not scored.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": null,
+     "basis": null,
+     "evidence": "Level Shoes says true to size; no comfort reports found.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No evidence found this wave; not scored.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "insufficient_evidence": true,
+   "status": "insufficient_evidence",
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Search returned only retailer listings, no reviews."
+   },
+   "red_team": "Weak resale: TRR RV ballet flats median about 17% of est. retail. Brand site blocks automated access (not bypassed). No QC reports found.",
+   "resale_retention_pct": 17,
+   "resale_source": "https://www.therealreal.com/designers/roger-vivier/women/shoes/flats",
+   "confidence": "low",
+   "notes": "Step 7 not applicable.",
+   "desirability": {
+    "resale_pct": 17,
+    "resale_source": "TRR RV ballet flats: 17 listings with est. retail, 6-32%, median about 17% (asking). https://www.therealreal.com/designers/roger-vivier/women/shoes/flats",
+    "resale_level": "brand-category",
+    "resale_score": 2.0,
+    "demand_evidence": "Not in Lyst top 20 Q2-25 to Q3-26; no sell-out evidence found.",
+    "demand_sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "insider_evidence": "Heritage house; NAP notes the Belle Vivier silhouette has barely changed since 1965. No quiet-luxury coverage fetched.",
+    "insider_score": 6,
+    "full_price_evidence": "Roger Vivier appears in Mytheresa's shoes-sale designer filter (seasonal sale).",
+    "full_price_score": 5,
+    "taste_evidence": "No logo; recognised by the signature square metal buckle (hardware, not a logo).",
+    "taste_score": 7,
+    "icon_evidence": "No best-of list fetched.",
+    "icon_sources": [],
+    "icon_score": null,
+    "score": 4.2,
+    "score_if_resale_floor": null,
+    "profile": "quiet_luxury_revision (resale 25, demand 25, insider 20, full-price 15, taste 15; reweighted over non-null components)",
+    "hype_score_step8": 2.4,
+    "momentum": 3,
+    "staying_power": 6,
+    "since_year": 1965,
+    "since_year_source": "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/ballet-flats/belle-vivier-patent-leather-ballet-flats/19971654706666285",
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "Long continuous production but weak resale, so staying power held to 6.",
+    "other_sources": [
+     "https://www.mytheresa.com/us/en/women/sale/shoes"
+    ]
+   }
+  },
+  {
+   "brand": "Manolo Blahnik",
+   "line": "main line",
+   "reference_item": "Maysale suede point-toe flat (brown)",
+   "item_type": "point-toe flat with Pilgrim buckle",
+   "price_usd": 985,
+   "price_source": "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/pointed-toe-flats/maysale-suede-point-toe-flats/1647597338642787",
+   "price_note": "NAP US full price, checked 2026-11-30. Brand US site and FWRD refused automated fetch.",
+   "made_in": "Italy (NAP)",
+   "maker": "unknown",
+   "specs": "suede upper; signature Pilgrim buckle (per editors' notes); lining, insole and sole not stated",
+   "spec_sheet": {
+    "composition": "upper suede; lining/insole/sole not stated",
+    "recycled_share": "n/a",
+    "fiber_detail": "suede; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "undisclosed",
+    "disclosure": 1,
+    "sources": [
+     "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/pointed-toe-flats/maysale-suede-point-toe-flats/1647597338642787"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Suede upper only; lining and tannery undisclosed.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/pointed-toe-flats/maysale-suede-point-toe-flats/1647597338642787"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed (gate: null).",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No evidence found this wave; not scored.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "One stylist calls the Maysale comfortable despite looking pinchy; another advises half size up for Maysale mules; Manolo runs slightly narrow (Farfetch guide). n=2, sibling styles.",
+     "sources": [
+      "https://farfetch.com/style-guide/how-to/manolo-blahnik-shoes-a-styling-size-fit-guide"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No evidence found this wave; not scored.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "insufficient_evidence": false,
+   "status": "provisional",
+   "review_sample": {
+    "sources": [
+     "https://farfetch.com/style-guide/how-to/manolo-blahnik-shoes-a-styling-size-fit-guide"
+    ],
+    "n": 2,
+    "defect_mentions": {
+     "narrow fit": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Stylist remarks, not owner wear reports; anecdotal."
+   },
+   "red_team": "Frequent markdowns: 5 Manolo listings at 30-50% off on NAP shoes-sale page 1; Manolo in Mytheresa sale filter. TRR flats resale weak (median about 26%).",
+   "resale_retention_pct": 26,
+   "resale_source": "https://www.therealreal.com/designers/manolo-blahnik/women/shoes/flats",
+   "confidence": "low",
+   "notes": "Step 7 not applicable.",
+   "desirability": {
+    "resale_pct": 26,
+    "resale_source": "TRR Manolo flats: 75 listings with est. retail, median asking about 26%. https://www.therealreal.com/designers/manolo-blahnik/women/shoes/flats",
+    "resale_level": "brand-category",
+    "resale_score": 2.1,
+    "demand_evidence": "Not in Lyst top 20 Q2-25 to Q3-26; no sell-out evidence found.",
+    "demand_sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "insider_evidence": "Canonical luxury shoemaker; existing heels research covers the brand's standing. No quiet-luxury article fetched for the Maysale.",
+    "insider_score": 7,
+    "full_price_evidence": "Manolo on NAP shoes-sale page 1 (5 items, 30-50% off) and in Mytheresa sale filter.",
+    "full_price_score": 4,
+    "taste_evidence": "No logo; recognised by the Pilgrim buckle and point-toe silhouette.",
+    "taste_score": 8,
+    "icon_evidence": "NAP calls the Maysale a brand icon since 1991 (retailer copy, not an independent list).",
+    "icon_sources": [
+     "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/pointed-toe-flats/maysale-suede-point-toe-flats/1647597338642787"
+    ],
+    "icon_score": null,
+    "score": 4.5,
+    "score_if_resale_floor": null,
+    "profile": "quiet_luxury_revision (resale 25, demand 25, insider 20, full-price 15, taste 15; reweighted over non-null components)",
+    "hype_score_step8": 2.5,
+    "momentum": 3,
+    "staying_power": 7,
+    "since_year": 1991,
+    "since_year_source": "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/pointed-toe-flats/maysale-suede-point-toe-flats/1647597338642787",
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "Created for Isaac Mizrahi's 1991 runway (NAP).",
+    "other_sources": [
+     "https://www.net-a-porter.com/en-us/shop/sale/shoes",
+     "https://www.mytheresa.com/us/en/women/sale/shoes"
+    ]
+   }
+  },
+  {
+   "brand": "G.H. Bass",
+   "line": "Weejuns",
+   "reference_item": "Women's Whitney Weejuns Penny Loafer, black leather",
+   "item_type": "penny loafer (moccasin)",
+   "price_usd": 195,
+   "price_source": "https://www.ghbass.com/products/women-whitney-weejuns-penny-loafer-black?country=US",
+   "price_note": "Brand US site, checked 2026-11-30; 'excluded from promo'. Widely sold through DSW and Macy's.",
+   "made_in": "not stated on brand page; men's Weejuns reviewed in 2019 were made in El Salvador (Gentleman's Gazette)",
+   "maker": "unknown",
+   "specs": "black leather upper ('premium'); unlined; leather insole; leather sole; hand-sewn moccasin stitching; Blake-stitched sole; resoleable (brand)",
+   "spec_sheet": {
+    "composition": "upper leather; unlined; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "grain not stated; a 2025 owner test found corrected-grain leather on a men's Weejun (sibling)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "unstated (El Salvador for men's pairs in 2019)",
+    "construction": "hand-sewn moccasin apron; Blake stitch upper to outsole; resoleable leather sole",
+    "disclosure": 1,
+    "sources": [
+     "https://www.ghbass.com/products/women-whitney-weejuns-penny-loafer-black?country=US",
+     "https://www.gentlemansgazette.com/weejuns-penny-loafers-review/",
+     "https://www.reviewed.com/style/features/bass-weejuns-review-penny-loafer"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 2.5,
+     "basis": "proxy",
+     "evidence": "Grain not disclosed; Reviewed found corrected (buffed and sanded) grain on a men's Weejun after 8 months (sibling); Gentleman's Gazette saw a possibly coated finish. Unlined, which suits the style but means no lining leather.",
+     "sources": [
+      "https://www.ghbass.com/products/women-whitney-weejuns-penny-loafer-black?country=US",
+      "https://www.reviewed.com/style/features/bass-weejuns-review-penny-loafer",
+      "https://www.gentlemansgazette.com/weejuns-penny-loafers-review/"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Hand-sewn moccasin apron plus Blake-stitched leather sole with leather insole: a correct build for an unlined penny loafer and resoleable. Held below 4 for uneven welt stitching (Gentleman's Gazette) and sole stitching unravelling within a year (Reviewed).",
+     "sources": [
+      "https://www.ghbass.com/products/women-whitney-weejuns-penny-loafer-black?country=US",
+      "https://www.gentlemansgazette.com/weejuns-penny-loafers-review/",
+      "https://www.reviewed.com/style/features/bass-weejuns-review-penny-loafer"
+     ]
+    },
+    "Durability": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "Zappos (25 of 92 read): one 30+ year Weejuns wearer says uppers hold up but soles wear through; Reviewed: visible wear and scuffing after 8 months, sole stitching unravelling.",
+     "sources": [
+      "https://www.zappos.com/product/review/8905599",
+      "https://www.reviewed.com/style/features/bass-weejuns-review-penny-loafer"
+     ]
+    },
+    "Comfort and wear": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Zappos: 3-4 of 25 mention stiff leather or long break-in; many say narrow, size up or go wide. Reviewed and Gentleman's Gazette: comfortable out of the box.",
+     "sources": [
+      "https://www.zappos.com/product/review/8905599",
+      "https://www.reviewed.com/style/features/bass-weejuns-review-penny-loafer",
+      "https://www.gentlemansgazette.com/weejuns-penny-loafers-review/"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 2.5,
+     "basis": "anecdotal",
+     "evidence": "Gentleman's Gazette: uneven welt stitch spacing, asymmetric beef rolls, small seam tear on a new pair; Reviewed: uneven stitching.",
+     "sources": [
+      "https://www.gentlemansgazette.com/weejuns-penny-loafers-review/",
+      "https://www.reviewed.com/style/features/bass-weejuns-review-penny-loafer"
+     ]
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "status": "verified",
+   "review_sample": {
+    "sources": [
+     "https://www.zappos.com/product/review/8905599",
+     "https://www.gentlemansgazette.com/weejuns-penny-loafers-review/",
+     "https://www.reviewed.com/style/features/bass-weejuns-review-penny-loafer",
+     "https://www.ghbass.com/products/women-whitney-weejuns-penny-loafer-black?country=US"
+    ],
+    "n": 33,
+    "defect_mentions": {
+     "stiffness/break-in": 4,
+     "narrow fit": 5,
+     "sole worn through": 1,
+     "uneven stitching": 2,
+     "seam tear": 1,
+     "sole stitching unravel": 1
+    },
+    "long_term_positive": 2,
+    "long_term_negative": 1,
+    "notes": "Zappos 25 visible of 92 (avg about 4.2); 6 brand-site reviews (moderated, all 5-star); two expert tests on men's siblings."
+   },
+   "red_team": "Country of manufacture not on the page (El Salvador in 2019). Corrected-grain leather on a sibling. Two reviewers hint older Weejuns were better made. Mass distribution through off-price-adjacent retail (DSW).",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Contemporary benchmark: well-built style at $195, but leather and finishing are entry level. Step 7 not applicable.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst top 20; broad mass-market distribution (DSW, Macy's); 92 Zappos reviews indicate steady volume.",
+    "demand_sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.zappos.com/product/review/8905599"
+    ],
+    "demand_score": 4,
+    "insider_evidence": "Preppy American classic, not luxury canon; no quiet-luxury coverage.",
+    "insider_score": 3,
+    "full_price_evidence": "Brand marks the Whitney as excluded from promotions, but the line is widely sold at DSW and similar.",
+    "full_price_score": 4,
+    "taste_evidence": "No external logo; recognised by the penny strap.",
+    "taste_score": 9,
+    "icon_evidence": "Reviewed by Gentleman's Gazette and Reviewed.com as the classic penny loafer; no women's best-of list fetched.",
+    "icon_sources": [
+     "https://www.gentlemansgazette.com/weejuns-penny-loafers-review/",
+     "https://www.reviewed.com/style/features/bass-weejuns-review-penny-loafer"
+    ],
+    "icon_score": 5,
+    "score": 4.7,
+    "score_if_resale_floor": 4.0,
+    "profile": "quiet_luxury_revision (resale 25, demand 25, insider 20, full-price 15, taste 15; reweighted over non-null components)",
+    "hype_score_step8": 4.4,
+    "momentum": 4,
+    "staying_power": 8,
+    "since_year": 1936,
+    "since_year_source": "https://www.ghbass.com/products/women-whitney-weejuns-penny-loafer-black?country=US",
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "No resale data (not a resale-market brand); score reweighted. Brand page: Weejuns construction has defined the line since 1936.",
+    "other_sources": []
+   }
+  },
+  {
+   "brand": "Valentino Garavani",
+   "line": "Rockstud",
+   "reference_item": "Rockstud Kidskin Ballerinas, black (WS0QQ0WZD_0NO)",
+   "item_type": "caged ballet flat with studs",
+   "price_usd": 1190,
+   "price_source": "https://www.valentino.com/en-us/product-rockstud-kidskin-ballerinas-WS0QQ0WZD_0NO",
+   "price_note": "Brand US site, checked 2026-11-30. Patent Rockstud Ballet Flat $950; Mary-Jane Rockstud nappa ballerina $980 on the same listing page.",
+   "made_in": "Italy (brand page)",
+   "maker": "unknown",
+   "specs": "kidskin upper; platinum-finish studs and metal toe cap; adjustable buckle strap; 5 mm heel; lining, insole, sole not stated",
+   "spec_sheet": {
+    "composition": "upper kidskin; lining/insole/sole not stated",
+    "recycled_share": "n/a",
+    "fiber_detail": "kidskin; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "heel 5 mm",
+    "made_in": "Italy",
+    "construction": "undisclosed",
+    "disclosure": 1,
+    "sources": [
+     "https://www.valentino.com/en-us/product-rockstud-kidskin-ballerinas-WS0QQ0WZD_0NO",
+     "https://www.valentino.com/en-us/women/shoes/ballerinas"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Kidskin upper; lining and tannery undisclosed.",
+     "sources": [
+      "https://www.valentino.com/en-us/product-rockstud-kidskin-ballerinas-WS0QQ0WZD_0NO"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed (gate: null).",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No stud-loss or sole data found; PurseBlog guide does not assess wear.",
+     "sources": []
+    },
+    "Comfort and wear": {
+     "score": 2,
+     "basis": "anecdotal",
+     "evidence": "PurseBlog commenters: one needed a full year to break in the flats; another finds Rockstud flats tolerable only 1-2 hours (vs heels 6-8). Narrow fit; wide feet size up half. n=2.",
+     "sources": [
+      "https://www.purseblog.com/valentino/ultimate-shoe-guide-valentino-rockstud"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No evidence found this wave; not scored.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "insufficient_evidence": false,
+   "status": "provisional",
+   "review_sample": {
+    "sources": [
+     "https://www.purseblog.com/valentino/ultimate-shoe-guide-valentino-rockstud"
+    ],
+    "n": 2,
+    "defect_mentions": {
+     "hard break-in": 1,
+     "short wear tolerance": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Anecdotal comments on PurseBlog; PurseForum threads blocked."
+   },
+   "red_team": "Deep markdowns: Rockstud leather point-toe flats 50% off at NAP ($890 to $445); Valentino has a SALE section on its own US site; Valentino on NAP shoes-sale page 1 at 30% off.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "TRR Valentino flats pages refused automated fetch, so no resale %. Step 7 not applicable.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Valentino #20 in Lyst Q2-25 and Q3-25, absent Q4-25 to Q3-26. Fashionphile 2026: Rockstud searches +155% after The Devil Wears Prada 2 trailer and +147% after premiere.",
+    "demand_sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+    ],
+    "demand_score": 6,
+    "insider_evidence": "Visible-hardware trend shoe; not cited as quiet luxury.",
+    "insider_score": 3,
+    "full_price_evidence": "Own US site runs a SALE section; NAP Rockstud flats 50% off; Valentino 30% off on NAP shoes-sale page 1.",
+    "full_price_score": 2,
+    "taste_evidence": "Studs are the brand's signature hardware and read as prominent branding.",
+    "taste_score": 4,
+    "icon_evidence": "PurseBlog ultimate shoe guide; Vogue Scandinavia and Who What Wear 'return/comeback' pieces (titles from search, not fetched).",
+    "icon_sources": [
+     "https://www.purseblog.com/valentino/ultimate-shoe-guide-valentino-rockstud",
+     "https://www.voguescandinavia.com/articles/the-return-of-the-rockstud",
+     "https://www.whowhatwear.com/uk/fashion/shoes/valentino-rockstuds-comeback"
+    ],
+    "icon_score": 7,
+    "score": 4.0,
+    "score_if_resale_floor": 3.5,
+    "profile": "quiet_luxury_revision (resale 25, demand 25, insider 20, full-price 15, taste 15; reweighted over non-null components)",
+    "hype_score_step8": 6.4,
+    "momentum": 7,
+    "staying_power": 5,
+    "since_year": 2011,
+    "since_year_source": "https://www.purseblog.com/valentino/ultimate-shoe-guide-valentino-rockstud",
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "No resale %; score reweighted. 2026 search spike is film-driven; watch for a short-lived spike.",
+    "other_sources": [
+     "https://www.net-a-porter.com/en-us/shop/sale/shoes",
+     "https://www.net-a-porter.com/en-us/shop/product/valentino-garavani/shoes/pointed-toe-flats/rockstud-leather-point-toe-flats/1647597336259116",
+     "https://www.valentino.com/en-us/women/shoes/ballerinas"
+    ]
+   }
+  }
+ ],
+ "topups": [
+  {
+   "brand": "Loro Piana",
+   "desirability_extra": {
+    "momentum": 4,
+    "staying_power": 7,
+    "since_year": 2005,
+    "since_year_source": "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/",
+    "trend_volatility": false,
+    "sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/"
+    ],
+    "notes": "Absent from Lyst top 20 brands in all six quarters checked (Q2-25 to Q3-26). Summer Walk introduced 2005, niche until pushed from 2019; new shoe factory announced 2023 on White Sole demand (Gentleman's Gazette). Resale about 67% (existing TRR sample)."
+   }
+  },
+  {
+   "brand": "The Row",
+   "desirability_extra": {
+    "momentum": 7,
+    "staying_power": 6,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": false,
+    "sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "notes": "Lyst top 20 every quarter: #6 Q2-25, #4 Q3-25, #7 Q4-25, #11 Q1-26, #12 Q2-26, #14 Q3-26 (drifting down); Eel loafer #4 product Q3-25. Soft Loafer launch year not found. Resale about 74%."
+   }
+  },
+  {
+   "brand": "Prada",
+   "desirability_extra": {
+    "momentum": 7,
+    "staying_power": 6,
+    "since_year": 2021,
+    "since_year_source": "https://www.highsnobiety.com/p/prada-monolith-loafer-release-date-price/",
+    "trend_volatility": false,
+    "sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.highsnobiety.com/p/prada-monolith-loafer-release-date-price/",
+     "https://hypebeast.com/2021/6/prada-monolith-brushed-black-leather-loafers-release-information"
+    ],
+    "notes": "Prada #1 Lyst Q3-26 (+5, demand +55%), top 7 every quarter checked; brand-level, not loafer-specific. since_year 2021 is the earliest documented release of the brushed Monolith loafer (Highsnobiety/Hypebeast June 2021); the Monolith family may be older. Prada ballet flat not added: Prada already present via this loafer."
+   }
+  },
+  {
+   "brand": "Gucci",
+   "desirability_extra": {
+    "momentum": 7,
+    "staying_power": 9,
+    "since_year": 1953,
+    "since_year_source": "https://www.net-a-porter.com/en-us/shop/product/gucci/shoes/loafers/horsebit-1953-leather-loafers/1647597356260672",
+    "trend_volatility": false,
+    "sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.net-a-porter.com/en-us/shop/product/gucci/shoes/loafers/horsebit-1953-leather-loafers/1647597356260672"
+    ],
+    "notes": "Gucci rising on Lyst: #18 Q2-25, #14 Q3-25, #9 Q4-25, #5 Q1-26, #5 Q2-26, #4 Q3-26. Horsebit loafer dates to 1953 (model name commemorates the year); resale up to 80% (TRR via Footwear News, older)."
+   }
+  },
+  {
+   "brand": "Church's",
+   "desirability_extra": {
+    "momentum": 2,
+    "staying_power": null,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": null,
+    "sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+    ],
+    "notes": "Absent from Lyst top 20 brands in all six quarters checked (Q2-25 to Q3-26). Church's on NAP shoes-sale page 1 (40% off). Pembrey launch year not found; staying power not scored."
+   }
+  },
+  {
+   "brand": "Hermès",
+   "desirability_extra": {
+    "momentum": 4,
+    "staying_power": 5,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": false,
+    "sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+    ],
+    "notes": "Absent from Lyst top 20 brands in all six quarters checked (Q2-25 to Q3-26). Hermès Oran is #1 most-shopped shoe (Fashionphile 2026) but that is not the Paris loafer. Paris loafer launch year not found. Resale about 50% (one Fashionphile sale)."
+   }
+  },
+  {
+   "brand": "Ferragamo",
+   "desirability_extra": {
+    "momentum": 3,
+    "staying_power": 6,
+    "since_year": 2007,
+    "since_year_source": "https://www.2luxury2.com/salvatore-ferragamo-varas-and-varinas/",
+    "trend_volatility": false,
+    "sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.2luxury2.com/salvatore-ferragamo-varas-and-varinas/"
+    ],
+    "notes": "Absent from Lyst top 20 brands in all six quarters checked (Q2-25 to Q3-26). Varina launched 2007 following the 1979 Vara (2luxury2). No resale % found."
+   }
+  },
+  {
+   "brand": "Tod's",
+   "desirability_extra": {
+    "momentum": 3,
+    "staying_power": 7,
+    "since_year": null,
+    "since_year_source": "https://tods.com/ca-en/History-of-Tods",
+    "trend_volatility": false,
+    "sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.mytheresa.com/us/en/women/sale/shoes",
+     "https://www.net-a-porter.com/en-us/shop/sale/shoes",
+     "https://tods.com/ca-en/History-of-Tods"
+    ],
+    "notes": "Absent from Lyst top 20 brands in all six quarters checked (Q2-25 to Q3-26). Gommino on Mytheresa sale at 20-30% off and Tod's on NAP sale page 1. Brand timeline places the Gommino in the 1970s without an exact year, so since_year left null (decades of continuous production)."
+   }
+  },
+  {
+   "brand": "Carmina",
+   "desirability_extra": {
+    "momentum": 2,
+    "staying_power": null,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": null,
+    "sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "notes": "Absent from Lyst top 20 brands in all six quarters checked (Q2-25 to Q3-26). Model launch year not found; staying power not scored."
+   }
+  },
+  {
+   "brand": "Sarah Flint",
+   "desirability_extra": {
+    "momentum": 2,
+    "staying_power": null,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": null,
+    "sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "notes": "Absent from Lyst top 20 brands in all six quarters checked (Q2-25 to Q3-26). Natalie launch year not found; staying power not scored."
+   }
+  },
+  {
+   "brand": "Le Monde Béryl",
+   "desirability_extra": {
+    "momentum": 3,
+    "staying_power": null,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": null,
+    "sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.net-a-porter.com/en-us/shop/sale/shoes",
+     "https://ca.news.yahoo.com/rise-cult-890-ala-ballet-140030047.html"
+    ],
+    "notes": "Absent from Lyst top 20 brands in all six quarters checked (Q2-25 to Q3-26). Named among ballet-flat alternatives in a 2024 Evening Standard trend piece; 4 items 20-60% off on NAP sale page 1. Luna launch year not found."
+   }
+  },
+  {
+   "brand": "Aeyde",
+   "desirability_extra": {
+    "momentum": 2,
+    "staying_power": null,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": null,
+    "sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+    ],
+    "notes": "Absent from Lyst top 20 brands in all six quarters checked (Q2-25 to Q3-26). 4 items 40-70% off on NAP shoes-sale page 1. Aldous launch year not found."
+   }
+  },
+  {
+   "brand": "Margaux",
+   "desirability_extra": {
+    "momentum": 2,
+    "staying_power": null,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": null,
+    "sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "notes": "Absent from Lyst top 20 brands in all six quarters checked (Q2-25 to Q3-26). Demi launch year not found."
+   }
+  },
+  {
+   "brand": "Everlane",
+   "desirability_extra": {
+    "momentum": 2,
+    "staying_power": null,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": null,
+    "sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "notes": "Absent from Lyst top 20 brands in all six quarters checked (Q2-25 to Q3-26). Loafer launch year not found."
+   }
+  },
+  {
+   "brand": "Sam Edelman",
+   "desirability_extra": {
+    "momentum": 2,
+    "staying_power": null,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": null,
+    "sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "notes": "Absent from Lyst top 20 brands in all six quarters checked (Q2-25 to Q3-26). Loraine launch year not found."
+   }
+  },
+  {
+   "brand": "Chanel",
+   "desirability_extra": {
+    "momentum": 10,
+    "staying_power": 10,
+    "since_year": 1984,
+    "since_year_source": "https://uk.style.yahoo.com/chanel-ballet-flat-became-style-130000266.html",
+    "trend_volatility": false,
+    "sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.fashionphile.com/blogs/academy/2026-resale-report",
+     "https://uk.style.yahoo.com/chanel-ballet-flat-became-style-130000266.html"
+    ],
+    "notes": "Chanel #1-2 on Lyst Q1-26 to Q3-26; Chanel Ballet Flats #9 hottest product Q3-26; two-tone ballet flat debuted SS1984 (Lagerfeld), precursor 1957 slingback. Resale about 81%."
+   }
+  },
+  {
+   "brand": "Crockett & Jones",
+   "desirability_extra": {
+    "momentum": 2,
+    "staying_power": null,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": null,
+    "sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-q2-miu-miu-reclaims-throne-and-footwear-dominates-global-desire/2025073067422",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "notes": "Absent from Lyst top 20 brands in all six quarters checked (Q2-25 to Q3-26). Lucy launch year not found; staying power not scored."
+   }
+  }
+ ],
+ "notes": "Prada not added as a ballet flat: already present in flats_loafers.json via the Monolith loafer (brief condition). Desirability uses rubric Step 8b REVISION weights, reweighted over non-null components; hype_score_step8 is the secondary Trend profile. Resale % are TRR asking prices vs TRR est. retail, brand-category level unless stated. Search budget: 28 of 30 WebSearch calls used by this agent."
+}

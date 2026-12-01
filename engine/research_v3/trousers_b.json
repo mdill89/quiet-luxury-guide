@@ -1,0 +1,3377 @@
+{
+ "category": "trousers",
+ "job": "trousers_b",
+ "checked_date": "2026-12-01",
+ "weights": {
+  "Cloth": 30,
+  "Cut and drape": 25,
+  "Construction": 20,
+  "Durability": 15,
+  "Finishing and consistency": 10
+ },
+ "method_notes": "Rubric v3. Quality per piece = 2 x weighted mean of evidenced criteria (0-5 scale; unknown = null, re-weighted). Pieces under 50% evidenced weight are recorded but excluded from the brand mean. Cloth: rubric.md composition gates as hard caps (wool trousers: polyester/polyamide/acrylic over 10% max 3, over 30% max 2; cellulosic over 30% max 2.5) then mill undisclosed minus 0.5 (revised rule). Brand copy alone caps Construction and Cut at 3.5. Cut and drape from retailer fit data (Rent the Runway reviews with fit tags, retailer Size & Fit notes, measured inseam/rise), editor try-ons and retailer close-up photos (research/refinement/trousers.json); retailer fit notes without drape or owner evidence are scored at 3 (evidenced, neutral). Review samples under 20 are anecdotal and move a score at most 0.5 from 3. Desirability carried from research/desirability_8b/trousers.json and research/additions/trousers.json, updated with full-price checks made 2026-11-30/12-01 (Black Friday / Cyber Monday holiday sale period: markdown depth likely overstates normal discounting) and re-weighted to v3 (demand 25, insider 20, full-price 15, staying power 10, taste 10; resale dropped category-wide because 8b found no usable trouser resale market for most brands; raw TRR asking ratios kept as notes). Prior evidence reused from research/trousers.json, research/additions/trousers.json, research/refinement/trousers.json.",
+ "brands": [
+  {
+   "brand": "Vince",
+   "pieces": [
+    {
+     "name": "High Waist Wide Leg Trouser",
+     "why_core": "Vince's current full-price tailored wide-leg trouser at Nordstrom, its main US luxury-department-store channel; the line's reference tailored pant.",
+     "price_usd": 528,
+     "price_source": "https://www.nordstrom.com/s/vince-high-waist-wide-leg-trouser/8938064",
+     "spec_sheet": {
+      "composition": "63% polyester, 33% wool, 4% elastane",
+      "mill": "not disclosed",
+      "cloth_weight": null,
+      "lining": "not stated",
+      "made_in": "Imported (country not stated)",
+      "construction": "zip fly, hook-and-bar, slant pockets, back welts",
+      "disclosure": 1,
+      "sources": [
+       "https://www.nordstrom.com/s/vince-high-waist-wide-leg-trouser/8938064"
+      ]
+     },
+     "gates_applied": [
+      "polyester over 30% -> Cloth max 2",
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 1.5,
+       "basis": "spec",
+       "evidence": "Majority polyester (63%) with a third wool and 4% stretch; mill undisclosed. Earlier version was 54% wool / 46% viscose at a lower price ($495), so the cloth has moved toward synthetics.",
+       "sources": [
+        "https://www.nordstrom.com/s/vince-high-waist-wide-leg-trouser/8938064",
+        "https://shop.simon.com/products/vince-high-waist-wool-blend-twill-trouser"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only brand copy (true to size) and one rating-only 2/5 review tagged runs slightly large; no rise, inseam, drape or on-body evidence.",
+       "sources": []
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Standard factory build per retailer copy: zip fly, hook-and-bar, slant and welt pockets; no lining or inlay detail.",
+       "sources": [
+        "https://www.nordstrom.com/s/vince-high-waist-wide-leg-trouser/8938064"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "One rating-only review (2/5); too few.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.nordstrom.com/s/vince-high-waist-wide-leg-trouser/8938064",
+       "https://www.nordstrom.com/s/vince-wide-leg-wool-blend-pants/8699437"
+      ],
+      "n": 2,
+      "defect_mentions": {
+       "sizing runs large": 2
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "anecdotal"
+     },
+     "guidance": {
+      "fit_notes": "Brand says true to size; the one reviewer found it slightly large. High waist, wide leg; no inseam or rise published.",
+      "care": "Dry clean (Nordstrom).",
+      "weight_or_warmth": "Not stated; polyester-majority blend, likely mid-weight and not very warm.",
+      "lining": "Not stated.",
+      "length_and_rise": "High rise; length not published.",
+      "alteration": "Hem is a routine tailor job; waist alteration not documented.",
+      "repair": "No brand repair service found; any tailor.",
+      "where_to_try": "Nordstrom (stocked online at full price $528); Vince boutiques in NYC. Store stock not verified.",
+      "returns": "Nordstrom: free returns, no fixed window stated for most items (Nordstrom policy; not re-checked this pass).",
+      "caveat": "You are paying wool-trouser prices for a cloth that is two-thirds polyester; read the label on every Vince pair."
+     },
+     "sources": [
+      "https://www.nordstrom.com/s/vince-high-waist-wide-leg-trouser/8938064",
+      "https://shop.simon.com/products/vince-high-waist-wool-blend-twill-trouser"
+     ],
+     "evidenced_weight": 0.5,
+     "quality_1_10": 4.2,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Drop Waist Pleated Trouser",
+     "why_core": "Vince's recurring soft pleated trouser (multiple seasons and colours; 38 Rent the Runway reviews of the earlier version), the drapey pant most Vince buyers actually wear.",
+     "price_usd": 398,
+     "price_source": "https://www.nordstromrack.com/s/vince-drop-waist-pleated-trouser/9144218",
+     "spec_sheet": {
+      "composition": "55% recycled polyester, 45% polyester (current Rack listing)",
+      "mill": "not disclosed",
+      "cloth_weight": "lightweight (owner reports)",
+      "lining": "not listed",
+      "made_in": "Imported (country not stated)",
+      "construction": "front pleats, woven; no further detail",
+      "disclosure": 1,
+      "sources": [
+       "https://www.nordstromrack.com/s/vince-drop-waist-pleated-trouser/9144218",
+       "https://www.renttherunway.com/product_reviews/VIN227"
+      ]
+     },
+     "gates_applied": [
+      "100% polyester -> Cloth anchor 1 (synthetic)"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 1,
+       "basis": "spec",
+       "evidence": "100% polyester (55% recycled). Owners call it soft and drapey but it wrinkles readily and shows water spots.",
+       "sources": [
+        "https://www.nordstromrack.com/s/vince-drop-waist-pleated-trouser/9144218",
+        "https://www.renttherunway.com/product_reviews/VIN227"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer_fit_data",
+       "evidence": "Rent the Runway, n=38: 24 true to size, 11 runs large, 1 small. Drape repeatedly praised as fluid; waist sits low (2-3 in below navel for one); long on women under 5'5\", good for 5'7\"-5'10\". Measured 11.5 in front rise, 32 in inseam (size 4, Rack).",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/VIN227",
+        "https://www.nordstromrack.com/s/vince-drop-waist-pleated-trouser/9144218"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No construction detail beyond pleats.",
+       "sources": []
+      },
+      "Durability": {
+       "score": 2.5,
+       "basis": "retailer_reviews",
+       "evidence": "About 13 of 38 Rent the Runway reviewers report heavy wrinkling; two note water spotting. Rental wear, not long-term ownership.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/VIN227"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No seam or finishing defects reported; consistency not evidenced.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/VIN227"
+      ],
+      "n": 38,
+      "defect_mentions": {
+       "wrinkling": 13,
+       "water spotting": 2,
+       "runs large": 11
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "retailer reviews (rental)"
+     },
+     "guidance": {
+      "fit_notes": "Many reviewers sized down; low-slung waist; long for petites (hem or wear with a heel), right for 5'7\" and up.",
+      "care": "Hand wash, line dry (Rack).",
+      "weight_or_warmth": "Lightweight, fluid; a three-season pant, not warm.",
+      "lining": "Not listed.",
+      "length_and_rise": "11.5 in front rise, 32 in inseam (size 4).",
+      "alteration": "Hem easy; fluid polyester shows pressing marks, so ask the tailor for a soft press.",
+      "repair": "Any tailor.",
+      "where_to_try": "Nordstrom Rack and Vince outlets carry it; Vince boutiques in NYC.",
+      "returns": "Nordstrom Rack: returns accepted within 45 days (Rack policy; not re-checked this pass).",
+      "caveat": "Lovely drape but it wrinkles in the car and is all polyester; at $398 list it is a fair buy only on markdown."
+     },
+     "sources": [
+      "https://www.nordstromrack.com/s/vince-drop-waist-pleated-trouser/9144218",
+      "https://www.renttherunway.com/product_reviews/VIN227"
+     ],
+     "evidenced_weight": 0.7,
+     "quality_1_10": 4.43,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Ivy Pleated Pant",
+     "why_core": "Vince's most-reviewed trouser on Rent the Runway (76 reviews): pleated, cropped, pull-on crepe pant typical of the brand's soft-tailoring line.",
+     "price_usd": null,
+     "price_source": "Retail price not shown on Rent the Runway; current Vince retail not verified.",
+     "spec_sheet": {
+      "composition": "100% polyester crepe",
+      "mill": "not disclosed",
+      "cloth_weight": "described as thick by owners",
+      "lining": "fully lined (RTR)",
+      "made_in": "not stated",
+      "construction": "front pleats; elastic back waist with inner drawstring; cropped",
+      "disclosure": 1,
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/vince/ivy_pleated_pants",
+       "https://www.renttherunway.com/product_reviews/VIN29"
+      ]
+     },
+     "gates_applied": [
+      "100% polyester -> Cloth anchor 1"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 1,
+       "basis": "spec",
+       "evidence": "100% polyester crepe; owners like its weight and feel, but composition is fully synthetic.",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/vince/ivy_pleated_pants",
+        "https://www.renttherunway.com/product_reviews/VIN29"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3,
+       "basis": "retailer_fit_data",
+       "evidence": "Rent the Runway, n=76: 15 true to size, 14 runs large, 2 small. Long, low-slung rise; pleats flatter the stomach; cropped 5-6 in above the ankle on a 5'6\" wearer; waist and seat loosen during the day; calves snug for some.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/VIN29"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Fully lined; elastic back with internal drawstring (one owner says the drawstring leaves a front gap).",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/vince/ivy_pleated_pants",
+        "https://www.renttherunway.com/product_reviews/VIN29"
+       ]
+      },
+      "Durability": {
+       "score": 3,
+       "basis": "retailer_reviews",
+       "evidence": "Of 40 displayed reviews, a few report the seat stretching out or the pair looking worn; most positive. Rental wear.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/VIN29"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 3,
+       "basis": "retailer_reviews",
+       "evidence": "Fit varies across sizes per several reviewers; colour darker than photos for one. No seam failures reported.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/VIN29"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/VIN29"
+      ],
+      "n": 76,
+      "defect_mentions": {
+       "stretches out during wear": 3,
+       "waist gap": 1,
+       "cropped too short on taller": 2
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "retailer reviews (rental)"
+     },
+     "guidance": {
+      "fit_notes": "Size down if between sizes; cropped, so best under 5'5\"; elastic back makes it forgiving.",
+      "care": "Not listed (polyester crepe usually machine or hand washable; check label).",
+      "weight_or_warmth": "Mid-weight crepe, lined.",
+      "lining": "Fully lined.",
+      "length_and_rise": "35.5 in waist to hem; long rise.",
+      "alteration": "Cropped length cannot be let down.",
+      "repair": "Any tailor.",
+      "where_to_try": "Rent the Runway (rent before buying); Vince stores.",
+      "returns": null,
+      "caveat": "Comfortable and easy, but it is a pull-on polyester pant, not tailoring."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/VIN29",
+      "https://www.renttherunway.com/shop/designers/vince/ivy_pleated_pants"
+     ],
+     "evidenced_weight": 1.0,
+     "quality_1_10": 4.8,
+     "in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Vince trousers are synthetic-led: the current tailored wide-leg is 63% polyester and the soft pleated styles are 100% polyester. Fit evidence (114 rental reviews) is decent and mostly positive on drape; cloth drags every piece down. Buy only on markdown, and only if you want easy-care drape rather than wool tailoring.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 3,
+    "insider_score": 3,
+    "fullprice_score": 2,
+    "staying_power": 4,
+    "since_year": 2002,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Dropped category-wide (no usable trouser resale market).",
+      "sources": []
+     },
+     "demand": {
+      "note": "Not in Lyst top 20 any quarter Q4-25 to Q3-26; no luxury-retailer sell-out signals.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Absent from quiet-luxury lists checked.",
+      "sources": [
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "Nordstrom 25% off the tailored wide-leg (Black Friday); Drop Waist Pleated at Nordstrom Rack 50% off; brand on The Outnet. Checked 2026-11-30/12-01 in holiday sale season, but the off-price Rack presence is structural.",
+      "sources": [
+       "https://www.nordstrom.com/s/vince-high-waist-wide-leg-trouser/8938064",
+       "https://www.nordstromrack.com/s/vince-drop-waist-pleated-trouser/9144218",
+       "https://theoutnet.com/en-us/designers"
+      ]
+     },
+     "staying_power": {
+      "note": "Brand since 2002 (proxy, general knowledge); specific trouser styles rotate.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No exterior branding.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "score": 3.69,
+    "weights_used": {
+     "demand_score": 25,
+     "insider_score": 20,
+     "fullprice_score": 15,
+     "staying_power": 10,
+     "taste_score": 10
+    }
+   },
+   "red_team": "Composition has drifted to synthetics while list prices rose ($495 54% wool twill earlier vs $528 63% polyester now). Core soft trousers are 100% polyester and sold heavily through Nordstrom Rack. Country of origin not stated.",
+   "positive_evidence": "Large rental-review base (114 across two styles) with mostly positive comfort and drape comments; reviewers rarely report seam or finishing defects.",
+   "confidence": "medium",
+   "status": "ranked",
+   "brand_quality": {
+    "mean_1_10": 4.48,
+    "spread": 0.6,
+    "pieces_in_mean": [
+     "High Waist Wide Leg Trouser",
+     "Drop Waist Pleated Trouser",
+     "Ivy Pleated Pant"
+    ],
+    "pieces_excluded_under_half_evidenced": [],
+    "mean_evidenced_weight": 0.73
+   }
+  },
+  {
+   "brand": "The Frankie Shop",
+   "pieces": [
+    {
+     "name": "Gelso pleated wide-leg trousers",
+     "why_core": "One of the two 'hero' trousers Who What Wear names for the brand; reissued in many colours at Mytheresa, Moda Operandi and Selfridges across several seasons.",
+     "price_usd": 200,
+     "price_source": "https://modaoperandi.com/women/p/the-frankie-shop/gelso-trousers/544483",
+     "spec_sheet": {
+      "composition": "65% lyocell (Tencel), 25% rayon, 10% wool; pocket lining 100% polyester",
+      "mill": "not disclosed",
+      "cloth_weight": null,
+      "lining": "pocketing only",
+      "made_in": "Korea (Mytheresa); 'Imported' (Moda Operandi)",
+      "construction": "front pleats; zip, hook and button; side slit and back pockets; belt loops",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/au/en/women/the-frankie-shop-gelso-wide-leg-pants-beige-p01174620",
+       "https://modaoperandi.com/women/p/the-frankie-shop/gelso-trousers/544483"
+      ]
+     },
+     "gates_applied": [
+      "cellulosic over 30% (90%) -> Cloth max 2.5",
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 2,
+       "basis": "spec",
+       "evidence": "90% lyocell and rayon with only 10% wool: a drapey suiting-look cloth, not wool tailoring. Non-stretch.",
+       "sources": [
+        "https://www.mytheresa.com/au/en/women/the-frankie-shop-gelso-wide-leg-pants-beige-p01174620",
+        "https://modaoperandi.com/women/p/the-frankie-shop/gelso-trousers/544483"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer_fit_data+editor",
+       "evidence": "Mytheresa and Moda Operandi: true to size, high rise, wide pleated leg, waistband can sit high or low; models 5'9\"-5'10\" in XS-S. WWW stylist describes it as full-length and slightly tapered and pyjama-comfortable. No owner reports on drape over time.",
+       "sources": [
+        "https://www.mytheresa.com/au/en/women/the-frankie-shop-gelso-wide-leg-pants-beige-p01174620",
+        "https://modaoperandi.com/women/p/the-frankie-shop/gelso-trousers/544483",
+        "https://www.whowhatwear.com/frankie-shop-wide-leg-trousers"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Standard: zip, hook and button, slit and back pockets, polyester pocketing.",
+       "sources": [
+        "https://www.mytheresa.com/au/en/women/the-frankie-shop-gelso-wide-leg-pants-beige-p01174620"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No review sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://modaoperandi.com/women/p/the-frankie-shop/gelso-trousers/544483",
+       "https://www.mytheresa.com/au/en/women/the-frankie-shop-gelso-wide-leg-pants-beige-p01174620",
+       "https://www.whowhatwear.com/frankie-shop-wide-leg-trousers",
+       "https://au.trustpilot.com/review/eu.thefrankieshop.com"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none",
+      "notes": "No retailer reviews; one editor piece."
+     },
+     "guidance": {
+      "fit_notes": "True to size; high rise; long, full-length leg cut for tall wearers (models 5'9\"-5'10\"), so most women will hem.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Light, fluid; not warm.",
+      "lining": "Pocketing only.",
+      "length_and_rise": "High rise; inseam not published.",
+      "alteration": "Hem easy; lyocell-rayon can mark if pressed hot.",
+      "repair": "Any tailor.",
+      "where_to_try": "Frankie Shop store in NYC (Lower East Side); Mytheresa, Moda Operandi online.",
+      "returns": "Moda Operandi: returns accepted on most items; not re-checked this pass.",
+      "caveat": "Feels and drapes like a soft suit trouser but it is mostly lyocell and rayon, not wool."
+     },
+     "sources": [
+      "https://modaoperandi.com/women/p/the-frankie-shop/gelso-trousers/544483",
+      "https://www.mytheresa.com/au/en/women/the-frankie-shop-gelso-wide-leg-pants-beige-p01174620",
+      "https://www.whowhatwear.com/frankie-shop-wide-leg-trousers"
+     ],
+     "evidenced_weight": 0.75,
+     "quality_1_10": 5.53,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Bea pleated suit pants",
+     "why_core": "The other 'hero' Frankie Shop trouser (WWW); sold for years in fresco, twill and pinstripe versions.",
+     "price_usd": 199,
+     "price_source": "https://www.modaoperandi.com/women/p/the-frankie-shop/bea-suit-pants/737491",
+     "spec_sheet": {
+      "composition": "96% polyester, 4% spandex (fresco crepe)",
+      "mill": "not disclosed",
+      "cloth_weight": "mid-weight (Moda Operandi)",
+      "lining": "not listed",
+      "made_in": "South Korea",
+      "construction": "double pleats; straight leg; fitted waist",
+      "disclosure": 2,
+      "sources": [
+       "https://www.modaoperandi.com/women/p/the-frankie-shop/bea-suit-pants/737491",
+       "https://www.matchesfashion.com/products/The-Frankie-Shop-Bea-pleated-fresco-suit-trousers-1470616"
+      ]
+     },
+     "gates_applied": [
+      "polyester over 30% -> Cloth max 2; anchor 1 (synthetic)"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 1,
+       "basis": "spec",
+       "evidence": "96% polyester, 4% spandex; light stretch.",
+       "sources": [
+        "https://www.modaoperandi.com/women/p/the-frankie-shop/bea-suit-pants/737491",
+        "https://www.matchesfashion.com/products/The-Frankie-Shop-Bea-pleated-fresco-suit-trousers-1470616"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3,
+       "basis": "retailer_fit_data",
+       "evidence": "Matches: true to size, fitted waist, straight leg, cropped; model 5'7\" in S with a 27.8 in inside leg. Moda Operandi: high rise, relaxed double-pleated straight leg. No owner or drape reports.",
+       "sources": [
+        "https://www.matchesfashion.com/products/The-Frankie-Shop-Bea-pleated-fresco-suit-trousers-1470616",
+        "https://www.modaoperandi.com/women/p/the-frankie-shop/bea-suit-pants/737491"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Closure, pocketing and seam detail not stated.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No review sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.modaoperandi.com/women/p/the-frankie-shop/bea-suit-pants/737491",
+       "https://www.matchesfashion.com/products/The-Frankie-Shop-Bea-pleated-fresco-suit-trousers-1470616"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none"
+     },
+     "guidance": {
+      "fit_notes": "True to size, fitted at the waist; deliberately cropped (about 28 in inseam on a size S).",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Mid-weight crepe; not warm.",
+      "lining": null,
+      "length_and_rise": "High rise; cropped ankle length.",
+      "alteration": "Cropped hem cannot be lengthened.",
+      "repair": "Any tailor.",
+      "where_to_try": "Frankie Shop NYC store; Moda Operandi online.",
+      "returns": null,
+      "caveat": "A $199 polyester trouser with designer styling; buy it for the shape, not the cloth."
+     },
+     "sources": [
+      "https://www.modaoperandi.com/women/p/the-frankie-shop/bea-suit-pants/737491",
+      "https://www.matchesfashion.com/products/The-Frankie-Shop-Bea-pleated-fresco-suit-trousers-1470616"
+     ],
+     "evidenced_weight": 0.55,
+     "quality_1_10": 3.82,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Layton pleated wool-blend suit pants",
+     "why_core": "The brand's wool-blend suiting trouser, sold with a matching blazer; the closest Frankie Shop gets to wool tailoring.",
+     "price_usd": 250,
+     "price_source": "https://www.modaoperandi.com/women/p/the-frankie-shop/layton-wool-blend-suit-pants/554500",
+     "spec_sheet": {
+      "composition": "60% wool, 15% polyester, 15% polyamide, 10% acrylic; partial polyester lining",
+      "mill": "not disclosed",
+      "cloth_weight": null,
+      "lining": "partial, polyester",
+      "made_in": "Korea (Mytheresa)",
+      "construction": "double pleats; concealed hook and zip; high-cut waistband; slant and welt pockets",
+      "disclosure": 2,
+      "sources": [
+       "https://www.modaoperandi.com/women/p/the-frankie-shop/layton-wool-blend-suit-pants/554500",
+       "https://www.mytheresa.com/en-gb/frankie-shop-layton-wool-blend-suit-pants-2477871.html"
+      ]
+     },
+     "gates_applied": [
+      "synthetics over 30% (40%) -> Cloth max 2",
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 1.5,
+       "basis": "spec",
+       "evidence": "40% synthetics including acrylic, which tends to pill in suiting.",
+       "sources": [
+        "https://www.modaoperandi.com/women/p/the-frankie-shop/layton-wool-blend-suit-pants/554500",
+        "https://www.mytheresa.com/en-gb/frankie-shop-layton-wool-blend-suit-pants-2477871.html"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "No fit data or on-body evidence found for this style.",
+       "sources": []
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Partial polyester lining, concealed hook and zip, pleats, welt pockets: standard factory build.",
+       "sources": [
+        "https://www.modaoperandi.com/women/p/the-frankie-shop/layton-wool-blend-suit-pants/554500",
+        "https://www.mytheresa.com/en-gb/frankie-shop-layton-wool-blend-suit-pants-2477871.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No review sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.modaoperandi.com/women/p/the-frankie-shop/layton-wool-blend-suit-pants/554500",
+       "https://www.mytheresa.com/en-gb/frankie-shop-layton-wool-blend-suit-pants-2477871.html"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none"
+     },
+     "guidance": {
+      "fit_notes": null,
+      "care": "Dry clean (wool blend; not re-checked).",
+      "weight_or_warmth": "Suiting weight, partially lined.",
+      "lining": "Partial polyester.",
+      "length_and_rise": "High-cut waistband.",
+      "alteration": "Hem easy.",
+      "repair": "Any tailor.",
+      "where_to_try": "Frankie Shop NYC store.",
+      "returns": null,
+      "caveat": "Wool content is only 60%; acrylic in suiting can pill at the thighs."
+     },
+     "sources": [
+      "https://www.modaoperandi.com/women/p/the-frankie-shop/layton-wool-blend-suit-pants/554500",
+      "https://www.mytheresa.com/en-gb/frankie-shop-layton-wool-blend-suit-pants-2477871.html"
+     ],
+     "evidenced_weight": 0.5,
+     "quality_1_10": 4.2,
+     "in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Frankie Shop sells the shape of quiet-luxury tailoring at $200-250, in lyocell, rayon and polyester. Fit notes are clear (true to size, high rise, long or cropped by style) but nothing in the evidence supports durability. Fine as an inexpensive way to test a silhouette; not a wool trouser.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 5,
+    "insider_score": 5,
+    "fullprice_score": 3,
+    "staying_power": 5,
+    "since_year": 2014,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Dropped category-wide.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Store expansion (Milan) and insider buzz; no figures; not in Lyst top 20.",
+      "sources": [
+       "https://us.fashionnetwork.com/news/The-frankie-shop-opens-milan-store,1869182.html",
+       "https://www.refinery29.com/en-us/the-frankie-shop-fashion-insider-brand-gaelle-drevet"
+      ]
+     },
+     "insider": {
+      "note": "#5 on WWW affordable quiet-luxury list (not the main list).",
+      "sources": [
+       "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "NAP sale 76 items at 20-70% off; Gelso 50% off and sold out at Moda Operandi; on The Outnet. Checked 2026-11-30 in holiday sale season.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/sale/designer/the-frankie-shop",
+       "https://modaoperandi.com/women/p/the-frankie-shop/gelso-trousers/544483",
+       "https://theoutnet.com/en-us/designers"
+      ]
+     },
+     "staying_power": {
+      "note": "About a decade; Gelso and Bea reissued across seasons.",
+      "sources": [
+       "https://www.whowhatwear.com/frankie-shop-wide-leg-trousers"
+      ]
+     },
+     "taste": {
+      "note": "No exterior branding.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "score": 5.12,
+    "weights_used": {
+     "demand_score": 25,
+     "insider_score": 20,
+     "fullprice_score": 15,
+     "staying_power": 10,
+     "taste_score": 10
+    }
+   },
+   "red_team": "Every core trouser is mostly synthetic or cellulosic; 'wool' in Layton is 60%. Only customer-review source found (Trustpilot, n=2) reports an unevenly sewn waistband on shorts and return fees: anecdotal, not trouser-specific.",
+   "positive_evidence": "Consistent, specific retailer fit notes (true to size, measured inseam, model sizes); editor praise for comfort; low prices.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality": {
+    "mean_1_10": 4.52,
+    "spread": 1.71,
+    "pieces_in_mean": [
+     "Gelso pleated wide-leg trousers",
+     "Bea pleated suit pants",
+     "Layton pleated wool-blend suit pants"
+    ],
+    "pieces_excluded_under_half_evidenced": [],
+    "mean_evidenced_weight": 0.6
+   }
+  },
+  {
+   "brand": "Giuliva Heritage",
+   "pieces": [
+    {
+     "name": "The Janice Trousers (wool)",
+     "why_core": "The house's signature straight-leg trouser: sold every season in four or more cloths on the brand site and carried by Net-a-Porter and The Outnet; the pair to its menswear-style suits.",
+     "price_usd": 1225,
+     "price_source": "https://www.net-a-porter.com/en-us/product/46376663162879103",
+     "spec_sheet": {
+      "composition": "100% virgin wool (covert); trims 100% cotton",
+      "mill": "not disclosed ('trusted, sustainable sources')",
+      "cloth_weight": null,
+      "lining": "not stated; cotton-trimmed interior",
+      "made_in": "Italy; 'hand tailored in Naples' (brand)",
+      "construction": "concealed button fastening; side-seam pockets; pressed crease; delivered unhemmed",
+      "disclosure": 2,
+      "sources": [
+       "https://giulivaheritage.com/products/janice-trousers-in-wool-covert",
+       "https://giulivaheritage.com/products/janice-trousers-in-wool-flannel",
+       "https://www.net-a-porter.com/en-us/product/46376663162879103"
+      ]
+     },
+     "gates_applied": [
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "100% virgin wool covert, Italy; mill and weight undisclosed (anchor 3.5 for named weave, minus 0.5).",
+       "sources": [
+        "https://giulivaheritage.com/products/janice-trousers-in-wool-covert",
+        "https://www.theoutnet.com/en-us/shop/product/giuliva-heritage/pants/straight-leg-pants/the-janice-wool-twill-straight-leg-pants/1647597346230063"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3,
+       "basis": "retailer_fit_data",
+       "evidence": "The Outnet: true to size, straight leg, high rise, model 5'9\" in IT 40. Brand: medium rise, straight leg; brand's flannel version notes it runs large. Rise and size advice conflict between channels; no owner or drape reports.",
+       "sources": [
+        "https://www.theoutnet.com/en-us/shop/product/giuliva-heritage/pants/straight-leg-pants/the-janice-wool-twill-straight-leg-pants/1647597346230063",
+        "https://giulivaheritage.com/products/janice-trousers-in-wool-covert",
+        "https://giulivaheritage.com/products/janice-trousers-in-wool-flannel"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Hand tailored in Naples, concealed button fly, cotton-trimmed interior, sold unhemmed so it can be finished to length. Brand copy only, so capped at 3.5.",
+       "sources": [
+        "https://giulivaheritage.com/products/janice-trousers-in-wool-covert",
+        "https://giulivaheritage.com/products/janice-trousers-in-wool-flannel"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner wear reports found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews. Rise described as medium (brand) vs high (The Outnet).",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.net-a-porter.com/en-us/product/46376663162879103",
+       "https://www.theoutnet.com/en-us/shop/product/giuliva-heritage/pants/straight-leg-pants/the-janice-wool-twill-straight-leg-pants/1647597346230063",
+       "https://giulivaheritage.com/products/janice-trousers-in-wool-covert"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none"
+     },
+     "guidance": {
+      "fit_notes": "Take your usual Italian size; brand says the flannel version runs large, so if between sizes go down. Straight leg with a pressed crease.",
+      "care": "Not stated; treat as dry clean.",
+      "weight_or_warmth": "Wool covert is a firm, mid-to-heavy twill: a cool-weather trouser.",
+      "lining": "Not stated.",
+      "length_and_rise": "Medium to high rise; delivered unhemmed.",
+      "alteration": "Unhemmed by design: plan a tailor visit for length (a plus for fit).",
+      "repair": "No brand repair service found; any good tailor.",
+      "where_to_try": "No US boutique; online at Net-a-Porter, Moda Operandi and the brand site (ships from Italy, up to five weeks on pre-order).",
+      "returns": "Brand: free returns within 14 days. NAP markdowns are final sale.",
+      "caveat": "Beautifully made by reputation, but you will need a tailor for the hem and there is nowhere in the US to try it on."
+     },
+     "sources": [
+      "https://giulivaheritage.com/products/janice-trousers-in-wool-covert",
+      "https://www.net-a-porter.com/en-us/product/46376663162879103",
+      "https://www.theoutnet.com/en-us/shop/product/giuliva-heritage/pants/straight-leg-pants/the-janice-wool-twill-straight-leg-pants/1647597346230063"
+     ],
+     "evidenced_weight": 0.75,
+     "quality_1_10": 6.27,
+     "in_brand_mean": true
+    },
+    {
+     "name": "The Elsa Trousers (wool)",
+     "why_core": "The brand's relaxed wide-leg trouser, offered in wool, silk and satin every season and carried by Moda Operandi.",
+     "price_usd": 1380,
+     "price_source": "https://www.modaoperandi.com/women/p/giuliva-heritage-collection/the-elsa-trousers-wool-windowpane/634479",
+     "spec_sheet": {
+      "composition": "100% wool; trims 100% cotton",
+      "mill": "not disclosed",
+      "cloth_weight": null,
+      "lining": "not stated",
+      "made_in": "Italy (designed in Rome, made in Italian workshops)",
+      "construction": "concealed front button fastening; side-seam pockets; two front darts",
+      "disclosure": 2,
+      "sources": [
+       "https://giulivaheritage.com/products/elsa-trousers-in-wool",
+       "https://www.modaoperandi.com/women/p/giuliva-heritage-collection/the-elsa-trousers-wool-windowpane/634479"
+      ]
+     },
+     "gates_applied": [
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "100% wool, Italy; weave, weight and mill undisclosed.",
+       "sources": [
+        "https://giulivaheritage.com/products/elsa-trousers-in-wool",
+        "https://www.modaoperandi.com/women/p/giuliva-heritage-collection/the-elsa-trousers-wool-windowpane/634479"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand copy only ('relaxed fit, wide leg'); no fit data, model size or on-body review found.",
+       "sources": []
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Concealed button fly, darted front, side-seam pockets, cotton trims; Italian made. Brand copy only (cap).",
+       "sources": [
+        "https://giulivaheritage.com/products/elsa-trousers-in-wool"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://giulivaheritage.com/products/elsa-trousers-in-wool",
+       "https://www.modaoperandi.com/women/p/giuliva-heritage-collection/the-elsa-trousers-wool-windowpane/634479"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none"
+     },
+     "guidance": {
+      "fit_notes": "Relaxed wide leg; no size advice published.",
+      "care": "Not stated; treat as dry clean.",
+      "weight_or_warmth": null,
+      "lining": "Not stated.",
+      "length_and_rise": null,
+      "alteration": "Darted (not pleated) front makes waist alteration straightforward for a tailor.",
+      "repair": "Any good tailor.",
+      "where_to_try": "Online only in the US (Moda Operandi, brand site).",
+      "returns": "Brand: free returns within 14 days.",
+      "caveat": "Little published about the cut; order from the brand site to use its free 14-day returns."
+     },
+     "sources": [
+      "https://giulivaheritage.com/products/elsa-trousers-in-wool",
+      "https://www.modaoperandi.com/women/p/giuliva-heritage-collection/the-elsa-trousers-wool-windowpane/634479"
+     ],
+     "evidenced_weight": 0.5,
+     "quality_1_10": 6.4,
+     "in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Pure-wool Italian trousers with genuine tailoring signals (hand tailored in Naples, sold unhemmed, concealed button fly), but all of it from brand copy; no mill, no reviews, no wear reports. Janice is the better-evidenced buy. Fit evidence is thin and slightly contradictory on rise.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 3,
+    "insider_score": 6,
+    "fullprice_score": 2,
+    "staying_power": 3,
+    "since_year": 2017,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Dropped category-wide.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Niche; not in Lyst top 20; stocked by NAP, Moda Operandi.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "NAP Porter FW25 feature presents it as understated menswear tailoring; not on quiet-luxury lists.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/porter/article-b4631ccb0344d9ff/fashion/GiulivaHeritageFW25"
+      ]
+     },
+     "fullprice": {
+      "note": "NAP US: Janice houndstooth 70% off ($1,225 to $368, final sale); brand also sold through The Outnet; brand site shows no sale tags on the current trouser page. Checked 2026-12-01 in holiday sale season.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/product/46376663162879103",
+       "https://www.theoutnet.com/en-us/shop/product/giuliva-heritage/pants/straight-leg-pants/the-janice-wool-twill-straight-leg-pants/1647597346230063",
+       "https://giulivaheritage.com/collections/trousers"
+      ]
+     },
+     "staying_power": {
+      "note": "First collection 2017 (NAP Porter).",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/porter/article-b4631ccb0344d9ff/fashion/GiulivaHeritageFW25"
+      ]
+     },
+     "taste": {
+      "note": "No exterior branding; menswear tailoring.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "score": 4.31,
+    "weights_used": {
+     "demand_score": 25,
+     "insider_score": 20,
+     "fullprice_score": 15,
+     "staying_power": 10,
+     "taste_score": 10
+    }
+   },
+   "red_team": "No mill named despite a sartorial pitch; construction claims are brand copy only; earlier pass found many trousers tagged Archive Sale; NAP clearing Janice at 70% off. Rise described differently by brand (medium) and The Outnet (high).",
+   "positive_evidence": "100% wool across core styles, Italian (Neapolitan) make, delivered unhemmed for proper length, free 14-day returns from the brand.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality": {
+    "mean_1_10": 6.33,
+    "spread": 0.13,
+    "pieces_in_mean": [
+     "The Janice Trousers (wool)",
+     "The Elsa Trousers (wool)"
+    ],
+    "pieces_excluded_under_half_evidenced": [],
+    "mean_evidenced_weight": 0.62
+   }
+  },
+  {
+   "brand": "Prada",
+   "pieces": [
+    {
+     "name": "Wool pants with fabric belt (wide leg, navy)",
+     "why_core": "Prada's current core pure-wool menswear-cut trouser on prada.com/us (same 1XMY cloth also in a lighter $1,920 version); the house's plain tailoring offer.",
+     "price_usd": 2150,
+     "price_source": "https://www.prada.com/us/en/p/wool-pants/P286IH_1XMY_F0008_S_OOO",
+     "spec_sheet": {
+      "composition": "100% virgin wool",
+      "mill": "not disclosed",
+      "cloth_weight": null,
+      "lining": "unlined",
+      "made_in": "'Imported' on US page (Italy on siblings at Mytheresa)",
+      "construction": "zip fly with hook; angled slash pockets; buttoned back welts; self-fabric belt",
+      "disclosure": 1,
+      "sources": [
+       "https://www.prada.com/us/en/p/wool-pants/P286IH_1XMY_F0008_S_OOO"
+      ]
+     },
+     "gates_applied": [
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "100% virgin wool; weave, weight and mill not disclosed (anchor 3.5 minus 0.5).",
+       "sources": [
+        "https://www.prada.com/us/en/p/wool-pants/P286IH_1XMY_F0008_S_OOO"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "brand_fit_data",
+       "evidence": "Menswear-cut wide leg; offered in regular and short ('S') lengths in every size 36-48, a real fit advantage for shorter women; model 180 cm in a 38. No editor or owner drape evidence, so held at the brand-copy cap.",
+       "sources": [
+        "https://www.prada.com/us/en/p/wool-pants/P286IH_1XMY_F0008_S_OOO"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Unlined at $2,150; zip with hook, slash pockets, buttoned back welts, belt. No inlay or waistband detail.",
+       "sources": [
+        "https://www.prada.com/us/en/p/wool-pants/P286IH_1XMY_F0008_S_OOO"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews on brand site or retailers.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.prada.com/us/en/p/wool-pants/P286IH_1XMY_F0008_S_OOO",
+       "https://www.mytheresa.com/us/en/women/prada-pleated-virgin-wool-straight-pants-brown-p01256129"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none"
+     },
+     "guidance": {
+      "fit_notes": "Menswear cut; order the 'S' (short) length if you are under about 5'6\" to avoid a heavy hem alteration.",
+      "care": "Not listed; dry clean.",
+      "weight_or_warmth": "Unlined wool: comfortable across three seasons, scratchier against bare skin than a lined pair.",
+      "lining": "Unlined.",
+      "length_and_rise": "Regular and short lengths; rise not stated.",
+      "alteration": "Hem simple; short length option reduces the need.",
+      "repair": "Prada boutiques offer alterations on purchase (not verified this pass); any tailor.",
+      "where_to_try": "Prada boutiques in NYC (Fifth Avenue, SoHo Broadway); Saks and Bergdorf carry Prada RTW (stock not verified).",
+      "returns": "prada.com US: returns within a stated window (not re-checked this pass).",
+      "caveat": "Unlined at over $2,000; try the short length before paying for alterations."
+     },
+     "sources": [
+      "https://www.prada.com/us/en/p/wool-pants/P286IH_1XMY_F0008_S_OOO"
+     ],
+     "evidenced_weight": 0.75,
+     "quality_1_10": 6.33,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Pleated virgin wool straight pants",
+     "why_core": "The current front-pleated tailored trouser stocked at Mytheresa in the plain-cloth core range (also offered in wool-mohair at $2,300).",
+     "price_usd": 2450,
+     "price_source": "https://www.mytheresa.com/us/en/women/prada-pleated-virgin-wool-straight-pants-brown-p01256129",
+     "spec_sheet": {
+      "composition": "100% virgin wool",
+      "mill": "not disclosed",
+      "cloth_weight": null,
+      "lining": "not listed",
+      "made_in": "Italy",
+      "construction": "front pleats; zip fly with button; slit and back pockets; belt loops",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/prada-pleated-virgin-wool-straight-pants-brown-p01256129"
+      ]
+     },
+     "gates_applied": [
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "100% virgin wool, Italy; mill and weight undisclosed.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/prada-pleated-virgin-wool-straight-pants-brown-p01256129"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3,
+       "basis": "retailer_fit_data",
+       "evidence": "Mytheresa: true to size, high rise, non-stretch; model 173 cm in IT 38. Listing calls it both wide-leg and straight-leg. No drape or owner evidence.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/prada-pleated-virgin-wool-straight-pants-brown-p01256129"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Pleats, zip with button, slit and back pockets; lining not listed.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/prada-pleated-virgin-wool-straight-pants-brown-p01256129"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews; listing inconsistent on leg shape.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/prada-pleated-virgin-wool-straight-pants-brown-p01256129"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none"
+     },
+     "guidance": {
+      "fit_notes": "True to size, high rise (Mytheresa).",
+      "care": "Delicate dry clean.",
+      "weight_or_warmth": null,
+      "lining": "Not listed.",
+      "length_and_rise": "High rise.",
+      "alteration": "Hem simple.",
+      "repair": "Any tailor.",
+      "where_to_try": "Prada NYC boutiques; Mytheresa online.",
+      "returns": "Mytheresa: returns within its standard window (not re-checked).",
+      "caveat": "$2,450 with no published cloth or construction detail beyond 'virgin wool'."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/prada-pleated-virgin-wool-straight-pants-brown-p01256129"
+     ],
+     "evidenced_weight": 0.75,
+     "quality_1_10": 6.0,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Checked wool wide-leg pants (cupro-lined)",
+     "why_core": "The lined wide-leg Prada trouser in current stock at Mytheresa; the only core-range Prada trouser with a stated full lining.",
+     "price_usd": 2450,
+     "price_source": "https://www.mytheresa.com/us/en/women/prada-checked-wool-wide-leg-pants-grey-p01154886",
+     "spec_sheet": {
+      "composition": "100% virgin wool; lining 100% cupro",
+      "mill": "not disclosed",
+      "cloth_weight": null,
+      "lining": "cupro",
+      "made_in": "Italy",
+      "construction": "sharp front pleats; zip fly with button and hook; slit and back pockets; adjustable waist",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/prada-checked-wool-wide-leg-pants-grey-p01154886"
+      ]
+     },
+     "gates_applied": [
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "100% virgin wool check, Italy; mill undisclosed.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/prada-checked-wool-wide-leg-pants-grey-p01154886"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3,
+       "basis": "retailer_fit_data",
+       "evidence": "True to size, high rise, wide leg, adjustable at the waist; model 176 cm in IT 40. No drape or owner evidence.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/prada-checked-wool-wide-leg-pants-grey-p01154886"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Cupro lining, button-and-hook fly, pressed pleats, adjustable waist. Copy only (cap).",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/prada-checked-wool-wide-leg-pants-grey-p01154886"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/prada-checked-wool-wide-leg-pants-grey-p01154886"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none"
+     },
+     "guidance": {
+      "fit_notes": "True to size; adjustable waist helps between sizes.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Lined wool: warmer and smoother against the leg.",
+      "lining": "Cupro.",
+      "length_and_rise": "High rise.",
+      "alteration": "Hem simple; lined hem adds a little tailoring cost.",
+      "repair": "Any tailor.",
+      "where_to_try": "Prada NYC boutiques; Mytheresa online.",
+      "returns": null,
+      "caveat": "A seasonal check; for a forever trouser choose a plain colour in the same cut."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/prada-checked-wool-wide-leg-pants-grey-p01154886"
+     ],
+     "evidenced_weight": 0.75,
+     "quality_1_10": 6.27,
+     "in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Pure virgin wool, Italian made, at $2,150-2,450, but Prada publishes almost nothing on cloth or build and there are no reviews or wear reports. The one real fit advantage is short-length sizing on the core wool trouser. Quality is evidenced only as 'competent'.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": "https://www.therealreal.com/designers/prada/women/clothing/pants",
+    "resale_score": null,
+    "demand_score": 8.5,
+    "insider_score": 5,
+    "fullprice_score": 7,
+    "staying_power": 7,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Dropped category-wide. For reference only: TRR women's pants asking about 49% of retail (n=3 with retail shown; asking prices).",
+      "sources": [
+       "https://www.therealreal.com/designers/prada/women/clothing/pants"
+      ]
+     },
+     "demand": {
+      "note": "Lyst top 20 every quarter checked (#5 Q4-25, #7, #6, #1 Q3-26); demand is bag-led and Prada brand retail sales grew only about 2% in 9M 2026.",
+      "sources": [
+       "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+       "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+       "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://fashionunited.com/news/business/prada-delivers-resilient-nine-month-results-with-net-revenues-of-4-54-billion-euros/2026102275343"
+      ]
+     },
+     "insider": {
+      "note": "Not on quiet-luxury lists checked; mentioned only in passing.",
+      "sources": [
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "Mytheresa US Prada pants page showed only full prices on 2026-12-01, during Cyber Week; prada.com full price. Multi-brand seasonal sales not quantified.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/prada/clothing/pants",
+       "https://www.prada.com/us/en/p/wool-pants/P286IH_1XMY_F0008_S_OOO"
+      ]
+     },
+     "staying_power": {
+      "note": "Lyst top 20 in all four quarters; specific trouser styles rotate; since_year not found.",
+      "sources": [
+       "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+       "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+       "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "taste": {
+      "note": "No exterior logo on the wool trousers.",
+      "sources": [
+       "https://www.prada.com/us/en/p/wool-pants/P286IH_1XMY_F0008_S_OOO"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "tackiness_penalty": 0,
+    "score": 7.22,
+    "weights_used": {
+     "demand_score": 25,
+     "insider_score": 20,
+     "fullprice_score": 15,
+     "staying_power": 10,
+     "taste_score": 10
+    }
+   },
+   "red_team": "Unlined core trouser at $2,150; US page omits origin; no reviews anywhere; brand heat is driven by bags, not tailoring. Cut evidence is copy and retailer fit lines only.",
+   "positive_evidence": "Consistent 100% virgin wool, Italian make, short-length sizing, and full-price discipline even in Cyber Week.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality": {
+    "mean_1_10": 6.2,
+    "spread": 0.33,
+    "pieces_in_mean": [
+     "Wool pants with fabric belt (wide leg, navy)",
+     "Pleated virgin wool straight pants",
+     "Checked wool wide-leg pants (cupro-lined)"
+    ],
+    "pieces_excluded_under_half_evidenced": [],
+    "mean_evidenced_weight": 0.75
+   }
+  },
+  {
+   "brand": "Celine",
+   "pieces": [
+    {
+     "name": "Jazz Trousers (pleated, straight)",
+     "why_core": "Celine's core pleated wool trouser in its 'classic Celine shape', sold in black and other colours at the $1,650 tier with the Kick-Flare and Pegged.",
+     "price_usd": 1650,
+     "price_source": "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/jazz-trousers-RP12U650D.38NO.html",
+     "spec_sheet": {
+      "composition": "100% wool",
+      "mill": "not disclosed",
+      "cloth_weight": null,
+      "lining": "not stated",
+      "made_in": "Italy",
+      "construction": "two pleats; two side pockets; two back welts with horn buttons; zip with hook-and-eye",
+      "disclosure": 2,
+      "sources": [
+       "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/jazz-trousers-RP12U650D.38NO.html"
+      ]
+     },
+     "gates_applied": [
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 4,
+       "basis": "spec+photo",
+       "evidence": "100% wool, Italy; brand close-up shows a crisp, dense, steep twill (gabardine-type). Anchor 4.5 minus 0.5 for undisclosed mill.",
+       "sources": [
+        "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/jazz-trousers-RP12U650D.38NO.html",
+        "https://image.celine.com/asset/70ffeb1a-7bcc-42f6-bd3e-eeec85b08f0f/RP12U650D-38NO_3_SPR27_W_V1.jpg"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3,
+       "basis": "brand_fit_data",
+       "evidence": "Brand: classic fit, mid-rise, straight leg, fits true to size. No on-body review, retailer fit data or owner report found.",
+       "sources": [
+        "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/jazz-trousers-RP12U650D.38NO.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Pleats, horn-buttoned back welts, zip with hook-and-eye; lining and inlay not stated. Copy only (cap).",
+       "sources": [
+        "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/jazz-trousers-RP12U650D.38NO.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 4,
+       "basis": "photo",
+       "evidence": "Brand close-up: belt loop cleanly folded and tacked, pleats pressed sharp, waistband seam straight without puckering.",
+       "sources": [
+        "https://image.celine.com/asset/70ffeb1a-7bcc-42f6-bd3e-eeec85b08f0f/RP12U650D-38NO_3_SPR27_W_V1.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/jazz-trousers-RP12U650D.38NO.html",
+       "https://www.therealreal.com/designers/celine/women/clothing/pants"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none"
+     },
+     "guidance": {
+      "fit_notes": "True to size (brand); mid-rise, so it sits lower than most current wide-legs.",
+      "care": "Do not wash; no tumble dry; iron at max 110C without steam; hydrocarbon dry clean only (brand).",
+      "weight_or_warmth": "Firm twill; year-round in a heated city.",
+      "lining": "Not stated.",
+      "length_and_rise": "Mid-rise; length not published.",
+      "alteration": "Hem simple; plain hem.",
+      "repair": "Celine boutiques handle alterations for clients (not verified this pass); any tailor.",
+      "where_to_try": "Celine boutiques in NYC (Madison Avenue, SoHo); Bergdorf Goodman carries Celine (stock not verified).",
+      "returns": "celine.com US: returns within its stated window (not re-checked).",
+      "caveat": "Mid-rise straight cut is less forgiving at the waist than a high-rise; try it on in a boutique."
+     },
+     "sources": [
+      "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/jazz-trousers-RP12U650D.38NO.html",
+      "https://image.celine.com/asset/70ffeb1a-7bcc-42f6-bd3e-eeec85b08f0f/RP12U650D-38NO_3_SPR27_W_V1.jpg"
+     ],
+     "evidenced_weight": 0.85,
+     "quality_1_10": 7.18,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Kick-Flare Trousers",
+     "why_core": "The house's long-running flared trouser silhouette (a Celine signature since the Slimane years), still at the core $1,650 tier.",
+     "price_usd": 1650,
+     "price_source": "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/kick-flare-trousers-RP0XA092D.38NO.html",
+     "spec_sheet": {
+      "composition": "100% wool",
+      "mill": "not disclosed",
+      "cloth_weight": null,
+      "lining": "not stated",
+      "made_in": "Italy",
+      "construction": "two side pockets; two back welts with horn buttons; zip with hook-and-eye",
+      "disclosure": 2,
+      "sources": [
+       "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/kick-flare-trousers-RP0XA092D.38NO.html"
+      ]
+     },
+     "gates_applied": [
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "100% wool, Italy; no close-up assessed for this style; mill undisclosed.",
+       "sources": [
+        "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/kick-flare-trousers-RP0XA092D.38NO.html"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3,
+       "basis": "brand_fit_data",
+       "evidence": "Brand: classic fit, mid-rise, flare leg. No fit advice, model size or on-body evidence.",
+       "sources": [
+        "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/kick-flare-trousers-RP0XA092D.38NO.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Horn-buttoned back welts, zip with hook-and-eye; lining not stated. Copy only (cap).",
+       "sources": [
+        "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/kick-flare-trousers-RP0XA092D.38NO.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews or close-up assessed.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/kick-flare-trousers-RP0XA092D.38NO.html"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none"
+     },
+     "guidance": {
+      "fit_notes": "Mid-rise, slim through the thigh into a kick flare; wear with the shoe height you intend before hemming.",
+      "care": "Do not wash; no tumble dry; iron at max 110C without steam; hydrocarbon dry clean only (brand).",
+      "weight_or_warmth": null,
+      "lining": "Not stated.",
+      "length_and_rise": "Mid-rise.",
+      "alteration": "Flares must be hemmed for one heel height.",
+      "repair": "Any tailor.",
+      "where_to_try": "Celine boutiques in NYC.",
+      "returns": null,
+      "caveat": "A slimmer, younger silhouette than the Jazz; less forgiving at hip and thigh."
+     },
+     "sources": [
+      "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/kick-flare-trousers-RP0XA092D.38NO.html"
+     ],
+     "evidenced_weight": 0.75,
+     "quality_1_10": 6.27,
+     "in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Celine's core trousers are 100% Italian wool with a dense gabardine-type face and clean pressing in brand close-ups. Fit evidence is brand copy only (mid-rise, true to size). Buy the Jazz; it is the best-evidenced piece.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": "https://www.therealreal.com/designers/celine/women/clothing/pants",
+    "resale_score": null,
+    "demand_score": 7,
+    "insider_score": 8,
+    "fullprice_score": 7,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Dropped category-wide. Reference only: TRR women's pants asking median about 30% of retail (n=10).",
+      "sources": [
+       "https://www.therealreal.com/designers/celine/women/clothing/pants"
+      ]
+     },
+     "demand": {
+      "note": "Lyst: absent Q4-25, then #20, #15, #10 (rising under Michael Rider).",
+      "sources": [
+       "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+       "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+       "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Named in WWW and Luxe Digital quiet-luxury lists.",
+      "sources": [
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "Sold mainly through own boutiques and site; core trousers at full price on celine.com 2026-12-01 during Cyber Week. Wholesale markdowns not checked.",
+      "sources": [
+       "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/jazz-trousers-RP12U650D.38NO.html",
+       "https://www.celine.com/en-us/celine-shop-women/ready-to-wear/pants-and-shorts/"
+      ]
+     },
+     "staying_power": {
+      "note": "Lyst top 20 in 3 of 4 quarters; creative director changed in 2025, so blocks may shift.",
+      "sources": [
+       "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+       "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+       "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "taste": {
+      "note": "No exterior branding on Jazz; the cheaper elastic-waist wool trouser carries a leather Triomphe patch.",
+      "sources": [
+       "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/jazz-trousers-RP12U650D.38NO.html"
+      ]
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "score": 7.25,
+    "weights_used": {
+     "demand_score": 25,
+     "insider_score": 20,
+     "fullprice_score": 15,
+     "staying_power": 10,
+     "taste_score": 10
+    }
+   },
+   "red_team": "Creative change (Rider succeeded Slimane in 2025) puts trouser blocks in flux; no lining stated at $1,650; no reviews or wear reports; LVMH Fashion & Leather Goods fell 5% organically in Q3 2026.",
+   "positive_evidence": "Photo evidence of dense twill and clean pressing; Italian 100% wool; full-price discipline through Cyber Week.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality": {
+    "mean_1_10": 6.72,
+    "spread": 0.91,
+    "pieces_in_mean": [
+     "Jazz Trousers (pleated, straight)",
+     "Kick-Flare Trousers"
+    ],
+    "pieces_excluded_under_half_evidenced": [],
+    "mean_evidenced_weight": 0.8
+   }
+  },
+  {
+   "brand": "Saint Laurent",
+   "pieces": [
+    {
+     "name": "Pleated wool gabardine wide-leg pants",
+     "why_core": "Saint Laurent's current pure-wool pleated tailoring trouser with full specs; the everyday version of the house's masculine-tailoring line.",
+     "price_usd": 1660,
+     "price_source": "https://www.mytheresa.com/us/en/women/saint-laurent-pleated-wool-gabardine-wide-leg-pants-brown-p01180553",
+     "spec_sheet": {
+      "composition": "100% wool gabardine; pocketing 97% cotton, 3% elastane",
+      "mill": "not disclosed",
+      "cloth_weight": null,
+      "lining": "body lining not stated",
+      "made_in": "Italy",
+      "construction": "deep front pleats; slit and back pockets; zip, hook and button; belt loops; sold unhemmed",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/saint-laurent-pleated-wool-gabardine-wide-leg-pants-brown-p01180553"
+      ]
+     },
+     "gates_applied": [
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec+photo",
+       "evidence": "100% wool gabardine, Italy; detail photo shows a clearly defined, dense twill. Anchor 4 minus 0.5.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/saint-laurent-pleated-wool-gabardine-wide-leg-pants-brown-p01180553",
+        "https://www.mytheresa.com/image/1094/1238/100/e3/P01180553_d1.jpg"
+       ]
+      },
+      "Cut and drape": {
+       "score": 4,
+       "basis": "retailer_fit_data+photo",
+       "evidence": "Mytheresa: runs small (size up one), high rise, wide leg, unhemmed; model 5'10\" in FR 36. Detail photo: deep double pleats open and fall cleanly into a pressed crease, waist sits flat, no drag at the fly. No owner reports.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/saint-laurent-pleated-wool-gabardine-wide-leg-pants-brown-p01180553",
+        "https://www.mytheresa.com/image/1094/1238/100/e3/P01180553_d1.jpg"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Pleats, zip/hook/button, cotton pocketing, delivered unhemmed so length can be set properly. Body lining and waistband build not stated (cap).",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/saint-laurent-pleated-wool-gabardine-wide-leg-pants-brown-p01180553"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 4,
+       "basis": "photo",
+       "evidence": "Detail photo: flat waistband, neat belt loops, smooth fly, sharp pleat edges. Size advice conflicts across SL listings (runs small here; 'large to size' elsewhere).",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/e3/P01180553_d1.jpg",
+        "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/satin-trimmed-grain-de-poudre-wool-wide-leg-pants/1647597320249545"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/saint-laurent-pleated-wool-gabardine-wide-leg-pants-brown-p01180553",
+       "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/pleated-grain-de-poudre-wool-straight-leg-pants/46376663163029921"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none"
+     },
+     "guidance": {
+      "fit_notes": "Runs small: Mytheresa advises one size up. High rise, full wide leg.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Gabardine: smooth, mid-weight, year-round.",
+      "lining": "Not stated (cotton pocketing).",
+      "length_and_rise": "High rise; sold unhemmed.",
+      "alteration": "Unhemmed: budget for a tailor; deep pleats make waist reduction more involved.",
+      "repair": "Any good tailor.",
+      "where_to_try": "Saint Laurent boutiques in NYC (Madison Avenue, SoHo); Bergdorf and Saks carry SL RTW (stock not verified).",
+      "returns": "Mytheresa: standard return window (not re-checked).",
+      "caveat": "Size up and plan a tailor visit for the hem; deep pleats add volume at the hip."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/saint-laurent-pleated-wool-gabardine-wide-leg-pants-brown-p01180553",
+      "https://www.mytheresa.com/image/1094/1238/100/e3/P01180553_d1.jpg"
+     ],
+     "evidenced_weight": 0.85,
+     "quality_1_10": 7.41,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Pleated grain de poudre wool straight-leg pants",
+     "why_core": "Grain de poudre is the cloth of the house's Le Smoking lineage; this plain pleated straight-leg is the year-round version carried by Net-a-Porter at full price.",
+     "price_usd": 1800,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/pleated-grain-de-poudre-wool-straight-leg-pants/46376663163029921",
+     "spec_sheet": {
+      "composition": "grain de poudre wool (percentages not published by NAP)",
+      "mill": "not disclosed",
+      "cloth_weight": null,
+      "lining": "not stated",
+      "made_in": "not stated",
+      "construction": "pleats; straight leg",
+      "disclosure": 0,
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/pleated-grain-de-poudre-wool-straight-leg-pants/46376663163029921"
+      ]
+     },
+     "gates_applied": [
+      "composition percentages undisclosed; mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Described only as grain de poudre wool; no percentages, origin or mill on NAP (sibling SL tailored trousers at Harrods are 100% wool).",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/pleated-grain-de-poudre-wool-straight-leg-pants/46376663163029921",
+        "https://www.harrods.com/en-in/p/saint-laurent-wool-tailored-trousers-000000000007889888"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "NAP Size & Fit section empty; no fit data or on-body evidence.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not disclosed.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/pleated-grain-de-poudre-wool-straight-leg-pants/46376663163029921"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none"
+     },
+     "guidance": {
+      "fit_notes": null,
+      "care": null,
+      "weight_or_warmth": "Grain de poudre is a tight, slightly textured wool that resists creasing.",
+      "lining": null,
+      "length_and_rise": null,
+      "alteration": "Hem simple.",
+      "repair": "Any tailor.",
+      "where_to_try": "SL boutiques in NYC; NAP online.",
+      "returns": "NAP: returns within its window on full-price items.",
+      "caveat": "Retailer gives no specs; ask the boutique for the label before buying."
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/pleated-grain-de-poudre-wool-straight-leg-pants/46376663163029921"
+     ],
+     "evidenced_weight": 0.3,
+     "quality_1_10": 6.0,
+     "in_brand_mean": false,
+     "evidence_flag": "under 50% of quality weight evidenced: recorded, excluded from brand mean"
+    },
+    {
+     "name": "Satin-trimmed grain de poudre wool wide-leg pants (Le Smoking style)",
+     "why_core": "The tuxedo trouser is the house icon (Le Smoking lineage); this satin-waistband wide-leg is the current version at Net-a-Porter.",
+     "price_usd": null,
+     "price_source": "NAP US page showed no price on 2026-12-01; NAP Japan lists about $1,525 equivalent (not a US price).",
+     "spec_sheet": {
+      "composition": "wool grain de poudre with silk satin trim; page also lists 100% polyester and 97% cotton 3% elastane components without mapping them",
+      "mill": "not disclosed",
+      "cloth_weight": "mid-weight (NAP)",
+      "lining": "not stated",
+      "made_in": "Italy (editors' notes)",
+      "construction": "subtle front pleats; satin waistband",
+      "disclosure": 1,
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/satin-trimmed-grain-de-poudre-wool-wide-leg-pants/1647597320249545",
+       "https://www.net-a-porter.com/en-jp/shop/product/saint-laurent/clothing/straight-leg/satin-trimmed-grain-de-poudre-wool-wide-leg-pants/1647597320249545"
+      ]
+     },
+     "gates_applied": [
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Wool grain de poudre with silk satin trim; polyester component unexplained (likely lining or trim).",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/satin-trimmed-grain-de-poudre-wool-wide-leg-pants/1647597320249545"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3,
+       "basis": "retailer_fit_data",
+       "evidence": "NAP: high rise, wide leg, mid-weight non-stretch; says true to size but take the smaller size if between, while also tagging it 'large to size'; model 5'10\" in IT 34. Editors say the cloth holds its shape.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/satin-trimmed-grain-de-poudre-wool-wide-leg-pants/1647597320249545"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not disclosed beyond pleats and satin waistband.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews; size guidance contradicts itself.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/satin-trimmed-grain-de-poudre-wool-wide-leg-pants/1647597320249545"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none"
+     },
+     "guidance": {
+      "fit_notes": "Runs large on NAP's own note: take the smaller size if between.",
+      "care": null,
+      "weight_or_warmth": "Mid-weight.",
+      "lining": null,
+      "length_and_rise": "High rise.",
+      "alteration": "Hem simple; satin waistband makes waist alteration harder.",
+      "repair": "Any tailor.",
+      "where_to_try": "SL boutiques in NYC.",
+      "returns": null,
+      "caveat": "An evening trouser; buy it for occasions, not as a daily pair."
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/satin-trimmed-grain-de-poudre-wool-wide-leg-pants/1647597320249545"
+     ],
+     "evidenced_weight": 0.55,
+     "quality_1_10": 6.0,
+     "in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "The gabardine pleated wide-leg is the best-evidenced trouser in this group on cut: retailer photos show clean pleat fall and a flat waist, and it comes unhemmed. Specs elsewhere are sparse and size advice contradicts itself across SL listings (runs small vs large). Buy the gabardine; try sizes in a boutique.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": "https://www.therealreal.com/designers/saint-laurent/women/clothing/pants",
+    "resale_score": null,
+    "demand_score": 8.5,
+    "insider_score": 4,
+    "fullprice_score": 6,
+    "staying_power": 8,
+    "since_year": 1966,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Dropped category-wide. Reference only: TRR women's pants asking about 29% of retail (n=4).",
+      "sources": [
+       "https://www.therealreal.com/designers/saint-laurent/women/clothing/pants"
+      ]
+     },
+     "demand": {
+      "note": "Lyst #1 Q4-25, #2, #4, #5 Q3-26 (slipping but top 5).",
+      "sources": [
+       "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+       "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+       "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Not on quiet-luxury lists checked.",
+      "sources": [
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "Gabardine wide-leg at full price on Mytheresa and grain de poudre straight at full price on NAP on 2026-12-01 (Cyber Week; NAP site-wide extra-20% code banner, applicability not shown). Seasonal wholesale sales not quantified.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/saint-laurent-pleated-wool-gabardine-wide-leg-pants-brown-p01180553",
+       "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/pleated-grain-de-poudre-wool-straight-leg-pants/46376663163029921"
+      ]
+     },
+     "staying_power": {
+      "note": "Le Smoking tuxedo introduced 1966 (house history, general knowledge; not sourced this pass); Lyst top 5 all four quarters.",
+      "sources": [
+       "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+       "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+       "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "taste": {
+      "note": "No exterior logo on trousers.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/saint-laurent-pleated-wool-gabardine-wide-leg-pants-brown-p01180553"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "tackiness_penalty": 0,
+    "score": 6.91,
+    "weights_used": {
+     "demand_score": 25,
+     "insider_score": 20,
+     "fullprice_score": 15,
+     "staying_power": 10,
+     "taste_score": 10
+    }
+   },
+   "red_team": "ysl.com blocked here, so brand specs unchecked; NAP gives no composition for two styles; contradictory size advice; no reviews or wear reports anywhere.",
+   "positive_evidence": "Photo-evidenced cut and finishing on the gabardine (best in this job); pure Italian wool; unhemmed delivery; full price through Cyber Week.",
+   "confidence": "medium",
+   "status": "ranked",
+   "brand_quality": {
+    "mean_1_10": 6.71,
+    "spread": 1.41,
+    "pieces_in_mean": [
+     "Pleated wool gabardine wide-leg pants",
+     "Satin-trimmed grain de poudre wool wide-leg pants (Le Smoking style)"
+    ],
+    "pieces_excluded_under_half_evidenced": [
+     "Pleated grain de poudre wool straight-leg pants"
+    ],
+    "mean_evidenced_weight": 0.7
+   }
+  },
+  {
+   "brand": "Bottega Veneta",
+   "pieces": [
+    {
+     "name": "Wool grain de poudre straight pants",
+     "why_core": "BV's plain black straight wool trouser, sold on the brand site and Mytheresa (several sizes sold out online); the most wearable everyday BV trouser.",
+     "price_usd": 1650,
+     "price_source": "https://www.bottegaveneta.com/en-us/wool-grain-de-poudre-pants-double-black-A003XTV66I01010.html",
+     "spec_sheet": {
+      "composition": "100% wool (page title; Mytheresa confirms); lining 100% cotton (Mytheresa)",
+      "mill": "not disclosed",
+      "cloth_weight": "lightweight (brand)",
+      "lining": "cotton",
+      "made_in": "Italy",
+      "construction": "straight leg; adjustable buckle tabs at waist; split hems / back slit; zip fly with button and hook; slit and back pockets",
+      "disclosure": 2,
+      "sources": [
+       "https://www.bottegaveneta.com/en-us/wool-grain-de-poudre-pants-double-black-A003XTV66I01010.html",
+       "https://www.mytheresa.com/us/en/women/bottega-veneta-wool-straight-pants-black-p01233077"
+      ]
+     },
+     "gates_applied": [
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Lightweight 100% wool grain de poudre, Italy; mill undisclosed.",
+       "sources": [
+        "https://www.bottegaveneta.com/en-us/wool-grain-de-poudre-pants-double-black-A003XTV66I01010.html",
+        "https://www.mytheresa.com/us/en/women/bottega-veneta-wool-straight-pants-black-p01233077"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3,
+       "basis": "retailer_fit_data",
+       "evidence": "Mytheresa: true to size, high rise, straight, adjustable at the waist; model 180 cm in IT 38. Brand page calls it mid waist (conflict). No drape or owner evidence.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/bottega-veneta-wool-straight-pants-black-p01233077",
+        "https://www.bottegaveneta.com/en-us/wool-grain-de-poudre-pants-double-black-A003XTV66I01010.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Cotton-lined, adjustable side buckles, split hems, button-and-hook fly. Copy only (cap).",
+       "sources": [
+        "https://www.bottegaveneta.com/en-us/wool-grain-de-poudre-pants-double-black-A003XTV66I01010.html",
+        "https://www.mytheresa.com/us/en/women/bottega-veneta-wool-straight-pants-black-p01233077"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews; rise described inconsistently between brand and retailer.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.bottegaveneta.com/en-us/wool-grain-de-poudre-pants-double-black-A003XTV66I01010.html",
+       "https://www.mytheresa.com/us/en/women/bottega-veneta-wool-straight-pants-black-p01233077"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none"
+     },
+     "guidance": {
+      "fit_notes": "True to size per Mytheresa; side buckles take in about a size at the waist.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Lightweight wool, cotton-lined; a three-season trouser.",
+      "lining": "Cotton.",
+      "length_and_rise": "Mid to high rise (sources differ); split hem.",
+      "alteration": "Split hem makes shortening slightly more work; buckles help the waist.",
+      "repair": "Any good tailor.",
+      "where_to_try": "Bottega Veneta boutiques in NYC (Madison Avenue, SoHo); Bergdorf and Saks carry BV RTW (stock not verified).",
+      "returns": "bottegaveneta.com US: return window not re-checked.",
+      "caveat": "Very lightweight cloth for the price; feel it in person."
+     },
+     "sources": [
+      "https://www.bottegaveneta.com/en-us/wool-grain-de-poudre-pants-double-black-A003XTV66I01010.html",
+      "https://www.mytheresa.com/us/en/women/bottega-veneta-wool-straight-pants-black-p01233077"
+     ],
+     "evidenced_weight": 0.75,
+     "quality_1_10": 6.27,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Wool Twill Pants (box pleat, wide tapered leg)",
+     "why_core": "BV's signature fuller-leg pleated trouser on the US brand site this season.",
+     "price_usd": 1800,
+     "price_source": "https://www.bottegaveneta.com/en-us/wool-twill-pants-tarragon-A002ZYV6YC03167.html",
+     "spec_sheet": {
+      "composition": "100% wool (page title only; material field blank)",
+      "mill": "not disclosed",
+      "cloth_weight": "lightweight (brand)",
+      "lining": "not stated",
+      "made_in": "Italy",
+      "construction": "box pleat; zip, hook and button",
+      "disclosure": 1,
+      "sources": [
+       "https://www.bottegaveneta.com/en-us/wool-twill-pants-tarragon-A002ZYV6YC03167.html"
+      ]
+     },
+     "gates_applied": [
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Lightweight wool twill, Italy; composition in page title only.",
+       "sources": [
+        "https://www.bottegaveneta.com/en-us/wool-twill-pants-tarragon-A002ZYV6YC03167.html"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3,
+       "basis": "brand_fit_data",
+       "evidence": "Brand: mid waist, wide tapered leg, box pleat. No model size or fit advice; an earlier BV wide-leg at Mytheresa advised sizing down two sizes.",
+       "sources": [
+        "https://www.bottegaveneta.com/en-us/wool-twill-pants-tarragon-A002ZYV6YC03167.html",
+        "https://www.mytheresa.com/gb/en/women/bottega-veneta-wide-leg-wool-pants-blue-p00830095"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Box pleat, zip/hook/button; nothing else stated.",
+       "sources": [
+        "https://www.bottegaveneta.com/en-us/wool-twill-pants-tarragon-A002ZYV6YC03167.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews; material field blank on brand page.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.bottegaveneta.com/en-us/wool-twill-pants-tarragon-A002ZYV6YC03167.html"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none"
+     },
+     "guidance": {
+      "fit_notes": "Generous cut: past BV wide-legs ran large (size down advised).",
+      "care": "Not listed.",
+      "weight_or_warmth": "Lightweight.",
+      "lining": null,
+      "length_and_rise": "Mid rise.",
+      "alteration": "Tapered leg: hem only.",
+      "repair": "Any tailor.",
+      "where_to_try": "BV NYC boutiques.",
+      "returns": null,
+      "caveat": "Seasonal colour; the shape is volumetric and reads younger."
+     },
+     "sources": [
+      "https://www.bottegaveneta.com/en-us/wool-twill-pants-tarragon-A002ZYV6YC03167.html"
+     ],
+     "evidenced_weight": 0.75,
+     "quality_1_10": 6.0,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Pleated virgin wool wide-leg pants",
+     "why_core": "Current single-pleat wide-leg in BV's plain-wool range at Mytheresa.",
+     "price_usd": 1650,
+     "price_source": "https://www.mytheresa.com/us/en/women/bottega-veneta-pleated-virgin-wool-wide-leg-pants-beige-p01264870",
+     "spec_sheet": {
+      "composition": "100% virgin wool; pocketing 100% cotton",
+      "mill": "not disclosed",
+      "cloth_weight": null,
+      "lining": "pocketing only stated",
+      "made_in": "Italy",
+      "construction": "single pleat; slit and back pockets; zip with button and hook; belt loops",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/bottega-veneta-pleated-virgin-wool-wide-leg-pants-beige-p01264870"
+      ]
+     },
+     "gates_applied": [
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "100% virgin wool melange, Italy; mill undisclosed.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/bottega-veneta-pleated-virgin-wool-wide-leg-pants-beige-p01264870"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3,
+       "basis": "retailer_fit_data",
+       "evidence": "True to size, high rise, wide leg; model 180 cm in IT 38. No drape or owner evidence.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/bottega-veneta-pleated-virgin-wool-wide-leg-pants-beige-p01264870"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Single pleat, cotton pocketing, button-and-hook fly; standard.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/bottega-veneta-pleated-virgin-wool-wide-leg-pants-beige-p01264870"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/bottega-veneta-pleated-virgin-wool-wide-leg-pants-beige-p01264870"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none"
+     },
+     "guidance": {
+      "fit_notes": "True to size; high rise.",
+      "care": "Dry clean.",
+      "weight_or_warmth": null,
+      "lining": "Not stated.",
+      "length_and_rise": "High rise.",
+      "alteration": "Hem simple.",
+      "repair": "Any tailor.",
+      "where_to_try": "BV NYC boutiques; Mytheresa online.",
+      "returns": null,
+      "caveat": "Plain and good-looking, but nothing published separates it from trousers at half the price."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/bottega-veneta-pleated-virgin-wool-wide-leg-pants-beige-p01264870"
+     ],
+     "evidenced_weight": 0.75,
+     "quality_1_10": 6.0,
+     "in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Pure Italian wool, lightweight cloths, sensible details (cotton lining, adjustable buckles) on the grain de poudre straight; otherwise sparse specs, blank material fields and no reviews. Fit evidence is retailer lines only, with rise described inconsistently.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 7.5,
+    "insider_score": 8,
+    "fullprice_score": 5,
+    "staying_power": 7,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Dropped category-wide (TRR page errored in earlier pass).",
+      "sources": []
+     },
+     "demand": {
+      "note": "Lyst #12, #15, #14, #11 over four quarters; Kering says BV outperformed (no figure).",
+      "sources": [
+       "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+       "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+       "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Luxe Digital quiet-luxury list; not WWW main list.",
+      "sources": [
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "Mytheresa BV pants page showed only full prices on 2026-12-01 (Cyber Week); but a BV grain de poudre wide-leg sits on The Outnet (off-price).",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/bottega-veneta/clothing/pants",
+       "https://www.theoutnet.com/en-de/shop/product/bottega-veneta/pants/wide-leg-pants/pleated-grain-de-poudre-wide-leg-pants/46376663162960989"
+      ]
+     },
+     "staying_power": {
+      "note": "Lyst top 15 all four quarters.",
+      "sources": [
+       "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+       "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+       "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "taste": {
+      "note": "No logos; house is logo-averse.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "score": 7.28,
+    "weights_used": {
+     "demand_score": 25,
+     "insider_score": 20,
+     "fullprice_score": 15,
+     "staying_power": 10,
+     "taste_score": 10
+    }
+   },
+   "red_team": "Material field blank on the brand page for the flagship trouser; rise described as mid (brand) and high (Mytheresa) for the same style; off-price presence at The Outnet.",
+   "positive_evidence": "All core trousers 100% wool, made in Italy; cotton lining and adjustable waist on the straight pant; held at full price at Mytheresa during Cyber Week.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality": {
+    "mean_1_10": 6.09,
+    "spread": 0.27,
+    "pieces_in_mean": [
+     "Wool grain de poudre straight pants",
+     "Wool Twill Pants (box pleat, wide tapered leg)",
+     "Pleated virgin wool wide-leg pants"
+    ],
+    "pieces_excluded_under_half_evidenced": [],
+    "mean_evidenced_weight": 0.75
+   }
+  },
+  {
+   "brand": "Victoria Beckham",
+   "pieces": [
+    {
+     "name": "Alina Trouser (100% wool colourways)",
+     "why_core": "VB's core high-rise wide-leg trouser (the 'Alina' line also includes the Lyst top-10 Alina jean); sold every season in many cloths.",
+     "price_usd": 620,
+     "price_source": "https://www.victoriabeckham.com/products/alina-trouser-in-dark-grey-melange-22388 (GBP 475 regular at 1 GBP = 1.3048 USD, ECB 2026-11-30; site geolocated to UK, no US list price read)",
+     "spec_sheet": {
+      "composition": "100% wool (dark grey melange); NAP version lined 70% cotton, 30% polyamide",
+      "mill": "not disclosed",
+      "cloth_weight": "mid-weight (NAP)",
+      "lining": "cotton-polyamide (NAP)",
+      "made_in": "Portugal (brand)",
+      "construction": "zip fly with double hook and bar; patch pockets; belt loops; sibling VB wide-leg has 4 cm hem allowance and half lining",
+      "disclosure": 2,
+      "sources": [
+       "https://www.victoriabeckham.com/products/alina-trouser-in-dark-grey-melange-22388",
+       "https://www.net-a-porter.com/en-gb/shop/product/victoria-beckham/clothing/wide-leg/alina-wool-wide-leg-pants/1647597338669873",
+       "https://victoriabeckham.com/products/wide-leg-trouser-in-dark-fern-19911"
+      ]
+     },
+     "gates_applied": [
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "100% wool, mid-weight, Portugal; mill undisclosed. The same Alina name is also sold in a 36% wool blend, so the colourway matters.",
+       "sources": [
+        "https://www.victoriabeckham.com/products/alina-trouser-in-dark-grey-melange-22388",
+        "https://www.victoriabeckham.com/products/alina-trouser-in-ore-melange-22386",
+        "https://www.net-a-porter.com/en-gb/shop/product/victoria-beckham/clothing/wide-leg/alina-wool-wide-leg-pants/1647597338669873"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3,
+       "basis": "retailer_fit_data",
+       "evidence": "NAP: true to size, high rise, wide leg, non-stretch; model 5'11\" in UK 8. Editors describe a '70s wide leg with patch pockets. No owner or drape reports for the main line.",
+       "sources": [
+        "https://www.net-a-porter.com/en-gb/shop/product/victoria-beckham/clothing/wide-leg/alina-wool-wide-leg-pants/1647597338669873"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Double hook-and-bar zip fly, patch pockets, cotton-polyamide lining (NAP), 4 cm hem allowance on a sibling. Copy only (cap).",
+       "sources": [
+        "https://www.victoriabeckham.com/products/alina-trouser-in-dark-grey-melange-22388",
+        "https://www.net-a-porter.com/en-gb/shop/product/victoria-beckham/clothing/wide-leg/alina-wool-wide-leg-pants/1647597338669873",
+        "https://victoriabeckham.com/products/wide-leg-trouser-in-dark-fern-19911"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 2.5,
+       "basis": "spec_inconsistency",
+       "evidence": "Same product name sold in 100% wool and in a 36% wool blend at a higher price; a sibling page describes a wool blend while listing 100% wool.",
+       "sources": [
+        "https://www.victoriabeckham.com/products/alina-trouser-in-dark-grey-melange-22388",
+        "https://www.victoriabeckham.com/products/alina-trouser-in-ore-melange-22386",
+        "https://victoriabeckham.com/products/wide-leg-trouser-in-dark-fern-19911"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.net-a-porter.com/en-gb/shop/product/victoria-beckham/clothing/wide-leg/alina-wool-wide-leg-pants/1647597338669873",
+       "https://www.victoriabeckham.com/products/alina-trouser-in-dark-grey-melange-22388"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none",
+      "notes": "Diffusion-line Victoria Victoria Beckham slim pant on Rent the Runway (n=27) had mostly negative fit reviews (short crotch, tight seat); different line, not scored."
+     },
+     "guidance": {
+      "fit_notes": "True to size, high rise, wide leg; tall-model length, so most will hem.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Mid-weight wool, lined: good for autumn-winter.",
+      "lining": "Cotton-polyamide (NAP version).",
+      "length_and_rise": "High rise; long.",
+      "alteration": "Hem simple; siblings carry a 4 cm hem allowance.",
+      "repair": "Any tailor.",
+      "where_to_try": "VB has no NYC boutique verified this pass; Bergdorf and Saks carry VB (stock not verified); NAP online.",
+      "returns": "NAP markdowns are final sale.",
+      "caveat": "Check the composition on the exact colourway: the Alina name covers both pure wool and a polyester-viscose blend."
+     },
+     "sources": [
+      "https://www.victoriabeckham.com/products/alina-trouser-in-dark-grey-melange-22388",
+      "https://www.net-a-porter.com/en-gb/shop/product/victoria-beckham/clothing/wide-leg/alina-wool-wide-leg-pants/1647597338669873"
+     ],
+     "evidenced_weight": 0.85,
+     "quality_1_10": 6.12,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Alina Tailored Trouser (ponte, black)",
+     "why_core": "The black year-round Alina in structured ponte jersey, the brand's permanent tailored flare.",
+     "price_usd": null,
+     "price_source": "Not shown on the brand page fetched 2026-12-01.",
+     "spec_sheet": {
+      "composition": "69% viscose, 25% polyamide, 6% elastane (ponte jersey)",
+      "mill": "not disclosed",
+      "cloth_weight": "structured jersey",
+      "lining": "not stated",
+      "made_in": "Portugal",
+      "construction": "patch pockets; 4 cm hem allowance",
+      "disclosure": 2,
+      "sources": [
+       "https://victoriabeckham.com/products/alina-tailored-trouser-in-black"
+      ]
+     },
+     "gates_applied": [
+      "cellulosic over 30% -> max 2.5",
+      "polyamide over 10% -> max 3",
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 1.5,
+       "basis": "spec",
+       "evidence": "Viscose-polyamide-elastane ponte: comfortable but not tailoring cloth.",
+       "sources": [
+        "https://victoriabeckham.com/products/alina-tailored-trouser-in-black"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3,
+       "basis": "brand_fit_data",
+       "evidence": "Brand: super-high waist, flared leg, fitted; advises a size up for comfort; 4 cm hem allowance; model 180 cm in a 6. Brand copy only.",
+       "sources": [
+        "https://victoriabeckham.com/products/alina-tailored-trouser-in-black"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only patch pockets and hem allowance stated.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://victoriabeckham.com/products/alina-tailored-trouser-in-black"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none"
+     },
+     "guidance": {
+      "fit_notes": "Fitted: size up. Super-high waist, flare.",
+      "care": "Specialist dry clean only.",
+      "weight_or_warmth": "Structured jersey; moderate.",
+      "lining": null,
+      "length_and_rise": "Super-high rise; 4 cm hem allowance.",
+      "alteration": "Can be let down up to about 4 cm.",
+      "repair": "Any tailor experienced with jersey.",
+      "where_to_try": "Department stores carrying VB; online.",
+      "returns": null,
+      "caveat": "Comfortable stretch flare, but jersey, not wool."
+     },
+     "sources": [
+      "https://victoriabeckham.com/products/alina-tailored-trouser-in-black"
+     ],
+     "evidenced_weight": 0.55,
+     "quality_1_10": 4.36,
+     "in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "The pure-wool Alina is a competent, lined, Portuguese-made wide-leg; the brand undermines it with inconsistent compositions under the same name and constant markdowns. No owner evidence for the main line.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 5.5,
+    "insider_score": 3,
+    "fullprice_score": 2,
+    "staying_power": 4,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Dropped category-wide.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Alina jean was #9 Lyst product Q4-25; brand not in Lyst top 20. 2025 revenue GBP 129.8m (+15%), first operating profit; tailoring cited as a driver.",
+      "sources": [
+       "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+       "https://theimpression.com/victoria-beckham-posts-first-operating-profit-as-sales-rise-15-percent/"
+      ]
+     },
+     "insider": {
+      "note": "Not on quiet-luxury lists checked.",
+      "sources": [
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "NAP UK Alina wool 50% off; NAP US VB grain de poudre wide-leg 60% off final sale; own site wide-legs 20-40% off. Checked 2026-11-30/12-01 (holiday sale season), but depth and breadth are high.",
+      "sources": [
+       "https://www.net-a-porter.com/en-gb/shop/product/victoria-beckham/clothing/wide-leg/alina-wool-wide-leg-pants/1647597338669873",
+       "https://www.net-a-porter.com/en-us/shop/product/victoria-beckham/clothing/wide-leg/grain-de-poudre-wool-pleated-wide-leg-pants/46376663162909929",
+       "https://www.victoriabeckham.com/collections/trousers?filter=p.m.vbl.product_category-wide_leg_trousers"
+      ]
+     },
+     "staying_power": {
+      "note": "Alina line sold across several seasons; brand not in Lyst top 20 any quarter.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No exterior logo.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "score": 4.47,
+    "weights_used": {
+     "demand_score": 25,
+     "insider_score": 20,
+     "fullprice_score": 15,
+     "staying_power": 10,
+     "taste_score": 10
+    }
+   },
+   "red_team": "Composition varies under one name; Iconics Charlee wide-leg is 53% polyester; deep, frequent markdowns; diffusion-line trousers drew poor fit reviews on Rent the Runway (n=27).",
+   "positive_evidence": "Pure-wool Alina is lined and made in Portugal; hem allowance stated; strong revenue growth with tailoring cited as a driver.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality": {
+    "mean_1_10": 5.24,
+    "spread": 1.76,
+    "pieces_in_mean": [
+     "Alina Trouser (100% wool colourways)",
+     "Alina Tailored Trouser (ponte, black)"
+    ],
+    "pieces_excluded_under_half_evidenced": [],
+    "mean_evidenced_weight": 0.7
+   }
+  },
+  {
+   "brand": "Stella McCartney",
+   "pieces": [
+    {
+     "name": "High-Rise Wide-Leg Wool Pants",
+     "why_core": "Stella's core pleated wide-leg suit trouser, sold with a matching blazer as Savile Row-style tailoring.",
+     "price_usd": 1050,
+     "price_source": "https://www.stellamccartney.com/women/trousers-6402063CU7032011.html",
+     "spec_sheet": {
+      "composition": "100% wool, RWS certified",
+      "mill": "not disclosed",
+      "cloth_weight": "midweight, non-stretch (brand)",
+      "lining": "not stated",
+      "made_in": "Hungary",
+      "construction": "flat waistband; belt loops; two side pockets; concealed zip; pleated legs",
+      "disclosure": 2,
+      "sources": [
+       "https://www.stellamccartney.com/women/trousers-6402063CU7032011.html"
+      ]
+     },
+     "gates_applied": [
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "100% RWS wool, midweight; mill undisclosed. RWS is a welfare credential, not a quality grade.",
+       "sources": [
+        "https://www.stellamccartney.com/women/trousers-6402063CU7032011.html"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3,
+       "basis": "brand_fit_data",
+       "evidence": "Brand: high rise at the waist, skims the hips, pleated wide leg, regular fit, true to size. No model size, retailer fit data or owner reports.",
+       "sources": [
+        "https://www.stellamccartney.com/women/trousers-6402063CU7032011.html"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Flat waistband, concealed zip, side pockets; lining and inlays not stated.",
+       "sources": [
+        "https://www.stellamccartney.com/women/trousers-6402063CU7032011.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.stellamccartney.com/women/trousers-6402063CU7032011.html"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none"
+     },
+     "guidance": {
+      "fit_notes": "True to size; high waist, skims hips.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Midweight wool.",
+      "lining": "Not stated.",
+      "length_and_rise": "High rise.",
+      "alteration": "Hem simple.",
+      "repair": "Any tailor.",
+      "where_to_try": "Stella McCartney boutique in NYC (SoHo); online.",
+      "returns": "Brand site sale items: check final-sale terms.",
+      "caveat": "Routinely 40% off; never pay full price."
+     },
+     "sources": [
+      "https://www.stellamccartney.com/women/trousers-6402063CU7032011.html"
+     ],
+     "evidenced_weight": 0.75,
+     "quality_1_10": 6.0,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Wool and silk wide-leg pants",
+     "why_core": "The wool-silk version of the same wide-leg block, carried by Mytheresa.",
+     "price_usd": 1130,
+     "price_source": "https://www.mytheresa.com/us/en/women/stella-mccartney-wool-and-silk-wide-leg-pants-brown-p01210000",
+     "spec_sheet": {
+      "composition": "85% wool, 15% silk",
+      "mill": "not disclosed",
+      "cloth_weight": null,
+      "lining": "not listed",
+      "made_in": "Hungary",
+      "construction": "belt loops; side slit pockets; zip, hook and button",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/stella-mccartney-wool-and-silk-wide-leg-pants-brown-p01210000"
+      ]
+     },
+     "gates_applied": [
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Wool with 15% silk adds sheen and drape; mill undisclosed.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/stella-mccartney-wool-and-silk-wide-leg-pants-brown-p01210000"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3,
+       "basis": "retailer_fit_data",
+       "evidence": "Mytheresa: true to size, wide leg, non-stretch; model 180 cm in IT 38. Rise listed as both mid and high.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/stella-mccartney-wool-and-silk-wide-leg-pants-brown-p01210000"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Zip, hook and button; slit pockets; lining not listed.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/stella-mccartney-wool-and-silk-wide-leg-pants-brown-p01210000"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews; rise described inconsistently.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/stella-mccartney-wool-and-silk-wide-leg-pants-brown-p01210000"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "none"
+     },
+     "guidance": {
+      "fit_notes": "True to size.",
+      "care": "Delicate dry clean.",
+      "weight_or_warmth": null,
+      "lining": null,
+      "length_and_rise": "Mid to high rise (listing conflicts).",
+      "alteration": "Hem simple.",
+      "repair": "Any tailor.",
+      "where_to_try": "Stella McCartney NYC; Mytheresa online.",
+      "returns": null,
+      "caveat": "50% off at Mytheresa during the check; the list price is not the real price."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/stella-mccartney-wool-and-silk-wide-leg-pants-brown-p01210000"
+     ],
+     "evidenced_weight": 0.75,
+     "quality_1_10": 6.0,
+     "in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Plain, competent wool trousers made in Hungary with no published build detail and no reviews; quality evidence is spec-only. The list price is fiction: both core pairs were 40-50% off.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 2.5,
+    "insider_score": 2,
+    "fullprice_score": 2,
+    "staying_power": 3,
+    "since_year": 2001,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Dropped category-wide.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Not in Lyst top 20; 2024 sales GBP 16m, lowest since 2009.",
+      "sources": [
+       "https://www.cityam.com/?p=2387178",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Absent from quiet-luxury lists.",
+      "sources": [
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "Own US site 40% off ($1,050 to $630) and Mytheresa 50% off ($1,130 to $565) on 2026-12-01 (Cyber Week; also discounted in the earlier 11-30 check).",
+      "sources": [
+       "https://www.stellamccartney.com/women/trousers-6402063CU7032011.html",
+       "https://www.mytheresa.com/us/en/women/stella-mccartney-wool-and-silk-wide-leg-pants-brown-p01210000"
+      ]
+     },
+     "staying_power": {
+      "note": "Label since 2001 (general knowledge, not sourced); multi-year sales decline.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No exterior logo.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "score": 3.16,
+    "weights_used": {
+     "demand_score": 25,
+     "insider_score": 20,
+     "fullprice_score": 15,
+     "staying_power": 10,
+     "taste_score": 10
+    }
+   },
+   "red_team": "Sales at a 15-year low with large losses (City AM); heavy discounting; Hungarian make at a $1,050 list; no construction detail or reviews.",
+   "positive_evidence": "Consistent pure wool or wool-silk; clear brand fit description; at 40-50% off the price is near Reiss/ME+EM levels for pure wool.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality": {
+    "mean_1_10": 6.0,
+    "spread": 0.0,
+    "pieces_in_mean": [
+     "High-Rise Wide-Leg Wool Pants",
+     "Wool and silk wide-leg pants"
+    ],
+    "pieces_excluded_under_half_evidenced": [],
+    "mean_evidenced_weight": 0.75
+   }
+  },
+  {
+   "brand": "Reiss",
+   "pieces": [
+    {
+     "name": "Whitley wool-blend wide-leg trouser",
+     "why_core": "Reiss's most-reviewed trouser in the US (125 Rent the Runway reviews), sold in several colours and at John Lewis.",
+     "price_usd": 285,
+     "price_source": "https://www.renttherunway.com/shop/designers/reiss/whitley_trouser (RTR original retail)",
+     "spec_sheet": {
+      "composition": "50% wool, 46% polyester, 4% elastane",
+      "mill": "not disclosed",
+      "cloth_weight": null,
+      "lining": "not stated",
+      "made_in": "not stated",
+      "construction": "front zip with hook and eye; functional pockets",
+      "disclosure": 1,
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/reiss/whitley_trouser",
+       "https://Johnlewis.com/reiss-whitley-wool-blend-wide-leg-trousers-green/p111545689"
+      ]
+     },
+     "gates_applied": [
+      "polyester over 30% -> Cloth max 2",
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 1.5,
+       "basis": "spec",
+       "evidence": "Half polyester; one renter says it stains easily.",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/reiss/whitley_trouser",
+        "https://www.renttherunway.com/product_reviews/REI7"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer_fit_data",
+       "evidence": "Rent the Runway, n=125: 58 true to size, 29 runs large, 8 small; overall fit 'just right' 283 votes vs 78 big, 23 small. Measured 10.5 in rise, 31 in inseam, 21.5 in leg opening. Of 40 displayed reviews 28 positive; waist widely called flattering; length complaints at both ends of the height range; back waist sits low for two.",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/reiss/whitley_trouser",
+        "https://www.renttherunway.com/product_reviews/REI7"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Zip with hook and eye, functional pockets; two renters praise the make, one criticises the tailoring.",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/reiss/whitley_trouser",
+        "https://www.renttherunway.com/product_reviews/REI7"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Rental reviews mention no pilling or wrinkling, but no ownership wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "retailer_reviews",
+       "evidence": "Defect mentions rare in 40 displayed reviews (one poor tailoring, one stains easily); sizing runs large for about a quarter of voters.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/REI7"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/REI7",
+       "https://www.renttherunway.com/shop/designers/reiss/whitley_trouser"
+      ],
+      "n": 125,
+      "defect_mentions": {
+       "runs large/baggy": 6,
+       "too long": 3,
+       "too short": 2,
+       "back waist low": 2,
+       "stains easily": 1,
+       "poor tailoring": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "retailer reviews (rental); 40 read in detail"
+     },
+     "guidance": {
+      "fit_notes": "True to size for most; a quarter find it large, so size down if between. Mid rise.",
+      "care": "Not stated for this style (Reiss wool-blends are usually dry clean).",
+      "weight_or_warmth": "Suiting weight, no stretch.",
+      "lining": null,
+      "length_and_rise": "10.5 in rise, 31 in inseam.",
+      "alteration": "Hem simple.",
+      "repair": "Any tailor.",
+      "where_to_try": "Reiss stores in NYC (SoHo, Madison Avenue area; not re-verified); Bloomingdale's and Nordstrom carry Reiss online; rent first on Rent the Runway.",
+      "returns": "Reiss US: returns within its stated window (not re-checked).",
+      "caveat": "Fits well for the money, but it is half polyester."
+     },
+     "sources": [
+      "https://www.renttherunway.com/shop/designers/reiss/whitley_trouser",
+      "https://www.renttherunway.com/product_reviews/REI7"
+     ],
+     "evidenced_weight": 0.85,
+     "quality_1_10": 5.35,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Coleta wool pinstripe wide-leg suit trouser",
+     "why_core": "Reiss's near-pure-wool suit trouser this season, with a petite fit; the closest Reiss comes to a wool tailored trouser.",
+     "price_usd": 355,
+     "price_source": "https://www.reiss.com/us/en/style/sv294265/915454",
+     "spec_sheet": {
+      "composition": "98% wool, 2% elastane",
+      "mill": "not disclosed",
+      "cloth_weight": null,
+      "lining": "not stated",
+      "made_in": "not stated",
+      "construction": "side pockets; back welt pockets; double hook-and-bar with zip",
+      "disclosure": 1,
+      "sources": [
+       "https://www.reiss.com/us/en/style/sv294265/915454"
+      ]
+     },
+     "gates_applied": [
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "98% wool with subtle stretch; origin and mill not stated.",
+       "sources": [
+        "https://www.reiss.com/us/en/style/sv294265/915454"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3,
+       "basis": "brand_fit_data+anecdotal",
+       "evidence": "Mid-rise wide leg offered in a petite fit. Brand-level Mumsnet owners praise Reiss trousers for cut (2 comments, anecdotal). No retailer fit data for this style.",
+       "sources": [
+        "https://www.reiss.com/us/en/style/sv294265/915454",
+        "https://www.mumsnet.com/talk/style_and_beauty/4865342-how-does-reiss-survive?page=2"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Double hook-and-bar, zip, welt pockets: standard factory build.",
+       "sources": [
+        "https://www.reiss.com/us/en/style/sv294265/915454"
+       ]
+      },
+      "Durability": {
+       "score": 3,
+       "basis": "anecdotal",
+       "evidence": "Brand-level: two Mumsnet owners say Reiss work trousers last years and hold a crease; others report fabric quality decline. n=13, anecdotal.",
+       "sources": [
+        "https://www.mumsnet.com/talk/style_and_beauty/4865342-how-does-reiss-survive?page=2"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 3,
+       "basis": "anecdotal",
+       "evidence": "Brand-level: one report of a zip failing after a couple of washes. Anecdotal.",
+       "sources": [
+        "https://www.mumsnet.com/talk/style_and_beauty/4865342-how-does-reiss-survive?page=2"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mumsnet.com/talk/style_and_beauty/4865342-how-does-reiss-survive?page=2",
+       "https://www.reiss.com/us/en/style/sv294265/915454"
+      ],
+      "n": 13,
+      "defect_mentions": {
+       "zip failure": 1,
+       "quality decline / more polyester": 4
+      },
+      "long_term_positive": 3,
+      "long_term_negative": 0,
+      "basis": "anecdotal (brand-level)"
+     },
+     "guidance": {
+      "fit_notes": "Mid-rise; petite fit available.",
+      "care": "Do not wash (dry clean).",
+      "weight_or_warmth": "Suiting weight.",
+      "lining": null,
+      "length_and_rise": "Mid rise; regular and petite.",
+      "alteration": "Hem simple.",
+      "repair": "Any tailor.",
+      "where_to_try": "Reiss stores in NYC; Nordstrom.",
+      "returns": "Reiss US: returns within its window (not re-checked).",
+      "caveat": "Most Reiss 'tailored' trousers are polyester blends; this one is the exception, so check every label."
+     },
+     "sources": [
+      "https://www.reiss.com/us/en/style/sv294265/915454",
+      "https://www.mumsnet.com/talk/style_and_beauty/4865342-how-does-reiss-survive?page=2"
+     ],
+     "evidenced_weight": 1.0,
+     "quality_1_10": 5.7,
+     "in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Reiss cuts well for the price (large rental-review base is mostly positive on fit, petite options exist), but cloth is usually polyester-heavy: Eden is 100% polyester, Freja 64% polyester, Whitley 46% polyester. The 98% wool Coleta is the one to buy.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 4,
+    "insider_score": 2,
+    "fullprice_score": 2,
+    "staying_power": 5,
+    "since_year": 1971,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Dropped category-wide.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Not in Lyst top 20; mass-premium; luxury-retailer sell-through not evidenced.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Absent from quiet-luxury lists; WWW 2026 trouser edit lists a Reiss style without a try-on.",
+      "sources": [
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://www.whowhatwear.com/fashion/pants-trousers/best-tailored-trousers-for-women"
+      ]
+     },
+     "fullprice": {
+      "note": "25% off full-price items for Cyber Monday plus a standing outlet section on its US site (2026-11-30). Coleta itself showed no markdown on 2026-12-01.",
+      "sources": [
+       "https://www.reiss.com/us/en/shop/gender-women-productaffiliation-trousersjoggers-0",
+       "https://www.reiss.com/us/en/style/sv294265/915454"
+      ]
+     },
+     "staying_power": {
+      "note": "Founded 1971 as a menswear tailoring shop (Selfridges brand bio).",
+      "sources": [
+       "https://www.selfridges.com/HK/en/cat/reiss-lena-contrast-waist-wide-leg-high-rise-stretch-woven-trousers_R03978241/"
+      ]
+     },
+     "taste": {
+      "note": "No exterior logo.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "score": 3.88,
+    "weights_used": {
+     "demand_score": 25,
+     "insider_score": 20,
+     "fullprice_score": 15,
+     "staying_power": 10,
+     "taste_score": 10
+    }
+   },
+   "red_team": "Polyester dominates the range (Eden 100% polyester, machine wash; Freja 64% polyester; Whitley 46%); origin often unstated (Turkey where stated); owners describe fabric decline; permanent outlet and frequent promotions.",
+   "positive_evidence": "Best fit evidence in this job by sample size (Whitley n=125, mostly true to size and flattering at the waist); petite fits; a 98% wool option at $355.",
+   "confidence": "medium",
+   "status": "ranked",
+   "brand_quality": {
+    "mean_1_10": 5.53,
+    "spread": 0.35,
+    "pieces_in_mean": [
+     "Whitley wool-blend wide-leg trouser",
+     "Coleta wool pinstripe wide-leg suit trouser"
+    ],
+    "pieces_excluded_under_half_evidenced": [],
+    "mean_evidenced_weight": 0.93
+   }
+  },
+  {
+   "brand": "ME+EM",
+   "pieces": [
+    {
+     "name": "Icon Pant (light wool tailoring, double pleat)",
+     "why_core": "The style ME+EM itself names its 'Icon Pant': stitched-down double-pleat wide leg sold every season.",
+     "price_usd": 425,
+     "price_source": "https://www.meandem.com/us/wide-pleat-front-trouser-mole",
+     "spec_sheet": {
+      "composition": "100% wool; lining 100% recycled polyester",
+      "mill": "not disclosed",
+      "cloth_weight": "light tailoring (brand)",
+      "lining": "recycled polyester",
+      "made_in": "Türkiye",
+      "construction": "stitched-down double pleats; centre-front zip; double belt loops; functional pockets; lined",
+      "disclosure": 2,
+      "sources": [
+       "https://www.meandem.com/us/wide-pleat-front-trouser-mole",
+       "https://www.harrods.com/en-gb/p/meem-wool-pleated-wide-leg-trousers-000000000007975663"
+      ]
+     },
+     "gates_applied": [
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "100% wool light tailoring cloth, Türkiye; mill undisclosed.",
+       "sources": [
+        "https://www.meandem.com/us/wide-pleat-front-trouser-mole",
+        "https://www.harrods.com/en-gb/p/meem-wool-pleated-wide-leg-trousers-000000000007975663"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3,
+       "basis": "brand_fit_data+anecdotal",
+       "evidence": "Brand size chart: US 4 front rise about 10.7 in, inside leg about 31.2 in; mid rise, wide, full length; model 5'8\" in US 4. Brand-level Mumsnet owners say ME+EM trousers run long or loose (5 mentions) while two praise them; anecdotal.",
+       "sources": [
+        "https://www.meandem.com/us/wide-pleat-front-trouser-mole",
+        "https://www.mumsnet.com/talk/style_and_beauty/4458693-Me-Em"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Lined, stitched-down pleats, zip fly; no inlay or waistband detail.",
+       "sources": [
+        "https://www.meandem.com/us/wide-pleat-front-trouser-mole"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No dated long-term trouser reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3,
+       "basis": "anecdotal",
+       "evidence": "Brand-level owner comments: complaints centre on tops and fit, not trouser defects (Mumsnet ~14 quality comments; Trustpilot page Oct-Nov 2026). Anecdotal.",
+       "sources": [
+        "https://www.mumsnet.com/talk/style_and_beauty/4458693-Me-Em",
+        "https://www.trustpilot.com/review/meandem.com?page=6"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mumsnet.com/talk/style_and_beauty/4458693-Me-Em",
+       "https://www.trustpilot.com/review/meandem.com?page=6",
+       "https://www.meandem.com/us/wide-pleat-front-trouser-mole"
+      ],
+      "n": 26,
+      "defect_mentions": {
+       "trousers too long/loose (fit)": 5,
+       "flimsy tops": 3,
+       "polyester-heavy": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "anecdotal (brand-level)"
+     },
+     "guidance": {
+      "fit_notes": "Usual size; owners say ME+EM trousers run long and slightly loose.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Light wool, lined: year-round indoors.",
+      "lining": "Recycled polyester.",
+      "length_and_rise": "Mid rise; about 31 in inside leg (US 4).",
+      "alteration": "Stitched-down pleats complicate waist alteration; hem simple.",
+      "repair": "Any tailor.",
+      "where_to_try": "ME+EM stores in NYC (expanding US retail; Madison Avenue and SoHo per brand expansion reports, not re-verified).",
+      "returns": "meandem.com US returns window not re-checked.",
+      "caveat": "Good-value pure wool, but lined in polyester and cut long; plan on a hem."
+     },
+     "sources": [
+      "https://www.meandem.com/us/wide-pleat-front-trouser-mole",
+      "https://www.mumsnet.com/talk/style_and_beauty/4458693-Me-Em"
+     ],
+     "evidenced_weight": 0.85,
+     "quality_1_10": 6.0,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Wide Tux Man Pant (Forever tux family)",
+     "why_core": "ME+EM's tuxedo trouser family (Forever Wide-Leg Tux Pant in the US) is a permanent line offered in short, regular and long lengths; picked as a best-fitting pair in a WWW editor try-on.",
+     "price_usd": 359,
+     "price_source": "https://whowhatwear.com/fashion/pants-trousers/best-tailored-trousers (GBP 275 at 1.3048; the US Forever Wide-Leg Tux Pant is $425 at https://www.meandem.com/us/regular-length-forever-wide-leg-tux-pant-black, composition not given there)",
+     "spec_sheet": {
+      "composition": "79% wool, 19% Lenzing Ecovero viscose, 2% elastane (per WWW product notes)",
+      "mill": "not disclosed (fabric made in Turkey for the US Forever version)",
+      "cloth_weight": "fluid",
+      "lining": "not stated",
+      "made_in": "Turkey (fabric, US Forever version)",
+      "construction": "tuxedo detailing; hook, bar and fly",
+      "disclosure": 1,
+      "sources": [
+       "https://whowhatwear.com/fashion/pants-trousers/best-tailored-trousers",
+       "https://www.meandem.com/us/regular-length-forever-wide-leg-tux-pant-black"
+      ]
+     },
+     "gates_applied": [
+      "mill undisclosed -> minus 0.5"
+     ],
+     "criteria": {
+      "Cloth": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "Mostly wool with 19% viscose and a little stretch; fluid. Anchor 3 minus 0.5.",
+       "sources": [
+        "https://whowhatwear.com/fashion/pants-trousers/best-tailored-trousers"
+       ]
+      },
+      "Cut and drape": {
+       "score": 4,
+       "basis": "editor_try_on",
+       "evidence": "WWW senior shopping editor (5'2\") calls it one of the best-fitting trousers she has tried; fluid wide leg; length options (short, regular, long) solved her height; runs generous, size down if between. Single editor.",
+       "sources": [
+        "https://whowhatwear.com/fashion/pants-trousers/best-tailored-trousers",
+        "https://www.meandem.com/us/regular-length-forever-wide-leg-tux-pant-black"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not disclosed beyond hook, bar and fly.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://whowhatwear.com/fashion/pants-trousers/best-tailored-trousers"
+      ],
+      "n": 1,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "basis": "editor try-on"
+     },
+     "guidance": {
+      "fit_notes": "Runs generous: size down if between sizes. Choose short length if under about 5'4\".",
+      "care": null,
+      "weight_or_warmth": "Fluid suiting.",
+      "lining": null,
+      "length_and_rise": "Mid to high rise; short, regular, long.",
+      "alteration": "Length options mean little or no hemming.",
+      "repair": "Any tailor.",
+      "where_to_try": "ME+EM NYC stores.",
+      "returns": null,
+      "caveat": "Length options make this unusually easy to fit off the rack; cloth is a wool-viscose blend."
+     },
+     "sources": [
+      "https://whowhatwear.com/fashion/pants-trousers/best-tailored-trousers",
+      "https://www.meandem.com/us/regular-length-forever-wide-leg-tux-pant-black"
+     ],
+     "evidenced_weight": 0.55,
+     "quality_1_10": 6.36,
+     "in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Pure-wool Icon Pant at $425 and a wool-rich tux pant that a hands-on editor rated among the best-fitting she had tried, with short/regular/long lengths. Much of the rest of the range is blended (up to 53% polyester), and linings are recycled polyester. Fit runs long and generous.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6.5,
+    "insider_score": 2,
+    "fullprice_score": 4,
+    "staying_power": 5,
+    "since_year": 2009,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Dropped category-wide.",
+      "sources": []
+     },
+     "demand": {
+      "note": "FY to Jan 2026 sales GBP 190m (+29%), US +39%; not in Lyst top 20; demand is premium rather than luxury-retailer led.",
+      "sources": [
+       "https://fashionunited.com/news/business/me-em-accelerates-us-retail-expansion-as-full-year-sales-reach-190-million-pounds/2026102175300"
+      ]
+     },
+     "insider": {
+      "note": "Absent from quiet-luxury lists; WWW and Marie Claire editors wear it, but as a practical brand.",
+      "sources": [
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://whowhatwear.com/fashion/pants-trousers/best-tailored-trousers",
+       "https://www.marieclaire.co.uk/fashion/meet-meem-the-fashion-editors-go-to-brand-for-trousers-that-flatter-594089"
+      ]
+     },
+     "fullprice": {
+      "note": "Icon Pant at full price on 2026-12-01 (Cyber Week); Mumsnet owners say they wait for seasonal sales.",
+      "sources": [
+       "https://www.meandem.com/us/wide-pleat-front-trouser-mole",
+       "https://www.mumsnet.com/talk/style_and_beauty/4458693-Me-Em"
+      ]
+     },
+     "staying_power": {
+      "note": "Brand founded 2009 (general knowledge, not sourced); Marie Claire UK covered its trousers in 2018.",
+      "sources": [
+       "https://www.marieclaire.co.uk/fashion/meet-meem-the-fashion-editors-go-to-brand-for-trousers-that-flatter-594089"
+      ]
+     },
+     "taste": {
+      "note": "No exterior logo.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "score": 5.03,
+    "weights_used": {
+     "demand_score": 25,
+     "insider_score": 20,
+     "fullprice_score": 15,
+     "staying_power": 10,
+     "taste_score": 10
+    }
+   },
+   "red_team": "Range is mostly blends (Very Wide-Leg 28% polyester; Pleated Wide-Leg 53% polyester); recycled polyester lining; made in Türkiye; owners report long, loose fit; Mumsnet thread dates from 2022.",
+   "positive_evidence": "Pure-wool core at $425; an editor try-on rated the tux pant among the best-fitting; length options; strong, growing demand and full-price discipline in Cyber Week.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality": {
+    "mean_1_10": 6.18,
+    "spread": 0.36,
+    "pieces_in_mean": [
+     "Icon Pant (light wool tailoring, double pleat)",
+     "Wide Tux Man Pant (Forever tux family)"
+    ],
+    "pieces_excluded_under_half_evidenced": [],
+    "mean_evidenced_weight": 0.7
+   }
+  }
+ ]
+}

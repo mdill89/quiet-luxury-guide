@@ -1,0 +1,1229 @@
+{
+ "category": "heels",
+ "checked_date": "2026-11-30",
+ "method_note": "Refinement scored from retailer/brand product photos viewed at full resolution, named reviewers and owner reports, per rubric 'Build vs Refinement' shoes sub-criteria. score_1_10 = 2 x weighted average of evidenced sub-criteria (weights 30/30/25/15, renormalised); null if under half the weight is evidenced. Where the photographed colourway differs from the reference item it is stated in the evidence.",
+ "brands": [
+  {
+   "brand": "Gianvito Rossi",
+   "reference_item": "Gianvito 85 leather pump",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: smooth calf with a clean, even matte finish and taut toe; no visible correction, creasing or coating gloss.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/a1/P01256993.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 5,
+     "basis": "photo",
+     "evidence": "Long, finely pointed toe, well-judged vamp line, slim 85mm stiletto and a close, clean heel cup; a reference pump silhouette.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/a1/P01256993.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Very thin natural leather sole edge, cleanly turned topline with no visible binding, neat lining fit and heel tip.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/a1/P01256993.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 9.35,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Christian Louboutin",
+   "reference_item": "Kate 85 pump, black lamb nappa",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: lamb nappa with a soft, even sheen and slight natural surface wrinkling at the vamp; fine but delicate.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/61/P00406412.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Sharply pointed toe, low-cut vamp showing toe cleavage and a slim 85mm stiletto; very sleek. Owners note the toe box is narrow, a fit rather than a line issue.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/61/P00406412.jpg",
+      "https://forum.purseblog.com/threads/wide-foot-recommendations-for-pointy-shoes.1065498"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Photo shows a fine piped topline and a clean junction between upper and red lacquered sole. In a PurseForum quality thread (undated), about five owners report glue on the upper, rough sole joins, sole paint smudging and patent bubbling, while others with large collections report no issues.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/61/P00406412.jpg",
+      "https://forum.purseblog.com/threads/went-to-the-cl-store-today-whining-thread-about-quality.227936/"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 8.06,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Manolo Blahnik",
+   "reference_item": "BB 70 pump, leather",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: fine kid leather with an even, soft matte sheen and a very smooth surface; brand lists kid upper and lining.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/51/P01262297.jpg",
+      "https://manoloblahnik.com/us/bb-77955.html"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 5,
+     "basis": "photo",
+     "evidence": "Long, slender pointed toe, gently sloping vamp, needle-thin 70mm heel and a tight heel cup; exceptionally refined proportions.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/51/P01262297.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Very thin, cleanly trimmed natural sole edge, finely bound topline and precise symmetry across the pair.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/51/P01262297.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 9.35,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Jimmy Choo",
+   "reference_item": "Romy 85 pump (suede)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: goat suede with a fine, dense, even nap and uniform black.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/e8/P00186384.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Classic pointed toe, slightly fuller at the tip than Manolo or Gianvito Rossi, slim 85mm stiletto and clean heel cup; elegant and balanced.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/e8/P00186384.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Neatly bound topline, thin sole edge and clean heel; tidy throughout. One PurseForum owner reports repeated defects (loose heel tip, loose threads, leather flaws) on a recent sibling style, the Anise; not Romy-specific.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/e8/P00186384.jpg",
+      "https://forum.purseblog.com/threads/jimmy-choo-quality-issues.1084193/"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 8.35,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Aquazzura",
+   "reference_item": "Bow Tie 85 suede pump",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: navy suede with a fine, dense and even nap; clean colour throughout.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/45/P01097541.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Slim pointed toe and 85mm stiletto with deep side cutouts and a bow at the heel; elegant line, though the decoration makes it less pure than a plain court.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/45/P01097541.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Cutout edges cleanly piped, bow cleanly formed and centred, thin sole edge and neat heel.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/45/P01097541.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 8.0,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Saint Laurent",
+   "reference_item": "Jeanne 90 leather slingback pump",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: glossy brushed calf with a uniform mirror finish (a coated, corrected-style surface) and an engraved metal toe cap.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/3f/P01086680.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Long squared-point toe, slender 90mm stiletto and a fine slingback strap; very sleek and well proportioned.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/3f/P01086680.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Metal toe cap fitted flush, fine strap with neat keeper, clean thin sole edge and heel; precise symmetry.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/3f/P01086680.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 8.0,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Roger Vivier",
+   "reference_item": "Belle Vivier suede pump",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: brown suede with a slightly mottled, uneven nap; good but not the finest suede in the set.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/1d/P01216723.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Signature low-cut square toe on a 45mm block heel; distinctive and well proportioned for the style, though wider in line than a pointed court.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/1d/P01216723.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Tortoiseshell buckle cleanly set and centred, thin dark sole edge, neatly covered heel and clean topline.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/1d/P01216723.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 7.65,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Chanel",
+   "reference_item": "Two-tone slingback, lambskin and patent calfskin, beige/black (G47586)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Brand side shot: smooth beige lambskin paired with a black patent calf toe cap; the patent is a coated surface by definition. Lambskin looks fine and even.",
+     "sources": [
+      "https://www.chanel.com/images/as///f_auto,q_auto:good,dpr_1.1/w_1600/-83920280.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Squared almond toe, cut-in vamp with an instep strap and a flared 90mm heel; distinctive but mannered rather than sleek.",
+     "sources": [
+      "https://www.chanel.com/images/as///f_auto,q_auto:good,dpr_1.1/w_1600/-83920280.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Curving two-tone seam cleanly executed, CC hardware and strap eyelet neatly set, adjustable slingback with small buckle.",
+     "sources": [
+      "https://www.chanel.com/images/as///f_auto,q_auto:good,dpr_1.1/w_1600/-83920280.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 7.29,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Ferragamo",
+   "reference_item": "Vara bow pump, calf leather",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "owner_report",
+     "evidence": "Reference is calf; the Net-a-Porter gallery shows the patent version, so the calf surface was not observed. PurseForum owners call the leather scuff-prone and two claim a quality decline.",
+     "sources": [
+      "https://forum.purseblog.com/threads/do-you-feel-you-are-getting-your-moneys-worth-from-your-ferragamo-shoes.910397/page-2",
+      "https://www.net-a-porter.com/variants/images/1647597283771484/in/w2000_q60.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Rounded almond toe, ballerina-like vamp and a 30mm block heel; classic and tidy but conservative and slightly wide in line.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/1647597283771484/in/w2000_q60.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Crisp, symmetrical Vara bow with gold logo plaque, clean topline and neatly covered block heel with a thin sole edge.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/1647597283771484/in/w2000_q60.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 3.5,
+     "basis": "owner_report",
+     "evidence": "Zappos page-1 reviews are 20 comfort-positive vs 5 negative, with long all-day wear on the low heel; negatives concern width, not stiffness.",
+     "sources": [
+      "https://www.zappos.com/product/review/7688381"
+     ]
+    },
+    "score_1_10": 7.25,
+    "evidenced_weight": 1.0,
+    "confidence": "low"
+   }
+  },
+  {
+   "brand": "Stuart Weitzman",
+   "reference_item": "Stuart 85 pump",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Net-a-Porter side shot: black suede with a fine, even nap and uniform colour.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/1647597319864691/in/w2000_q60.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Classic pointed toe, low vamp and slim 85mm stiletto; a clean, elegant court line comparable to the luxury references.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/1647597319864691/in/w2000_q60.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Clean topline with fine piping, very thin natural sole edge and neat heel; one noise complaint and no construction defects in 25 Zappos reviews.",
+     "sources": [
+      "https://www.net-a-porter.com/variants/images/1647597319864691/in/w2000_q60.jpg",
+      "https://www.zappos.com/product/review/9893960"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 4,
+     "basis": "owner_report",
+     "evidence": "Zappos reviewers report wearing them through 16-hour workdays and long nights with no comfort complaints; buffed leather sole, supple suede.",
+     "sources": [
+      "https://www.zappos.com/product/review/9893960"
+     ]
+    },
+    "score_1_10": 8.3,
+    "evidenced_weight": 1.0,
+    "confidence": "high"
+   }
+  },
+  {
+   "brand": "The Row",
+   "reference_item": "Liisa 80 leather pump",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: dark brown lamb with a soft natural sheen and fine, gentle surface wrinkling; supple and un-coated in appearance.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/b0/P01115728.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Long pointed toe with a softly blunted tip, low vamp and a curved 80mm cone heel; elegant, slightly retro proportions.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/b0/P01115728.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Cleanly turned topline, very thin sole edge and a neatly covered heel; rubber outsole rather than leather.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/b0/P01115728.jpg",
+      "https://www.mytheresa.com/us/en/women/the-row-liisa-leather-pumps-brown-p01115728"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 8.71,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Sarah Flint",
+   "reference_item": "Perfect Pump 85, black calf",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Brand side shot: burnished Italian calf with an even, natural sheen and light creasing; clean, not coated.",
+     "sources": [
+      "https://www.sarahflint.com/cdn/shop/products/PerfectPump85_Black1_Side.png?v=1756986359",
+      "https://www.sarahflint.com/products/perfect-pump-85-black-calf"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Pointed toe and slim 85mm stiletto with a slightly higher vamp and fuller toe box than the sleekest luxury courts (brand advertises an expanded toe box); still a clean, elegant line.",
+     "sources": [
+      "https://www.sarahflint.com/cdn/shop/products/PerfectPump85_Black1_Side.png?v=1756986359"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Neatly bound topline, thin sole edge with a rubber forepart, small tonal heel-back detail; tidy and symmetrical.",
+     "sources": [
+      "https://www.sarahflint.com/cdn/shop/products/PerfectPump85_Black1_Side.png?v=1756986359"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 8.0,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Prada",
+   "reference_item": "Leather pump 85, pointed toe (black)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: smooth black calf with an even satin sheen and taut surface; clean, not plasticky.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/f6/P01094263.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Very elongated sharp toe, low vamp and a curved, flared 85mm stiletto; sleek and striking, slightly exaggerated.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/f6/P01094263.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Clean turned topline, thin tonal sole edge and neat heel; no visible irregularities.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/f6/P01094263.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 8.35,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Gucci",
+   "reference_item": "Signora 85 Horsebit leather pump",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: burgundy leather with a high-gloss polished, coated finish and uniform mirror reflections; reads as heavily finished rather than natural.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/a6/P01154786.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Squared toe on an 85mm angular block heel; retro and well balanced but heavier in line than a pointed court.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/a6/P01154786.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Horsebit hardware centred and firmly set, neat topline, crisp heel block and thin sole edge.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/a6/P01154786.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 6.94,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Bottega Veneta",
+   "reference_item": "Allegra leather pump",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: ivory nappa with a soft, supple, natural surface and fine creasing at the heel; no coating visible.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/56/P01160641.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Wide squared toe, high vamp and a sculpted, chunky curved 90mm heel; deliberate and sculptural, but heavy rather than sleek.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/56/P01160641.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Fine centre-vamp seam with even topstitch, rolled pull tab, natural sole edge and cleanly covered heel.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/56/P01160641.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 7.65,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Valentino Garavani",
+   "reference_item": "Rockstud leather pump 100 (ankle strap)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: goat leather with fine visible grain and soft sheen on the vamp and straps; good natural surface.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/ba/P01179761.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Snipped square toe with metal tips on a slim 100mm stiletto, but a caged multi-strap upper that fragments the line; busy rather than pure.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/ba/P01179761.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Pyramid studs evenly spaced along every strap, painted strap edges, contrast red lining cleanly set, metal toe tips fitted flush.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/ba/P01179761.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 7.65,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Dior",
+   "reference_item": "J'Adior slingback pump 100, white embroidered cotton",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 2.5,
+     "basis": "photo",
+     "evidence": "Brand side shot: upper is embroidered cotton with only lambskin trim; a textile surface, not a leather one, so it scores low on leather selection regardless of embroidery quality.",
+     "sources": [
+      "https://assets.christiandior.com/is/image/diorprod/KCP867EFRS10W_SBG_E02-3?$r4x5_raw$&crop=0,0,4000,5000&wid=1600&hei=2000&scale=1&bfc=on&qlt=80",
+      "https://www.dior.com/en_us/fashion/products/KCP867EFR_S10W"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Sharp pointed toe, low vamp and a slanted 100mm comma heel; very sleek and distinctive.",
+     "sources": [
+      "https://assets.christiandior.com/is/image/diorprod/KCP867EFRS10W_SBG_E02-3?$r4x5_raw$&crop=0,0,4000,5000&wid=1600&hei=2000&scale=1&bfc=on&qlt=80"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Dense, even ribbed embroidery, neatly tied ribbon slingback, natural thin sole edge and clean heel.",
+     "sources": [
+      "https://assets.christiandior.com/is/image/diorprod/KCP867EFRS10W_SBG_E02-3?$r4x5_raw$&crop=0,0,4000,5000&wid=1600&hei=2000&scale=1&bfc=on&qlt=80"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 7.29,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Alaïa",
+   "reference_item": "Leather cone-heel pump 90, black",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: black lamb with a clean, even satin finish and taut surface; no correction or coating visible.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/6a/P01159786.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Almond-pointed toe with a deep V throat and a 90mm cone heel; sculptural and very well proportioned.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/6a/P01159786.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "V-cut topline cleanly turned with precise symmetry, very thin sole edge, neatly covered cone heel.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/6a/P01159786.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 9.0,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Khaite",
+   "reference_item": "Colleen leather pump 75",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: black leather with a soft natural sheen and light surface creasing; supple, not coated.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/ed/P01227038.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Very elongated sharp toe, high vamp and a flared, waisted 75mm heel; fashion-forward and refined, though the long toe exaggerates foot length.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/ed/P01227038.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Clean turned topline, very thin sole edge and neatly covered sculpted heel.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/ed/P01227038.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 8.0,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Maison Margiela",
+   "reference_item": "Tabi pump 80, black nappa",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: soft black nappa with a natural, slightly crinkled grain and gentle sheen; supple, uncoated look.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/16/P01141914.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 2.5,
+     "basis": "photo",
+     "evidence": "Split-toe Tabi last with a high vamp on a thick 80mm cylindrical heel; conceptual and intentional, but not a sleek or classically elegant silhouette.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/16/P01141914.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Split-toe seam precisely shaped and symmetrical, neat centre-vamp seam, cleanly finished cylindrical stacked heel.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/16/P01141914.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 6.94,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Miu Miu",
+   "reference_item": "Leather slingback pump 85 (hand-waxed calf)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: hand-waxed calf with a burnished, tonal antique patina shading from dark brown to black; a genuine hand-finished surface (deliberately distressed).",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/e3/P01147321.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Pointed toe, cutaway sides and a fine slingback on a curved 85mm heel; elegant, retro-leaning proportions.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/e3/P01147321.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Fine adjustable slingback with small gold buckle, neat edge finishing on cutouts, thin tan sole edge.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/e3/P01147321.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 8.35,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Amina Muaddi",
+   "reference_item": "Holli 70 leather slingback pump",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: black nappa with fine grain and soft sheen; even and supple-looking.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/0e/P01055002.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Sharp pointed toe and the signature flared martini-glass 70mm heel; sculptural and well balanced, more statement than classic.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/0e/P01055002.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Clean padded slingback strap, crisp contrast terracotta heel and insole, neat topline and thin sole edge.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/0e/P01055002.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 8.0,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Paris Texas",
+   "reference_item": "Lidia 70 leather slingback pump",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: ivory leather with a high-gloss, patent-like coated surface; clean but artificial-looking rather than a natural finish.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/c5/P01143866.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Sharp pointed toe, low cut sides and a needle-thin 70mm heel with a fine slingback; very sleek.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/c5/P01143866.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Fine slingback strap with a neat elastic insert, clean topline and thin sole edge.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/c5/P01143866.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 7.65,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Loewe",
+   "reference_item": "Toy leather slingback pump",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: crinkled high-gloss patent-type finish with visible surface wrinkling; deliberate but coated.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/7b/P01250593.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Rounded square toe on a sculptural 70mm 'Toy' heel with a bulb base; playful design object rather than a sleek pump line.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/7b/P01250593.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Fine slingback with charm-buckle neatly set, glossy lacquered heel cleanly finished, embossed logo insole and thin natural sole edge.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/7b/P01250593.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 6.59,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Hermès",
+   "reference_item": "Nicoletta 70 pump",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "Last and silhouette": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "Detailing and edge finish": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": null,
+    "evidenced_weight": 0,
+    "confidence": "insufficient_evidence"
+   }
+  },
+  {
+   "brand": "Aeyde",
+   "reference_item": "Corinne leather kitten-heel pump",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Mytheresa main shot: soft black nappa with fine natural grain and a matte sheen; even and supple.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/da/P01250851.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Almond toe on a 35mm flared kitten heel; neat and ladylike, the toe slightly blunt compared with the best pointed courts.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/da/P01250851.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Cleanly turned topline, thin sole edge, neatly covered kitten heel.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/da/P01250851.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 8.0,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Larroudé",
+   "reference_item": "Ines pump, black leather",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Brand 3/4 shot: box leather with a uniform polished, slightly brushed-looking gloss; good but finished-looking.",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/0425/9810/5254/files/L294-INES-BLAC-0805_2_d04b23e0-908b-413c-9fb4-b0e2a4645fb9.webp?v=1766169311"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Squared-point toe, instep strap and fine slingback on a flared mid heel; neat and well proportioned.",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/0425/9810/5254/files/L294-INES-BLAC-0805_2_d04b23e0-908b-413c-9fb4-b0e2a4645fb9.webp?v=1766169311"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Small gold buckles cleanly set, thin straps, tidy sole edge; competent but simple.",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/0425/9810/5254/files/L294-INES-BLAC-0805_2_d04b23e0-908b-413c-9fb4-b0e2a4645fb9.webp?v=1766169311"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 7.35,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Sam Edelman",
+   "reference_item": "Hazel pointed-toe pump (leather colorways)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Of 25 Zappos reviews on one page, 4 report arrival scuffs, rubbed or uneven surfaces or uneven dye; 4 others praise the quality for the price. Several colourways are man-made.",
+     "sources": [
+      "https://www.zappos.com/product/review/8787889"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3.5,
+     "basis": "owner_report",
+     "evidence": "About 8 of 25 reviewers say the Hazel looks more expensive than its price and praise the silhouette; pointed toe, 3.75in heel.",
+     "sources": [
+      "https://www.zappos.com/product/review/8787889"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "No stitching or glue complaints in 25 reviews, but scuffs and uneven finishing on arrival in 4; standard cemented build per retailer spec.",
+     "sources": [
+      "https://www.zappos.com/product/review/8787889"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Retailer lists the pump at 7 oz, light for a 3.75in heel; no stiffness complaints among 25 reviews.",
+     "sources": [
+      "https://www.zappos.com/p/womens-sam-edelman-hazel-amber-gold-plated/product/8787889/color/1143100",
+      "https://www.zappos.com/product/review/8787889"
+     ]
+    },
+    "score_1_10": 6.45,
+    "evidenced_weight": 1.0,
+    "confidence": "low"
+   }
+  },
+  {
+   "brand": "Steve Madden",
+   "reference_item": "Noir leather pointed-toe stiletto pump",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Zappos 3/4 shot (Noir, white leather): flat, matte, evenly pigmented surface; plain and slightly painted-looking.",
+     "sources": [
+      "https://m.media-amazon.com/images/I/51uvc4UifwL._AC_SR768,1024_.jpg"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Sharp pointed toe and tall slim stiletto with a fairly high vamp; reasonable line for the price.",
+     "sources": [
+      "https://m.media-amazon.com/images/I/51uvc4UifwL._AC_SR768,1024_.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Turned topline and thin sole edge; serviceable but plain, with a coarse lining visible at the heel.",
+     "sources": [
+      "https://m.media-amazon.com/images/I/51uvc4UifwL._AC_SR768,1024_.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 6.35,
+    "evidenced_weight": 0.85,
+    "confidence": "low"
+   }
+  },
+  {
+   "brand": "Schutz",
+   "reference_item": "Lou pump (suede/nubuck)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Zappos side shot: black suede with a reasonably even nap; one reviewer reports suede turning worn and shiny.",
+     "sources": [
+      "https://m.media-amazon.com/images/I/51nusmgQ0dL._AC_SR920,736_.jpg",
+      "https://zappos.com/product/review/9357512"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Pointed toe on a tall slim stiletto with a moderately high vamp; sleek for the price point.",
+     "sources": [
+      "https://m.media-amazon.com/images/I/51nusmgQ0dL._AC_SR920,736_.jpg"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": 2.5,
+     "basis": "owner_report",
+     "evidence": "Photo shows a clean topline, but 3 of 25 Zappos page-1 reviews report arrival defects (toe-box peeling, scuffs), the highest rate in the set.",
+     "sources": [
+      "https://zappos.com/product/review/9357512",
+      "https://m.media-amazon.com/images/I/51nusmgQ0dL._AC_SR920,736_.jpg"
+     ]
+    },
+    "Weight and flexibility": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "score_1_10": 6.76,
+    "evidenced_weight": 0.85,
+    "confidence": "medium"
+   }
+  },
+  {
+   "brand": "Reformation",
+   "reference_item": "Inez pump (embossed leather)",
+   "refinement": {
+    "Leather selection and finish": {
+     "score": 2.5,
+     "basis": "expert",
+     "evidence": "Brand lists soft leather with a faux-eel embossed effect (an embossed, corrected surface); Zoe Report editors describe it as shiny embossed leather.",
+     "sources": [
+      "https://www.thereformation.com/products/inez-pump/1318902.html",
+      "https://www.thezoereport.com/fashion/reformation-inez-high-vamp-pump-review"
+     ]
+    },
+    "Last and silhouette": {
+     "score": 3.5,
+     "basis": "expert",
+     "evidence": "Square toe and low block heel; Zoe Report editors find it polished on foot, but it is a simple, ordinary shape rather than a refined last.",
+     "sources": [
+      "https://www.thezoereport.com/fashion/reformation-inez-high-vamp-pump-review"
+     ]
+    },
+    "Detailing and edge finish": {
+     "score": null,
+     "basis": null,
+     "evidence": "Insufficient evidence found for this sub-criterion.",
+     "sources": []
+    },
+    "Weight and flexibility": {
+     "score": 3,
+     "basis": "expert",
+     "evidence": "One Zoe Report editor needed some break-in before walking ten blocks comfortably; the low heel helps.",
+     "sources": [
+      "https://www.thezoereport.com/fashion/reformation-inez-high-vamp-pump-review"
+     ]
+    },
+    "score_1_10": 6.0,
+    "evidenced_weight": 0.75,
+    "confidence": "low"
+   }
+  }
+ ]
+}

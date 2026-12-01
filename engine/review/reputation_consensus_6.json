@@ -1,0 +1,96 @@
+{
+ "_meta": {
+  "reviewer": "blind market-reputation gate (no scored files or pipeline opened)",
+  "date": "2026-12-01",
+  "scale": "same as reputation_consensus_4.json (handbags) and reputation_flats_womens.json (loafers)",
+  "search_calls_used_both_jobs": 16
+ },
+ "handbags_under": {
+  "brands": {
+   "Savette": {
+    "tier": "middle",
+    "reason": "Editors pick it as a quiet-luxury, hand-made-near-Florence label at a lower price than the big houses. Owner evidence is thin and includes turn-lock problems (one lock failing after months, one scratched); no resale or long-wear record since its 2020 launch.",
+    "sources": [
+     "https://www.purseblog.com/opinion/i-keep-coming-back-to-the-savette-symmetry-pouch/",
+     "https://forum.purseblog.com/threads/savette-neous-porto-rylan-studio.1057444"
+    ],
+    "confidence": "low"
+   },
+   "DeMellier": {
+    "tier": "middle",
+    "reason": "A contemporary benchmark next to Polène and Strathberry, at the lower edge of middle: most owners in the main forum thread call the leather stiff or plasticky and usually prefer Polène, though service is praised. Frequently bought on sale; no resale market.",
+    "sources": [
+     "https://forum.purseblog.com/threads/demellier-of-london.1001010/page-10",
+     "https://forum.purseblog.com/threads/bought-a-bag-from-demellier-and-not-super-pleased.998142",
+     "https://uk.style.yahoo.com/mulberry-created-british-bag-went-060000889.html"
+    ],
+    "confidence": "medium"
+   },
+   "Tod's": {
+    "tier": "middle",
+    "reason": "Owners and PurseBlog call the bags well made in soft leather at a fair price, but the brand gets little enthusiast attention, resale is cheap, and one long-time buyer reports past QC problems. Its reputation rests on shoes, not bags.",
+    "sources": [
+     "https://www.purseblog.com/tods/real-talk-we-dont-talk-about-tods-handbags-enough/"
+    ],
+    "confidence": "medium"
+   },
+   "Mulberry": {
+    "tier": "weak",
+    "reason": "Older Bayswaters (natural-grain leather, pre-2015) are well regarded, but most forum owners say current leather is stiffer and more artificial-feeling, and several have stopped buying new. Sales are falling and the press describes the brand as stalled.",
+    "sources": [
+     "https://forum.purseblog.com/threads/whats-happened-to-mulberry-leather.1002391",
+     "https://forum.purseblog.com/threads/bags-similar-to-mulberry-bayswater-concened-about-mulberry-quality-reports.1000704",
+     "https://uk.style.yahoo.com/mulberry-created-british-bag-went-060000889.html"
+    ],
+    "confidence": "medium",
+    "note": "Weak on current production; vintage pieces would sit higher."
+   },
+   "Little Liffner": {
+    "tier": "middle",
+    "reason": "Italian-made contemporary minimalist bags; an editor praised the leather and Trustpilot owners (n=23, 4.4/5) report leather that wears well. Thin evidence, few owner reports, no resale market, so it cannot sit higher.",
+    "sources": [
+     "https://www.purseblog.com/introducing/introducing-little-liffner-bags/",
+     "https://ca.trustpilot.com/review/liffner.co"
+    ],
+    "confidence": "low",
+    "note": "Brand now trades as Liffner."
+   },
+   "Liffner": {
+    "tier": "middle",
+    "reason": "Italian-made contemporary minimalist bags; an editor praised the leather and Trustpilot owners (n=23, 4.4/5) report leather that wears well. Thin evidence, few owner reports, no resale market, so it cannot sit higher.",
+    "sources": [
+     "https://www.purseblog.com/introducing/introducing-little-liffner-bags/",
+     "https://ca.trustpilot.com/review/liffner.co"
+    ],
+    "confidence": "low",
+    "note": "same house, now trades as Liffner"
+   },
+   "Liffner (formerly Little Liffner)": {
+    "tier": "middle",
+    "reason": "Italian-made contemporary minimalist bags; an editor praised the leather and Trustpilot owners (n=23, 4.4/5) report leather that wears well. Thin evidence, few owner reports, no resale market, so it cannot sit higher.",
+    "sources": [
+     "https://www.purseblog.com/introducing/introducing-little-liffner-bags/",
+     "https://ca.trustpilot.com/review/liffner.co"
+    ],
+    "confidence": "low",
+    "note": "Brand now trades as Liffner."
+   }
+  }
+ },
+ "loafers": {
+  "brands": {
+   "Jamie Haller": {
+    "tier": "strong",
+    "reason": "Women's editors treat the sacchetto penny as an insider loafer: one has worn hers about three years with a resole, another calls the bit loafer her favourite, and Poshmark resale is around 60% of retail. It is a young line (about 2021) with thin owner evidence, conflicting sizing advice and steep Net-a-Porter markdowns on non-core styles, so it stays below top.",
+    "sources": [
+     "https://www.aol.com/does-iykyk-loafer-live-hype-150000993.html",
+     "https://www.aol.com/yes-stylish-comfortable-loafers-exist-205400048.html",
+     "https://coveteur.com/best-loafers-2026",
+     "https://poshmark.com/brand/Jamie_Haller-Women-Shoes?availability=sold_out",
+     "https://www.net-a-porter.com/en-us/shop/product/jamie-haller/shoes/loafers/suede-penny-loafers/46376663162974982"
+    ],
+    "confidence": "low"
+   }
+  }
+ }
+}

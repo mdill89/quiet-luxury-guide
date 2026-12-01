@@ -1,0 +1,3258 @@
+{
+ "category": "Heels",
+ "checked_date": "2026-11-30",
+ "brands": [
+  {
+   "brand": "Gianvito Rossi",
+   "line": "main line",
+   "reference_item": "Gianvito 85 leather pump",
+   "item_type": "pump (85mm stiletto)",
+   "heel_height_mm": 85,
+   "price_usd": 850,
+   "price_source": "https://www.mytheresa.com/us/en/women/gianvito-rossi-gianvito-leather-pumps-blue-p01256993",
+   "price_note": "Mytheresa US full retail $850 (checked 2026-11-30); brand site did not load. Replaces first-pass $1,495 item, which was a lace-up open-toe fabric-and-leather 105 style, not the core pump.",
+   "made_in": "Italy",
+   "maker": "Gianvito Rossi (San Mauro Pascoli; not confirmed on page)",
+   "specs": "leather upper; leather lining, insole and sole; 85mm stiletto; pointed toe; true to size",
+   "spec_sheet": {
+    "composition": "upper leather; lining leather; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "calf (unspecified)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/gianvito-rossi-gianvito-leather-pumps-blue-p01256993"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "All-leather upper, lining, insole and sole; tannery unnamed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/gianvito-rossi-gianvito-leather-pumps-blue-p01256993"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "Mixed: PurseForum brand thread 2 positive vs 3 negative with heel slip or crushed toes; comfortable-heels thread adds one positive limited to 85mm or lower with non-pointed toes.",
+     "sources": [
+      "https://forum.purseblog.com/threads/gianvito-rossi.837113/page-20",
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-6"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": 4,
+     "basis": "anecdotal",
+     "evidence": "No manufacturing defects reported in the owner thread; complaints are about fit only.",
+     "sources": [
+      "https://forum.purseblog.com/threads/gianvito-rossi.837113/page-20"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "PurseForum Gianvito Rossi thread p.20",
+     "PurseForum comfortable designer heels p6"
+    ],
+    "n": 8,
+    "defect_mentions": {
+     "fit/heel slip or toe crush": 3
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "Anecdotal; thread mostly about the Plexi sibling."
+   },
+   "red_team": "Only fit complaints found; no decline or made-in issues. Evidence thin rather than clean. Core pump price ($850) sits below Louboutin and Manolo.",
+   "resale_retention_pct": 25,
+   "resale_source": "TRR Gianvito Rossi shoes, 12 listings with est. retail: median ~25% (asking prices) https://www.therealreal.com/designers/gianvito-rossi/women/shoes",
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": 25,
+    "resale_source": "TRR Gianvito Rossi shoes, 12 listings with est. retail: 8-64%, median ~25% (asking). https://www.therealreal.com/designers/gianvito-rossi/women/shoes",
+    "resale_level": "brand",
+    "resale_score": 2.0,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q3-26; no sell-out evidence.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Plexi pump (not the 85) on TRR top-20 investment heels.",
+    "icon_sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+    ],
+    "icon_score": 4,
+    "score": 3.1,
+    "score_if_resale_floor": 3.1,
+    "confidence": "medium",
+    "notes": ""
+   },
+   "notes": "Heel-led brand.",
+   "status": "provisional",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "Christian Louboutin",
+   "line": "main line",
+   "reference_item": "Kate 85 pump, black lamb nappa",
+   "item_type": "pump (85mm stiletto)",
+   "heel_height_mm": 85,
+   "price_usd": 945,
+   "price_source": "https://us.christianlouboutin.com/us_en/kate-black-3191415bk01.html",
+   "price_note": "Brand US site 'as low as' $945 (checked 2026-11-30); Mytheresa US also $945. Reference changed from So Kate 120 patent (also $945) to Kate 85 per brief: core height, non-patent leather.",
+   "made_in": "Italy (Mytheresa; brand page silent)",
+   "maker": "unknown",
+   "specs": "lamb nappa upper; leather lining; leather insole; red leather sole; 85mm stiletto; narrow toe",
+   "spec_sheet": {
+    "composition": "upper lamb nappa leather; lining leather; insole leather; sole leather (red lacquered)",
+    "recycled_share": "n/a",
+    "fiber_detail": "lamb nappa",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown (no shank, counter or heel-block details published)",
+    "disclosure": 2,
+    "sources": [
+     "https://us.christianlouboutin.com/us_en/kate-black-3191415bk01.html",
+     "https://www.mytheresa.com/us/en/women/christian-louboutin-kate-85-leather-pumps-black-p00406412"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Lamb nappa upper with full leather lining and insole; tannery not named.",
+     "sources": [
+      "https://us.christianlouboutin.com/us_en/kate-black-3191415bk01.html",
+      "https://www.mytheresa.com/us/en/women/christian-louboutin-kate-85-leather-pumps-black-p00406412"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed by brand and retailers; brand offers no in-house repair.",
+     "sources": [
+      "https://us.christianlouboutin.com/us_en/faq/care-and-repair/"
+     ]
+    },
+    "Comfort and fit": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "Height matters. At 85-100mm (Simple 85, Pigalle 100, Ron Ron 100, Yoyo 85) PurseForum owners report about 7 positive vs 4 negative, incl. walking for hours in Simple 85. At 120mm (So Kate, Pigalle 120) reports run about 1 positive vs 9 negative. Retailer flags a narrow toe; several owners need heel grips. No Kate 85-specific reports found.",
+     "sources": [
+      "https://forum.purseblog.com/threads/lasting-all-day-in-so-kates.1025987",
+      "https://forum.purseblog.com/threads/the-louboutin-comfort-thread.567053/page-8",
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-3",
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-6",
+      "https://forum.purseblog.com/threads/wide-foot-recommendations-for-pointy-shoes.1065498",
+      "https://www.mytheresa.com/us/en/women/christian-louboutin-kate-85-leather-pumps-black-p00406412"
+     ]
+    },
+    "Durability": {
+     "score": 2.5,
+     "basis": "proxy",
+     "evidence": "Brand states red lacquer wearing off is normal; owners routinely add rubber sole guards; no warranty or in-house repair.",
+     "sources": [
+      "https://us.christianlouboutin.com/us_en/faq/care-and-repair/",
+      "https://forum.purseblog.com/threads/christian-louboutin-cobbler-resource.399531/page-57"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence either way.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "PurseForum So Kate all-day thread",
+     "PurseForum Louboutin comfort thread p8",
+     "PurseForum comfortable heels p3/p6",
+     "PurseForum wide-foot thread (2023)",
+     "brand FAQ"
+    ],
+    "n": 30,
+    "defect_mentions": {
+     "pain/narrow toe box (mostly 120mm)": 13,
+     "heel slip/needs grips": 3,
+     "squeak (Very Croise)": 1,
+     "sole lacquer wear": 1
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "Anecdotal forum sample; largely undated or 2011-2016; split by heel height."
+   },
+   "red_team": "No warranty or brand repair; red sole wears by design. Kate 85 at $945 equals the 120mm So Kate price, so no discount for less material or lower heel. No made-in or outsourcing issues found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q3-26; no most-searched or sell-out evidence found.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Kate/So Kate family: So Kate #2 on TRR top-20 investment heels and #1 on WWW most iconic shoes (So Kate is the 120mm sibling of the reference).",
+    "icon_sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+     "https://www.whowhatwear.com/fashion/shoes/most-iconic-shoes"
+    ],
+    "icon_score": 8,
+    "score": 6.1,
+    "score_if_resale_floor": 4.2,
+    "confidence": "low",
+    "notes": "No resale % found; reweighted over demand and icon."
+   },
+   "notes": "Comfort depends heavily on height: 85-100mm styles fare far better than the 120mm So Kate.",
+   "status": "provisional",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "Manolo Blahnik",
+   "line": "core line",
+   "reference_item": "BB 70 pump, leather",
+   "item_type": "pump (70mm stiletto)",
+   "heel_height_mm": 70,
+   "price_usd": 865,
+   "price_source": "https://www.mytheresa.com/us/en/women/manolo-blahnik-bb-leather-pumps-brown-p01262297",
+   "price_note": "Mytheresa US BB leather pump $865 (checked 2026-11-30); BB suede $895 at Mytheresa and Net-a-Porter. Brand US page did not expose a price.",
+   "made_in": "Italy (brand page; Mytheresa says handmade)",
+   "maker": "unknown Italian contractor",
+   "specs": "kid leather upper; kid leather lining; leather insole; calf sole; 70mm; runs slightly large",
+   "spec_sheet": {
+    "composition": "upper 100% kid leather; lining 100% kid leather; sole 100% calf leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "kid leather",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://manoloblahnik.com/us/bb-77955.html",
+     "https://www.mytheresa.com/us/en/women/manolo-blahnik-bb-leather-pumps-brown-p01262297"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Kid leather upper and full kid lining with calf sole; tannery not named.",
+     "sources": [
+      "https://manoloblahnik.com/us/bb-77955.html",
+      "https://www.mytheresa.com/us/en/women/manolo-blahnik-bb-leather-pumps-brown-p01262297"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Method undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Forum sample about 8 positive vs 4 negative: 2023 owners call the Manolo last the most comfortable for them and Lurum the comfiest of three brands; negatives are a flat-footed poster, one 'least comfortable designer pair', and one keeping them for looks over comfort. Runs large.",
+     "sources": [
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-3",
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-6",
+      "https://forum.purseblog.com/threads/manolo-blahnik-lurum-vs-jimmy-choo-bing-vs-amina-muaddi-begum.1061621",
+      "https://forum.purseblog.com/threads/wide-foot-recommendations-for-pointy-shoes.1065498",
+      "https://www.purseblog.com/shoes/shoe-price-guide-manolo-blahnik-bb-pump",
+      "https://www.mumsnet.com/talk/style_and_beauty/4788936-manolo-bb-heels"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports found.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence either way.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "PurseForum comfortable designer heels p3/p6",
+     "PurseBlog BB guide comments",
+     "Mumsnet thread",
+     "PurseForum Lurum vs Bing vs Begum (2023)",
+     "wide-foot pointy shoes (2023)"
+    ],
+    "n": 20,
+    "defect_mentions": {},
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "Anecdotal; mostly fit commentary; threads mostly 2014-2016."
+   },
+   "red_team": "Price rose from $595 (undated PurseBlog guide) to $865-895. No outsourcing or QC complaints found; evidence thin rather than clean.",
+   "resale_retention_pct": 32,
+   "resale_source": "TRR Manolo shoes, 10 listings with est. retail: median ~32% (asking) https://www.therealreal.com/designers/manolo-blahnik/women/shoes",
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": 32,
+    "resale_source": "TRR Manolo shoes, 10 listings with est. retail: 13-65%, median ~32% (asking). https://www.therealreal.com/designers/manolo-blahnik/women/shoes",
+    "resale_level": "brand",
+    "resale_score": 2.93,
+    "demand_evidence": "Not in Lyst top 20 brands Q3-26; Maysale pump named in WWW spring 2026 It-heels.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.whowhatwear.com/fashion/shopping/luxury/designer-it-heels-spring-2026"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Hangisi on TRR investment heels and WWW iconic shoes; BB named in WWW iconic-shoes body text (not a main pick).",
+    "icon_sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+     "https://www.whowhatwear.com/fashion/shoes/most-iconic-shoes"
+    ],
+    "icon_score": 5,
+    "score": 4.1,
+    "score_if_resale_floor": 4.1,
+    "confidence": "medium",
+    "notes": ""
+   },
+   "notes": "Heel-led brand; BB is the core pump.",
+   "status": "provisional",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "Jimmy Choo",
+   "line": "core line",
+   "reference_item": "Romy 85 pump (suede)",
+   "item_type": "pump (85mm stiletto)",
+   "heel_height_mm": 85,
+   "price_usd": 850,
+   "price_source": "https://us.jimmychoo.com/en/women/shoes/romy-85/navy-suede-pointy-toe-pumps--ROMY85SUE040014.html",
+   "price_note": "Brand US site $850 (checked 2026-11-30). Mytheresa US black suede $875.",
+   "made_in": "Italy",
+   "maker": "unknown Italian contractor",
+   "specs": "goat suede upper; leather lining; leather insole; leather sole; 85mm stiletto",
+   "spec_sheet": {
+    "composition": "upper goat suede; lining leather; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "goat suede",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/jimmy-choo-romy-85-suede-pumps-black-p00186384",
+     "https://us.jimmychoo.com/en/women/shoes/romy-85/navy-suede-pointy-toe-pumps--ROMY85SUE040014.html"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Goat suede upper with full leather lining, insole and sole; tannery unnamed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/jimmy-choo-romy-85-suede-pumps-black-p00186384"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Method undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Forum sample now 8 positive vs 3 negative: older PurseForum threads and Mumsnet favour Choo and Romy (a wide-ball poster calls Romy the best; another says nothing matches Romy comfort), but a 2023 thread has 3 owners finding Choo (Bing, patent) uncomfortable or stiff. True to size per retailer.",
+     "sources": [
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-3",
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-6",
+      "https://forum.purseblog.com/threads/the-best-pointed-toe-pumps.901416",
+      "https://forum.purseblog.com/threads/manolo-blahnik-lurum-vs-jimmy-choo-bing-vs-amina-muaddi-begum.1061621",
+      "https://forum.purseblog.com/threads/wide-foot-recommendations-for-pointy-shoes.1065498",
+      "https://www.mumsnet.com/talk/style_and_beauty/4788936-manolo-bb-heels"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only one owner remark (Romys worn heavily); insufficient.",
+     "sources": [
+      "https://www.mumsnet.com/talk/style_and_beauty/4788936-manolo-bb-heels"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "PurseForum comfortable heels p3/p6",
+     "best pointed toe pumps",
+     "Lurum vs Bing vs Begum (2023)",
+     "wide-foot pointy shoes (2023)",
+     "Mumsnet"
+    ],
+    "n": 11,
+    "defect_mentions": {
+     "stiff patent": 1
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "Anecdotal; Romy-specific reports 3 (all positive)."
+   },
+   "red_team": "Owned by Capri Holdings; no shoe-specific outsourcing or QC reports found. Evidence thin.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q3-26; no sell-out evidence.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Romy #1 on TRR top-20 investment heels (2024), described as holding resale value; Jimmy Choo classic pointed pump also listed (#17).",
+    "icon_sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+    ],
+    "icon_score": 6,
+    "score": 4.7,
+    "score_if_resale_floor": 3.5,
+    "confidence": "low",
+    "notes": "No resale % found; reweighted over demand and icon."
+   },
+   "notes": "Comfort score rests on brand-level forum praise; provisional.",
+   "status": "provisional",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "Aquazzura",
+   "line": "main line",
+   "reference_item": "Bow Tie 85 suede pump",
+   "item_type": "pump (85mm stiletto, bow detail)",
+   "heel_height_mm": 85,
+   "price_usd": 980,
+   "price_source": "https://www.mytheresa.com/us/en/women/aquazzura-bow-tie-85-suede-pumps-blue-p01097541",
+   "price_note": "Mytheresa US $980 (checked 2026-11-30). Brand icons Purist, So Nude and Deneuve were not listed at Mytheresa US; Bow Tie 85 is the closest plain-leather core pump (bow detail, as on the Deneuve).",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "suede upper; leather lining, insole and sole; 85mm; true to size",
+   "spec_sheet": {
+    "composition": "upper suede leather; lining leather; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "suede (animal unspecified)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/aquazzura-bow-tie-85-suede-pumps-blue-p01097541"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Suede upper with full leather lining, insole and sole; tannery unnamed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/aquazzura-bow-tie-85-suede-pumps-blue-p01097541"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": null,
+     "basis": null,
+     "evidence": "No comfort reports found; brand named in PurseForum comfort thread only as a style suggestion.",
+     "sources": [
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-6"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "PurseForum comfortable designer heels p6"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No usable comfort or wear reports found within budget."
+   },
+   "red_team": "None found; evidence absent rather than clean. TRR resale page failed to load.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q3-26; no sell-out or most-searched evidence found.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Deneuve bow pump (sibling, not the reference) #6 on TRR top-20 investment heels.",
+    "icon_sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+    ],
+    "icon_score": 4,
+    "score": 4.0,
+    "score_if_resale_floor": 3.1,
+    "confidence": "low",
+    "notes": "No resale % found."
+   },
+   "notes": "Only the materials criterion is evidenced; excluded from rankings until comfort or wear data exist.",
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true
+  },
+  {
+   "brand": "Saint Laurent",
+   "line": "main line",
+   "reference_item": "Jeanne 90 leather slingback pump",
+   "item_type": "slingback pump (90mm)",
+   "heel_height_mm": 90,
+   "price_usd": 1500,
+   "price_source": "https://www.mytheresa.com/us/en/women/saint-laurent-jeanne-75-leather-slingback-pumps-black-p01086680",
+   "price_note": "Mytheresa US $1,500 (checked 2026-11-30). Anja/Zoe plain pumps not stocked there; Vendome 110 slingback ($1,100) is above the 70-100mm band. Brand US site not fetched.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "leather upper (with rubber component); leather lining, insole and sole; 90mm; runs slightly large",
+   "spec_sheet": {
+    "composition": "upper leather and rubber; lining leather; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "calf (unspecified)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/saint-laurent-jeanne-75-leather-slingback-pumps-black-p01086680"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Leather upper and full leather lining, insole and sole; small rubber component listed; tannery unnamed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/saint-laurent-jeanne-75-leather-slingback-pumps-black-p01086680"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "PurseForum: 3 positive (Opyum suede courts worn all night; relatively comfortable; fine at 85mm or lower) vs 2 negative (second-tier on comfort; less forgiving than Jimmy Choo, 2023).",
+     "sources": [
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-3",
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-6",
+      "https://forum.purseblog.com/threads/the-best-pointed-toe-pumps.901416",
+      "https://forum.purseblog.com/threads/wide-foot-recommendations-for-pointy-shoes.1065498"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "PurseForum comfortable designer heels p3/p6",
+     "PurseForum best pointed toe pumps"
+    ],
+    "n": 5,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Anecdotal, brand-level, 2011-2016 threads."
+   },
+   "red_team": "TRR pump resale median ~36% of est. retail (asking). No made-in or QC issues found. Kering ownership; no shoe-specific outsourcing reports.",
+   "resale_retention_pct": 36,
+   "resale_source": "TRR Saint Laurent women's shoes, 23 pumps/slingbacks with est. retail: median 64% off (asking prices). https://www.therealreal.com/designers/saint-laurent/women/shoes",
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": 36,
+    "resale_source": "TRR Saint Laurent women's shoes, 23 pumps/slingbacks: median ~36% of est. retail (asking). https://www.therealreal.com/designers/saint-laurent/women/shoes",
+    "resale_level": "brand",
+    "resale_score": 3.47,
+    "demand_evidence": "Saint Laurent #5 Lyst Index Q3-26; Vendome slingback leads WWW spring 2026 designer It-heels.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.whowhatwear.com/fashion/shopping/luxury/designer-it-heels-spring-2026"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "Opyum and Tribute on TRR top-20 investment heels; Le Loafer on WWW iconic shoes; Jeanne itself not listed.",
+    "icon_sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+     "https://www.whowhatwear.com/fashion/shoes/most-iconic-shoes"
+    ],
+    "icon_score": 5,
+    "score": 5.4,
+    "score_if_resale_floor": 5.4,
+    "confidence": "medium",
+    "notes": ""
+   },
+   "notes": "Slingback used as the core pump.",
+   "status": "provisional",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "Roger Vivier",
+   "line": "main line",
+   "reference_item": "Belle Vivier suede pump",
+   "item_type": "pump (45mm block heel, buckle)",
+   "heel_height_mm": 45,
+   "price_usd": 1045,
+   "price_source": "https://www.mytheresa.com/us/en/women/roger-vivier-belle-vivier-suede-pumps-brown-p01216723",
+   "price_note": "Mytheresa US $1,045 (checked 2026-11-30). Belle Vivier is the house's core pump; it is a 45mm heel (only Viv' In The City reaches 85mm). Heel is below the 70-100mm band.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "suede upper; leather lining, insole and sole; 45mm; runs slightly large",
+   "spec_sheet": {
+    "composition": "upper suede; lining leather; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "suede (animal unspecified)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/roger-vivier-belle-vivier-suede-pumps-brown-p01216723"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Suede upper with full leather lining, insole and sole; tannery unnamed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/roger-vivier-belle-vivier-suede-pumps-brown-p01216723"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": 2.5,
+     "basis": "anecdotal",
+     "evidence": "PurseForum RV thread (c.2015): 3 owners report pain, incl. the side of the shoe digging in and new low-heel pumps uncomfortable; one recommends a stretcher. No positive reports found.",
+     "sources": [
+      "https://forum.purseblog.com/threads/roger-vivier-shoes.752773/page-72"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "PurseForum Roger Vivier thread p72"
+    ],
+    "n": 3,
+    "defect_mentions": {
+     "pressure/pain at sides": 3
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Anecdotal, thin; not all Belle Vivier."
+   },
+   "red_team": "None found; evidence absent. TRR page failed to load.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q3-26; no sell-out or most-searched evidence found.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Belle Vivier pump #9 on TRR top-20 investment heels.",
+    "icon_sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+    ],
+    "icon_score": 6,
+    "score": 4.7,
+    "score_if_resale_floor": 3.5,
+    "confidence": "low",
+    "notes": "No resale % found."
+   },
+   "notes": "Comfort evidence is thin and negative.",
+   "status": "provisional",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "Chanel",
+   "line": "main line",
+   "reference_item": "Two-tone slingback, lambskin and patent calfskin, beige/black (G47586)",
+   "item_type": "slingback pump",
+   "heel_height_mm": null,
+   "price_usd": 1450,
+   "price_source": "https://www.chanel.com/us/fashion/p/G47586B26375UE327/slingbacks-lambskin-patent-calfskin/",
+   "price_note": "Brand US site $1,450 (checked 2026-11-30). Page lists heel as '3.5in mm' (garbled), so height is recorded as unknown. The long-running G31318 lambskin/goatskin-and-grosgrain reference now redirects to the category page on the US site.",
+   "made_in": "not stated on brand page",
+   "maker": "Chanel (contractor unknown)",
+   "specs": "lambskin and patent calfskin; lining, insole and sole not itemized",
+   "spec_sheet": {
+    "composition": "lambskin and patent calfskin (overall only; upper, lining and sole not itemized)",
+    "recycled_share": "n/a",
+    "fiber_detail": "lambskin; patent calf toe cap",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "not stated",
+    "construction": "unknown",
+    "disclosure": 1,
+    "sources": [
+     "https://www.chanel.com/us/fashion/p/G47586B26375UE327/slingbacks-lambskin-patent-calfskin/"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Lambskin with patent calf cap; brand lists overall material only, so lining is unverified and tannery unnamed.",
+     "sources": [
+      "https://www.chanel.com/us/fashion/p/G47586B26375UE327/slingbacks-lambskin-patent-calfskin/"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "PurseForum: 2 positive (one very comfortable pair, one 'great'), 0 negative; shrunk toward 3 because n=2. A 2023 wide-foot thread adds one general positive.",
+     "sources": [
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-3",
+      "https://forum.purseblog.com/threads/wide-foot-recommendations-for-pointy-shoes.1065498"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports found.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "PurseForum comfortable designer heels p3",
+     "TRR Chanel pumps listings"
+    ],
+    "n": 2,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Very thin."
+   },
+   "red_team": "Brand page omits country of origin and itemized components. Price rose to $1,450 for the current two-tone slingback. No QC complaints found.",
+   "resale_retention_pct": 43,
+   "resale_source": "TRR Chanel pumps, 13 slingback listings with est. retail: median ~43% of est. retail (asking; many vintage). https://www.therealreal.com/designers/chanel/women/shoes/pumps",
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": 43,
+    "resale_source": "TRR Chanel pumps: 13 slingback listings with est. retail, median ~43% (asking; 2022-2023 pairs 43-96%). All 37 pumps median 40%. https://www.therealreal.com/designers/chanel/women/shoes/pumps",
+    "resale_level": "item",
+    "resale_score": 4.3,
+    "demand_evidence": "Chanel #2 Lyst Index Q3-26; Chanel Ballet Flats a top-10 Lyst product; two-tone slingbacks named in WWW spring 2026 It-heels.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.whowhatwear.com/fashion/shopping/luxury/designer-it-heels-spring-2026"
+    ],
+    "demand_score": 9,
+    "icon_evidence": "Chanel slingbacks on WWW most iconic shoes and WWW It-heels 2026.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/shoes/most-iconic-shoes",
+     "https://www.whowhatwear.com/fashion/shopping/luxury/designer-it-heels-spring-2026"
+    ],
+    "icon_score": 9,
+    "score": 6.9,
+    "score_if_resale_floor": 6.9,
+    "confidence": "medium",
+    "notes": ""
+   },
+   "notes": "Materials disclosure weakest of the luxury set.",
+   "status": "provisional",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "Ferragamo",
+   "line": "main line",
+   "reference_item": "Vara bow pump, calf leather",
+   "item_type": "pump (30mm block heel)",
+   "heel_height_mm": 30,
+   "price_usd": 880,
+   "price_source": "https://www.net-a-porter.com/en-us/shop/product/ferragamo/shoes/mid-heel/vara-bow-embellished-leather-pumps/1647597283771484",
+   "price_note": "Net-a-Porter US $880 (checked 2026-11-30); Mytheresa listing shows no live price. Brand US page rendered without products. Vara is the house's core pump; it is a 30mm heel, below the 70-100mm band.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "calf leather upper; leather lining, insole and sole; 30mm block heel; runs slightly large",
+   "spec_sheet": {
+    "composition": "upper calf leather; lining leather; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "calf",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/ferragamo-vara-leather-pumps-black-p01090793",
+     "https://www.net-a-porter.com/en-us/shop/product/ferragamo/shoes/mid-heel/vara-bow-embellished-leather-pumps/1647597283771484"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Calf upper with full leather lining, insole and sole; tannery unnamed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/ferragamo-vara-leather-pumps-black-p01090793"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": 4,
+     "basis": "owner_report",
+     "evidence": "Zappos Vara Bow Pump: 59 reviews, 89% 4-5 stars; page 1 comfort ratings 20 positive vs 5 negative (bunions/orthotics, width). PurseForum Ferragamo owners split 4 positive vs 5 negative, mostly about Varina flats rubbing.",
+     "sources": [
+      "https://www.zappos.com/product/review/7688381",
+      "https://forum.purseblog.com/threads/do-you-feel-you-are-getting-your-moneys-worth-from-your-ferragamo-shoes.910397/page-2"
+     ]
+    },
+    "Durability": {
+     "score": 3.5,
+     "basis": "owner_report",
+     "evidence": "Zappos: about 7 of 25 reviews describe long-term ownership, several over 20 years, with no heel or sole failures. PurseForum: one owner got 10 years with yearly resoles, but others report glue giving way, a sole detaching and fast heel-tip wear on recent pairs.",
+     "sources": [
+      "https://www.zappos.com/product/review/7688381",
+      "https://forum.purseblog.com/threads/do-you-feel-you-are-getting-your-moneys-worth-from-your-ferragamo-shoes.910397/page-2"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "No defects in Zappos page 1; PurseForum has 2 quality-decline claims and scuff-prone leather.",
+     "sources": [
+      "https://www.zappos.com/product/review/7688381",
+      "https://forum.purseblog.com/threads/do-you-feel-you-are-getting-your-moneys-worth-from-your-ferragamo-shoes.910397/page-2"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "Zappos Vara Bow Pump reviews p1 (2010-2021)",
+     "PurseForum Ferragamo value thread p2"
+    ],
+    "n": 35,
+    "defect_mentions": {
+     "glue/sole separation": 2,
+     "fast heel-tip wear": 1,
+     "scuffing": 1,
+     "rubbing/tightness": 4
+    },
+    "long_term_positive": 8,
+    "long_term_negative": 1,
+    "notes": "Zappos reviews are 2010-2021 production; PurseForum covers Varina flats too."
+   },
+   "red_team": "Two PurseForum owners claim quality has declined; one recent pair needed two heel tips in a year. Long-term praise in Zappos reviews comes mostly from pre-2021 pairs.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q3-26; no sell-out or most-searched evidence found.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Vara pump #13 on TRR top-20 investment heels, described as value-retaining.",
+    "icon_sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+    ],
+    "icon_score": 6,
+    "score": 4.7,
+    "score_if_resale_floor": 3.5,
+    "confidence": "low",
+    "notes": "No resale % found."
+   },
+   "notes": "Low 30mm heel; comfort and durability evidence is the best of the luxury set but partly dated.",
+   "status": "provisional",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "Stuart Weitzman",
+   "line": "main line",
+   "reference_item": "Stuart 85 pump",
+   "item_type": "pump (85mm stiletto)",
+   "heel_height_mm": 85,
+   "price_usd": 475,
+   "price_source": "https://www.stuartweitzman.com/products/stuart-85-pump/SA273.html",
+   "price_note": "Brand site lists $475 as 'comparable value' (current sale $153, checked 2026-11-30); Zappos lists sibling Stuart Power 85 at $495 full price.",
+   "made_in": "Spain (brand page)",
+   "maker": "unknown Spanish factory",
+   "specs": "suede or smooth leather upper; lining not stated; leather insole; buffed leather outsole with traction grooves; 85mm",
+   "spec_sheet": {
+    "composition": "upper suede/leather; lining not stated; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "suede or smooth leather",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Spain",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.stuartweitzman.com/products/stuart-85-pump/SA273.html",
+     "https://www.stuartweitzman.com/products/stuart-85-pump/SA274.html"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Leather upper, leather insole and sole; lining not stated.",
+     "sources": [
+      "https://www.stuartweitzman.com/products/stuart-85-pump/SA273.html"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": 4.5,
+     "basis": "owner_report",
+     "evidence": "Zappos: 46 reviews, 90% 4-5 stars; page 1 has 14 comfort-positive and 0 comfort-negative reviews, incl. wear through 16-hour workdays and long nights out; 2 sizing notes. PurseForum adds 5 positive brand mentions, 0 negative.",
+     "sources": [
+      "https://www.zappos.com/product/review/9893960",
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-3",
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-6",
+      "https://forum.purseblog.com/threads/the-best-pointed-toe-pumps.901416"
+     ]
+    },
+    "Durability": {
+     "score": 3.5,
+     "basis": "owner_report",
+     "evidence": "No heel-tip, sole or peeling complaints in 25 Zappos reviews; 2 reviewers describe ongoing heavy work wear; PurseForum owner has worn an older style for years.",
+     "sources": [
+      "https://www.zappos.com/product/review/9893960",
+      "https://forum.purseblog.com/threads/the-best-pointed-toe-pumps.901416"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 4,
+     "basis": "owner_report",
+     "evidence": "One noise complaint, no construction defects in 25 reviews.",
+     "sources": [
+      "https://www.zappos.com/product/review/9893960"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "Zappos Stuart 85 reviews (page 1 of 46)",
+     "PurseForum threads"
+    ],
+    "n": 30,
+    "defect_mentions": {
+     "sizing (long/narrow)": 2,
+     "squeak/noise": 1
+    },
+    "long_term_positive": 3,
+    "long_term_negative": 0,
+    "notes": "Retailer reviews are mostly within months of purchase."
+   },
+   "red_team": "Made in Spain, not Italy. Heavy brand-site discounting (68% off) suggests promotional pricing; comparable-value $475 used. Owned by Caleres since 2025 (not verified here).",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q3-26; no sell-out or most-searched evidence found. Heavy discounting on brand site.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.stuartweitzman.com/products/stuart-85-pump/SA273.html"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial or investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 2.6,
+    "score_if_resale_floor": 2.3,
+    "confidence": "low",
+    "notes": "No resale % found."
+   },
+   "notes": "Best comfort evidence among luxury-adjacent brands.",
+   "status": "provisional",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "The Row",
+   "line": "main line",
+   "reference_item": "Liisa 80 leather pump",
+   "item_type": "pump (80mm curved heel)",
+   "heel_height_mm": 80,
+   "price_usd": 1090,
+   "price_source": "https://www.mytheresa.com/us/en/women/the-row-liisa-leather-pumps-brown-p01115728",
+   "price_note": "Mytheresa US $1,090 (checked 2026-11-30); brand site not fetched.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "lamb leather upper and lining; leather insole; rubber sole; 80mm",
+   "spec_sheet": {
+    "composition": "upper lamb leather; lining lamb leather; insole leather; sole rubber",
+    "recycled_share": "n/a",
+    "fiber_detail": "lamb",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/the-row-liisa-leather-pumps-brown-p01115728"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Lamb upper and lamb lining with leather insole; tannery unnamed. Rubber outsole.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/the-row-liisa-leather-pumps-brown-p01115728"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner reports found.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "None found."
+   },
+   "red_team": "None found; evidence absent.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "The Row #14 Lyst Index Q3-26 (top 20 every quarter 2025-26); named in TRR 2026 most-searched brands.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "Liisa pump not found on fetched editorial lists (Dune sandal and loafers are the listed icons).",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/shoes/most-iconic-shoes"
+    ],
+    "icon_score": 2,
+    "score": 5.8,
+    "score_if_resale_floor": 4.1,
+    "confidence": "low",
+    "notes": "No heel-specific resale % found; brand shoe resale from flats file (n=2) not reused."
+   },
+   "notes": "Excluded from rankings until comfort or wear evidence exists.",
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true
+  },
+  {
+   "brand": "Sarah Flint",
+   "line": "main line",
+   "reference_item": "Perfect Pump 85, black calf",
+   "item_type": "pump (85mm stiletto)",
+   "heel_height_mm": 85,
+   "price_usd": 495,
+   "price_source": "https://www.sarahflint.com/products/perfect-pump-85-black-calf",
+   "price_note": "Brand US site $495 regular (on sale $371.25, checked 2026-11-30).",
+   "made_in": "Italy",
+   "maker": "unknown Italian factory",
+   "specs": "burnished Italian calf; leather lining and insole; leather sole with full rubber forepart; shaped arch-support insole with 6mm extra padding; wider toe box",
+   "spec_sheet": {
+    "composition": "upper Italian calf; lining leather; insole leather (arch-shaped, 6mm padding); sole leather with rubber forepart",
+    "recycled_share": "n/a",
+    "fiber_detail": "burnished calf",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "padded arch-support leather insole (6mm); rubber forepart on leather sole; shank and counter not disclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.sarahflint.com/products/perfect-pump-85-black-calf"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Italian calf upper, leather lining and insole; tannery unnamed.",
+     "sources": [
+      "https://www.sarahflint.com/products/perfect-pump-85-black-calf"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Brand discloses a shaped arch-support insole with 6mm built-in padding, leather insole and leather sole with rubber forepart; shank, counter and heel-block attachment not disclosed.",
+     "sources": [
+      "https://www.sarahflint.com/products/perfect-pump-85-black-calf"
+     ]
+    },
+    "Comfort and fit": {
+     "score": 4,
+     "basis": "owner_report",
+     "evidence": "513 brand-site reviews averaging 4.66/5; site summary says many call it comfortable and praise the wider toe box. Of 10 displayed reviews, 5 praise comfort, 3 report tightness or pressure, 1 mixed. Brand site is moderated.",
+     "sources": [
+      "https://www.sarahflint.com/products/perfect-pump-85-black-calf"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports found.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "review_sample": {
+    "sources": [
+     "Sarah Flint brand-site reviews (moderated)"
+    ],
+    "n": 513,
+    "defect_mentions": {
+     "tightness/top-of-foot pressure": 3
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Aggregate rating from moderated brand site; only 10 reviews read."
+   },
+   "red_team": "Brand site moderated; frequent sales (25% off at check). No outsourcing issues found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q3-26; no sell-out or most-searched evidence found.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 2.6,
+    "score_if_resale_floor": 2.3,
+    "confidence": "low",
+    "notes": "No resale % found."
+   },
+   "notes": "Comfort-engineered pump at about half the luxury price.",
+   "status": "verified",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "Prada",
+   "line": "main line",
+   "reference_item": "Leather pump 85, pointed toe (black)",
+   "item_type": "pump (85mm stiletto)",
+   "heel_height_mm": 85,
+   "price_usd": 1320,
+   "price_source": "https://www.mytheresa.com/us/en/women/prada-leather-pumps-black-p01094263",
+   "price_note": "Mytheresa US $1,320 (checked 2026-11-30); brand site not fetched.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "leather upper, lining and insole; leather and rubber sole; 85mm; runs slightly large, narrow toe",
+   "spec_sheet": {
+    "composition": "upper leather; lining leather; insole leather; sole leather and rubber",
+    "recycled_share": "n/a",
+    "fiber_detail": "calf (unspecified)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/prada-leather-pumps-black-p01094263"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Leather upper with full leather lining and insole; rubber-faced sole; tannery unnamed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/prada-leather-pumps-black-p01094263"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": 3,
+     "basis": "anecdotal",
+     "evidence": "PurseForum: 3 positive (super comfortable; works for high arches) vs 3 negative (doesn't work for one poster who sees quality decline; ranked second-tier; kept for looks, not comfort).",
+     "sources": [
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-3",
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-6",
+      "https://forum.purseblog.com/threads/the-best-pointed-toe-pumps.901416",
+      "https://forum.purseblog.com/threads/wide-foot-recommendations-for-pointy-shoes.1065498"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "PurseForum comfortable heels p3/p6",
+     "best pointed toe pumps",
+     "wide-foot pointy shoes (2023)"
+    ],
+    "n": 6,
+    "defect_mentions": {
+     "perceived quality decline": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Anecdotal, brand-level."
+   },
+   "red_team": "One PurseForum owner reports perceived quality decline (undated, c.2014). Pump resale weak (~24% of est. retail, asking).",
+   "resale_retention_pct": 24,
+   "resale_source": "TRR Prada pumps, 35 listings: median ~24% of est. retail (asking). https://www.therealreal.com/designers/prada/women/shoes/pumps",
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": 24,
+    "resale_source": "TRR Prada women's pumps, 35 listings with est. retail: median 75.6% off (asking). https://www.therealreal.com/designers/prada/women/shoes/pumps",
+    "resale_level": "brand",
+    "resale_score": 2.0,
+    "demand_evidence": "Prada #1 Lyst Index Q3-26 (+5); antiqued leather pumps lead-listed in WWW spring 2026 It-heels.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.whowhatwear.com/fashion/shopping/luxury/designer-it-heels-spring-2026"
+    ],
+    "demand_score": 10,
+    "icon_evidence": "Prada pointed-toe pumps #7 on TRR top-20 investment heels.",
+    "icon_sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+    ],
+    "icon_score": 5,
+    "score": 5.4,
+    "score_if_resale_floor": 5.4,
+    "confidence": "medium",
+    "notes": ""
+   },
+   "notes": "Highest demand brand, weakest pump resale in sample.",
+   "status": "provisional",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "Gucci",
+   "line": "main line",
+   "reference_item": "Signora 85 Horsebit leather pump",
+   "item_type": "pump (85mm block heel, Horsebit)",
+   "heel_height_mm": 85,
+   "price_usd": 1180,
+   "price_source": "https://www.mytheresa.com/us/en/women/gucci-signora-85-horsebit-leather-pumps-burgundy-p01154786",
+   "price_note": "Mytheresa US $1,180 (checked 2026-11-30); brand site not fetched.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "polished leather upper; leather lining, insole and sole; 85mm block heel; runs slightly large",
+   "spec_sheet": {
+    "composition": "upper leather; lining leather; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "calf (unspecified)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/gucci-signora-85-horsebit-leather-pumps-burgundy-p01154786"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Leather upper with full leather lining, insole and sole; tannery unnamed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/gucci-signora-85-horsebit-leather-pumps-burgundy-p01154786"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "PurseForum: 2 positive brand mentions (a favorite; works for a flat-footed poster), 0 negative; shrunk toward 3 for n=2.",
+     "sources": [
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-3"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "PurseForum comfortable heels p3"
+    ],
+    "n": 2,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Very thin, c.2014."
+   },
+   "red_team": "None found; evidence absent rather than clean.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Gucci #4 Lyst Index Q3-26; Horsebit pumps named in WWW spring 2026 It-heels.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.whowhatwear.com/fashion/shopping/luxury/designer-it-heels-spring-2026"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "Horsebit pumps in WWW 2026 It-heels; not on TRR investment list.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/shopping/luxury/designer-it-heels-spring-2026"
+    ],
+    "icon_score": 5,
+    "score": 6.9,
+    "score_if_resale_floor": 4.7,
+    "confidence": "low",
+    "notes": "No resale % found (TRR page failed)."
+   },
+   "notes": "Comfort rests on two brand-level mentions.",
+   "status": "provisional",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "Bottega Veneta",
+   "line": "main line",
+   "reference_item": "Allegra leather pump",
+   "item_type": "pump (90mm block heel, square toe)",
+   "heel_height_mm": 90,
+   "price_usd": 1200,
+   "price_source": "https://www.mytheresa.com/us/en/women/bottega-veneta-allegra-leather-pumps-white-p01160641",
+   "price_note": "Mytheresa US $1,200 (checked 2026-11-30); BV pump range is small (Allegra, Adut).",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "leather upper and lining; leather insole; leather and rubber sole; 90mm rounded block heel",
+   "spec_sheet": {
+    "composition": "upper leather; lining leather; insole leather; sole leather and rubber",
+    "recycled_share": "n/a",
+    "fiber_detail": "calf (unspecified)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/bottega-veneta-allegra-leather-pumps-white-p01160641"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Leather upper and lining with leather insole; rubber-faced sole; tannery unnamed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/bottega-veneta-allegra-leather-pumps-white-p01160641"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner comfort reports found within budget.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No usable reports found."
+   },
+   "red_team": "None found; evidence absent rather than clean.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Bottega Veneta #11 Lyst Index Q3-26.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "Lido sandal (not a pump) on TRR investment heels; no BV pump on lists.",
+    "icon_sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+    ],
+    "icon_score": 2,
+    "score": 5.2,
+    "score_if_resale_floor": 3.7,
+    "confidence": "low",
+    "notes": "No resale % found."
+   },
+   "notes": "Only the materials criterion is evidenced; excluded from rankings until comfort or wear evidence exists.",
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true
+  },
+  {
+   "brand": "Valentino Garavani",
+   "line": "main line",
+   "reference_item": "Rockstud leather pump 100 (ankle strap)",
+   "item_type": "pump (100mm stiletto, studded ankle strap)",
+   "heel_height_mm": 100,
+   "price_usd": 1190,
+   "price_source": "https://www.mytheresa.com/us/en/women/valentino-garavani-rockstud-leather-pumps-black-p01179761",
+   "price_note": "Mytheresa US $1,190 (checked 2026-11-30).",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "goat leather upper; leather lining, insole and sole; 100mm; narrow toe",
+   "spec_sheet": {
+    "composition": "upper goat leather; lining leather; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "goat",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/valentino-garavani-rockstud-leather-pumps-black-p01179761"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Goat leather upper with full leather lining, insole and sole; tannery unnamed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/valentino-garavani-rockstud-leather-pumps-black-p01179761"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "PurseForum: 2 positive brand mentions (some are comfy; general liking), 0 negative; shrunk toward 3 for n=2.",
+     "sources": [
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-3",
+      "https://forum.purseblog.com/threads/wide-foot-recommendations-for-pointy-shoes.1065498"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "PurseForum comfortable heels p3",
+     "wide-foot pointy shoes (2023)"
+    ],
+    "n": 2,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Thin."
+   },
+   "red_team": "Retailer notes inconsistent toe-cap finish description (platinum vs gold). No QC complaints found.",
+   "resale_retention_pct": 36,
+   "resale_source": "TRR Valentino pumps, 39 listings (29 Rockstud): median ~36% of est. retail (asking). https://www.therealreal.com/designers/valentino/women/shoes/pumps",
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": 36,
+    "resale_source": "TRR Valentino women's pumps, 39 listings with est. retail (29 Rockstud): median ~36% (asking). https://www.therealreal.com/designers/valentino/women/shoes/pumps",
+    "resale_level": "item",
+    "resale_score": 3.47,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q3-26; no sell-out or most-searched evidence found.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Rockstud heels #10 on TRR top-20 investment heels.",
+    "icon_sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+    ],
+    "icon_score": 6,
+    "score": 4.2,
+    "score_if_resale_floor": 4.2,
+    "confidence": "medium",
+    "notes": ""
+   },
+   "notes": "Comfort rests on two brand-level mentions.",
+   "status": "provisional",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "Dior",
+   "line": "main line",
+   "reference_item": "J'Adior slingback pump 100, white embroidered cotton",
+   "item_type": "slingback pump (100mm comma heel)",
+   "heel_height_mm": 100,
+   "price_usd": 1190,
+   "price_source": "https://www.dior.com/en_us/fashion/products/KCP867EFR_S10W",
+   "price_note": "Brand US site $1,190 (checked 2026-11-30). No all-leather J'Adior was found on the US site within budget; the core model's upper is embroidered cotton with lambskin. The kitten-heel J'Adior is the better-known height.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "embroidered cotton and lambskin upper; goatskin lining; leather sole; padded calfskin insole on sibling J'Adior (Millefiori); 100mm comma heel",
+   "spec_sheet": {
+    "composition": "upper cotton and lambskin; lining goatskin; insole padded calfskin (sibling page); sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "cotton upper, lambskin trim, goatskin lining",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.dior.com/en_us/fashion/products/KCP867EFR_S10W",
+     "https://www.dior.com/en_us/fashion/products/KCV368DLN_S900"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Fabric (embroidered cotton) upper with lambskin; goatskin lining; leather sole. Not a leather upper, so scored below the leather pumps.",
+     "sources": [
+      "https://www.dior.com/en_us/fashion/products/KCP867EFR_S10W",
+      "https://www.dior.com/en_us/fashion/products/KCV368DLN_S900"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": 4,
+     "basis": "anecdotal",
+     "evidence": "PurseForum: J'Adior (mostly kitten-heel) 3 positive incl. 2 wide-foot owners citing a roomy toe box, 1 negative; Dior pumps also called most comfortable for a wide upper foot. Sizing called inconsistent.",
+     "sources": [
+      "https://forum.purseblog.com/threads/manolo-blahnik-lurum-vs-jimmy-choo-bing-vs-amina-muaddi-begum.1061621",
+      "https://forum.purseblog.com/threads/wide-foot-recommendations-for-pointy-shoes.1065498",
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-6"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "PurseForum Lurum vs Bing vs Begum (2023)",
+     "wide-foot pointy shoes (2023)",
+     "comfortable heels p6"
+    ],
+    "n": 5,
+    "defect_mentions": {
+     "inconsistent sizing": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Anecdotal; mostly kitten-heel J'Adior."
+   },
+   "red_team": "Fabric upper at $1,190; all-leather version not found on US site. No QC complaints found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Dior #6 Lyst Index Q3-26.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "J'Adior slingback #11 on TRR top-20 investment heels.",
+    "icon_sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+    ],
+    "icon_score": 6,
+    "score": 7.3,
+    "score_if_resale_floor": 4.9,
+    "confidence": "low",
+    "notes": "No resale % found (TRR page failed)."
+   },
+   "notes": "Comfort evidence is mostly for the kitten-heel version.",
+   "status": "provisional",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "Alaïa",
+   "line": "main line",
+   "reference_item": "Leather cone-heel pump 90, black",
+   "item_type": "pump (90mm cone heel)",
+   "heel_height_mm": 90,
+   "price_usd": 1250,
+   "price_source": "https://www.mytheresa.com/us/en/women/alaia-leather-pumps-black-p01159786",
+   "price_note": "Mytheresa US $1,250 (checked 2026-11-30).",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "lamb leather upper; leather lining and insole; leather and rubber sole; 90mm cone heel",
+   "spec_sheet": {
+    "composition": "upper lamb leather; lining leather; insole leather; sole leather and rubber",
+    "recycled_share": "n/a",
+    "fiber_detail": "lamb",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/alaia-leather-pumps-black-p01159786"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Lamb upper with leather lining and insole; tannery unnamed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/alaia-leather-pumps-black-p01159786"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner comfort reports found within budget.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No usable reports found."
+   },
+   "red_team": "None found; evidence absent rather than clean.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q3-26 (main table).",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "No Alaïa pump on fetched lists (ballet flats are the brand's listed icon).",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.9,
+    "score_if_resale_floor": 3.0,
+    "confidence": "low",
+    "notes": "No resale % found."
+   },
+   "notes": "Only the materials criterion is evidenced; excluded from rankings until comfort or wear evidence exists.",
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true
+  },
+  {
+   "brand": "Khaite",
+   "line": "main line",
+   "reference_item": "Colleen leather pump 75",
+   "item_type": "pump (75mm)",
+   "heel_height_mm": 75,
+   "price_usd": 1180,
+   "price_source": "https://www.mytheresa.com/us/en/women/khaite-colleen-leather-pumps-black-p01227038",
+   "price_note": "Mytheresa US $1,180 (checked 2026-11-30). Marlene ($1,080) and Valerie ($990) are 50-55mm.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "leather upper, lining, insole and sole; 75mm; true to size",
+   "spec_sheet": {
+    "composition": "upper leather; lining leather; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "calf (unspecified)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/khaite-colleen-leather-pumps-black-p01227038"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "All-leather upper, lining, insole and sole; tannery unnamed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/khaite-colleen-leather-pumps-black-p01227038"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner comfort reports found within budget.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No usable reports found."
+   },
+   "red_team": "None found; evidence absent rather than clean.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Khaite #20 Lyst Index Q3-26 (new entry).",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "No Khaite pump on fetched lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 4.8,
+    "score_if_resale_floor": 3.5,
+    "confidence": "low",
+    "notes": "No resale % found."
+   },
+   "notes": "Only the materials criterion is evidenced; excluded from rankings until comfort or wear evidence exists.",
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true
+  },
+  {
+   "brand": "Maison Margiela",
+   "line": "main line",
+   "reference_item": "Tabi pump 80, black nappa",
+   "item_type": "pump (80mm cylindrical heel, split toe, ankle strap)",
+   "heel_height_mm": 80,
+   "price_usd": 1220,
+   "price_source": "https://www.maisonmargiela.com/en-us/tabi-pumps-8058260353888.html",
+   "price_note": "Brand US site $1,220 (checked 2026-11-30); Mytheresa US lists Tabi 80 at $1,350.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "nappa upper; calf lining, insole and sole (100% each, brand page); 80mm cylindrical heel; split toe",
+   "spec_sheet": {
+    "composition": "upper 100% nappa leather; lining 100% calf; insole 100% calf; sole 100% calf",
+    "recycled_share": "n/a",
+    "fiber_detail": "nappa (upper), calf (lining)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.maisonmargiela.com/en-us/tabi-pumps-8058260353888.html",
+     "https://www.mytheresa.com/us/en/women/maison-margiela-tabi-80-leather-pumps-black-p01141914"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Brand itemizes 100% nappa upper with 100% calf lining, insole and sole; tannery unnamed.",
+     "sources": [
+      "https://www.maisonmargiela.com/en-us/tabi-pumps-8058260353888.html",
+      "https://www.mytheresa.com/us/en/women/maison-margiela-tabi-80-leather-pumps-black-p01141914"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner comfort reports found within budget.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No usable reports found."
+   },
+   "red_team": "None found; evidence absent rather than clean.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Tabi heels named a 2026 It-heel (WWW spring 2026); not in Lyst top 20.",
+    "demand_sources": [
+     "https://www.whowhatwear.com/fashion/shopping/luxury/designer-it-heels-spring-2026",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "Tabi #2 on WWW most iconic shoes (incl. ballerina pumps) and in WWW 2026 It-heels.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/shoes/most-iconic-shoes",
+     "https://www.whowhatwear.com/fashion/shopping/luxury/designer-it-heels-spring-2026"
+    ],
+    "icon_score": 9,
+    "score": 7.7,
+    "score_if_resale_floor": 5.1,
+    "confidence": "low",
+    "notes": "No resale % found."
+   },
+   "notes": "Only the materials criterion is evidenced; excluded from rankings until comfort or wear evidence exists. One 2014 PurseForum post calls Margiela heels very comfortable (n=1, not scored).",
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true
+  },
+  {
+   "brand": "Miu Miu",
+   "line": "main line",
+   "reference_item": "Leather slingback pump 85 (hand-waxed calf)",
+   "item_type": "slingback pump (85mm)",
+   "heel_height_mm": 85,
+   "price_usd": 1320,
+   "price_source": "https://www.mytheresa.com/us/en/women/miu-miu-leather-slingback-pumps-brown-p01147321",
+   "price_note": "Mytheresa US product page $1,320 (listing showed $1,270; product page used, checked 2026-11-30).",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "hand-waxed distressed calf upper; leather lining, insole and sole; 85mm; side cutouts",
+   "spec_sheet": {
+    "composition": "upper calf leather; lining leather; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "calf (hand-waxed, distressed effect)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/miu-miu-leather-slingback-pumps-brown-p01147321"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Calf upper with full leather lining, insole and sole; tannery unnamed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/miu-miu-leather-slingback-pumps-brown-p01147321"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner comfort reports found within budget.",
+     "sources": []
+    },
+    "Durability": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Brand-level, non-heel evidence flagged: 5 PurseForum owners say Miu Miu shoes hold up well, one wearing 2013 sandals every summer until the leather soles needed replacing after about a decade. No heel- or pump-specific wear reports.",
+     "sources": [
+      "https://forum.purseblog.com/threads/how-miu-miu-shoes-hold-up.974496/"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "PurseForum 'How Miu Miu shoes hold up?'",
+     "PurseForum best pointed toe pumps (2011)"
+    ],
+    "n": 6,
+    "defect_mentions": {
+     "squeaking (heels, 2011)": 1
+    },
+    "long_term_positive": 2,
+    "long_term_negative": 0,
+    "notes": "Durability posts concern sandals and boots, not pumps."
+   },
+   "red_team": "None found; evidence absent rather than clean.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Miu Miu #3 Lyst Index Q3-26; Lyst 2025 year-end names Miu Miu the brand of the year.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://fashionunited.com/news/fashion/2025-trends-according-to-lyst-miu-miu-reigns-labubu-charms-flip-flops-pop/2025121969734"
+    ],
+    "demand_score": 9,
+    "icon_evidence": "Satin ballet flats (not the slingback) on WWW most iconic shoes.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/shoes/most-iconic-shoes"
+    ],
+    "icon_score": 3,
+    "score": 6.8,
+    "score_if_resale_floor": 4.7,
+    "confidence": "low",
+    "notes": "No resale % found."
+   },
+   "notes": "Durability scored from sibling categories only (flagged); comfort unscored (one 2011 post ranks it second-tier and reports squeaking).",
+   "status": "provisional",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "Amina Muaddi",
+   "line": "main line",
+   "reference_item": "Holli 70 leather slingback pump",
+   "item_type": "slingback pump (70mm)",
+   "heel_height_mm": 70,
+   "price_usd": 840,
+   "price_source": "https://www.mytheresa.com/us/en/women/amina-muaddi-holli-70-leather-slingback-pumps-black-p01055002",
+   "price_note": "Mytheresa US $840 (checked 2026-11-30). The martini-heel Begum 70 is $1,315 in leather.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "leather upper, lining and insole; leather and rubber sole; 70mm; runs slightly small",
+   "spec_sheet": {
+    "composition": "upper leather; lining leather; insole leather; sole leather and rubber",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather (unspecified)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/amina-muaddi-holli-70-leather-slingback-pumps-black-p01055002"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "All-leather upper, lining and insole; tannery unnamed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/amina-muaddi-holli-70-leather-slingback-pumps-black-p01055002"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Two owner reports, both positive: a leather Holli buyer finds them quite comfortable and true to size (limited wear); a Begum owner wore them for hours while pregnant (2023). Shrunk toward 3 for n=2.",
+     "sources": [
+      "https://forum.purseblog.com/threads/amina-muaddi.1023357/page-2",
+      "https://forum.purseblog.com/threads/manolo-blahnik-lurum-vs-jimmy-choo-bing-vs-amina-muaddi-begum.1061621"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "PurseForum Amina Muaddi thread p2",
+     "PurseForum Lurum vs Bing vs Begum (2023)"
+    ],
+    "n": 3,
+    "defect_mentions": {
+     "crystal strap breakage (Gilda, second-hand report)": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Anecdotal; one Holli-specific report."
+   },
+   "red_team": "A forum poster relays a YouTuber's Gilda straps breaking after a few wears with crystals detaching (different style, second-hand). Another calls the brand a novelty with better-made alternatives (opinion).",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q3-26; no sell-out or most-searched evidence found.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Begum and Holli not found on fetched editorial lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.9,
+    "score_if_resale_floor": 3.0,
+    "confidence": "low",
+    "notes": "No resale % found."
+   },
+   "notes": "Comfort rests on two positive owner reports.",
+   "status": "provisional",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "Paris Texas",
+   "line": "main line",
+   "reference_item": "Lidia 70 leather slingback pump",
+   "item_type": "slingback pump (70mm)",
+   "heel_height_mm": 70,
+   "price_usd": 795,
+   "price_source": "https://www.mytheresa.com/us/en/women/paris-texas-lidia-70-leather-slingback-pumps-white-p01143866",
+   "price_note": "Mytheresa US $795 (checked 2026-11-30); Lidia patent 105 pump $895.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "leather upper, lining, insole and sole; 70mm",
+   "spec_sheet": {
+    "composition": "upper leather; lining leather; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather (unspecified)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/paris-texas-lidia-70-leather-slingback-pumps-white-p01143866"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "All-leather upper, lining, insole and sole; tannery unnamed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/paris-texas-lidia-70-leather-slingback-pumps-white-p01143866"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner comfort reports found within budget.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No usable reports found."
+   },
+   "red_team": "None found; evidence absent rather than clean.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q3-26; no sell-out or most-searched evidence found.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Not found on fetched editorial lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.9,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found."
+   },
+   "notes": "Only the materials criterion is evidenced; excluded from rankings until comfort or wear evidence exists.",
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true
+  },
+  {
+   "brand": "Loewe",
+   "line": "main line",
+   "reference_item": "Toy leather slingback pump",
+   "item_type": "slingback pump (70mm sculptural heel, square toe)",
+   "heel_height_mm": 70,
+   "price_usd": 1200,
+   "price_source": "https://www.mytheresa.com/us/en/women/loewe-toy-leather-slingback-pumps-black-p01250593",
+   "price_note": "Mytheresa US $1,200 (checked 2026-11-30).",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "leather upper, lining, insole and sole; 70mm sculptural heel",
+   "spec_sheet": {
+    "composition": "upper leather; lining leather; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather (unspecified)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/loewe-toy-leather-slingback-pumps-black-p01250593"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "All-leather upper, lining, insole and sole; tannery unnamed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/loewe-toy-leather-slingback-pumps-black-p01250593"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner comfort reports found within budget.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No usable reports found."
+   },
+   "red_team": "None found; evidence absent rather than clean.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Loewe #17 Lyst Index Q3-26.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "Toy pump not found on fetched lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 5.2,
+    "score_if_resale_floor": 3.7,
+    "confidence": "low",
+    "notes": "No resale % found."
+   },
+   "notes": "Only the materials criterion is evidenced; excluded from rankings until comfort or wear evidence exists. Coveteur (Nov 2025) rated the sibling Onda T-bar pump 7/10: feet fine for an evening but straps cut the ankles (n=1, not scored).",
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true
+  },
+  {
+   "brand": "Hermès",
+   "line": "main line",
+   "reference_item": "Nicoletta 70 pump",
+   "item_type": "pump (70mm)",
+   "heel_height_mm": 70,
+   "price_usd": 1500,
+   "price_source": "https://www.hermes.com/us/en/category/women/shoes/pumps/",
+   "price_note": "Brand US pumps category lists Nicoletta 70 at $1,500 (checked 2026-11-30); product page failed to load, so materials are unverified.",
+   "made_in": "unknown",
+   "maker": "unknown",
+   "specs": "materials not retrieved",
+   "spec_sheet": {
+    "composition": "unknown",
+    "recycled_share": "n/a",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "unknown",
+    "construction": "unknown",
+    "disclosure": 0,
+    "sources": [
+     "https://www.hermes.com/us/en/category/women/shoes/pumps/"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": null,
+     "basis": null,
+     "evidence": "Product page failed to load; composition unknown.",
+     "sources": []
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner comfort reports found within budget.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No usable reports found."
+   },
+   "red_team": "Not assessed; product page unreachable. One 2023 PurseForum poster advises sizing well up in Hermès pointy pumps.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Hermès not in Lyst top 20; Oran sandal was Fashionphile's most-shopped shoe in 2026 (brand-level, not pumps).",
+    "demand_sources": [
+     "https://www.fashionphile.com/blogs/academy/2026-resale-report",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 6,
+    "icon_evidence": "Heeled Oran sandal #3 on TRR investment heels; no Hermès pump on lists.",
+    "icon_sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+    ],
+    "icon_score": 2,
+    "score": 4.5,
+    "score_if_resale_floor": 3.4,
+    "confidence": "low",
+    "notes": "No resale % found."
+   },
+   "notes": "Materials could not be retrieved (product pages failed); insufficient evidence.",
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true
+  },
+  {
+   "brand": "Aeyde",
+   "line": "main line",
+   "reference_item": "Corinne leather kitten-heel pump",
+   "item_type": "pump (35mm kitten heel)",
+   "heel_height_mm": 35,
+   "price_usd": 405,
+   "price_source": "https://www.mytheresa.com/us/en/women/aeyde-corinne-leather-pumps-black-p01250851",
+   "price_note": "Mytheresa US $405 (checked 2026-11-30). Aeyde's pump range is low-heeled (Helia 35mm, EUR 345 on brand site); no 70-100mm leather pump found.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "leather upper, lining, insole and sole; 35mm; runs slightly large",
+   "spec_sheet": {
+    "composition": "upper leather; lining leather; insole leather; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather (unspecified); brand's Helia lists nappa upper and cross-breed lamb lining",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Italy (family-run factories per brand)",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/aeyde-corinne-leather-pumps-black-p01250851",
+     "https://www.aeyde.com/products/helia-black-nappa"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "All-leather upper, lining, insole and sole; tannery unnamed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/aeyde-corinne-leather-pumps-black-p01250851"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner reports found; brand site shows no reviews.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "None found."
+   },
+   "red_team": "None found; evidence absent.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q3-26; no sell-out or most-searched evidence found.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Not found on fetched lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found."
+   },
+   "notes": "Low heel; excluded from rankings until comfort or wear evidence exists.",
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true
+  },
+  {
+   "brand": "Larroudé",
+   "line": "main line",
+   "reference_item": "Ines pump, black leather",
+   "item_type": "pump (about 65mm stiletto, ankle strap)",
+   "heel_height_mm": 65,
+   "price_usd": 350,
+   "price_source": "https://larroude.com/products/black-ines-pump-leather",
+   "price_note": "Brand US site $350 regular ($140 on sale, checked 2026-11-30). Heel listed as 2.5 in (about 64mm).",
+   "made_in": "Brazil (handmade in company factory, Sapiranga)",
+   "maker": "unknown",
+   "specs": "box leather upper; leather sole; memory-foam cushioned insole; lining not stated; adjustable ankle strap",
+   "spec_sheet": {
+    "composition": "upper box leather; lining not stated; insole memory-foam cushion; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "box leather",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Brazil",
+    "construction": "memory-foam insole cushion; leather sole; own factory in Sapiranga",
+    "disclosure": 2,
+    "sources": [
+     "https://larroude.com/products/black-ines-pump-leather"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Box leather upper and leather sole; lining not stated.",
+     "sources": [
+      "https://larroude.com/products/black-ines-pump-leather"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Brand discloses a leather sole and memory-foam insole cushion, made in its own Brazilian factory; shank, counter and heel attachment undisclosed. A foam cushion is closer to the anchor's add-on padding than a built-in footbed.",
+     "sources": [
+      "https://larroude.com/products/black-ines-pump-leather"
+     ]
+    },
+    "Comfort and fit": {
+     "score": 4,
+     "basis": "owner_report",
+     "evidence": "Brand site: 119 reviews averaging 4.9/5 (moderated); the 5 displayed all praise comfort or make. Shrunk from 4.5 because the platform is the brand's own and only 5 reviews were read.",
+     "sources": [
+      "https://larroude.com/products/black-ines-pump-leather"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No independent QC evidence; one moderated review calls them exceptionally well made.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "review_sample": {
+    "sources": [
+     "Larroudé brand-site reviews (moderated)"
+    ],
+    "n": 119,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Aggregate only; moderated source."
+   },
+   "red_team": "Brand site moderated; deep discounting (60% off at check). Made in Brazil.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q3-26; no sell-out or most-searched evidence found. Deep markdowns on brand site.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://larroude.com/products/black-ines-pump-leather"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Ines not found on fetched lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found."
+   },
+   "notes": "Contemporary tier; ankle strap aids fit.",
+   "status": "verified",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "Sam Edelman",
+   "line": "main line",
+   "reference_item": "Hazel pointed-toe pump (leather colorways)",
+   "item_type": "pump (95mm stiletto)",
+   "heel_height_mm": 95,
+   "price_usd": 149.95,
+   "price_source": "https://www.zappos.com/p/womens-sam-edelman-hazel-amber-gold-plated/product/8787889/color/1143100",
+   "price_note": "Zappos $149.95 (checked 2026-11-30); brand site blocked automated access. Heel 3.75 in (about 95mm).",
+   "made_in": "China",
+   "maker": "unknown",
+   "specs": "leather, man-made or textile upper by colorway; synthetic insole with padded sock; leather outsole with synthetic heel tap; 3.75in; 7 oz",
+   "spec_sheet": {
+    "composition": "upper leather (some colorways man-made or textile); lining not stated; insole synthetic with padded sock; outsole leather; heel tap synthetic",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather (unspecified)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "China",
+    "construction": "synthetic insole with padded sock lining; leather outsole; synthetic top lift",
+    "disclosure": 2,
+    "sources": [
+     "https://www.zappos.com/p/womens-sam-edelman-hazel-amber-gold-plated/product/8787889/color/1143100"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Leather upper in leather colorways, but insole synthetic and lining unstated; several colorways are man-made.",
+     "sources": [
+      "https://www.zappos.com/p/womens-sam-edelman-hazel-amber-gold-plated/product/8787889/color/1143100"
+     ]
+    },
+    "Construction": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Retailer lists a synthetic insole with padded sock, leather outsole and synthetic heel tap: a standard cemented build with leather sole, below anchor 3 on the synthetic insole.",
+     "sources": [
+      "https://www.zappos.com/p/womens-sam-edelman-hazel-amber-gold-plated/product/8787889/color/1143100"
+     ]
+    },
+    "Comfort and fit": {
+     "score": 4,
+     "basis": "owner_report",
+     "evidence": "Zappos: 2,183 reviews, 86% 4-5 stars and 7% 1-2 stars; fit survey 78% true to size, 93% true to width. All 11 most-helpful reviews praise comfort, incl. wide-footed owners and full nights at weddings; one compares the pitch to Manolo.",
+     "sources": [
+      "https://www.zappos.com/product/review/8787889"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear evidence read (most-helpful reviews are first impressions).",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No defect tally taken.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "review_sample": {
+    "sources": [
+     "Zappos Hazel reviews (aggregate + 11 most-helpful, 2016-2020)"
+    ],
+    "n": 2183,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Aggregate star and fit data; text read for 11 reviews only."
+   },
+   "red_team": "Made in China; synthetic insole; materials vary by colorway. Very high review volume indicates mass-market demand.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q3-26; no sell-out or most-searched evidence found. 2,183 Zappos reviews indicate high sales volume.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.zappos.com/product/review/8787889"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Not found on fetched lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 3.5,
+    "score_if_resale_floor": 2.9,
+    "confidence": "low",
+    "notes": "No resale % found; likely negligible."
+   },
+   "notes": "Value benchmark: comfort reports rival luxury pumps at about a sixth of the price.",
+   "status": "verified",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "Steve Madden",
+   "line": "main line",
+   "reference_item": "Noir leather pointed-toe stiletto pump",
+   "item_type": "pump (stiletto, height not retrieved)",
+   "heel_height_mm": null,
+   "price_usd": 109.95,
+   "price_source": "https://www.zappos.com/search?term=womens+steve+madden+vala+pumps",
+   "price_note": "Zappos lists Noir (white leather) at MSRP $109.95 (checked 2026-11-30). The earlier core Vala pump appears discontinued and is 100% synthetic upper and lining with a rubber sole (Selfridges); Noir is the current leather equivalent.",
+   "made_in": "unknown",
+   "maker": "unknown",
+   "specs": "leather upper (per retailer names); lining, insole and sole not retrieved",
+   "spec_sheet": {
+    "composition": "upper leather; lining, insole, sole unknown",
+    "recycled_share": "n/a",
+    "fiber_detail": "leather (unspecified)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "unknown",
+    "construction": "unknown",
+    "disclosure": 1,
+    "sources": [
+     "https://www.zappos.com/search?term=womens+steve+madden+vala+pumps",
+     "https://www.dillards.com/brand/Steve+Madden/shoes-women-shoes-heels/shoe-silhouette_pump",
+     "https://www.selfridges.com/GB/en/product/steve-madden-vala-pointed-toe-patent-faux-leather-courts_R03829475/"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Retailers name a leather upper; lining and insole undisclosed. The discontinued Vala sibling is fully synthetic.",
+     "sources": [
+      "https://www.dillards.com/brand/Steve+Madden/shoes-women-shoes-heels/shoe-silhouette_pump",
+      "https://www.selfridges.com/GB/en/product/steve-madden-vala-pointed-toe-patent-faux-leather-courts_R03829475/"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Dillard's: Noir leather pump 3.7/5 from 54 reviews. Zappos Vala sibling: 51 reviews, 70% 4-5 stars, 14% 1-2 stars, only 52% say true to size.",
+     "sources": [
+      "https://www.dillards.com/brand/Steve+Madden/shoes-women-shoes-heels/shoe-silhouette_pump",
+      "https://www.zappos.com/product/review/9248193"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No wear reports read.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No defect tally taken.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "Dillard's Noir rating",
+     "Zappos Vala reviews (aggregate)"
+    ],
+    "n": 105,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Aggregate star ratings only; Vala is a sibling."
+   },
+   "red_team": "Vala (long-running core pump) is synthetic upper and lining with rubber sole; materials disclosure poor across the range.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q3-26; no sell-out or most-searched evidence found.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Not found on fetched lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.9,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found; negligible."
+   },
+   "notes": "Price-floor comparator.",
+   "status": "provisional",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "Schutz",
+   "line": "main line",
+   "reference_item": "Lou pump (suede/nubuck)",
+   "item_type": "pump (about 100mm stiletto)",
+   "heel_height_mm": 100,
+   "price_usd": 148,
+   "price_source": "https://www.zappos.com/p/womens-schutz-lou/product/9357512",
+   "price_note": "Zappos $148 (checked 2026-11-30); brand site lists Lou Nappa at $138 regular. Heel 3.9 in (about 100mm).",
+   "made_in": "Brazil",
+   "maker": "unknown",
+   "specs": "suede/nubuck upper; leather lining; lightly padded leather footbed; leather outsole",
+   "spec_sheet": {
+    "composition": "upper suede/nubuck; lining leather; insole lightly padded leather footbed; sole leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "suede/nubuck",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Brazil",
+    "construction": "lightly padded leather footbed; leather outsole",
+    "disclosure": 2,
+    "sources": [
+     "https://www.zappos.com/p/womens-schutz-lou/product/9357512",
+     "https://schutz-shoes.com/collections/co/products/lou-nappa-leather-pump-f22-heel-height-high-s2080300010123"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Suede upper with leather lining, padded leather footbed and leather outsole; tannery unnamed.",
+     "sources": [
+      "https://www.zappos.com/p/womens-schutz-lou/product/9357512"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Retailer discloses a lightly padded leather footbed and leather outsole; shank, counter and heel attachment undisclosed.",
+     "sources": [
+      "https://www.zappos.com/p/womens-schutz-lou/product/9357512"
+     ]
+    },
+    "Comfort and fit": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Zappos: 38 reviews, 68% 4-5 stars, 18% 1-2 stars; of 23 page-1 comfort ratings 14 positive, 7 negative; heel slip is the main complaint. Fit survey 83% true to size.",
+     "sources": [
+      "https://zappos.com/product/review/9357512"
+     ]
+    },
+    "Durability": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Four reviewers describe repeat or long wear; one reports suede looking worn and shiny.",
+     "sources": [
+      "https://zappos.com/product/review/9357512"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 2.5,
+     "basis": "owner_report",
+     "evidence": "3 of 25 page-1 reviews report arrival defects: toe-box peeling on a new pair and toe scuffs.",
+     "sources": [
+      "https://zappos.com/product/review/9357512"
+     ]
+    }
+   },
+   "gates_applied": [],
+   "review_sample": {
+    "sources": [
+     "Zappos Lou reviews page 1 (25 of 38)"
+    ],
+    "n": 25,
+    "defect_mentions": {
+     "arrival peeling/scuffs": 3,
+     "suede wear": 1,
+     "heel slip": 2
+    },
+    "long_term_positive": 4,
+    "long_term_negative": 1,
+    "notes": "n just above 20 for page 1."
+   },
+   "red_team": "Arrival-defect rate (3 of 25) is the highest observed in the set. Made in Brazil.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q3-26; no sell-out or most-searched evidence found.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Not found on fetched lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.9,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found."
+   },
+   "notes": "Contemporary tier.",
+   "status": "verified",
+   "insufficient_evidence": false
+  },
+  {
+   "brand": "Reformation",
+   "line": "main line",
+   "reference_item": "Inez pump (embossed leather)",
+   "item_type": "pump (38mm block heel, high vamp)",
+   "heel_height_mm": 38,
+   "price_usd": 298,
+   "price_source": "https://www.thereformation.com/products/inez-pump/1318902.html",
+   "price_note": "Brand US site $298 (checked 2026-11-30). Heel 1.5 in, well below the 70-100mm band; Inez High Pump is 3 in at $348 (https://www.thereformation.com/products/inez-high-pump/1319512.html).",
+   "made_in": "Brazil (latest production run, per brand)",
+   "maker": "unknown",
+   "specs": "soft leather with faux-eel embossed finish; lining, insole and sole not itemized; 1.5in block heel",
+   "spec_sheet": {
+    "composition": "upper leather, faux-eel embossed; other components not itemized",
+    "recycled_share": "n/a",
+    "fiber_detail": "embossed leather (traceable sourcing claimed)",
+    "mill": "unknown",
+    "weight_spec": "n/a",
+    "made_in": "Brazil",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.thereformation.com/products/inez-pump/1318902.html"
+    ]
+   },
+   "criteria": {
+    "Upper and lining leather": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Embossed leather upper (embossing usually means a corrected surface); lining and insole not itemized.",
+     "sources": [
+      "https://www.thereformation.com/products/inez-pump/1318902.html"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Undisclosed.",
+     "sources": []
+    },
+    "Comfort and fit": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Zoe Report (Mar 2026): three editors found Inez styles comfortable to walk in after some break-in; the low heel helps. Coveteur (Nov 2025) scored the sibling Noreen slingback 7/10, with pinky-toe blisters.",
+     "sources": [
+      "https://www.thezoereport.com/fashion/reformation-inez-high-vamp-pump-review",
+      "https://coveteur.com/best-comfortable-heels"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only weeks of wear reported.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC evidence.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Construction undisclosed -> null"
+   ],
+   "review_sample": {
+    "sources": [
+     "The Zoe Report editors (2026)",
+     "Coveteur (2025, sibling)"
+    ],
+    "n": 4,
+    "defect_mentions": {
+     "toe rubbing/blisters": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Editorial tests, short wear."
+   },
+   "red_team": "Brand site shows no customer reviews. Origin varies by production run.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "WWW article titles report Hailey Bieber repeatedly wearing Inez and editors putting it on spring wishlists (titles from search results; articles not fetched). Not in Lyst top 20.",
+    "demand_sources": [
+     "https://www.whowhatwear.com/fashion/celebrity-style/reformation-inez-pumps-hailey-bieber"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Two WWW features by title (celebrity trend, editors' wishlist); not on investment lists.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/shopping/reformation-inez-pump"
+    ],
+    "icon_score": 4,
+    "score": 4.6,
+    "score_if_resale_floor": 3.5,
+    "confidence": "low",
+    "notes": "No resale % found."
+   },
+   "notes": "Low heel; not directly comparable to 85mm pumps.",
+   "status": "provisional",
+   "insufficient_evidence": false
+  }
+ ],
+ "suggested_additions": [],
+ "notes": "Heels rubric (Shoes split). Reference = core leather pump 70-100mm where offered; heel_height_mm recorded per brand. Brunello Cucinelli skipped: Mytheresa US pumps are Monili-embellished except one suede slingback of unstated height (https://www.mytheresa.com/us/en/women/designers/brunello-cucinelli/shoes/pumps). Step 7 calibration (Loro Piana/Cucinelli) not applicable to heels. Comfort scores from n<6 are shrunk toward 3. Construction is null where only component materials are published; scored only where the brand or retailer discloses build details beyond materials (padding, insole build). TRR resale figures are asking prices against TRR's estimated retail, which often lags current retail."
+}

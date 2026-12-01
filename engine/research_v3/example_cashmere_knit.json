@@ -1,0 +1,301 @@
+{
+ "category": "cashmere_knit",
+ "brands": [
+  {
+   "brand": "Loro Piana",
+   "pieces": [
+    {
+     "name": "Parksville Crewneck, Baby Cashmere (FAM9054)",
+     "piece_no": 1,
+     "why_core": "Locked v2 reference sweater for the house (plain long-sleeve cashmere in the core line); kept as piece 1 unchanged.",
+     "item_type": "crewneck",
+     "price_usd": 2250,
+     "price_source": "https://us.loropiana.com/en/woman/knitwear/parksville-crewneck-FAM9054_100B.html",
+     "spec_sheet": {
+      "composition": "100% baby cashmere",
+      "fiber_detail": "Baby cashmere from undercoat of young Capra hircus (brand page); ~13.5 micron cited for LP baby cashmere by Gentleman's Gazette (secondary, not item-specific); staple not stated",
+      "mill": "Loro Piana in-house supply chain (brand is a fiber/yarn house); spinner for this item not named on page",
+      "made_in": "Italy (brand page)",
+      "construction": "Set-in sleeves; ribbed trims; Gentleman's Gazette says LP knit panels are knit separately and assembled with flat seams",
+      "garment_weight_g": null,
+      "weight_descriptor": null,
+      "ply": null,
+      "gauge": null,
+      "weight_spec_v2": "unknown (gauge and ply not stated)",
+      "disclosure": 3,
+      "sources": [
+       "https://us.loropiana.com/en/woman/knitwear/parksville-crewneck-FAM9054_100B.html",
+       "https://www.gentlemansgazette.com/loro-piana-cashmere-review/",
+       "https://lr.in.psf.lt/r/malefashionadvice/comments/15foro7/i_spent_2615_on_cashmere_sweaters_and_here_is"
+      ]
+     },
+     "criteria": {
+      "Fiber": {
+       "score": 5,
+       "basis": "spec",
+       "evidence": "Page states 100% baby cashmere from young goats' undercoat; GG reports LP baby cashmere around 13.5 micron with Mongolian sourcing under LP's own supply chain. A Reddit comparison also cites 13.5 micron baby cashmere and notes fewer flyaways than Quince/Naadam, though similar softness.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/knitwear/parksville-crewneck-FAM9054_100B.html",
+        "https://www.gentlemansgazette.com/loro-piana-cashmere-review/",
+        "https://lr.in.psf.lt/r/malefashionadvice/comments/15foro7/i_spent_2615_on_cashmere_sweaters_and_here_is"
+       ]
+      },
+      "Yarn and knit": {
+       "score": 4,
+       "basis": "proxy",
+       "evidence": "GG describes panels knit separately then joined with smooth seams and dense multi-ply ribbing. Ply and gauge of this item not stated, so not a 5.",
+       "sources": [
+        "https://www.gentlemansgazette.com/loro-piana-cashmere-review/",
+        "https://us.loropiana.com/en/woman/knitwear/parksville-crewneck-FAM9054_100B.html"
+       ],
+       "proxy": "specialist construction review (Gentleman's Gazette) describing panel knitting, flat seams and multi-ply ribbing; item ply/gauge unpublished"
+      },
+      "Durability": {
+       "score": 4,
+       "basis": "anecdotal",
+       "evidence": "GG author finds LP pure cashmere pills less than cheaper alternatives though friction areas still pill; a reader reports rollnecks keeping shape with little pilling.",
+       "sources": [
+        "https://www.gentlemansgazette.com/loro-piana-cashmere-review/",
+        "https://lr.in.psf.lt/r/malefashionadvice/comments/15foro7/i_spent_2615_on_cashmere_sweaters_and_here_is"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 4,
+       "basis": "anecdotal",
+       "evidence": "GG praises seam finishing but notes buttonholes are not as neat as handmade; no QC complaint pattern found.",
+       "sources": [
+        "https://www.gentlemansgazette.com/loro-piana-cashmere-review/"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Gentleman's Gazette (specialist, recorded as expert review)",
+       "Reddit r/malefashionadvice comparison post and comments"
+      ],
+      "n": 2,
+      "defect_mentions": {
+       "pilling": 1,
+       "holes": 0,
+       "stretching": 0,
+       "shrinkage": 0
+      },
+      "defect_rates": {
+       "pilling": "1/2",
+       "holes": "0/2",
+       "stretching": "0/2",
+       "shrinkage": "0/2"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Owner sample is tiny (2 owners, no stated durations of 6+ months). GG notes friction-area pilling. No retailer reviews exist for LP knit (brand and NAP do not host reviews); resale condition notes not reachable (The RealReal fetch blocked). Durability and finishing are anecdotal."
+     },
+     "guidance": {
+      "weight_or_warmth": "Light (brand: extremely lightweight)",
+      "softness_itch": "Baby cashmere about 13.5 micron; a comparison found it similar in softness to cheaper brands with fewer flyaways",
+      "pilling": "Pills less than cheaper cashmere but friction areas still pill",
+      "fit_notes": "Regular fit, wide crewneck; model 5'10\" wears IT S",
+      "care": "Hand wash every 4-5 wears with cashmere soap, dry flat between towels; do not wear two days running",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": "us.loropiana.com: free returns within 30 days (holiday orders until Jan 15)",
+      "caveat": "Delicate: the brand asks you to rest it between wears",
+      "sources": [
+       "https://us.loropiana.com/en/woman/knitwear/parksville-crewneck-FAM9054_100B.html",
+       "https://www.gentlemansgazette.com/loro-piana-cashmere-review/",
+       "https://lr.in.psf.lt/r/malefashionadvice/comments/15foro7/i_spent_2615_on_cashmere_sweaters_and_here_is"
+      ]
+     },
+     "sources": [
+      "https://lr.in.psf.lt/r/malefashionadvice/comments/15foro7/i_spent_2615_on_cashmere_sweaters_and_here_is",
+      "https://us.loropiana.com/en/woman/knitwear/parksville-crewneck-FAM9054_100B.html",
+      "https://www.gentlemansgazette.com/loro-piana-cashmere-review/"
+     ],
+     "evidenced_weight_pct": 100,
+     "quality_score_0_5": 4.35,
+     "v2_quality_provisional_10": 8.7,
+     "rule_flags": [],
+     "scores_copied_from": "research/cashmere_knit.json or research/additions/cashmere_knit.json (unchanged)",
+     "rankable": true,
+     "evidence_flag": null
+    },
+    {
+     "name": "Parksville Turtleneck, Baby Cashmere (FRW1173; also FAM9052)",
+     "piece_no": 2,
+     "why_core": "Turtleneck version of the reference Parksville line in the same baby cashmere; sold under several item codes and colours (FAM9052 family listed across travel and knitwear pages), so a carried-over style.",
+     "price_usd": 2250,
+     "price_source": "https://us.loropiana.com/en/woman/knitwear/parksville-turtleneck-FRW1173_W000.html (checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "100% baby cashmere",
+      "fiber_detail": "Baby cashmere; ~13.5 micron cited for LP baby cashmere by Gentleman's Gazette (brand-level, secondary)",
+      "mill": "Loro Piana in-house (recorded only)",
+      "made_in": "Italy",
+      "construction": "Set-in sleeves; ribbed collar, cuffs and hem; regular, relaxed cut. Fully fashioned/linking not stated.",
+      "garment_weight_g": null,
+      "weight_descriptor": "lightweight (brand: fluffy, airy)",
+      "ply": null,
+      "gauge": null,
+      "disclosure": 3,
+      "sources": [
+       "https://us.loropiana.com/en/woman/knitwear/parksville-turtleneck-FRW1173_W000.html"
+      ]
+     },
+     "criteria": {
+      "Fiber": {
+       "score": 5,
+       "basis": "spec",
+       "evidence": "100% baby cashmere on the brand page; same fibre grade and basis as piece 1 (brand-level ~13.5 micron from a specialist review).",
+       "sources": [
+        "https://us.loropiana.com/en/woman/knitwear/parksville-turtleneck-FRW1173_W000.html",
+        "https://www.gentlemansgazette.com/loro-piana-cashmere-review/"
+       ]
+      },
+      "Yarn and knit": {
+       "score": 4,
+       "basis": "proxy",
+       "evidence": "Same Parksville knit as piece 1; specialist review describes LP knit panels joined with flat seams and dense ribbing (brand-level). Ply and gauge unpublished.",
+       "sources": [
+        "https://www.gentlemansgazette.com/loro-piana-cashmere-review/",
+        "https://us.loropiana.com/en/woman/knitwear/parksville-turtleneck-FRW1173_W000.html"
+       ]
+      },
+      "Durability": {
+       "score": 4,
+       "basis": "anecdotal",
+       "evidence": "A reader in the comparison thread reports LP rollnecks keeping shape with little pilling; specialist notes friction-area pilling on LP cashmere. n=2, raw (not shrunk).",
+       "sources": [
+        "https://lr.in.psf.lt/r/malefashionadvice/comments/15foro7/i_spent_2615_on_cashmere_sweaters_and_here_is",
+        "https://www.gentlemansgazette.com/loro-piana-cashmere-review/"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC or finishing reports found for this piece. Brand-site rating 5/5 shows no review count, so not counted.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Reddit comparison thread (rollneck owner)",
+       "Gentleman's Gazette"
+      ],
+      "n": 2,
+      "defect_mentions": {
+       "pilling": 1,
+       "holes": 0,
+       "stretching": 0
+      },
+      "defect_rates": {
+       "pilling": "1/2",
+       "holes": "0/2",
+       "stretching": "0/2"
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0,
+      "notes": "Pilling mention is the specialist's friction-area note (brand-level)."
+     },
+     "guidance": {
+      "weight_or_warmth": "Light; brand calls it airy and lightweight",
+      "softness_itch": "Baby cashmere, among the finest in the set",
+      "pilling": "Pills at friction points like all cashmere, less than cheaper cashmere (brand-level)",
+      "fit_notes": "Regular, relaxed cut; Italian sizes 36-52",
+      "care": "Rest a day between wears; hand wash after 4-5 wears with cashmere soap, dry flat between towels; store folded with cedar",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": "us.loropiana.com: free returns within 30 days (holiday orders until Jan 15)",
+      "caveat": "Very fine and delicate: the brand itself asks you not to wear it two days running",
+      "sources": [
+       "https://us.loropiana.com/en/woman/knitwear/parksville-turtleneck-FRW1173_W000.html"
+      ]
+     },
+     "sources": [
+      "https://lr.in.psf.lt/r/malefashionadvice/comments/15foro7/i_spent_2615_on_cashmere_sweaters_and_here_is",
+      "https://us.loropiana.com/en/woman/knitwear/parksville-turtleneck-FRW1173_W000.html",
+      "https://www.gentlemansgazette.com/loro-piana-cashmere-review/"
+     ],
+     "evidenced_weight_pct": 85,
+     "quality_score_0_5": 4.41,
+     "evidence_flag": null,
+     "rankable": true,
+     "rule_flags": []
+    }
+   ],
+   "brand_quality_score_0_5": 4.38,
+   "piece_spread": 0.06,
+   "pieces_in_mean": 2,
+   "brand_quality_note": "Both pieces share the Parksville baby-cashmere line and score alike; the turtleneck gains a little because the one rollneck owner report is about this style. Still rests on one specialist review plus Reddit.",
+   "desirability": {
+    "brand": "Loro Piana",
+    "resale_score": 3.6,
+    "demand_score": 5.5,
+    "insider_score": 10,
+    "fullprice_score": 7,
+    "taste_score": 10,
+    "momentum": 4,
+    "staying_power": 7,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": false,
+    "score": 6.83,
+    "score_excl_resale_normalized": 7.9,
+    "evidence": {
+     "resale": {
+      "note": "37% of retail; TRR 13 sweaters, asking vs est. retail 21-62%, median about 37%; one Parksville at 62%.",
+      "sources": [
+       "/home/claude/w/research/desirability.json"
+      ]
+     },
+     "demand": {
+      "note": "No Lyst presence; LVMH fashion -5% organic Q3-26 (LP not broken out); LP opened a new knitwear centre in 2026 (capacity investment). Deep TRR supply.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+       "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+       "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+       "https://fashionunited.com/news/business/lvmh-q3-organic-revenue-growth-slows-amid-china-downturn/2026101375147"
+      ]
+     },
+     "insider": {
+      "note": "Defining name for cashmere in Luxury Columnist, Luxe Digital, Bloomberg Linea, Fortune, TRR, SCMP.",
+      "sources": [
+       "https://luxurycolumnist.com/quiet-luxury-brands/",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+       "https://bloomberglinea.com/estilo-de-vida/de-loro-piana-a-the-row-10-marcas-de-lujo-silencioso-que-dominan-en-2026/",
+       "https://fortune.com/2023/07/24/stealth-wealth-clothing-succession",
+       "https://resources.therealreal.com/quiet-luxury-brands-to-know/",
+       "https://www.scmp.com/magazines/style/fashion/trends/article/3281717/how-build-wardrobe-classic-timeless-essentials-women-covet-brunello-cucinelli-loro-piana-and-row"
+      ]
+     },
+     "fullprice": {
+      "note": "No Outnet or Mytheresa sale presence; Woodbury Common outlet store exists. Brand-level.",
+      "sources": [
+       "https://www.theoutnet.com/en-us/designers",
+       "https://www.mytheresa.com/us/en/women/sale",
+       "https://www.premiumoutlets.com/outlet/woodbury-common/stores"
+      ]
+     },
+     "taste": {
+      "note": "Plain baby-cashmere crew; no external branding.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Cashmere house for a century; resale only mid-30s.",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "copied_from": "research/desirability_8b/cashmere_knit.json (unchanged)"
+   },
+   "red_team": "No made-in ambiguity on page. GG notes older LP cashmere felt less soft than current pieces, suggesting finishing has shifted toward softness; no evidence of outsourced knitting found. Page asks owners not to wear two days running and to hand wash with LP soap, implying a delicate baby-cashmere hand.",
+   "positive_evidence": [
+    "Baby cashmere disclosed on both pieces",
+    "Rollneck owner reports shape kept and little pilling"
+   ],
+   "confidence": "medium",
+   "status": "ranked"
+  }
+ ]
+}

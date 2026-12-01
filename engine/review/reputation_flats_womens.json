@@ -1,0 +1,570 @@
+{
+ "_meta": {
+  "reviewer": "blind market-reputation gate, women's lens",
+  "date": "2026-12-01",
+  "search_calls_used": 20,
+  "notes": "Tiers on women's editor and women's forum consensus; cobbler/build used only as notes and downgrades. Owner samples are small (TPF threads n<15); treat confidence accordingly. Ballet flats tier Ferragamo/Repetto partly on this buyer (support matters at 70)."
+ },
+ "loafers": {
+  "brands": {
+   "Hermès": {
+    "tier": "top",
+    "reason": "Paris/Royal loafers and the Oran (loafer-form slide, since 1997) are a women's reference; owner review praises quality, calls Oran a classic that won't date.",
+    "build_note": "Box calf, stiff break-in, no arch support; Oran sole wear/resole not documented in sources.",
+    "sources": [
+     "https://glamourandgains.com/hermes-oran-sandals-review/",
+     "https://www.pursebop.com/luxury-loafers-that-fit-your-life-and-your-feet"
+    ],
+    "confidence": "medium"
+   },
+   "Gucci": {
+    "tier": "top",
+    "reason": "Horsebit (1953, Met collection) is the original women's designer loafer; editors call Jordaan the OG designer loafer; Princetown/Horsebit mule owners report years of wear.",
+    "build_note": "Leather soles wear fast; owners advise rubber half soles; some Brixton pairs worn out in ~6 months, others pristine; fit varies pair to pair. Real but typical fashion-loafer flaws.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-loafers",
+     "https://www.net-a-porter.com/en-sg/porter/article-74d7d8988c53bb6b/fashion/fashion-memo/best-loafers-for-women",
+     "https://marieclaire.com/fashion/gucci-horsebit-loafer-review",
+     "https://forum.purseblog.com/threads/gucci-loafers-advice-needed-brixton-vs-jordaan.961622/page-3",
+     "https://forum.purseblog.com/threads/gucci-princetown-mules-with-and-without-fur-does-anyone-have.935337/page-90",
+     "https://whowhatwear.com/fashion/shoes/designer-flat-shoes"
+    ],
+    "confidence": "high"
+   },
+   "Tod's": {
+    "tier": "top",
+    "reason": "Gommino driver and logo-free penny are the women's everyday-loafer benchmark; PurseForum owners call them comfortable and durable; recommended for classic logo-free penny.",
+    "build_note": "Pebble rubber sole not conventionally resolable; one press anecdote of leather disintegrating in storage (n=1, not a pattern). Benchmark for drivers more than dress loafers.",
+    "sources": [
+     "https://forum.purseblog.com/threads/help-repetto-chanel-tods-or-french-sole-flats.788680/page-2",
+     "https://forum.purseblog.com/threads/which-high-end-shoe-brands-make-womens-penny-loafers.1048489",
+     "https://www.net-a-porter.com/en-sg/porter/article-74d7d8988c53bb6b/fashion/fashion-memo/best-loafers-for-women",
+     "https://streetsoftoronto.com/toronto-culture/the-disintegration-of-luxury-a-tale-of-tods-loafers/"
+    ],
+    "confidence": "medium"
+   },
+   "Loro Piana": {
+    "tier": "top",
+    "reason": "Summer Walk/Summer Charms is the quiet-luxury loafer reference for this buyer; owners find it comfortable out of the box; editors cite understated quality.",
+    "build_note": "Unstructured suede with glued rubber sole: comfort-first, not resolable in the welted sense; suede care needed. Owner evidence thin (n small).",
+    "sources": [
+     "https://forum.purseblog.com/threads/loro-piana-summer-charms-loafer.1035073",
+     "https://whowhatwear.com/fashion/shoes/designer-flat-shoes"
+    ],
+    "confidence": "medium"
+   },
+   "Chanel": {
+    "tier": "strong",
+    "reason": "Chanel moccasins/loafers rated soft and molding after break-in; in editor loafer roundups. Chanel's benchmark flat is the ballerina, not the loafer.",
+    "build_note": "Lambskin, glued construction; brand-wide quality complaints exist but mostly bags.",
+    "sources": [
+     "https://www.pursebop.com/luxury-loafers-that-fit-your-life-and-your-feet",
+     "https://www.whowhatwear.com/uk/best-designer-loafers"
+    ],
+    "confidence": "medium"
+   },
+   "The Row": {
+    "tier": "strong",
+    "reason": "Soft Loafer and Canal are editor quiet-luxury picks; comfort true to size but varies by leather.",
+    "build_note": "Owner durability evidence thin; no build detail in sources.",
+    "sources": [
+     "https://www.pursebop.com/luxury-loafers-that-fit-your-life-and-your-feet",
+     "https://www.whowhatwear.com/fashion/shoes/best-the-row-shoes"
+    ],
+    "confidence": "medium"
+   },
+   "Prada": {
+    "tier": "strong",
+    "reason": "Brushed and plaque loafers called a defining designer buy and an industry-expert choice.",
+    "build_note": "Monolith heavy and hard to break in, runs large; lug sole durable. Trend exposure on Monolith.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-loafers",
+     "https://www.pursebop.com/luxury-loafers-that-fit-your-life-and-your-feet"
+    ],
+    "confidence": "medium"
+   },
+   "Saint Laurent": {
+    "tier": "strong",
+    "reason": "Le Loafer is a repeated editor pick, called understated luxury.",
+    "build_note": "Runs small and narrow; patent needs break-in.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-loafers",
+     "https://www.net-a-porter.com/en-sg/porter/article-74d7d8988c53bb6b/fashion/fashion-memo/best-loafers-for-women",
+     "https://www.pursebop.com/luxury-loafers-that-fit-your-life-and-your-feet"
+    ],
+    "confidence": "medium"
+   },
+   "Ferragamo": {
+    "tier": "middle",
+    "reason": "Respected heritage name and listed for logo-free loafers, but the Vara/Varina, not the loafer, is its women's reference.",
+    "build_note": "No loafer-specific build evidence found.",
+    "sources": [
+     "https://forum.purseblog.com/threads/which-high-end-shoe-brands-make-womens-penny-loafers.1048489"
+    ],
+    "confidence": "low"
+   },
+   "Bottega Veneta": {
+    "tier": "middle",
+    "reason": "Astaire and Silenzio in editor lists for soft leather; loafer is not a house signature.",
+    "build_note": "No owner durability evidence found.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-loafers",
+     "https://www.net-a-porter.com/en-sg/porter/article-74d7d8988c53bb6b/fashion/fashion-memo/best-loafers-for-women"
+    ],
+    "confidence": "low"
+   },
+   "Miu Miu": {
+    "tier": "middle",
+    "reason": "Penny loafers are editor favorites for style and originality; trend-led rather than a long-run benchmark.",
+    "build_note": "No build evidence found.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-loafers",
+     "https://whowhatwear.com/fashion/shoes/designer-flat-shoes"
+    ],
+    "confidence": "low"
+   },
+   "Church's": {
+    "tier": "middle",
+    "reason": "Liked by women for unfussy menswear chic, but coverage found is sponsored; not a women's benchmark.",
+    "build_note": "Goodyear welted, resolable; heavy and stiff for this buyer. Build is a positive note, cannot lift tier.",
+    "sources": [
+     "https://whowhatwear.com/best-churchs-flat-shoes"
+    ],
+    "confidence": "medium"
+   },
+   "J.M. Weston": {
+    "tier": "middle",
+    "reason": "180 has a Parisian women's following and a women's line, and appears in a TPF penny thread with no comment; menswear-led reputation.",
+    "build_note": "Welted, resolable, strict fitting and long break-in.",
+    "sources": [
+     "https://forum.purseblog.com/threads/which-high-end-shoe-brands-make-womens-penny-loafers.1048489"
+    ],
+    "confidence": "low"
+   },
+   "Crockett & Jones": {
+    "tier": "middle",
+    "reason": "Excellent men's maker with a small women's range; absent from women's editor and forum consensus found.",
+    "build_note": "Goodyear welted, resolable; build cannot lift tier.",
+    "sources": [],
+    "confidence": "low"
+   },
+   "Roger Vivier": {
+    "tier": "middle",
+    "reason": "Buckle loafers carry ladylike heritage, but the house's reference is the Belle Vivier flat/pump.",
+    "build_note": "No loafer build evidence found.",
+    "sources": [],
+    "confidence": "low"
+   },
+   "Manolo Blahnik": {
+    "tier": "middle",
+    "reason": "Leonda loafers editor-recommended in a NAP roundup; loafers are not the house benchmark.",
+    "build_note": "None found.",
+    "sources": [
+     "https://www.net-a-porter.com/en-sg/porter/article-74d7d8988c53bb6b/fashion/fashion-memo/best-loafers-for-women"
+    ],
+    "confidence": "low"
+   },
+   "Aeyde": {
+    "tier": "middle",
+    "reason": "Positioned by editors as the more affordable designer loafer.",
+    "build_note": "None found.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-loafers"
+    ],
+    "confidence": "low"
+   },
+   "Valentino Garavani": {
+    "tier": "middle",
+    "reason": "Rockstud/VLogo loafers are logo-led; not in loafer consensus lists found.",
+    "build_note": "None found.",
+    "sources": [],
+    "confidence": "low"
+   },
+   "Carmina": {
+    "tier": "no consensus",
+    "reason": "No women's editor or women's forum presence found; menswear-forum reputation only.",
+    "build_note": "Welted Mallorcan maker; build fine but cannot make a brand top.",
+    "sources": [],
+    "confidence": "low"
+   },
+   "Khaite": {
+    "tier": "no consensus",
+    "reason": "Loafers not part of women's loafer consensus found.",
+    "build_note": "",
+    "sources": [],
+    "confidence": "low"
+   },
+   "Alaïa": {
+    "tier": "no consensus",
+    "reason": "Not a loafer reference.",
+    "build_note": "",
+    "sources": [],
+    "confidence": "low"
+   },
+   "Repetto": {
+    "tier": "no consensus",
+    "reason": "Known for ballerinas; loafers not in consensus found.",
+    "build_note": "",
+    "sources": [],
+    "confidence": "low"
+   },
+   "Sarah Flint": {
+    "tier": "no consensus",
+    "reason": "No loafer coverage found.",
+    "build_note": "",
+    "sources": [],
+    "confidence": "low"
+   },
+   "Le Monde Béryl": {
+    "tier": "no consensus",
+    "reason": "Known for Venetian slippers and Mary Janes; loafers not in consensus found.",
+    "build_note": "",
+    "sources": [],
+    "confidence": "low"
+   }
+  },
+  "missing": [
+   {
+    "brand": "Celine",
+    "why": "Luco and Margaret loafers reviewed alongside Gucci, Hermès, Prada",
+    "sourced_this_pass": true
+   },
+   {
+    "brand": "Jamie Haller",
+    "why": "IYKYK sacchetto penny, handmade in Tuscany, editor wore ~3 years",
+    "sourced_this_pass": true
+   },
+   {
+    "brand": "Dior",
+    "why": "Boy loafer reviewed in loafer comparisons",
+    "sourced_this_pass": true
+   },
+   {
+    "brand": "Loewe",
+    "why": "Blaze/Double L loafer in editor and owner comparisons",
+    "sourced_this_pass": true
+   },
+   {
+    "brand": "Brunello Cucinelli",
+    "why": "quiet-luxury loafers for this buyer; mentioned in TPF penny thread",
+    "sourced_this_pass": true
+   },
+   {
+    "brand": "Belgian Shoes",
+    "why": "NYC quiet-luxury slipper-loafer for older moneyed women",
+    "sourced_this_pass": false
+   },
+   {
+    "brand": "Fratelli Rossetti",
+    "why": "heritage Italian women's loafer (Brera); mentioned in TPF penny thread",
+    "sourced_this_pass": true
+   },
+   {
+    "brand": "Santoni",
+    "why": "women's loafers; mentioned in TPF penny thread",
+    "sourced_this_pass": true
+   }
+  ],
+  "sources_used": [
+   "https://forum.purseblog.com/threads/gucci-loafers-advice-needed-brixton-vs-jordaan.961622/page-3",
+   "https://forum.purseblog.com/threads/gucci-princetown-mules-with-and-without-fur-does-anyone-have.935337/page-90",
+   "https://forum.purseblog.com/threads/help-repetto-chanel-tods-or-french-sole-flats.788680/page-2",
+   "https://forum.purseblog.com/threads/loro-piana-summer-charms-loafer.1035073",
+   "https://forum.purseblog.com/threads/which-high-end-shoe-brands-make-womens-penny-loafers.1048489",
+   "https://glamourandgains.com/hermes-oran-sandals-review/",
+   "https://marieclaire.com/fashion/gucci-horsebit-loafer-review",
+   "https://streetsoftoronto.com/toronto-culture/the-disintegration-of-luxury-a-tale-of-tods-loafers/",
+   "https://whowhatwear.com/best-churchs-flat-shoes",
+   "https://whowhatwear.com/fashion/shoes/designer-flat-shoes",
+   "https://www.aol.com/does-iykyk-loafer-live-hype-150000993.html",
+   "https://www.net-a-porter.com/en-sg/porter/article-74d7d8988c53bb6b/fashion/fashion-memo/best-loafers-for-women",
+   "https://www.pursebop.com/luxury-loafers-that-fit-your-life-and-your-feet",
+   "https://www.whowhatwear.com/fashion/shoes/best-the-row-shoes",
+   "https://www.whowhatwear.com/uk/best-designer-loafers"
+  ]
+ },
+ "ballet_flats": {
+  "brands": {
+   "Chanel": {
+    "tier": "top",
+    "reason": "Cap-toe ballerina is the most iconic designer flat across editor lists for years; most PurseForum owners call them very comfortable.",
+    "build_note": "Glued, leather soles wear quickly (owners add protective soles); 2025 viral first-wear sole failure (n=1) and a loose staple report; brand-wide decline threads are mostly bags. Caveat, not a tier drop.",
+    "sources": [
+     "https://whowhatwear.com/fashion/shoes/designer-flat-shoes",
+     "https://www.herworld.com/style/fashion/best-designer-flats-quiet-luxury",
+     "https://www.aol.com/bazaar-guide-best-ballet-flats-160900927.html",
+     "https://forum.purseblog.com/threads/chanel-flats-worth-the-money.381360/",
+     "https://forum.purseblog.com/threads/help-repetto-chanel-tods-or-french-sole-flats.788680/page-2",
+     "https://www.chipchick.com/2025/05/her-1300-chanel-ballet-flats-fell-apart-as-soon-as-she-wore-them-and-the-store-manager-was-rude-to-her-when-she-tried-to-return-them",
+     "https://forum.purseblog.com/threads/quality-getting-worse-probably-no-more-chanel.967553/page-20"
+    ],
+    "confidence": "high"
+   },
+   "Alaïa": {
+    "tier": "top",
+    "reason": "Editors-in-chief and Vogue editors wear them; sell out repeatedly; owners call them the most comfortable shoe they own, roomy toe box, worn 2+ years.",
+    "build_note": "Leather lining and insole with rubber bottom per owner. Cult status is recent (~2022 on), so watch trend risk.",
+    "sources": [
+     "https://ca.news.yahoo.com/rise-cult-890-ala-ballet-140030047.html",
+     "https://thisistimeless.substack.com/p/ballet-flats",
+     "https://www.aol.com/bazaar-guide-best-ballet-flats-160900927.html",
+     "https://whowhatwear.com/fashion/shoes/designer-flat-shoes",
+     "https://www.herworld.com/style/fashion/best-designer-flats-quiet-luxury"
+    ],
+    "confidence": "high"
+   },
+   "Repetto": {
+    "tier": "strong",
+    "reason": "Heritage ballet-flat reference (called the piece de resistance); PurseForum owners love the shape and lightness. Held to strong by real build flaws.",
+    "build_note": "Thin leather and soles, hit-and-miss handmade consistency, toe separation reports, no arch support; owners resole before wear. Poor fit for a 70-year-old needing support.",
+    "sources": [
+     "https://luxe.digital/style/best-ballet-flats.md",
+     "https://forum.purseblog.com/threads/repetto-are-they-worth-it.622514/page-3",
+     "https://forum.purseblog.com/threads/help-repetto-chanel-tods-or-french-sole-flats.788680/page-2"
+    ],
+    "confidence": "high"
+   },
+   "Ferragamo": {
+    "tier": "strong",
+    "reason": "Vara/Varina is the long-standing ladylike flat for this buyer; owners wear Varas daily and call them worth it.",
+    "build_note": "Some sole linings came unglued, fixed by the boutique; Varina break-in can be harsh; size by width.",
+    "sources": [
+     "https://forum.purseblog.com/threads/do-you-feel-you-are-getting-your-moneys-worth-from-your-ferragamo-shoes.910397/page-5"
+    ],
+    "confidence": "medium"
+   },
+   "The Row": {
+    "tier": "strong",
+    "reason": "Ballet, Eva and Awar flats are quiet-luxury editor staples.",
+    "build_note": "Owner durability evidence thin.",
+    "sources": [
+     "https://www.herworld.com/style/fashion/best-designer-flats-quiet-luxury",
+     "https://www.aol.com/bazaar-guide-best-ballet-flats-160900927.html",
+     "https://www.whowhatwear.com/fashion/shoes/best-the-row-shoes"
+    ],
+    "confidence": "medium"
+   },
+   "Roger Vivier": {
+    "tier": "strong",
+    "reason": "Belle Vivier buckle flat is a heritage ladylike reference; appears in editor lists for polish.",
+    "build_note": "No owner build evidence found.",
+    "sources": [
+     "https://www.herworld.com/style/fashion/best-designer-flats-quiet-luxury",
+     "https://www.aol.com/bazaar-guide-best-ballet-flats-160900927.html"
+    ],
+    "confidence": "medium"
+   },
+   "Manolo Blahnik": {
+    "tier": "strong",
+    "reason": "Hangisi flat and Maysale are named iconic, 'stealth wealth' flats.",
+    "build_note": "Handmade across factories so pair-to-pair variation; try each pair.",
+    "sources": [
+     "https://www.herworld.com/style/fashion/best-designer-flats-quiet-luxury",
+     "https://www.aol.com/bazaar-guide-best-ballet-flats-160900927.html",
+     "https://forum.purseblog.com/threads/manolo-blahnik-hangisi-owners-and-lovers-come-in.362461/page-41"
+    ],
+    "confidence": "medium"
+   },
+   "Miu Miu": {
+    "tier": "strong",
+    "reason": "Satin ballerinas are the balletcore icon, comfortable per editors; desirability is trend-led.",
+    "build_note": "Satin marks easily; no build evidence found.",
+    "sources": [
+     "https://www.herworld.com/style/fashion/best-designer-flats-quiet-luxury",
+     "https://www.aol.com/bazaar-guide-best-ballet-flats-160900927.html",
+     "https://luxe.digital/style/best-ballet-flats.md"
+    ],
+    "confidence": "medium"
+   },
+   "Loro Piana": {
+    "tier": "strong",
+    "reason": "Rebecca flat picked by editors for quality and understated luxury.",
+    "build_note": "Owner evidence thin.",
+    "sources": [
+     "https://whowhatwear.com/fashion/shoes/designer-flat-shoes"
+    ],
+    "confidence": "low"
+   },
+   "Le Monde Béryl": {
+    "tier": "strong",
+    "reason": "Closely associated with Mary Jane and Venetian flats; insider quiet-luxury favorite.",
+    "build_note": "Soft, unconstructed; owner added a padded insole; sizing runs large.",
+    "sources": [
+     "https://www.herworld.com/style/fashion/best-designer-flats-quiet-luxury",
+     "https://www.aol.com/bazaar-guide-best-ballet-flats-160900927.html",
+     "https://thisistimeless.substack.com/p/ballet-flats"
+    ],
+    "confidence": "medium"
+   },
+   "Khaite": {
+    "tier": "middle",
+    "reason": "Marcy mesh flat was a trend leader that sells out; leather version a follow-up.",
+    "build_note": "Mesh durability unproven for long-term wear.",
+    "sources": [
+     "https://www.herworld.com/style/fashion/best-designer-flats-quiet-luxury",
+     "https://www.aol.com/bazaar-guide-best-ballet-flats-160900927.html"
+    ],
+    "confidence": "medium"
+   },
+   "Gucci": {
+    "tier": "middle",
+    "reason": "Horsebit ballet and GG slingback flats appear in lists, but they are not ballet benchmarks.",
+    "build_note": "Soft padded insole per editor.",
+    "sources": [
+     "https://www.herworld.com/style/fashion/best-designer-flats-quiet-luxury",
+     "https://luxe.digital/style/best-ballet-flats.md"
+    ],
+    "confidence": "low"
+   },
+   "Prada": {
+    "tier": "middle",
+    "reason": "Reliable nude ballerina; quality leather noted.",
+    "build_note": "None found.",
+    "sources": [
+     "https://www.herworld.com/style/fashion/best-designer-flats-quiet-luxury",
+     "https://www.aol.com/bazaar-guide-best-ballet-flats-160900927.html"
+    ],
+    "confidence": "low"
+   },
+   "Valentino Garavani": {
+    "tier": "middle",
+    "reason": "Rockstud/VLogo flats are logo-led signatures.",
+    "build_note": "None found.",
+    "sources": [
+     "https://www.herworld.com/style/fashion/best-designer-flats-quiet-luxury",
+     "https://www.aol.com/bazaar-guide-best-ballet-flats-160900927.html"
+    ],
+    "confidence": "low"
+   },
+   "Tod's": {
+    "tier": "middle",
+    "reason": "Kate ballerina has owners who call Tod's comfortable and durable, but it is not a ballet reference.",
+    "build_note": "None specific.",
+    "sources": [
+     "https://forum.purseblog.com/threads/help-repetto-chanel-tods-or-french-sole-flats.788680/page-2"
+    ],
+    "confidence": "low"
+   },
+   "Bottega Veneta": {
+    "tier": "middle",
+    "reason": "Atomic woven flat appears in Bazaar list; signature weave.",
+    "build_note": "Lug sole for traction.",
+    "sources": [
+     "https://www.aol.com/bazaar-guide-best-ballet-flats-160900927.html"
+    ],
+    "confidence": "low"
+   },
+   "Aeyde": {
+    "tier": "middle",
+    "reason": "Contemporary designer flat; soft unlined leather, comfortable per a reader.",
+    "build_note": "Unlined.",
+    "sources": [
+     "https://thisistimeless.substack.com/p/ballet-flats"
+    ],
+    "confidence": "low"
+   },
+   "Hermès": {
+    "tier": "middle",
+    "reason": "Hermès makes ballerinas but they are not a category reference in sources found.",
+    "build_note": "",
+    "sources": [],
+    "confidence": "low"
+   },
+   "Saint Laurent": {
+    "tier": "middle",
+    "reason": "Not prominent in ballet-flat consensus found.",
+    "build_note": "",
+    "sources": [],
+    "confidence": "low"
+   },
+   "Sarah Flint": {
+    "tier": "no consensus",
+    "reason": "Comfort-led designer flats, but no coverage found in sources this pass.",
+    "build_note": "",
+    "sources": [],
+    "confidence": "low"
+   },
+   "Church's": {
+    "tier": "no consensus",
+    "reason": "Not a ballet-flat maker.",
+    "build_note": "",
+    "sources": [],
+    "confidence": "low"
+   },
+   "Carmina": {
+    "tier": "no consensus",
+    "reason": "Not a ballet-flat maker in women's consensus.",
+    "build_note": "",
+    "sources": [],
+    "confidence": "low"
+   },
+   "Crockett & Jones": {
+    "tier": "no consensus",
+    "reason": "Not a ballet-flat maker.",
+    "build_note": "",
+    "sources": [],
+    "confidence": "low"
+   },
+   "J.M. Weston": {
+    "tier": "no consensus",
+    "reason": "Not a ballet-flat maker.",
+    "build_note": "",
+    "sources": [],
+    "confidence": "low"
+   }
+  },
+  "missing": [
+   {
+    "brand": "Maison Margiela",
+    "why": "Tabi ballet flat is an editor icon (MoMA recognition)",
+    "sourced_this_pass": true
+   },
+   {
+    "brand": "Porselli",
+    "why": "Milanese heritage ballet maker, quiet-luxury reference",
+    "sourced_this_pass": false
+   },
+   {
+    "brand": "Margaux",
+    "why": "comfort and multiple widths, editor favorite",
+    "sourced_this_pass": true
+   },
+   {
+    "brand": "Tory Burch",
+    "why": "Runway/Cap Toe ballet praised for sole and fit, closest to Chanel",
+    "sourced_this_pass": true
+   },
+   {
+    "brand": "Jamie Haller",
+    "why": "sacchetto ballet flats",
+    "sourced_this_pass": true
+   },
+   {
+    "brand": "Brunello Cucinelli",
+    "why": "quiet-luxury ballet flats",
+    "sourced_this_pass": true
+   },
+   {
+    "brand": "Loewe",
+    "why": "designer flat references in editor lists",
+    "sourced_this_pass": false
+   }
+  ],
+  "sources_used": [
+   "https://ca.news.yahoo.com/rise-cult-890-ala-ballet-140030047.html",
+   "https://forum.purseblog.com/threads/chanel-flats-worth-the-money.381360/",
+   "https://forum.purseblog.com/threads/do-you-feel-you-are-getting-your-moneys-worth-from-your-ferragamo-shoes.910397/page-5",
+   "https://forum.purseblog.com/threads/help-repetto-chanel-tods-or-french-sole-flats.788680/page-2",
+   "https://forum.purseblog.com/threads/manolo-blahnik-hangisi-owners-and-lovers-come-in.362461/page-41",
+   "https://forum.purseblog.com/threads/quality-getting-worse-probably-no-more-chanel.967553/page-20",
+   "https://forum.purseblog.com/threads/repetto-are-they-worth-it.622514/page-3",
+   "https://luxe.digital/style/best-ballet-flats.md",
+   "https://thisistimeless.substack.com/p/ballet-flats",
+   "https://whowhatwear.com/fashion/shoes/designer-flat-shoes",
+   "https://www.aol.com/bazaar-guide-best-ballet-flats-160900927.html",
+   "https://www.chipchick.com/2025/05/her-1300-chanel-ballet-flats-fell-apart-as-soon-as-she-wore-them-and-the-store-manager-was-rude-to-her-when-she-tried-to-return-them",
+   "https://www.herworld.com/style/fashion/best-designer-flats-quiet-luxury",
+   "https://www.whowhatwear.com/fashion/shoes/best-the-row-shoes"
+  ]
+ }
+}

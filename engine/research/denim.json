@@ -1,0 +1,1807 @@
+{
+ "category": "Denim",
+ "checked_date": "2026-11-30",
+ "method_notes": "v2 rebuild 2026-11-30 (composition-first). Spec sheet built per brand from brand page first, then retailer. Unknown = null, never a placeholder. Construction scored only when a structural datum (seam type, hem stitch, bar tacks/rivets with a teardown, pocketing composition) or owner seam reports exist; cosmetic trims alone (button, patch, thread colour, fly type) do not count. Durability scored only with either 3+ owner reports beyond a few wears, or a retailer/rental text sample of 20+ with wear-related defect counts plus at least one longer-term report; siblings flagged. Rent the Runway review text is short-wear evidence and is used for bagging-within-a-wear and sizing, not life span. Converted prices use ECB reference rates of 2026-11-30 (1 EUR = 1.0894 USD; 1 GBP = 1.3048 USD), https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml. 'quality_preview_reweighted' is a convenience preview only (2 x weighted mean of evidenced criteria); pipeline.py recomputes. Step 7 calibration presumption does not cover denim. WebSearch calls used by this agent: 31.",
+ "brands": [
+  {
+   "brand": "Loro Piana",
+   "line": "Loro Piana women's ready-to-wear (denim)",
+   "reference_item": "Brooke Jeans, Denim Silk, Light Blue Wash (FAP4055_W1EN), mid-rise straight",
+   "item_type": "straight 5-pocket jean",
+   "price_usd": 1480,
+   "price_source": "https://us.loropiana.com/en/woman/trousers-and-shorts/brooke-jeans-FAP4055_W1EN.html",
+   "price_note": "Full retail on us.loropiana.com, checked 2026-11-30. Replaces first-pass CA$ conversion. Same style also listed in CashDenim at $1,650; Sade Jeans (Aspen Denim) listed at $1,180 but its page could not be read.",
+   "made_in": "Italy",
+   "maker": "unknown (Loro Piana names the cloth 'Denim Silk' but not a denim mill)",
+   "specs": "59% cotton / 41% silk; no elastane; Italy; zip and metal button fly; 5-pocket; tobacco topstitch; calfskin patch; unlined; mill, weight, selvedge not disclosed",
+   "spec_sheet": {
+    "composition": "59% cotton, 41% silk (shell); patch 100% calfskin",
+    "cotton_pct": 59,
+    "stretch_pct": 0,
+    "other_fibers": "41% silk",
+    "recycled_share": "none stated",
+    "fiber_detail": "cotton type not stated",
+    "mill": "unknown (house fabric name only; no evidence the denim is woven in Loro Piana's own mills)",
+    "weight_spec": "unknown",
+    "selvedge": "unknown",
+    "made_in": "Italy (brand page)",
+    "construction": "Zip and button fly, metal button, 5-pocket, back patch pockets, belt loops, tobacco topstitching, unlined. No seam, hem, rivet or pocketing spec.",
+    "disclosure": 2,
+    "sources": [
+     "https://us.loropiana.com/en/woman/trousers-and-shorts/brooke-jeans-FAP4055_W1EN.html",
+     "https://us.loropiana.com/en/c/woman/denim"
+    ]
+   },
+   "gates_applied": [
+    "Fabric: mill undisclosed -> max 4 (non-binding, anchor score lower)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "A 41% silk blend is a luxury hand choice, not a premium denim build: silk adds sheen and softness but has lower abrasion resistance than cotton at seat, knees and pocket edges. No mill, weight or selvedge disclosed. Silk is not one of the rubric's gated fibers, so the score rests on the anchor (decent fabric, not premium mill denim).",
+     "sources": [
+      "https://us.loropiana.com/en/woman/trousers-and-shorts/brooke-jeans-FAP4055_W1EN.html"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only cosmetic and closure details are published (metal button, tobacco topstitch, leather patch). No seam type, hem, bar tack, rivet or pocket-bag spec, and no owner reports. Null, not a placeholder.",
+     "sources": [
+      "https://us.loropiana.com/en/woman/trousers-and-shorts/brooke-jeans-FAP4055_W1EN.html"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports found for any Loro Piana women's jean. Null.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No reviews of any size found. Null.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No retailer or forum reviews located for Loro Piana women's jeans."
+   },
+   "red_team": "Price is $1,480 for a cotton/silk blend with no denim mill named. Care copy asks owners not to wear them two days running and to use professional cleaning for details, which signals a delicate fabric rather than a workwear-grade denim. The brand's strength is wool and cashmere cloth, and nothing documents that it weaves its denim. No decline or made-in ambiguity found (Italy on page).",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "calibration_check": "Step 7 presumption covers knitwear, coats and trousers, not denim. Fabric 3 kept: the evidence (41% silk, no mill) does not support a premium denim score.",
+   "notes": "Reference changed from the first-pass Mytheresa CA 'Midnight Silk' style to the Brooke on the US brand site so the price is US full retail. Excluded from rankings until construction or wear evidence appears.",
+   "changes_vs_v1": "Price $1,085 (converted CAD) -> $1,480 (US brand site). Composition corrected from 100% cotton to 59/41 cotton-silk for the US reference. Construction/Durability/Finishing defaults of 3 -> null. Status insufficient_evidence.",
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true,
+   "quality_preview_reweighted": 6.0
+  },
+  {
+   "brand": "The Row",
+   "line": "The Row women's ready-to-wear",
+   "reference_item": "Carlyl Jean, Indigo, mid-rise straight",
+   "item_type": "straight 5-pocket jean",
+   "price_usd": 950,
+   "price_source": "https://www.therow.com/products/carlyl-jean-indigo",
+   "price_note": "Full retail on therow.com US, checked 2026-11-30; La Garconne also $950.",
+   "made_in": "Italy",
+   "maker": "unknown; retailer copy says Japanese Supima cotton denim",
+   "specs": "100% cotton rigid; Japanese Supima cotton denim (retailer); made in Italy; button and zip fly; contrast topstitch; mill, weight, selvedge not disclosed",
+   "spec_sheet": {
+    "composition": "100% cotton",
+    "cotton_pct": 100,
+    "stretch_pct": 0,
+    "other_fibers": "none",
+    "recycled_share": "none stated",
+    "fiber_detail": "Supima (long-staple US Pima) cotton, per La Garconne; brand page says only rinsed indigo cotton denim",
+    "mill": "unknown (Japanese denim per retailer; mill unnamed)",
+    "weight_spec": "unknown",
+    "selvedge": "unknown",
+    "made_in": "Italy (brand page and La Garconne)",
+    "construction": "Classic 5-pocket, contrast topstitching, button and zip fly. No seam, hem, rivet or pocketing spec.",
+    "disclosure": 2,
+    "sources": [
+     "https://www.therow.com/products/carlyl-jean-indigo",
+     "https://lagarconne.com/collections/pants/products/fw25tr043-the-row-carlyl-jean"
+    ]
+   },
+   "gates_applied": [
+    "Fabric: mill undisclosed -> max 4 (binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Rigid 100% cotton from long-staple Supima, woven in Japan per retailer copy. Would be a 4.5 candidate on fiber, but the mill-undisclosed gate caps it at 4.",
+     "sources": [
+      "https://www.therow.com/products/carlyl-jean-indigo",
+      "https://lagarconne.com/collections/pants/products/fw25tr043-the-row-carlyl-jean"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only topstitch colour and fly type are published; no owner seam reports. Null.",
+     "sources": [
+      "https://www.therow.com/products/carlyl-jean-indigo"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "One owner calls a Carlyl one of her most-worn pieces but gives no duration or aging detail (n=1). Below threshold; null.",
+     "sources": [
+      "https://helenabyrne.substack.com/p/a-guide-to-the-row-denim"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Single owner says The Row trousers and jeans run very large and usually need tailoring; no QC defects. n=1, too thin to score.",
+     "sources": [
+      "https://helenabyrne.substack.com/p/a-guide-to-the-row-denim"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Helena Byrne Substack guide (owner)"
+    ],
+    "n": 1,
+    "defect_mentions": {
+     "bagging": 0,
+     "crotch_blowout": 0,
+     "stretching": 0,
+     "fading": 0,
+     "sizing_runs_large": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No Nordstrom/Revolve/Reddit reviews located; The Row sells few doors with public reviews."
+   },
+   "red_team": "No decline or made-in ambiguity found (Italy on brand page). Main critique: the price sits far above what is disclosed (no mill, weight or selvedge), and the fit runs large enough that alteration cost should be counted.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Supima is a fiber claim, not a mill claim. Excluded from rankings until construction or wear evidence appears.",
+   "changes_vs_v1": "Construction/Durability/Finishing 3s -> null; Fabric 4 kept and now shown as gate-bound. Status insufficient_evidence.",
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true,
+   "quality_preview_reweighted": 8.0
+  },
+  {
+   "brand": "Khaite",
+   "line": "Khaite denim",
+   "reference_item": "Danielle Stretch Jean in Benson (stretch is 4 of 5 Danielle washes on khaite.com)",
+   "item_type": "high-rise stovepipe/straight 5-pocket jean",
+   "price_usd": 620,
+   "price_source": "https://khaite.com/products/danielle-jean-in-benson",
+   "price_note": "Full retail on khaite.com, checked 2026-11-30. The rigid Danielle (Prescott, 100% cotton) is also $620, so stretch and rigid are priced the same.",
+   "made_in": "unknown (brand says finished by hand in Los Angeles; garment origin not stated)",
+   "maker": "unknown; press describes original Danielle as minimally treated Japanese denim",
+   "specs": "98% cotton / 2% polyurethane stretch; origin and mill not stated; enamel button, leather patch, marigold topstitch; runs small",
+   "spec_sheet": {
+    "composition": "98% cotton, 2% polyurethane (elastane-type stretch fiber)",
+    "cotton_pct": 98,
+    "stretch_pct": 2,
+    "other_fibers": "none",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown (Japanese denim per Who What Wear, for the original rigid Danielle; not stated for stretch washes)",
+    "weight_spec": "unknown",
+    "selvedge": "unknown",
+    "made_in": "Not stated on khaite.com (page says finished by hand in Los Angeles); an older Nordstrom listing for the rigid Danielle says made in USA, 100% cotton. Current stretch-wash origin unresolved.",
+    "construction": "Enamel button, engraved leather patch, marigold topstitching. Fly, rivets, seams, hem not specified.",
+    "disclosure": 1,
+    "sources": [
+     "https://khaite.com/products/danielle-jean-in-benson",
+     "https://khaite.com/collections/denim/products/danielle-jean-in-prescott",
+     "https://khaite.com/collections/denim",
+     "https://www.whowhatwear.com/fashion/denim/new-khaite-jeans-review-2026",
+     "https://www.nordstrom.com/s/danielle-high-waist-straight-leg-jeans/8178897"
+    ]
+   },
+   "gates_applied": [
+    "Fabric: elastane over 2% -> max 3.5 (not fired: exactly 2%)",
+    "Fabric: mill undisclosed -> max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Stretch cotton with 2% polyurethane, no mill or weight. Anchor 3 (stretch blend). A Khaite associate quoted in press said the stretch version gives with wear, consistent with stretch-blend relaxation.",
+     "sources": [
+      "https://khaite.com/products/danielle-jean-in-benson",
+      "https://www.whowhatwear.com/fashion/denim/best-khaite-jeans-review"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Published details are cosmetic (button, patch, thread colour). No seam or hem data and no owner seam reports. Null.",
+     "sources": [
+      "https://khaite.com/products/danielle-jean-in-benson"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No long-term wear reports for the Danielle. Rental reviews of sibling styles are single-wear and do not count as durability evidence. Null.",
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/KHT13"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Sizing is inconsistent: brand says runs small; on Rent the Runway the rigid Daria was tagged runs-small 38 vs true-to-size 13, while the Kyle skewed large (5 large, 4 small, 3 true). The Raquel flare also skews small (7 small, 3 true, 0 large). A press reviewer found sizing varied between washes. No stitching or defect complaints. Sibling styles, flagged.",
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/KHT13",
+      "https://www.renttherunway.com/product_reviews/KHT20",
+      "https://www.renttherunway.com/product_reviews/KHT18",
+      "https://www.whowhatwear.com/fashion/denim/best-khaite-jeans-review",
+      "https://khaite.com/products/danielle-jean-in-benson"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Rent the Runway Daria (KHT13, sibling, 40 of 85 read)",
+     "Rent the Runway Kyle (KHT20, sibling, 13)",
+     "Rent the Runway Raquel (KHT18, sibling, 15)",
+     "Nordstrom rigid Danielle (2)",
+     "Who What Wear try-on review"
+    ],
+    "n": 71,
+    "defect_mentions": {
+     "bagging_or_loosening": 3,
+     "crotch_blowout": 0,
+     "seam_failure": 0,
+     "fading": 0,
+     "stiffness": 25,
+     "sizing_complaints": 34
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Sibling styles, rental (short) wear. Basis anecdotal for durability purposes; sizing signal is consistent."
+   },
+   "red_team": "Garment country of origin is not stated anywhere checked; only hand finishing in LA is claimed, a classic made-in ambiguity. Stretch and rigid Danielles carry the same $620 price. Product copy for both Benson and Prescott calls the leg bootcut while the style is sold as a straight/stovepipe, a copy inconsistency.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "If the matrix prefers the rigid wash, Prescott is 100% cotton 'PFD' denim at the same price; Fabric would then be about 3.5 (rigid, still no mill).",
+   "changes_vs_v1": "Construction/Durability 3 -> null; Fabric 3.5 -> 3 (stretch reference, associate's give-with-wear comment); Finishing kept at 3 but now backed by RTW sizing tallies. Status provisional.",
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "quality_preview_reweighted": 6.0
+  },
+  {
+   "brand": "Levi's Made in Japan",
+   "line": "Levi's premium (Made in Japan)",
+   "reference_item": "Women's '70s 501 Jeans, Dark Wash (004TF0000)",
+   "item_type": "straight 5-pocket jean, button fly",
+   "price_usd": 250,
+   "price_source": "https://www.levi.com/US/en_US/clothing/women/jeans/straight/1970s-501-original-womens-jeans/p/004TF0000",
+   "price_note": "levi.com US shows $250 with no struck-through original; treated as full retail. Checked 2026-11-30.",
+   "made_in": "Japan",
+   "maker": "unknown Japanese mill",
+   "specs": "100% cotton, non-stretch, Japanese shuttle-loom selvedge, button fly, crafted in Japan; weight and mill not disclosed",
+   "spec_sheet": {
+    "composition": "100% cotton",
+    "cotton_pct": 100,
+    "stretch_pct": 0,
+    "other_fibers": "none",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown (Japanese; unnamed)",
+    "weight_spec": "unknown",
+    "selvedge": "yes, shuttle-loom selvedge",
+    "made_in": "Japan (page also lists 'Imported', consistent for a US seller)",
+    "construction": "Button fly, 5-pocket, vintage 501 pattern. Seam and hem types not stated.",
+    "disclosure": 2,
+    "sources": [
+     "https://www.levi.com/US/en_US/clothing/women/jeans/straight/1970s-501-original-womens-jeans/p/004TF0000"
+    ]
+   },
+   "gates_applied": [
+    "Fabric: mill undisclosed -> max 4 (binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Rigid 100% cotton Japanese shuttle-loom selvedge. Meets most 5 anchors but the mill and weight are not named, so the gate caps it at 4.",
+     "sources": [
+      "https://www.levi.com/US/en_US/clothing/women/jeans/straight/1970s-501-original-womens-jeans/p/004TF0000"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Page gives only button fly and 5-pocket pattern; no seam, hem or pocketing spec; no owner seam reports. Null.",
+     "sources": [
+      "https://www.levi.com/US/en_US/clothing/women/jeans/straight/1970s-501-original-womens-jeans/p/004TF0000"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Brand-site reviews are early impressions; none describe months of wear. Null.",
+     "sources": [
+      "https://www.levi.com/US/en_US/clothing/women/jeans/straight/1970s-501-original-womens-jeans/p/004TF0000"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 4,
+     "basis": "owner_report",
+     "evidence": "26 brand-site reviews average 4.6/5 with quality rated 7 of 7; one says true to size with no stretching. Brand-moderated and under 20 text reviews with detail, so anecdotal.",
+     "sources": [
+      "https://www.levi.com/US/en_US/clothing/women/jeans/straight/1970s-501-original-womens-jeans/p/004TF0000"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "levi.com product reviews (brand-moderated)"
+    ],
+    "n": 26,
+    "defect_mentions": {
+     "bagging": 0,
+     "crotch_blowout": 0,
+     "stretching": 0,
+     "fading": 0,
+     "price_complaint": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Reviewers rated stretch 5/7 despite non-stretch label, a label-vs-feel inconsistency. Moderated source; only one independent source."
+   },
+   "red_team": "Confirmed: the separate US 'Japanese Selvedge' boyfriend is made in China with elastane despite Japanese-fabric marketing (first pass). The '70s 501 itself states crafted in Japan; no contradiction found on this page.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Small US women's MIJ range; check the care label on anything sold as 'Japanese selvedge'.",
+   "changes_vs_v1": "Construction 3.5 -> null (was inferred from origin). Durability 3 -> null. Finishing 3 -> 4 on review sample. Status provisional.",
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "quality_preview_reweighted": 8.0
+  },
+  {
+   "brand": "Celine",
+   "line": "Celine women's ready-to-wear (Celine Jeans)",
+   "reference_item": "Straight Jeans 001 in Cotton Denim, Glacier Blue (RP0Z7789D.GNQ2)",
+   "item_type": "mid-rise straight 5-pocket jean",
+   "price_usd": 1200,
+   "price_source": "https://www.celine.com/en-us/women/ready-to-wear/jeans/straight-jeans-001-in-cotton-denim-RP0Z7789D.GNQ2.html",
+   "price_note": "Full retail on celine.com US, checked 2026-11-30. Other straight washes $1,150 to $1,200.",
+   "made_in": "Japan",
+   "maker": "unknown",
+   "specs": "100% cotton; made in Japan; rivets on front pockets; zip fly and engraved button; mill, weight, selvedge, stretch not stated",
+   "spec_sheet": {
+    "composition": "100% cotton",
+    "cotton_pct": 100,
+    "stretch_pct": 0,
+    "other_fibers": "none",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "selvedge": "unknown",
+    "made_in": "Japan (brand page); Highsnobiety reports all Celine denim is made in Japan",
+    "construction": "5-pocket, rivets on front pockets, zip fly with engraved button, leather-style Triomphe patch. No seam or hem spec.",
+    "disclosure": 2,
+    "sources": [
+     "https://www.celine.com/en-us/women/ready-to-wear/jeans/straight-jeans-001-in-cotton-denim-RP0Z7789D.GNQ2.html",
+     "https://www.celine.com/en-us/women/ready-to-wear/jeans/straight-jeans-RP0Z7930F.GKD1.html",
+     "https://highsnobiety.com/p/celine-denim-review"
+    ]
+   },
+   "gates_applied": [
+    "Fabric: mill undisclosed -> max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "100% cotton, sewn in Japan, but no mill, weight or selvedge stated. Japanese garment origin suggests Japanese fabric but is not proof, so it is scored below The Row and Levi's MIJ, which state Japanese denim.",
+     "sources": [
+      "https://www.celine.com/en-us/women/ready-to-wear/jeans/straight-jeans-001-in-cotton-denim-RP0Z7789D.GNQ2.html",
+      "https://www.celine.com/en-us/women/ready-to-wear/jeans/straight-jeans-RP0Z7930F.GKD1.html"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Rivets at front pockets is the only structural detail; no seam, hem or pocketing spec and no owner seam reports. Null.",
+     "sources": [
+      "https://www.celine.com/en-us/women/ready-to-wear/jeans/straight-jeans-001-in-cotton-denim-RP0Z7789D.GNQ2.html"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No long-term wear reports found. Null.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "One press reviewer praised fit on a different Celine style; n=1. Null.",
+     "sources": [
+      "https://highsnobiety.com/p/celine-denim-review"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Highsnobiety review (Tomboy jean, sibling)"
+    ],
+    "n": 1,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No retailer reviews located."
+   },
+   "red_team": "No made-in ambiguity (Japan on page). Price is $1,200 for an undisclosed-mill fabric; a reviewer noted the logo hardware may or may not justify the price. No decline reports found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "New addition (suggested by first pass). Japan-made garment is a genuine plus for sewing quality expectations, but nothing published lets us score construction.",
+   "changes_vs_v1": "New brand.",
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true,
+   "quality_preview_reweighted": 7.0
+  },
+  {
+   "brand": "RRL (Ralph Lauren) women's",
+   "line": "Double RL women's denim",
+   "reference_item": "Straight Leg Fit Thompson Jean (648713), mid-rise straight",
+   "item_type": "straight 5-pocket jean",
+   "price_usd": 295,
+   "price_source": "https://www.ralphlauren.com/women-clothing-jeans/straight-leg-fit-thompson-jean/648713.html",
+   "price_note": "Full retail on ralphlauren.com US, checked 2026-11-30 (all sizes showed unavailable). Same $295 for Straight Leg Fit Rinse and Aubrie. RRL women's rigid selvedge Vintage Straight Fit pages exist but are unavailable with no price.",
+   "made_in": "unknown ('Imported'; fabric Japanese)",
+   "maker": "unknown Japanese mill",
+   "specs": "98% cotton / 2% elastane 'extra stretch' Japanese denim, 11.75 oz; zip fly with button; copper-tone rivets; American-made buttons; faux-leather patch; country of sewing not stated",
+   "spec_sheet": {
+    "composition": "98% cotton, 2% elastane (shell); patch 100% faux leather (Rinse sibling: 60% nylon / 40% polyurethane)",
+    "cotton_pct": 98,
+    "stretch_pct": 2,
+    "other_fibers": "none",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown; 'dyed with indigo'",
+    "mill": "unknown (Japanese denim, mill unnamed)",
+    "weight_spec": "11.75 oz",
+    "selvedge": "not stated (no)",
+    "made_in": "Imported, country not stated",
+    "construction": "Zip fly with button, 5-pocket, belt loops, copper-tone rivets, American-made button, coin-pocket embroidery. No seam or hem spec.",
+    "disclosure": 1,
+    "sources": [
+     "https://www.ralphlauren.com/women-clothing-jeans/straight-leg-fit-thompson-jean/648713.html",
+     "https://www.ralphlauren.com/women-clothing-jeans/straight-leg-fit-rinse-jean/100029113.html"
+    ]
+   },
+   "gates_applied": [
+    "Fabric: elastane over 2% -> max 3.5 (not fired: exactly 2%)",
+    "Fabric: mill undisclosed -> max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Japanese stretch denim at a disclosed 11.75 oz with 2% elastane, sold as 'extra stretch'. Better documented than most stretch blends here, but a stretch blend with no named mill sits at the 3 to 3.5 anchor.",
+     "sources": [
+      "https://www.ralphlauren.com/women-clothing-jeans/straight-leg-fit-thompson-jean/648713.html",
+      "https://www.ralphlauren.com/women-clothing-jeans/straight-leg-fit-rinse-jean/100029113.html"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Rivets and US-made buttons are listed, but no seam, hem or pocketing details for the women's stretch jean, and no owner reports. (Men's RRL pages specify chain-stitched waistbands and heavy twill pocketing; not carried over.) Null.",
+     "sources": [
+      "https://www.ralphlauren.com/women-clothing-jeans/straight-leg-fit-thompson-jean/648713.html"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No women's wear reports found. Null.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No reviews on page or elsewhere found. Null.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "ralphlauren.com shows no reviews for RRL women's jeans."
+   },
+   "red_team": "Heritage marketing (late-'60s construction, American-made hardware) sits on a stretch-elastane women's jean with a faux-leather patch and an unstated sewing country. The RRL women's rigid Japanese selvedge straight (Vintage Straight Fit, 10.8 to 12 oz) is listed but unavailable. Men's RRL is materially better specified (USA-made, 13.75 to 16 oz shuttle-loom selvedge), so the brand halo does not transfer to the women's core straight.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "New addition. Do not treat RRL men's specs as evidence for the women's line. The women's High Boy Fit Black Selvedge ($395) may be the better-built option; not checked.",
+   "changes_vs_v1": "New brand (suggested addition).",
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true,
+   "quality_preview_reweighted": 7.0
+  },
+  {
+   "brand": "Iron Heart",
+   "line": "Iron Heart (men's/unisex; no women's range)",
+   "reference_item": "IH-555S-21 21oz Selvedge Denim Slim Cut Jeans, Indigo (men's/unisex cut)",
+   "item_type": "slim straight 5-pocket jean (unisex/men's)",
+   "price_usd": 382,
+   "price_source": "https://ironheart.co.uk/products/ih-555s-21",
+   "price_note": "GBP 293 on ironheart.co.uk (UK price incl. 20% VAT), converted at 1 GBP = 1.3048 USD, derived from ECB reference rates 2026-11-30 (EUR/USD 1.0894, EUR/GBP 0.8349): https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml. US distributor page could not be read; a US retailer lists the overdyed variant at $415.",
+   "made_in": "Japan",
+   "maker": "WORKS Inc. (Japan); denim mill not named",
+   "specs": "21oz 100% cotton Japanese selvedge, rope-dyed indigo warp, sanforized, one-washed; single and double needle chain stitching; heavy cotton pocket bags; lined rear pockets; 3-button fly; waists 28 to 44",
+   "spec_sheet": {
+    "composition": "100% cotton",
+    "cotton_pct": 100,
+    "stretch_pct": 0,
+    "other_fibers": "none",
+    "recycled_share": "none",
+    "fiber_detail": "rope-dyed indigo warp, white weft, double-twisted weft yarn, right-hand twill",
+    "mill": "unknown (Japanese; mill not named)",
+    "weight_spec": "21 oz",
+    "selvedge": "yes",
+    "made_in": "Japan (handmade by WORKS Inc.)",
+    "construction": "Single and double needle chain stitching, belt loops anchored at three points, lined rear pockets, heavy cotton pocket bags, 3-button fly with tack button, hidden rivets per US outlet page, sanforized and one-washed.",
+    "disclosure": 2,
+    "sources": [
+     "https://ironheart.co.uk/products/ih-555s-21",
+     "https://www.ironheartamerica.com/outlet/IH-555S-21ib.html"
+    ]
+   },
+   "gates_applied": [
+    "Fabric: mill undisclosed -> max 4 (binding; anchor would be 5)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "21oz rope-dyed Japanese shuttle selvedge, 100% cotton, sanforized: meets every 5 anchor except a named mill, so the gate holds it at 4.",
+     "sources": [
+      "https://ironheart.co.uk/products/ih-555s-21"
+     ]
+    },
+    "Construction": {
+     "score": 5,
+     "basis": "spec",
+     "evidence": "Chain-stitched seams (single and double needle), three-point belt-loop anchoring, lined back pockets, heavy pocket bags and hidden rivets: the full 5-anchor build.",
+     "sources": [
+      "https://ironheart.co.uk/products/ih-555s-21",
+      "https://www.ironheartamerica.com/outlet/IH-555S-21ib.html"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only one owner long-term note (a 634S worn about three years, wearing well) and community opinion. Below the 3-report threshold, and none from women. Null.",
+     "sources": [
+      "https://www.ironheart.co.uk/forum//topic/47/women-in-iron-heart",
+      "https://www.patinaproject.com/items/iron-heart-ih-555s-21-21-oz-indigo-denim/WY5hSRJ"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC complaints found, but no review sample exists. Null.",
+     "sources": [
+      "https://www.ironheart.co.uk/forum//topic/47/women-in-iron-heart"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Iron Heart forum 'Women in Iron Heart' thread",
+     "Patina Project resale listing (6 months worn, no condition notes)"
+    ],
+    "n": 2,
+    "defect_mentions": {
+     "bagging": 0,
+     "crotch_blowout": 0,
+     "stretching": 0
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "Forum is a fan community; mostly men. A poster's partner rejected the fit as not fitted enough for women."
+   },
+   "red_team": "No decline found. Key flag stands: no women's cuts; smallest waist 28; women in the brand forum report the fit is not made for them. Price shown is a UK VAT-inclusive conversion, not a US list price.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Keep in the file as the construction benchmark but flag 'unisex/men's cut, not a women's product'; recommend excluding from head-to-head women's rankings.",
+   "changes_vs_v1": "Fabric 5 -> 4 (mill gate). Durability 4.5 and Finishing 4.5 -> null (no qualifying wear sample). Price $372 at an assumed rate -> $382 at ECB-derived rate. Status verified.",
+   "status": "verified",
+   "insufficient_evidence": false,
+   "quality_preview_reweighted": 8.77
+  },
+  {
+   "brand": "A.P.C.",
+   "line": "A.P.C. denim (women's)",
+   "reference_item": "Women's Standard Jeans, raw indigo selvedge (F09081); US price taken from Petit Standard (W)",
+   "item_type": "high-rise straight 5-pocket raw jean, button fly",
+   "price_usd": 340,
+   "price_source": "https://www.apc-us.com/products/petit-standard-w-cozzi-m09002_iai",
+   "price_note": "Women's Standard F09081 is not sold on apc-us.com. US price is the full retail of the closest US women's listing, Petit Standard (W), shown $340 full ($170 in the current sale) on the US search results; the unisex raw selvedge Standard is also $340. EU price for F09081 is EUR 210 flagged as a sale price (= $229 at ECB 1.0894, 2026-11-30), original not shown. Price is therefore a sibling proxy, flagged.",
+   "made_in": "Vietnam (women's Standard, brand EU page)",
+   "maker": "unnamed Japanese weaver near Hiroshima (brand FAQ); sewing factory unknown",
+   "specs": "100% cotton Japanese selvedge, raw; button fly; caramel topstitch; sanforized; made in Vietnam; women's weight not stated (New Standard is 14.5 oz per FAQ)",
+   "spec_sheet": {
+    "composition": "100% cotton",
+    "cotton_pct": 100,
+    "stretch_pct": 0,
+    "other_fibers": "none",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "Unnamed weaver near Hiroshima producing an exclusive A.P.C. fabric (brand FAQ); not a named mill",
+    "weight_spec": "unknown for women's Standard; New Standard 14.5 oz per brand FAQ; men's Petit New Standard 12 oz per Heddels",
+    "selvedge": "yes",
+    "made_in": "Vietnam per women's Standard EU page; brand journal stresses Japanese fabric, a copy-vs-label ambiguity",
+    "construction": "Button fly, 5-pocket, caramel topstitching; brand FAQ says double stitching at strain points; men's Petit New Standard (Heddels) has felled inseams, tucked belt loops, lock-stitched hem, A.P.C. rivets.",
+    "disclosure": 2,
+    "sources": [
+     "https://www.apcstore.com/products/jean-standard-iai-codbs-f09081",
+     "https://www.apcstore.com/pages/faq-denim-a-p-c",
+     "https://www.heddels.com/?p=29749",
+     "https://www.heddels.com/?p=79037"
+    ]
+   },
+   "gates_applied": [
+    "Fabric: mill undisclosed -> max 4 (binding; weaver described but not named)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Raw 100% cotton Japanese selvedge, sanforized, from an exclusive weave by a Hiroshima-area mill the brand does not name. Gate caps at 4.",
+     "sources": [
+      "https://www.apcstore.com/products/jean-standard-iai-codbs-f09081",
+      "https://www.apcstore.com/pages/faq-denim-a-p-c"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "basis": "proxy",
+     "evidence": "Proxy from the men's Petit New Standard (Heddels): felled inseams, tucked belt loops, lock-stitched (not chain-stitched) hem, branded rivets; brand FAQ says strain areas are double stitched. Women's-specific construction not published. Proxy: men's sibling, flagged.",
+     "sources": [
+      "https://www.heddels.com/?p=79037",
+      "https://www.heddels.com/?p=29749",
+      "https://www.apcstore.com/pages/faq-denim-a-p-c"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Two long-term men's reports at about 18 months: one worn hard with blown-out knees and crotch (home repaired), one with no damage. Under the 3-report threshold and not women's. Null.",
+     "sources": [
+      "https://www.heddels.com/?p=29749",
+      "https://www.heddels.com/?p=79037"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No women's review sample found. Null.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Heddels Fade Friday (Petit New Standard)",
+     "Heddels Fade of the Day (Petit New Standard)"
+    ],
+    "n": 2,
+    "defect_mentions": {
+     "crotch_blowout": 1,
+     "knee_blowout": 1,
+     "bagging": 0,
+     "fading": "intended (raw denim)"
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 1,
+    "notes": "Men's sibling; 12oz fabric. Blowouts in raw denim after 18 months of hard wear are common across brands, so one report is not a brand signal."
+   },
+   "red_team": "Made-in ambiguity confirmed: Japanese fabric, but the women's Standard is sewn in Vietnam (an older men's pair was sewn in Macau). US women's straight assortment (New Sailor, Victoria) does not publish composition or origin, and New Sailor is a stretch denim at $340. Brand runs a repair and Butler resale program (positive).",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "If the matrix needs a US-listed women's item, New Sailor ($340, stretch, composition undisclosed) would score lower on Fabric and disclosure.",
+   "changes_vs_v1": "Price EUR 210 sale conversion ($244) -> $340 US sibling full price (flagged). Construction 3 default -> 3.5 proxy. Durability/Finishing 3 -> null. Status verified.",
+   "status": "verified",
+   "insufficient_evidence": false,
+   "quality_preview_reweighted": 7.62
+  },
+  {
+   "brand": "Toteme",
+   "line": "Toteme denim",
+   "reference_item": "Classic Cut high-rise straight-leg organic jeans",
+   "item_type": "high-rise straight 5-pocket jean",
+   "price_usd": 330,
+   "price_source": "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/classic-high-rise-straight-leg-organic-jeans/32027475399404840",
+   "price_note": "Full retail $330 at Net-a-Porter US (on sale $198 at check, 2026-11-30). toteme.com could not be read. Harvey Nichols UK lists GBP 290.",
+   "made_in": "unknown for Classic Cut; Italy for a sibling mid-rise straight (Selfridges)",
+   "maker": "unknown",
+   "specs": "100% organic cotton, midweight, rigid; concealed button fly with exposed top button; contrast stitch; mill not disclosed",
+   "spec_sheet": {
+    "composition": "100% organic cotton",
+    "cotton_pct": 100,
+    "stretch_pct": 0,
+    "other_fibers": "none",
+    "recycled_share": "none stated",
+    "fiber_detail": "organic cotton",
+    "mill": "unknown",
+    "weight_spec": "midweight (no oz)",
+    "selvedge": "unknown",
+    "made_in": "Not stated for Classic Cut; sibling mid-rise straight labeled Italy",
+    "construction": "Belt loops, 5 pockets, contrast stitching, partly concealed button fastening, engraved buttons, back plaque (Harvey Nichols); sibling has curved back yoke and raw hems.",
+    "disclosure": 1,
+    "sources": [
+     "https://www.harveynichols.com/toteme/classic-cut-straight-leg-jeans-19877-denm-dark-blue-404-211020",
+     "https://www.selfridges.com/AE/en/cat/toteme-straight-leg-mid-rise-organic-denim-jeans_R04077101/",
+     "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/classic-high-rise-straight-leg-organic-jeans/32027475399404840"
+    ]
+   },
+   "gates_applied": [
+    "Fabric: mill undisclosed -> max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Rigid midweight 100% organic cotton; renters describe it as thick. No mill or weight figure.",
+     "sources": [
+      "https://www.harveynichols.com/toteme/classic-cut-straight-leg-jeans-19877-denm-dark-blue-404-211020",
+      "https://www.renttherunway.com/product_reviews/TOT5"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only trim details published; no seam or hem spec. The twisted-seam report is counted under finishing. Null.",
+     "sources": [
+      "https://www.harveynichols.com/toteme/classic-cut-straight-leg-jeans-19877-denm-dark-blue-404-211020"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Rental reviews mention some stretch with wear but describe single rentals, not months of use. Null.",
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/TOT5"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Of 35 Rent the Runway reviews (sibling 'Original Denim'), one reports leg seams twisting and one irregular legs (about 6% defect mentions), and sizing skews small (17 small, 11 true, 1 large). Adequate, not clean.",
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/TOT5"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Rent the Runway TOT5 'Original Denim' (sibling)"
+    ],
+    "n": 35,
+    "defect_mentions": {
+     "bagging_or_stretching": 3,
+     "twisted_seams_or_irregular_legs": 2,
+     "crotch_blowout": 0,
+     "fading": 0,
+     "sizing_runs_small": 17
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Single source; rental wear is short-term."
+   },
+   "red_team": "Garment origin not stated for the reference item. Leg-twist complaints are a cutting/finishing flag. First-pass buyer's guide was promotional and is dropped.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "",
+   "changes_vs_v1": "Construction/Durability 3 -> null; Finishing 3 now backed by RTW tallies (sibling). Status provisional.",
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "quality_preview_reweighted": 6.8
+  },
+  {
+   "brand": "Acne Studios",
+   "line": "Acne Studios denim (women's)",
+   "reference_item": "Regular fit jeans - Mece (A00367-900), high-waist straight",
+   "item_type": "high-waist straight 5-pocket jean, button fly",
+   "price_usd": 410,
+   "price_source": "https://www.acnestudios.com/us/en/mece-ash-black/A00367-900.html?g=woman",
+   "price_note": "Full retail on acnestudios.com US, checked 2026-11-30. Core women's 2021F/2022F regular fits run $520 to $690.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "Rigid denim; page lists both 100% cotton and organic cotton with recycled elastane; button fly; Italy; mill and weight not disclosed",
+   "spec_sheet": {
+    "composition": "Conflicting on brand page: 'Shell 100% cotton' and 'organically grown cotton and recycled elastane'",
+    "cotton_pct": null,
+    "stretch_pct": null,
+    "other_fibers": "possibly recycled elastane (unquantified)",
+    "recycled_share": "unknown (recycled elastane mentioned, unquantified)",
+    "fiber_detail": "organic cotton",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "selvedge": "unknown",
+    "made_in": "Italy (brand page)",
+    "construction": "5-pocket, button fly. Nothing else published.",
+    "disclosure": 2,
+    "sources": [
+     "https://www.acnestudios.com/us/en/mece-ash-black/A00367-900.html?g=woman",
+     "https://www.acnestudios.com/us/en/acne-studios-2022f-deep-dive/A00604-838.html?g=woman"
+    ]
+   },
+   "gates_applied": [
+    "Fabric: mill undisclosed -> max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Described as rigid, made in Italy, but the brand's own page gives two different compositions and no mill or weight. Scored at the stretch-blend/decent-denim anchor until resolved.",
+     "sources": [
+      "https://www.acnestudios.com/us/en/mece-ash-black/A00367-900.html?g=woman"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only button fly and 5 pockets published; no owner seam reports. Null.",
+     "sources": [
+      "https://www.acnestudios.com/us/en/mece-ash-black/A00367-900.html?g=woman"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "One old forum comment praises sturdy fabric on a different, discontinued style. Null.",
+     "sources": [
+      "https://axebps-redlib.hf.space/r/femalefashionadvice/comments/7ucy9n/crowdsourced_denim_recommendations/dtsags7/?context=3"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No review sample found. Null.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "r/femalefashionadvice crowdsourced denim thread (2018, Climb style)"
+    ],
+    "n": 1,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Too thin to score."
+   },
+   "red_team": "Composition contradiction on the brand's own US product page persists. Other core regular fits (2021F, 2022F) state 100% organic cotton but omit country of origin. No decline reports found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Excluded from rankings until construction or wear evidence appears.",
+   "changes_vs_v1": "Construction/Durability/Finishing 3 -> null. Status insufficient_evidence.",
+   "status": "insufficient_evidence",
+   "insufficient_evidence": true,
+   "quality_preview_reweighted": 6.0
+  },
+  {
+   "brand": "Still Here",
+   "line": "Still Here New York denim",
+   "reference_item": "Childhood Jean (Milk), high-rise straight",
+   "item_type": "high-rise straight 5-pocket jean, button fly",
+   "price_usd": 280,
+   "price_source": "https://www.shopbop.com/childhood-milk-still-here/vp/v=1/1586573609.htm",
+   "price_note": "Full retail $280 at Shopbop US, checked 2026-11-30; brand site could not be read.",
+   "made_in": "China (Shopbop label field)",
+   "maker": "unknown",
+   "specs": "100% cotton mid-weight non-stretch; button fly; made in China; hand wash; runs large",
+   "spec_sheet": {
+    "composition": "100% cotton",
+    "cotton_pct": 100,
+    "stretch_pct": 0,
+    "other_fibers": "none",
+    "recycled_share": "unknown (an owner mentions recycled cotton denim from Guatemala on some styles)",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "mid-weight (no oz)",
+    "selvedge": "no",
+    "made_in": "China per Shopbop; press copy stresses hand finishing in LA. Copy vs label conflict flagged.",
+    "construction": "Button fly, 5-pocket, straight leg. No seam or hem spec.",
+    "disclosure": 2,
+    "sources": [
+     "https://www.shopbop.com/childhood-milk-still-here/vp/v=1/1586573609.htm",
+     "https://thingtesting.com/brands/still-here/reviews"
+    ]
+   },
+   "gates_applied": [
+    "Fabric: mill undisclosed -> max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Rigid 100% cotton mid-weight; no mill or weight. One owner says the in-house soft 'Cloud' twill is not suited to hard use such as cycling.",
+     "sources": [
+      "https://www.shopbop.com/childhood-milk-still-here/vp/v=1/1586573609.htm",
+      "https://thingtesting.com/brands/still-here/reviews"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "No construction spec. One owner reports a seam splitting on her newest pair (n=1), noted under red team. Null.",
+     "sources": [
+      "https://thingtesting.com/brands/still-here/reviews"
+     ]
+    },
+    "Durability": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Rent the Runway sibling (wide/barrel style, n=40 of 60): 5 say the denim loosens over a wear. Thingtesting (n=11): two praise durability, one reports a split seam and declining quality on recent pairs. Average, with a decline signal.",
+     "sources": [
+      "https://pixel.renttherunway.com/product_reviews/SHNY4",
+      "https://thingtesting.com/brands/still-here/reviews"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Sizing is variable: Shopbop advises sizing down; RTW reviewers split between small (3) and large (5). One recent-quality complaint.",
+     "sources": [
+      "https://www.shopbop.com/childhood-milk-still-here/vp/v=1/1586573609.htm",
+      "https://pixel.renttherunway.com/product_reviews/SHNY4",
+      "https://thingtesting.com/brands/still-here/reviews"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Rent the Runway SHNY4 (sibling, 40 of 60)",
+     "Thingtesting (11)"
+    ],
+    "n": 51,
+    "defect_mentions": {
+     "bagging_or_loosening": 5,
+     "seam_failure": 1,
+     "crotch_blowout": 0,
+     "fading": 0,
+     "quality_decline": 1,
+     "sizing_complaints": 9
+    },
+    "long_term_positive": 2,
+    "long_term_negative": 1,
+    "notes": "Rental reviews are single-wear; thingtesting long-term notes are few."
+   },
+   "red_team": "Production appears to have moved to China (Shopbop label) while press copy highlights LA hand finishing; one long-time buyer objects to China production at this price and another sees a quality drop with a seam failure since the brand scaled.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Clear made-in ambiguity worth flagging in the matrix.",
+   "changes_vs_v1": "Construction 3 -> null. Durability and Finishing kept at 3 but now backed by review tallies. Status provisional.",
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "quality_preview_reweighted": 6.53
+  },
+  {
+   "brand": "Mother",
+   "line": "MOTHER denim",
+   "reference_item": "The Rambler Zip Ankle (Night In Venice), high-rise straight",
+   "item_type": "high-rise straight 5-pocket jean, zip fly",
+   "price_usd": 238,
+   "price_source": "https://www.shopbop.com/rambler-zip-ankle-mother/vp/v=1/1574308662.htm",
+   "price_note": "Full retail $238 at Shopbop US (sold out in all sizes at check, 2026-11-30). Brand site could not be read.",
+   "made_in": "USA (of imported materials)",
+   "maker": "unknown",
+   "specs": "94% cotton / 5% polyester / 1% elastane mid-weight stretch; zip fly; made in USA of imported materials",
+   "spec_sheet": {
+    "composition": "94% cotton, 5% polyester, 1% elastane",
+    "cotton_pct": 94,
+    "stretch_pct": 1,
+    "other_fibers": "5% polyester",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "mid-weight (no oz)",
+    "selvedge": "no",
+    "made_in": "USA of imported materials (Shopbop)",
+    "construction": "Button closure, zip fly, 5-pocket, faded and whiskered. No seam spec.",
+    "disclosure": 2,
+    "sources": [
+     "https://www.shopbop.com/rambler-zip-ankle-mother/vp/v=1/1574308662.htm"
+    ]
+   },
+   "gates_applied": [
+    "Fabric: polyester over 20% -> max 2.5 (not fired: 5%)",
+    "Fabric: mill undisclosed -> max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Polyester-elastane stretch blend, no mill. Below the 3 anchor because synthetic content is added to a stretch fabric at $238 with nothing disclosed about the base denim.",
+     "sources": [
+      "https://www.shopbop.com/rambler-zip-ankle-mother/vp/v=1/1574308662.htm"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only fly type and wash published; no owner seam reports. Null.",
+     "sources": [
+      "https://www.shopbop.com/rambler-zip-ankle-mother/vp/v=1/1574308662.htm"
+     ]
+    },
+    "Durability": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Brand-level owner sample (Thingtesting, n=14): three say their Mother jeans held up well, including through the dryer, one says they do not stretch out; no seam or rip reports. Not Rambler-specific, flagged.",
+     "sources": [
+      "https://thingtesting.com/brands/mother/reviews"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 2.5,
+     "basis": "owner_report",
+     "evidence": "Three of 14 owners complain that sizing differs across styles (one says only about half of eight pairs fit), and one reports a fabric flaw.",
+     "sources": [
+      "https://thingtesting.com/brands/mother/reviews"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Thingtesting brand reviews (brand-level)"
+    ],
+    "n": 14,
+    "defect_mentions": {
+     "bagging": 0,
+     "crotch_blowout": 0,
+     "seam_failure": 0,
+     "fabric_flaw": 1,
+     "sizing_inconsistency": 3
+    },
+    "long_term_positive": 3,
+    "long_term_negative": 0,
+    "notes": "n under 20: anecdotal; brand-level, not the reference style."
+   },
+   "red_team": "No decline reports found. Sizing inconsistency is the recurring complaint; polyester in a $238 jean is the value flag. 'Made in USA of imported materials' is accurate labeling but means fabric origin is unknown.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "",
+   "changes_vs_v1": "Construction 3 -> null. Durability 3 kept on brand-level owner reports (flagged). Status provisional.",
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "quality_preview_reweighted": 5.33
+  },
+  {
+   "brand": "Re/Done",
+   "line": "RE/DONE Originals",
+   "reference_item": "70s High Rise Rigid Stove Pipe Jeans",
+   "item_type": "high-rise straight 5-pocket jean, button fly",
+   "price_usd": 265,
+   "price_source": "https://www.shopbop.com/high-rise-rigid-stove-pipe/vp/v=1/1585501078.htm",
+   "price_note": "Full retail $265 at Shopbop US, checked 2026-11-30 (Net-a-Porter US also $265 full). Brand site could not be read.",
+   "made_in": "Turkey",
+   "maker": "unknown (brand cites its Mexico and Turkey factories)",
+   "specs": "100% cotton mid-weight non-stretch; button fly; raw cuffs; made in Turkey. Same style also sold as 96% cotton / 3% polyester / 1% elastane 'Comfort Stretch' at the same price",
+   "spec_sheet": {
+    "composition": "100% cotton (rigid); Comfort Stretch twin: 96% cotton, 3% polyester, 1% elastane; RTW rental unit lists 98% cotton, 2% elastane",
+    "cotton_pct": 100,
+    "stretch_pct": 0,
+    "other_fibers": "none",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "mid-weight (no oz)",
+    "selvedge": "no",
+    "made_in": "Turkey (Shopbop)",
+    "construction": "Button fly, 5-pocket, raw cuffs. No seam spec.",
+    "disclosure": 2,
+    "sources": [
+     "https://www.shopbop.com/high-rise-rigid-stove-pipe/vp/v=1/1585501078.htm",
+     "https://www.shopbop.com/70s-high-rise-comfort-stretch/vp/v=1/1578792209.htm",
+     "https://www.renttherunway.com/shop/designers/redone/70s_stove_pipe_jeans"
+    ]
+   },
+   "gates_applied": [
+    "Fabric: mill undisclosed -> max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Rigid 100% cotton mid-weight, made in Turkey; no mill or weight. Renters call it sturdy and stiff.",
+     "sources": [
+      "https://www.shopbop.com/high-rise-rigid-stove-pipe/vp/v=1/1585501078.htm",
+      "https://www.renttherunway.com/product_reviews/RDN27"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only button fly and raw cuffs published; no owner seam reports. Null.",
+     "sources": [
+      "https://www.shopbop.com/high-rise-rigid-stove-pipe/vp/v=1/1585501078.htm"
+     ]
+    },
+    "Durability": {
+     "score": 3.5,
+     "basis": "owner_report",
+     "evidence": "A press owner wore the stove pipe on repeat for about a year: no sagging or stretching, colour held, hems intact. Another owner wearing a rigid sibling several times a week reports shape held. Rent the Runway (40 of 65): 2 mention stretching through the day.",
+     "sources": [
+      "https://whowhatwear.com/redone-jeans",
+      "https://www.thequalityedit.com/articles/re-done-jeans-review",
+      "https://www.renttherunway.com/product_reviews/RDN27"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "No defect reports; sizing split (5 small, 4 large of 40 rental reviews).",
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/RDN27"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Rent the Runway RDN27 (40 of 65; rental unit is 98/2 stretch)",
+     "Who What Wear one-year owner",
+     "The Quality Edit owner"
+    ],
+    "n": 42,
+    "defect_mentions": {
+     "bagging_or_stretching": 2,
+     "crotch_blowout": 0,
+     "seam_failure": 0,
+     "fading": 0,
+     "sizing_complaints": 9
+    },
+    "long_term_positive": 2,
+    "long_term_negative": 0,
+    "notes": "Rental unit is a stretch version, so its stretch-out rate is not the rigid reference's."
+   },
+   "red_team": "Brand made its name reworking vintage Levi's, but the core Originals are new denim from Turkey/Mexico. The same style name and price cover rigid 100% cotton, 98/2 elastane and 96/3/1 polyester-stretch versions.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "",
+   "changes_vs_v1": "Construction 3 -> null. Durability 3 -> 3.5 (one-year owner report). Status provisional.",
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "quality_preview_reweighted": 6.87
+  },
+  {
+   "brand": "Agolde",
+   "line": "AGOLDE",
+   "reference_item": "90's Pinch Waist High Rise Straight in Stage (rigid)",
+   "item_type": "high-rise straight 5-pocket jean, button fly",
+   "price_usd": 238,
+   "price_source": "https://agolde.com/products/90s-pinch-waist-high-rise-straight-stage",
+   "price_note": "Full retail on agolde.com, checked 2026-11-30. Washes range $208 to $268.",
+   "made_in": "Turkey (with imported materials)",
+   "maker": "unknown",
+   "specs": "100% regenerative cotton, rigid; button fly; made in Turkey; mill and weight not disclosed",
+   "spec_sheet": {
+    "composition": "100% regenerative cotton",
+    "cotton_pct": 100,
+    "stretch_pct": 0,
+    "other_fibers": "none",
+    "recycled_share": "none stated for this wash (a Shopbop wash in v1 was 22% recycled lyocell / 11% recycled cotton)",
+    "fiber_detail": "regenerative cotton",
+    "mill": "unknown",
+    "weight_spec": "unknown ('Weightless' washes are lighter)",
+    "selvedge": "no",
+    "made_in": "Turkey with imported materials (brand page)",
+    "construction": "Button fly, 12.75 in rise. No seam spec.",
+    "disclosure": 2,
+    "sources": [
+     "https://agolde.com/products/90s-pinch-waist-high-rise-straight-stage",
+     "https://agolde.com/products/90s-pinch-waist-high-rise-straight-circulate",
+     "https://agolde.com/collections/90s-pinch-waist",
+     "https://www.shopbop.com/90s-pinch-waist-high-rise/vp/v=1/1595213593.htm"
+    ]
+   },
+   "gates_applied": [
+    "Fabric: mill undisclosed -> max 4 (non-binding)",
+    "Lyocell gate (over 20% -> max 2.5) would fire on the lyocell-blend wash seen in v1, not on this reference"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Rigid 100% regenerative cotton, made in Turkey; no mill or weight. 'Weightless' and 'Comfort Stretch' variants share the style name.",
+     "sources": [
+      "https://agolde.com/products/90s-pinch-waist-high-rise-straight-stage",
+      "https://agolde.com/collections/90s-pinch-waist"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only button fly published; no owner seam reports. Null.",
+     "sources": [
+      "https://agolde.com/products/90s-pinch-waist-high-rise-straight-stage"
+     ]
+    },
+    "Durability": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Rent the Runway light-wash Pinch Waist (40 of 92): 10 reviews say it stretches out or gets baggy with wear, a high relaxation rate. A four-year owner of a sibling says pairs still look new but the seat sags between washes. Long life, poor shape retention: average.",
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/AGD67",
+      "https://purewow.com/fashion/agolde-jeans-review"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Sizing split on 165 rental fit tags (58 small, 81 true, 20 large); an owner reports inseam shrinkage after machine drying. No seam defects.",
+     "sources": [
+      "https://www.renttherunway.com/shop/designers/agolde/90s_pinch_waist_jean",
+      "https://purewow.com/fashion/agolde-jeans-review"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Rent the Runway AGD67 (40 of 92)",
+     "Rent the Runway fit tags (165)",
+     "PureWow multi-year owner"
+    ],
+    "n": 41,
+    "defect_mentions": {
+     "bagging_or_stretching": 10,
+     "crotch_blowout": 0,
+     "seam_failure": 0,
+     "fading": 0,
+     "shrinkage": 1
+    },
+    "long_term_positive": 2,
+    "long_term_negative": 1,
+    "notes": "Bagging rate about 25% in rental text, highest in this category sample."
+   },
+   "red_team": "Composition varies wash to wash under one style name (100% cotton vs lyocell/recycled-cotton blends vs comfort stretch). No decline reports found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "",
+   "changes_vs_v1": "Reference switched to brand-site rigid wash (was a 22% lyocell Shopbop wash), Fabric 3 -> 3.5. Construction 3 -> null. Durability 3.5 -> 3 on bagging tallies. Price $228 -> $238 brand site. Status provisional.",
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "quality_preview_reweighted": 6.53
+  },
+  {
+   "brand": "Frame",
+   "line": "FRAME denim",
+   "reference_item": "Le Jane Ankle, high-rise straight",
+   "item_type": "high-rise straight 5-pocket jean",
+   "price_usd": 258,
+   "price_source": "https://www.saintbernard.com/products/frame-womens-le-jane-ankle-jean",
+   "price_note": "Full retail $258 at Saint Bernard US, checked 2026-11-30. Le Jane no longer appears on frame-store.com; FRAME's current best-selling straight is The Cigarette ($298, 99/1 cotton-elastane). PureWow cited Le Jane at $288 full length.",
+   "made_in": "unknown (not listed)",
+   "maker": "unknown",
+   "specs": "79% cotton / 20% recycled cotton / 1% elastane, medium stretch; button and zip fly; origin not listed",
+   "spec_sheet": {
+    "composition": "79% cotton, 20% recycled cotton, 1% elastane",
+    "cotton_pct": 99,
+    "stretch_pct": 1,
+    "other_fibers": "none",
+    "recycled_share": "20% (recycled cotton)",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "selvedge": "no",
+    "made_in": "unknown",
+    "construction": "Button and zip fly, belt loops, 5-pocket. No seam spec.",
+    "disclosure": 1,
+    "sources": [
+     "https://www.saintbernard.com/products/frame-womens-le-jane-ankle-jean",
+     "https://frame-store.com/products/the-cigarette-1048889-regn",
+     "https://frame-store.com/products/le-sleek-straight-black"
+    ]
+   },
+   "gates_applied": [
+    "Fabric: mill undisclosed -> max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Low-elastane cotton with 20% recycled (shorter-staple) cotton; no mill. Fair stretch blend. Brand's Le Sleek straight is 81% cotton / 11% lyocell / 6% Elasterell-P / 2% elastane, so the line skews toward stretch.",
+     "sources": [
+      "https://www.saintbernard.com/products/frame-womens-le-jane-ankle-jean",
+      "https://frame-store.com/products/le-sleek-straight-black"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "No construction details beyond closures; no owner seam reports. Null.",
+     "sources": [
+      "https://www.saintbernard.com/products/frame-womens-le-jane-ankle-jean"
+     ]
+    },
+    "Durability": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "A press owner wore Le Jane for several months: the waistband stretched with wear and recovered after washing; no seam or fading issues mentioned. Rent the Runway FRAME jean (33): 1 stretch-out, 1 pocket flare.",
+     "sources": [
+      "https://www.purewow.com/fashion/frame-le-jane-jeans-review",
+      "https://storefront-next.renttherunway.com/product_reviews/FRM16"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Rental fit tags split (3 small, 6 large, 7 true); press owner sized down and needed hemming.",
+     "sources": [
+      "https://storefront-next.renttherunway.com/product_reviews/FRM16",
+      "https://www.purewow.com/fashion/frame-le-jane-jeans-review"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Rent the Runway FRM16 (33, style unnamed)",
+     "PureWow several-month owner"
+    ],
+    "n": 34,
+    "defect_mentions": {
+     "bagging_or_stretching": 2,
+     "crotch_blowout": 0,
+     "seam_failure": 0,
+     "fading": 0,
+     "sizing_complaints": 9
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "RTW style not confirmed as Le Jane; flagged as sibling."
+   },
+   "red_team": "Country of origin not disclosed by brand or retailer. Le Jane appears to have been dropped from the brand's own site, so the reference may be a legacy item. Recycled content is a sustainability claim that typically shortens staple.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "",
+   "changes_vs_v1": "Construction 3 -> null. Durability/Finishing 3 now owner-evidenced. Status provisional.",
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "quality_preview_reweighted": 6.0
+  },
+  {
+   "brand": "Citizens of Humanity",
+   "line": "Citizens of Humanity",
+   "reference_item": "Daphne Crop High Rise Stovepipe (Checkmate wash)",
+   "item_type": "high-rise cropped straight 5-pocket jean",
+   "price_usd": 218,
+   "price_source": "https://www.saintbernard.com/products/citizens-of-humanity-womens-daphne-crop-high-rise-stovepipe-jean-1",
+   "price_note": "Full retail $218 at Saint Bernard US, checked 2026-11-30 (sold out in size shown). Brand page for the Peppercorn wash showed no price.",
+   "made_in": "unknown for Checkmate; Peppercorn wash 'Made in USA with imported materials'",
+   "maker": "unknown",
+   "specs": "98% cotton / 2% polyurethane stretch (Checkmate); Peppercorn wash 59% organic cotton / 40% Ecovero viscose / 1% elastane; button and zip fly; raw hem",
+   "spec_sheet": {
+    "composition": "98% cotton, 2% polyurethane (Checkmate). Same style, Peppercorn wash: 59% organic cotton, 40% viscose, 1% elastane",
+    "cotton_pct": 98,
+    "stretch_pct": 2,
+    "other_fibers": "none (Checkmate); 40% viscose (Peppercorn)",
+    "recycled_share": "none stated",
+    "fiber_detail": "organic cotton in Peppercorn",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "selvedge": "no",
+    "made_in": "Not listed for Checkmate; USA with imported materials for Peppercorn; other washes 'Imported'",
+    "construction": "Button and zip fly, belt loops, 5-pocket, raw edge hem. No seam spec.",
+    "disclosure": 1,
+    "sources": [
+     "https://www.saintbernard.com/products/citizens-of-humanity-womens-daphne-crop-high-rise-stovepipe-jean-1",
+     "https://citizensofhumanity.com/collections/straight-narrow/products/daphne-crop-high-rise-stovepipe-in-peppercorn",
+     "https://www.intermixonline.com/Citizens%20of%20Humanity/Daphne%20High-Rise%20Stovepipe%20Jeans/1903-1254+DAPHNE+NVRO.html"
+    ]
+   },
+   "gates_applied": [
+    "Fabric: elastane over 2% -> max 3.5 (not fired: 2%)",
+    "Fabric: viscose over 20% -> max 2.5 (fires on the Peppercorn wash of the same style; not on the Checkmate reference)",
+    "Fabric: mill undisclosed -> max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Checkmate is a 2% polyurethane stretch with no mill named: stretch-blend anchor. A buyer of the Peppercorn wash at the same name gets a 40% viscose blend that the gate would cap at 2.5.",
+     "sources": [
+      "https://www.saintbernard.com/products/citizens-of-humanity-womens-daphne-crop-high-rise-stovepipe-jean-1",
+      "https://citizensofhumanity.com/collections/straight-narrow/products/daphne-crop-high-rise-stovepipe-in-peppercorn"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Closures and raw hem only; no owner seam reports. Null.",
+     "sources": [
+      "https://www.saintbernard.com/products/citizens-of-humanity-womens-daphne-crop-high-rise-stovepipe-jean-1"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only rental-wear reports on a sibling (Elsa): 3 of 40 say it stretched out. No long-term reports. Null.",
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/COH31"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Sibling Elsa on Rent the Runway: fit tags 21 runs small, 12 true, 0 large; no seam defects; one note of seam fading. Sibling, flagged.",
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/COH31"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Rent the Runway COH31 Elsa (sibling, 40 of 46)"
+    ],
+    "n": 40,
+    "defect_mentions": {
+     "bagging_or_stretching": 3,
+     "crotch_blowout": 0,
+     "seam_failure": 0,
+     "fading": 1,
+     "sizing_runs_small": 21
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Elsa is a heavier non-stretch cotton; not the Daphne fabric."
+   },
+   "red_team": "The same style name spans 98/2 PU stretch, 40% viscose and other blends, and origin varies between USA and 'Imported' across washes. Buyers cannot tell fabric quality from the style name.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "",
+   "changes_vs_v1": "Fabric 2.5 -> 3 (reference pinned to the priced Checkmate wash; viscose wash noted with its gate). Construction/Durability 3 -> null. Status provisional.",
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "quality_preview_reweighted": 6.0
+  },
+  {
+   "brand": "Madewell",
+   "line": "Madewell",
+   "reference_item": "The '90s Straight Jean, Norman wash (NM187, Candiani)",
+   "item_type": "high-rise straight 5-pocket jean",
+   "price_usd": 128,
+   "price_source": "https://madewell.com/p/womens/clothing/jeans/the-90s-straight-jean-in-norman-wash/NM187",
+   "price_note": "Full retail $128 on madewell.com (sale $79.99 and sold out at check, 2026-11-30).",
+   "made_in": "unknown ('Imported')",
+   "maker": "Candiani (named on product page)",
+   "specs": "99% Regenagri cotton / 1% elastane, Candiani denim, light stretch; 11.5in rise; imported. Same style also in ISKO 95/3 recycled poly/2 elastane and in rigid Orta 100% cotton",
+   "spec_sheet": {
+    "composition": "99% Regenagri cotton, 1% elastane",
+    "cotton_pct": 99,
+    "stretch_pct": 1,
+    "other_fibers": "none",
+    "recycled_share": "none stated for this wash (ISKO wash: 58% of cotton recycled plus 3% recycled polyester)",
+    "fiber_detail": "Regenagri-certified cotton",
+    "mill": "Candiani (Italy), named by brand",
+    "weight_spec": "unknown",
+    "selvedge": "no",
+    "made_in": "Imported, country not stated",
+    "construction": "5-pocket with 'Magic Pockets'. No seam or hem spec.",
+    "disclosure": 2,
+    "sources": [
+     "https://madewell.com/p/womens/clothing/jeans/the-90s-straight-jean-in-norman-wash/NM187",
+     "https://madewell.com/the-%2790s-straight-jean-in-barlow-wash-NM188.html",
+     "https://madewell.com/the-'90s-straight-jean-in-grenhart-wash-NO895.html"
+    ]
+   },
+   "gates_applied": [
+    "none fired (mill disclosed; elastane 1%)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Named premium mill (Candiani) and only 1% elastane: two of the four 5-anchor elements; weight, selvedge and dye method not stated.",
+     "sources": [
+      "https://madewell.com/p/womens/clothing/jeans/the-90s-straight-jean-in-norman-wash/NM187"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "No construction details published; no owner seam reports. Null.",
+     "sources": [
+      "https://madewell.com/p/womens/clothing/jeans/the-90s-straight-jean-in-norman-wash/NM187"
+     ]
+    },
+    "Durability": {
+     "score": 2.5,
+     "basis": "owner_report",
+     "evidence": "No wear reports for the '90s Straight itself. Closest sibling evidence: Rent the Runway Perfect Vintage Jean (40 of 44) has about 10 reviews saying it stretches out or loosens quickly; a Thingtesting owner reports a hole a few months after purchase; an r/femalefashionadvice poster found a new pair noticeably thinner than a five-year-old one. Sibling/brand-level, flagged.",
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/MDW117",
+      "https://thingtesting.com/brands/madewell/reviews",
+      "https://cal1.lr.ggtyler.dev/r/femalefashionadvice/comments/z4kzvh/mid_range_brands_that_are_consistently_decent"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Sibling rental tags skew large (11 large, 26 true, 0 small; about 15 texts advise sizing down) while the '90s Straight page says it runs small, so sizing direction varies by style; an FFA thread calls the brand inconsistent. No seam defects.",
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/MDW117",
+      "https://madewell.com/p/womens/clothing/jeans/the-90s-straight-jean-in-norman-wash/NM187",
+      "https://cal1.lr.ggtyler.dev/r/femalefashionadvice/comments/z4kzvh/mid_range_brands_that_are_consistently_decent"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Rent the Runway MDW117 Perfect Vintage Jean (sibling, 40 of 44)",
+     "Thingtesting Madewell (8 jeans mentions)",
+     "r/femalefashionadvice mid-range brands thread (4 Madewell comments)",
+     "The Everygirl multi-style review"
+    ],
+    "n": 52,
+    "defect_mentions": {
+     "bagging_or_stretching": 11,
+     "holes": 1,
+     "thinner_fabric": 1,
+     "crotch_blowout": 0,
+     "seam_failure": 0,
+     "sizing_complaints": 17
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 2,
+    "notes": "All sibling or brand-level; none is the Candiani '90s Straight."
+   },
+   "red_team": "The '90s Straight name spans three different fabrics from three mills: Candiani 99/1, ISKO with 3% recycled polyester and 2% elastane, and rigid Orta 100% cotton, all at $128. Country of origin never stated. Brand commentary on decline concerns style and positioning, not fabric.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Best materials disclosure per dollar in the set; wear evidence is sibling-only and points to stretch-out, so Fabric overstates what owners experience.",
+   "changes_vs_v1": "Reference moved from the discontinued Orta rigid wash (final sale) to the current Candiani wash; Fabric 3.5 -> 4. Construction 3 -> null; Durability 3 -> 2.5 and Finishing 3 kept, both from sibling review tallies. Status provisional.",
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "quality_preview_reweighted": 6.73
+  },
+  {
+   "brand": "Levi's",
+   "line": "Levi's mainline",
+   "reference_item": "501 Original Fit Women's Jeans (Shout Out Stone, 125010438)",
+   "item_type": "high-rise straight 5-pocket jean, button fly",
+   "price_usd": 98,
+   "price_source": "https://levi.com/US/en_US/clothing/women/jeans/straight/501-original-fit-womens-jeans/p/125010438",
+   "price_note": "Full retail $98 on levi.com US (on sale $59.98 at check, 2026-11-30).",
+   "made_in": "Turkey (this wash)",
+   "maker": "unknown",
+   "specs": "100% cotton, labeled non-stretch (copy says 'hint of stretch'); button fly; copper-tone rivets at stress points; made in Turkey",
+   "spec_sheet": {
+    "composition": "100% cotton",
+    "cotton_pct": 100,
+    "stretch_pct": 0,
+    "other_fibers": "none",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown (owners report lighter fabric than older 501s)",
+    "selvedge": "no",
+    "made_in": "Turkey (product page); production spread across several countries",
+    "construction": "Button fly, 5-pocket, copper-colored alloy rivets at pocket corners and fly base, tan stitching (Gentleman's Gazette review of the 501).",
+    "disclosure": 2,
+    "sources": [
+     "https://levi.com/US/en_US/clothing/women/jeans/straight/501-original-fit-womens-jeans/p/125010438",
+     "https://www.gentlemansgazette.com/levis-jeans-review/"
+    ]
+   },
+   "gates_applied": [
+    "Fabric: mill undisclosed -> max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "100% cotton non-selvedge, no mill; label says non-stretch while copy says a hint of stretch. Several owners report newer pairs feel lighter and thinner than older 501s.",
+     "sources": [
+      "https://levi.com/US/en_US/clothing/women/jeans/straight/501-original-fit-womens-jeans/p/125010438",
+      "https://www.zappos.com/product/review/9965466",
+      "https://www.gentlemansgazette.com/levis-jeans-review/"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Standard riveted 5-pocket with button fly; rivets reinforce pocket corners and fly. Nothing above standard, and owner reports of crotch tears point to seam/fabric stress points.",
+     "sources": [
+      "https://www.gentlemansgazette.com/levis-jeans-review/",
+      "https://lr.us.psf.lt/r/BIFLfails/comments/178hz4k/levis_jeans_made_in_the_last_few_years"
+     ]
+    },
+    "Durability": {
+     "score": 2.5,
+     "basis": "owner_report",
+     "evidence": "Mixed and trending down: Zappos women's 501 (n=18) has 3 thinner-fabric complaints and 1 loosening, 1 multi-year positive; a Reddit BIFL thread has 4 posters with crotch tears within months (men's models) and none defending; Gentleman's Gazette readers split roughly 9 decline vs 8 decades-long wear, with one women's 501 hole report.",
+     "sources": [
+      "https://www.zappos.com/product/review/9965466",
+      "https://lr.us.psf.lt/r/BIFLfails/comments/178hz4k/levis_jeans_made_in_the_last_few_years",
+      "https://www.gentlemansgazette.com/levis-jeans-review/"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 2.5,
+     "basis": "owner_report",
+     "evidence": "8 of 18 Zappos reviewers report sizing inconsistency; one Reddit poster cites inconsistent proportions and rough QC; multi-country sourcing.",
+     "sources": [
+      "https://www.zappos.com/product/review/9965466",
+      "https://lr.us.psf.lt/r/BIFLfails/comments/178hz4k/levis_jeans_made_in_the_last_few_years"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Zappos women's 501 (18)",
+     "Reddit r/BIFLfails thread (5 posters)",
+     "Gentleman's Gazette reader comments (about 32)"
+    ],
+    "n": 55,
+    "defect_mentions": {
+     "crotch_blowout": 5,
+     "thinner_fabric": 6,
+     "bagging": 1,
+     "sizing_inconsistency": 9,
+     "holes": 1
+    },
+    "long_term_positive": 9,
+    "long_term_negative": 5,
+    "notes": "Most long-term positives are men describing older pairs; most negatives describe recent production. Partly men's sample, flagged."
+   },
+   "red_team": "Reader reports of thinner denim (one owner weighed a new pair about a third lighter than an older one) and early crotch failure versus older 501s; production spread across Turkey, Bangladesh, Cambodia and others.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Levi's Made in Japan line is scored separately.",
+   "changes_vs_v1": "Durability 3 -> 2.5 and Finishing 3 -> 2.5 on review tallies; Construction 3 kept but now evidenced. Status verified.",
+   "status": "verified",
+   "insufficient_evidence": false,
+   "quality_preview_reweighted": 5.65
+  },
+  {
+   "brand": "Abercrombie",
+   "line": "Abercrombie & Fitch (Curve Love / Classic)",
+   "reference_item": "Curve Love Mid Rise 90s Straight Jean (Vintage Comfort Stretch)",
+   "item_type": "mid-rise straight 5-pocket jean",
+   "price_usd": 90,
+   "price_source": "https://www.abercrombie.com/shop/us/p/curve-love-mid-rise-90s-straight-jean-62335822",
+   "price_note": "Full retail $90 USD on abercrombie.com/shop/us (clearance $49.99 at check, 2026-11-30). Resolves the first pass's unconfirmed CAD $100.",
+   "made_in": "unknown ('Imported')",
+   "maker": "unknown",
+   "specs": "99% cotton / 1% elastane 'Vintage Comfort Stretch'; pocket bag 70% polyester / 30% cotton; imported",
+   "spec_sheet": {
+    "composition": "99% cotton, 1% elastane; pocket bag 70% polyester, 30% cotton",
+    "cotton_pct": 99,
+    "stretch_pct": 1,
+    "other_fibers": "none in shell",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown (owners call it thick)",
+    "selvedge": "no",
+    "made_in": "Imported, country not stated",
+    "construction": "5-pocket; poly-cotton pocketing. No seam spec.",
+    "disclosure": 1,
+    "sources": [
+     "https://www.abercrombie.com/shop/us/p/curve-love-mid-rise-90s-straight-jean-62335822",
+     "https://www.abercrombie.com/shop/am/p/curve-love-mid-rise-90s-straight-jean-62335822"
+    ]
+   },
+   "gates_applied": [
+    "Fabric: mill undisclosed -> max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Near-rigid 99/1 cotton-elastane with no mill; reviewers describe it as thick. Stretch-blend anchor.",
+     "sources": [
+      "https://www.abercrombie.com/shop/us/p/curve-love-mid-rise-90s-straight-jean-62335822",
+      "https://www.zappos.com/product/review/9607908"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Only structural datum is pocketing: a 70/30 polyester-cotton pocket bag, which is standard mass-market spec (neither heavy cotton nor thin). Scored at standard; thin basis, flagged.",
+     "sources": [
+      "https://www.abercrombie.com/shop/us/p/curve-love-mid-rise-90s-straight-jean-62335822"
+     ]
+    },
+    "Durability": {
+     "score": 3.5,
+     "basis": "owner_report",
+     "evidence": "A tester wore a Curve Love sibling weekly for nine months and it had not stretched out much; Zappos (25 of 34 read) has no bagging, rip or seam mentions; brand site shows 4.5 stars on 4,050 reviews (moderated).",
+     "sources": [
+      "https://reviewed.com/style/content/abercrombie-fitch-curve-love-jeans-review",
+      "https://www.zappos.com/product/review/9607908",
+      "https://www.abercrombie.com/shop/us/p/curve-love-mid-rise-90s-straight-jean-62335822"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "basis": "owner_report",
+     "evidence": "No defect mentions in 25 Zappos reviews; sizing comments are mostly length-option guidance; brand reports 'true to size' consensus.",
+     "sources": [
+      "https://www.zappos.com/product/review/9607908",
+      "https://www.abercrombie.com/shop/us/p/curve-love-mid-rise-90s-straight-jean-62335822"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Zappos Curve Love 90s Ultra High Rise Straight (25 of 34)",
+     "Reviewed.com nine-month owner (flare sibling)",
+     "abercrombie.com aggregate 4.5 on 4,050 (moderated)"
+    ],
+    "n": 26,
+    "defect_mentions": {
+     "bagging": 0,
+     "crotch_blowout": 0,
+     "seam_failure": 0,
+     "thin_fabric": 0,
+     "sizing_comments": 15
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "Zappos style is an ultra-high-rise sibling; text-level evidence modest."
+   },
+   "red_team": "Country of origin undisclosed. Constant promotions mean full price is rarely paid. Polyester-heavy pocketing is a cost-saving detail. No decline reports found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Performs about level with or slightly ahead of mainline Levi's on the evidence available.",
+   "changes_vs_v1": "Price CAD-unconfirmed $100 -> US $90. Durability 3 -> 3.5, Finishing 3 -> 3.5 on review evidence; Construction 3 now tied to pocketing spec. Status verified.",
+   "status": "verified",
+   "insufficient_evidence": false,
+   "quality_preview_reweighted": 6.35
+  }
+ ],
+ "suggested_additions": [
+  {
+   "brand": "RRL (Ralph Lauren) women's denim",
+   "why": "Researched and added this pass (insufficient_evidence: women's core straight is a 98/2 stretch with no reviews). The women's rigid Japanese selvedge Vintage Straight Fit would be the better reference when back in stock."
+  },
+  {
+   "brand": "Celine (women's denim)",
+   "why": "Researched and added this pass (insufficient_evidence: 100% cotton, made in Japan, $1,200, but no construction or wear evidence)."
+  },
+  {
+   "brand": "Kapital or 45R (women's)",
+   "why": "Japanese makers with genuine women's rigid denim and disclosed Japanese production; would fill the women's heritage-denim gap that Iron Heart (no women's range) and RRL (stretch women's core) leave. Not researched."
+  }
+ ]
+}

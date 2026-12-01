@@ -1,0 +1,1378 @@
+{
+ "category": "dresses_day",
+ "job": "dresses_day_add",
+ "checked_date": "2026-12-01",
+ "method_notes": [
+  "Weights: Fabric 30, Fit and cut 25 (required), Construction 15, Durability 20, Finishing and consistency 10. quality_score_0_5 = weighted mean of evidenced criteria.",
+  "Raw scores with n; no pre-shrinkage. Complaints as rates with n, only against the piece concerned. Mill disclosure never moves a score.",
+  "Fit and cut only with retailer fit data (RTR votes, Nordstrom/Mytheresa/Selfridges/Moda fit notes) or 2+ owner/editor observations; a lone retailer 'true to size' or 'fits large' note scores no higher than 3.0. Brand copy alone caps at 3.5.",
+  "Desirability for dresses_day has no resale component (Addendum). Full-price checks fell in the Black Friday/Cyber Monday window.",
+  "Chanel RTW is not sold online; pieces are archive resale examples. Neiman Marcus blocked the browser (bot page) and was not bypassed.",
+  "Founding years marked 'general knowledge' not verified this pass."
+ ],
+ "brands": [
+  {
+   "brand": "Akris",
+   "pieces": [
+    {
+     "name": "Double-face wool flannel sheath dress (jewel neck, midi, flared asymmetric hem)",
+     "why_core": "Double-face wool sheaths are the Akris day uniform: the house cuts a sheath in double-face wool every season (Nordstrom, Bergdorf and akris.com all carry versions). This one is 100% virgin wool, Swiss made, midi.",
+     "price_usd": null,
+     "price_source": "https://www.nordstrom.com/s/double-face-wool-flannel-sheath-dress/8263662 (sold out; no price shown). Current akris.com double-face sheaths run $2,790-$2,990 (https://akris.com/collections/akris-dresses/products/wool-double-face-sheath-dress-with-long-sleeves-ink)",
+     "spec_sheet": {
+      "composition": "100% virgin wool, double-face flannel",
+      "lined": "Not mentioned (double-face is finished both sides)",
+      "sheer": "No",
+      "washable": "Dry clean",
+      "mill": null,
+      "made_in": "Switzerland",
+      "closure": "Hidden back zip",
+      "construction": "Double-face sheath, back vent, flared asymmetric hem",
+      "disclosure": 2,
+      "sources": [
+       "https://www.nordstrom.com/s/double-face-wool-flannel-sheath-dress/8263662"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.0,
+       "basis": "spec",
+       "evidence": "100% virgin wool double-face: dense, opaque, holds shape; Akris fabrics come mostly from north-Italian specialist mills (Wikipedia). Dry clean.",
+       "sources": [
+        "https://www.nordstrom.com/s/double-face-wool-flannel-sheath-dress/8263662",
+        "https://en.wikipedia.org/wiki/Akris"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Nordstrom: true to size; alterations offered. Zero reviews, so no owner confirmation.",
+       "sources": [
+        "https://www.nordstrom.com/s/double-face-wool-flannel-sheath-dress/8263662"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec (copy cap 3.5)",
+       "evidence": "Double-face wool requires hand-finished edges and seams; made in Akris's own Swiss ateliers. No inside photos or teardown.",
+       "sources": [
+        "https://www.nordstrom.com/s/double-face-wool-flannel-sheath-dress/8263662",
+        "https://en.wikipedia.org/wiki/Akris"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Nordstrom (0 reviews)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size (Nordstrom). Sheath: fit shoulders and hips; Akris runs in US/DE sizes (US 4 = DE 34).",
+      "sleeve_and_length_options": "This one sleeveless; Akris cuts the same cloth with 3/4 and long bracelet sleeves ($2,790-$2,990).",
+      "closure": "Back zip: on a sheath she will likely need help or a zip puller.",
+      "lined_or_slip": "Double-face needs no slip; opaque.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Mid-weight wool: autumn to spring.",
+      "alteration": "Double-face seams are bound or hand-closed, so letting out is limited; hems and taking in are routine for a skilled tailor. Nordstrom offers alterations.",
+      "packability": "Akris says its double-face wool resists wrinkles and holds shape (akris.com); good for travel.",
+      "where_to_try": "Akris boutique on Madison Ave NYC (also Boston, Palm Beach, Bal Harbour, Chicago, Dallas, Houston, Atlanta); 20+ Neiman Marcus and 30-some Saks doors; Akris trunk shows.",
+      "returns": "Nordstrom: free returns any time. akris.com: free returns on full-price items; sale items not covered.",
+      "caveat": "Superb cloth and Swiss make, but no owner has reviewed it online; try it at a trunk show where a fitter can pin it."
+     },
+     "sources": [
+      "https://www.nordstrom.com/s/double-face-wool-flannel-sheath-dress/8263662",
+      "https://en.wikipedia.org/wiki/Akris",
+      "https://akris.com/collections/akris-dresses/products/wool-double-face-sheath-dress-with-long-sleeves-ink"
+     ],
+     "evidenced_weight_pct": 70,
+     "quality_score_0_5": 3.54,
+     "evidence_flag": null
+    },
+    {
+     "name": "Long-sleeve wool-blend sheath dress (jewel neck, barrel sleeves)",
+     "why_core": "The sleeved version of the Akris sheath, which is what this buyer most wants: jewel neck, rounded long sleeves, Swiss made.",
+     "price_usd": null,
+     "price_source": "https://www.nordstrom.com/s/long-sleeve-wool-blend-sheath-dress/8431867 (sold out; no price shown)",
+     "spec_sheet": {
+      "composition": "75% wool, 25% polyester",
+      "lined": "Not mentioned",
+      "sheer": "No",
+      "washable": "Dry clean",
+      "mill": null,
+      "made_in": "Switzerland",
+      "closure": "Hidden side/back zip",
+      "construction": "Sheath with barrel sleeves",
+      "disclosure": 1,
+      "sources": [
+       "https://www.nordstrom.com/s/long-sleeve-wool-blend-sheath-dress/8431867"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Wool with 25% polyester: durable but less fine than the house's double-face wools.",
+       "sources": [
+        "https://www.nordstrom.com/s/long-sleeve-wool-blend-sheath-dress/8431867"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Nordstrom: true to size. No reviews.",
+       "sources": [
+        "https://www.nordstrom.com/s/long-sleeve-wool-blend-sheath-dress/8431867"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Swiss made; lining not stated.",
+       "sources": [
+        "https://www.nordstrom.com/s/long-sleeve-wool-blend-sheath-dress/8431867"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Nordstrom (0 reviews)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size.",
+      "sleeve_and_length_options": "Long rounded sleeves; length not stated.",
+      "closure": "Hidden side or back zip (page ambiguous); a side zip is manageable alone.",
+      "lined_or_slip": "Lining not stated: check whether a slip is needed.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Mid-weight.",
+      "alteration": "Sleeves and hem shorten easily.",
+      "packability": "Wool-poly blend resists creasing.",
+      "where_to_try": "Nordstrom; Akris boutiques; Neiman Marcus and Saks.",
+      "returns": "Nordstrom free returns.",
+      "caveat": "Check the label: Akris mixes polyester into some day wools."
+     },
+     "sources": [
+      "https://www.nordstrom.com/s/long-sleeve-wool-blend-sheath-dress/8431867"
+     ],
+     "evidenced_weight_pct": 70,
+     "quality_score_0_5": 3.0,
+     "evidence_flag": null
+    },
+    {
+     "name": "Mock-neck double-face wool dress, 3/4 sleeves (belted, silk lined)",
+     "why_core": "Current-season Akris day dress with the sleeve length older buyers ask for; double-face wool with a silk-stretch lining and leather belt.",
+     "price_usd": 2790,
+     "price_source": "https://us.akris.com/collections/sheath-dress/products/mock-neck-double-face-wool-3-4-length-sleeve-dress-aquamarine (full price, checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "99% wool, 1% polyamide",
+      "lined": "Yes, 92% silk, 8% elastane",
+      "sheer": "No",
+      "washable": "Not stated",
+      "mill": null,
+      "made_in": "Imported (page); brand states Swiss ateliers",
+      "closure": "Not specified",
+      "construction": "Fitted sheath, mock neck, leather belt",
+      "disclosure": 1,
+      "sources": [
+       "https://us.akris.com/collections/sheath-dress/products/mock-neck-double-face-wool-3-4-length-sleeve-dress-aquamarine"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.0,
+       "basis": "spec",
+       "evidence": "Double-face wool with silk lining.",
+       "sources": [
+        "https://us.akris.com/collections/sheath-dress/products/mock-neck-double-face-wool-3-4-length-sleeve-dress-aquamarine"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Model size only (5'9\", US 4); no fit bar.",
+       "sources": [
+        "https://us.akris.com/collections/sheath-dress/products/mock-neck-double-face-wool-3-4-length-sleeve-dress-aquamarine"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec (copy cap 3.5)",
+       "evidence": "Silk-lined double-face sheath with belt.",
+       "sources": [
+        "https://us.akris.com/collections/sheath-dress/products/mock-neck-double-face-wool-3-4-length-sleeve-dress-aquamarine"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Fitted; model 5'9\" in US 4.",
+      "sleeve_and_length_options": "3/4 sleeves; long-sleeve sibling (ink) $2,990.",
+      "closure": null,
+      "lined_or_slip": "Silk lined.",
+      "care": null,
+      "weight_or_warmth": "Mid-weight wool.",
+      "alteration": null,
+      "packability": "Brand says double-face resists wrinkles.",
+      "where_to_try": "Akris boutiques and trunk shows.",
+      "returns": "akris.com: free returns on full-price items.",
+      "caveat": "Fit unverified; buy in person."
+     },
+     "sources": [
+      "https://us.akris.com/collections/sheath-dress/products/mock-neck-double-face-wool-3-4-length-sleeve-dress-aquamarine"
+     ],
+     "evidenced_weight_pct": 45,
+     "quality_score_0_5": 3.83,
+     "evidence_flag": "under 50% of quality weight evidenced"
+    }
+   ],
+   "brand_quality_note": "For day dresses Akris has the best cloth-and-origin spec in this set: double-face virgin wool, silk linings, made in its own Swiss ateliers. But owner evidence is absent: Nordstrom pages show zero reviews and only 'true to size' notes, so fit and wear rest on retailer notes. Read labels: some day wools carry 25% polyester.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 7,
+    "insider_score": 9,
+    "fullprice_score": 4,
+    "staying_power": 9,
+    "since_year": 1922,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "About 70 US doors (20+ Neiman Marcus, 30-some Saks), boutiques in 8 US cities; grows by trunk shows and word of mouth with very little advertising; Nordstrom lists 164 Akris items.",
+      "sources": [
+       "https://en.wikipedia.org/wiki/Akris",
+       "https://www.nordstrom.com/brands/akris--11093/women/clothing"
+      ]
+     },
+     "insider": {
+      "note": "Swiss family house; clients include Amal Clooney, Princess Charlene, Condoleezza Rice, Diane Sawyer; no licensing or fragrance.",
+      "sources": [
+       "https://en.wikipedia.org/wiki/Akris"
+      ]
+     },
+     "fullprice": {
+      "note": "Holiday window 2026-12-01: 15 of 18 Akris dresses on Nordstrom's first page at 40% off; akris.com sale items 40-60% off. Current-season pieces stay full price.",
+      "sources": [
+       "https://www.nordstrom.com/brands/akris--11093/women/clothing",
+       "https://akris.com/en-us/collections/long-sleeve-dress"
+      ]
+     },
+     "staying_power": {
+      "note": "Founded 1922; double-face sheaths repeated each season.",
+      "sources": [
+       "https://en.wikipedia.org/wiki/Akris",
+       "https://pamperherself.substack.com/p/akris-switzerlands-century-old-st"
+      ]
+     },
+     "taste": {
+      "note": "No logos; architectural and restrained.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [],
+    "score_v3": 7.44,
+    "score_v3_excl_missing_renormalized": 7.44,
+    "resale_note": "dresses_day: no resale component per Addendum"
+   },
+   "red_team": "The likely reference brand for this buyer has spec, not proof: no owner, editor or rental review was found for any Akris dress. Markdown depth was read during Black Friday/Cyber Monday. One critic (Substack) finds Akris cashmere rougher than Barrie or Cucinelli, a cloth note not tested on dresses.",
+   "positive_evidence": [
+    "100% virgin wool double-face, Swiss made (Nordstrom)",
+    "Silk linings on current sheaths",
+    "Sleeve options: long, 3/4 and sleeveless in the same cloth"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.27,
+   "piece_spread": 0.54,
+   "pieces_in_brand_mean": [
+    "Double-face wool flannel sheath dress (jewel neck, midi, flared asymmetric hem)",
+    "Long-sleeve wool-blend sheath dress (jewel neck, barrel sleeves)"
+   ]
+  },
+  {
+   "brand": "Giorgio Armani",
+   "pieces": [
+    {
+     "name": "Stretch crêpe long-sleeve dress (stand collar, straight)",
+     "why_core": "Armani's day dress is a quiet long-sleeve crêpe column with a stand or funnel collar; this grey version is typical of the line.",
+     "price_usd": 5084,
+     "price_source": "https://italist.com/products/giorgio-armani-dress-gray-5559513227 (full price shown by italist; marked $2,440, 51% off, 2026-12-01)",
+     "spec_sheet": {
+      "composition": "80% acetate, 17% silk, 3% elastane",
+      "lined": "Not stated",
+      "sheer": "No",
+      "washable": "Not stated",
+      "mill": null,
+      "made_in": "Not stated",
+      "closure": "Not stated",
+      "construction": "Fitted bodice, narrow waist, tapered long sleeves",
+      "disclosure": 0,
+      "sources": [
+       "https://italist.com/products/giorgio-armani-dress-gray-5559513227"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Mostly acetate with some silk: drapes well, but acetate is weaker and marks with perspiration.",
+       "sources": [
+        "https://italist.com/products/giorgio-armani-dress-gray-5559513227"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Size-guide advice only (size up between sizes); no fit bar or owner data.",
+       "sources": [
+        "https://italist.com/products/giorgio-armani-dress-gray-5559513227"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Italist: size up between sizes for a relaxed fit; IT/EU sizing (EU 40 mapped to XS here).",
+      "sleeve_and_length_options": "Long tapered sleeves.",
+      "closure": null,
+      "lined_or_slip": null,
+      "care": null,
+      "weight_or_warmth": null,
+      "alteration": null,
+      "packability": null,
+      "where_to_try": "Giorgio Armani Madison Ave boutique; Neiman Marcus, Bergdorf.",
+      "returns": "Italist terms not read.",
+      "caveat": "Acetate-heavy at a $5,000 list price."
+     },
+     "sources": [
+      "https://italist.com/products/giorgio-armani-dress-gray-5559513227"
+     ],
+     "evidenced_weight_pct": 30,
+     "quality_score_0_5": 3.0,
+     "evidence_flag": "under 50% of quality weight evidenced"
+    },
+    {
+     "name": "Jersey long-sleeve midi with embellished hip (fully lined)",
+     "why_core": "Armani's signature soft jersey dress with a draped bodice: easy to wear from lunch to dinner; sold at Saks.",
+     "price_usd": 2595,
+     "price_source": "https://www.thecoolhour.com/products/giorgio-armani-womens-jersey-embellished-midi-dress/ (Saks listing via aggregator, full price)",
+     "spec_sheet": {
+      "composition": "98% viscose, 2% elastane",
+      "lined": "Fully lined, 82% polyamide, 18% elastane",
+      "sheer": "No",
+      "washable": "Dry clean only",
+      "mill": null,
+      "made_in": "Italy",
+      "closure": "Concealed back zip",
+      "construction": "Gathered jersey, asymmetric neckline, front slit, hip embellishment",
+      "disclosure": 1,
+      "sources": [
+       "https://www.thecoolhour.com/products/giorgio-armani-womens-jersey-embellished-midi-dress/"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Viscose jersey with stretch lining: comfortable and packable; no silk or wool.",
+       "sources": [
+        "https://www.thecoolhour.com/products/giorgio-armani-womens-jersey-embellished-midi-dress/"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy only (slim fit).",
+       "sources": [
+        "https://www.thecoolhour.com/products/giorgio-armani-womens-jersey-embellished-midi-dress/"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Fully lined, Italy, concealed zip.",
+       "sources": [
+        "https://www.thecoolhour.com/products/giorgio-armani-womens-jersey-embellished-midi-dress/"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Slim fit with stretch (copy).",
+      "sleeve_and_length_options": "Long sleeves; about 56 in shoulder to hem (size 4).",
+      "closure": "Back zip.",
+      "lined_or_slip": "Fully lined.",
+      "care": "Professional dry clean; do not iron over embellishment; cool steamer; store hanging.",
+      "weight_or_warmth": "Light.",
+      "alteration": "Embellished hip limits alterations there; hem shortens.",
+      "packability": "Jersey packs well.",
+      "where_to_try": "Saks; Armani boutiques.",
+      "returns": "Not checked.",
+      "caveat": "The embellishment makes it dinner-dressy rather than a plain day dress."
+     },
+     "sources": [
+      "https://www.thecoolhour.com/products/giorgio-armani-womens-jersey-embellished-midi-dress/"
+     ],
+     "evidenced_weight_pct": 45,
+     "quality_score_0_5": 3.0,
+     "evidence_flag": "under 50% of quality weight evidenced"
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank day dresses. Specs found are acetate-silk crêpe and viscose jersey, made in Italy; no fit bar, owner or editor report was reachable (Neiman Marcus blocked the browser; RTR stocks only Emporio Armani, a different line).",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 7,
+    "insider_score": 8,
+    "fullprice_score": 6,
+    "staying_power": 9,
+    "since_year": 1975,
+    "taste_score": 10,
+    "evidence": {
+     "demand": {
+      "note": "Core Armani pieces stocked at Bergdorf, Neiman Marcus and Saks; demand not measured for day dresses.",
+      "sources": [
+       "https://www.lyst.com/shop/giorgio-armani-gowns/",
+       "https://www.thecoolhour.com/products/giorgio-armani-womens-jersey-embellished-midi-dress/"
+      ]
+     },
+     "insider": {
+      "note": "Reputation as the reference for soft, unadorned tailoring (general knowledge).",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Day dress at 51% off at an Italian marketplace in the holiday window; Armani gowns mostly full price at Bergdorf/Neiman (Lyst: 6 of 37 listings on sale).",
+      "sources": [
+       "https://italist.com/products/giorgio-armani-dress-gray-5559513227",
+       "https://www.lyst.com/shop/giorgio-armani-gowns/"
+      ]
+     },
+     "staying_power": {
+      "note": "Founded 1975 (general knowledge).",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos; muted palette.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [],
+    "score_v3": 7.69,
+    "score_v3_excl_missing_renormalized": 7.69,
+    "resale_note": "dresses_day: no resale component per Addendum"
+   },
+   "red_team": "A reference house with almost no reachable dress evidence; do not mistake its absence for weakness. Emporio Armani reviews (RTR) are a different line and were not used.",
+   "positive_evidence": [
+    "Made in Italy, fully lined jersey midi",
+    "Long sleeves standard in the line"
+   ],
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality_score_0_5": null,
+   "piece_spread": null,
+   "pieces_in_brand_mean": []
+  },
+  {
+   "brand": "Chanel",
+   "pieces": [
+    {
+     "name": "Tweed sheath dress (sleeveless, silk lined; 2002 example)",
+     "why_core": "The tweed sheath, matched to a jacket, is Chanel's permanent day dress. Chanel sells ready-to-wear only in its boutiques with no online product pages, so a documented archive example stands in for the current style.",
+     "price_usd": null,
+     "price_source": "https://www.1stdibs.com/fashion/clothing/day-dresses/chanel-black-tweed-sleeveless-dress-sz-fr38/id-v_75426/ (resale; price not shown)",
+     "spec_sheet": {
+      "composition": "Tweed: 72% wool, 8% nylon, 8% acrylic, 7% rayon, 3% polyethylene (listing)",
+      "lined": "Yes, 90% silk, 10% spandex",
+      "sheer": "No",
+      "washable": "Dry clean",
+      "mill": null,
+      "made_in": "France",
+      "closure": "Centre back zip",
+      "construction": "Sleeveless sheath; 41 in long; FR 38",
+      "disclosure": 1,
+      "sources": [
+       "https://www.1stdibs.com/fashion/clothing/day-dresses/chanel-black-tweed-sleeveless-dress-sz-fr38/id-v_75426/"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec (resale listing)",
+       "evidence": "Wool-rich fancy tweed with synthetic novelty yarns; stretch-silk lining. No stretch in the tweed.",
+       "sources": [
+        "https://www.1stdibs.com/fashion/clothing/day-dresses/chanel-black-tweed-sleeveless-dress-sz-fr38/id-v_75426/",
+        "https://miloura.com/blogs/news/the-ultimate-chanel-dress-size-guide-what-you-need-to-know-before-buying-preloved"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only brand-level sizing advice (reseller guide; forum), not piece-level fit data.",
+       "sources": []
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Silk-lined, made in France, back zip. No inside teardown.",
+       "sources": [
+        "https://www.1stdibs.com/fashion/clothing/day-dresses/chanel-black-tweed-sleeveless-dress-sz-fr38/id-v_75426/"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Excellent condition 20+ years on (one listing): anecdotal, n=1.",
+       "sources": [
+        "https://www.1stdibs.com/fashion/clothing/day-dresses/chanel-black-tweed-sleeveless-dress-sz-fr38/id-v_75426/"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "French sizing runs about half a size small; tweed has no stretch, so size up between sizes (reseller guide). FR 38 is roughly US 4-6.",
+      "sleeve_and_length_options": "Sheaths come sleeveless, short- or 3/4-sleeved by season; usually worn with the matching jacket.",
+      "closure": "Back zip: help needed.",
+      "lined_or_slip": "Silk lined.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Mid-weight tweed.",
+      "alteration": "About 6 PurseForum posters describe Chanel seams allowing real alterations (shoulders, armholes, sleeves); 2 say recent pieces have less seam allowance. Taking in is easy; letting out depends on the season.",
+      "packability": "Tweed packs well.",
+      "where_to_try": "Chanel boutiques (NYC 57th St and others); Chanel RTW is not sold online.",
+      "returns": "Boutique policy not checked; Chanel boutique RTW is typically exchange or store credit (not verified).",
+      "caveat": "Buy it with the jacket in mind, and have it fitted in the boutique; French sizes run small."
+     },
+     "sources": [
+      "https://www.1stdibs.com/fashion/clothing/day-dresses/chanel-black-tweed-sleeveless-dress-sz-fr38/id-v_75426/",
+      "https://miloura.com/blogs/news/the-ultimate-chanel-dress-size-guide-what-you-need-to-know-before-buying-preloved",
+      "https://forum.purseblog.com/threads/chanel-rtw-reveals-chit-chat-info-thread.575102/page-2460"
+     ],
+     "evidenced_weight_pct": 45,
+     "quality_score_0_5": 3.5,
+     "evidence_flag": "under 50% of quality weight evidenced"
+    },
+    {
+     "name": "Short-sleeve tweed dress (wool-cotton, monogram silk lining; 2000s example)",
+     "why_core": "Sleeved tweed day dress, the Chanel day look for spring and lunches.",
+     "price_usd": null,
+     "price_source": "https://www.1stdibs.com/fashion/clothing/day-dresses/chanel-dress-blue-tweed-wool-cotton-multicolored-threads/id-v_3084243/ (resale; price not shown)",
+     "spec_sheet": {
+      "composition": "Wool and cotton tweed with shiny trim threads",
+      "lined": "Yes, navy monogram silk",
+      "sheer": "No",
+      "washable": "Dry clean",
+      "mill": null,
+      "made_in": "Not stated",
+      "closure": "Back zip, 60 cm",
+      "construction": "Short sleeves; 93 cm long",
+      "disclosure": 0,
+      "sources": [
+       "https://www.1stdibs.com/fashion/clothing/day-dresses/chanel-dress-blue-tweed-wool-cotton-multicolored-threads/id-v_3084243/"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Wool-cotton tweed with silk lining.",
+       "sources": [
+        "https://www.1stdibs.com/fashion/clothing/day-dresses/chanel-dress-blue-tweed-wool-cotton-multicolored-threads/id-v_3084243/"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "No piece-level fit data.",
+       "sources": []
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Silk-lined, long back zip.",
+       "sources": [
+        "https://www.1stdibs.com/fashion/clothing/day-dresses/chanel-dress-blue-tweed-wool-cotton-multicolored-threads/id-v_3084243/"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "As above: French sizing small; measure.",
+      "sleeve_and_length_options": "Short sleeves; knee length (93 cm).",
+      "closure": "Back zip, 60 cm: help needed.",
+      "lined_or_slip": "Silk lined.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Light to mid tweed.",
+      "alteration": "See forum note above.",
+      "packability": "Good.",
+      "where_to_try": "Chanel boutiques; resale (1stdibs, What Goes Around Comes Around) for archive.",
+      "returns": "Resale: per seller.",
+      "caveat": "Spec from a resale example; current boutique styles vary by season."
+     },
+     "sources": [
+      "https://www.1stdibs.com/fashion/clothing/day-dresses/chanel-dress-blue-tweed-wool-cotton-multicolored-threads/id-v_3084243/"
+     ],
+     "evidenced_weight_pct": 45,
+     "quality_score_0_5": 3.5,
+     "evidence_flag": "under 50% of quality weight evidenced"
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank. Chanel ready-to-wear is sold only in its boutiques with no online specs or reviews; archive tweed dresses show silk linings and French make, and forum owners say the seams allow real alterations, though two say allowances have shrunk recently. Sizing runs about half a size small.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": null,
+    "insider_score": 9,
+    "fullprice_score": null,
+    "staying_power": 10,
+    "since_year": null,
+    "taste_score": 7,
+    "evidence": {
+     "demand": {
+      "note": "Not measured for dresses.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Reputation (the reference for tweed day dressing).",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Not verified. A PurseForum thread on Chanel boutique RTW sales shows that seasonal sales exist; depth not measured.",
+      "sources": [
+       "https://forum.purseblog.com/threads/chanel-sale-rtw-size-34.316350/"
+      ]
+     },
+     "staying_power": {
+      "note": "Tweed dresses and suits are a decades-old house staple; archive examples from the 2000s resell in excellent condition.",
+      "sources": [
+       "https://www.1stdibs.com/fashion/clothing/day-dresses/chanel-black-tweed-sleeveless-dress-sz-fr38/id-v_75426/",
+       "https://www.1stdibs.com/fashion/clothing/day-dresses/chanel-dress-blue-tweed-wool-cotton-multicolored-threads/id-v_3084243/"
+      ]
+     },
+     "taste": {
+      "note": "CC buttons and monogram linings are recognizable; the tweed itself is discreet.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "demand_score",
+     "fullprice_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 8.75,
+    "resale_note": "dresses_day: no resale component per Addendum"
+   },
+   "red_team": "Every piece is an archive resale example, not the current boutique style; composition in one listing includes 21% synthetics. Without piece-level fit data, required Fit and cut is missing for all pieces.",
+   "positive_evidence": [
+    "Silk linings, made in France",
+    "Owners report generous seams allowing alterations (about 6 forum posters)",
+    "Archive dresses resell in excellent condition"
+   ],
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality_score_0_5": null,
+   "piece_spread": null,
+   "pieces_in_brand_mean": []
+  },
+  {
+   "brand": "Emilia Wickstead",
+   "pieces": [
+    {
+     "name": "Harmoni midi dress (wool-blend crêpe, fitted bodice, full skirt)",
+     "why_core": "The fitted-bodice, full-skirt midi in crêpe is Wickstead's day signature (lunches, christenings, Ascot-style daytime events).",
+     "price_usd": null,
+     "price_source": "https://www.mytheresa.com/gb/en/women/emilia-wickstead-harmoni-midi-dress-blue-p01149035 (GBP 1,550 full; GBP 1,085 at 30% off, 2026-12-01; no USD shown)",
+     "spec_sheet": {
+      "composition": "53% polyester, 43% wool, 4% elastane",
+      "lined": "Yes, 73% acetate, 27% silk",
+      "sheer": "No",
+      "washable": "Delicate dry clean",
+      "mill": null,
+      "made_in": "UK",
+      "closure": "Concealed back zip",
+      "construction": "Fitted bodice, loose skirt, non-stretch",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/gb/en/women/emilia-wickstead-harmoni-midi-dress-blue-p01149035"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Polyester-majority wool crêpe with acetate-silk lining.",
+       "sources": [
+        "https://www.mytheresa.com/gb/en/women/emilia-wickstead-harmoni-midi-dress-blue-p01149035"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: fits large, try one size smaller; fitted bodice, loose skirt; model 178 cm in UK 6.",
+       "sources": [
+        "https://www.mytheresa.com/gb/en/women/emilia-wickstead-harmoni-midi-dress-blue-p01149035"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Lined, concealed zip, made in UK.",
+       "sources": [
+        "https://www.mytheresa.com/gb/en/women/emilia-wickstead-harmoni-midi-dress-blue-p01149035"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs large: size down (Mytheresa). UK sizing (UK 10 is about US 6).",
+      "sleeve_and_length_options": "Sleeves not stated; Wickstead cuts many styles with long or elbow sleeves.",
+      "closure": "Back zip: help needed.",
+      "lined_or_slip": "Lined.",
+      "care": "Delicate dry clean.",
+      "weight_or_warmth": "Mid-weight.",
+      "alteration": "Full skirt: hem is easy; bodice taken in easily.",
+      "packability": "Crêpe with polyester content resists creasing.",
+      "where_to_try": "Wickstead is mainly London (Sloane St); in the US online via Mytheresa, Net-a-Porter, Moda Operandi.",
+      "returns": "Mytheresa terms not read; brand archive-sale items are final sale.",
+      "caveat": "More polyester than wool at about $1,900."
+     },
+     "sources": [
+      "https://www.mytheresa.com/gb/en/women/emilia-wickstead-harmoni-midi-dress-blue-p01149035"
+     ],
+     "evidenced_weight_pct": 70,
+     "quality_score_0_5": 3.0,
+     "evidence_flag": null
+    },
+    {
+     "name": "Emmett long-sleeve cross-front midi dress",
+     "why_core": "Long-sleeve, cross-front midi: the covered Wickstead day-to-dinner dress this buyer would choose.",
+     "price_usd": null,
+     "price_source": "https://emiliawickstead.com/products/emmett-dress-ivory (GBP 1,420 on brand site; sold out)",
+     "spec_sheet": {
+      "composition": "95% polyester, 5% elastane",
+      "lined": "Yes, 100% polyester",
+      "sheer": "No",
+      "washable": "Dry clean only",
+      "mill": null,
+      "made_in": "UK",
+      "closure": "Concealed back zip",
+      "construction": "Close-fitting bodice",
+      "disclosure": 2,
+      "sources": [
+       "https://emiliawickstead.com/products/emmett-dress-ivory"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "Polyester stretch crêpe with polyester lining at about $1,800.",
+       "sources": [
+        "https://emiliawickstead.com/products/emmett-dress-ivory"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand copy only.",
+       "sources": [
+        "https://emiliawickstead.com/products/emmett-dress-ivory"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Lined, UK made.",
+       "sources": [
+        "https://emiliawickstead.com/products/emmett-dress-ivory"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Close through bodice (brand); model 177 cm in UK 8.",
+      "sleeve_and_length_options": "Long sleeves; midi.",
+      "closure": "Back zip.",
+      "lined_or_slip": "Lined.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Mid.",
+      "alteration": "Hem and sleeves shorten easily.",
+      "packability": "Polyester crêpe resists creasing: travels well.",
+      "where_to_try": "London flagship; online.",
+      "returns": "Brand site: full-price returns in original condition with tags; archive sale final.",
+      "caveat": "Polyester throughout; the value is the cut and the London make."
+     },
+     "sources": [
+      "https://emiliawickstead.com/products/emmett-dress-ivory"
+     ],
+     "evidenced_weight_pct": 45,
+     "quality_score_0_5": 2.67,
+     "evidence_flag": "under 50% of quality weight evidenced"
+    },
+    {
+     "name": "Meryl flared stretch-crêpe midi (sleeveless)",
+     "why_core": "Plain flared midi in the house stretch crêpe, a repeat day shape sold at Selfridges.",
+     "price_usd": null,
+     "price_source": "https://www.selfridges.com/AU/en/cat/emilia-wickstead-meryl-flared-stretch-woven-midi-dress_R03961005/ (price not shown)",
+     "spec_sheet": {
+      "composition": "95% polyester, 5% elastane",
+      "lined": "Fully lined, 100% polyester",
+      "sheer": "No",
+      "washable": "Dry clean",
+      "mill": null,
+      "made_in": "UK",
+      "closure": "Concealed back zip",
+      "construction": "Flared midi; 132 cm (UK 8)",
+      "disclosure": 2,
+      "sources": [
+       "https://www.selfridges.com/AU/en/cat/emilia-wickstead-meryl-flared-stretch-woven-midi-dress_R03961005/"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "Polyester stretch crêpe, midweight.",
+       "sources": [
+        "https://www.selfridges.com/AU/en/cat/emilia-wickstead-meryl-flared-stretch-woven-midi-dress_R03961005/"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Selfridges: true to size, regular fit, slight stretch; model 5'11\" in UK 8.",
+       "sources": [
+        "https://www.selfridges.com/AU/en/cat/emilia-wickstead-meryl-flared-stretch-woven-midi-dress_R03961005/"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Fully lined, UK made.",
+       "sources": [
+        "https://www.selfridges.com/AU/en/cat/emilia-wickstead-meryl-flared-stretch-woven-midi-dress_R03961005/"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size, regular fit (Selfridges).",
+      "sleeve_and_length_options": "Sleeveless; 132 cm long (UK 8).",
+      "closure": "Back zip.",
+      "lined_or_slip": "Fully lined.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Midweight.",
+      "alteration": "Easy hem.",
+      "packability": "Good.",
+      "where_to_try": "Online (Selfridges, Mytheresa).",
+      "returns": null,
+      "caveat": "Sleeveless and polyester; needs a cardigan or jacket."
+     },
+     "sources": [
+      "https://www.selfridges.com/AU/en/cat/emilia-wickstead-meryl-flared-stretch-woven-midi-dress_R03961005/"
+     ],
+     "evidenced_weight_pct": 70,
+     "quality_score_0_5": 2.79,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Wickstead's day dresses are well cut and made in London but sit mostly on polyester stretch crêpe (95%) or polyester-majority wool blends; linings are polyester or acetate-silk. Fit notes: Mytheresa says Harmoni runs large; Selfridges calls Meryl true to size. No owner reports found.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 7,
+    "fullprice_score": 5,
+    "staying_power": 6,
+    "since_year": 2008,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "Mytheresa carries 83 Wickstead products (49 dresses); Selfridges also stocks (from the evening research file).",
+      "sources": [
+       "https://www.mytheresa.com/gb/en/women/designers/emilia-wickstead"
+      ]
+     },
+     "insider": {
+      "note": "London society and royal-client occasion label (Selfridges copy, per evening file).",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Mytheresa 2026-12-01 (holiday sale): 12 of 49 dresses discounted (evening file); Harmoni 30% off; Net-a-Porter Collins wool-crêpe midi 70% off (sold out).",
+      "sources": [
+       "https://www.mytheresa.com/gb/en/women/designers/emilia-wickstead",
+       "https://www.mytheresa.com/gb/en/women/emilia-wickstead-harmoni-midi-dress-blue-p01149035",
+       "https://www.net-a-porter.com/en-it/shop/product/emilia-wickstead/clothing/midi-dresses/collins-pleated-paneled-wool-crepe-midi-dress/46376663162865174"
+      ]
+     },
+     "staying_power": {
+      "note": "Founded about 2008 (general knowledge, not verified).",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos; ladylike.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [],
+    "score_v3": 6.44,
+    "score_v3_excl_missing_renormalized": 6.44,
+    "resale_note": "dresses_day: no resale component per Addendum"
+   },
+   "red_team": "Fabric is the weak point: three day pieces, all majority polyester. No owner or rental evidence. Mainly a London brand with no US store, so trying on means ordering.",
+   "positive_evidence": [
+    "Made in UK",
+    "Long-sleeve midi options",
+    "Retailer fit notes available (size down in Harmoni)"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 2.9,
+   "piece_spread": 0.21,
+   "pieces_in_brand_mean": [
+    "Harmoni midi dress (wool-blend crêpe, fitted bodice, full skirt)",
+    "Meryl flared stretch-crêpe midi (sleeveless)"
+   ]
+  },
+  {
+   "brand": "Carolina Herrera",
+   "pieces": [
+    {
+     "name": "Metropolitan Club Dress (jacquard fit-and-flare midi with pockets)",
+     "why_core": "The structured jacquard fit-and-flare midi with pockets is Herrera's day-to-garden-party signature; the most-reviewed Herrera day dress on RTR (navy 24 reviews, red 8). Strapped, not sleeved.",
+     "price_usd": null,
+     "price_source": "Retail price not shown on RTR",
+     "spec_sheet": {
+      "composition": "Jacquard/brocade (fibre not read)",
+      "lined": "Not mentioned",
+      "sheer": "No",
+      "washable": "Dry clean (rental)",
+      "mill": null,
+      "made_in": null,
+      "closure": "Zip (one broke, red colourway)",
+      "construction": "Structured bodice with interior boning; full skirt with pockets",
+      "disclosure": 0,
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/CH6",
+       "https://www.renttherunway.com/product_reviews/CH5"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "rental reviews (n=32)",
+       "evidence": "Praised for jacquard texture and quality (~12/32); heavy or stiff for ~14/32; crushes in transit (2/8 red).",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/CH6",
+        "https://www.renttherunway.com/product_reviews/CH5"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.0,
+       "basis": "RTR fit votes n=30 + reviews",
+       "evidence": "Combined votes 14 runs large, 12 TTS, 4 small: leans large, size down. Bodice loose or hard to fit for ~6/24 (larger busts and broad shoulders); long-waisted (2/8). Full skirt flatters most.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/CH6",
+        "https://www.renttherunway.com/product_reviews/CH5"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "reviews",
+       "evidence": "Interior boning and pockets; boning missing on one side or poking out 2/24; zip broke 1/8.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/CH6",
+        "https://www.renttherunway.com/product_reviews/CH5"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 2.5,
+       "basis": "RTR reviews n=32",
+       "evidence": "5/32 (16%) report a defect (boning 2, damage 1, zip 1, water spots 1). Rental wear inflates this, but it is high for the category.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/CH6",
+        "https://www.renttherunway.com/product_reviews/CH5"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR CH6 (navy, 24)",
+       "RTR CH5 (red, 8)"
+      ],
+      "n": 32,
+      "fit_votes": {
+       "small": 4,
+       "true": 12,
+       "large": 14
+      },
+      "defect_mentions": {
+       "boning missing/poking": "2/32",
+       "zip broke": "1/32",
+       "arrived damaged": "1/32",
+       "water spots": "1/32",
+       "crushed on arrival": "2/8"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Reviewers aged 20-60; most in 20s-30s."
+     },
+     "guidance": {
+      "fit_notes": "Runs large; size down or order a backup. Long-waisted; bodice may gape on a full bust.",
+      "sleeve_and_length_options": "Straps, no sleeves; midi.",
+      "closure": "Zip (position not read).",
+      "lined_or_slip": "No slip needed (heavy jacquard).",
+      "care": "Dry clean; steam to restore skirt.",
+      "weight_or_warmth": "Heavy jacquard: spring and autumn, warm in summer heat.",
+      "alteration": "Bodice with boning: specialist; full skirt hem easy.",
+      "packability": "Poor: crushes; steam on arrival.",
+      "where_to_try": "Carolina Herrera Madison Ave; Bergdorf, Saks, Neiman Marcus (stock not verified); RTR to test size.",
+      "returns": null,
+      "caveat": "Beautiful cloth, but heavy, sleeveless, and 1 in 6 rentals had a fault."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/CH6",
+      "https://www.renttherunway.com/product_reviews/CH5"
+     ],
+     "evidenced_weight_pct": 80,
+     "quality_score_0_5": 3.12,
+     "evidence_flag": null
+    },
+    {
+     "name": "Pleated stretch-cotton midi shirt dress (button front)",
+     "why_core": "The shirt dress is the Herrera day staple (the white shirt is the house emblem); button front means she can dress herself.",
+     "price_usd": 1790,
+     "price_source": "https://modaoperandi.com/women/p/carolina-herrera/pleated-cotton-blend-midi-shirt-dress/530584 (full price; seen at $716, 60% off, sold out)",
+     "spec_sheet": {
+      "composition": "95% cotton, 5% polyurethane",
+      "lined": "Not specified",
+      "sheer": "Not stated",
+      "washable": "Dry clean",
+      "mill": null,
+      "made_in": "Italy",
+      "closure": "Button front",
+      "construction": "Relaxed A-line gathered at pleated waist",
+      "disclosure": 1,
+      "sources": [
+       "https://modaoperandi.com/women/p/carolina-herrera/pleated-cotton-blend-midi-shirt-dress/530584"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Stretch cotton; polyurethane stretch can lose recovery over years.",
+       "sources": [
+        "https://modaoperandi.com/women/p/carolina-herrera/pleated-cotton-blend-midi-shirt-dress/530584"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Moda Operandi fit specialist: true to size; model 5'9\" in size 2.",
+       "sources": [
+        "https://modaoperandi.com/women/p/carolina-herrera/pleated-cotton-blend-midi-shirt-dress/530584"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size (Moda). Size chart 0-16 (size 2: 33/26/37 in).",
+      "sleeve_and_length_options": "Sleeves not stated; midi.",
+      "closure": "Button front: easy alone.",
+      "lined_or_slip": "Check opacity in light colours.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Light: spring and summer.",
+      "alteration": "Shirt dress: hem and sleeves easy.",
+      "packability": "Stretch cotton creases moderately.",
+      "where_to_try": "Carolina Herrera boutique; Moda Operandi; NAP.",
+      "returns": "Moda: holiday returns to Jan 15, 2027 on full-price orders.",
+      "caveat": "Dry clean only for a cotton shirt dress."
+     },
+     "sources": [
+      "https://modaoperandi.com/women/p/carolina-herrera/pleated-cotton-blend-midi-shirt-dress/530584"
+     ],
+     "evidenced_weight_pct": 55,
+     "quality_score_0_5": 3.0,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Herrera day dresses are structured cotton and jacquard midis made in Italy where stated. Rental evidence on the Metropolitan Club Dress shows lovely cloth but a high fault rate (5 of 32) and a large, long-waisted fit. The shirt dress is the practical buy (button front, true to size).",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 7,
+    "insider_score": 8,
+    "fullprice_score": 6,
+    "staying_power": 9,
+    "since_year": 1981,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "Net-a-Porter day midis (EUR 2,330-2,630) sold down to one size left each in the holiday window; deep RTR presence.",
+      "sources": [
+       "https://www.net-a-porter.com/en-at/shop/product/carolina-herrera/clothing/midi-dresses/striped-cotton-blend-midi-dress/46376663163075876",
+       "https://www.net-a-porter.com/en-ad/shop/product/carolina-herrera/clothing/midi-dresses/polka-dot-cotton-blend-twill-midi-dress/46376663163075909",
+       "https://www.renttherunway.com/product_reviews/CH6"
+      ]
+     },
+     "insider": {
+      "note": "American house for ladylike day and evening dressing; reputation.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "NAP current midis full price; Moda past-season shirt dress 60% off (holiday window).",
+      "sources": [
+       "https://www.net-a-porter.com/en-at/shop/product/carolina-herrera/clothing/midi-dresses/striped-cotton-blend-midi-dress/46376663163075876",
+       "https://www.net-a-porter.com/en-ad/shop/product/carolina-herrera/clothing/midi-dresses/polka-dot-cotton-blend-twill-midi-dress/46376663163075909",
+       "https://modaoperandi.com/women/p/carolina-herrera/pleated-cotton-blend-midi-shirt-dress/530584"
+      ]
+     },
+     "staying_power": {
+      "note": "Founded 1981 (general knowledge).",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos; polished, ladylike.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [],
+    "score_v3": 7.56,
+    "score_v3_excl_missing_renormalized": 7.56,
+    "resale_note": "dresses_day: no resale component per Addendum"
+   },
+   "red_team": "The only owner-reviewed piece is strapped, not sleeved; RTR reviewers skew young. Fault rate measured on rentals, which see more handling than a privately owned dress.",
+   "positive_evidence": [
+    "Jacquard quality praised by ~12/32 renters",
+    "Button-front shirt dress true to size (Moda)",
+    "Made in Italy (shirt dress)"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.06,
+   "piece_spread": 0.12,
+   "pieces_in_brand_mean": [
+    "Metropolitan Club Dress (jacquard fit-and-flare midi with pockets)",
+    "Pleated stretch-cotton midi shirt dress (button front)"
+   ]
+  }
+ ]
+}

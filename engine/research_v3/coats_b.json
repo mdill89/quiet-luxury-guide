@@ -1,0 +1,3197 @@
+{
+ "category": "coats",
+ "job": "coats_b",
+ "checked_date": "2026-12-01",
+ "method_notes": [
+  "Weights: Cloth 30, Cut and drape 20 (required), Construction 25, Durability 15, Finishing and consistency 10. quality_score_0_5 = weighted mean of evidenced criteria; evidenced_weight_pct = share of weight with a score.",
+  "Cloth: composition anchor, synthetic gates as caps, unnamed mill = minus 0.5 (revised rule used in refinement/coats.json and coats_a).",
+  "Brand copy alone caps construction/fit claims at 3.5. Outcome criteria (Durability, Finishing) use shrinkage toward an assumed category median of 3.5: median + (raw - median) * n/(n+20). Complaints are reported as rates with n; complaints about other styles are excluded.",
+  "Desirability per rubric_v3: resale 20, demand 25, insider 20, full-price 15, staying power 10, taste 10 with tackiness penalty; score_v3 only when all six present, else score_v3_excl_missing_renormalized. Full-price checks fall in the Black Friday / Cyber Monday / holiday sale window (2026-11-30 to 2026-12-01).",
+  "Brand quality score = mean of pieces with at least 50% of weight evidenced."
+ ],
+ "brands": [
+  {
+   "brand": "Harris Wharf London",
+   "pieces": [
+    {
+     "name": "Long Volcano Coat, pressed wool",
+     "why_core": "Pressed (boiled) virgin wool made in Turin is the label's whole identity; the long belted shawl-collar Volcano is its most-stocked long coat at US retail (Shopbop).",
+     "price_usd": 1095,
+     "price_source": "https://www.shopbop.com/women-long-volcano-coat-pressed/vp/v=1/1565608506.htm (full price, checked 2026-12-01; site-wide HOLIDAY promo code shown)",
+     "spec_sheet": {
+      "composition": "Shell 100% virgin wool; unlined",
+      "cloth_weight": "heavyweight, non-stretch pressed wool (retailer); no gsm",
+      "mill": "not named",
+      "lining": "none (unlined)",
+      "interlining": "none stated",
+      "construction": "Pressed wool with cut edges, shawl collar, double-breasted placket, self-belt, on-seam pockets; no tailoring structure",
+      "made_in": "Italy (Shopbop; brand production in Turin per Selfridges)",
+      "length": "120 cm / 47.25 in on size 38",
+      "disclosure": 2,
+      "sources": [
+       "https://www.shopbop.com/women-long-volcano-coat-pressed/vp/v=1/1565608506.htm",
+       "https://www.selfridges.com/CN/en/product/harris-wharf-london-cocoon-single-breasted-pressed-wool-coat_R00080911"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Heavyweight 100% virgin pressed wool made in Italy: dense, fray-resistant, wind-cutting; no cashmere; mill unnamed (anchor 3.5 minus 0.5).",
+       "sources": [
+        "https://www.shopbop.com/women-long-volcano-coat-pressed/vp/v=1/1565608506.htm"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "retailer fit data (mixed, partly sibling)",
+       "evidence": "Shopbop fit tag says runs small, yet its 5'7.5\" model wears one size below her usual, so sizing signals conflict. HWL sibling coats on Rent the Runway: Great Wool Coat 21 of 28 voters true to size, 5 large, 2 small; Oversized Coat 5 TTS, 4 large of 9. Pressed wool has body but little fluid drape; no editor try-on or owner comment on shoulders or sleeves found.",
+       "sources": [
+        "https://www.shopbop.com/women-long-volcano-coat-pressed/vp/v=1/1565608506.htm",
+        "https://www.renttherunway.com/shop/designers/harris_wharf_london/great_wool_coat",
+        "https://www.renttherunway.com/shop/designers/harris_wharf_london/oversized_coat"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Unlined pressed wool with raw edges and on-seam pockets: simple by design, nothing to fail but nothing finished inside either.",
+       "sources": [
+        "https://www.shopbop.com/women-long-volcano-coat-pressed/vp/v=1/1565608506.htm"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner wear reports found (Mumsnet and forum search returned none for HWL). Pressed wool generally resists fraying; pilling behaviour unknown.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Shopbop fit tag",
+       "RTR fit votes on sibling coats (28 + 9)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "RTR shows fit votes and photos but review text did not render; 0 durability reports."
+     },
+     "guidance": {
+      "fit_notes": "Italian sizing. Shopbop says runs small but its model sizes down; RTR votes on sibling HWL coats are mostly true to size with a lean to large. Long (about 120 cm), belted shawl-collar wrap; try before buying.",
+      "weight_or_warmth": "Heavy pressed wool but unlined: wind-resistant and warm over a sweater for a city winter; no lining means it can catch on knitwear.",
+      "lining": "Unlined",
+      "length": "120 cm / 47 in (size 38)",
+      "care": "Dry clean (Shopbop).",
+      "alteration": "Pressed wool has cut edges, so a hem can be shortened cleanly by a tailor; sleeves likewise. Letting out is not possible.",
+      "repair": "No brand repair service found; any good tailor can handle an unlined coat.",
+      "where_to_try": "No US boutique found. Sold online at Shopbop; RTR rents several HWL coats (a cheap way to try the sizing).",
+      "returns": "Shopbop returns policy not read on page; check at checkout.",
+      "caveat": "Beautifully simple, but an unlined coat at $1,095: you are paying for Italian pressed wool and the cut, not for tailoring."
+     },
+     "sources": [
+      "https://www.shopbop.com/women-long-volcano-coat-pressed/vp/v=1/1565608506.htm",
+      "https://www.selfridges.com/CN/en/product/harris-wharf-london-cocoon-single-breasted-pressed-wool-coat_R00080911",
+      "https://www.renttherunway.com/shop/designers/harris_wharf_london/great_wool_coat",
+      "https://www.renttherunway.com/shop/designers/harris_wharf_london/oversized_coat"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.0,
+     "evidence_flag": null
+    },
+    {
+     "name": "Cocoon single-breasted pressed wool coat",
+     "why_core": "The cocoon in pressed wool is the brand's other long-running shape, stocked each season at Selfridges; it is the softer, rounder alternative to the Volcano.",
+     "price_usd": null,
+     "price_source": "https://www.selfridges.com/CN/en/product/harris-wharf-london-cocoon-single-breasted-pressed-wool-coat_R00080911 (no price on page); brand site lists pressed-wool peacoats at EUR 600 to 750 (https://www.harriswharflondon.com/)",
+     "price_note": "No US price found within budget.",
+     "spec_sheet": {
+      "composition": "100% wool",
+      "cloth_weight": "midweight, non-stretch (Selfridges)",
+      "mill": "not named",
+      "lining": "not stated",
+      "interlining": "not stated",
+      "construction": "Pressed wool cocoon, single-breasted",
+      "made_in": "Produced in Turin, Italy (Selfridges brand note)",
+      "length": "92 cm / 36 in (IT 40)",
+      "disclosure": 1,
+      "sources": [
+       "https://www.selfridges.com/CN/en/product/harris-wharf-london-cocoon-single-breasted-pressed-wool-coat_R00080911"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "100% midweight pressed wool, Italian production; mill unnamed (3.5 minus 0.5).",
+       "sources": [
+        "https://www.selfridges.com/CN/en/product/harris-wharf-london-cocoon-single-breasted-pressed-wool-coat_R00080911"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "retailer fit note + sibling RTR votes",
+       "evidence": "Selfridges: relaxed fit, true to size (model 5'10\" in IT 40). Sibling RTR votes mostly TTS. No on-body critique or owner report.",
+       "sources": [
+        "https://www.selfridges.com/CN/en/product/harris-wharf-london-cocoon-single-breasted-pressed-wool-coat_R00080911",
+        "https://www.renttherunway.com/shop/designers/harris_wharf_london/great_wool_coat"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Lining and finishing not stated for this piece.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Selfridges fit note"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Relaxed cocoon, true to size per Selfridges; hip-to-knee length (92 cm).",
+      "weight_or_warmth": "Midweight; warmer than it looks because pressed wool blocks wind, but an autumn-to-early-winter coat.",
+      "length": "92 cm / 36 in",
+      "care": "Dry clean.",
+      "alteration": "Cut-edge pressed wool hems easily.",
+      "repair": "Tailor.",
+      "where_to_try": "No US store found; online via the brand site (ships from Italy) or UK retailers.",
+      "returns": "Not checked.",
+      "caveat": "Hard to try on in the US; buy where returns are free."
+     },
+     "sources": [
+      "https://www.selfridges.com/CN/en/product/harris-wharf-london-cocoon-single-breasted-pressed-wool-coat_R00080911",
+      "https://www.harriswharflondon.com/"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_score_0_5": 3.0,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "An honest, simple product: Italian pressed virgin wool, unlined, cut-edge, at about $1,100 or less. Evidence is thin: no owner durability reports were found anywhere, and fit evidence is retailer data, largely on sibling coats. Scores sit around 3 because the build is deliberately minimal, not because of faults.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 3,
+    "insider_score": 3,
+    "fullprice_score": 4,
+    "staying_power": 4,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered; no TRR sample read.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Stocked at Shopbop, Selfridges, Liberty, Farfetch, End and rented on RTR; not at Bergdorf/Saks in what we saw; not in Lyst top 20 (desirability_8b).",
+      "sources": [
+       "https://www.shopbop.com/women-long-volcano-coat-pressed/vp/v=1/1565608506.htm",
+       "https://www.selfridges.com/CN/en/product/harris-wharf-london-cocoon-single-breasted-pressed-wool-coat_R00080911",
+       "https://www.libertylondon.com/us/pressed-wool-overcoat-000820424.html",
+       "https://www.renttherunway.com/shop/designers/harris_wharf_london/great_wool_coat"
+      ]
+     },
+     "insider": {
+      "note": "Known to editors and UK shoppers as a pressed-wool specialist; not found on US quiet-luxury lists.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Shopbop shows a HOLIDAY promo code on the Volcano page (holiday sale window, 2026-12-01). Depth not shown.",
+      "sources": [
+       "https://www.shopbop.com/women-long-volcano-coat-pressed/vp/v=1/1565608506.htm"
+      ]
+     },
+     "staying_power": {
+      "note": "Pressed-wool shapes repeat each season; founding year not verified.",
+      "sources": [
+       "https://www.selfridges.com/CN/en/product/harris-wharf-london-cocoon-single-breasted-pressed-wool-coat_R00080911"
+      ]
+     },
+     "taste": {
+      "note": "No external branding.",
+      "sources": [
+       "https://www.shopbop.com/women-long-volcano-coat-pressed/vp/v=1/1565608506.htm"
+      ]
+     }
+    },
+    "confidence": "low",
+    "notes": "Checked during holiday sales.",
+    "tackiness_penalty": 0,
+    "score_v3_excl_missing_renormalized": 4.06,
+    "score_v3": null,
+    "components_missing": [
+     "resale_score"
+    ]
+   },
+   "red_team": "Sizing signals conflict (Shopbop runs-small tag vs model sizing down). RTR lists one HWL \"Oversized Coat\" as 64% wool / 23% polyamide / 8% polyester, so not every HWL coat is pure pressed wool: check the label. Origin of the brand's Italian production is the company in Turin; factory not named. No US boutique.",
+   "positive_evidence": [
+    "100% virgin pressed wool, made in Italy, at about $1,100",
+    "RTR fit votes on a sibling coat: 75% true to size (n=28), 4.5/5 rating",
+    "Cut-edge cloth makes hemming simple"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.0,
+   "piece_spread": 0.0,
+   "pieces_in_brand_mean": [
+    "Long Volcano Coat, pressed wool",
+    "Cocoon single-breasted pressed wool coat"
+   ]
+  },
+  {
+   "brand": "Agnona",
+   "pieces": [
+    {
+     "name": "Cashmere wrap coat, double-faced",
+     "why_core": "Agnona's house signature is pure cashmere outerwear from a 1953 Piedmont mill heritage; the belted double-face cashmere wrap is the style carried by Mytheresa US and repeated across retailers.",
+     "price_usd": 4785,
+     "price_source": "https://www.mytheresa.com/us/en/women/agnona-cashmere-wrap-coat-grey-p01217540 (original price; on sale at $3,349, 30% off, checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "100% cashmere, double-faced; trim 100% metal",
+      "cloth_weight": "not published",
+      "mill": "not named (brand began as a mill; current in-house weaving not documented)",
+      "lining": "none (double-face)",
+      "interlining": "none",
+      "construction": "Double-face with closed edges, patch pockets, detachable self-tie belt with metal tips, metal logo at back",
+      "made_in": "Italy (Mytheresa)",
+      "length": "falls below the hip (Mytheresa); no measurement",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/agnona-cashmere-wrap-coat-grey-p01217540",
+       "https://www.agnona.com/en/agnona-world"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4.5,
+       "basis": "spec + photo",
+       "evidence": "100% double-face cashmere made in Italy; detail photo shows dense, even, velvety face. Mill not confirmed (5 minus 0.5).",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/agnona-cashmere-wrap-coat-grey-p01217540",
+        "https://www.mytheresa.com/image/1094/1238/100/1c/P01217540_d1.jpg"
+       ]
+      },
+      "Cut and drape": {
+       "score": 4.0,
+       "basis": "photo + retailer fit note",
+       "evidence": "Mytheresa: true to size, straight fit, adjustable waist; model 178 cm in IT 40. Detail image shows fronts and wide sleeves falling straight from the belt. No owner or editor try-on.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/agnona-cashmere-wrap-coat-grey-p01217540",
+        "https://www.mytheresa.com/image/1094/1238/100/1c/P01217540_d1.jpg"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "photo + spec",
+       "evidence": "Double-face edges neatly closed, square patch pockets, cleanly finished belt (photo). Hand-closing not stated; brand-level evidence caps at 3.5.",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/1c/P01217540_d1.jpg",
+        "https://www.mytheresa.com/us/en/women/agnona-cashmere-wrap-coat-grey-p01217540"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports. Pure cashmere double face is softer and more abrasion-prone at cuffs and pocket edges than felted wool (fibre property, not scored).",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa (no reviews)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size, straight cut with belt; length just below the hip per Mytheresa (check the size guide; this reads shorter than a full-length wrap).",
+      "weight_or_warmth": "Double-face cashmere: light for its warmth, unlined; a cold-weather coat for city wear rather than deep winter wind.",
+      "lining": "Unlined double face",
+      "care": "Delicate dry clean (Mytheresa).",
+      "alteration": "Double-face hems and sleeves need a tailor who can re-close the two faces by hand; costlier than a lined coat.",
+      "repair": "No brand repair programme found.",
+      "where_to_try": "Very limited US presence: Mytheresa online; no NYC store found in this pass.",
+      "returns": "Mytheresa US: free returns within 30 days of receipt.",
+      "caveat": "Exceptional cloth, but sold mostly online and usually marked down: never pay full price."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/agnona-cashmere-wrap-coat-grey-p01217540",
+      "https://www.mytheresa.com/image/1094/1238/100/1c/P01217540_d1.jpg"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 4.03,
+     "evidence_flag": null
+    },
+    {
+     "name": "Long double-breasted pure cashmere coat with peak lapels",
+     "why_core": "Agnona's tailored counterpart to the wrap: a long DB peak-lapel coat in pure cashmere, carried at Giglio and Farfetch.",
+     "price_usd": null,
+     "price_source": "https://www.lyst.co.uk/clothing/agnona-long-double-breasted-pure-cashmere-coat-with-peak-lapels/ (GBP 5,210 original, GBP 3,647 on sale at Giglio via Lyst UK; no US price found)",
+     "spec_sheet": {
+      "composition": "pure cashmere (retailer copy, no percentage split)",
+      "cloth_weight": "unknown",
+      "mill": "not named",
+      "lining": "not stated",
+      "interlining": "not stated",
+      "construction": "DB, peak lapels, flap pockets",
+      "made_in": "not stated",
+      "disclosure": 1,
+      "sources": [
+       "https://www.lyst.co.uk/clothing/agnona-long-double-breasted-pure-cashmere-coat-with-peak-lapels/"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4.0,
+       "basis": "retailer copy",
+       "evidence": "Pure cashmere per retailer; origin and mill not stated, so 4.5 anchor minus 0.5 with low confidence.",
+       "sources": [
+        "https://www.lyst.co.uk/clothing/agnona-long-double-breasted-pure-cashmere-coat-with-peak-lapels/"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "Regular fit per retailer; no fit data, try-on or owner report.",
+       "sources": [
+        "https://www.lyst.co.uk/clothing/agnona-long-double-breasted-pure-cashmere-coat-with-peak-lapels/"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not described.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Regular fit (retailer).",
+      "weight_or_warmth": "unknown",
+      "care": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": "Not found in US stores.",
+      "returns": null,
+      "caveat": "Recorded only; too little evidence to judge."
+     },
+     "sources": [
+      "https://www.lyst.co.uk/clothing/agnona-long-double-breasted-pure-cashmere-coat-with-peak-lapels/"
+     ],
+     "evidenced_weight_pct": 30,
+     "quality_score_0_5": 4.0,
+     "evidence_flag": "Cut and drape (required) not evidenced; under 50% of quality weight evidenced: recorded, not rankable"
+    }
+   ],
+   "brand_quality_note": "The wrap coat has the best cloth evidence of this job (pure double-face cashmere, Italy, clean detail photos), but no owner wear evidence and very little US presence. The second core coat is under 50% evidenced and is recorded, not scored into the brand mean.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 2,
+    "insider_score": 5,
+    "fullprice_score": 2,
+    "staying_power": 5,
+    "since_year": 1953,
+    "taste_score": 10,
+    "evidence": {
+     "resale": {
+      "note": "No resale sample read.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Only one coat at Mytheresa US; not in Lyst top 20; no Bergdorf/Saks listing seen.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/agnona/clothing/coats"
+      ]
+     },
+     "insider": {
+      "note": "Mill heritage since 1953 known to the trade; independent since 2020 under the Aimone family (prior research). Not on fetched quiet-luxury lists.",
+      "sources": [
+       "https://monocle.com/fashion/agnonas-ceo-and-creative-director-stefano-aimone/"
+      ]
+     },
+     "fullprice": {
+      "note": "10 of 13 Agnona coats on Lyst UK discounted (10 to 51%, median about 30%); Mytheresa US wrap coat 30% off. Holiday sale window.",
+      "sources": [
+       "https://www.lyst.co.uk/clothing/agnona-coats-50/",
+       "https://www.mytheresa.com/us/en/women/agnona-cashmere-wrap-coat-grey-p01217540"
+      ]
+     },
+     "staying_power": {
+      "note": "Brand since 1953; demand thin since Zegna sold it in 2020.",
+      "sources": [
+       "https://www.agnona.com/en/agnona-world"
+      ]
+     },
+     "taste": {
+      "note": "No external logo; a small metal logo at the back of the belt.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/agnona-cashmere-wrap-coat-grey-p01217540"
+      ]
+     }
+    },
+    "confidence": "low",
+    "notes": "Checked during holiday sales.",
+    "tackiness_penalty": 0,
+    "score_v3_excl_missing_renormalized": 4.12,
+    "score_v3": null,
+    "components_missing": [
+     "resale_score"
+    ]
+   },
+   "red_team": "Mill heritage does not prove current in-house cloth (gate kept). Not all Agnona coats are pure fibre: a YOOX Agnona coat lists wool/elastane/polyamide. Persistent 30%+ markdowns. Effectively no place to try in the US.",
+   "positive_evidence": [
+    "100% double-face cashmere made in Italy, dense even face in close-up",
+    "True-to-size straight cut per retailer"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 4.03,
+   "piece_spread": 0.0,
+   "pieces_in_brand_mean": [
+    "Cashmere wrap coat, double-faced"
+   ]
+  },
+  {
+   "brand": "'S Max Mara",
+   "pieces": [
+    {
+     "name": "Paola wool and cashmere wrap coat with belt (SMMPAOLA)",
+     "why_core": "'S Max Mara's line is built on hand-sewn double wool-cashmere robe coats; Paola is the current long belted wrap in the 70/30 drap, the line's top cloth.",
+     "price_usd": 2990,
+     "price_source": "https://us.maxmara.com/p-9016236306004-smmpaola-black (full price, checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "Shell 70% virgin wool, 30% cashmere drap; lining 100% silk",
+      "cloth_weight": "not published",
+      "mill": "not named",
+      "lining": "100% silk",
+      "interlining": "not stated",
+      "construction": "Hand-sewn wool-cashmere drap (brand), set-in sleeves with cuff slits, deep back slit, inset pockets, belt",
+      "made_in": "not stated on brand page; Mytheresa lists sibling 'S coats as made in China",
+      "disclosure": 1,
+      "sources": [
+       "https://us.maxmara.com/p-9016236306004-smmpaola-black",
+       "https://us.maxmara.com/p-9016106306005-smmcarisma-clay",
+       "https://www.mytheresa.com/us/en/women/s-max-mara-poldo-virgin-wool-coat-black-p00582280"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4.0,
+       "basis": "spec + photo",
+       "evidence": "70/30 virgin wool-cashmere, smooth dense face in brand close-up; mill unnamed (4.5 minus 0.5).",
+       "sources": [
+        "https://us.maxmara.com/p-9016236306004-smmpaola-black",
+        "https://b2c-media.maxmara.com/sys-master/m0/MM/2026/2/9016236306/004/s3details/9016236306004-e-smmpaola_normal.jpg"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "photo + brand fit",
+       "evidence": "Brand on-body detail: soft lapel sits close, set-in sleeve hangs smoothly; listed as regular fit, straight wrap. No retailer fit votes, editor try-on or owner report.",
+       "sources": [
+        "https://us.maxmara.com/p-9016236306004-smmpaola-black",
+        "https://b2c-media.maxmara.com/sys-master/m0/MM/2026/2/9016236306/004/s3details/9016236306004-e-smmpaola_normal.jpg"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand copy + photo",
+       "evidence": "Hand-sewn double cloth and silk lining claimed by the brand; clean closed edges in photo. Brand copy alone caps at 3.5.",
+       "sources": [
+        "https://us.maxmara.com/p-9016236306004-smmpaola-black",
+        "https://b2c-media.maxmara.com/sys-master/m0/MM/2026/2/9016236306/004/s3details/9016236306004-e-smmpaola_normal.jpg"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner wear reports (one forum mention of the line, no wear history).",
+       "sources": [
+        "https://forum.purseblog.com/threads/the-beauty-of-max-mara-coats-photos-please.956061/page-22"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "PurseForum Max Mara thread p.22 (1 line-level comment)"
+      ],
+      "n": 1,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "One poster says 'S and Weekend are mostly not made in Italy and use blends; anecdotal."
+     },
+     "guidance": {
+      "fit_notes": "Regular fit, straight wrap with belt (brand). Max Mara group sizing; try in a boutique.",
+      "weight_or_warmth": "Mid-weight wool-cashmere with silk lining: warm city-winter coat.",
+      "lining": "100% silk",
+      "care": "Professional dry clean only (mild perc); no wet cleaning.",
+      "alteration": "Lined coat: hem and sleeves straightforward for a tailor.",
+      "repair": "Max Mara boutiques handle alterations for main line (coats_a); not confirmed for 'S.",
+      "where_to_try": "Max Mara boutiques (Madison Ave, SoHo) and Max Mara shop-in-shops; Mytheresa online.",
+      "returns": "Free shipping and returns at us.maxmara.com (window not shown).",
+      "caveat": "Check the country-of-origin label before paying near-main-line money: sibling 'S coats are made in China."
+     },
+     "sources": [
+      "https://us.maxmara.com/p-9016236306004-smmpaola-black",
+      "https://b2c-media.maxmara.com/sys-master/m0/MM/2026/2/9016236306/004/s3details/9016236306004-e-smmpaola_normal.jpg",
+      "https://us.maxmara.com/p-9016106306005-smmcarisma-clay"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.7,
+     "evidence_flag": null
+    },
+    {
+     "name": "Poldo virgin wool double-face wrap coat",
+     "why_core": "The long-running 'S Max Mara belted wrap (an older Mytheresa listing number, still stocked in new colours); the line's everyday double-face coat.",
+     "price_usd": 1890,
+     "price_source": "https://www.mytheresa.com/us/en/women/s-max-mara-poldo-virgin-wool-coat-black-p00582280 (full price, checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "Shell 100% virgin wool, double-faced; lining 100% silk",
+      "cloth_weight": "not published",
+      "mill": "not named",
+      "lining": "100% silk (Mytheresa)",
+      "interlining": "not stated",
+      "construction": "Double-faced cloth, wide notched lapels, open front with self-tie belt, side slit pockets",
+      "made_in": "China (Mytheresa)",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/s-max-mara-poldo-virgin-wool-coat-black-p00582280"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "100% virgin wool double face, no cashmere, mill unnamed (3.5 minus 0.5).",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/s-max-mara-poldo-virgin-wool-coat-black-p00582280"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, loose fit; model 178 cm in DE 34. No owner or editor fit report.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/s-max-mara-poldo-virgin-wool-coat-black-p00582280"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Double-face with silk lining: a good spec at this price, but no detail on edge finishing or hand work.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/s-max-mara-poldo-virgin-wool-coat-black-p00582280"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size, loose wrap (Mytheresa).",
+      "weight_or_warmth": "Mid-weight wool double face; silk lining.",
+      "lining": "100% silk",
+      "care": "Dry clean only.",
+      "alteration": "Straightforward.",
+      "repair": "Tailor.",
+      "where_to_try": "Max Mara boutiques; Mytheresa online.",
+      "returns": "Mytheresa US: free returns within 30 days.",
+      "caveat": "Made in China; you are buying the Max Mara pattern and a silk lining, not Italian make."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/s-max-mara-poldo-virgin-wool-coat-black-p00582280"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.13,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "On paper 'S Max Mara offers more than its price suggests (silk linings, a 30% cashmere drap on Paola), but origin is the catch: Mytheresa lists the Poldo and the wool-cashmere wrap as made in China, and the brand page for Paola does not say. No owner wear reports were found.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 4,
+    "insider_score": 4,
+    "fullprice_score": 6,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "35 'S Max Mara coats stocked at Mytheresa US, all at full price in the listing during Cyber Week; main-line halo.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/s-max-mara/clothing/coats"
+      ]
+     },
+     "insider": {
+      "note": "Rides the Max Mara name; forum insiders rank it below main line.",
+      "sources": [
+       "https://forum.purseblog.com/threads/the-beauty-of-max-mara-coats-photos-please.956061/page-22"
+      ]
+     },
+     "fullprice": {
+      "note": "No markdowns shown on the 35-coat Mytheresa US coat listing (2026-12-01, holiday window), though the line appears in the Mytheresa sale facet overall (desirability_8b).",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/s-max-mara/clothing/coats",
+       "https://www.mytheresa.com/us/en/women/sale"
+      ]
+     },
+     "staying_power": {
+      "note": "Poldo carried over across seasons (old listing id); founding year not verified.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/s-max-mara-poldo-virgin-wool-coat-black-p00582280"
+      ]
+     },
+     "taste": {
+      "note": "No external branding.",
+      "sources": [
+       "https://us.maxmara.com/p-9016236306004-smmpaola-black"
+      ]
+     }
+    },
+    "confidence": "low",
+    "notes": "Checked during holiday sales.",
+    "tackiness_penalty": 0,
+    "score_v3_excl_missing_renormalized": 5.12,
+    "score_v3": null,
+    "components_missing": [
+     "resale_score"
+    ]
+   },
+   "red_team": "Made in China on two of the three 'S coats checked (Mytheresa), unstated on the brand page. A PurseForum poster says diffusion lines are mostly not Italian-made (anecdotal, n=1, but consistent with the labels). Hand-sewn claim is brand copy only.",
+   "positive_evidence": [
+    "Silk linings throughout",
+    "Paola 70/30 wool-cashmere drap with hand-sewn claim",
+    "Full price held on all 35 Mytheresa coats during Cyber Week"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.42,
+   "piece_spread": 0.57,
+   "pieces_in_brand_mean": [
+    "Paola wool and cashmere wrap coat with belt (SMMPAOLA)",
+    "Poldo virgin wool double-face wrap coat"
+   ]
+  },
+  {
+   "brand": "Prada",
+   "pieces": [
+    {
+     "name": "Single-breasted double cashmere and wool coat (P642TE), black",
+     "why_core": "Prada's wool coat offer centres on plain single-breasted double-cloth coats with a shirt collar; this is the cashmere-blend version and the quietest in the current range.",
+     "price_usd": 7000,
+     "price_source": "https://www.prada.com/us/en/p/single-breasted-double-cashmere-and-wool-coat/P642TE_179B_F0002_S_OOO (full price, checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "80% virgin wool, 20% cashmere double-weave",
+      "cloth_weight": "not published",
+      "mill": "not named",
+      "lining": "unlined",
+      "interlining": "none stated",
+      "construction": "Unlined double cloth, shirt-style collar, leather-covered buttons, angled pockets, straight sleeves; flared fit",
+      "made_in": "\"Imported\" (country not shown on US page)",
+      "length": "102 cm (model 179 cm, size 38)",
+      "disclosure": 1,
+      "sources": [
+       "https://www.prada.com/us/en/p/single-breasted-double-cashmere-and-wool-coat/P642TE_179B_F0002_S_OOO"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "80/20 virgin wool-cashmere double weave; mill unnamed (4 minus 0.5).",
+       "sources": [
+        "https://www.prada.com/us/en/p/single-breasted-double-cashmere-and-wool-coat/P642TE_179B_F0002_S_OOO"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "brand on-body photo",
+       "evidence": "Brand images (viewed 2026-12-01): soft sloping shoulder, slight A-line flare to the knee, fronts hang flat, room for a jacket underneath as styled. Brand fit only, no try-on or owner report, so capped at 3.5.",
+       "sources": [
+        "https://www.prada.com/us/en/p/single-breasted-double-cashmere-and-wool-coat/P642TE_179B_F0002_S_OOO"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Unlined double cloth with leather-covered buttons; no hand finishing documented.",
+       "sources": [
+        "https://www.prada.com/us/en/p/single-breasted-double-cashmere-and-wool-coat/P642TE_179B_F0002_S_OOO"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports in coat threads; TRR resale weak but not a wear signal.",
+       "sources": [
+        "https://www.mumsnet.com/talk/style_and_beauty/5445352-good-quality-wool-coat-that-will-not-bobble-where",
+        "https://www.mumsnet.com/talk/style_and_beauty/5417319-is-it-mad-to-buy-a-100-wool-coat"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mumsnet wool-coat threads (2)",
+       "TRR listings"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Flared, knee-length (102 cm) coat; model 179 cm wears 38 (Italian sizing). Shoulders soft, enough room for a blazer.",
+      "weight_or_warmth": "Mid-weight double cloth, unlined: a dry-cold city coat rather than a deep-winter one.",
+      "lining": "Unlined",
+      "care": "Dry clean (not stated on page; standard for double cloth).",
+      "alteration": "Unlined double cloth: hems need edges re-closed by hand, so use a skilled tailor.",
+      "repair": "Prada boutiques offer services, but no coat repair programme confirmed.",
+      "where_to_try": "Prada boutiques (NYC Fifth Ave and SoHo); \"Find in store\" on the product page.",
+      "returns": "Free shipping and returns; holiday returns extended to Jan 31, 2027 (brand banner).",
+      "caveat": "$7,000 for a coat that is one-fifth cashmere, unlined, and of unstated origin."
+     },
+     "sources": [
+      "https://www.prada.com/us/en/p/single-breasted-double-cashmere-and-wool-coat/P642TE_179B_F0002_S_OOO"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.5,
+     "evidence_flag": null
+    },
+    {
+     "name": "Single-breasted double wool coat (P653T), slate grey",
+     "why_core": "The plain double-wool version of the same Prada coat family, a carry-over code with a straight cut.",
+     "price_usd": 6100,
+     "price_source": "https://www.prada.com/us/en/p/single-breasted-double-wool-coat/P653T_11H4_F0480_S_OOO (full price, checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "Materials tab: 100% virgin wool; description says cashmere-wool double weave (page is inconsistent)",
+      "cloth_weight": "not published",
+      "mill": "not named",
+      "lining": "lined, fibre not stated",
+      "interlining": "not stated",
+      "construction": "Notch lapel, wide sleeves, flapped welt pockets, back vent, fabric triangle logo",
+      "made_in": "\"Imported\"",
+      "length": "110 cm (model 179 cm, size 38)",
+      "disclosure": 1,
+      "sources": [
+       "https://www.prada.com/us/en/p/single-breasted-double-wool-coat/P653T_11H4_F0480_S_OOO"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "100% virgin wool double weave per materials tab (3.5 minus 0.5); the description's cashmere claim is unsupported by the materials list.",
+       "sources": [
+        "https://www.prada.com/us/en/p/single-breasted-double-wool-coat/P653T_11H4_F0480_S_OOO"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "brand fit statement",
+       "evidence": "Straight fit, 110 cm; no photo critique, retailer data or owner report gathered.",
+       "sources": [
+        "https://www.prada.com/us/en/p/single-breasted-double-wool-coat/P653T_11H4_F0480_S_OOO"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Lined, welt pockets and vent; no detail on finishing.",
+       "sources": [
+        "https://www.prada.com/us/en/p/single-breasted-double-wool-coat/P653T_11H4_F0480_S_OOO"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 2.5,
+       "basis": "spec inconsistency",
+       "evidence": "Product page contradicts itself on composition (cashmere-wool in copy, 100% virgin wool in materials). One data point, so held near the middle.",
+       "sources": [
+        "https://www.prada.com/us/en/p/single-breasted-double-wool-coat/P653T_11H4_F0480_S_OOO"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Straight cut, 110 cm long on a 179 cm model in 38.",
+      "weight_or_warmth": "Mid-weight, lined.",
+      "lining": "Lined (fibre not stated)",
+      "care": "Not stated; dry clean.",
+      "alteration": "Lined: easy hem and sleeve work.",
+      "repair": "Not confirmed.",
+      "where_to_try": "Prada boutiques.",
+      "returns": "As above (extended to Jan 31, 2027).",
+      "caveat": "Ask the boutique what the cloth really is before buying: the page says two different things."
+     },
+     "sources": [
+      "https://www.prada.com/us/en/p/single-breasted-double-wool-coat/P653T_11H4_F0480_S_OOO"
+     ],
+     "evidenced_weight_pct": 85,
+     "quality_score_0_5": 2.94,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Prada coats are well specified at the trims (leather-covered buttons) but thin on disclosure: no country of origin, no mill, and one page with contradictory composition. No owner evidence on wear. Mid-pack on quality at top-of-market prices.",
+   "desirability": {
+    "resale_pct": 24.5,
+    "resale_source": "https://www.therealreal.com/designers/prada/women/clothing/coats (n=18, asking vs est. retail, brand-level; additions/coats.json)",
+    "resale_score": 2.0,
+    "demand_score": 8,
+    "insider_score": 5,
+    "fullprice_score": 8,
+    "staying_power": 7,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "resale": {
+      "note": "TRR median 24.5% (n=18), brand-level coats.",
+      "sources": [
+       "https://www.therealreal.com/designers/prada/women/clothing/coats"
+      ]
+     },
+     "demand": {
+      "note": "Prada #1 Lyst Q3-26, top 7 all four quarters; demand is bag-led, not coat-specific.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Major house; not a defining quiet-luxury coat name.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "All 14 coats on prada.com US at full price during Cyber Week (holiday window); retailer markdowns not checked.",
+      "sources": [
+       "https://www.prada.com/us/en/womens/ready-to-wear/jackets-and-coats/c/10052US"
+      ]
+     },
+     "staying_power": {
+      "note": "Top-20 Lyst every quarter observed; coat styles are seasonal codes.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Small triangle plaque inside collar; plain coats.",
+      "sources": [
+       "https://www.prada.com/us/en/p/single-breasted-double-cashmere-and-wool-coat/P642TE_179B_F0002_S_OOO"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "notes": "Checked during holiday sales.",
+    "tackiness_penalty": 0,
+    "score_v3_excl_missing_renormalized": 6.1,
+    "score_v3": 6.1,
+    "components_missing": []
+   },
+   "red_team": "Country of origin hidden (\"Imported\"). Composition contradiction on P653T. TRR resale about a quarter of retail. Runway pieces in the same range run to $14,500, so the brand's coat pricing is set by fashion, not cloth.",
+   "positive_evidence": [
+    "Leather-covered buttons and clean, plain silhouettes",
+    "Full price held through Cyber Week",
+    "Long extended holiday returns"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.22,
+   "piece_spread": 0.56,
+   "pieces_in_brand_mean": [
+    "Single-breasted double cashmere and wool coat (P642TE), black",
+    "Single-breasted double wool coat (P653T), slate grey"
+   ]
+  },
+  {
+   "brand": "Celine",
+   "pieces": [
+    {
+     "name": "DB Crombie, wool-cashmere (RM0FY0W68)",
+     "why_core": "The double-breasted Crombie is Celine's recurring tailored coat (also offered in shearling); the shape a Celine coat buyer shortlists.",
+     "price_usd": 5400,
+     "price_source": "https://www.celine.com/en-us/women/ready-to-wear/coats/db-crombie-RM0FY0W68.02BG.html (full price, checked 2026-12-01; sizes 40 and 42 shown unavailable)",
+     "spec_sheet": {
+      "composition": "90% wool, 10% cashmere; lining 51% modal, 49% viscose",
+      "cloth_weight": "not published",
+      "mill": "not named",
+      "lining": "modal-viscose",
+      "interlining": "front panel and shoulder pads (brand)",
+      "construction": "Tailored with front panel and shoulder pads, notch collar, DB, welt and interior pockets, centre vent, engraved horn buttons, waist belt",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://www.celine.com/en-us/women/ready-to-wear/coats/db-crombie-RM0FY0W68.02BG.html"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "90/10 wool-cashmere, Italian-made; mill unnamed (4 minus 0.5).",
+       "sources": [
+        "https://www.celine.com/en-us/women/ready-to-wear/coats/db-crombie-RM0FY0W68.02BG.html"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "brand fit note + flat photo",
+       "evidence": "Brand: large fit, dropped shoulders, size down for a closer fit. Flat image (viewed 2026-12-01) shows strong padded extended shoulders and a clean lapel roll. No try-on or owner report.",
+       "sources": [
+        "https://www.celine.com/en-us/women/ready-to-wear/coats/db-crombie-RM0FY0W68.02BG.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Front panel and shoulder pads stated (some interior structure), horn buttons, interior pockets; no hand work stated. Brand copy caps at 3.5.",
+       "sources": [
+        "https://www.celine.com/en-us/women/ready-to-wear/coats/db-crombie-RM0FY0W68.02BG.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Cut large with dropped, padded shoulders; Celine itself suggests sizing down for a fitted look. Strong shoulder line will read bold on a narrow frame.",
+      "weight_or_warmth": "Mid-weight wool-cashmere, fully lined: a real winter coat.",
+      "lining": "Modal-viscose",
+      "care": "Delicate dry clean (hydrocarbon) only; no steam; iron at 110 C max.",
+      "alteration": "Lined and tailored: sleeves and hem straightforward; padded shoulders should not be altered.",
+      "repair": "No brand repair service found.",
+      "where_to_try": "Celine boutiques (NYC Madison Ave and SoHo); in-store availability checker on the product page.",
+      "returns": "celine.com: free returns to celine.com or US Celine stores within 14 days of delivery (holiday return policy linked).",
+      "caveat": "Only 14 days to return, and the large padded shoulder is a strong look: try it on in a store."
+     },
+     "sources": [
+      "https://www.celine.com/en-us/women/ready-to-wear/coats/db-crombie-RM0FY0W68.02BG.html"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.5,
+     "evidence_flag": null
+    },
+    {
+     "name": "Doubleface Cashmere Coat (RM0KN6700)",
+     "why_core": "Celine's top-cloth coat: pure double-face cashmere in the same loose, dropped-shoulder line.",
+     "price_usd": 7400,
+     "price_source": "https://www.celine.com/en-us/women/ready-to-wear/coats/doubleface-cashmere-coat-RM0KN6700.02AQ.html (full price, checked 2026-11-30, tagged new)",
+     "spec_sheet": {
+      "composition": "100% cashmere double face",
+      "cloth_weight": "not published",
+      "mill": "not named",
+      "lining": "unlined (double face)",
+      "interlining": "none",
+      "construction": "Double face with closed edges, notch collar, flap pockets, back vent, six engraved horn buttons",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://www.celine.com/en-us/women/ready-to-wear/coats/doubleface-cashmere-coat-RM0KN6700.02AQ.html"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4.5,
+       "basis": "spec + photo",
+       "evidence": "Pure double-face cashmere, Italy; close-up shows a dense even nap. Mill unnamed (5 minus 0.5).",
+       "sources": [
+        "https://www.celine.com/en-us/women/ready-to-wear/coats/doubleface-cashmere-coat-RM0KN6700.02AQ.html",
+        "https://image.celine.com/asset/51b4699b-6187-4e9a-ab59-1a7127bb8aa3/RM0KN6700-02AQ_3_SPR27_W_V1.jpg"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "brand fit note",
+       "evidence": "Brand states loose fit with dropped shoulders; no on-body image assessed and no try-on or owner report.",
+       "sources": [
+        "https://www.celine.com/en-us/women/ready-to-wear/coats/doubleface-cashmere-coat-RM0KN6700.02AQ.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "photo + spec",
+       "evidence": "Close-up: double-face edges closed cleanly, flat lapel edge, neat buttonholes; horn buttons. Hand-closing not stated.",
+       "sources": [
+        "https://image.celine.com/asset/51b4699b-6187-4e9a-ab59-1a7127bb8aa3/RM0KN6700-02AQ_3_SPR27_W_V1.jpg",
+        "https://www.celine.com/en-us/women/ready-to-wear/coats/doubleface-cashmere-coat-RM0KN6700.02AQ.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports. Pure cashmere wears faster at cuffs and pocket edges than felted wool (fibre property, unscored).",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Loose, dropped shoulders.",
+      "weight_or_warmth": "Light for its warmth; unlined double face.",
+      "lining": "Unlined",
+      "care": "Delicate dry clean.",
+      "alteration": "Double-face hems need hand re-closing.",
+      "repair": "Not found.",
+      "where_to_try": "Celine boutiques.",
+      "returns": "celine.com: free returns to celine.com or US Celine stores within 14 days of delivery (holiday return policy linked).",
+      "caveat": "New-season style: no track record, and pure cashmere needs gentle wear."
+     },
+     "sources": [
+      "https://www.celine.com/en-us/women/ready-to-wear/coats/doubleface-cashmere-coat-RM0KN6700.02AQ.html",
+      "https://image.celine.com/asset/51b4699b-6187-4e9a-ab59-1a7127bb8aa3/RM0KN6700-02AQ_3_SPR27_W_V1.jpg"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.77,
+     "evidence_flag": null
+    },
+    {
+     "name": "Long Slim DB Coat in Wool (RM0H84L07)",
+     "why_core": "Celine's slimmer, classic-fit long double-breasted coat; the alternative for a buyer who does not want the oversized Crombie.",
+     "price_usd": 5400,
+     "price_source": "https://www.celine.com/en-us/women/ready-to-wear/coats/long-slim-db-coat-in-wool-RM0H84L07.38NO.html (full price, checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "100% wool; belt 100% lambskin; lining 70% cupro, 30% cotton",
+      "cloth_weight": "not published",
+      "mill": "not named",
+      "lining": "cupro-cotton",
+      "interlining": "shoulder pads (brand)",
+      "construction": "Classic fit tailored with shoulder pads, notch collar, side and interior pockets, centre vent, two Triomphe buttons, leather belt",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://www.celine.com/en-us/women/ready-to-wear/coats/long-slim-db-coat-in-wool-RM0H84L07.38NO.html"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "100% wool, Italy, no cashmere; mill unnamed (3.5 minus 0.5).",
+       "sources": [
+        "https://www.celine.com/en-us/women/ready-to-wear/coats/long-slim-db-coat-in-wool-RM0H84L07.38NO.html"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "brand fit statement",
+       "evidence": "Classic regular fit with shoulder pads; no image assessed, no try-on or owner report.",
+       "sources": [
+        "https://www.celine.com/en-us/women/ready-to-wear/coats/long-slim-db-coat-in-wool-RM0H84L07.38NO.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Lined with cupro-cotton, shoulder pads, interior pockets; logo Triomphe buttons rather than horn.",
+       "sources": [
+        "https://www.celine.com/en-us/women/ready-to-wear/coats/long-slim-db-coat-in-wool-RM0H84L07.38NO.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Classic (closer) fit with shoulder pads; size as usual.",
+      "weight_or_warmth": "Mid-weight, lined.",
+      "lining": "Cupro-cotton",
+      "care": "Delicate dry clean only.",
+      "alteration": "Easy hem and sleeve.",
+      "repair": "Not found.",
+      "where_to_try": "Celine boutiques.",
+      "returns": "celine.com: free returns to celine.com or US Celine stores within 14 days of delivery (holiday return policy linked).",
+      "caveat": "Plain wool at $5,400 with logo buttons; you pay for the cut and name."
+     },
+     "sources": [
+      "https://www.celine.com/en-us/women/ready-to-wear/coats/long-slim-db-coat-in-wool-RM0H84L07.38NO.html"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.0,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Celine discloses origin (Italy) and full compositions including linings, better than most houses here. Cloth ranges from plain wool to pure double-face cashmere at similar prices. No owner wear evidence; scores rest on specs and photos. Buy the double-face cashmere for cloth, the Crombie for the house shape.",
+   "desirability": {
+    "resale_pct": 32,
+    "resale_source": "https://www.therealreal.com/designers/celine/women/clothing/coats (n=15, brand-level; additions/coats.json)",
+    "resale_score": 2.9,
+    "demand_score": 7,
+    "insider_score": 6,
+    "fullprice_score": 8,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 7,
+    "evidence": {
+     "resale": {
+      "note": "TRR median 32% (n=15).",
+      "sources": [
+       "https://www.therealreal.com/designers/celine/women/clothing/coats"
+      ]
+     },
+     "demand": {
+      "note": "Celine #10 Lyst Q3-26, rising; Crombie sizes 40 and 42 unavailable on 2026-12-01.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.celine.com/en-us/women/ready-to-wear/coats/db-crombie-RM0FY0W68.02BG.html"
+      ]
+     },
+     "insider": {
+      "note": "Long associated with minimalist insider dressing; Philo-era pieces still sought (vintage/coats.json).",
+      "sources": [
+       "https://www.wmagazine.com/story/old-celine-phoebe-philo-buy-shop"
+      ]
+     },
+     "fullprice": {
+      "note": "No markdowns on celine.com coats (22 listed) during Cyber Week; holiday window.",
+      "sources": [
+       "https://www.celine.com/en-us/women/ready-to-wear/coats/"
+      ]
+     },
+     "staying_power": {
+      "note": "Crombie recurs across seasons; creative-direction changes reset the aesthetic every few years.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No external logo; engraved horn buttons or Triomphe buttons.",
+      "sources": [
+       "https://www.celine.com/en-us/women/ready-to-wear/coats/db-crombie-RM0FY0W68.02BG.html",
+       "https://www.celine.com/en-us/women/ready-to-wear/coats/long-slim-db-coat-in-wool-RM0H84L07.38NO.html"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "notes": "Checked during holiday sales.",
+    "tackiness_penalty": 0,
+    "score_v3_excl_missing_renormalized": 5.93,
+    "score_v3": 5.93,
+    "components_missing": []
+   },
+   "red_team": "Only a 14-day return window. Creative-director turnover means today's cut may not be offered again. TRR retention about a third. The 100% wool Long Slim DB costs the same as the wool-cashmere Crombie.",
+   "positive_evidence": [
+    "Made in Italy and full lining compositions disclosed",
+    "Pure double-face cashmere option with clean closed edges in close-up",
+    "No markdowns during Cyber Week"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.42,
+   "piece_spread": 0.77,
+   "pieces_in_brand_mean": [
+    "DB Crombie, wool-cashmere (RM0FY0W68)",
+    "Doubleface Cashmere Coat (RM0KN6700)",
+    "Long Slim DB Coat in Wool (RM0H84L07)"
+   ]
+  },
+  {
+   "brand": "Saint Laurent",
+   "pieces": [
+    {
+     "name": "Double-breasted cashmere and wool long coat, camel (Mytheresa P01078422)",
+     "why_core": "The strong-shouldered long double-breasted coat is Saint Laurent's signature outerwear silhouette; this is the cashmere-majority version carried season to season.",
+     "price_usd": 7400,
+     "price_source": "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-cashmere-and-wool-coat-beige-p01078422 (full price, checked 2026-12-01; two sizes at last piece)",
+     "spec_sheet": {
+      "composition": "Shell 60% cashmere, 40% wool, brushed; pocket lining 100% silk; body lining not stated",
+      "cloth_weight": "not published",
+      "mill": "not named",
+      "lining": "not stated (silk pocket bags)",
+      "interlining": "shoulder pad inserts",
+      "construction": "Six-button DB, notched lapel, welt pockets, single 53 cm vent, buttoned cuffs",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-cashmere-and-wool-coat-beige-p01078422"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4.0,
+       "basis": "spec + photo",
+       "evidence": "Cashmere-majority brushed cloth, Italy; close-up shows dense even nap. Mill unnamed (4.5 minus 0.5).",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-cashmere-and-wool-coat-beige-p01078422",
+        "https://www.mytheresa.com/image/1094/1238/100/fe/P01078422_d1.jpg"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note + photo",
+       "evidence": "Mytheresa: true to size, designed loose, oversized padded shoulders; model 175 cm in FR 34. Detail photo: clean sleeve head, lapel rolls smoothly. No try-on or owner report.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-cashmere-and-wool-coat-beige-p01078422",
+        "https://www.mytheresa.com/image/1094/1238/100/fe/P01078422_d1.jpg"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "photo + spec",
+       "evidence": "Fine edge stitch close to lapel edges, clean notch, silk pocket bags, working cuffs; no hand work documented.",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/fe/P01078422_d1.jpg",
+        "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-cashmere-and-wool-coat-beige-p01078422"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample. A sibling NAP \"wool and cashmere\" coat is only 4% cashmere, so read each label.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/short/double-breasted-wool-and-cashmere-blend-coat/1647597346017223"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size but cut loose with big padded shoulders; FR sizing (FR 34 = US 2).",
+      "weight_or_warmth": "Mid-to-heavy brushed cashmere-wool: warm.",
+      "lining": "Body lining not stated; silk pocket bags",
+      "care": "Dry clean only.",
+      "alteration": "Hem and sleeve fine; do not alter the shoulder.",
+      "repair": "No brand repair service found.",
+      "where_to_try": "Saint Laurent boutiques (NYC Madison Ave, SoHo); Mytheresa online.",
+      "returns": "Mytheresa US: free returns within 30 days of receipt.",
+      "caveat": "The shoulder is the point: if you dislike a strong shoulder, this is the wrong coat."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-cashmere-and-wool-coat-beige-p01078422",
+      "https://www.mytheresa.com/image/1094/1238/100/fe/P01078422_d1.jpg"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.7,
+     "evidence_flag": null
+    },
+    {
+     "name": "Double-breasted wool trench coat, brown (Mytheresa P01228708)",
+     "why_core": "Saint Laurent's wool trench is its other recurring coat shape (raglan, belted), distinct from the tailored DB.",
+     "price_usd": 4800,
+     "price_source": "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-wool-trench-coat-brown-p01228708 (full price, checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "Shell 100% wool; lined (fibre not stated)",
+      "cloth_weight": "not published",
+      "mill": "not named",
+      "lining": "lined, fibre not stated",
+      "interlining": "not stated",
+      "construction": "Raglan cut, DB, slant pockets, detachable belt, 31 cm vent",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-wool-trench-coat-brown-p01228708"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "100% wool, Italy, mill unnamed (3.5 minus 0.5).",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-wool-trench-coat-brown-p01228708"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, loose raglan cut, model 174 cm in FR 36. Raglan sleeves are kinder to sloping shoulders than the padded DB. No try-on or owner report.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-wool-trench-coat-brown-p01228708"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Lined, belted, standard trench details; nothing beyond.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-wool-trench-coat-brown-p01228708"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size, loose raglan; belt shapes the waist.",
+      "weight_or_warmth": "Mid-weight wool, lined.",
+      "lining": "Lined",
+      "care": "Dry clean only.",
+      "alteration": "Easy.",
+      "repair": "Tailor.",
+      "where_to_try": "Saint Laurent boutiques; Mytheresa.",
+      "returns": "Mytheresa US: free returns within 30 days of receipt.",
+      "caveat": "Plain wool at $4,800."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-wool-trench-coat-brown-p01228708"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.13,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Italian-made and the cashmere-majority DB is a genuinely good cloth, but Saint Laurent compositions vary wildly under similar names (one NAP \"wool and cashmere\" coat is 4% cashmere). No owner wear evidence. The tailored DB is the one to buy; the trench is ordinary cloth at a fashion price.",
+   "desirability": {
+    "resale_pct": 29,
+    "resale_source": "https://www.therealreal.com/designers/saint-laurent/women/clothing/coats (n=11, brand-level; additions/coats.json)",
+    "resale_score": 2.5,
+    "demand_score": 8,
+    "insider_score": 4,
+    "fullprice_score": 7,
+    "staying_power": 7,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "TRR median 29% (n=11).",
+      "sources": [
+       "https://www.therealreal.com/designers/saint-laurent/women/clothing/coats"
+      ]
+     },
+     "demand": {
+      "note": "Top-5 Lyst brand every quarter Q4-25 to Q3-26; coats sell down to last pieces at Mytheresa.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-cashmere-and-wool-coat-beige-p01078422"
+      ]
+     },
+     "insider": {
+      "note": "Associated with logo accessories rather than the quiet-luxury canon.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "All 6 SL coats at Mytheresa US at full price during Cyber Week (holiday window); outlet presence not checked.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/saint-laurent/clothing/coats"
+      ]
+     },
+     "staying_power": {
+      "note": "Strong-shoulder tailoring is a long house code.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No external branding on coats.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-cashmere-and-wool-coat-beige-p01078422"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "notes": "Checked during holiday sales.",
+    "tackiness_penalty": 0,
+    "score_v3_excl_missing_renormalized": 5.95,
+    "score_v3": 5.95,
+    "components_missing": []
+   },
+   "red_team": "ysl.com could not be read, so brand-site price and spec are unverified. Body lining fibre not disclosed on either coat. Composition naming is unreliable across styles.",
+   "positive_evidence": [
+    "60% cashmere shell, made in Italy, with silk pocket bags",
+    "Clean edge stitching and lapel roll in close-up",
+    "Full price held during Cyber Week"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.42,
+   "piece_spread": 0.57,
+   "pieces_in_brand_mean": [
+    "Double-breasted cashmere and wool long coat, camel (Mytheresa P01078422)",
+    "Double-breasted wool trench coat, brown (Mytheresa P01228708)"
+   ]
+  },
+  {
+   "brand": "Ralph Lauren Collection",
+   "pieces": [
+    {
+     "name": "Taylan Cashmere Coat (polo-coat cut)",
+     "why_core": "The double-breasted polo coat is the defining Ralph Lauren coat; Taylan is the Collection version in pure cashmere with full polo-coat detailing.",
+     "price_usd": 7000,
+     "price_source": "https://www.ralphlauren.com/women-clothing-coats/taylan-cashmere-coat/100101327.html (standard price, checked 2026-11-30; Collection excluded from the Cyber Monday 30% offer)",
+     "spec_sheet": {
+      "composition": "100% cashmere (\"ultrafine cashmere yarn\")",
+      "cloth_weight": "not published",
+      "mill": "not named",
+      "lining": "unlined, unconstructed",
+      "interlining": "none",
+      "construction": "Peak lapels with lapel buttonholes, DB, genuine horn buttons with RL logo, welt chest pocket, flap patch pockets, buttoned back belt, turn-back cuffs, vented hem",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://www.ralphlauren.com/women-clothing-coats/taylan-cashmere-coat/100101327.html"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4.5,
+       "basis": "spec + photo",
+       "evidence": "Pure cashmere, Italy; matte fine face on body. Mill unnamed (5 minus 0.5).",
+       "sources": [
+        "https://www.ralphlauren.com/women-clothing-coats/taylan-cashmere-coat/100101327.html",
+        "https://dtcralphlauren.scene7.com/is/image/PoloGSI/s7-AI290P21057001_alternate1?$rl_4x5_zoom$"
+       ]
+      },
+      "Cut and drape": {
+       "score": 4.0,
+       "basis": "brand on-body photo",
+       "evidence": "Brand on-body image: soft natural shoulder, collar hugs the neck, peak lapels roll cleanly, fronts hang straight. No retailer fit votes, try-on or owner report, so held at 4.",
+       "sources": [
+        "https://dtcralphlauren.scene7.com/is/image/PoloGSI/s7-AI290P21057001_alternate1?$rl_4x5_zoom$",
+        "https://www.ralphlauren.com/women-clothing-coats/taylan-cashmere-coat/100101327.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "photo + spec",
+       "evidence": "Lapel buttonholes, keyhole front buttonholes, square flap pockets, turn-back cuffs, horn buttons; unconstructed and unlined by design; no hand work stated.",
+       "sources": [
+        "https://dtcralphlauren.scene7.com/is/image/PoloGSI/s7-AI290P21057001_alternate1?$rl_4x5_zoom$",
+        "https://www.ralphlauren.com/women-clothing-coats/taylan-cashmere-coat/100101327.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports. Unlined pure cashmere is the most abrasion-prone cloth type (fibre property, unscored).",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "ralphlauren.com (no reviews)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Classic polo-coat proportions with a soft natural shoulder; US sizing.",
+      "weight_or_warmth": "Unlined cashmere: lighter than it looks; best with a sweater underneath for real cold.",
+      "lining": "Unlined",
+      "care": "Dry clean.",
+      "alteration": "Unlined: seams show, so sleeve and hem work needs a careful tailor (turn-back cuffs help on sleeves).",
+      "repair": "No brand repair service found.",
+      "where_to_try": "Ralph Lauren Madison Avenue flagship and other Ralph Lauren stores carrying Collection; Bergdorf/Saks stocking not checked.",
+      "returns": "ralphlauren.com: free shipping and returns (terms on the linked policy; not read).",
+      "caveat": "Do not confuse with the Polo Ralph Lauren camel-hair polo coat ($2,498), a different line with far more search visibility."
+     },
+     "sources": [
+      "https://www.ralphlauren.com/women-clothing-coats/taylan-cashmere-coat/100101327.html",
+      "https://dtcralphlauren.scene7.com/is/image/PoloGSI/s7-AI290P21057001_alternate1?$rl_4x5_zoom$",
+      "https://www.ralphlauren.com/women-clothing-coats/camel-hair-long-polo-coat/100095960.html"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 4.03,
+     "evidence_flag": null
+    },
+    {
+     "name": "Leonarda Cashmere Wrap Coat, camel",
+     "why_core": "A carry-over Collection style (older product number) and the house's soft alternative to the polo coat: a peak-lapel wrap in double-face cashmere.",
+     "price_usd": 5990,
+     "price_source": "https://www.ralphlauren.com/women-clothing-coats/leonarda-cashmere-wrap-coat/100047486.html (full price, checked 2026-12-01; all sizes shown unavailable)",
+     "spec_sheet": {
+      "composition": "100% cashmere, double-faced Italian cashmere",
+      "cloth_weight": "not published",
+      "mill": "not named (Italian)",
+      "lining": "not listed (double face)",
+      "interlining": "none stated",
+      "construction": "Peak lapels, open front, belt loops, self-belt",
+      "made_in": "USA of Italian cashmere",
+      "length": "46.75 in body length, size 8; sleeve 33 in",
+      "disclosure": 2,
+      "sources": [
+       "https://www.ralphlauren.com/women-clothing-coats/leonarda-cashmere-wrap-coat/100047486.html"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4.5,
+       "basis": "spec",
+       "evidence": "Pure double-face Italian cashmere; mill unnamed (5 minus 0.5).",
+       "sources": [
+        "https://www.ralphlauren.com/women-clothing-coats/leonarda-cashmere-wrap-coat/100047486.html"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "brand fit spec",
+       "evidence": "Oversized, below the knee, with published body and sleeve lengths per size (model 5'10\" in a 4). No photo critique, try-on or owner report.",
+       "sources": [
+        "https://www.ralphlauren.com/women-clothing-coats/leonarda-cashmere-wrap-coat/100047486.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Double-face wrap with belt; no edge-finishing or hand detail published.",
+       "sources": [
+        "https://www.ralphlauren.com/women-clothing-coats/leonarda-cashmere-wrap-coat/100047486.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Oversized; 46.75 in long and 33 in sleeve on a size 8, so it suits taller frames or needs sleeve work.",
+      "weight_or_warmth": "Double-face cashmere, light and warm.",
+      "lining": "None listed",
+      "care": "Dry clean only.",
+      "alteration": "Double face: hand re-closing needed on hem or sleeves.",
+      "repair": "Not found.",
+      "where_to_try": "Ralph Lauren Madison Avenue flagship.",
+      "returns": "ralphlauren.com: free shipping and returns (terms on the linked policy; not read).",
+      "caveat": "Sold out in every size on the US site on 2026-12-01."
+     },
+     "sources": [
+      "https://www.ralphlauren.com/women-clothing-coats/leonarda-cashmere-wrap-coat/100047486.html"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.73,
+     "evidence_flag": null
+    },
+    {
+     "name": "Logan Double-Faced Wool-Cashmere Peacoat, midnight",
+     "why_core": "Carry-over Collection peacoat (older product number) with the house's best-documented construction details.",
+     "price_usd": 3490,
+     "price_source": "https://www.ralphlauren.com/women-clothing-coats/logan-double-faced-wool-cashmere-peacoat/100047483.html (full price, checked 2026-12-01; all sizes shown unavailable)",
+     "spec_sheet": {
+      "composition": "Shell 90% wool, 10% cashmere double face; lining 100% cupro, sleeves in jacquard; lambskin logo patch",
+      "cloth_weight": "not published",
+      "mill": "not named",
+      "lining": "cupro, jacquard sleeve lining",
+      "interlining": "not stated",
+      "construction": "Spread collar with trapunto-stitched undercollar and throatlatch, genuine horn buttons, welt pockets with triangle details, vented hem",
+      "made_in": "Italy",
+      "length": "31.75 in body, 25 in sleeve on size 8 (lower hip)",
+      "disclosure": 3,
+      "sources": [
+       "https://www.ralphlauren.com/women-clothing-coats/logan-double-faced-wool-cashmere-peacoat/100047483.html"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "90/10 wool-cashmere double face, Italy; mill unnamed (4 minus 0.5).",
+       "sources": [
+        "https://www.ralphlauren.com/women-clothing-coats/logan-double-faced-wool-cashmere-peacoat/100047483.html"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "brand fit spec",
+       "evidence": "Straight fit to the lower hip, published lengths; no image critique, try-on or owner report.",
+       "sources": [
+        "https://www.ralphlauren.com/women-clothing-coats/logan-double-faced-wool-cashmere-peacoat/100047483.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Trapunto undercollar, throatlatch, horn buttons, cupro lining with jacquard sleeves: more detail than most here, but brand copy only (cap 3.5).",
+       "sources": [
+        "https://www.ralphlauren.com/women-clothing-coats/logan-double-faced-wool-cashmere-peacoat/100047483.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Straight, hip length; size as usual (model 5'10\" in a 4).",
+      "weight_or_warmth": "Mid-weight double face plus cupro lining: warm for a short coat.",
+      "lining": "Cupro",
+      "care": "Dry clean only.",
+      "alteration": "Lined: sleeves easy.",
+      "repair": "Not found.",
+      "where_to_try": "Ralph Lauren Madison Avenue flagship.",
+      "returns": "ralphlauren.com: free shipping and returns (terms on the linked policy; not read).",
+      "caveat": "Hip-length: a jacket substitute, not a winter coat for the legs."
+     },
+     "sources": [
+      "https://www.ralphlauren.com/women-clothing-coats/logan-double-faced-wool-cashmere-peacoat/100047483.html"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.5,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Collection discloses more than most (origin, linings, horn buttons, lengths per size), and the cloth is pure cashmere on two of three core coats. No owner wear evidence and no reviews on the brand site. Taylan is the one to shortlist; Leonarda and Logan were sold out in every size on 2026-12-01.",
+   "desirability": {
+    "resale_pct": 49,
+    "resale_source": "https://www.therealreal.com/designers/ralph-lauren-collection/women/clothing/coats (n=3, too thin; additions/coats.json)",
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 7,
+    "fullprice_score": 8,
+    "staying_power": 9,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "resale": {
+      "note": "Only 3 TRR listings with est. retail (9 to 51%); n too small to score, left null.",
+      "sources": [
+       "https://www.therealreal.com/designers/ralph-lauren-collection/women/clothing/coats"
+      ]
+     },
+     "demand": {
+      "note": "Two carry-over Collection coats sold out in all sizes on the US site; Polo Ralph Lauren in Lyst top 20 (brand-level, mostly the cheaper line).",
+      "sources": [
+       "https://www.ralphlauren.com/women-clothing-coats/leonarda-cashmere-wrap-coat/100047486.html",
+       "https://www.ralphlauren.com/women-clothing-coats/logan-double-faced-wool-cashmere-peacoat/100047483.html",
+       "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+      ]
+     },
+     "insider": {
+      "note": "The polo coat is an American classic; Collection is a recognised luxury tier distinct from Polo.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Collection explicitly excluded from the Cyber Monday 30% offer; no Collection coat marked down on the US site (holiday window). Outlet presence of Collection not checked.",
+      "sources": [
+       "https://www.ralphlauren.com/women-clothing-jackets-coats-vests/r/ralph-lauren-collection"
+      ]
+     },
+     "staying_power": {
+      "note": "Polo-coat shape a house staple for decades; Leonarda and Logan are carry-over codes.",
+      "sources": []
+     },
+     "taste": {
+      "note": "RL engraved horn buttons and an interior logo patch; no exterior logo.",
+      "sources": [
+       "https://www.ralphlauren.com/women-clothing-coats/taylan-cashmere-coat/100101327.html",
+       "https://www.ralphlauren.com/women-clothing-coats/logan-double-faced-wool-cashmere-peacoat/100047483.html"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "notes": "Checked during holiday sales.",
+    "tackiness_penalty": 0,
+    "score_v3_excl_missing_renormalized": 7.25,
+    "score_v3": null,
+    "components_missing": [
+     "resale_score"
+    ]
+   },
+   "red_team": "Line confusion: Polo camel coats share the name, cost a third, and are discounted. Leonarda is made in the USA (of Italian cloth), unlike the Italian-made Taylan; neither is better on that alone. Resale data too thin to use.",
+   "positive_evidence": [
+    "Pure cashmere, made in Italy, full polo-coat detailing with horn buttons (Taylan)",
+    "Collection excluded from Cyber Monday discounting",
+    "Per-size body and sleeve lengths published"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.75,
+   "piece_spread": 0.53,
+   "pieces_in_brand_mean": [
+    "Taylan Cashmere Coat (polo-coat cut)",
+    "Leonarda Cashmere Wrap Coat, camel",
+    "Logan Double-Faced Wool-Cashmere Peacoat, midnight"
+   ]
+  },
+  {
+   "brand": "Joseph",
+   "pieces": [
+    {
+     "name": "Arlina Double Face \"Cashmere\" Coat",
+     "why_core": "Joseph's outerwear identity is the double-face wool-cashmere programme; Arlina is the belted double-breasted version carried over from last season (older product code).",
+     "price_usd": 1925,
+     "price_source": "https://joseph-fashion.com/en-us/products/arlina-double-face-cashmere-coat-blue-jf0096480370 (full price, checked 2026-12-01; product tagged for a 40% private sale)",
+     "spec_sheet": {
+      "composition": "80% wool, 20% cashmere double face (despite \"Cashmere\" in the name)",
+      "cloth_weight": "\"mid-weight\" (brand)",
+      "mill": "not named",
+      "lining": "not listed (double face)",
+      "interlining": "not stated",
+      "construction": "Double face; style details per page",
+      "made_in": "not stated",
+      "disclosure": 1,
+      "sources": [
+       "https://joseph-fashion.com/en-us/products/arlina-double-face-cashmere-coat-blue-jf0096480370"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "80/20 wool-cashmere double face, mid-weight; mill and origin unstated (4 minus 0.5). Product name overstates the cashmere.",
+       "sources": [
+        "https://joseph-fashion.com/en-us/products/arlina-double-face-cashmere-coat-blue-jf0096480370"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "brand back-view photo",
+       "evidence": "Back view (brand): clean straight fall, vent hangs closed, belt and cuff straps level. Regular fit. No try-on or owner report.",
+       "sources": [
+        "https://cdn.shopify.com/s/files/1/0731/8070/9076/files/arlina-double-face-cashmere-coat-blue-jf0096480370-4.jpg",
+        "https://joseph-fashion.com/en-us/products/arlina-double-face-cashmere-coat-blue-jf0096480370"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Double face with pockets and tabs; hand-finishing appears only on a Harrods description of a different, 100% cashmere Joseph coat, so not credited here.",
+       "sources": [
+        "https://joseph-fashion.com/en-us/products/arlina-double-face-cashmere-coat-blue-jf0096480370",
+        "https://www.harrods.com/en-gb/p/joseph-double-faced-cashmere-coat-000000000007941372"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "One Mumsnet owner: a Joseph cashmere coat has not bobbled in about two years (n=1, different style; anecdotal, unscored).",
+       "sources": [
+        "https://www.mumsnet.com/talk/style_and_beauty/5445352-good-quality-wool-coat-that-will-not-bobble-where"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mumsnet (1 owner, different Joseph coat)"
+      ],
+      "n": 1,
+      "defect_mentions": {
+       "pilling": 0
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Regular fit, double-breasted with two buttons, belt and cuff straps.",
+      "weight_or_warmth": "Mid-weight double face: autumn to moderate winter; layer a sweater for real cold.",
+      "lining": "Unlined double face",
+      "care": "Dry clean only; do not wash; cool iron.",
+      "alteration": "Double face: hems need hand re-closing.",
+      "repair": "No brand repair service found.",
+      "where_to_try": "Mainly online in the US (joseph-fashion.com); US store presence not verified this pass.",
+      "returns": "joseph-fashion.com: complimentary 60-day returns (asterisked; terms not shown).",
+      "caveat": "Named \"cashmere\" but four-fifths wool; and it goes 40% off in private sales, so wait."
+     },
+     "sources": [
+      "https://joseph-fashion.com/en-us/products/arlina-double-face-cashmere-coat-blue-jf0096480370",
+      "https://cdn.shopify.com/s/files/1/0731/8070/9076/files/arlina-double-face-cashmere-coat-blue-jf0096480370-4.jpg"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.33,
+     "evidence_flag": null
+    },
+    {
+     "name": "Dona Oversized Double Face \"Cashmere\" Coat",
+     "why_core": "This season's cocoon in the same double-face programme, shown on the AW26 runway.",
+     "price_usd": 2305,
+     "price_source": "https://joseph-fashion.com/en-us/products/dona-double-face-cashmere-coat-black-jf0100420010 (full price, checked 2026-12-01; product tagged for a 40% private sale)",
+     "spec_sheet": {
+      "composition": "80% wool, 20% cashmere double face (despite \"Cashmere\" in the name)",
+      "cloth_weight": "\"mid-weight\" (brand)",
+      "mill": "not named",
+      "lining": "not listed (double face)",
+      "interlining": "not stated",
+      "construction": "Double face; style details per page",
+      "made_in": "not stated",
+      "disclosure": 1,
+      "sources": [
+       "https://joseph-fashion.com/en-us/products/dona-double-face-cashmere-coat-black-jf0100420010"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "80/20 wool-cashmere double face, mid-weight; mill and origin unstated (4 minus 0.5). Product name overstates the cashmere.",
+       "sources": [
+        "https://joseph-fashion.com/en-us/products/dona-double-face-cashmere-coat-black-jf0100420010"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "brand fit note",
+       "evidence": "Brand fit note: runs large, size down two; cocoon with raglan sleeves. Raglan cocoon is forgiving on shoulders, but no photo critique or owner report.",
+       "sources": [
+        "https://joseph-fashion.com/en-us/products/dona-double-face-cashmere-coat-black-jf0100420010"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Double face with pockets and tabs; hand-finishing appears only on a Harrods description of a different, 100% cashmere Joseph coat, so not credited here.",
+       "sources": [
+        "https://joseph-fashion.com/en-us/products/dona-double-face-cashmere-coat-black-jf0100420010",
+        "https://www.harrods.com/en-gb/p/joseph-double-faced-cashmere-coat-000000000007941372"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "One Mumsnet owner: a Joseph cashmere coat has not bobbled in about two years (n=1, different style; anecdotal, unscored).",
+       "sources": [
+        "https://www.mumsnet.com/talk/style_and_beauty/5445352-good-quality-wool-coat-that-will-not-bobble-where"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mumsnet (1 owner, different Joseph coat)"
+      ],
+      "n": 1,
+      "defect_mentions": {
+       "pilling": 0
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs large: Joseph itself advises two sizes smaller. Long cocoon with raglan sleeves and a half-moon collar that closes high. Model in 40 is a 36.",
+      "weight_or_warmth": "Mid-weight double face: autumn to moderate winter; layer a sweater for real cold.",
+      "lining": "Unlined double face",
+      "care": "Dry clean only; do not wash; cool iron.",
+      "alteration": "Double face: hems need hand re-closing.",
+      "repair": "No brand repair service found.",
+      "where_to_try": "Mainly online in the US (joseph-fashion.com); US store presence not verified this pass.",
+      "returns": "joseph-fashion.com: complimentary 60-day returns (asterisked; terms not shown).",
+      "caveat": "Named \"cashmere\" but four-fifths wool; and it goes 40% off in private sales, so wait."
+     },
+     "sources": [
+      "https://joseph-fashion.com/en-us/products/dona-double-face-cashmere-coat-black-jf0100420010"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.2,
+     "evidence_flag": null
+    },
+    {
+     "name": "Franco Double Face \"Cashmere\" Coat",
+     "why_core": "Single-breasted relaxed cocoon in the double-face programme; the plainer everyday option.",
+     "price_usd": 1885,
+     "price_source": "https://joseph-fashion.com/en-us/products/franco-double-face-cashmere-coat-purple-jf0100430132 (full price, checked 2026-12-01; product tagged for a 40% private sale)",
+     "spec_sheet": {
+      "composition": "80% wool, 20% cashmere double face (despite \"Cashmere\" in the name)",
+      "cloth_weight": "\"mid-weight\" (brand)",
+      "mill": "not named",
+      "lining": "not listed (double face)",
+      "interlining": "not stated",
+      "construction": "Double face; style details per page",
+      "made_in": "not stated",
+      "disclosure": 1,
+      "sources": [
+       "https://joseph-fashion.com/en-us/products/franco-double-face-cashmere-coat-purple-jf0100430132"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "80/20 wool-cashmere double face, mid-weight; mill and origin unstated (4 minus 0.5). Product name overstates the cashmere.",
+       "sources": [
+        "https://joseph-fashion.com/en-us/products/franco-double-face-cashmere-coat-purple-jf0100430132"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "brand fit note",
+       "evidence": "Relaxed cocoon per brand; model sized up one. No image critique or owner report.",
+       "sources": [
+        "https://joseph-fashion.com/en-us/products/franco-double-face-cashmere-coat-purple-jf0100430132"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Double face with pockets and tabs; hand-finishing appears only on a Harrods description of a different, 100% cashmere Joseph coat, so not credited here.",
+       "sources": [
+        "https://joseph-fashion.com/en-us/products/franco-double-face-cashmere-coat-purple-jf0100430132",
+        "https://www.harrods.com/en-gb/p/joseph-double-faced-cashmere-coat-000000000007941372"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "One Mumsnet owner: a Joseph cashmere coat has not bobbled in about two years (n=1, different style; anecdotal, unscored).",
+       "sources": [
+        "https://www.mumsnet.com/talk/style_and_beauty/5445352-good-quality-wool-coat-that-will-not-bobble-where"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mumsnet (1 owner, different Joseph coat)"
+      ],
+      "n": 1,
+      "defect_mentions": {
+       "pilling": 0
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Relaxed cocoon, single-breasted, wide pick-stitched collar; model a 36 wears 38. Fit slider shows a scale but no customer data.",
+      "weight_or_warmth": "Mid-weight double face: autumn to moderate winter; layer a sweater for real cold.",
+      "lining": "Unlined double face",
+      "care": "Dry clean only; do not wash; cool iron.",
+      "alteration": "Double face: hems need hand re-closing.",
+      "repair": "No brand repair service found.",
+      "where_to_try": "Mainly online in the US (joseph-fashion.com); US store presence not verified this pass.",
+      "returns": "joseph-fashion.com: complimentary 60-day returns (asterisked; terms not shown).",
+      "caveat": "Named \"cashmere\" but four-fifths wool; and it goes 40% off in private sales, so wait."
+     },
+     "sources": [
+      "https://joseph-fashion.com/en-us/products/franco-double-face-cashmere-coat-purple-jf0100430132"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.2,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "A consistent, honest mid-price double-face programme (80/20 wool-cashmere, mid-weight) whose product names oversell the cashmere. No country of origin disclosed. Owner evidence is a single positive report. Arlina is the best evidenced; Dona runs very large.",
+   "desirability": {
+    "resale_pct": 22,
+    "resale_source": "https://www.therealreal.com/designers/joseph/women/clothing/coats (n=7, brand-level; additions/coats.json)",
+    "resale_score": 1.8,
+    "demand_score": 4,
+    "insider_score": 5,
+    "fullprice_score": 3,
+    "staying_power": 6,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "TRR median 22% (n=7).",
+      "sources": [
+       "https://www.therealreal.com/designers/joseph/women/clothing/coats"
+      ]
+     },
+     "demand": {
+      "note": "Not in Lyst top 20; modest US retail presence.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Long-standing London designer-tailoring name.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Coats tagged \"Privatesale40\" in the US Shopify feed and Black Friday extra-10%-off-sale messaging on the site (holiday window).",
+      "sources": [
+       "https://joseph-fashion.com/en-us/collections/coats/products.json?limit=250"
+      ]
+     },
+     "staying_power": {
+      "note": "Double-face programme carried across seasons.",
+      "sources": [
+       "https://joseph-fashion.com/en-us/collections/coats/products.json?limit=250"
+      ]
+     },
+     "taste": {
+      "note": "No external branding.",
+      "sources": [
+       "https://joseph-fashion.com/en-us/products/arlina-double-face-cashmere-coat-blue-jf0096480370"
+      ]
+     }
+    },
+    "confidence": "low",
+    "notes": "Checked during holiday sales.",
+    "tackiness_penalty": 0,
+    "score_v3_excl_missing_renormalized": 4.31,
+    "score_v3": 4.31,
+    "components_missing": []
+   },
+   "red_team": "\"Double Face Cashmere\" names on coats that are 80% wool. Origin undisclosed. Private-sale tags at 40% off undercut full price. Resale about a fifth of retail.",
+   "positive_evidence": [
+    "Clear, consistent compositions across the programme",
+    "Unusually candid sizing advice (Dona: size down two)",
+    "60-day returns",
+    "One owner reports no bobbling after about two years"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.24,
+   "piece_spread": 0.13,
+   "pieces_in_brand_mean": [
+    "Arlina Double Face \"Cashmere\" Coat",
+    "Dona Oversized Double Face \"Cashmere\" Coat",
+    "Franco Double Face \"Cashmere\" Coat"
+   ]
+  },
+  {
+   "brand": "Acne Studios",
+   "pieces": [
+    {
+     "name": "Double-breasted wool coat, black (A90542)",
+     "why_core": "Acne's outerwear reputation rests on oversized, padded-shoulder long wool coats; this is the current DB version on its US site.",
+     "price_usd": 1450,
+     "price_source": "https://www.acnestudios.com/us/en/double-breasted-wool-coat-black/A90542-900.html?g=woman (full price, checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "Shell 80% wool, 12% polyester, 8% nylon; lining 100% viscose",
+      "cloth_weight": "not published",
+      "mill": "not named",
+      "lining": "viscose, full",
+      "interlining": "shoulder pads",
+      "construction": "Fully lined, shoulder pads, chest welt and flap pockets",
+      "made_in": "not stated",
+      "length": "mid-calf",
+      "disclosure": 1,
+      "sources": [
+       "https://www.acnestudios.com/us/en/double-breasted-wool-coat-black/A90542-900.html?g=woman"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 2.0,
+       "basis": "spec",
+       "evidence": "One-fifth synthetic (gate caps at 3), reads 2.5 for blend, minus 0.5 for unnamed mill.",
+       "sources": [
+        "https://www.acnestudios.com/us/en/double-breasted-wool-coat-black/A90542-900.html?g=woman"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "brand fit spec",
+       "evidence": "Oversized with shoulder pads, mid-calf; model 180 cm in 36. No retailer votes, try-on or owner report.",
+       "sources": [
+        "https://www.acnestudios.com/us/en/double-breasted-wool-coat-black/A90542-900.html?g=woman"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Standard factory build: full viscose lining, pads, welt and flap pockets.",
+       "sources": [
+        "https://www.acnestudios.com/us/en/double-breasted-wool-coat-black/A90542-900.html?g=woman"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports found (search for pilling and wear returned none).",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Oversized with padded shoulders; consider sizing down if between sizes (model 180 cm wears 36).",
+      "weight_or_warmth": "Mid-weight blend with viscose lining.",
+      "lining": "Viscose",
+      "care": "Not stated; dry clean.",
+      "alteration": "Lined: easy hem and sleeve.",
+      "repair": "Not found.",
+      "where_to_try": "Acne Studios stores (NYC Greene St and others).",
+      "returns": "Not read on brand site.",
+      "caveat": "A fifth synthetic: expect it to pill earlier than a pure wool coat."
+     },
+     "sources": [
+      "https://www.acnestudios.com/us/en/double-breasted-wool-coat-black/A90542-900.html?g=woman"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 2.6,
+     "evidence_flag": null
+    },
+    {
+     "name": "Single-breasted wool coat, black (Mytheresa P01215544)",
+     "why_core": "Acne's tailored single-breasted long coat in 100% wool, the purer-cloth option in the range.",
+     "price_usd": 2050,
+     "price_source": "https://www.mytheresa.com/us/en/women/acne-studios-single-breasted-wool-coat-black-p01215544 (product page shows $2,050 full price; the Mytheresa designer listing shows $1,640, 20% off, same day 2026-12-01)",
+     "spec_sheet": {
+      "composition": "Shell 100% wool; lining 100% viscose",
+      "cloth_weight": "not published",
+      "mill": "not named",
+      "lining": "viscose",
+      "interlining": "shoulder pad inserts",
+      "construction": "Concealed button front, notched lapels, defined shoulder pads, faux and internal pockets, four-button cuffs, cinched waist",
+      "made_in": "Portugal",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/acne-studios-single-breasted-wool-coat-black-p01215544"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "100% wool, Portugal, mill unnamed (3.5 minus 0.5).",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/acne-studios-single-breasted-wool-coat-black-p01215544"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, defined padded shoulders, cinched waist; model 177 cm in DE 34. No try-on or owner report.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/acne-studios-single-breasted-wool-coat-black-p01215544"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Viscose lining, concealed placket, four-button cuffs; factory build.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/acne-studios-single-breasted-wool-coat-black-p01215544"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 2.5,
+       "basis": "spec inconsistency",
+       "evidence": "Retailer lists care as machine wash for a 100% wool lined coat, likely a data error; one data point, held near the middle.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/acne-studios-single-breasted-wool-coat-black-p01215544"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size, sharp shoulder, nipped waist.",
+      "weight_or_warmth": "Mid-weight wool, lined.",
+      "lining": "Viscose",
+      "care": "Retailer says machine wash; treat as dry clean and check the label.",
+      "alteration": "Easy.",
+      "repair": "Tailor.",
+      "where_to_try": "Acne Studios stores; Mytheresa.",
+      "returns": "Mytheresa US: free returns within 30 days.",
+      "caveat": "Better cloth than the DB, but a defined shoulder and waist date faster than a plain coat."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/acne-studios-single-breasted-wool-coat-black-p01215544",
+      "https://www.mytheresa.com/us/en/women/designers/acne-studios/clothing/coats"
+     ],
+     "evidenced_weight_pct": 85,
+     "quality_score_0_5": 3.06,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Fashion-led coats at a contemporary-luxury price. The headline DB coat is a fifth synthetic; the single-breasted is pure wool made in Portugal. No owner wear evidence found. Buy for the cut, not the cloth.",
+   "desirability": {
+    "resale_pct": 35,
+    "resale_source": "https://www.therealreal.com/designers/acne-studios/women/clothing/coats (n=13, brand-level; additions/coats.json)",
+    "resale_score": 3.2,
+    "demand_score": 5,
+    "insider_score": 4,
+    "fullprice_score": 5,
+    "staying_power": 6,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "resale": {
+      "note": "TRR median 35% (n=13).",
+      "sources": [
+       "https://www.therealreal.com/designers/acne-studios/women/clothing/coats"
+      ]
+     },
+     "demand": {
+      "note": "Only three coats at Mytheresa US; strong fashion following, not a luxury-retailer coat leader.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/acne-studios/clothing/coats"
+      ]
+     },
+     "insider": {
+      "note": "Fashion-insider label, not quiet-luxury canon.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Wool coat 20% off on the Mytheresa listing during Cyber Week; others full price.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/acne-studios/clothing/coats"
+      ]
+     },
+     "staying_power": {
+      "note": "Oversized coats a recurring house theme.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No exterior branding on these coats.",
+      "sources": [
+       "https://www.acnestudios.com/us/en/double-breasted-wool-coat-black/A90542-900.html?g=woman"
+      ]
+     }
+    },
+    "confidence": "low",
+    "notes": "Checked during holiday sales; resale score mapped on the same scale as coats_a (about 0.09 per point of retention).",
+    "tackiness_penalty": 0,
+    "score_v3_excl_missing_renormalized": 4.84,
+    "score_v3": 4.84,
+    "components_missing": []
+   },
+   "red_team": "20% synthetic in the main DB coat; origin unstated on the brand site. Mytheresa listing and product page disagree on price. Retailer care label (machine wash) looks wrong.",
+   "positive_evidence": [
+    "100% wool single-breasted option made in Portugal",
+    "Clear shell and lining compositions on the brand site"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 2.83,
+   "piece_spread": 0.46,
+   "pieces_in_brand_mean": [
+    "Double-breasted wool coat, black (A90542)",
+    "Single-breasted wool coat, black (Mytheresa P01215544)"
+   ]
+  },
+  {
+   "brand": "Stella McCartney",
+   "pieces": [
+    {
+     "name": "Double-faced belted coat, camel (carry-over from Fall 2025)",
+     "why_core": "Stella's recurring coat is the straight, belted, peak-lapel double-face wool coat (the \"Iconic\" belted coat family); this is the current carry-over version.",
+     "price_usd": 2700,
+     "price_source": "https://www.stellamccartney.com/us/en/women/fall-2025-collection/double-faced-belted-coat-660128SPB052745.html (list $2,700; marked down to $1,350, 50% off, on 2026-12-01)",
+     "spec_sheet": {
+      "composition": "100% wool, double-faced",
+      "cloth_weight": "not published",
+      "mill": "not named",
+      "lining": "not stated (double face)",
+      "interlining": "not stated",
+      "construction": "Straight cut, flat collar with peak lapels, two pockets, adjustable belt",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://www.stellamccartney.com/us/en/women/fall-2025-collection/double-faced-belted-coat-660128SPB052745.html"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "100% double-face wool, Italy, no cashmere; mill unnamed (3.5 minus 0.5).",
+       "sources": [
+        "https://www.stellamccartney.com/us/en/women/fall-2025-collection/double-faced-belted-coat-660128SPB052745.html"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "brand fit note",
+       "evidence": "True to size, straight cut, model 180 cm in IT 40. No photo critique, try-on or owner report.",
+       "sources": [
+        "https://www.stellamccartney.com/us/en/women/fall-2025-collection/double-faced-belted-coat-660128SPB052745.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Double face with belt and pockets; no edge-finishing detail.",
+       "sources": [
+        "https://www.stellamccartney.com/us/en/women/fall-2025-collection/double-faced-belted-coat-660128SPB052745.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size, straight; Italian sizing (model 180 cm in 40).",
+      "weight_or_warmth": "Mid-weight double-face wool, unlined.",
+      "lining": "Unlined double face",
+      "care": "Dry clean only.",
+      "alteration": "Double face: hand re-closing on hems.",
+      "repair": "Not found.",
+      "where_to_try": "Stella McCartney boutiques (NYC); Saks/Bergdorf stocking not checked.",
+      "returns": "stellamccartney.com US: return or exchange within 14 days, home collection; free express shipping, duties included.",
+      "caveat": "Never pay list: it was half price on the brand's own site on 2026-12-01."
+     },
+     "sources": [
+      "https://www.stellamccartney.com/us/en/women/fall-2025-collection/double-faced-belted-coat-660128SPB052745.html"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.0,
+     "evidence_flag": null
+    },
+    {
+     "name": "Double-breasted brushed wool coat, brown",
+     "why_core": "The current-season longline double-breasted coat, the other recurring Stella coat shape.",
+     "price_usd": 2700,
+     "price_source": "https://www.stellamccartney.com/us/en/women/ready-to-wear/double-breasted-brushed-wool-coat-6644903GU7652007.html (full price, checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "brushed RWS wool; percentages not published",
+      "cloth_weight": "not published",
+      "mill": "not named",
+      "lining": "not stated",
+      "interlining": "not stated",
+      "construction": "DB, peak lapels, longline",
+      "made_in": "Romania",
+      "disclosure": 1,
+      "sources": [
+       "https://www.stellamccartney.com/us/en/women/ready-to-wear/double-breasted-brushed-wool-coat-6644903GU7652007.html"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 2.5,
+       "basis": "proxy",
+       "evidence": "Composition percentages unpublished (sibling coats are 100% wool); RWS is a welfare standard, not a grade. Anchor 3 minus 0.5.",
+       "sources": [
+        "https://www.stellamccartney.com/us/en/women/ready-to-wear/double-breasted-brushed-wool-coat-6644903GU7652007.html",
+        "https://www.stellamccartney.com/us/en/women/ready-to-wear/short-wool-coat-6644793GU7652745.html"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "brand fit note",
+       "evidence": "Regular fit, take usual size; model 178 cm in IT 40. No independent fit data.",
+       "sources": [
+        "https://www.stellamccartney.com/us/en/women/ready-to-wear/double-breasted-brushed-wool-coat-6644903GU7652007.html"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not described; lining not stated.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Regular, true to size.",
+      "weight_or_warmth": "unknown",
+      "care": "Dry clean only.",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": "Stella McCartney boutiques.",
+      "returns": "stellamccartney.com US: return or exchange within 14 days, home collection; free express shipping, duties included.",
+      "caveat": "Brand does not publish what the coat is made of beyond \"brushed wool\"."
+     },
+     "sources": [
+      "https://www.stellamccartney.com/us/en/women/ready-to-wear/double-breasted-brushed-wool-coat-6644903GU7652007.html"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_score_0_5": 2.7,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Stella's coats are ordinary wool (no cashmere), made in Italy, Romania or Hungary depending on style, with patchy disclosure. Heavy and routine markdowns. No owner evidence. Not a quality pick; buy only on sale for the cut.",
+   "desirability": {
+    "resale_pct": 17,
+    "resale_source": "https://www.therealreal.com/designers/stella-mccartney/women/clothing/coats (n=11, brand-level; additions/coats.json)",
+    "resale_score": 1.4,
+    "demand_score": 4,
+    "insider_score": 4,
+    "fullprice_score": 2,
+    "staying_power": 6,
+    "since_year": 2001,
+    "taste_score": 8,
+    "evidence": {
+     "resale": {
+      "note": "TRR median 17% (n=11), weakest in this job.",
+      "sources": [
+       "https://www.therealreal.com/designers/stella-mccartney/women/clothing/coats"
+      ]
+     },
+     "demand": {
+      "note": "Brand not in Lyst top 20; coats widely discounted.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Known for sustainability positioning rather than coat quality.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Brand site: Double-faced belted coat and Short wool coat both 50% off on 2026-12-01; earlier pass found NAP Iconic coats 60 to 70% off. Holiday window, but depth is structural.",
+      "sources": [
+       "https://www.stellamccartney.com/us/en/women/fall-2025-collection/double-faced-belted-coat-660128SPB052745.html",
+       "https://www.stellamccartney.com/us/en/women/ready-to-wear/short-wool-coat-6644793GU7652745.html",
+       "https://www.net-a-porter.com/en-us/shop/product/stella-mccartney/clothing/long/iconic-stella-belted-wool-coat/46376663162947551"
+      ]
+     },
+     "staying_power": {
+      "note": "Label since 2001 (founding year widely reported; not re-verified this pass); belted coat recurs.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Plain coats; one style has crest embroidery.",
+      "sources": [
+       "https://www.stellamccartney.com/us/en/women/ready-to-wear/coats-and-jackets/"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "notes": "Checked during holiday sales.",
+    "tackiness_penalty": 0,
+    "score_v3_excl_missing_renormalized": 3.78,
+    "score_v3": 3.78,
+    "components_missing": []
+   },
+   "red_team": "Composition not published on the full-price DB coat. Production spread across Romania, Hungary and Italy. 50% brand-site markdowns and 17% resale say the list price is not the real price.",
+   "positive_evidence": [
+    "Carry-over belted coat is 100% double-face wool made in Italy",
+    "Clear fit advice (take usual size) and duties-included shipping"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 2.85,
+   "piece_spread": 0.3,
+   "pieces_in_brand_mean": [
+    "Double-faced belted coat, camel (carry-over from Fall 2025)",
+    "Double-breasted brushed wool coat, brown"
+   ]
+  },
+  {
+   "brand": "Fleurette",
+   "pieces": [
+    {
+     "name": "TATUM shawl-collar cashmere wrap coat, black",
+     "why_core": "Fleurette is a US coat maker known for belted wrap coats; Tatum is its 100% cashmere wrap, also sold through Nordstrom.",
+     "price_usd": 1995,
+     "price_source": "https://www.fleurette.com/products/tatum-shawl-collar-wrap-coat-black (checked 2026-12-01; no compare-at price)",
+     "spec_sheet": {
+      "composition": "100% Italian cashmere",
+      "cloth_weight": "not published",
+      "mill": "unnamed Italian mill",
+      "lining": "lined per Nordstrom sibling (fibre not stated)",
+      "interlining": "not stated",
+      "construction": "Oversized shawl collar, optional self-belt, side inset pockets",
+      "made_in": "USA of Italian fabric",
+      "length": "37 in (Nordstrom sibling)",
+      "disclosure": 2,
+      "sources": [
+       "https://www.fleurette.com/products/tatum-shawl-collar-wrap-coat-black",
+       "https://www.nordstrom.com/s/fleurette-shawl-collar-cashmere-wrap-coat/4696231",
+       "https://www.fleurette.com/collections/coats/products.json?limit=250"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4.5,
+       "basis": "spec",
+       "evidence": "100% Italian cashmere; mill unnamed (5 minus 0.5).",
+       "sources": [
+        "https://www.fleurette.com/products/tatum-shawl-collar-wrap-coat-black"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "brand back-view photo",
+       "evidence": "Back view: shaped back seams, clean collar stand, level hem, belt gathers without distorting. No retailer votes (Nordstrom: 0 reviews) or owner report.",
+       "sources": [
+        "https://cdn.shopify.com/s/files/1/0971/2399/1849/files/L36_0035_V2-tatum-black.jpg",
+        "https://www.nordstrom.com/s/fleurette-shawl-collar-cashmere-wrap-coat/4696231"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Lined wrap with inset pockets; no finishing detail published.",
+       "sources": [
+        "https://www.fleurette.com/products/tatum-shawl-collar-wrap-coat-black",
+        "https://www.nordstrom.com/s/fleurette-shawl-collar-cashmere-wrap-coat/4696231"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Nordstrom and Rack listings checked have 0 reviews.",
+       "sources": [
+        "https://www.nordstrom.com/s/fleurette-shawl-collar-cashmere-wrap-coat/4696231",
+        "https://www.nordstromrack.com/s/fleurette-wool-wrap-coat/8240002",
+        "https://www.nordstrom.com/s/fleurette-notch-collar-long-wool-coat/5723597"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Nordstrom (0)",
+       "Nordstrom Rack (0)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Wrap with optional belt; Nordstrom lists Fleurette coats as true to size.",
+      "weight_or_warmth": "Lined cashmere: warm and light.",
+      "lining": "Lined",
+      "care": "Dry clean (standard; not stated on page).",
+      "alteration": "Lined wrap without buttons: one of the easiest coats to hem.",
+      "repair": "Not found; US-made, so any good tailor.",
+      "where_to_try": "Nordstrom (selected stores); fleurette.com.",
+      "returns": "Not read.",
+      "caveat": "Fleurette wool coats turn up at Nordstrom Rack for a fraction of list, so check there first."
+     },
+     "sources": [
+      "https://www.fleurette.com/products/tatum-shawl-collar-wrap-coat-black",
+      "https://cdn.shopify.com/s/files/1/0971/2399/1849/files/L36_0035_V2-tatum-black.jpg",
+      "https://www.nordstrom.com/s/fleurette-shawl-collar-cashmere-wrap-coat/4696231"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.73,
+     "evidence_flag": null
+    },
+    {
+     "name": "SUTTON wrap coat, Italian wool",
+     "why_core": "The brand's staple belted wool wrap, offered in three colours; the coat most Fleurette buyers start with.",
+     "price_usd": 1395,
+     "price_source": "https://www.fleurette.com/collections/coats/products.json?limit=250 (checked 2026-12-01; no compare-at price)",
+     "spec_sheet": {
+      "composition": "Italian wool (percentage not stated); sibling Rack wool wrap 100% wool",
+      "cloth_weight": "not published",
+      "mill": "unnamed Italian mill",
+      "lining": "not stated; sibling wool wraps lined",
+      "interlining": "not stated",
+      "construction": "Relaxed wrap, notch collar, optional self-belt",
+      "made_in": "USA",
+      "disclosure": 1,
+      "sources": [
+       "https://www.fleurette.com/collections/coats/products.json?limit=250",
+       "https://www.nordstromrack.com/s/fleurette-wool-wrap-coat/8240002"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Italian wool, percentage unstated; mill unnamed (3.5 minus 0.5).",
+       "sources": [
+        "https://www.fleurette.com/collections/coats/products.json?limit=250",
+        "https://www.nordstromrack.com/s/fleurette-wool-wrap-coat/8240002"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "retailer fit note (sibling)",
+       "evidence": "Relaxed wrap; Nordstrom marks sibling Fleurette wool coats true to size (41 to 48 in long, size 8). No reviews.",
+       "sources": [
+        "https://www.nordstromrack.com/s/fleurette-wool-wrap-coat/8240002",
+        "https://www.nordstrom.com/s/fleurette-notch-collar-long-wool-coat/5723597"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not described beyond style details.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Nordstrom/Rack sibling listings (0 reviews)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Relaxed wrap, true to size.",
+      "weight_or_warmth": "Mid-weight wool.",
+      "care": "Dry clean.",
+      "alteration": "Easy.",
+      "repair": "Tailor.",
+      "where_to_try": "Nordstrom; fleurette.com.",
+      "returns": "Not read.",
+      "caveat": "Very little evidence beyond the label."
+     },
+     "sources": [
+      "https://www.fleurette.com/collections/coats/products.json?limit=250"
+     ],
+     "evidenced_weight_pct": 50,
+     "quality_score_0_5": 3.0,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Made in the USA from Italian cloth at sensible prices; the cashmere Tatum is a strong cloth-for-money buy on paper. No reviews or owner reports anywhere we looked, and a heavy off-price presence.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 2,
+    "insider_score": 2,
+    "fullprice_score": 2,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "No resale market data.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Sold at Nordstrom and the brand site; not at Bergdorf, Saks or the luxury e-tailers checked.",
+      "sources": [
+       "https://www.nordstrom.com/s/fleurette-shawl-collar-cashmere-wrap-coat/4696231"
+      ]
+     },
+     "insider": {
+      "note": "Not on any quiet-luxury or editor list found.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Nordstrom Rack sells multiple Fleurette wool coats; earlier pass found Rack prices 27 to 36% of compare-at; brand-site prices carry a \"Sale price\" label.",
+      "sources": [
+       "https://www.nordstromrack.com/s/fleurette-wool-wrap-coat/8240002",
+       "https://www.nordstromrack.com/s/fleurette-wrap-coat/9329726"
+      ]
+     },
+     "staying_power": {
+      "note": "Long-running US coat maker; founding year not verified.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No external branding.",
+      "sources": [
+       "https://www.fleurette.com/products/tatum-shawl-collar-wrap-coat-black"
+      ]
+     }
+    },
+    "confidence": "low",
+    "notes": "Checked during holiday sales.",
+    "tackiness_penalty": 0,
+    "score_v3_excl_missing_renormalized": 3.25,
+    "score_v3": null,
+    "components_missing": [
+     "resale_score"
+    ]
+   },
+   "red_team": "One Nordstrom listing calls the same coat both made in the USA and Italian-crafted. Off-price channel undermines list prices. Zero customer reviews found across three Nordstrom listings.",
+   "positive_evidence": [
+    "100% Italian cashmere wrap at $1,995, US-made",
+    "Simple lined wrap construction that is easy to alter"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.37,
+   "piece_spread": 0.73,
+   "pieces_in_brand_mean": [
+    "TATUM shawl-collar cashmere wrap coat, black",
+    "SUTTON wrap coat, Italian wool"
+   ]
+  },
+  {
+   "brand": "The Frankie Shop",
+   "pieces": [
+    {
+     "name": "Gaia oversized double-breasted wool-blend coat",
+     "why_core": "The brand's best-selling, \"cult\" coat (Who What Wear), stocked in several colours since at least 2023 at Mytheresa and Net-a-Porter.",
+     "price_usd": 550,
+     "price_source": "https://www.mytheresa.com/us/en/women/the-frankie-shop-gaia-oversized-wool-blend-coat-black-p00878895 (full price, checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "Shell 80% wool, 20% polyamide; lining 100% polyester",
+      "cloth_weight": "\"weighted\" felt (NAP), no gsm",
+      "mill": "not named",
+      "lining": "polyester",
+      "interlining": "shoulder pad inserts",
+      "construction": "DB, peak lapels, dropped padded shoulders, slit pockets, ankle-grazing",
+      "made_in": "China",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/the-frankie-shop-gaia-oversized-wool-blend-coat-black-p00878895",
+       "https://www.net-a-porter.com/en-us/shop/product/the-frankie-shop/clothing/long/gaia-double-breasted-wool-blend-coat/1647597353188545"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 2.0,
+       "basis": "spec + photo",
+       "evidence": "20% polyamide (gate caps at 3); close-up shows a fuzzy face with synthetic sheen; mill unnamed. 2.5 minus 0.5.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/the-frankie-shop-gaia-oversized-wool-blend-coat-black-p00878895",
+        "https://www.mytheresa.com/image/1094/1238/100/27/P00990203_d1.jpg"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit notes + editor owner",
+       "evidence": "Mytheresa: true to size but oversized (model 178 cm in XXS); NAP advises sizing down. A Who What Wear managing editor who owns it (usual UK 12 to 14, bought M) finds room for jumpers and blazers underneath. Photo: balanced padded shoulder, fronts slightly bulky. n=1 owner.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/the-frankie-shop-gaia-oversized-wool-blend-coat-black-p00878895",
+        "https://www.net-a-porter.com/en-us/shop/product/the-frankie-shop/clothing/long/gaia-double-breasted-wool-blend-coat/1647597353188545",
+        "https://www.whowhatwear.com/katie-holmes-frankie-shop-gaia-coat",
+        "https://www.mytheresa.com/image/1094/1238/100/27/P00990203_d1.jpg"
+       ]
+      },
+      "Construction": {
+       "score": 2.5,
+       "basis": "spec + photo",
+       "evidence": "Polyester lining, inserted pads, plain welts, thick puffy lapel edges and plastic-looking buttons in close-up.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/the-frankie-shop/clothing/long/gaia-double-breasted-wool-blend-coat/1647597353188545",
+        "https://www.mytheresa.com/image/1094/1238/100/27/P00990203_d1.jpg"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner wear reports; one editor claims Frankie outerwear lasts beyond a winter without detail (not counted).",
+       "sources": [
+        "https://www.whowhatwear.com/fashion/shopping/best-frankie-shop-coats"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Who What Wear (1 editor owner)"
+      ],
+      "n": 1,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Very oversized: size down (a UK 12 to 14 editor wore M with room for a blazer). Ankle-grazing; big padded shoulders.",
+      "weight_or_warmth": "Heavy felt with polyester lining: warm, but heavy on the shoulders.",
+      "lining": "Polyester",
+      "care": "Dry clean; do not wash.",
+      "alteration": "Lined: hem easy (and likely needed on a shorter frame).",
+      "repair": "Tailor.",
+      "where_to_try": "Frankie Shop stores (NYC Lower East Side); NAP, Mytheresa.",
+      "returns": "NAP US: 28 days to request; free within 14 days.",
+      "caveat": "A trend shape in a synthetic blend: good look for the money, not a forever coat."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/the-frankie-shop-gaia-oversized-wool-blend-coat-black-p00878895",
+      "https://www.net-a-porter.com/en-us/shop/product/the-frankie-shop/clothing/long/gaia-double-breasted-wool-blend-coat/1647597353188545",
+      "https://www.mytheresa.com/image/1094/1238/100/27/P00990203_d1.jpg",
+      "https://www.whowhatwear.com/katie-holmes-frankie-shop-gaia-coat"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 2.57,
+     "evidence_flag": null
+    },
+    {
+     "name": "Leroy wool-blend coat, brown",
+     "why_core": "The brand's maxi funnel-neck coat, carried in several colours and as a wrap version; its second outerwear pillar.",
+     "price_usd": 515,
+     "price_source": "https://www.mytheresa.com/us/en/women/the-frankie-shop-leroy-wool-blend-coat-brown-p01100651 (full price, checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "71.6% wool, 23.1% polyester, 5.3% other fibres",
+      "cloth_weight": "midweight (retailer)",
+      "mill": "not named",
+      "lining": "not stated",
+      "interlining": "not stated",
+      "construction": "Funnel neck, snap-button front, side slit pockets, long vent, dropped shoulders",
+      "made_in": "Korea",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/the-frankie-shop-leroy-wool-blend-coat-brown-p01100651"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 1.5,
+       "basis": "spec",
+       "evidence": "Over a quarter synthetic; gate caps at 3, reads 2 for blend, minus 0.5.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/the-frankie-shop-leroy-wool-blend-coat-brown-p01100651"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Runs large, size down one (Mytheresa); dropped shoulders, maxi. No owner report.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/the-frankie-shop-leroy-wool-blend-coat-brown-p01100651"
+       ]
+      },
+      "Construction": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "Snap front, slit pockets; nothing beyond basic factory make.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/the-frankie-shop-leroy-wool-blend-coat-brown-p01100651"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs large: size down one; maxi length.",
+      "weight_or_warmth": "Midweight.",
+      "care": "Dry clean.",
+      "alteration": "Hem easy.",
+      "repair": "Tailor.",
+      "where_to_try": "Frankie Shop stores; Mytheresa.",
+      "returns": "Mytheresa US: free returns within 30 days.",
+      "caveat": "Synthetic-heavy cloth will pill: a seasonal coat."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/the-frankie-shop-leroy-wool-blend-coat-brown-p01100651"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 2.23,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Contemporary price, contemporary cloth: wool blends with 20 to 28% synthetics, polyester linings, made in China or Korea. The Gaia cut is well liked (editor owner, retailer notes), but nothing here is built to last decades. Included as a reference point, not a quiet-luxury buy.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 5,
+    "fullprice_score": 4,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 6,
+    "evidence": {
+     "resale": {
+      "note": "TRR page refused by fetch in an earlier pass.",
+      "sources": []
+     },
+     "demand": {
+      "note": "25 coats at Mytheresa US; Gaia sold out in all but XS at NAP US; Who What Wear calls it the best-selling, cult coat.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/the-frankie-shop/clothing/coats",
+       "https://www.net-a-porter.com/en-us/shop/product/the-frankie-shop/clothing/long/gaia-double-breasted-wool-blend-coat/1647597353188545",
+       "https://www.whowhatwear.com/fashion/shopping/best-frankie-shop-coats"
+      ]
+     },
+     "insider": {
+      "note": "Fashion-editor favourite (WWW), worn by Katie Holmes; not a luxury insider name.",
+      "sources": [
+       "https://www.whowhatwear.com/katie-holmes-frankie-shop-gaia-coat"
+      ]
+     },
+     "fullprice": {
+      "note": "11 of 25 Mytheresa US coats discounted 20 to 30% (some an extra 10%) on 2026-12-01; Gaia itself at full price. Holiday window.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/the-frankie-shop/clothing/coats"
+      ]
+     },
+     "staying_power": {
+      "note": "Gaia carried since at least 2023 (older Mytheresa ids).",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/the-frankie-shop-gaia-oversized-wool-blend-coat-black-p00878895"
+      ]
+     },
+     "taste": {
+      "note": "No branding, but the exaggerated oversized shape reads as a current trend.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/the-frankie-shop-gaia-oversized-wool-blend-coat-black-p00878895"
+      ]
+     }
+    },
+    "confidence": "low",
+    "notes": "Checked during holiday sales. Contemporary brand: luxury-buyer demand measured only through luxury e-tailers.",
+    "tackiness_penalty": 0,
+    "score_v3_excl_missing_renormalized": 5.25,
+    "score_v3": null,
+    "components_missing": [
+     "resale_score"
+    ]
+   },
+   "red_team": "Synthetic content is high on both core coats; made in China and Korea. Oversized fit will swamp a small frame. Sale presence is broad.",
+   "positive_evidence": [
+    "Gaia cut liked by an editor owner and holds full price",
+    "Clear sizing advice from retailers"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 2.4,
+   "piece_spread": 0.34,
+   "pieces_in_brand_mean": [
+    "Gaia oversized double-breasted wool-blend coat",
+    "Leroy wool-blend coat, brown"
+   ]
+  }
+ ]
+}

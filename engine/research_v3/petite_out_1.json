@@ -1,0 +1,1570 @@
+{
+ "checked": "2026-12-01",
+ "items": [
+  {
+   "cat": "handbags",
+   "b": "Hermès",
+   "n": "Picotin Lock 22 (MM) in Taurillon Clemence",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "No strap to shorten; hand or crook-of-arm only.",
+   "w_cm": 22,
+   "h_cm": 21,
+   "d_cm": 17,
+   "strap_drop_cm": null,
+   "strap_adjustable": false,
+   "smaller_size": {
+    "name": "Picotin Lock 18 (PM)",
+    "dims_cm": "18 x 19 x 13",
+    "price_usd": 3975
+   },
+   "sources": [
+    "https://baguseek.com/hermes-picotin-22-guide"
+   ],
+   "confidence": "medium",
+   "note": "Handle drop about 13-15 cm; no shoulder strap. hermes.com blocks automated fetch, so dims and PM price come from a tracker mirroring Hermès (May 2026 PM price)."
+  },
+  {
+   "cat": "handbags",
+   "b": "The Row",
+   "n": "Soft Margaux 10 Bag in calfskin",
+   "smallest_size": "One size",
+   "petite_option": null,
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Top handle 12.7 cm drop; strap removable, length not stated.",
+   "w_cm": 25.4,
+   "h_cm": 17.8,
+   "d_cm": 19.1,
+   "strap_drop_cm": null,
+   "strap_adjustable": null,
+   "smaller_size": null,
+   "sources": [
+    "https://www.therow.com/products/soft-margaux-10-deep-brown-ans-1"
+   ],
+   "confidence": "high",
+   "note": "Brand lists 10 x 7 x 7.5 in without axis labels (W x H x D assumed). One size on this page; Margaux line also comes larger (15, 17), not smaller than 10."
+  },
+  {
+   "cat": "handbags",
+   "b": "Loro Piana",
+   "n": "Extra Pocket L19 in calfskin",
+   "smallest_size": "One size",
+   "petite_option": null,
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Long strap; at 5'0\" it hangs low as a shoulder bag, better crossbody.",
+   "w_cm": 19,
+   "h_cm": 12,
+   "d_cm": 7,
+   "strap_drop_cm": [
+    96,
+    126
+   ],
+   "strap_adjustable": true,
+   "smaller_size": null,
+   "sources": [
+    "https://us.loropiana.com/en/woman/leather-goods/extra-pocket/extra-pocket-l19-FLW0200_5OAA.html"
+   ],
+   "confidence": "high",
+   "note": "Figure 96-126 cm is the page's strap range (labelled drop in earlier notes); detachable. No smaller Extra Pocket on the page; L19 is the smallest pocket we saw (L27 is larger)."
+  },
+  {
+   "cat": "handbags",
+   "b": "Chanel",
+   "n": "Mini Classic Flap (same design and leather as the 11.12)",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Chain length fixed; no adjustment by brand.",
+   "w_cm": 20,
+   "h_cm": 12,
+   "d_cm": 6,
+   "strap_drop_cm": null,
+   "strap_adjustable": null,
+   "smaller_size": {
+    "name": "Mini square Classic Flap",
+    "dims_cm": null,
+    "price_usd": null
+   },
+   "sources": [
+    "https://www.chanel.com/my/fashion/p/A69900Y0405994305/mini-classic-handbag-lambskin/"
+   ],
+   "confidence": "medium",
+   "note": "Chanel lists the Mini Classic (A69900, rectangular) at 12 x 20 x 6 cm; the input's 10 x 6.5 x 2.5 in looks like the Small (11.12) size, so not verified. Chain drop not on the page. A smaller mini square exists but no dims were read."
+  },
+  {
+   "cat": "handbags",
+   "b": "Loewe",
+   "n": "Small Puzzle Edge bag in classic calfskin",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Adjustable detachable strap; set to shortest for crossbody.",
+   "w_cm": 24,
+   "h_cm": 16.5,
+   "d_cm": 10.5,
+   "strap_drop_cm": null,
+   "strap_adjustable": true,
+   "smaller_size": {
+    "name": "Mini Puzzle Edge",
+    "dims_cm": null,
+    "price_usd": null
+   },
+   "sources": [
+    "https://www.loewe.com/usa/en/women/bags/puzzle/small-puzzle-edge-bag-in-classic-calfskin/A510P60X41-1100.html",
+    "https://www.24s.com/en-dk/puzzle-edge-small-bag-loewe_LOET8E47BCK",
+    "https://www.farfetch.com/style-guide/how-to/loewe-puzzle-bag-size-guide-and-review/"
+   ],
+   "confidence": "medium",
+   "note": "Loewe page lists no dims; 24 x 16.5 x 10.5 cm from 24S. Strap drop not given; Farfetch guide gives the classic Small Puzzle strap as 80.5-115.5 cm length (not the Edge). Loewe lists a Mini Puzzle Edge; classic Mini Puzzle is 18 x 12.5 x 8 cm per Farfetch, Edge Mini dims not read."
+  },
+  {
+   "cat": "handbags",
+   "b": "Bottega Veneta",
+   "n": "Medium Andiamo (Intrecciato lambskin)",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Sliding strap, 45 cm drop; fits crossbody on a petite frame.",
+   "w_cm": 32,
+   "h_cm": 25,
+   "d_cm": 11,
+   "strap_drop_cm": 45,
+   "strap_adjustable": null,
+   "smaller_size": {
+    "name": "Small / Mini Andiamo",
+    "dims_cm": null,
+    "price_usd": "Mini 4500"
+   },
+   "sources": [
+    "https://www.bottegaveneta.com/en-us/medium-andiamo-fondant-766016VCPP12272.html"
+   ],
+   "confidence": "high",
+   "note": "Brand gives H 25 x W 32 x D 11 cm, top handle drop 9 cm. Strap described as sliding; adjustability not stated. Page also lists Small (no price shown), Mini ($4,500) and East-West Andiamo."
+  },
+  {
+   "cat": "handbags",
+   "b": "Phoebe Philo",
+   "n": "Small Gig Bag in cognac leather",
+   "smallest_size": "One size",
+   "petite_option": null,
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Adjustable strap, 61-97 cm length; shortest setting suits shoulder.",
+   "w_cm": 25,
+   "h_cm": 20,
+   "d_cm": 7,
+   "strap_drop_cm": null,
+   "strap_adjustable": true,
+   "smaller_size": null,
+   "sources": [
+    "https://www.mytheresa.com/int/en/women/phoebe-philo-gig-small-leather-shoulder-bag-black-p01085919"
+   ],
+   "confidence": "medium",
+   "note": "Mytheresa: height 16-20 cm, width up to 25 cm, depth up to 7 cm; strap length 61-97 cm (drop not given). Input dims 20 x 25.5 x 5.5 broadly agree. No smaller Gig size found."
+  },
+  {
+   "cat": "handbags",
+   "b": "Celine",
+   "n": "Small 16 Bag in satinated calfskin",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Removable strap 46 cm drop; adjustability not stated.",
+   "w_cm": 23.5,
+   "h_cm": 18.4,
+   "d_cm": 11.4,
+   "strap_drop_cm": 46,
+   "strap_adjustable": null,
+   "smaller_size": {
+    "name": "Mini 16",
+    "dims_cm": "19 x 15.2 x 9.5 (approx, from 7.5 x 6 x 3.75 in)",
+    "price_usd": null
+   },
+   "sources": [
+    "https://www.24s.com/en-us/small-16-bag-in-satiny-calfskin-celine_CEL698S3BE2ZZZZZ02",
+    "https://www.fashionphile.com/blogs/academy/the-celine-16-sizes-styles"
+   ],
+   "confidence": "medium",
+   "note": "24S gives handle drop 8.5 cm and strap drop 46 cm but no dims; dims are Fashionphile's approximate 9.25 x 7.25 x 4.5 in converted."
+  },
+  {
+   "cat": "handbags",
+   "b": "Louis Vuitton",
+   "n": "Capucines MM in Taurillon leather",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Removable adjustable strap, 45.5-53 cm drop; good crossbody length.",
+   "w_cm": 31,
+   "h_cm": 20,
+   "d_cm": 11,
+   "strap_drop_cm": [
+    45.5,
+    53
+   ],
+   "strap_adjustable": true,
+   "smaller_size": {
+    "name": "Capucines BB / Mini",
+    "dims_cm": "BB 26.9 x 17.3 x 8.9; Mini 21.1 x 13.7 x 7.9 (from inches)",
+    "price_usd": null
+   },
+   "sources": [
+    "https://us.louisvuitton.com/eng-us/products/capucines-mm-capucines-nvprod5210011v/M24745"
+   ],
+   "confidence": "high",
+   "note": "Brand: 12.2 x 7.9 x 4.3 in (L x H x W), strap drop 17.9-20.9 in. Smaller sizes BB (10.6 x 6.8 x 3.5 in) and Mini (8.3 x 5.4 x 3.1 in) listed; prices not shown."
+  },
+  {
+   "cat": "handbags",
+   "b": "Dior",
+   "n": "Medium Lady Dior Bag, Black Cannage Lambskin",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Strap 54-59 cm drop; range implies adjustment, not stated.",
+   "w_cm": 24,
+   "h_cm": 21,
+   "d_cm": 12,
+   "strap_drop_cm": [
+    54,
+    59
+   ],
+   "strap_adjustable": null,
+   "smaller_size": {
+    "name": "Small Lady Dior",
+    "dims_cm": "20 x 18 x 8",
+    "price_usd": null
+   },
+   "sources": [
+    "https://www.dior.com/en_gb/fashion/products/M0565PNGE_M900",
+    "https://www.24s.com/en-us/medium-lady-dior-bag-dior_DIO6F66J",
+    "https://dior.com/en_us/fashion/products/M0531OIMQ_M911"
+   ],
+   "confidence": "high",
+   "note": "Dior: 24 x 21 x 12 cm, handle drop 10 cm, strap length 110-120 cm. 24S calls the strap adjustable. Smaller Lady Dior sizes exist but none was read on a page in this pass. Small Lady Dior (dior.com US): 20 x 18 x 8 cm, handle drop 8 cm, strap drop 54-58.5 cm; price not shown."
+  },
+  {
+   "cat": "handbags",
+   "b": "Delvaux",
+   "n": "Brillant PM in Box Calf, Black/Doré",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Removable adjustable strap; drop not stated.",
+   "w_cm": 23.9,
+   "h_cm": 19.1,
+   "d_cm": 11.9,
+   "strap_drop_cm": null,
+   "strap_adjustable": true,
+   "smaller_size": {
+    "name": "Brillant Mini",
+    "dims_cm": "19.5 x 15 x 11",
+    "price_usd": null
+   },
+   "sources": [
+    "https://us.delvaux.com/en/products/handbags/brillant-pm-p-box-calf-black-dore-6",
+    "https://labellov.com/products/delvaux-black-box-calf-brillant-mini-3",
+    "https://hk.delvaux.com/en/iconics/brillant"
+   ],
+   "confidence": "medium",
+   "note": "Delvaux prints W 9.4 / H 4.7 / D 7.5 in; H and D look swapped (we record H 7.5 in, D 4.7 in). Mini dims from a resale listing (strap 90 cm adjustable). Nano also linked; dims not read."
+  },
+  {
+   "cat": "handbags",
+   "b": "Alaïa",
+   "n": "Le Teckel Medium Bag in Goatskin, black",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Fixed tubular handles; shoulder carry only.",
+   "w_cm": 33,
+   "h_cm": 11,
+   "d_cm": 10,
+   "strap_drop_cm": null,
+   "strap_adjustable": false,
+   "smaller_size": {
+    "name": "Le Teckel Small",
+    "dims_cm": "27 x 10 x 7.5",
+    "price_usd": null
+   },
+   "sources": [
+    "https://www.maison-alaia.com/en-us/product/shoulder-bags/le-teckel-medium-bag-in-leather-AA1S06033CA212999.html",
+    "https://www.mytheresa.com/fr/en/women/alaia-le-teckel-small-leather-shoulder-bag-grey-p01256708"
+   ],
+   "confidence": "high",
+   "note": "Brand: 33 x 11 x 10 cm; no drop given. Small at Mytheresa: 27 x 10 x 7.5 cm, handle length 65 cm, EUR 2,100 (no US price read)."
+  },
+  {
+   "cat": "handbags",
+   "b": "Khaite",
+   "n": "Medium Lotus Tote in Black Pebbled Leather",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Single 23 cm drop handle; Medium is 56 cm wide, oversized at 5'0\".",
+   "w_cm": 55.9,
+   "h_cm": 39.4,
+   "d_cm": 21.6,
+   "strap_drop_cm": null,
+   "strap_adjustable": false,
+   "smaller_size": {
+    "name": "Lotus Small / Lotus Mini (black pebbled)",
+    "dims_cm": "Small 43 x 24-34 x 18 (Mytheresa)",
+    "price_usd": "Small 2480; Mini 1980"
+   },
+   "sources": [
+    "https://khaite.com/collections/handbags/products/lotus-medium-tote-in-black-pebbled-leather",
+    "https://khaite.com/collections/lotus",
+    "https://www.mytheresa.com/nl/en/women/khaite-lotus-small-leather-tote-bag-brown-p01120443"
+   ],
+   "confidence": "high",
+   "note": "Brand: L 22 x H 15.5 x W 8.5 in, handle drop 9 in. Small and Mini prices from Khaite's Lotus page; their dims not shown. A Lotus Small leather tote at Mytheresa (NL) measures H 24-34, W 43, D 18 cm, strap 44 cm; colour/leather may differ."
+  },
+  {
+   "cat": "handbags",
+   "b": "Polène",
+   "n": "Numéro Un in textured calfskin",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Adjustable 120 cm strap; shortest setting for shoulder.",
+   "w_cm": 32,
+   "h_cm": 23,
+   "d_cm": 16.5,
+   "strap_drop_cm": null,
+   "strap_adjustable": true,
+   "smaller_size": {
+    "name": "Numéro Un Mini",
+    "dims_cm": "20.5 x 20 x 10",
+    "price_usd": null
+   },
+   "sources": [
+    "https://eng.polene-paris.com/products/numero-un-bruyere",
+    "https://nl.polene-paris.com/products/numero-un-mini-sable"
+   ],
+   "confidence": "medium",
+   "note": "Brand lists 32 x 16.5 x 23 cm unlabeled (W x D x H assumed). Strap 120 cm length, adjustable; drop not given. Mini: EUR 340 on NL site, chain 107 cm. A Nano was not found."
+  },
+  {
+   "cat": "handbags",
+   "b": "Miu Miu",
+   "n": "Wander matelassé nappa leather hobo bag",
+   "smallest_size": "One size",
+   "petite_option": null,
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Short hobo handle; already a small bag.",
+   "w_cm": 20,
+   "h_cm": 17,
+   "d_cm": 6,
+   "strap_drop_cm": null,
+   "strap_adjustable": null,
+   "smaller_size": null,
+   "sources": [
+    "https://miumiu.com/us/en/bags/miu_wander.mobile.html",
+    "https://www.levelshoes.com/miu-miu-wander-matelass-nappa-leather-hobo-bag-brown-calf-leather-women-top-handle-bags-o9ucx1.html"
+   ],
+   "confidence": "medium",
+   "note": "Dims from Level Shoes (20 x 17 x 6 cm); Miu Miu page shows only price. No strap or drop listed; no smaller Wander hobo found."
+  },
+  {
+   "cat": "handbags",
+   "b": "Saint Laurent",
+   "n": "Sac de Jour Small in supple grained calfskin",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Twin handles 9.5 cm drop; strap 48 cm drop.",
+   "w_cm": 32,
+   "h_cm": 25.5,
+   "d_cm": 15.5,
+   "strap_drop_cm": 48,
+   "strap_adjustable": null,
+   "smaller_size": {
+    "name": "Baby / Nano Sac de Jour",
+    "dims_cm": "Baby 26 x 20.5 x 12.5; Nano 22 x 18 x 10.5",
+    "price_usd": null
+   },
+   "sources": [
+    "https://www.bloomingdales.com/shop/product/saint-laurent-sac-de-jour-supple-small-handbag?ID=5031513",
+    "https://www.farfetch.com/style-guide/how-to/saint-laurent-sac-de-jour-bag-the-size-guide"
+   ],
+   "confidence": "medium",
+   "note": "Bloomingdale's page did not render specs. Farfetch size guide: Small 32 x 25.5 x 15.5 cm, handle drop 9.5 cm, strap drop 48 cm; Baby 26 x 20.5 x 12.5 cm and Nano 22 x 18 x 10.5 cm (both strap drop 53 cm). Guide is from 2022."
+  },
+  {
+   "cat": "handbags",
+   "b": "Valextra",
+   "n": "Iside Top Handle Medium Bag, Black, Millepunte calf",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Adjustable 114-124 cm strap; shoulder or crossbody.",
+   "w_cm": 26,
+   "h_cm": 20,
+   "d_cm": 12,
+   "strap_drop_cm": null,
+   "strap_adjustable": true,
+   "smaller_size": {
+    "name": "Iside Mini",
+    "dims_cm": "22 x 16 x 12",
+    "price_usd": 4720
+   },
+   "sources": [
+    "https://valextra.com/en-us/products/iside-top-handle-medium-bag-wbes0056028loc99nn",
+    "https://www.24s.com/en-us/iside-mini-bag-valextra_VLXVG7MPPIN"
+   ],
+   "confidence": "high",
+   "note": "Brand: 26 x 20 x 12 cm, handle drop 8.5 cm. Mini price is 24S's for a coloured variant and is above the Medium's $4,550, so treat as indicative. A Micro also exists."
+  },
+  {
+   "cat": "handbags",
+   "b": "Mark Cross",
+   "n": "Grace 21 (Grace Box) in smooth calf",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Adjustable strap; Grace 18 drop 25 cm shoulder, 45 cm crossbody.",
+   "w_cm": 21,
+   "h_cm": 15.5,
+   "d_cm": 10.9,
+   "strap_drop_cm": null,
+   "strap_adjustable": true,
+   "smaller_size": {
+    "name": "Grace 18",
+    "dims_cm": "18.5 x 14 x 9.4",
+    "price_usd": 2690
+   },
+   "sources": [
+    "https://overthemoon.com/products/grace-21-smooth-calf-black",
+    "https://www.markcross.com/products/grace-box-dover-box-black"
+   ],
+   "confidence": "medium",
+   "note": "Grace 21: 8.3 x 6.1 x 4.3 in per stockist Over the Moon (converted). The input's markcross.com URL now serves the Grace 18."
+  },
+  {
+   "cat": "handbags",
+   "b": "Métier",
+   "n": "Incognito 36 leather tote",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Strap 60-121 cm on the Mini; 36 dims not found.",
+   "w_cm": null,
+   "h_cm": null,
+   "d_cm": null,
+   "strap_drop_cm": null,
+   "strap_adjustable": true,
+   "smaller_size": {
+    "name": "Incognito 30 / Incognito 20 (also a Mini tote)",
+    "dims_cm": "Mini 31 x 25 x 15 (NAP); 30 and 20 not measured",
+    "price_usd": "30 from 2750; 20 from 1950"
+   },
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/metier/bags/tote-bags/incognito-36-leather-tote/1647597336411400",
+    "https://www.net-a-porter.com/en-gb/shop/product/metier/bags/shoulder-bags/incognito-mini-leather-tote/1647597325814614",
+    "https://us.metier.com/products/incognito-42-suede-navy"
+   ],
+   "confidence": "low",
+   "note": "NAP page for the 36 is sold out and shows no measurements. Mini (NAP UK): H 25 x W 31 x D 15 cm, handle drop 19 cm, strap 60-121 cm length. Input notes an Incognito 30 that fits a 13-in laptop. Métier US lists the Incognito in 20, 30, 36 and 42; 36 starts at $3,150-3,550 there (input price $2,950 from NAP). No measurements on Métier's listing; the number may refer to width in cm but this is not stated."
+  },
+  {
+   "cat": "handbags",
+   "b": "Gucci",
+   "n": "Gucci Bamboo 1947 Medium top-handle bag (calf leather)",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Adjustable 87-103 cm strap; fine for shoulder.",
+   "w_cm": 26,
+   "h_cm": 17,
+   "d_cm": 6.5,
+   "strap_drop_cm": null,
+   "strap_adjustable": true,
+   "smaller_size": {
+    "name": "Bamboo 1947 Small",
+    "dims_cm": "20-22 x 15.5 x 7",
+    "price_usd": 4900
+   },
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/gucci-gucci-bamboo-1947-medium-top-handle-bag-black-p01151157",
+    "https://www.mytheresa.com/us/en/women/gucci-gucci-bamboo-1947-small-top-handle-bag-brown-p01151158"
+   ],
+   "confidence": "high",
+   "note": "Mytheresa: H 17, W 23.5-26, D 6.5 cm; handle length 36 cm. Small price is Mytheresa's (brown) and is below the Medium's quoted $5,850 per input."
+  },
+  {
+   "cat": "handbags",
+   "b": "Mansur Gavriel",
+   "n": "Small Tote in vegetable-tanned leather",
+   "smallest_size": "One size",
+   "petite_option": null,
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Handles 22 cm drop; 42 cm top width is large on a petite frame.",
+   "w_cm": 42,
+   "h_cm": 23,
+   "d_cm": 10.8,
+   "strap_drop_cm": null,
+   "strap_adjustable": false,
+   "smaller_size": null,
+   "sources": [
+    "https://mansurgavriel.com/products/black-small-tote-flamma"
+   ],
+   "confidence": "high",
+   "note": "Brand: top width 42 cm, base 32 cm, H 23 cm, D 10.8 cm, handle drop 22.2 cm. Fits a 13-in laptop. No smaller tote on the page."
+  },
+  {
+   "cat": "handbags",
+   "b": "Launer",
+   "n": "Traviata, Ebony Black calf",
+   "smallest_size": "One size",
+   "petite_option": null,
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Adjustable detachable strap per Selfridges.",
+   "w_cm": 23,
+   "h_cm": 19,
+   "d_cm": 10,
+   "strap_drop_cm": 53,
+   "strap_adjustable": true,
+   "smaller_size": null,
+   "sources": [
+    "https://www.selfridges.com/GB/en/product/launer-traviata-leather-top-handle-bag_R04145013",
+    "https://launer.com/s/traviata"
+   ],
+   "confidence": "medium",
+   "note": "Selfridges: H 19 x W 23 x D 10 cm, handle 23 cm, strap drop 53 cm. Launer search page gave no dims. A strap may be listing-specific; Launer's own copy stresses the top handle."
+  },
+  {
+   "cat": "handbags",
+   "b": "Goyard",
+   "n": "Saïgon Structuré PM in Goyardine canvas with Chevroches calfskin trim",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Strap height 49-62 cm on PM.",
+   "w_cm": 28,
+   "h_cm": 20,
+   "d_cm": 12,
+   "strap_drop_cm": [
+    49,
+    62
+   ],
+   "strap_adjustable": true,
+   "smaller_size": {
+    "name": "Saïgon Structuré Mini",
+    "dims_cm": "20 x 15 x 7.5",
+    "price_usd": 4770
+   },
+   "sources": [
+    "https://baguseek.com/knowledge-base/designers/goyard/models/saigon-bag",
+    "https://www.sothebys.com/en/articles/everything-about-the-goyard-saigon-bag"
+   ],
+   "confidence": "medium",
+   "note": "Goyard publishes no specs online; dims and strap from a tracker (PM 28 x 12 x 20 cm, handle 11 cm). Mini price is a resale-listing estimate. A Nano (14.5 x 11.5 x 7 cm) is limited."
+  },
+  {
+   "cat": "handbags",
+   "b": "Chloé",
+   "n": "Paddington bag in grained leather, Crafty Brown",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Two handles; regular is 36 cm wide.",
+   "w_cm": 36,
+   "h_cm": 18,
+   "d_cm": 18,
+   "strap_drop_cm": null,
+   "strap_adjustable": false,
+   "smaller_size": {
+    "name": "Small Paddington",
+    "dims_cm": "26 x 12 x 12",
+    "price_usd": 2450
+   },
+   "sources": [
+    "https://www.chloe.com/en-us/p/bags/shoulder-bag/CH26SS805P7520S.html"
+   ],
+   "confidence": "medium",
+   "note": "Regular size dims are the input's (Chloé page for it blocked). Small Paddington on chloe.com: 26 x 12 x 12 cm, handle drop 18 cm, $2,450."
+  },
+  {
+   "cat": "handbags",
+   "b": "Strathberry",
+   "n": "The Strathberry Midi Tote (smooth calf)",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Adjustable strap 106-113 cm length.",
+   "w_cm": 24,
+   "h_cm": 29.5,
+   "d_cm": 12.5,
+   "strap_drop_cm": null,
+   "strap_adjustable": true,
+   "smaller_size": {
+    "name": "Mini Tote / Nano Tote",
+    "dims_cm": null,
+    "price_usd": "Mini 665"
+   },
+   "sources": [
+    "https://us.strathberry.com/collections/sale/products/the-strathberry-midi-tote-black",
+    "https://us.strathberry.com/products/the-strathberry-nano-tote-white?locale=us"
+   ],
+   "confidence": "medium",
+   "note": "Brand: 29.5 x 24 x 12.5 cm unlabeled (H/W order assumed). Tote comes in 4 sizes; Mini $665, Nano dims not shown."
+  },
+  {
+   "cat": "handbags",
+   "b": "Fendi",
+   "n": "Baguette Black leather bag (8BR600AT57F15ZW), calfskin with embossed FF motif",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Fixed 46 cm drop strap; detachable handle too.",
+   "w_cm": 27,
+   "h_cm": 15,
+   "d_cm": 6,
+   "strap_drop_cm": 46,
+   "strap_adjustable": false,
+   "smaller_size": {
+    "name": "Baguette Mini",
+    "dims_cm": "20 x 13 x 5",
+    "price_usd": null
+   },
+   "sources": [
+    "https://www.fendi.com/us-en/woman/bags/baguette-black-leather-bag-8br600at57f15zw",
+    "https://www.fendi.com/gr-en/8BS017AT57F15AO.html"
+   ],
+   "confidence": "high",
+   "note": "Brand strap min and max both 100 cm (not adjustable). Mini: 20 x 13 x 5 cm, strap drop 57 cm, EUR 1,950 (no US price read)."
+  },
+  {
+   "cat": "handbags",
+   "b": "Balenciaga",
+   "n": "Rodeo Handbag Medium in Black, smooth calfskin",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Adjustable knotted strap; drop not published.",
+   "w_cm": 35,
+   "h_cm": 23,
+   "d_cm": 10,
+   "strap_drop_cm": null,
+   "strap_adjustable": true,
+   "smaller_size": {
+    "name": "Rodeo Small / Mini",
+    "dims_cm": "Mini 23 x 18 x 8.5-12; Small not measured",
+    "price_usd": "Small 3650; Mini 2990"
+   },
+   "sources": [
+    "https://www.balenciaga.com/en-us/rodeo-handbag-medium-black-7897722AA4V1000.html",
+    "https://www.balenciaga.com/en-us/rodeo-handbag-small-black-7897792AA4V1000.html",
+    "https://www.balenciaga.com/en-us/rodeo-handbag-mini-black-8437122AA4V1000.html",
+    "https://us.levelshoes.com/balenciaga-rodeo-medium-handbag-grey-leather-women-top-handle-bags-zkmggi.html",
+    "https://www.mytheresa.com/nl/en/women/balenciaga-rodeo-mini-leather-tote-bag-black-p01187193"
+   ],
+   "confidence": "medium",
+   "note": "Balenciaga pages show an empty dimensions block; 35 x 23 x 10 cm from Level Shoes (grey). Mini (Mytheresa): H 18, W 23, D 8.5-12 cm, handle 29 cm, strap 77-127 cm adjustable."
+  },
+  {
+   "cat": "handbags",
+   "b": "Prada",
+   "n": "Prada Galleria Medium Saffiano leather bag (1BA457)",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Adjustable strap, 55-60 cm drop.",
+   "w_cm": 30,
+   "h_cm": null,
+   "d_cm": null,
+   "strap_drop_cm": [
+    55,
+    60
+   ],
+   "strap_adjustable": true,
+   "smaller_size": {
+    "name": "Galleria Small / Mini Saffiano",
+    "dims_cm": null,
+    "price_usd": "Small 4900; Mini 3850-4000"
+   },
+   "sources": [
+    "https://www.prada.com/us/en/p/prada-galleria-medium-saffiano-leather-bag/1BA457_NZV_F0002_V_EOM",
+    "https://www.prada.com/us/en/womens/essentials/prada-galleria/c/10102US"
+   ],
+   "confidence": "medium",
+   "note": "Prada page reads height 14, length 10.5, width 30 cm, which cannot be right for a medium Galleria; only the 30 cm width is kept. Small listed at $4,900, above this medium's $4,500 (a second medium style is $5,300)."
+  },
+  {
+   "cat": "handbags",
+   "b": "Ferragamo",
+   "n": "Medium Hug leather top-handle bag, black calfskin",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Adjustable crossbody strap.",
+   "w_cm": [
+    34,
+    39
+   ],
+   "h_cm": 24.5,
+   "d_cm": 21,
+   "strap_drop_cm": null,
+   "strap_adjustable": true,
+   "smaller_size": {
+    "name": "Hug Small / Hug Mini (XS)",
+    "dims_cm": "Small 31.5 x 22.1 x 19.1; Mini 22.6 x 14 x 10.9 (from inches)",
+    "price_usd": "Small 3500; Mini 2500"
+   },
+   "sources": [
+    "https://www.modaoperandi.com/women/p/ferragamo/medium-hug-bag-with-zippered-pocket/638003",
+    "https://www.mytheresa.com/at/en/women/ferragamo-hug-medium-leather-tote-bag-brown-p01123349",
+    "https://www.modaoperandi.com/women/p/ferragamo/hug-th-s/756053",
+    "https://www.modaoperandi.com/women/p/ferragamo/hug-mini/756054"
+   ],
+   "confidence": "low",
+   "note": "Moda page (sold out) gives no dims. Mytheresa 'Hug Medium' tote: H 24.5, W 34-39, D 21 cm, strap 118-129 cm; may be a different Hug style. Small and Mini axis order from Moda inch figures is uncertain."
+  },
+  {
+   "cat": "handbags_under",
+   "b": "The Row",
+   "n": "Medium N/S Park Tote in calfskin",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Single flat handle, 28 cm drop; no strap.",
+   "w_cm": 17,
+   "h_cm": 28.5,
+   "d_cm": 15.5,
+   "strap_drop_cm": null,
+   "strap_adjustable": false,
+   "smaller_size": {
+    "name": "Small N/S Park Tote",
+    "dims_cm": "13 x 23 x 13",
+    "price_usd": null
+   },
+   "sources": [
+    "https://www.therow.com/products/medium-n-s-park-tote-black-4",
+    "https://www.net-a-porter.com/en-us/shop/product/the-row/bags/tote-bags/ns-park-textured-leather-tote/1647597283999648"
+   ],
+   "confidence": "high",
+   "note": "Brand size guide: 17 x 15.5 x 28.5 cm (W x D x H); product copy says 6.89 x 6.50 x 11.42 in. Handle drop 11.02 in. Small N/S Park 13 x 13 x 23 cm, price not shown."
+  },
+  {
+   "cat": "handbags_under",
+   "b": "Polène",
+   "n": "Numéro Neuf in textured calf leather",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Strap 98 cm long; adjustability not stated.",
+   "w_cm": 32,
+   "h_cm": 20,
+   "d_cm": 16,
+   "strap_drop_cm": null,
+   "strap_adjustable": null,
+   "smaller_size": {
+    "name": "Numéro Neuf Mini",
+    "dims_cm": "24 x 27 x 17 (as printed)",
+    "price_usd": 540
+   },
+   "sources": [
+    "https://eng.polene-paris.com/products/numero-neuf-textured-camel",
+    "https://eng.polene-paris.com/products/numero-neuf-mini-alpaca"
+   ],
+   "confidence": "medium",
+   "note": "Brand prints 20 x 32 x 16 cm without labels (W 32, H 20 assumed); height with handle 30 cm. Mini: 24 x 27 x 17 cm, strap 97-117 cm adjustable, $540 (alpaca version)."
+  },
+  {
+   "cat": "handbags_under",
+   "b": "Savette",
+   "n": "Symmetry Pochette in smooth calf leather",
+   "smallest_size": "One size",
+   "petite_option": null,
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Top handle only; no strap.",
+   "w_cm": 22,
+   "h_cm": 12,
+   "d_cm": 7,
+   "strap_drop_cm": null,
+   "strap_adjustable": false,
+   "smaller_size": null,
+   "sources": [
+    "https://www.savette.com/products/symmetry-pochette-in-smooth-leather"
+   ],
+   "confidence": "high",
+   "note": "Brand: 9 x 5 x 3 in (22 x 12 x 7 cm). No smaller Symmetry checked on this page."
+  },
+  {
+   "cat": "handbags_under",
+   "b": "Saint Laurent",
+   "n": "Le 5 à 7 Hobo in smooth calfskin (structured hobo; Soft Hobo variant also sold)",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Adjustable strap 44-49 cm length; sits under the arm.",
+   "w_cm": 24,
+   "h_cm": 15.5,
+   "d_cm": 6,
+   "strap_drop_cm": null,
+   "strap_adjustable": true,
+   "smaller_size": {
+    "name": "Le 5 à 7 Mini Hobo",
+    "dims_cm": "18.4 x 11.4 x 4.4 (approx, from inches)",
+    "price_usd": null
+   },
+   "sources": [
+    "https://www.mytheresa.com/gb/en/women/saint-laurent-le-5-a-7-leather-shoulder-bag-black-p00555132",
+    "https://www.fashionphile.com/blogs/academy/ysl-le-5-a-7-collection"
+   ],
+   "confidence": "high",
+   "note": "Mytheresa: H 15.5 x W 24 x D 6 cm, strap 44-49 cm length. Fashionphile lists Mini Hobo 7.25 x 4.5 x 1.75 in and Soft Hobo small/large."
+  },
+  {
+   "cat": "handbags_under",
+   "b": "Mark Cross",
+   "n": "Jane in vacchetta calfskin, black",
+   "smallest_size": "One size",
+   "petite_option": null,
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Strap drop 22-41 cm; shoulder or crossbody.",
+   "w_cm": 22.6,
+   "h_cm": 17.5,
+   "d_cm": 7.5,
+   "strap_drop_cm": [
+    22,
+    41
+   ],
+   "strap_adjustable": true,
+   "smaller_size": null,
+   "sources": [
+    "https://markcross.com/products/jane-vacchetta-black"
+   ],
+   "confidence": "high",
+   "note": "Brand: L 22.6 x H 17.5 x W 7.5 cm, $2,450. No smaller Jane listed."
+  },
+  {
+   "cat": "handbags_under",
+   "b": "Tod's",
+   "n": "T Timeless Medium tote (Timeless shopping bag) in grained calf",
+   "smallest_size": "One size",
+   "petite_option": null,
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Handles 48 cm long; no shoulder strap; wide when expanded.",
+   "w_cm": [
+    34,
+    46
+   ],
+   "h_cm": 28.5,
+   "d_cm": 15,
+   "strap_drop_cm": null,
+   "strap_adjustable": false,
+   "smaller_size": {
+    "name": "Timeless Small",
+    "dims_cm": null,
+    "price_usd": null
+   },
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/tods-timeless-medium-leather-tote-black-p00588246"
+   ],
+   "confidence": "medium",
+   "note": "Mytheresa: H 28.5, W 34-46, D 15 cm; pouch 15 x 24 cm with 26 cm wrist strap. Smaller size not checked."
+  },
+  {
+   "cat": "handbags_under",
+   "b": "Mansur Gavriel",
+   "n": "Small Tote in vegetable-tanned leather",
+   "smallest_size": "One size",
+   "petite_option": null,
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Handles 22 cm drop; 42 cm top width is large on a petite frame.",
+   "w_cm": 42,
+   "h_cm": 23,
+   "d_cm": 10.8,
+   "strap_drop_cm": null,
+   "strap_adjustable": false,
+   "smaller_size": null,
+   "sources": [
+    "https://mansurgavriel.com/products/black-small-tote-flamma"
+   ],
+   "confidence": "high",
+   "note": "Same bag as handbags item (Small Tote): top 42 / base 32 cm wide, H 23, D 10.8 cm, handle drop 22.2 cm."
+  },
+  {
+   "cat": "handbags_under",
+   "b": "Strathberry",
+   "n": "The Strathberry Midi Tote (smooth calf)",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Adjustable strap 106-113 cm length.",
+   "w_cm": 24,
+   "h_cm": 29.5,
+   "d_cm": 12.5,
+   "strap_drop_cm": null,
+   "strap_adjustable": true,
+   "smaller_size": {
+    "name": "Mini Tote / Nano Tote",
+    "dims_cm": null,
+    "price_usd": "Mini 665"
+   },
+   "sources": [
+    "https://us.strathberry.com/collections/sale/products/the-strathberry-midi-tote-black",
+    "https://us.strathberry.com/products/the-strathberry-nano-tote-white?locale=us"
+   ],
+   "confidence": "medium",
+   "note": "Same bag as handbags item: 29.5 x 24 x 12.5 cm unlabeled. 4 sizes; Mini $665."
+  },
+  {
+   "cat": "handbags_under",
+   "b": "Mulberry",
+   "n": "Bayswater in Heavy Grain leather",
+   "smallest_size": "One size",
+   "petite_option": "multiple bag sizes",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Two handles, 15 cm drop; no crossbody strap on this version.",
+   "w_cm": 36.2,
+   "h_cm": 26.7,
+   "d_cm": 16.5,
+   "strap_drop_cm": null,
+   "strap_adjustable": false,
+   "smaller_size": {
+    "name": "Mini Soft Bayswater (soft variant); Small New Bayswater",
+    "dims_cm": "Mini Soft 22.9-34.3 x 15.9 x 12.1 (from inches)",
+    "price_usd": "Mini Soft 1395"
+   },
+   "sources": [
+    "https://www.mulberry.com/us/shop/women/bags/bayswater-mulberry-green-heavy-grain",
+    "https://www.mulberry.com/neu/information/bayswater-collection",
+    "https://mulberry.com/us/shop/women/bags/mini-soft-bayswater-black-heavy-grain"
+   ],
+   "confidence": "high",
+   "note": "Brand: H 10.5 x W 14.25 x D 6.5 in, handle drop 6 in. Mulberry names a Small New Bayswater (shoulder or crossbody) but gives no dims there. Mini Soft Bayswater: H 6.25, W 9-13.5, D 4.75 in, handle drop 8.25 in, $1,395 (a softer construction than the classic)."
+  },
+  {
+   "cat": "handbags_under",
+   "b": "Liffner (formerly Little Liffner)",
+   "n": "Pushlock Pouch in calf leather",
+   "smallest_size": "One size",
+   "petite_option": null,
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Optional strap, 29 cm drop: short, sits under arm.",
+   "w_cm": 29,
+   "h_cm": 20,
+   "d_cm": 11,
+   "strap_drop_cm": 29,
+   "strap_adjustable": null,
+   "smaller_size": null,
+   "sources": [
+    "https://liffner.co/products/pushlock-pouch-black-glossy",
+    "https://www.modaoperandi.com/women/p/little-liffner/pushlock-pouch-2/714861"
+   ],
+   "confidence": "high",
+   "note": "Brand: H 20 x W 29 x D 11 cm, strap drop 29 cm. No mini Pushlock found."
+  },
+  {
+   "cat": "handbags_under",
+   "b": "DeMellier",
+   "n": "The Montreal in smooth calf",
+   "smallest_size": "One size",
+   "petite_option": null,
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Strap 111-131 cm length; shortest for shoulder.",
+   "w_cm": 31,
+   "h_cm": 19,
+   "d_cm": 16,
+   "strap_drop_cm": null,
+   "strap_adjustable": true,
+   "smaller_size": null,
+   "sources": [
+    "https://www.demellierlondon.com/products/the-montreal-black-smooth"
+   ],
+   "confidence": "high",
+   "note": "Brand: W 31 (base) x H 19 x D 16 cm, handle drop 9 cm. Brand page names no smaller Montreal; earlier research cited a Nano Montreal rental listing, not verified here."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Loro Piana",
+   "n": "Parksville Turtleneck, Baby Cashmere",
+   "smallest_size": "IT 36",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Knit hem and cuffs need specialist re-finishing; sleeves easier than body.",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "fit": "regular",
+   "sources": [
+    "https://us.loropiana.com/en/woman/knitwear/parksville-turtleneck-FRW1173_W000.html"
+   ],
+   "confidence": "medium",
+   "note": "Brand: regular, flowing fit; sizes IT 36-52. No model or garment measurements on the page."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Brunello Cucinelli",
+   "n": "Cashmere sweater, crewneck",
+   "smallest_size": "XXS (US 0)",
+   "petite_option": null,
+   "model": "model 173 cm wears S",
+   "alteration": "moderate",
+   "alter_note": "Knit hem and cuffs need specialist re-finishing; sleeves easier than body.",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "fit": "relaxed",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/brunello-cucinelli-cashmere-sweater-beige-p01186849"
+   ],
+   "confidence": "medium",
+   "note": "Mytheresa: true to size, straight cut, falls to the hip, stretchy. XXS low in stock (only seen at Mytheresa). No length given."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Khaite",
+   "n": "Mae cashmere sweater",
+   "smallest_size": "XS (US 0 per brand chart; US 4 at Mytheresa)",
+   "petite_option": null,
+   "model": "brand: model 5'9\" wears S; Mytheresa: model 178 cm wears XS",
+   "alteration": "moderate",
+   "alter_note": "Knit hem and cuffs need specialist re-finishing; sleeves easier than body.",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "fit": "relaxed",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/khaite/clothing/round-neck/mae-cashmere-sweater/46376663162956126",
+    "https://www.mytheresa.com/us/en/women/khaite-mae-cashmere-sweater-white-p00819637",
+    "https://khaite.com/collections/knitwear/products/mae-sweater-in-black"
+   ],
+   "confidence": "medium",
+   "note": "Mixed signals: Mytheresa says runs large, size down one, loose to the hip; Khaite's own page says designed for a close fit. NAP: relaxed fit, XS-XL. No garment length published."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Johnstons of Elgin",
+   "n": "Iris Classic Cashmere Cardigan, women's",
+   "smallest_size": "XS",
+   "petite_option": null,
+   "model": "model 180 cm wears S",
+   "alteration": "easy",
+   "alter_note": "Already slightly cropped (52 cm); only sleeves might need shortening.",
+   "length_cm": 52,
+   "sleeve_cm": 44.5,
+   "fit": "regular",
+   "sources": [
+    "https://johnstonsofelgin.com/products/iris-classic-black-cashmere-cardigan"
+   ],
+   "confidence": "high",
+   "note": "Brand chart XS: body length 52 cm, underarm sleeve 44.5 cm, chest width 40.5 cm (S also 52 cm long). Product details say S is 51 cm, a 1 cm conflict. Fit: regular, slightly cropped. Cardigan."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "The Row",
+   "n": "Noler cashmere sweater (crewneck)",
+   "smallest_size": "XXS",
+   "petite_option": null,
+   "model": "model 178 cm wears XS",
+   "alteration": "moderate",
+   "alter_note": "Knit hem and cuffs need specialist re-finishing; sleeves easier than body.",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "fit": "relaxed",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/the-row-noler-cashmere-sweater-brown-p01149641"
+   ],
+   "confidence": "medium",
+   "note": "Mytheresa: true to size, straight, dropped shoulders, falls to the hip. Sizes XXS-XL. No length given."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Barrie",
+   "n": "Iconic oversized cashmere jumper",
+   "smallest_size": "XS",
+   "petite_option": null,
+   "model": "model 178 cm wears S",
+   "alteration": "not advised",
+   "alter_note": "Draped back and side slits make shortening the body impractical; size down instead.",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "fit": "oversized",
+   "sources": [
+    "https://www.barrie.com/en/products/round-neck-cashmere-jumper-briar-rose-pink-c159395753"
+   ],
+   "confidence": "medium",
+   "note": "Brand: oversized, loose with draped back and side slits; size down if unsure. Sizes XS-L on this product. No garment measurements."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Lisa Yang",
+   "n": "The Mable Sweater",
+   "smallest_size": "0 (XS; Mytheresa equates to US 4)",
+   "petite_option": null,
+   "model": "brand: model 179 cm wears 1; Mytheresa: model 178 cm wears 0",
+   "alteration": "easy",
+   "alter_note": "Slightly cropped already; sleeves may need shortening.",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "fit": "regular",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/lisa-yang-mable-cashmere-sweater-blue-p01134482",
+    "https://lisa-yang.com/en-us/products/the-mable-sweater-black"
+   ],
+   "confidence": "medium",
+   "note": "Only three sizes (0, 1, 2). Brand: regular fit, slightly cropped; Mytheresa: dropped shoulders, straight, to the hip. No length published."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Ralph Lauren",
+   "n": "The Iconic Cable-Knit Cashmere Sweater, women's",
+   "smallest_size": "XXS",
+   "petite_option": null,
+   "model": "models 178 cm wear S and L",
+   "alteration": "moderate",
+   "alter_note": "Cable knit; shortening disrupts the pattern. Sleeves can be shortened at cuff.",
+   "length_cm": 61,
+   "sleeve_cm": 61.6,
+   "fit": "fitted",
+   "sources": [
+    "https://www.ralphlauren.com/women-clothing-sweaters/the-iconic-cable-knit-cashmere-sweater/0046014775.html"
+   ],
+   "confidence": "high",
+   "note": "Brand: slim fit to the hip. Only size M measured: body 24 in (61 cm) from high shoulder point, sleeve 24.25 in from shoulder point; sleeve changes 0.25 in per size. Reviews split on running small vs baggy arms. No petite size."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Hermès",
+   "n": "Cashmere long-sleeve sweater, plain Scottish cashmere crewneck",
+   "smallest_size": "FR 34 (likely; not confirmed on a page)",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Knit hem and cuffs need specialist re-finishing; sleeves easier than body.",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "fit": null,
+   "sources": [],
+   "confidence": "low",
+   "note": "hermes.com product pages refused automated fetch. Search results list hermes.com URLs for plain Scottish cashmere long-sleeve sweaters ending in size codes 34, 36 and 42, which suggests FR 34 is the smallest; not read on a page. Fit word not verified (input says relaxed, dropped shoulder from photos)."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Jenni Kayne",
+   "n": "Cashmere Leni Crewneck",
+   "smallest_size": "XS",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Already short (51 cm in XS); sleeves may need shortening.",
+   "length_cm": 50.8,
+   "sleeve_cm": 78.1,
+   "fit": "fitted",
+   "sources": [
+    "https://www.jennikayne.com/products/cashmere-leni-crewneck-burgundy"
+   ],
+   "confidence": "high",
+   "note": "Brand chart XS: body 20 in, sleeve 30.75 in (likely measured from centre back; not stated). Runs small; brand says size up. Body-skimming."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Toteme",
+   "n": "Cashmere sweater, crewneck",
+   "smallest_size": "XXS (US 0)",
+   "petite_option": null,
+   "model": "model 178 cm wears XS",
+   "alteration": "moderate",
+   "alter_note": "Knit hem and cuffs need specialist re-finishing; sleeves easier than body.",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "fit": "relaxed",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/toteme-cashmere-sweater-grey-p01136684"
+   ],
+   "confidence": "medium",
+   "note": "Mytheresa: true to size, loose, dropped shoulders, falls below the hip (long on 5'0\"). No length given; brand page not checked."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Guest in Residence",
+   "n": "Allday Crew",
+   "smallest_size": "XXS (men's sizing)",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Knit hem and cuffs need specialist re-finishing; sleeves easier than body.",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "fit": null,
+   "sources": [
+    "https://guestinresidence.com/products/allday-crew-cream"
+   ],
+   "confidence": "medium",
+   "note": "Men's sizing, true to size per brand; XXS sold out at check, XS low stock. Size chart not readable in fetch. Fit word from input, not verified on page."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Vince",
+   "n": "Plush Cashmere Crew Neck Sweater",
+   "smallest_size": "XXS (US 00)",
+   "petite_option": null,
+   "model": "brand: model 5'10\" wears S; Mytheresa: model 178 cm wears XS",
+   "alteration": "moderate",
+   "alter_note": "Knit hem and cuffs need specialist re-finishing; sleeves easier than body.",
+   "length_cm": 63.5,
+   "sleeve_cm": null,
+   "fit": "relaxed",
+   "sources": [
+    "https://www.vince.com/product/plush-cashmere-crew-neck-sweater-V162379817.html",
+    "https://www.mytheresa.com/us/en/women/vince-cashmere-sweater-beige-p01058959"
+   ],
+   "confidence": "medium",
+   "note": "Vince: body length 25 in (size not stated, presumably sample size S). Mytheresa: true to size, dropped shoulders, loose, to the hip."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Prada",
+   "n": "Cashmere crew-neck sweater",
+   "smallest_size": "IT 34 (a 34S option also listed)",
+   "petite_option": null,
+   "model": "model 180 cm wears IT 38",
+   "alteration": "easy",
+   "alter_note": "Boxy and short (54 cm); length should suit; sleeves may need shortening.",
+   "length_cm": 54,
+   "sleeve_cm": null,
+   "fit": "oversized",
+   "sources": [
+    "https://www.prada.com/us/en/p/cashmere-crew-neck-sweater/P26590_6978_F0002_S_OOO",
+    "https://www.mytheresa.com/us/en/women/prada-cashmere-sweater-grey-p01165119"
+   ],
+   "confidence": "medium",
+   "note": "Prada: boxy, long sleeve, 'height' 54 cm (size not stated). Mytheresa grey version: true to size, loose, to the hip, smallest IT 34 / US 00, model 175 cm wears IT 40, and calls the sleeves short (possibly a different variant). What 34S means is not explained."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "N.Peal",
+   "n": "Women's Evie Classic Round Neck Cashmere Sweater",
+   "smallest_size": "XS (US 2)",
+   "petite_option": null,
+   "model": "model 180 cm wears S",
+   "alteration": "moderate",
+   "alter_note": "Knit hem and cuffs need specialist re-finishing; sleeves easier than body.",
+   "length_cm": 58,
+   "sleeve_cm": 58,
+   "fit": "relaxed",
+   "sources": [
+    "https://us.npeal.com/products/round-neck-cashmere-sweater-ivory-white"
+   ],
+   "confidence": "high",
+   "note": "Brand chart XS: body 58 cm, sleeve 58 cm, half chest 42.5 cm. No fit word on page beyond clean silhouette; no petite."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Max Mara",
+   "n": "Cinema cashmere sweater (crewneck)",
+   "smallest_size": "XS (US 2)",
+   "petite_option": null,
+   "model": "model 178 cm wears XS",
+   "alteration": "moderate",
+   "alter_note": "Knit hem and cuffs need specialist re-finishing; sleeves easier than body.",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "fit": "relaxed",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/max-mara-cinema-cashmere-sweater-beige-p01090301"
+   ],
+   "confidence": "medium",
+   "note": "Mytheresa: true to size, loose, stretchy, to the hip. No length given."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Gabriela Hearst",
+   "n": "Lawrence Knit Sweater in Ivory Welfat Cashmere",
+   "smallest_size": null,
+   "petite_option": null,
+   "model": "model 5'11\" wears S",
+   "alteration": "not advised",
+   "alter_note": "Chunky hand knit; cannot be shortened cleanly.",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "fit": "relaxed",
+   "sources": [
+    "https://www.gabrielahearst.com/products/lawrence-ivr-aw22"
+   ],
+   "confidence": "low",
+   "note": "Brand: relaxed, true to size. Size list did not render (only a denim chart). Final sale per earlier research."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Extreme Cashmere",
+   "n": "n°20 Oversize Xtra (turtleneck sweater)",
+   "smallest_size": "One size",
+   "petite_option": null,
+   "model": "model 178 cm (32 in bust); size worn not stated",
+   "alteration": "not advised",
+   "alter_note": "Very oversized one-size; will swamp a 5'0\" frame.",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "fit": "oversized",
+   "sources": [
+    "https://lagarconne.com/collections/all/products/ps25ex029-extreme-cashmere-n-20-oversize-xtra-sweater-pepper"
+   ],
+   "confidence": "medium",
+   "note": "La Garconne: one size, oversized, dropped shoulders, roll turtleneck. Brand site refused fetch; no measurements."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Chinti and Parker",
+   "n": "Brushed Cashmere Crew Neck Sweater",
+   "smallest_size": "XS",
+   "petite_option": null,
+   "model": "model 5'10\" wears UK 8 / S",
+   "alteration": "moderate",
+   "alter_note": "Knit hem and cuffs need specialist re-finishing; sleeves easier than body.",
+   "length_cm": 53,
+   "sleeve_cm": 61,
+   "fit": "relaxed",
+   "sources": [
+    "https://www.chintiandparker.com/collections/knitwear/products/black-brushed-cashmere-crew-neck-sweater",
+    "https://www.chintiandparker.com/products/cream-brushed-pure-cashmere-sweater"
+   ],
+   "confidence": "medium",
+   "note": "Black brushed crew: relaxed fit, XS-3L. Measurements (S: body 53 cm, sleeve 61 cm, shoulder 36 cm) come from the cream brushed pure cashmere crew, a likely sibling listing called classic fit."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Malo",
+   "n": "Crewneck, Cashmere (DXA407 F1Z03, wine berry)",
+   "smallest_size": "IT 38 (only size listed, sold out)",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Knit hem and cuffs need specialist re-finishing; sleeves easier than body.",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "fit": "fitted",
+   "sources": [
+    "https://malo.com/products/dxa407f1z03e3631"
+   ],
+   "confidence": "low",
+   "note": "Brand: slim fit. Only size 38 shown; smaller sizes may be sold out and unlisted."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Allude",
+   "n": "Cashmere Pullover, long sleeve, round neck",
+   "smallest_size": "XXS",
+   "petite_option": null,
+   "model": "model 178 cm (UK 8) wears S",
+   "alteration": "moderate",
+   "alter_note": "Knit hem and cuffs need specialist re-finishing; sleeves easier than body.",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "fit": "regular",
+   "sources": [
+    "https://allude-cashmere.com/en/products/265-11233-20-damen-pullover-cashmere",
+    "https://www.harrods.com/en-gb/p/allude-cashmere-crew-neck-sweater-000000000007888878"
+   ],
+   "confidence": "medium",
+   "note": "Allude: XXS-XXL, garment size table not readable in fetch. Harrods calls it regular fit."
+  },
+  {
+   "cat": "cashmere_knit",
+   "b": "Pringle of Scotland",
+   "n": "Women's Classic Crew Neck Cashmere Jumper (PWF804)",
+   "smallest_size": "XXS",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Knit hem and cuffs need specialist re-finishing; sleeves easier than body.",
+   "length_cm": null,
+   "sleeve_cm": null,
+   "fit": "regular",
+   "sources": [
+    "https://pringlescotland.com/products/womens-classic-crew-neck-cashmere-jumper-in-navy-pwf804-2200"
+   ],
+   "confidence": "medium",
+   "note": "Brand: regular fit, 12gg, XXS-XXL. No measurements or model info."
+  },
+  {
+   "cat": "tees_and_tops",
+   "b": "Leset",
+   "n": "The Margo tee (short sleeve crew)",
+   "smallest_size": "XS",
+   "petite_option": null,
+   "model": "brand: models 5'9\" in S and 5'8\" in L; Shopbop: model 5'10\" wears XS",
+   "alteration": "easy",
+   "alter_note": "Hem can be taken up 2-4 cm with a coverstitch.",
+   "length_cm": 53.3,
+   "sleeve_cm": 14.6,
+   "fit": "relaxed",
+   "sources": [
+    "https://leset.com/products/the-margo-white",
+    "https://www.shopbop.com/margo-leset/vp/v=1/1582252697.htm"
+   ],
+   "confidence": "high",
+   "note": "Brand chart XS: length 21 in, bust 17.75 in, sleeve 5.75 in (units inferred as inches). Shopbop measured XS at 20 in (51 cm) from shoulder. Brand: true to size. Fit word from input (relaxed, slightly boxy); brand page does not state one."
+  },
+  {
+   "cat": "tees_and_tops",
+   "b": "Lady White Co.",
+   "n": "Our T-Shirt (LW-101, short sleeve crew)",
+   "smallest_size": "S (men's sizing)",
+   "petite_option": null,
+   "model": "brand: model 6'1\" wears M; Glasswing: model 6'0\" wears L",
+   "alteration": "moderate",
+   "alter_note": "Hem easy to shorten, but tubular body (no side seams) cannot be narrowed neatly.",
+   "length_cm": 66,
+   "sleeve_cm": 20.3,
+   "fit": "relaxed",
+   "sources": [
+    "https://ladywhiteco.com/products/our-t-shirt-abyss",
+    "https://glasswingshop.com/products/lady-white-our-t-shirt-pistachio"
+   ],
+   "confidence": "high",
+   "note": "Men's S-XL only. Glasswing chart S: body 26 in, chest 20 in, shoulder 17.75 in, sleeve 8 in. Brand: classic fit, slightly wide chest, shorter body (for a man); size down for a closer shoulder. 66 cm is long on 5'0\"."
+  },
+  {
+   "cat": "tees_and_tops",
+   "b": "Vince",
+   "n": "Pima Cotton Crewneck T-Shirt",
+   "smallest_size": "XXS (US 00)",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Hem can be shortened.",
+   "length_cm": 61,
+   "sleeve_cm": null,
+   "fit": "relaxed",
+   "sources": [
+    "https://www.nordstrom.com/s/vince-pima-cotton-crewneck-t-shirt/7608721"
+   ],
+   "confidence": "high",
+   "note": "Nordstrom: M length 24 in (61 cm); XXS-XL; gently relaxed; true to size per most reviews, some say slightly large. No petite."
+  },
+  {
+   "cat": "tees_and_tops",
+   "b": "Sunspel",
+   "n": "Women's Classic T-shirt",
+   "smallest_size": "XXS",
+   "petite_option": null,
+   "model": "model 5'11\" wears S",
+   "alteration": "easy",
+   "alter_note": "Already sits just above the waist; little needed.",
+   "length_cm": 59,
+   "sleeve_cm": 14,
+   "fit": "fitted",
+   "sources": [
+    "https://us.sunspel.com/products/womens-cotton-t-shirt-in-white-wtsh0032"
+   ],
+   "confidence": "high",
+   "note": "Brand chart XXS: back length 59 cm, half bust 37 cm, sleeve 14 cm. Slim, body-skimming; cut to sit just above the waist."
+  },
+  {
+   "cat": "tees_and_tops",
+   "b": "Jenni Kayne",
+   "n": "Vintage Pocket Tee",
+   "smallest_size": "XS",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Hem can be shortened; dropped sleeve stays.",
+   "length_cm": 58.4,
+   "sleeve_cm": 16.5,
+   "fit": "relaxed",
+   "sources": [
+    "https://www.jennikayne.com/products/vintage-pocket-tee-white"
+   ],
+   "confidence": "high",
+   "note": "Brand gives only size S: body 23 in, chest width 21 in, sleeve 6.5 in from armhole seam. Relaxed fit with pocket; XS-3X."
+  },
+  {
+   "cat": "tees_and_tops",
+   "b": "Frame",
+   "n": "Le Mid Rise V-Neck Tee",
+   "smallest_size": "XS (US 0)",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Hem can be shortened; consider sizing down.",
+   "length_cm": 64.8,
+   "sleeve_cm": null,
+   "fit": "relaxed",
+   "sources": [
+    "https://www.nordstromrack.com/s/frame-le-mid-rise-v-neck-t-shirt/5351679"
+   ],
+   "confidence": "medium",
+   "note": "Nordstrom Rack: M length 25.5 in (65 cm), listed true to size but two reviewers say runs large. Fit word inferred from reviews; not stated by page."
+  },
+  {
+   "cat": "tees_and_tops",
+   "b": "James Perse",
+   "n": "Vintage Little Boy Tee",
+   "smallest_size": "0 (XS)",
+   "petite_option": null,
+   "model": "model 5'10\" wears 1",
+   "alteration": "easy",
+   "alter_note": "Hem can be shortened if needed.",
+   "length_cm": 59.7,
+   "sleeve_cm": null,
+   "fit": "fitted",
+   "sources": [
+    "https://www.jamesperse.com/products/vintage-little-boy-tee-white"
+   ],
+   "confidence": "high",
+   "note": "Brand: classic fit, only size 2 measured at 23.5 in (60 cm); if between sizes take the larger. Fit mapped to fitted from 'classic, close-ish' per input."
+  },
+  {
+   "cat": "tees_and_tops",
+   "b": "Re/Done",
+   "n": "Hanes 1950s Boxy Tee",
+   "smallest_size": "XS",
+   "petite_option": null,
+   "model": "Shopbop: model 5'8.5\" wears S",
+   "alteration": "not advised",
+   "alter_note": "Already cropped; nothing to take up.",
+   "length_cm": 48,
+   "sleeve_cm": null,
+   "fit": "relaxed",
+   "sources": [
+    "https://shopredone.com/collections/re-done-tees/products/the-1950s-boxy-tee-optic-white",
+    "https://www.shopbop.com/1950s-boxy-tee-re-done/vp/v=1/1596375439.htm"
+   ],
+   "confidence": "high",
+   "note": "Shopbop: S measures 19 in (48 cm) from shoulder; runs small, size up. Brand: cropped, loose, boxy; XS-XL."
+  }
+ ]
+}

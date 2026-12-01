@@ -1,0 +1,3349 @@
+{
+ "checked_date": "2026-11-30",
+ "method": "score = 0.45*resale + 0.35*demand + 0.20*icon (rubric Step 8). resale_score from anchors: >=100%->10, 40-99%->pct/10, 25-40%->linear 2-4, <=25%->2. If no resale % found, score is reweighted over demand and icon and score_if_resale_floor gives the result with resale at 2. TRR samples are asking prices on listing pages, not sold prices.",
+ "categories": {
+  "cashmere_knit": [
+   {
+    "brand": "Loro Piana",
+    "reference_item": "Parksville Crewneck, Baby Cashmere (FAM9054)",
+    "resale_pct": 37,
+    "resale_source": "TRR women's sweaters, 13 listings with est. retail (asking prices, not sold): 21-62%, median ~37%; one Parksville listed at $1,245 vs $2,010 (62%). https://www.therealreal.com/designers/loro-piana/women/clothing/knitwear",
+    "resale_level": "brand",
+    "resale_score": 3.6,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports. Deep resale supply (1,857 women's sweaters listed on TRR).",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 4,
+    "score": 4.2,
+    "score_if_resale_floor": 4.2,
+    "confidence": "medium",
+    "notes": "Asking-price sample, not sold prices; TRR est. retail may lag current retail ($2,250)."
+   },
+   {
+    "brand": "Brunello Cucinelli",
+    "reference_item": "Cashmere sweater, crewneck (Mytheresa P01186849)",
+    "resale_pct": 30,
+    "resale_source": "TRR women's cashmere sweaters, 8 listings with est. retail: 19-64%, median ~30% (asking). https://www.therealreal.com/designers/brunello-cucinelli/women/clothing/knitwear",
+    "resale_level": "brand",
+    "resale_score": 2.67,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports. 5,181 women's sweaters listed on TRR (very deep supply).",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 3,
+    "score": 3.6,
+    "score_if_resale_floor": 3.6,
+    "confidence": "medium",
+    "notes": "Asking-price sample. Large secondary supply depresses retention."
+   },
+   {
+    "brand": "Barrie",
+    "reference_item": "Iconic oversized cashmere jumper (C159395753)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.3,
+    "score_if_resale_floor": 2.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "The Row",
+    "reference_item": "Noler cashmere sweater (crewneck)",
+    "resale_pct": 36,
+    "resale_source": "TRR The Row cashmere sweaters, 9 listings with est. retail: 24-72%, median ~36% (asking). https://www.therealreal.com/designers/the-row/women/clothing/knitwear",
+    "resale_level": "brand",
+    "resale_score": 3.47,
+    "demand_evidence": "The Row in Lyst top 20 brands every quarter: #7 Q4-25, #11 Q1-26, #12 Q2-26, #14 Q3-26; named in TRR 2026 top-ten most-searched brands.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://fashionunited.com/news/business/luxury-resale-market-outpaces-primary-market-driven-by-gen-z-and-millennials/2026082574247"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "The Row Ophelia (not Noler) on Who What Wear best cashmere list (Feb 2025).",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/jumpers-sweaters/best-cashmere-sweaters-for-women"
+    ],
+    "icon_score": 4,
+    "score": 5.2,
+    "score_if_resale_floor": 5.2,
+    "confidence": "medium",
+    "notes": "Brand-level knit retention far below The Row's 97% handbag retention."
+   },
+   {
+    "brand": "Gabriela Hearst",
+    "reference_item": "Lawrence Knit Sweater in Ivory Welfat Cashmere",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 2.6,
+    "score_if_resale_floor": 2.3,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Khaite",
+    "reference_item": "Mae cashmere sweater",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Khaite entered Lyst top 20 at #20 in Q3-26 (new entry), credited to 'commercial hero pieces' such as Danielle jeans.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "Khaite Scarlet cardigan (not Mae) on Who What Wear best cashmere list.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/jumpers-sweaters/best-cashmere-sweaters-for-women"
+    ],
+    "icon_score": 3,
+    "score": 5.5,
+    "score_if_resale_floor": 3.9,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor. Khaite's Lyst entry is denim-driven, so knit demand may be overstated."
+   },
+   {
+    "brand": "Max Mara",
+    "reference_item": "Cinema cashmere sweater (crewneck)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Max Mara not in Lyst top 20 Q4-25 to Q3-26; no knit demand evidence found.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.3,
+    "score_if_resale_floor": 2.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Johnstons of Elgin",
+    "reference_item": "Lunan Classic Cashmere Crew Jumper",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 2.6,
+    "score_if_resale_floor": 2.3,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Extreme Cashmere",
+    "reference_item": "n°36 Be Classic sweater",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Brand appears on two lists (n°20 turtleneck, WWW 2025; n°319 cardigan, Marie Claire), not n°36.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/jumpers-sweaters/best-cashmere-sweaters-for-women",
+     "https://www.marieclaire.com/fashion/g35397843/best-cashmere-sweaters/"
+    ],
+    "icon_score": 4,
+    "score": 4.0,
+    "score_if_resale_floor": 3.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Toteme",
+    "reference_item": "Cashmere sweater, crewneck (Mytheresa P01136684)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Toteme not in Lyst top 20 Q4-25 to Q3-26; Q2-26 brand highlights show it falling (-4), no rank.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.9,
+    "score_if_resale_floor": 3.0,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "N.Peal",
+    "reference_item": "Women's Evie Classic Round Neck Cashmere Sweater",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 2.6,
+    "score_if_resale_floor": 2.3,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Lisa Yang",
+    "reference_item": "The Mable Sweater",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Lisa Yang Kenny sweater (not Mable) on Marie Claire best cashmere list (updated Dec 2025).",
+    "icon_sources": [
+     "https://www.marieclaire.com/fashion/g35397843/best-cashmere-sweaters/"
+    ],
+    "icon_score": 4,
+    "score": 4.0,
+    "score_if_resale_floor": 3.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Guest in Residence",
+    "reference_item": "Allday Crew",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Brand on both WWW (Cozy Crew) and Marie Claire (Collegiate Hoodie) lists; Allday Crew not named.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/jumpers-sweaters/best-cashmere-sweaters-for-women",
+     "https://www.marieclaire.com/fashion/g35397843/best-cashmere-sweaters/"
+    ],
+    "icon_score": 5,
+    "score": 4.4,
+    "score_if_resale_floor": 3.3,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Chinti and Parker",
+    "reference_item": "Brushed Cashmere Crew Neck Sweater (KAW2645)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 2.6,
+    "score_if_resale_floor": 2.3,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Vince",
+    "reference_item": "Plush Cashmere Crew Neck Sweater (V162379817)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Vince draped wool-cashmere crew (different item) on Marie Claire list.",
+    "icon_sources": [
+     "https://www.marieclaire.com/fashion/g35397843/best-cashmere-sweaters/"
+    ],
+    "icon_score": 3,
+    "score": 3.0,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "White + Warren",
+    "reference_item": "Essential Cashmere Crewneck",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 2.6,
+    "score_if_resale_floor": 2.3,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Naadam",
+    "reference_item": "The Original Cashmere Crewneck Sweater (Women's)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "The Original Cashmere Sweater is pick #1 on Marie Claire best cashmere list (updated Dec 2025).",
+    "icon_sources": [
+     "https://www.marieclaire.com/fashion/g35397843/best-cashmere-sweaters/"
+    ],
+    "icon_score": 5,
+    "score": 4.4,
+    "score_if_resale_floor": 3.3,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Everlane",
+    "reference_item": "Cashmere Slim Crew Sweater",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "& Other Stories",
+    "reference_item": "Cashmere Jumper (1233373)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Quince",
+    "reference_item": "Mongolian Cashmere Crewneck Sweater",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Exact item on Marie Claire best cashmere list (updated Dec 2025).",
+    "icon_sources": [
+     "https://www.marieclaire.com/fashion/g35397843/best-cashmere-sweaters/"
+    ],
+    "icon_score": 5,
+    "score": 4.4,
+    "score_if_resale_floor": 3.3,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Jenni Kayne",
+    "reference_item": "Cashmere Leni Crewneck",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   }
+  ],
+  "tees_and_tops": [
+   {
+    "brand": "Brunello Cucinelli",
+    "reference_item": "Cotton jersey T-shirt (261M0T81BG200), white",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.3,
+    "score_if_resale_floor": 2.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Loro Piana",
+    "reference_item": "Levo T-Shirt (FRW1634)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.3,
+    "score_if_resale_floor": 2.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "The Row",
+    "reference_item": "Wesler cotton jersey T-shirt",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "The Row in Lyst top 20 brands every quarter: #7 Q4-25, #11 Q1-26, #12 Q2-26, #14 Q3-26; named in TRR 2026 top-ten most-searched brands.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://fashionunited.com/news/business/luxury-resale-market-outpaces-primary-market-driven-by-gen-z-and-millennials/2026082574247"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists. (WWW 2026, NBC Select 2025, W Magazine 2025 checked).",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 5.8,
+    "score_if_resale_floor": 4.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor. Brand demand, not tee-specific."
+   },
+   {
+    "brand": "Khaite",
+    "reference_item": "Mae cotton jersey T-shirt",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Khaite entered Lyst top 20 at #20 in Q3-26 (new entry), credited to 'commercial hero pieces' such as Danielle jeans.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 6,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 4.5,
+    "score_if_resale_floor": 3.4,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Toteme",
+    "reference_item": "Curved Seam organic cotton T-shirt",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Toteme not in Lyst top 20 Q4-25 to Q3-26; Q2-26 brand highlights show it falling (-4), no rank.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.9,
+    "score_if_resale_floor": 3.0,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Sunspel",
+    "reference_item": "Women's Classic T-shirt (WTSH0032)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 2.6,
+    "score_if_resale_floor": 2.3,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Leset",
+    "reference_item": "The Margo (tee)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Labelled 'Best Celeb-Approved' by WWW (2026); no ranking data.",
+    "demand_sources": [
+     "https://www.whowhatwear.com/best-white-t-shirts-for-women"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "The Margo on WWW best white tees (updated Aug 2026) and W Magazine editor picks (May 2025).",
+    "icon_sources": [
+     "https://www.whowhatwear.com/best-white-t-shirts-for-women",
+     "https://www.wmagazine.com/fashion/best-white-t-shirts-editor-picks"
+    ],
+    "icon_score": 6,
+    "score": 5.4,
+    "score_if_resale_floor": 3.9,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Frame",
+    "reference_item": "Le Mid Rise organic Pima cotton tee",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.9,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Re/Done",
+    "reference_item": "Hanes 1950s Boxy Tee",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Re/Done 90s Baby LS tee (different item) mentioned on WWW tees list.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/best-white-t-shirts-for-women"
+    ],
+    "icon_score": 2,
+    "score": 3.3,
+    "score_if_resale_floor": 2.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Vince",
+    "reference_item": "Essential Crew Tee (Pima)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "James Perse",
+    "reference_item": "Vintage Little Boy Tee",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.3,
+    "score_if_resale_floor": 2.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Jenni Kayne",
+    "reference_item": "Cotton Slim Tee",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Sézane",
+    "reference_item": "Léon T-Shirt",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.9,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Asket",
+    "reference_item": "The T-Shirt (women's)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Asket The T-Shirt in NBC Select tested ranking (women's list and men's top 5, May 2025).",
+    "icon_sources": [
+     "https://www.nbcnews.com/select/shopping/best-white-t-shirt-tested-reviewed-rcna207331"
+    ],
+    "icon_score": 4,
+    "score": 4.0,
+    "score_if_resale_floor": 3.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Kotn",
+    "reference_item": "Women's Essential Crew",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "COS",
+    "reference_item": "Cotton Crew-Neck T-Shirt, regular fit (1326324)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "COS #3 Lyst Q4-25, #10 Q1-26, out of top 20 Q2/Q3-26; COS Trullo Flap Bag #2 hottest product Q3-26 (brand-level, not this item).",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "COS Clean Cut T-Shirt (different model) on WWW tees list.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/best-white-t-shirts-for-women"
+    ],
+    "icon_score": 3,
+    "score": 5.5,
+    "score_if_resale_floor": 3.9,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor. Brand demand is bag- and outerwear-led."
+   },
+   {
+    "brand": "Everlane",
+    "reference_item": "The Box-Cut Tee in Essential Cotton",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Box-Cut Tee on W Magazine editor picks (2025) and NBC Select women's ranking (2025).",
+    "icon_sources": [
+     "https://www.wmagazine.com/fashion/best-white-t-shirts-editor-picks",
+     "https://www.nbcnews.com/select/shopping/best-white-t-shirt-tested-reviewed-rcna207331"
+    ],
+    "icon_score": 6,
+    "score": 4.7,
+    "score_if_resale_floor": 3.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Uniqlo",
+    "reference_item": "Women's Supima Cotton Crew Neck T-Shirt (E468503)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Supima tee on W Magazine editor picks (2025) and NBC Select rankings (men's top 5 and women's list, 2025).",
+    "icon_sources": [
+     "https://www.wmagazine.com/fashion/best-white-t-shirts-editor-picks",
+     "https://www.nbcnews.com/select/shopping/best-white-t-shirt-tested-reviewed-rcna207331"
+    ],
+    "icon_score": 7,
+    "score": 5.7,
+    "score_if_resale_floor": 4.0,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   }
+  ],
+  "trousers": [
+   {
+    "brand": "Loro Piana",
+    "reference_item": "Becker Pants (FRW1315)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.3,
+    "score_if_resale_floor": 2.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Brunello Cucinelli",
+    "reference_item": "Flared sartorial trousers (252M038PP9106)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "BC cotton-ramie pants (different item) on WWW investment trousers (2022).",
+    "icon_sources": [
+     "https://whowhatwear.com/best-designer-trousers"
+    ],
+    "icon_score": 3,
+    "score": 3.6,
+    "score_if_resale_floor": 2.9,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "The Row",
+    "reference_item": "Dender pant, wool twill",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "The Row in Lyst top 20 brands every quarter: #7 Q4-25, #11 Q1-26, #12 Q2-26, #14 Q3-26; named in TRR 2026 top-ten most-searched brands.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://fashionunited.com/news/business/luxury-resale-market-outpaces-primary-market-driven-by-gen-z-and-millennials/2026082574247"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "The Row Gala Pant is top tested pick on WWW best tailored trousers (updated Sep 2026); Felicita and Igor on WWW lists; Dender itself not named.",
+    "icon_sources": [
+     "https://whowhatwear.com/fashion/pants-trousers/best-tailored-trousers",
+     "https://whowhatwear.com/best-designer-trousers"
+    ],
+    "icon_score": 5,
+    "score": 6.9,
+    "score_if_resale_floor": 4.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Theory",
+    "reference_item": "Treeca Pant in Good Wool (N0201217)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.3,
+    "score_if_resale_floor": 2.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Toteme",
+    "reference_item": "Straight suit trousers (252-WRB0296-FB0026)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Toteme not in Lyst top 20 Q4-25 to Q3-26; Q2-26 brand highlights show it falling (-4), no rank.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Toteme silk trousers (different item) on WWW investment trousers (2022).",
+    "icon_sources": [
+     "https://whowhatwear.com/best-designer-trousers"
+    ],
+    "icon_score": 3,
+    "score": 4.3,
+    "score_if_resale_floor": 3.2,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Massimo Dutti",
+    "reference_item": "100% wool suit pants (5050/516)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Massimo Dutti #16 Q4-25, #18 Q1-26, #10 Q2-26 (biggest riser, searches +43% QoQ), #13 Q3-26.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 5.2,
+    "score_if_resale_floor": 3.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Ralph Lauren Collection",
+    "reference_item": "Dean Wool Gabardine Pant",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Ralph Lauren #4 Q4-25, #6 Q1-26, #7 Q2-26, #8 Q3-26 (brand incl. Polo; Polo quarter-zip #1 product Q4-25).",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 6,
+    "icon_evidence": "RL oversize belted trouser (different item) on WWW investment trousers (2022).",
+    "icon_sources": [
+     "https://whowhatwear.com/best-designer-trousers"
+    ],
+    "icon_score": 3,
+    "score": 4.9,
+    "score_if_resale_floor": 3.6,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor. Brand demand dominated by Polo, not Collection."
+   },
+   {
+    "brand": "Max Mara",
+    "reference_item": "High-waisted wool trousers (1136146206)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Max Mara not in Lyst top 20 Q4-25 to Q3-26.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Max Mara printed silk trousers (different item) on WWW 2022.",
+    "icon_sources": [
+     "https://whowhatwear.com/best-designer-trousers"
+    ],
+    "icon_score": 3,
+    "score": 3.6,
+    "score_if_resale_floor": 2.9,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Weekend Max Mara",
+    "reference_item": "Stretch wool flannel trousers (WE5136046206)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Joseph",
+    "reference_item": "Coleman Long Gabardine Stretch Trousers",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Joseph Tafira (different item) on WWW 2022.",
+    "icon_sources": [
+     "https://whowhatwear.com/best-designer-trousers"
+    ],
+    "icon_score": 3,
+    "score": 3.0,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Khaite",
+    "reference_item": "August Pant",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Khaite entered Lyst top 20 at #20 in Q3-26 (new entry), credited to 'commercial hero pieces' such as Danielle jeans.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 6,
+    "icon_evidence": "Khaite Phoebe silk trousers (different item) on WWW 2022.",
+    "icon_sources": [
+     "https://whowhatwear.com/best-designer-trousers"
+    ],
+    "icon_score": 3,
+    "score": 4.9,
+    "score_if_resale_floor": 3.6,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Gabriela Hearst",
+    "reference_item": "Vesta Flare Pant",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 2.6,
+    "score_if_resale_floor": 2.3,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Studio Nicholson",
+    "reference_item": "Sperro Wool Tailored Pant",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Vince",
+    "reference_item": "High Waist Wide Leg Trouser",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "The Frankie Shop",
+    "reference_item": "Layton pleated wool-blend suit pants",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.3,
+    "score_if_resale_floor": 2.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Aritzia",
+    "reference_item": "Babaton Agency Pant (City Wool)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.3,
+    "score_if_resale_floor": 2.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Sézane",
+    "reference_item": "Izia Trousers",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "COS",
+    "reference_item": "Slim Tailored Wool Trousers (1208582001)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "COS #3 Lyst Q4-25, #10 Q1-26, out of top 20 Q2/Q3-26; COS Trullo Flap Bag #2 hottest product Q3-26 (brand-level, not this item).",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "COS Relaxed Fluid Wide-Leg Trousers (different model) among 6 tested picks, WWW best tailored trousers (2026).",
+    "icon_sources": [
+     "https://whowhatwear.com/fashion/pants-trousers/best-tailored-trousers"
+    ],
+    "icon_score": 4,
+    "score": 5.9,
+    "score_if_resale_floor": 4.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Giuliva Heritage",
+    "reference_item": "The Elsa Trousers",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   }
+  ],
+  "denim": [
+   {
+    "brand": "Loro Piana",
+    "reference_item": "Straight jeans (Midnight Silk)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.9,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "The Row",
+    "reference_item": "Carlyl Jean",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "The Row in Lyst top 20 brands every quarter: #7 Q4-25, #11 Q1-26, #12 Q2-26, #14 Q3-26; named in TRR 2026 top-ten most-searched brands.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://fashionunited.com/news/business/luxury-resale-market-outpaces-primary-market-driven-by-gen-z-and-millennials/2026082574247"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "The Row Eglitta and Imma jeans (not Carlyl) on Marie Claire best jeans 2026.",
+    "icon_sources": [
+     "https://www.marieclaire.com/fashion/fall-fashion/best-jeans-for-women-2026/"
+    ],
+    "icon_score": 4,
+    "score": 6.5,
+    "score_if_resale_floor": 4.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Khaite",
+    "reference_item": "Danielle Jean (Benson wash)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Khaite entered Lyst top 20 at #20 in Q3-26 (new entry), credited to 'commercial hero pieces' such as Danielle jeans. Danielle named explicitly as a driver.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "Danielle on WWW 'denim expert' designer jeans list (updated Nov 2025); Khaite has 3 picks on Marie Claire 2026.",
+    "icon_sources": [
+     "https://whowhatwear.com/womens-designer-jeans",
+     "https://www.marieclaire.com/fashion/fall-fashion/best-jeans-for-women-2026/"
+    ],
+    "icon_score": 7,
+    "score": 7.6,
+    "score_if_resale_floor": 5.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor. Strongest item-level demand evidence in denim."
+   },
+   {
+    "brand": "Iron Heart",
+    "reference_item": "IH-555S-21 Selvedge Slim (men's cut)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor. Menswear-enthusiast item; no women's market evidence."
+   },
+   {
+    "brand": "Toteme",
+    "reference_item": "Classic Cut high-rise straight-leg organic jeans",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Toteme not in Lyst top 20 Q4-25 to Q3-26; Q2-26 brand highlights show it falling (-4), no rank.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Classic Cut on WWW designer jeans list (2025); Toteme slim and Twisted Seam on Marie Claire 2026.",
+    "icon_sources": [
+     "https://whowhatwear.com/womens-designer-jeans",
+     "https://www.marieclaire.com/fashion/fall-fashion/best-jeans-for-women-2026/"
+    ],
+    "icon_score": 6,
+    "score": 5.4,
+    "score_if_resale_floor": 3.9,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Acne Studios",
+    "reference_item": "Regular fit jeans (Mece wash, A00367)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Archival Acne Studios saved searches +33% on TRR (2026 report); not in Lyst top 20.",
+    "demand_sources": [
+     "https://fashionunited.com/news/business/luxury-resale-market-outpaces-primary-market-driven-by-gen-z-and-millennials/2026082574247",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 3.5,
+    "score_if_resale_floor": 2.9,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Still Here",
+    "reference_item": "Childhood Jean",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.9,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Mother",
+    "reference_item": "The Rambler Zip Ankle",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Mother on WWW designer jeans list (other styles).",
+    "icon_sources": [
+     "https://whowhatwear.com/womens-designer-jeans"
+    ],
+    "icon_score": 3,
+    "score": 3.6,
+    "score_if_resale_floor": 2.9,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "A.P.C.",
+    "reference_item": "Standard Jeans (women's)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.9,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Re/Done",
+    "reference_item": "70s Stove Pipe (rigid)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Re/Done stovepipes on WWW 'iconic straight-leg jeans' (2021); Re/Done on WWW designer jeans (2025).",
+    "icon_sources": [
+     "https://www.whowhatwear.com/most-popular-straight-leg-jeans",
+     "https://whowhatwear.com/womens-designer-jeans"
+    ],
+    "icon_score": 6,
+    "score": 5.4,
+    "score_if_resale_floor": 3.9,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Agolde",
+    "reference_item": "90s Pinch Waist High Rise Straight",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports. Lyst: straight-leg jean searches +143% in 2025 (category-level).",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://fashionunited.com/news/fashion/2025-trends-according-to-lyst-miu-miu-reigns-labubu-charms-flip-flops-pop/2025121969734"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "'90s Pinch Waist named on WWW designer jeans (2025) and WWW iconic straight-leg (2021); Agolde also on Marie Claire 2026.",
+    "icon_sources": [
+     "https://whowhatwear.com/womens-designer-jeans",
+     "https://www.whowhatwear.com/most-popular-straight-leg-jeans",
+     "https://www.marieclaire.com/fashion/fall-fashion/best-jeans-for-women-2026/"
+    ],
+    "icon_score": 8,
+    "score": 6.1,
+    "score_if_resale_floor": 4.2,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Frame",
+    "reference_item": "Le Jane Ankle",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Frame on WWW 2025 and Marie Claire 2026 (other styles).",
+    "icon_sources": [
+     "https://whowhatwear.com/womens-designer-jeans",
+     "https://www.marieclaire.com/fashion/fall-fashion/best-jeans-for-women-2026/"
+    ],
+    "icon_score": 3,
+    "score": 3.6,
+    "score_if_resale_floor": 2.9,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Citizens of Humanity",
+    "reference_item": "Daphne Crop High Rise Stovepipe",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "CoH on WWW designer jeans (other styles).",
+    "icon_sources": [
+     "https://whowhatwear.com/womens-designer-jeans"
+    ],
+    "icon_score": 3,
+    "score": 3.6,
+    "score_if_resale_floor": 2.9,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Levi's Made in Japan",
+    "reference_item": "Women's '70s 501, One Wash MIJ",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.3,
+    "score_if_resale_floor": 2.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Madewell",
+    "reference_item": "The '90s Straight Jean",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Madewell flare (different item) on Marie Claire 2026.",
+    "icon_sources": [
+     "https://www.marieclaire.com/fashion/fall-fashion/best-jeans-for-women-2026/"
+    ],
+    "icon_score": 2,
+    "score": 3.3,
+    "score_if_resale_floor": 2.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Levi's",
+    "reference_item": "501 Original Fit Women's Jeans",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "501 High Waist on WWW iconic straight-leg list (2021); Levi's on Marie Claire 2026 (other fits).",
+    "icon_sources": [
+     "https://www.whowhatwear.com/most-popular-straight-leg-jeans",
+     "https://www.marieclaire.com/fashion/fall-fashion/best-jeans-for-women-2026/"
+    ],
+    "icon_score": 6,
+    "score": 5.4,
+    "score_if_resale_floor": 3.9,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Abercrombie",
+    "reference_item": "Curve Love 90s Straight / Relaxed",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.9,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   }
+  ],
+  "coats": [
+   {
+    "brand": "Loro Piana",
+    "reference_item": "Francesca Coat, Cashmere Double (FRW0543)",
+    "resale_pct": null,
+    "resale_source": "Vestiaire listings visible but no retail to compute % (from coats.json).",
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.3,
+    "score_if_resale_floor": 2.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Brunello Cucinelli",
+    "reference_item": "Virgin wool and cashmere double cloth coat with monili (252MD5329893)",
+    "resale_pct": 19,
+    "resale_source": "From coats.json: TRR 6 coats with est. retail, 18-25%, median ~19%. https://www.therealreal.com/designers/brunello-cucinelli/women/clothing/coats",
+    "resale_level": "brand",
+    "resale_score": 2.0,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 2.7,
+    "score_if_resale_floor": 2.7,
+    "confidence": "medium",
+    "notes": "Lowest measured apparel retention in the set."
+   },
+   {
+    "brand": "The Row",
+    "reference_item": "Hariet wool and cashmere coat",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "The Row in Lyst top 20 brands every quarter: #7 Q4-25, #11 Q1-26, #12 Q2-26, #14 Q3-26; named in TRR 2026 top-ten most-searched brands.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://fashionunited.com/news/business/luxury-resale-market-outpaces-primary-market-driven-by-gen-z-and-millennials/2026082574247"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "The Row coat on British Vogue best coat brands (via Vogue SG, c.2025); The Row Azzedina jacket on WWW 2023.",
+    "icon_sources": [
+     "https://vogue.sg/best-coat-brands/",
+     "https://www.whowhatwear.com/designer-coats-to-invest-in"
+    ],
+    "icon_score": 5,
+    "score": 6.9,
+    "score_if_resale_floor": 4.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Gabriela Hearst",
+    "reference_item": "Brannick Coat",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 2.6,
+    "score_if_resale_floor": 2.3,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Max Mara",
+    "reference_item": "101801 Icon Coat (Madame)",
+    "resale_pct": 37,
+    "resale_source": "From coats.json: TRR main-line wool/camel coats 20-56% of est. retail, median ~37% (mixed models); vintage 101801s $140-340 on Vestiaire. https://www.therealreal.com/designers/max-mara/women/clothing/coats",
+    "resale_level": "brand",
+    "resale_score": 3.6,
+    "demand_evidence": "Max Mara not in Lyst top 20 Q4-25 to Q3-26; Max Mara coats picked on WWW 2023 (Teddy, Olea) and 2026 (Manuela).",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.whowhatwear.com/designer-coats-to-invest-in",
+     "https://www.whowhatwear.com/fashion/outerwear/best-wool-coats-2026"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Rubric anchor icon; WWW calls it 'the best-known Max Mara piece in the world', designed 1981, a 'forever coat'.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/max-mara-coat",
+     "https://www.whowhatwear.com/fashion/outerwear/best-wool-coats-2026",
+     "https://www.whowhatwear.com/designer-coats-to-invest-in"
+    ],
+    "icon_score": 10,
+    "score": 5.4,
+    "score_if_resale_floor": 5.4,
+    "confidence": "medium",
+    "notes": "Icon status far exceeds resale; heavy secondary supply."
+   },
+   {
+    "brand": "Khaite",
+    "reference_item": "Lea Coat",
+    "resale_pct": null,
+    "resale_source": "Vestiaire Conor coat NWT $2,066, no retail shown (coats.json).",
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Khaite entered Lyst top 20 at #20 in Q3-26 (new entry), credited to 'commercial hero pieces' such as Danielle jeans.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 6,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 4.5,
+    "score_if_resale_floor": 3.4,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Jil Sander",
+    "reference_item": "Wool coat, Nude",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.9,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Burberry",
+    "reference_item": "Wool Cashmere Gosford Tailored Coat",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Burberry #8 Q4-25, #9 Q1-26, #8 Q2-26, #7 Q3-26; Burberry cashmere scarf #4 product Q4-25.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "Burberry icon is the trench, not Gosford; Gosford not on lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 5.2,
+    "score_if_resale_floor": 3.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Cinzia Rocca",
+    "reference_item": "Wool and cashmere stand-collar coat",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Toteme",
+    "reference_item": "Signature wool and cashmere coat",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Toteme not in Lyst top 20 Q4-25 to Q3-26; Q2-26 brand highlights show it falling (-4), no rank.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Signature double-breasted wool coat on WWW designer coats (2023); Toteme Scarf Doublé on WWW 2026; Toteme on British Vogue best coat brands.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/designer-coats-to-invest-in",
+     "https://www.whowhatwear.com/fashion/outerwear/best-wool-coats-2026",
+     "https://vogue.sg/best-coat-brands/"
+    ],
+    "icon_score": 7,
+    "score": 5.7,
+    "score_if_resale_floor": 4.0,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Mackage",
+    "reference_item": "Mai-CN double-face wool wrap coat",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Weekend Max Mara",
+    "reference_item": "Wool and alpaca coat (WKDACCENTO)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Theory",
+    "reference_item": "Belted Double-Face Wool-Cashmere Coat",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.9,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Harris Wharf London",
+    "reference_item": "Long Volcano Coat",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Sézane",
+    "reference_item": "Louis Coat",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.9,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Aritzia",
+    "reference_item": "The Slouch coat (102568)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.9,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "J.Crew",
+    "reference_item": "Double-breasted melton coat (CY097)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.9,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Arket",
+    "reference_item": "Wool-Blend Double-Breasted Coat",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Arket coat on British Vogue best coat brands (via Vogue SG).",
+    "icon_sources": [
+     "https://vogue.sg/best-coat-brands/"
+    ],
+    "icon_score": 4,
+    "score": 4.0,
+    "score_if_resale_floor": 3.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Mango",
+    "reference_item": "Handmade oversized wool coat",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.9,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Agnona",
+    "reference_item": "Cashmere wrap coat",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 2,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 1.6,
+    "score_if_resale_floor": 1.8,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "'S Max Mara",
+    "reference_item": "Wool and cashmere belted coat (SMMPAOLA)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   }
+  ],
+  "handbags": [
+   {
+    "brand": "Hermès",
+    "reference_item": "Picotin Lock 22 in Clemence",
+    "resale_pct": 115,
+    "resale_source": "Fashionphile listing $4,930 vs $4,275 retail; Rebag Clair 2025 lists Picotin >110%; Hermès brand 138% (2025).",
+    "resale_level": "item",
+    "resale_score": 10.0,
+    "demand_evidence": "Hermès brand retention 138% (Rebag 2025); Birkin co-'most hunted' (+215% searches) and Evelyne #6 most-shopped bag (Fashionphile 2026); allocation-style scarcity.",
+    "demand_sources": [
+     "https://chainstoreage.com/hermes-tops-list-luxury-brands-highest-resale-value",
+     "https://www.fashionphile.com/blogs/academy/2026-resale-report",
+     "https://fashionunited.com/news/retail/second-hand-the-row-follows-close-behind-hermes-and-goyard-with-97-percent-retention-rate/2025121169605"
+    ],
+    "demand_score": 9,
+    "icon_evidence": "Picotin not on fetched lists; Hermès Birkin on Marie Claire UK 'forever icons' 2026.",
+    "icon_sources": [
+     "https://www.marieclaire.co.uk/fashion/shopping/best-investment-bags-2026"
+    ],
+    "icon_score": 6,
+    "score": 8.9,
+    "score_if_resale_floor": 8.9,
+    "confidence": "high",
+    "notes": "Item resale from a listing price plus Rebag's >110% bucket."
+   },
+   {
+    "brand": "Chanel",
+    "reference_item": "Classic 11.12 (Medium Classic Flap), caviar",
+    "resale_pct": 74,
+    "resale_source": "SACLAB 2025: medium Classic Flap ~74% of EU retail; Rebag 2024 Chanel brand 92%.",
+    "resale_level": "item",
+    "resale_score": 7.4,
+    "demand_evidence": "Chanel #1 Lyst Q1/Q2-26, #2 Q3-26; #1 most-searched on TRR 2026 and Fashionphile 2026; Double Flap #2 most-shopped bag (Fashionphile 2026).",
+    "demand_sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://fashionunited.com/news/business/luxury-resale-market-outpaces-primary-market-driven-by-gen-z-and-millennials/2026082574247",
+     "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+    ],
+    "demand_score": 10,
+    "icon_evidence": "Rubric anchor icon; Classic Double Flap on Marie Claire UK forever icons, Outlook India 2026, Chanel on WWW 2026.",
+    "icon_sources": [
+     "https://www.marieclaire.co.uk/fashion/shopping/best-investment-bags-2026",
+     "https://luxe.outlookindia.com/fashion-beauty/accessories/best-designer-handbags-worth-investing-in-during-2026",
+     "https://www.whowhatwear.com/fashion/handbags/best-investment-designer-handbags-2026"
+    ],
+    "icon_score": 10,
+    "score": 8.8,
+    "score_if_resale_floor": 8.8,
+    "confidence": "high",
+    "notes": "Item retention (74%) well below brand average (92%) because of repeated retail price hikes."
+   },
+   {
+    "brand": "Loro Piana",
+    "reference_item": "Extra Pocket L19 in calfskin",
+    "resale_pct": null,
+    "resale_source": "Fashionphile used L27 $1,850, retail unknown (handbags.json).",
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports. Loro Piana absent from Fashionphile 2026 data.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 3,
+    "score": 4.3,
+    "score_if_resale_floor": 3.2,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "The Row",
+    "reference_item": "Soft Margaux 10 Bag in calfskin",
+    "resale_pct": 107,
+    "resale_source": "Rebag Clair 2025: Margaux Tote 107%; The Row brand handbags 97% (up from 59% in 2023, 73% in 2024).",
+    "resale_level": "item",
+    "resale_score": 10.0,
+    "demand_evidence": "The Row in Lyst top 20 brands every quarter: #7 Q4-25, #11 Q1-26, #12 Q2-26, #14 Q3-26; named in TRR 2026 top-ten most-searched brands. Margaux follows +126%, N/S Park follows +445% (Fashionphile 2025).",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://fashionunited.com/news/business/luxury-resale-market-outpaces-primary-market-driven-by-gen-z-and-millennials/2026082574247",
+     "https://www.fashionphile.com/blogs/academy/2025-resale-report"
+    ],
+    "demand_score": 9,
+    "icon_evidence": "The Row Marlo (not Margaux) on WWW 2026 and Marie Claire UK 2026 investment lists.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/handbags/best-investment-designer-handbags-2026",
+     "https://www.marieclaire.co.uk/fashion/shopping/best-investment-bags-2026"
+    ],
+    "icon_score": 7,
+    "score": 9.1,
+    "score_if_resale_floor": 9.1,
+    "confidence": "high",
+    "notes": "Margaux figure is for the tote family; Soft Margaux 10 specifically not broken out. Fastest-rising retention in the set (59% to 97% in two years)."
+   },
+   {
+    "brand": "Bottega Veneta",
+    "reference_item": "Medium Andiamo (Intrecciato lambskin)",
+    "resale_pct": 52,
+    "resale_source": "Rebag Clair 2023: Bottega Veneta brand 52% (PurseBlog undated: ~60%).",
+    "resale_level": "brand",
+    "resale_score": 5.2,
+    "demand_evidence": "BV #12 Q4-25, #15 Q1-26, #14 Q2-26, #11 Q3-26; Andiamo follows +304% (Fashionphile 2025); Jodie #8 most-shopped bag (Fashionphile 2026).",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.fashionphile.com/blogs/academy/2025-resale-report",
+     "https://www.fashionphile.com/blogs/academy/2026-resale-report",
+     "https://retailboss.co/top-10-designer-handbag-brands-consumer-demand-resale-value-2026/"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "East-West Andiamo on Outlook India 2026; Andiamo clutch on Marie Claire UK 2026.",
+    "icon_sources": [
+     "https://luxe.outlookindia.com/fashion-beauty/accessories/best-designer-handbags-worth-investing-in-during-2026",
+     "https://www.marieclaire.co.uk/fashion/shopping/best-investment-bags-2026"
+    ],
+    "icon_score": 6,
+    "score": 6.3,
+    "score_if_resale_floor": 6.3,
+    "confidence": "medium",
+    "notes": "Brand figure is 2023; Rebag 2025 says BV among strongest retention performers but gives no %."
+   },
+   {
+    "brand": "Louis Vuitton",
+    "reference_item": "Capucines MM in Taurillon",
+    "resale_pct": 88,
+    "resale_source": "Rebag Clair 2024: LV brand 88%; Capucines-specific not found.",
+    "resale_level": "brand",
+    "resale_score": 8.8,
+    "demand_evidence": "LV #1 most-shopped and most-sold brand, Speedy #1 bag, value +16.2% (Fashionphile 2026); LV not in Lyst top 20 2026.",
+    "demand_sources": [
+     "https://www.fashionphile.com/blogs/academy/2026-resale-report",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "Capucines not on fetched lists (LV Speedy is the listed icon).",
+    "icon_sources": [],
+    "icon_score": 4,
+    "score": 7.6,
+    "score_if_resale_floor": 7.6,
+    "confidence": "medium",
+    "notes": "Brand average is Speedy/Neverfull-driven; Capucines likely below it."
+   },
+   {
+    "brand": "Gucci",
+    "reference_item": "Bamboo 1947 Medium top-handle",
+    "resale_pct": 60,
+    "resale_source": "Rebag Clair 2021 brand chart, read off the chart image: Gucci ~60%.",
+    "resale_level": "brand",
+    "resale_score": 6.0,
+    "demand_evidence": "Gucci #9 Q4-25, #5 Q1-26, #5 Q2-26, #4 Q3-26; Gucci traffic +106% after Demna appointment (Lyst 2025).",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://fashionunited.com/news/fashion/2025-trends-according-to-lyst-miu-miu-reigns-labubu-charms-flip-flops-pop/2025121969734"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "Gucci Large Boston bag with Bamboo on WWW 2026; Horsebit 1955 on Marie Claire UK forever icons.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/handbags/best-investment-designer-handbags-2026",
+     "https://www.marieclaire.co.uk/fashion/shopping/best-investment-bags-2026"
+    ],
+    "icon_score": 5,
+    "score": 6.5,
+    "score_if_resale_floor": 6.5,
+    "confidence": "low",
+    "notes": "Resale figure is 2021 and chart-read (approx.)."
+   },
+   {
+    "brand": "Saint Laurent",
+    "reference_item": "Sac de Jour Small",
+    "resale_pct": 64,
+    "resale_source": "Rebag Clair 2021 brand chart (chart-read): Saint Laurent ~64%.",
+    "resale_level": "brand",
+    "resale_score": 6.4,
+    "demand_evidence": "Saint Laurent #1 Q4-25, #2 Q1-26, #4 Q2-26, #5 Q3-26; Lou Camera #4 and Loulou top-5 bags on Fashionphile (not Sac de Jour).",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.fashionphile.com/blogs/academy/2026-resale-report",
+     "https://www.fashionphile.com/blogs/academy/2025-resale-report"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 3,
+    "score": 5.9,
+    "score_if_resale_floor": 5.9,
+    "confidence": "low",
+    "notes": "Resale figure is 2021 and chart-read."
+   },
+   {
+    "brand": "Celine",
+    "reference_item": "Small 16 Bag",
+    "resale_pct": 64,
+    "resale_source": "Rebag Clair 2024: Celine brand 64% (+16 pts).",
+    "resale_level": "brand",
+    "resale_score": 6.4,
+    "demand_evidence": "Celine #20 Q1-26, #15 Q2-26, #10 Q3-26; new #10 most-shopped/sold on Fashionphile 2026; Phantom resale 133% (Rebag 2025).",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.fashionphile.com/blogs/academy/2026-resale-report",
+     "https://fashionunited.com/news/retail/second-hand-the-row-follows-close-behind-hermes-and-goyard-with-97-percent-retention-rate/2025121169605"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "16 not on fetched lists; Celine Luggage/Trio on Marie Claire UK 2026.",
+    "icon_sources": [
+     "https://www.marieclaire.co.uk/fashion/shopping/best-investment-bags-2026"
+    ],
+    "icon_score": 3,
+    "score": 5.9,
+    "score_if_resale_floor": 5.9,
+    "confidence": "medium",
+    "notes": ""
+   },
+   {
+    "brand": "Loewe",
+    "reference_item": "Small Puzzle Edge bag",
+    "resale_pct": 93,
+    "resale_source": "Rebag Clair 2024: Loewe Puzzle 93% (Puzzle family; Edge variant not broken out).",
+    "resale_level": "item",
+    "resale_score": 9.3,
+    "demand_evidence": "Loewe #13 Q4-25, #16 Q1-26, #17 Q2/Q3-26; Puzzle sold 19.7% faster YoY (Fashionphile 2025); Loewe saved searches +88% (TRR 2026).",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.fashionphile.com/blogs/academy/2025-resale-report",
+     "https://fashionunited.com/news/business/luxury-resale-market-outpaces-primary-market-driven-by-gen-z-and-millennials/2026082574247"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "Puzzle on Outlook India 2026 and Marie Claire UK 2026 (Puzzle Small).",
+    "icon_sources": [
+     "https://luxe.outlookindia.com/fashion-beauty/accessories/best-designer-handbags-worth-investing-in-during-2026",
+     "https://www.marieclaire.co.uk/fashion/shopping/best-investment-bags-2026"
+    ],
+    "icon_score": 7,
+    "score": 8.0,
+    "score_if_resale_floor": 8.0,
+    "confidence": "medium",
+    "notes": "Edge is a softer variant; figure is for classic Puzzle."
+   },
+   {
+    "brand": "Prada",
+    "reference_item": "Galleria Medium Saffiano (1BA457)",
+    "resale_pct": 46,
+    "resale_source": "Rebag Clair 2021 brand chart (chart-read): Prada ~46%; Prada +13% in 2024; TRR 2026 says Galleria lost value since 2016.",
+    "resale_level": "brand",
+    "resale_score": 4.6,
+    "demand_evidence": "Prada #1 Lyst Q3-26; Re-Edition 2005 #3 most-shopped bag (Fashionphile 2026); demand is nylon/Wish pouch-led, not Galleria.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.fashionphile.com/blogs/academy/2026-resale-report",
+     "https://fashionunited.com/news/business/luxury-resale-market-outpaces-primary-market-driven-by-gen-z-and-millennials/2026082574247"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 3,
+    "score": 5.1,
+    "score_if_resale_floor": 5.1,
+    "confidence": "low",
+    "notes": "Brand hot, item cold: Galleria is a named value loser in TRR 2026."
+   },
+   {
+    "brand": "Métier",
+    "reference_item": "Incognito 36 leather tote",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Métier clutch (not Incognito) on WWW 2026 investment bags.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/handbags/best-investment-designer-handbags-2026"
+    ],
+    "icon_score": 3,
+    "score": 3.0,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Mark Cross",
+    "reference_item": "Grace 21 (Grace Box)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 2.6,
+    "score_if_resale_floor": 2.3,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Mansur Gavriel",
+    "reference_item": "Small Tote, vegetable-tanned",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.3,
+    "score_if_resale_floor": 2.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Strathberry",
+    "reference_item": "Midi Tote",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Polène",
+    "reference_item": "Numéro Un, textured calfskin",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports. Polène absent from Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.9,
+    "score_if_resale_floor": 3.0,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Tory Burch",
+    "reference_item": "Small Lee Radziwill Double Bag",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 3.3,
+    "score_if_resale_floor": 2.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Coach",
+    "reference_item": "Tabby Shoulder Bag 26",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Coach #6 Q4-25, #8 Q1-26, #9 Q2-26, #12 Q3-26; Tabby 26 was Lyst's most-searched bag 3 months running (Q4-24); Tabby searches +42% QoQ Q2-26.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.lyst.com/en-ca/features/the-coach-tabby/"
+    ],
+    "demand_score": 9,
+    "icon_evidence": "Tabby not on fetched investment lists.",
+    "icon_sources": [],
+    "icon_score": 3,
+    "score": 6.8,
+    "score_if_resale_floor": 4.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor. High demand at primary; no resale % found."
+   },
+   {
+    "brand": "Cuyana",
+    "reference_item": "Classic Structured Leather Tote",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Longchamp",
+    "reference_item": "Le Foulonné S Handbag",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.9,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Brunello Cucinelli",
+    "reference_item": "Calfskin BC Duo bag (262MBTKD2571C101), black",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists. BC Duo is tagged 'Timeless' on the brand site.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor. Added per request; BC Duo is the brand's core leather tote line.",
+    "price_usd": 3900,
+    "price_source": "https://shop.brunellocucinelli.com/en-us/women/bags/shoulder-bags/calfskin-bc-duo-bag-262MBTKD2571C101.html (listed $3,900 on https://shop.brunellocucinelli.com/en-us/women/bags/, checked 2026-11-30)"
+   }
+  ],
+  "shoes": [
+   {
+    "brand": "The Row",
+    "reference_item": "Soft Leather Loafer",
+    "resale_pct": 74,
+    "resale_source": "TRR The Row shoes: only 2 listings with est. retail (Davis loafer 53%, Mary Jane flat 95%), asking prices. https://www.therealreal.com/designers/the-row/women/shoes",
+    "resale_level": "brand",
+    "resale_score": 7.4,
+    "demand_evidence": "The Row in Lyst top 20 brands every quarter: #7 Q4-25, #11 Q1-26, #12 Q2-26, #14 Q3-26; named in TRR 2026 top-ten most-searched brands. Dune sandal demand +130% H1 2025 (Lyst).",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://fashionunited.com/news/fashion/2025-trends-according-to-lyst-miu-miu-reigns-labubu-charms-flip-flops-pop/2025121969734"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "Soft Loafers on WWW best loafers (updated Oct 2025); Canal loafers on two WWW lists; Mary Janes on WWW iconic flats; Dune on WWW iconic shoes.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/best-loafers-for-women",
+     "https://whowhatwear.com/best-designer-loafers",
+     "https://whowhatwear.com/fashion/shoes/designer-flat-shoes",
+     "https://www.whowhatwear.com/fashion/shoes/most-iconic-shoes"
+    ],
+    "icon_score": 6,
+    "score": 7.3,
+    "score_if_resale_floor": 7.3,
+    "confidence": "low",
+    "notes": "Resale sample n=2; treat 74% as indicative only."
+   },
+   {
+    "brand": "Loro Piana",
+    "reference_item": "Summer Charms Walk Loafer, suede",
+    "resale_pct": 67,
+    "resale_source": "TRR: two Summer Charms Walk loafers asking $596 and $846 vs $1,085 est. retail (55%, 78%). https://www.therealreal.com/designers/loro-piana/women/shoes",
+    "resale_level": "item",
+    "resale_score": 6.7,
+    "demand_evidence": "5 of the first 20 LP shoe listings on TRR are Summer Walk/Charms (supply, not demand); LP not in Lyst top 20.",
+    "demand_sources": [
+     "https://www.therealreal.com/designers/loro-piana/women/shoes",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "LP Rebecca flats (not Summer Walk) on WWW iconic designer flats (2024).",
+    "icon_sources": [
+     "https://whowhatwear.com/fashion/shoes/designer-flat-shoes"
+    ],
+    "icon_score": 4,
+    "score": 5.6,
+    "score_if_resale_floor": 5.6,
+    "confidence": "low",
+    "notes": "n=2 asking prices."
+   },
+   {
+    "brand": "Prada",
+    "reference_item": "Monolith brushed leather loafers",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Prada #1 Lyst Q3-26 (+5), #6 Q2-26, #7 Q1-26, #5 Q4-25.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "Prada brushed leather loafers on WWW designer loafers (2024) and WWW best loafers (2025); unclear whether Monolith.",
+    "icon_sources": [
+     "https://whowhatwear.com/best-designer-loafers",
+     "https://www.whowhatwear.com/best-loafers-for-women"
+    ],
+    "icon_score": 5,
+    "score": 6.9,
+    "score_if_resale_floor": 4.7,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Gucci",
+    "reference_item": "Horsebit 1953 leather loafers",
+    "resale_pct": 80,
+    "resale_source": "TRR via Footwear News, cited by WWW (2017-2019): Gucci loafers resell for 'up to 80%' of retail.",
+    "resale_level": "item",
+    "resale_score": 8.0,
+    "demand_evidence": "Gucci #4-5 Lyst 2026; Gucci traffic +106% after Demna appointment.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://fashionunited.com/news/fashion/2025-trends-according-to-lyst-miu-miu-reigns-labubu-charms-flip-flops-pop/2025121969734"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "Jordaan on WWW best loafers and WWW iconic flats; Horsebit-detailed loafers on WWW designer loafers.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/best-loafers-for-women",
+     "https://whowhatwear.com/fashion/shoes/designer-flat-shoes",
+     "https://whowhatwear.com/best-designer-loafers"
+    ],
+    "icon_score": 8,
+    "score": 8.0,
+    "score_if_resale_floor": 8.0,
+    "confidence": "low",
+    "notes": "Resale figure is an 'up to' ceiling and 6+ years old; likely overstates today's average."
+   },
+   {
+    "brand": "Gianvito Rossi",
+    "reference_item": "Gianvito 105 leather pumps",
+    "resale_pct": 25,
+    "resale_source": "TRR Gianvito Rossi shoes, 12 listings with est. retail: 8-64%, median ~25% (asking). https://www.therealreal.com/designers/gianvito-rossi/women/shoes",
+    "resale_level": "brand",
+    "resale_score": 2.0,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Gianvito Plexi pump (not 105) on TRR top 20 investment heels (2024).",
+    "icon_sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+    ],
+    "icon_score": 4,
+    "score": 3.1,
+    "score_if_resale_floor": 3.1,
+    "confidence": "medium",
+    "notes": ""
+   },
+   {
+    "brand": "Christian Louboutin",
+    "reference_item": "So Kate 120 patent pumps",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "So Kate #2 on TRR top 20 investment heels (2024) and #1 on WWW 'most iconic shoes' (Sep 2025).",
+    "icon_sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+     "https://www.whowhatwear.com/fashion/shoes/most-iconic-shoes"
+    ],
+    "icon_score": 9,
+    "score": 6.5,
+    "score_if_resale_floor": 4.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Church's",
+    "reference_item": "Pembrey W loafer",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Hermès",
+    "reference_item": "Paris loafer (goatskin)",
+    "resale_pct": 50,
+    "resale_source": "Fashionphile sold excellent-condition pair at $725 vs ~$1,450 retail (one sale).",
+    "resale_level": "item",
+    "resale_score": 5.0,
+    "demand_evidence": "Hermès Oran #1 most-shopped shoe (Fashionphile 2026); Hermès not in Lyst top 20 (Hermès Men search +165% after Wales Bonner, Lyst 2025).",
+    "demand_sources": [
+     "https://www.fashionphile.com/blogs/academy/2026-resale-report",
+     "https://fashionunited.com/news/fashion/2025-trends-according-to-lyst-miu-miu-reigns-labubu-charms-flip-flops-pop/2025121969734"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "Paris loafer not on lists; Oran is the listed Hermès shoe icon.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/shoes/most-iconic-shoes"
+    ],
+    "icon_score": 3,
+    "score": 5.3,
+    "score_if_resale_floor": 5.3,
+    "confidence": "low",
+    "notes": "n=1."
+   },
+   {
+    "brand": "Manolo Blahnik",
+    "reference_item": "BB 70 pump",
+    "resale_pct": 32,
+    "resale_source": "TRR Manolo shoes, 10 listings with est. retail: 13-65%, median ~32% (asking). https://www.therealreal.com/designers/manolo-blahnik/women/shoes",
+    "resale_level": "brand",
+    "resale_score": 2.93,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Hangisi (not BB) on TRR investment heels and WWW iconic shoes.",
+    "icon_sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+     "https://www.whowhatwear.com/fashion/shoes/most-iconic-shoes"
+    ],
+    "icon_score": 4,
+    "score": 3.9,
+    "score_if_resale_floor": 3.9,
+    "confidence": "medium",
+    "notes": ""
+   },
+   {
+    "brand": "Ferragamo",
+    "reference_item": "Varina leather ballet flat",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Ferragamo Vara pump (not Varina) on TRR investment heels.",
+    "icon_sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+    ],
+    "icon_score": 3,
+    "score": 3.6,
+    "score_if_resale_floor": 2.9,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Jimmy Choo",
+    "reference_item": "Romy 85 pump (suede)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Romy is #1 on TRR top 20 investment heels (2024).",
+    "icon_sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+    ],
+    "icon_score": 6,
+    "score": 4.7,
+    "score_if_resale_floor": 3.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Tod's",
+    "reference_item": "Gommino leather driving shoe",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 3,
+    "score": 3.6,
+    "score_if_resale_floor": 2.9,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Carmina",
+    "reference_item": "Full Strap Penny Loafers 1875",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 2,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 1.6,
+    "score_if_resale_floor": 1.8,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Sarah Flint",
+    "reference_item": "Natalie flat 10mm",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Le Monde Béryl",
+    "reference_item": "Luna Slipper",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "LMB patent loafers (not Luna) on WWW designer loafers.",
+    "icon_sources": [
+     "https://whowhatwear.com/best-designer-loafers"
+    ],
+    "icon_score": 3,
+    "score": 3.6,
+    "score_if_resale_floor": 2.9,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Aeyde",
+    "reference_item": "Aldous loafer",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Aeyde Tom loafer (not Aldous) on WWW designer loafers.",
+    "icon_sources": [
+     "https://whowhatwear.com/best-designer-loafers"
+    ],
+    "icon_score": 3,
+    "score": 3.6,
+    "score_if_resale_floor": 2.9,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Margaux",
+    "reference_item": "The Demi (nappa)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Everlane",
+    "reference_item": "Made in Italy Loafer",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.3,
+    "score_if_resale_floor": 2.1,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Sam Edelman",
+    "reference_item": "Loraine loafer",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 2.9,
+    "score_if_resale_floor": 2.5,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   },
+   {
+    "brand": "Chanel",
+    "reference_item": "Cap-toe ballet flats, lambskin (G02819)",
+    "resale_pct": 81,
+    "resale_source": "Fashionphile used pair $875 vs $1,075 retail.",
+    "resale_level": "item",
+    "resale_score": 8.1,
+    "demand_evidence": "Chanel Ballet Flats #9 hottest product Lyst Q3-26; Chanel #1-2 brand 2026; ballet-flat searches +751% (Fashionphile 2026).",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+    ],
+    "demand_score": 10,
+    "icon_evidence": "Chanel ballet flats on WWW iconic designer flats (2024) and Lyst hottest products; Chanel slingbacks on WWW most iconic shoes.",
+    "icon_sources": [
+     "https://whowhatwear.com/fashion/shoes/designer-flat-shoes",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.whowhatwear.com/fashion/shoes/most-iconic-shoes"
+    ],
+    "icon_score": 9,
+    "score": 8.9,
+    "score_if_resale_floor": 8.9,
+    "confidence": "medium",
+    "notes": "Single listing for resale."
+   },
+   {
+    "brand": "Crockett & Jones",
+    "reference_item": "Lucy penny loafer",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Index top 20 brands Q4-25 to Q3-26; no most-searched/sell-out evidence found in TRR 2026 or Fashionphile 2025/2026 reports.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 2,
+    "icon_evidence": "Reference item not found on fetched editorial best-of/investment lists.",
+    "icon_sources": [],
+    "icon_score": 1,
+    "score": 1.6,
+    "score_if_resale_floor": 1.8,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over demand (35/55) and icon (20/55). score_if_resale_floor shows the result if resale were at the 2/10 floor."
+   }
+  ]
+ }
+}

@@ -1,0 +1,1312 @@
+{
+ "category": "handbags",
+ "checked_date": "2026-11-30",
+ "brands": [
+  {
+   "brand": "Hermès",
+   "line": "Picotin Lock (core leather, freely sold; Birkin/Kelly excluded as allocation-gated)",
+   "reference_item": "Picotin Lock 22 (MM) in Taurillon Clemence",
+   "item_type": "top-handle bucket bag",
+   "price_usd": 4275,
+   "price_source": "https://baguseek.com/hermes/product/us/en/picotin-lock-22-bag-H060991CK10",
+   "price_note": "US MSRP as mirrored from hermes.com US (tracker updated 2026-11-10); hermes.com product pages blocked automated fetch. Checked 2026-11-30.",
+   "made_in": "France (interior heat stamp 'Made in France' per authentication guide)",
+   "maker": "Hermès in-house ateliers",
+   "specs": "Taurillon Clemence (bull-calf, grained, drummed) body; largely unlined interior; leather cord + padlock closure; palladium or gold plated lock; hand saddle-stitched",
+   "spec_sheet": {
+    "composition": "Body 100% Taurillon Clemence calf leather; interior largely unlined (reverse of hide visible)",
+    "recycled_share": "n/a",
+    "fiber_detail": "Taurillon Clemence: full-grain young-bull calf with naturally drummed grain, lightly finished",
+    "mill": "unknown (Hermès owns calf tanneries but does not name the tannery per bag)",
+    "weight_spec": "8.7 x 8.3 x 6.7 in",
+    "made_in": "France (interior stamp)",
+    "construction": "hand saddle stitching (signature Hermès technique); edges painted/finished; leather cord and padlock closure; no lining",
+    "disclosure": 2,
+    "sources": [
+     "https://baguseek.com/hermes/product/us/en/picotin-lock-22-bag-H060991CK10",
+     "https://madisonavenuecouture.com/blogs/news/how-to-identify-an-authentic-hermes-picotin-bag"
+    ]
+   },
+   "criteria": {
+    "Leather": {
+     "score": 4.5,
+     "evidence": "Taurillon Clemence is a thick, full-grain bull calf with natural grain and a light finish. Deduction: several long-time owners report recent Clemence/Togo hides feel thinner and slouch sooner than 2000s-era bags; tannery not named.",
+     "sources": [
+      "https://baguseek.com/hermes/product/us/en/picotin-lock-22-bag-H060991CK10",
+      "https://forum.purseblog.com/threads/h-leathers-getting-thinner.748455/page-5"
+     ]
+    },
+    "Construction": {
+     "score": 4.5,
+     "evidence": "Hand saddle-stitched with even tension and no visible glue; solid padlock hardware; the bag is deliberately unlined, which removes a failure point but leaves the flesh side exposed.",
+     "sources": [
+      "https://madisonavenuecouture.com/blogs/news/how-to-identify-an-authentic-hermes-picotin-bag"
+     ]
+    },
+    "Durability": {
+     "score": 4,
+     "evidence": "Clemence is known on PurseForum for hiding scratches but slouching with age; owners flag floppy corners and thinner side panels on recent bags. Hermès runs a paid repair/spa service and resale listings of 1-year-old bags show only faint hardware scratches.",
+     "sources": [
+      "https://forum.purseblog.com/threads/h-leathers-getting-thinner.748455/page-5",
+      "https://www.fashionphile.com/p/hermes-taurillon-clemence-picotin-lock-22-mm-etoupe-1720092"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 4.5,
+     "evidence": "Authentication guides describe consistently crisp heat stamps, even stitching and cohesive hardware finish; main inconsistency is hide-to-hide variation in thickness and slouch.",
+     "sources": [
+      "https://madisonavenuecouture.com/blogs/news/how-to-identify-an-authentic-hermes-picotin-bag",
+      "https://forum.purseblog.com/threads/h-leathers-getting-thinner.748455/page-5"
+     ]
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "red_team": "Owner reports on PurseForum of thinner Clemence/Togo hides in recent date stamps (undated thread, opinion split). Hermès does not name the tannery per bag. Picotin is unlined, so some of the price is not in materials. No outsourcing evidence found.",
+   "resale_retention_pct": 115,
+   "resale_source": "https://www.fashionphile.com/p/hermes-taurillon-clemence-picotin-lock-22-mm-etoupe-1720092 (2025 Picotin Lock 22 Clemence listed at $4,930 vs $4,275 retail); Rebag Clair 2025 lists Picotin among models above 110% (https://fashionunited.com/news/retail/second-hand-the-row-follows-close-behind-hermes-and-goyard-with-97-percent-retention-rate/2025121169605)",
+   "confidence": "medium",
+   "notes": "Scored the Picotin Lock 22 because Birkin/Kelly are allocation-gated. It is a soft unlined bucket, so it is not strictly 'structured'; Evelyne III 29 ($4,425) is the other open-sale core model. Resale above 100% reflects scarcity, not quality."
+  },
+  {
+   "brand": "Chanel",
+   "line": "Classic",
+   "reference_item": "Classic 11.12 Handbag (Medium Classic Flap), grained calfskin ('caviar')",
+   "item_type": "flap shoulder/top-carry bag",
+   "price_usd": 11300,
+   "price_source": "https://www.purseblog.com/chanel/chanel-price-increase-2025/",
+   "price_note": "US retail after the late-summer 2025 increase (+$500); chanel.com product pages did not return prices to automated fetch. A further 2026 increase is possible and was not verified. Checked 2026-11-30.",
+   "made_in": "unknown (labels read France or Italy depending on production; not verified for current stock)",
+   "maker": "Chanel (in-house and contracted ateliers; not disclosed)",
+   "specs": "Grained 'caviar' calfskin or lambskin, diamond quilting, interlocking CC turn-lock, chain strap with leather interlace; leather interior",
+   "spec_sheet": {
+    "composition": "Shell grained calfskin (caviar) or lambskin; interior leather (not confirmed from brand page)",
+    "recycled_share": "n/a",
+    "fiber_detail": "Caviar = calfskin given a treated pebbled grain; lambskin untreated. Process (embossing/coating) not disclosed.",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "unknown",
+    "construction": "quilted panels over padding, machine stitched; turn-lock and chain hardware plated (gold/silver tone)",
+    "disclosure": 1,
+    "sources": [
+     "https://www.chanel.com/us/fashion/handbags/c/1x1x1x1/classic-handbags/",
+     "https://saclab.com/chanel-caviar-or-lambskin/"
+    ]
+   },
+   "criteria": {
+    "Leather": {
+     "score": 3.5,
+     "evidence": "Brand discloses only 'grained calfskin'; caviar is a treated calf whose finish adds scratch resistance. Tannery and process undisclosed. One former seller says recent leather feels harder and duller.",
+     "sources": [
+      "https://saclab.com/chanel-caviar-or-lambskin/",
+      "https://www.purseblog.com/chanel/chanel-price-increase-2025/"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "evidence": "Quilted, padded machine-stitched construction with plated turn-lock and chain. PurseForum owners report cracked/uneven stitching at a bottom corner on a new caviar flap and gold plating fading within months (Chanel replaced the lock and chain).",
+     "sources": [
+      "https://forum.purseblog.com/threads/quality-getting-worse-probably-no-more-chanel.967553/page-28"
+     ]
+    },
+    "Durability": {
+     "score": 3.5,
+     "evidence": "Caviar is widely reported as the durable choice but still wears at corners, and deep scratches are hard to fix; lambskin scuffs easily. Reports of tarnished rivets on a sub-1-year jumbo.",
+     "sources": [
+      "https://saclab.com/chanel-caviar-or-lambskin/",
+      "https://forum.purseblog.com/threads/quality-getting-worse-probably-no-more-chanel.967553/page-28"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 2.5,
+     "evidence": "Long-running PurseForum threads catalogue new-bag defects (scuffs, loose threads, uneven quilting/puffiness, replacements arriving flawed); Chanel has called some 'normal wear'. Other owners report flawless bags, so consistency is the issue.",
+     "sources": [
+      "https://forum.purseblog.com/threads/quality-getting-worse-probably-no-more-chanel.967553/page-28",
+      "https://forum.purseblog.com/threads/chanel-classic-flap-leather-quality-after-price-increase.1033975"
+     ]
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "red_team": "Price rose again in 2025 (medium flap $10,800 to $11,300) while PurseForum owners report more QC defects; PurseBlog commentary frames this as price rises without quality change. Made-in (France vs Italy) not disclosed on brand page. Caviar finishing process undisclosed; if it is a corrected/embossed grain the Leather cap of 3 would apply.",
+   "resale_retention_pct": 74,
+   "resale_source": "https://saclab.com/chanel-investment-report/ (SACLAB 2025: medium Classic Flap unworn/like-unworn resells about 74% of EU retail); Rebag Clair 2024 brand average 92% (https://www.fashiondive.com/news/rebag-annual-clair-resale-retention-value-report/)",
+   "confidence": "medium",
+   "notes": "Highest price in the set by a wide margin with mid-tier verifiable specs. The caviar gate decision is a judgment call: Chanel describes it only as grained calfskin, so the coated/corrected gate was not fired, but an expert might."
+  },
+  {
+   "brand": "Loro Piana",
+   "line": "Extra Pocket",
+   "reference_item": "Extra Pocket L19 in calfskin",
+   "item_type": "top-handle/crossbody zip pouch bag",
+   "price_usd": 3650,
+   "price_source": "https://us.loropiana.com/en/woman/leather-goods/extra-pocket/extra-pocket-l19-FLW0200_5OAA.html",
+   "price_note": "US full retail for L19 textured nubuck calfskin; other calfskin L19 colors $3,400-$3,900. L27 (larger) price not retrievable. Checked 2026-11-30.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "100% calfskin (textured nubuck calf), leather lining, Sun Gold hardware, two-way zip with charms, 19x12x7 cm, 420 g",
+   "spec_sheet": {
+    "composition": "Shell 100% calfskin; lining leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "textured nubuck calfskin; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "19 x 12 x 7 cm; 420 g",
+    "made_in": "Italy (brand page)",
+    "construction": "two-way zip, snap clasp strap fittings; stitching and edge method undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://us.loropiana.com/en/woman/leather-goods/extra-pocket/extra-pocket-l19-FLW0200_5OAA.html",
+     "https://us.loropiana.com/en/woman/leather-goods/cross-body-and-shoulder-bags/extra-bag-l23-FAQ2126_20ES.html"
+    ]
+   },
+   "criteria": {
+    "Leather": {
+     "score": 4,
+     "evidence": "100% calfskin exterior (nubuck-finished or saddle calf depending on color) with full leather/suede lining, made in Italy. Lightly finished nubuck is unlikely to be corrected grain, but tannery is unnamed.",
+     "sources": [
+      "https://us.loropiana.com/en/woman/leather-goods/extra-pocket/extra-pocket-l19-FLW0200_5OAA.html",
+      "https://www.fashionphile.com/products/loro-piana-linen-calfskin-extra-pocket-l27-light-travertine-1844068"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "evidence": "Full leather lining is a plus, but owners report the strap clasp does not open fully and scrapes the bag loop, and an L27 clasp seized permanently within about two years; US boutique could not repair in-house.",
+     "sources": [
+      "https://forum.purseblog.com/threads/loro-piana-l19-l27-pouches.1061770/page-11"
+     ]
+    },
+    "Durability": {
+     "score": 2.5,
+     "evidence": "Thin wear evidence and mostly negative: scuffing at the strap loops after three uses, a seized clasp, and a resale L27 showing handle creases and exterior surface wear.",
+     "sources": [
+      "https://forum.purseblog.com/threads/loro-piana-l19-l27-pouches.1061770/page-11",
+      "https://www.fashionphile.com/products/loro-piana-linen-calfskin-extra-pocket-l27-light-travertine-1844068"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "evidence": "Long-time buyer says quality has worsened (Aug 2025); hardware fit issues on a new L19. Small sample.",
+     "sources": [
+      "https://forum.purseblog.com/threads/loro-piana-l19-l27-pouches.1061770/page-11"
+     ]
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "red_team": "Rapid price increases reported by owners (Canadian L19 about CAD 3,500 to 4,100 in three months, late 2024 to early 2025). After-sales weakness on clasp failure. No tannery disclosure. Resale appears weak: a used linen-calf L27 sold for $1,850.",
+   "resale_retention_pct": null,
+   "resale_source": "Fashionphile used L27 sold at $1,850 (https://www.fashionphile.com/products/loro-piana-linen-calfskin-extra-pocket-l27-light-travertine-1844068) but matching retail unknown, so no % computed",
+   "confidence": "low",
+   "notes": "Wear evidence comes from one PurseForum thread; treat Durability as provisional. L19 is the core size; L27 is the larger top-handle."
+  },
+  {
+   "brand": "The Row",
+   "line": "Margaux",
+   "reference_item": "Soft Margaux 10 Bag in calfskin",
+   "item_type": "top-handle tote",
+   "price_usd": 3650,
+   "price_source": "https://www.therow.com/products/soft-margaux-10-deep-brown-ans-1",
+   "price_note": "US full retail on therow.com, checked 2026-11-30. Larger Margaux 15 in calfskin is about $6,400+ per Who What Wear.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "100% calfskin matte textured finish, 100% cotton lining, antique-silver hardware with metal feet, belted gussets, 10x7x7.5 in",
+   "spec_sheet": {
+    "composition": "Shell 100% calfskin; lining 100% cotton",
+    "recycled_share": "n/a",
+    "fiber_detail": "matte textured calfskin that darkens to patina (also offered in polished saddle calfskin); tannery not named",
+    "mill": "unknown",
+    "weight_spec": "10 x 7 x 7.5 in",
+    "made_in": "Italy (brand page)",
+    "construction": "metal protective feet, toggle closure, removable strap; edges hand-painted per authentication guidance; stitch method undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.therow.com/products/soft-margaux-10-deep-brown-ans-1",
+     "https://www.whowhatwear.com/fashion/handbags/the-row-margaux-bag-review"
+    ]
+   },
+   "criteria": {
+    "Leather": {
+     "score": 4,
+     "evidence": "100% calfskin with a light, absorbent matte finish that patinates (brand warns it darkens and marks), which indicates minimal coating. Tannery not named.",
+     "sources": [
+      "https://www.therow.com/products/soft-margaux-10-deep-brown-ans-1",
+      "https://www.whowhatwear.com/fashion/handbags/the-row-margaux-bag-review"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "evidence": "Metal feet, belted gussets, cleanly painted edges and solid brushed hardware per a reseller authentication expert; but the lining is cotton, not leather, and stitch method is undisclosed.",
+     "sources": [
+      "https://www.therow.com/products/soft-margaux-10-deep-brown-ans-1",
+      "https://www.whowhatwear.com/fashion/handbags/the-row-margaux-bag-review"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "Only one-day editorial tests and a vague PurseForum owner (unnamed style) saying their Row bags held up for years. Not enough Margaux-specific wear evidence.",
+     "sources": [
+      "https://forum.purseblog.com/threads/the-row-handbag-line.687882/page-31",
+      "https://www.whowhatwear.com/fashion/handbags/the-row-margaux-bag-review"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "evidence": "Editorial and resale reports describe neat even stitching and clean edges; no defect threads found, but evidence is thin.",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/handbags/the-row-margaux-bag-review"
+     ]
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "red_team": "No QC complaint threads found. Cotton lining at this price is a cost save. Maker undisclosed. Resale premium is scarcity-driven (limited drops).",
+   "resale_retention_pct": 107,
+   "resale_source": "Rebag Clair 2025: Margaux Tote 107%, The Row brand handbags 97% (https://fashionunited.com/news/retail/second-hand-the-row-follows-close-behind-hermes-and-goyard-with-97-percent-retention-rate/2025121169605)",
+   "confidence": "medium",
+   "notes": "Leather is soft and patina-prone by design; owners who want pristine should pick grained calf. Durability null for lack of long-term evidence."
+  },
+  {
+   "brand": "Bottega Veneta",
+   "line": "Andiamo",
+   "reference_item": "Medium Andiamo (Intrecciato lambskin)",
+   "item_type": "top-handle tote",
+   "price_usd": 6200,
+   "price_source": "https://www.bottegaveneta.com/en-us/medium-andiamo-fondant-766016VCPP12272.html",
+   "price_note": "US full retail, checked 2026-11-30. Small Andiamo $5,200.",
+   "made_in": "Italy",
+   "maker": "Bottega Veneta (Kering)",
+   "specs": "Intrecciato woven lambskin body, lining 'lambskin bonded Intrecciato', brass-finish knot hardware, magnetic closure, 25x32x11 cm, no base feet",
+   "spec_sheet": {
+    "composition": "Shell lambskin (Intrecciato weave); lining lambskin bonded to the woven body",
+    "recycled_share": "n/a",
+    "fiber_detail": "nappa lambskin strips, woven; not calfskin; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "25 x 32 x 11 cm",
+    "made_in": "Italy (brand page)",
+    "construction": "hand-woven intrecciato strips with lining bonded (glued) behind; brass-finish hardware; no feet; Certificate of Craft repair service",
+    "disclosure": 2,
+    "sources": [
+     "https://www.bottegaveneta.com/en-us/medium-andiamo-fondant-766016VCPP12272.html"
+    ]
+   },
+   "criteria": {
+    "Leather": {
+     "score": 3.5,
+     "evidence": "Soft nappa lambskin, not calf; lovely hand but less abrasion resistant (shoppers find it fragile versus calf). Tannery not named.",
+     "sources": [
+      "https://www.bottegaveneta.com/en-us/medium-andiamo-fondant-766016VCPP12272.html",
+      "https://forum.purseblog.com/threads/all-about-that-andiamo.1059117/page-14"
+     ]
+    },
+    "Construction": {
+     "score": 4,
+     "evidence": "Labor-intensive hand-woven intrecciato, leather lining, solid brass-finish knot. Lining is bonded to the weave and the bag has no base feet, leaving corners exposed.",
+     "sources": [
+      "https://www.bottegaveneta.com/en-us/medium-andiamo-fondant-766016VCPP12272.html",
+      "https://forum.purseblog.com/threads/all-about-that-andiamo.1059117/page-14"
+     ]
+    },
+    "Durability": {
+     "score": 3.5,
+     "evidence": "Owners say intrecciato wears very well even in lambskin and the weave hides marks; large-weave relaxes over time. One consumer complaint reports bottom edges deforming and peeling about four months after purchase (2025).",
+     "sources": [
+      "https://forum.purseblog.com/threads/all-about-that-andiamo.1059117/page-14",
+      "https://www.sikayetvar.com/en/beymen-us/bottega-veneta-small-andiamo-bag-peeling-issue-refund-request"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "evidence": "Generally clean finishing praised; scattered PurseForum threads on bad-quality BV pieces bought in Italy and suede shedding on other models.",
+     "sources": [
+      "https://forum.purseblog.com/threads/bad-quality-bottega-bag-purchased-in-italy.1072958",
+      "https://forum.purseblog.com/threads/all-about-that-andiamo.1059117/page-14"
+     ]
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "red_team": "Andiamo uses lambskin, not calfskin, so it is softer and less abrasion-resistant than the category reference. A 2025 peeling complaint on the base edges. Certificate of Craft is a genuine repair program.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Core model is lambskin; no core calfskin top-handle exists at the same prominence. The weave construction is real craft value, but bonded lining means repairs are harder."
+  },
+  {
+   "brand": "Louis Vuitton",
+   "line": "Capucines (core leather line)",
+   "reference_item": "Capucines MM in Taurillon leather",
+   "item_type": "structured top-handle bag",
+   "price_usd": 7450,
+   "price_source": "https://www.bragmybag.com/louis-vuitton-bag-prices/",
+   "price_note": "US retail per price guide updated 2026-09-27; louisvuitton.com product pages returned specs but no price to automated fetch. Checked 2026-11-30.",
+   "made_in": "Ambiguous: brand page says 'either Made in France, Spain, Italy or in the US'",
+   "maker": "Louis Vuitton workshops (LVMH)",
+   "specs": "Taurillon (bull-calf) grained leather body and trim, smooth cowhide-leather lining, gold-color hardware with four metal feet, 12.2x7.9x4.3 in",
+   "spec_sheet": {
+    "composition": "Shell Taurillon leather with Taurillon trim; lining cowhide leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "Taurillon: full-grain young-bull calf, tight grain, light finish; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "12.2 x 7.9 x 4.3 in",
+    "made_in": "France, Spain, Italy or US (brand does not say which per unit)",
+    "construction": "machine stitched; leather lining; metal base studs; flap side stitching criticized as light for the load",
+    "disclosure": 2,
+    "sources": [
+     "https://us.louisvuitton.com/eng-us/products/capucines-mm-capucines-nvprod5520067v/M25386",
+     "https://us.louisvuitton.com/eng-us/products/capucines-mm-capucines-nvprod5210011v/M24745"
+    ]
+   },
+   "criteria": {
+    "Leather": {
+     "score": 4,
+     "evidence": "Full-grain Taurillon with a light finish that lets the grain show; a leather-goods reviewer found the hide in great condition on an eight-year-old bag. Tannery not named.",
+     "sources": [
+      "https://us.louisvuitton.com/eng-us/products/capucines-mm-capucines-nvprod5210011v/M24745",
+      "https://www.tannerleatherstein.com/blogs/product-brand-reviews/louis-vuittons-capucines-mm-in-taurillon-leather-review"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "evidence": "Full cowhide lining, solid hardware and metal feet. A leather-goods maker reviewing it judged the side stitches holding the heavy flap under-built and suggested saddle stitching there.",
+     "sources": [
+      "https://www.tannerleatherstein.com/blogs/product-brand-reviews/louis-vuittons-capucines-mm-in-taurillon-leather-review",
+      "https://us.louisvuitton.com/eng-us/products/capucines-mm-capucines-nvprod5520067v/M25386"
+     ]
+    },
+    "Durability": {
+     "score": 3.5,
+     "evidence": "One detailed long-term report: an eight-year-old pre-loved Capucines kept its structure and leather condition. No broader forum sample found.",
+     "sources": [
+      "https://www.tannerleatherstein.com/blogs/product-brand-reviews/louis-vuittons-capucines-mm-in-taurillon-leather-review"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "evidence": "Edge paint passed reseller authentication inspection and workmanship described as well done apart from the flap stitching; no defect threads found in this pass.",
+     "sources": [
+      "https://www.tannerleatherstein.com/blogs/product-brand-reviews/louis-vuittons-capucines-mm-in-taurillon-leather-review"
+     ]
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "red_team": "'Made in' ambiguity is explicit: LV lists four possible countries including the US for the same reference. Reviewer estimated a comparable custom bag at a small fraction of retail. LV raised a US bag price after 2025 tariffs (Bloomberg, Apr 2025). LV's best-known bags (Speedy, Neverfull) are coated canvas; this score applies only to the leather Capucines.",
+   "resale_retention_pct": 88,
+   "resale_source": "Rebag Clair 2024 brand-level LV average 88% (https://www.fashiondive.com/news/rebag-annual-clair-resale-retention-value-report/); Capucines-specific figure not found",
+   "confidence": "medium",
+   "notes": "Core leather model exists (Capucines), so no canvas gate. Coated-canvas monogram models would cap Leather at 2.5."
+  },
+  {
+   "brand": "Gucci",
+   "line": "Gucci Bamboo 1947",
+   "reference_item": "Gucci Bamboo 1947 Medium top-handle bag (calf leather)",
+   "item_type": "structured top-handle bag",
+   "price_usd": 5850,
+   "price_source": "https://www.mytheresa.com/us/en/women/gucci-gucci-bamboo-1947-medium-top-handle-bag-black-p01151157",
+   "price_note": "Mytheresa US price incl. duties; gucci.com blocked automated fetch. Small size $4,900. Checked 2026-11-30.",
+   "made_in": "Italy",
+   "maker": "Gucci (Kering)",
+   "specs": "Calf leather with glossy finish, leather lining, bamboo handle, bamboo turn-lock, 17x23.5-26x6.5 cm",
+   "spec_sheet": {
+    "composition": "Shell calf leather (glossy finish); lining leather",
+    "recycled_share": "n/a",
+    "fiber_detail": "calf leather with glossy surface finish; grain type and tannery not disclosed",
+    "mill": "unknown",
+    "weight_spec": "17 x 23.5-26 x 6.5 cm",
+    "made_in": "Italy (retailer)",
+    "construction": "heat-shaped bamboo handle, turn-lock closure, leather lining; stitch/edge method undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/gucci-gucci-bamboo-1947-medium-top-handle-bag-black-p01151157",
+     "https://www.mytheresa.com/us/en/women/gucci-gucci-bamboo-1947-small-top-handle-bag-brown-p01151158"
+    ]
+   },
+   "criteria": {
+    "Leather": {
+     "score": 3.5,
+     "evidence": "Calf leather with a glossy finish; a long-time PurseForum owner describes it as neither natural full-grain nor heavily pressed, varying by batch. Finish level suggests a surface coat; tannery unknown.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/gucci-gucci-bamboo-1947-medium-top-handle-bag-black-p01151157",
+      "https://forum.purseblog.com/threads/gucci-bamboo-top-handle-club-1947-till-now.592003/page-121"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "evidence": "Full leather lining, Italian made, heat-bent bamboo handle and turn-lock. No teardown or stitch detail available.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/gucci-gucci-bamboo-1947-medium-top-handle-bag-black-p01151157"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "Only anecdotal vintage examples stretched from overloading; no recent multi-month wear reports found.",
+     "sources": [
+      "https://forum.purseblog.com/threads/gucci-bamboo-top-handle-club-1947-till-now.592003/page-121"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC evidence found either way for the current 1947.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "red_team": "No specific decline evidence found for the 1947 in this pass. Gucci's best-known lines (GG Supreme) are coated canvas; this score applies only to the all-leather 1947. Leather finish appears coated-glossy; if confirmed corrected grain, Leather would cap at 3.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Scored but thin: Durability and Finishing null. Gucci's mainstream Horsebit 1955/Ophidia are mostly GG coated canvas and would trigger the 2.5 canvas gate."
+  },
+  {
+   "brand": "Saint Laurent",
+   "line": "Sac de Jour",
+   "reference_item": "Sac de Jour Small in supple grained calfskin",
+   "item_type": "structured top-handle tote",
+   "price_usd": 3800,
+   "price_source": "https://www.bloomingdales.com/shop/product/saint-laurent-sac-de-jour-supple-small-handbag?ID=5031513",
+   "price_note": "Bloomingdale's US full retail; smooth calfskin Small is $3,600 at Mytheresa US incl. duties. ysl.com blocked automated fetch. Checked 2026-11-30.",
+   "made_in": "Italy",
+   "maker": "Saint Laurent (Kering)",
+   "specs": "Grained calfskin (label 95% calfskin 5% metal), suede lining, five metal feet, zip divider pocket, padlock, 12.5x6.1x10 in",
+   "spec_sheet": {
+    "composition": "Shell 95% calfskin 5% metal (hardware counted); lining suede (grained version) or leather (smooth version)",
+    "recycled_share": "n/a",
+    "fiber_detail": "supple grained calfskin or polished smooth calfskin; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "12.5 x 6.1 x 10 in",
+    "made_in": "Italy (retailers)",
+    "construction": "structured bellows body, five metal feet, padlock and key, suede lining",
+    "disclosure": 2,
+    "sources": [
+     "https://www.bloomingdales.com/shop/product/saint-laurent-sac-de-jour-supple-small-handbag?ID=5031513",
+     "https://www.mytheresa.com/us/en/women/saint-laurent-leather-tote-bag-black-p00822880"
+    ]
+   },
+   "criteria": {
+    "Leather": {
+     "score": 3.5,
+     "evidence": "Calfskin disclosed; grained version praised by owners as durable while the polished smooth version is said to wear poorly. Grain process and tannery undisclosed.",
+     "sources": [
+      "https://www.bloomingdales.com/shop/product/saint-laurent-sac-de-jour-supple-small-handbag?ID=5031513",
+      "https://forum.purseblog.com/threads/saint-laurent-sac-de-jour.814302/page-178"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "evidence": "Suede or leather lining, five metal feet, internal zip divider, Italian made. Stitch/edge method undisclosed.",
+     "sources": [
+      "https://www.bloomingdales.com/shop/product/saint-laurent-sac-de-jour-supple-small-handbag?ID=5031513",
+      "https://www.mytheresa.com/us/en/women/saint-laurent-leather-tote-bag-black-p00822880"
+     ]
+    },
+    "Durability": {
+     "score": 3,
+     "evidence": "PurseForum owners: smooth leather does not wear well (one paid about $120 for professional treatment); pebbled is very durable; resale bags often show bent handles and owners wrap handles to protect them.",
+     "sources": [
+      "https://forum.purseblog.com/threads/saint-laurent-sac-de-jour.814302/page-178"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No specific QC evidence found in this pass.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "red_team": "Smooth-leather wear complaints; handle deformation common on resale. No outsourcing evidence found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Choose grained over smooth: owner consensus is that smooth Sac de Jour scuffs and does not recover well."
+  },
+  {
+   "brand": "Celine",
+   "line": "Le 16",
+   "reference_item": "Small 16 Bag in satinated calfskin",
+   "item_type": "structured top-handle bag",
+   "price_usd": 4700,
+   "price_source": "https://forum.purseblog.com/threads/celine-price-increase.646516/page-49",
+   "price_note": "Owner-reported US price after the latest increase (undated post); celine.com 16 pages disallow automated fetch and the Medium 16 is listed as no longer available at 24S. Low-confidence price. Checked 2026-11-30.",
+   "made_in": "Italy",
+   "maker": "Celine (LVMH)",
+   "specs": "100% calfskin (satinated finish), 100% lambskin lining, gold turn-lock, numbered pieces (spec from Medium 16 at 24S)",
+   "spec_sheet": {
+    "composition": "Shell 100% calf leather; lining 100% lambskin",
+    "recycled_share": "n/a",
+    "fiber_detail": "satinated (smooth, lightly sheened) calfskin; brand notes natural marks/veins; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "Italy (24S listing)",
+    "construction": "turn-lock flap, leather lining, top handle with strap clips; stitch/edge method undisclosed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.24s.com/en-us/medium-16-bag-insatiny-calfskin-leather-celine_CELSEQKE"
+    ]
+   },
+   "criteria": {
+    "Leather": {
+     "score": 4,
+     "evidence": "100% calf with a satin finish that shows natural veins and marks, indicating limited surface correction; owners call it buttery soft. Tannery not named.",
+     "sources": [
+      "https://www.24s.com/en-us/medium-16-bag-insatiny-calfskin-leather-celine_CELSEQKE",
+      "https://forum.purseblog.com/threads/celine-le-16-bag-by-hedi-slimane.997668/page-16"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "evidence": "Full lambskin lining and Italian manufacture; turn-lock scratches against hardware within two uses and strap lobster clasp can detach. Repairs go to Paris and take months.",
+     "sources": [
+      "https://www.24s.com/en-us/medium-16-bag-insatiny-calfskin-leather-celine_CELSEQKE",
+      "https://forum.purseblog.com/threads/celine-le-16-bag-by-hedi-slimane.997668/page-16",
+      "https://forum.purseblog.com/threads/opinions-on-the-celine-16.1042648/page-2"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "Only short-ownership reports (hardware scratches, leather unharmed by a fall). No multi-year wear evidence found.",
+     "sources": [
+      "https://forum.purseblog.com/threads/celine-le-16-bag-by-hedi-slimane.997668/page-16"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "evidence": "No QC defect threads found for the 16; minor hardware-fit complaints only.",
+     "sources": [
+      "https://forum.purseblog.com/threads/opinions-on-the-celine-16.1042648/page-2"
+     ]
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "red_team": "Repeated US price increases discussed on PurseForum. Slow repair route (Paris). Weak brand-level resale (64%).",
+   "resale_retention_pct": 64,
+   "resale_source": "Rebag Clair 2024 Celine brand-level 64% (https://www.fashiondive.com/news/rebag-annual-clair-resale-retention-value-report/)",
+   "confidence": "low",
+   "notes": "Price is the weakest field here; verify on celine.com before publishing."
+  },
+  {
+   "brand": "Loewe",
+   "line": "Puzzle",
+   "reference_item": "Small Puzzle Edge bag in classic calfskin",
+   "item_type": "top-handle/crossbody bag",
+   "price_usd": 3850,
+   "price_source": "https://www.loewe.com/usa/en/women/bags/puzzle?page=2",
+   "price_note": "US full retail on loewe.com listing, checked 2026-11-30. The original (non-Edge) Small Puzzle in classic calfskin was not on sale in plain colors.",
+   "made_in": "unknown (brand page does not state; Loewe leather goods are generally Spanish-made but not verified here)",
+   "maker": "Loewe (LVMH)",
+   "specs": "Classic calfskin overlapped panels with single stitch lines, herringbone cotton canvas lining, zip closure, detachable strap",
+   "spec_sheet": {
+    "composition": "Shell classic calfskin; lining herringbone cotton canvas",
+    "recycled_share": "n/a",
+    "fiber_detail": "smooth classic calf; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "unknown",
+    "construction": "geometric overlapped panels joined by single stitch lines; painted edges; zip closure",
+    "disclosure": 1,
+    "sources": [
+     "https://www.loewe.com/usa/en/women/bags/puzzle/small-puzzle-edge-bag-in-classic-calfskin/A510P60X41-1100.html"
+    ]
+   },
+   "criteria": {
+    "Leather": {
+     "score": 4,
+     "evidence": "Smooth classic calfskin that softens with use; an owner of 15 months reports zero corner wear. Tannery not named.",
+     "sources": [
+      "https://www.loewe.com/usa/en/women/bags/puzzle/small-puzzle-edge-bag-in-classic-calfskin/A510P60X41-1100.html",
+      "https://forum.purseblog.com/threads/how-is-your-loewe-holding-up.1040714/page-3"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "evidence": "Complex many-panel construction with many edges to finish, but lining is cotton canvas rather than leather; owner reports lining shows dirt.",
+     "sources": [
+      "https://www.loewe.com/usa/en/women/bags/puzzle/small-puzzle-edge-bag-in-classic-calfskin/A510P60X41-1100.html",
+      "https://forum.purseblog.com/threads/how-is-your-loewe-holding-up.1040714/page-3"
+     ]
+    },
+    "Durability": {
+     "score": 4,
+     "evidence": "Owner using a Medium Puzzle twice weekly for 15 months: no corner wear, no edge glazing issues, no hardware scratches; leather softened and handle shows wear.",
+     "sources": [
+      "https://forum.purseblog.com/threads/how-is-your-loewe-holding-up.1040714/page-3"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "evidence": "No QC threads found; edges reported holding. Limited sample.",
+     "sources": [
+      "https://forum.purseblog.com/threads/how-is-your-loewe-holding-up.1040714/page-3"
+     ]
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "red_team": "Made-in not stated on product page. Canvas lining. No decline reports found in this pass.",
+   "resale_retention_pct": 93,
+   "resale_source": "Rebag Clair 2024: Loewe Puzzle 93% (https://www.fashiondive.com/news/rebag-annual-clair-resale-retention-value-report/)",
+   "confidence": "medium",
+   "notes": "Strong value at $3,850 relative to peers if the calf quality holds; durability evidence is one detailed owner."
+  },
+  {
+   "brand": "Prada",
+   "line": "Prada Galleria",
+   "reference_item": "Prada Galleria Medium Saffiano leather bag (1BA457)",
+   "item_type": "structured top-handle bag",
+   "price_usd": 4500,
+   "price_source": "https://www.prada.com/us/en/p/prada-galleria-medium-saffiano-leather-bag/1BA457_NZV_F0002_V_EOM",
+   "price_note": "US full retail on prada.com, checked 2026-11-30. Non-Saffiano medium leather Galleria is $5,000.",
+   "made_in": "not disclosed ('Imported' on US page)",
+   "maker": "Prada",
+   "specs": "Saffiano calfskin (cross-hatch pressed, wax-finished), logo nylon lining, metal triangle logo, detachable strap",
+   "spec_sheet": {
+    "composition": "Shell calfskin, Saffiano finish; lining logo nylon",
+    "recycled_share": "n/a",
+    "fiber_detail": "Saffiano: calfskin with a machine-pressed cross-hatch grain and surface finish (corrected/coated by definition)",
+    "mill": "unknown",
+    "weight_spec": "14 x 30 x 10.5 cm",
+    "made_in": "'Imported' only",
+    "construction": "structured, machine stitched, painted edges, metal hardware; Lifetime Repair with digital certificate",
+    "disclosure": 1,
+    "sources": [
+     "https://www.prada.com/us/en/p/prada-galleria-medium-saffiano-leather-bag/1BA457_NZV_F0002_V_EOM"
+    ]
+   },
+   "criteria": {
+    "Leather": {
+     "score": 3,
+     "evidence": "Saffiano is a pressed, finished calf: scratch resistant but a corrected/coated grain; owners say it feels plastic-like and older vitello/daino Prada aged better.",
+     "sources": [
+      "https://www.prada.com/us/en/p/prada-galleria-medium-saffiano-leather-bag/1BA457_NZV_F0002_V_EOM",
+      "https://forum.purseblog.com/threads/prada-saffiano-leather-peeling-in-3-weeks.940523/"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "evidence": "Standard machine construction with nylon lining at $4,500; offset by Prada Lifetime Repair eligibility.",
+     "sources": [
+      "https://www.prada.com/us/en/p/prada-galleria-medium-saffiano-leather-bag/1BA457_NZV_F0002_V_EOM"
+     ]
+    },
+    "Durability": {
+     "score": 3,
+     "evidence": "Mixed: Saffiano resists scratches, but owners report corner/edge peeling within a year on newer pieces while decade-old items look fine.",
+     "sources": [
+      "https://forum.purseblog.com/threads/prada-saffiano-leather-peeling-in-3-weeks.940523/"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "evidence": "Recurring complaints that newer Saffiano quality is below older production.",
+     "sources": [
+      "https://forum.purseblog.com/threads/prada-saffiano-leather-peeling-in-3-weeks.940523/"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Handbags: coated or corrected-grain leather -> Leather max 3 (Saffiano)"
+   ],
+   "insufficient_evidence": false,
+   "red_team": "Country of origin not stated on US product page ('Imported'). Edge/corner peeling reports on recent Saffiano. Nylon lining.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Lifetime Repair program is a genuine plus not captured by the leather score."
+  },
+  {
+   "brand": "Métier",
+   "line": "Incognito",
+   "reference_item": "Incognito 36 leather tote (smooth calfskin)",
+   "item_type": "top-handle tote",
+   "price_usd": 2950,
+   "price_source": "https://www.net-a-porter.com/en-us/shop/product/metier/bags/tote-bags/incognito-36-leather-tote/1647597336411400",
+   "price_note": "Net-a-Porter US full retail (sold out at check). Brand site prices in GBP (Incognito 30 smooth calfskin £2,120). Checked 2026-11-30.",
+   "made_in": "Italy (handcrafted in Italy per Who What Wear; brand page states Italian leather but not assembly country)",
+   "maker": "unknown",
+   "specs": "Italian fine-grain calfskin, matte with light protective coating; leather-lined interior; hand-stitch reinforced handles and stress points; magnetic pockets; top zip",
+   "spec_sheet": {
+    "composition": "Shell calfskin; interior leather in contrasting shade (Who What Wear)",
+    "fiber_detail": "Italian calfskin, fine grain, matte, light protective coating; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "Incognito 30: 30-42 x 25 x 15 cm",
+    "made_in": "Italy (editorial); assembly country not on brand page",
+    "construction": "handles and pressure points reinforced by hand stitching; glazed edges; ring-and-bar strap attachments",
+    "disclosure": 2,
+    "sources": [
+     "https://metier.com/products/incognito-30-smooth-calfskin-black",
+     "https://whowhatwear.com/best-metier-bags"
+    ],
+    "recycled_share": "n/a"
+   },
+   "criteria": {
+    "Leather": {
+     "score": 4,
+     "evidence": "Italian fine-grain calf with only a light protective coat and leather interior. Tannery not named.",
+     "sources": [
+      "https://metier.com/products/incognito-30-smooth-calfskin-black",
+      "https://whowhatwear.com/best-metier-bags"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "evidence": "Hand-stitch reinforcement at handles and stress points, good glazing and stitching per a new owner; but the same owner found handle ends lifting within weeks and others call the ring-and-bar strap fittings flimsy for the price.",
+     "sources": [
+      "https://metier.com/products/incognito-30-smooth-calfskin-black",
+      "https://forum.purseblog.com/threads/yvonne-kone-and-metier-london-items.1050633/page-2"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "Only first-weeks owner reports; long-term wear unproven.",
+     "sources": [
+      "https://forum.purseblog.com/threads/yvonne-kone-and-metier-london-items.1050633/page-2"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "evidence": "Glazing and stitching praised, but handle-end lifting reported early.",
+     "sources": [
+      "https://forum.purseblog.com/threads/yvonne-kone-and-metier-london-items.1050633/page-2"
+     ]
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "red_team": "Assembly country not stated on brand product page. Early handle-end lifting report. No outsourcing evidence found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Durability null. Permanent Style has covered the brand but the page could not be fetched."
+  },
+  {
+   "brand": "Mark Cross",
+   "line": "Grace",
+   "reference_item": "Grace 21 (Grace Box) in smooth calf",
+   "item_type": "structured top-handle box bag",
+   "price_usd": 2990,
+   "price_source": "https://airmail.news/shop/products/mark-cross-grace-21-in-black",
+   "price_note": "US retail at Airmail (authorized stockist). Brand site Grace 18 smooth calf $2,690 (https://www.markcross.com/products/grace-box-dover-box-black). Checked 2026-11-30.",
+   "made_in": "Italy",
+   "maker": "Mark Cross artisans in Italy (workshop not named)",
+   "specs": "100% smooth calfskin, brushed gold-plated brass push-lock, Grace lock and key, four brass feet; cut, stitched and finished by hand in Italy",
+   "spec_sheet": {
+    "composition": "Shell 100% smooth calfskin; lining not stated",
+    "fiber_detail": "smooth calf; tannery not named (also sold in Saffiano)",
+    "mill": "unknown",
+    "weight_spec": "Grace 18: 18.5 x 14 x 9.4 cm",
+    "made_in": "Italy (brand page)",
+    "construction": "cut, stitched and finished by hand (brand claim); gold-plated brass hardware; brass feet",
+    "disclosure": 2,
+    "sources": [
+     "https://www.markcross.com/products/grace-box-dover-box-black",
+     "https://airmail.news/shop/products/mark-cross-grace-21-in-black"
+    ],
+    "recycled_share": "n/a"
+   },
+   "criteria": {
+    "Leather": {
+     "score": 4,
+     "evidence": "100% smooth calfskin, Italian made. Tannery not named. Avoid the Saffiano version, which would trigger the coated-grain cap.",
+     "sources": [
+      "https://www.markcross.com/products/grace-box-dover-box-black"
+     ]
+    },
+    "Construction": {
+     "score": 4,
+     "evidence": "Brand states hand cutting, stitching and finishing; solid gold-plated brass lock and feet; rigid box frame. One owner reports the bag survived being sat on by a 100 kg adult without dent or scratch.",
+     "sources": [
+      "https://www.markcross.com/products/grace-box-dover-box-black",
+      "https://forum.purseblog.com/threads/mark-cross-oldest-american-luxury-brand.1039732/page-7"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "Only one anecdote (sat-on test). No multi-year wear reports.",
+     "sources": [
+      "https://forum.purseblog.com/threads/mark-cross-oldest-american-luxury-brand.1039732/page-7"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC evidence found.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "red_team": "Hand-made claim is brand copy, not independently verified. Lining material not disclosed. Brand frequently appears at sample sales (pricing pressure).",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Strong spec sheet for the price; evidence base is thin."
+  },
+  {
+   "brand": "Mansur Gavriel",
+   "line": "Tote (vegetable tanned)",
+   "reference_item": "Small Tote in vegetable-tanned leather",
+   "item_type": "unstructured tote",
+   "price_usd": 525,
+   "price_source": "https://www.yoogiscloset.com/mansur-gavriel-black-flamma-vegetable-tanned-leather-small-tote-bag.html",
+   "price_note": "Retail as recorded by Yoogi's Closet resale listing; brand page shows waitlist with no price. Low-confidence price, may be dated. Checked 2026-11-30.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "100% Italian vegetable-tanned leather exterior, contrast matte-coated ('patent') leather interior, unlined, glazed edges, detachable pouch, fits 13-inch laptop",
+   "spec_sheet": {
+    "composition": "Shell 100% Italian vegetable-tanned leather; interior side finished with contrast matte patent coating; no fabric lining",
+    "fiber_detail": "veg-tan cowhide/calf, uncoated exterior on standard colors (some 'coated' variants exist); tannery not named",
+    "mill": "unknown",
+    "weight_spec": "42/32 x 23 x 10.8 cm; about 1.2 lb",
+    "made_in": "Italy (brand page)",
+    "construction": "single-layer leather, glazed edges, stitched handles",
+    "disclosure": 2,
+    "sources": [
+     "https://mansurgavriel.com/products/black-small-tote-flamma",
+     "https://www.yoogiscloset.com/mansur-gavriel-black-flamma-vegetable-tanned-leather-small-tote-bag.html"
+    ],
+    "recycled_share": "n/a"
+   },
+   "criteria": {
+    "Leather": {
+     "score": 4,
+     "evidence": "Italian vegetable-tanned leather, uncoated exterior that patinas; owners note it starts stiff but is resilient (water spots dry out). Tannery unnamed.",
+     "sources": [
+      "https://mansurgavriel.com/products/black-small-tote-flamma",
+      "https://forum.purseblog.com/threads/mansur-gavriel-feels-like-cardboard.1069319"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "evidence": "Simple unlined single-layer build with glazed edges and a coated interior face; resale bag shows hairline cracks in the edge glazing at the handle bases.",
+     "sources": [
+      "https://www.yoogiscloset.com/mansur-gavriel-black-flamma-vegetable-tanned-leather-small-tote-bag.html"
+     ]
+    },
+    "Durability": {
+     "score": 3,
+     "evidence": "Veg-tan scratches and goes splotchy in rain for some owners but scratches blend with use; glazing cracks at handle bases and corner wear on a like-new resale example.",
+     "sources": [
+      "https://forum.purseblog.com/threads/coated-leather-bucket-bag-what-does-this-mean.946318/page-2",
+      "https://www.yoogiscloset.com/mansur-gavriel-black-flamma-vegetable-tanned-leather-small-tote-bag.html"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "Mixed anecdotes (stiff 'cardboard' feel on a sale piece) but no systematic QC evidence.",
+     "sources": [
+      "https://forum.purseblog.com/threads/mansur-gavriel-feels-like-cardboard.1069319"
+     ]
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "red_team": "Some colorways are coated (appear painted, no patina); check variant. Brand heavily discounts (65% sale banners), so full retail is rarely paid.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Good honest leather at a contemporary price; edge glazing is the weak point."
+  },
+  {
+   "brand": "Strathberry",
+   "line": "Midi Tote",
+   "reference_item": "The Strathberry Midi Tote (smooth calf)",
+   "item_type": "structured top-handle tote",
+   "price_usd": 875,
+   "price_source": "https://us.strathberry.com/collections/sale/products/the-strathberry-midi-tote-black",
+   "price_note": "US full retail $875 (on 30% promotion at check). Checked 2026-11-30.",
+   "made_in": "Spain (handmade); leather made in Italy",
+   "maker": "unknown Spanish workshop",
+   "specs": "100% smooth calf leather (Italian), soft fibre lining, painted edges, gold feet, Music Bar closure, 29.5x24x12.5 cm, 0.8 kg",
+   "spec_sheet": {
+    "composition": "Shell 100% calf leather; lining soft fibre (textile)",
+    "fiber_detail": "smooth calf, Italian tannery not named",
+    "mill": "unknown (Italian)",
+    "weight_spec": "29.5 x 24 x 12.5 cm; 0.8 kg",
+    "made_in": "Spain (brand page)",
+    "construction": "edge-painted, metal feet, zip pocket; brand claims 20+ hours of handwork",
+    "disclosure": 3,
+    "sources": [
+     "https://us.strathberry.com/collections/sale/products/the-strathberry-midi-tote-black"
+    ],
+    "recycled_share": "n/a"
+   },
+   "criteria": {
+    "Leather": {
+     "score": 3.5,
+     "evidence": "100% Italian calf, smooth finish; tannery and finish level not stated. Disclosure of leather origin and assembly is better than most luxury houses.",
+     "sources": [
+      "https://us.strathberry.com/collections/sale/products/the-strathberry-midi-tote-black"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "evidence": "Painted edges, metal feet, structured body; Tanner Leatherstein's deconstruction (as republished by the brand) judged materials and craft comparable to top luxury houses. Textile lining.",
+     "sources": [
+      "https://us.strathberry.com/collections/sale/products/the-strathberry-midi-tote-black",
+      "https://au.strathberry.com/blogs/house-of-strathberry/our-best-review-yet-from-tanner-leatherstein"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "Only one brief positive owner comment on Mumsnet with no duration. Insufficient.",
+     "sources": [
+      "https://www.mumsnet.com/talk/style_and_beauty/5398348-how-has-your-strathbury-bag-lasted-and-mulburry"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No independent QC evidence found.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "red_team": "The teardown praise is presented on the brand's own blog. Frequent promotions. No decline reports found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Full disclosure (3/3) is unusual and worth crediting in the narrative."
+  },
+  {
+   "brand": "Polène",
+   "line": "Numéro Un",
+   "reference_item": "Numéro Un in textured calfskin",
+   "item_type": "top-handle/shoulder bag",
+   "price_usd": 580,
+   "price_source": "https://eng.polene-paris.com/products/numero-un-bruyere",
+   "price_note": "Price shown on Polène international English store as $580; US store did not load, so USD equivalence assumed. Checked 2026-11-30.",
+   "made_in": "Ubrique, Spain",
+   "maker": "Ubrique leather workshops (not named)",
+   "specs": "Certified Italian full-grain textured calfskin, 100% cotton twill lining, hand-stitched folds, magnetic closure, 32x16.5x23 cm, 925 g",
+   "spec_sheet": {
+    "composition": "Shell full-grain textured calfskin; lining 100% cotton twill",
+    "fiber_detail": "full-grain textured calf from certified European/Italian tanneries; finish weight not stated",
+    "mill": "unknown (certified European tanneries)",
+    "weight_spec": "32 x 16.5 x 23 cm; 925 g",
+    "made_in": "Ubrique, Spain (brand page)",
+    "construction": "folds held by hand stitching; painted/glazed edges; magnetic closure",
+    "disclosure": 2,
+    "sources": [
+     "https://eng.polene-paris.com/products/numero-un-bruyere"
+    ],
+    "recycled_share": "n/a"
+   },
+   "criteria": {
+    "Leather": {
+     "score": 3.5,
+     "evidence": "Brand states full-grain Italian calf; however a leather-goods reviewer found heavy surface finish on another Polène textured cowhide model and called it the lowest grade they had tested. Not proven for the Numéro Un, so no gate fired.",
+     "sources": [
+      "https://eng.polene-paris.com/products/numero-un-bruyere",
+      "https://www.tannerleatherstein.com/post/polene"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "evidence": "Ubrique-made, hand-stitched folds, cotton lining; edge glazing peeling reported on a sibling model (Dix) from first wear.",
+     "sources": [
+      "https://eng.polene-paris.com/products/numero-un-bruyere",
+      "https://forum.purseblog.com/threads/polene-handbags.968366/page-372"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "No Numéro Un-specific long-term wear reports found; sibling-model reports mixed.",
+     "sources": [
+      "https://forum.purseblog.com/threads/polene-handbags.968366/page-372"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 2.5,
+     "evidence": "PurseForum owners report scuffs, loose threads and edge-glazing peeling on new bags, and some say the company denied visible defects; others report few issues across many bags.",
+     "sources": [
+      "https://forum.purseblog.com/threads/polene-handbags.968366/page-372"
+     ]
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "red_team": "Heavy-finish finding on a sibling model suggests 'full-grain textured' may still be substantially coated. QC complaints and pushback on returns.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Exceptional price-to-spec ratio on paper; QC consistency is the risk."
+  },
+  {
+   "brand": "Tory Burch",
+   "line": "Lee Radziwill",
+   "reference_item": "Small Lee Radziwill Double Bag",
+   "item_type": "structured top-handle double bag",
+   "price_usd": 795,
+   "price_source": "https://www.toryburch.com/en-us/handbags/satchels/small-lee-radziwill-double-bag/176635.html",
+   "price_note": "US full retail on toryburch.com, checked 2026-11-30.",
+   "made_in": "not stated on brand page",
+   "maker": "unknown",
+   "specs": "Embossed pebbled leather from an LWG-certified tannery, suede lining, T-lock belt closure, metal feet, 24x29.5x11 cm",
+   "spec_sheet": {
+    "composition": "Shell embossed pebbled leather; lining suede",
+    "fiber_detail": "embossed (pressed) pebble grain = corrected grain; hide type not stated; LWG-certified tannery not named",
+    "mill": "LWG-certified tannery (unnamed)",
+    "weight_spec": "24 x 29.5 x 11 cm",
+    "made_in": "unknown",
+    "construction": "double compartment, metal feet, snap stud, tonal stitching",
+    "disclosure": 1,
+    "sources": [
+     "https://www.toryburch.com/en-us/handbags/satchels/small-lee-radziwill-double-bag/176635.html"
+    ],
+    "recycled_share": "n/a"
+   },
+   "criteria": {
+    "Leather": {
+     "score": 3,
+     "evidence": "Brand discloses embossed pebbled leather: an artificially pressed grain, so corrected-grain by definition. Hide type and tannery unnamed beyond LWG certification.",
+     "sources": [
+      "https://www.toryburch.com/en-us/handbags/satchels/small-lee-radziwill-double-bag/176635.html"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "evidence": "Suede lining, protective metal feet and a rigid double-compartment structure are above typical contemporary spec at this price.",
+     "sources": [
+      "https://www.toryburch.com/en-us/handbags/satchels/small-lee-radziwill-double-bag/176635.html"
+     ]
+    },
+    "Durability": {
+     "score": 4,
+     "evidence": "PurseForum owners: a petite in smooth leather looks brand new after about two years of occasional use; another says it keeps its shape and wears well (larger sizes slouch).",
+     "sources": [
+      "https://forum.purseblog.com/threads/tory-burch-lee-radziwill-petite-double-bag-wear-and-tear.1070721"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC evidence specific to this model found.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Handbags: coated or corrected-grain leather -> Leather max 3 (embossed pebbled)"
+   ],
+   "insufficient_evidence": false,
+   "red_team": "Country of manufacture not on product page. Embossed grain. Durability sample is two light-use owners.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Smooth-leather variants exist and would not trigger the gate; the default black small is embossed."
+  },
+  {
+   "brand": "Coach",
+   "line": "Tabby",
+   "reference_item": "Tabby Shoulder Bag 26 in polished pebble leather",
+   "item_type": "shoulder/top-carry bag",
+   "price_usd": 475,
+   "price_source": "https://www.coach.com/products/tabby-shoulder-bag-26/CH857-B4/BK.html?rrec=true",
+   "price_note": "US full retail on coach.com, checked 2026-11-30. Tabby Top Handle 20 price not shown online (N/A).",
+   "made_in": "not stated on brand page",
+   "maker": "Coach (Tapestry), factory not disclosed",
+   "specs": "Polished pebble leather, fabric lining, brass Signature C hardware, 10.25x6x3.25 in",
+   "spec_sheet": {
+    "composition": "Shell polished pebble leather; lining fabric",
+    "fiber_detail": "pebble-embossed cowhide with polished (finished) surface; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "10.25 x 6 x 3.25 in",
+    "made_in": "unknown",
+    "construction": "machine stitched, painted edges, brass-tone signature hardware; Coach offers paid repair/Restored program",
+    "disclosure": 1,
+    "sources": [
+     "https://www.coach.com/products/tabby-shoulder-bag-26/CH857-B4/BK.html?rrec=true",
+     "https://uk.coach.com/products/tabby-top-handle-20/C0773.html"
+    ],
+    "recycled_share": "n/a"
+   },
+   "criteria": {
+    "Leather": {
+     "score": 3,
+     "evidence": "Polished pebble leather is a pressed and surface-finished cowhide (corrected/coated grain). Durable and resists color transfer, but not top-grain natural calf.",
+     "sources": [
+      "https://www.coach.com/products/tabby-shoulder-bag-26/CH857-B4/BK.html?rrec=true",
+      "https://forum.purseblog.com/threads/coach-tabby-collection.1022077/page-18"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "evidence": "Fabric lining, standard machine construction; owners praise sturdy hardware but some report the clasp coming undone, one sold the bag over it.",
+     "sources": [
+      "https://www.coach.com/products/tabby-shoulder-bag-26/CH857-B4/BK.html?rrec=true",
+      "https://forum.purseblog.com/threads/coach-tabby-collection.1022077/page-18"
+     ]
+    },
+    "Durability": {
+     "score": 3,
+     "evidence": "Tabby 26 owners report no color transfer and sturdy hardware; the softer nappa Tabby 33 drew corner scuffing after a year and peeling complaints, which the pebble version avoids.",
+     "sources": [
+      "https://forum.purseblog.com/threads/coach-tabby-collection.1022077/page-18",
+      "https://www.themarysue.com/coach-tabby-33-quality-issues/"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "evidence": "Clasp-closure inconsistency; otherwise positive finish reports.",
+     "sources": [
+      "https://forum.purseblog.com/threads/coach-tabby-collection.1022077/page-18"
+     ]
+    }
+   },
+   "gates_applied": [
+    "Handbags: coated or corrected-grain leather -> Leather max 3 (polished pebble)"
+   ],
+   "insufficient_evidence": false,
+   "red_team": "Country of origin not disclosed on coach.com. Many Tabby variants use Signature coated canvas, which would cap Leather at 2.5.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Score applies to the all-leather Tabby, not canvas variants."
+  },
+  {
+   "brand": "Cuyana",
+   "line": "Classic",
+   "reference_item": "Classic Structured Leather Tote",
+   "item_type": "tote",
+   "price_usd": 268,
+   "price_source": "https://cuyana.com/products/classic-structured-leather-tote",
+   "price_note": "US full retail on cuyana.com, checked 2026-11-30.",
+   "made_in": "Turkey",
+   "maker": "unknown",
+   "specs": "Italian pebbled leather (LWG certified), contrast microsuede lining, unstructured double handle, 13.25x19.5x6 in, 2.2 lb",
+   "spec_sheet": {
+    "composition": "Shell Italian leather, pebbled texture; lining microsuede (synthetic)",
+    "fiber_detail": "hide type not stated; pebbled texture (natural vs embossed undisclosed); LWG-certified tannery not named",
+    "mill": "LWG-certified Italian tannery (unnamed)",
+    "weight_spec": "13.25 x 19.5 x 6 in; 2.2 lb",
+    "made_in": "Turkey (brand page)",
+    "construction": "unstructured, microsuede lining provides body, interior ties",
+    "disclosure": 2,
+    "sources": [
+     "https://cuyana.com/products/classic-structured-leather-tote"
+    ],
+    "recycled_share": "n/a"
+   },
+   "criteria": {
+    "Leather": {
+     "score": 3.5,
+     "evidence": "Italian LWG-certified leather with pebbled texture; hide type and whether grain is natural or embossed not disclosed.",
+     "sources": [
+      "https://cuyana.com/products/classic-structured-leather-tote"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "evidence": "Simple unstructured tote with synthetic microsuede lining; made in Turkey.",
+     "sources": [
+      "https://cuyana.com/products/classic-structured-leather-tote"
+     ]
+    },
+    "Durability": {
+     "score": 4,
+     "evidence": "A Who What Wear editor's Cuyana Classic Leather Tote (sibling model) looked nearly new outside after five-plus years of travel and daily use, though the interior was worn.",
+     "sources": [
+      "https://www.whowhatwear.com/best-work-tote"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC evidence found.",
+     "sources": []
+    }
+   },
+   "gates_applied": [
+    "Handbags: leather type undisclosed -> Leather max 3.5"
+   ],
+   "insufficient_evidence": false,
+   "red_team": "Made in Turkey despite Italian-leather marketing. Durability evidence is from a sibling model, not the structured tote.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Cheapest bag in the set; evidence supports solid everyday value, not luxury construction."
+  },
+  {
+   "brand": "Longchamp",
+   "line": "Le Foulonné",
+   "reference_item": "Le Foulonné S Handbag",
+   "item_type": "top-handle bag",
+   "price_usd": 780,
+   "price_source": "https://www.longchamp.com/us/en/10328021001.html",
+   "price_note": "US full retail on longchamp.com, checked 2026-11-30. Size S is the core top-handle; Roseau not scored.",
+   "made_in": "not stated (manufactured by SAS Longchamp, Paris)",
+   "maker": "SAS Longchamp",
+   "specs": "Grained cowhide leather, recycled polyester jacquard lining, pale gold hardware, 22x19x12 cm",
+   "spec_sheet": {
+    "composition": "Shell cowhide leather (grained); lining recycled polyester",
+    "recycled_share": "lining 100% recycled polyester; shell n/a",
+    "fiber_detail": "cowhide (not calf), drummed/grained 'foulonné' finish; tannery not named",
+    "mill": "unknown",
+    "weight_spec": "22 x 19 x 12 cm",
+    "made_in": "not stated; brand page names SAS Longchamp Paris as manufacturer",
+    "construction": "machine stitched; no base feet; nickel-over-brass hardware (owner report)",
+    "disclosure": 1,
+    "sources": [
+     "https://www.longchamp.com/us/en/10328021001.html",
+     "https://www.longchamp.com/gb/en/10328021215.html"
+    ]
+   },
+   "criteria": {
+    "Leather": {
+     "score": 3.5,
+     "evidence": "Grained cowhide described as supple and durable; not calf, grain origin and tannery undisclosed.",
+     "sources": [
+      "https://www.longchamp.com/us/en/10328021001.html"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "evidence": "Synthetic lining, no feet; owners rate the stitching very good and rarely fraying; hardware likely plated brass that shows brass with heavy rubbing.",
+     "sources": [
+      "https://www.longchamp.com/gb/en/10328021215.html",
+      "https://forum.purseblog.com/threads/veau-foulonne-le-foulonne.908759/page-8"
+     ]
+    },
+    "Durability": {
+     "score": 3,
+     "evidence": "Owner of over a year: slouches but holds form; corners wear first because there are no feet (also seen on used examples); hardware tarnishes slightly over a decade.",
+     "sources": [
+      "https://forum.purseblog.com/threads/veau-foulonne-le-foulonne.908759/page-8"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC evidence found.",
+     "sources": []
+    }
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "red_team": "Product page names a Paris company as manufacturer but omits country of manufacture (made-in ambiguity). Recycled polyester lining.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Honest mid-market leather bag; the wear points are corners and lining."
+  }
+ ],
+ "suggested_additions": [
+  {
+   "brand": "Valextra",
+   "why": "Iside top-handle is a benchmark for calf quality and edge work in the $4-5k bracket; fills the gap between Mark Cross and Hermès."
+  },
+  {
+   "brand": "Delvaux",
+   "why": "Brillant is a core structured calf top-handle with strong craft reputation and in-house Belgian ateliers."
+  },
+  {
+   "brand": "Launer",
+   "why": "Traviata is hand-made in England with full disclosure; PurseForum shoppers cross-shop it against the Mark Cross Grace."
+  },
+  {
+   "brand": "Goyard",
+   "why": "Top Rebag resale retention (123% in 2025) but coated canvas body; useful as a canvas-gate control case."
+  },
+  {
+   "brand": "Khaite",
+   "why": "Fast-growing quiet-luxury competitor to The Row; PurseForum has a dedicated quality thread."
+  }
+ ]
+}

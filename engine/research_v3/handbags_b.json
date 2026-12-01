@@ -1,0 +1,3960 @@
+{
+ "category": "handbags",
+ "job": "handbags_b",
+ "checked_date": "2026-12-01",
+ "method_note": "Piece 1 is the locked reference bag copied with its existing criteria scores. Added pieces scored on Leather 35, Construction 30, Durability 20, Finishing and consistency 15. Raw scores and n recorded; no shrinkage applied here. Brand-copy-only construction capped at 3.5; mostly coated-canvas main material caps Leather at 3; tannery disclosure never moves a score. Complaints are counted only against the piece they concern. quality_score_0_5 = weighted mean over evidenced criteria; brand mean uses pieces with at least 50% evidenced weight.",
+ "brands": [
+  {
+   "brand": "Saint Laurent",
+   "pieces": [
+    {
+     "name": "Sac de Jour Small in supple grained calfskin",
+     "piece_role": "piece 1 (current locked reference bag, copied unchanged)",
+     "why_core": "The house's long-running structured leather tote (since 2013) and the locked reference; the grained version is the one owners recommend.",
+     "price_usd": 3800,
+     "price_source": "https://www.bloomingdales.com/shop/product/saint-laurent-sac-de-jour-supple-small-handbag?ID=5031513 | Bloomingdale's US full retail; smooth calfskin Small is $3,600 at Mytheresa US incl. duties. ysl.com blocked automated fetch. Checked 2026-11-30.",
+     "spec_sheet": {
+      "composition": "Shell 95% calfskin 5% metal (hardware counted); lining suede (grained version) or leather (smooth version)",
+      "mill": "unknown",
+      "made_in": "Italy (retailers)",
+      "construction": "structured bellows body, five metal feet, padlock and key, suede lining",
+      "disclosure": 2,
+      "sources": [
+       "https://www.bloomingdales.com/shop/product/saint-laurent-sac-de-jour-supple-small-handbag?ID=5031513",
+       "https://www.mytheresa.com/us/en/women/saint-laurent-leather-tote-bag-black-p00822880"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "owner_report/spec as recorded in source file",
+       "evidence": "Calfskin disclosed; grained version praised by owners as durable while the polished smooth version is said to wear poorly. Grain process and tannery undisclosed.",
+       "sources": [
+        "https://www.bloomingdales.com/shop/product/saint-laurent-sac-de-jour-supple-small-handbag?ID=5031513",
+        "https://forum.purseblog.com/threads/saint-laurent-sac-de-jour.814302/page-178"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "owner_report/spec as recorded in source file",
+       "evidence": "Suede or leather lining, five metal feet, internal zip divider, Italian made. Stitch/edge method undisclosed.",
+       "sources": [
+        "https://www.bloomingdales.com/shop/product/saint-laurent-sac-de-jour-supple-small-handbag?ID=5031513",
+        "https://www.mytheresa.com/us/en/women/saint-laurent-leather-tote-bag-black-p00822880"
+       ]
+      },
+      "Durability": {
+       "score": 3,
+       "basis": "owner_report/spec as recorded in source file",
+       "evidence": "PurseForum owners: smooth leather does not wear well (one paid about $120 for professional treatment); pebbled is very durable; resale bags often show bent handles and owners wrap handles to protect them.",
+       "sources": [
+        "https://forum.purseblog.com/threads/saint-laurent-sac-de-jour.814302/page-178"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No specific QC evidence found in this pass.",
+       "sources": []
+      }
+     },
+     "gates_applied": [],
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "25 x 32 x 15 cm",
+      "care": null,
+      "weight_or_warmth": null,
+      "weight": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": "Bloomingdale's lists it (free shipping and returns)",
+      "returns": "Bloomingdale's: free returns (window not stated)",
+      "caveat": "Handles bend out of shape; resale bags often show it and owners wrap handles",
+      "closure_type": "Open top with lock and key",
+      "closure_ease": "Inferred from mechanism, not from owner reports: the top stays open, so daily use needs no unlocking.",
+      "strap_options": "Twin top handles plus detachable shoulder strap (109 cm)",
+      "stands_on_own": "Structured bellows body on five metal feet",
+      "fits_essentials": "Not stated; detachable zip pouch (25 x 32 x 15 cm)",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/saint-laurent-leather-tote-bag-black-p00822880",
+       "https://www.bloomingdales.com/shop/product/saint-laurent-sac-de-jour-supple-small-handbag?ID=5031513",
+       "https://forum.purseblog.com/threads/saint-laurent-sac-de-jour.814302/page-178"
+      ],
+      "guidance_source": "research_v3/guidance_handbags_cashmere.json (copied)"
+     },
+     "sources": [
+      "https://forum.purseblog.com/threads/saint-laurent-sac-de-jour.814302/page-178",
+      "https://www.bloomingdales.com/shop/product/saint-laurent-sac-de-jour-supple-small-handbag?ID=5031513",
+      "https://www.mytheresa.com/us/en/women/saint-laurent-leather-tote-bag-black-p00822880"
+     ],
+     "evidenced_weight_pct": 85,
+     "quality_score_0_5": 3.38,
+     "copied_from": "research/handbags.json",
+     "red_team_source": "Smooth-leather wear complaints; handle deformation common on resale. No outsourcing evidence found.",
+     "topup_note": null
+    },
+    {
+     "name": "Le 5 à 7 Hobo in smooth calfskin (structured hobo; Soft Hobo variant also sold)",
+     "why_core": "Saint Laurent's best-selling leather shoulder bag of the current era, sold in several sizes and leathers every season since its launch; the plain smooth-calf version is what most buyers of the house carry day to day.",
+     "price_usd": 2400,
+     "price_source": "https://www.purseblog.com/reviews/reviewing-my-saint-laurent-le-5-a-7-bag (owner review: launched at $1,690, now $2,400 on the brand site; review date not shown, ysl.com blocked so not re-verified). UK Mini at Mytheresa £1,755 incl. duties (https://www.mytheresa.com/gb/en/women/saint-laurent-le-5-a-7-leather-shoulder-bag-black-p00555132)",
+     "spec_sheet": {
+      "composition": "Calf leather exterior (smooth); suede lining",
+      "mill": "unknown",
+      "made_in": "Italy (Mytheresa)",
+      "construction": "Structured hobo; Cassandre hook closure onto a front tab; internal zip pocket; adjustable buckle strap",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mytheresa.com/gb/en/women/saint-laurent-le-5-a-7-leather-shoulder-bag-black-p00555132",
+       "https://www.purseblog.com/reviews/reviewing-my-saint-laurent-le-5-a-7-bag"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "spec + 1 short-term owner review",
+       "evidence": "Smooth calf with suede lining per Mytheresa; an owner of a few weeks found it soft and supple but expects it to scratch. A reseller care guide notes SL smooth calf shows scuffs and transfer more readily than grained. Tannery and finish undisclosed.",
+       "sources": [
+        "https://www.mytheresa.com/gb/en/women/saint-laurent-le-5-a-7-leather-shoulder-bag-black-p00555132",
+        "https://www.purseblog.com/reviews/reviewing-my-saint-laurent-le-5-a-7-bag",
+        "https://pursemaison.com/blogs/journal/saint-laurent-smooth-calfskin-look-feel-durability-and-care"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec + 1 owner (brand-copy-level cap)",
+       "evidence": "Suede lining and leather-lined edges; the owner reviewer praised the stitching as even and consistent with her other SL bag. No teardown; stitch and edge method undisclosed.",
+       "sources": [
+        "https://www.mytheresa.com/gb/en/women/saint-laurent-le-5-a-7-leather-shoulder-bag-black-p00555132",
+        "https://www.purseblog.com/reviews/reviewing-my-saint-laurent-le-5-a-7-bag"
+       ]
+      },
+      "Durability": {
+       "score": 3,
+       "basis": "anecdotal resale condition (n=1)",
+       "evidence": "One 2022 Soft Hobo in smooth calf resold as Very Good with corner wear, edge wear, creasing and interior discoloration after about three years. Single listing, so held at the neutral 3.",
+       "sources": [
+        "https://www.fashionphile.com/products/saint-laurent-smooth-calfskin-le-5-a-7-hobo-crema-soft-1760073"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample. The one ex-owner thread post complains about design (strap slips off the shoulder, open top lets small items fall out), which is not a finishing defect.",
+       "sources": [
+        "https://forum.purseblog.com/threads/ysl-le-5-a-7-bag-reviews.1057714/"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.purseblog.com/reviews/reviewing-my-saint-laurent-le-5-a-7-bag",
+       "https://forum.purseblog.com/threads/ysl-le-5-a-7-bag-reviews.1057714/",
+       "https://www.fashionphile.com/products/saint-laurent-smooth-calfskin-le-5-a-7-hobo-crema-soft-1760073"
+      ],
+      "n": 3,
+      "defect_mentions": {
+       "design: strap slips / open top": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "One owner review (weeks), one ex-owner forum post, one resale condition note. Anecdotal."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "Mini 24 x 15.5 x 6 cm (Mytheresa); regular Hobo about 9.5 x 5.25 x 2.5 in, Small Soft Hobo about 9 x 8.5 x 3.5 in (Fashionphile)",
+      "care": "Smooth calf: blot water, dry naturally, avoid cleaners; dye transfer and deep scuffs need a professional (reseller guide, general to SL smooth calf)",
+      "weight_or_warmth": null,
+      "weight": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": "Bloomingdale's lists it (free shipping and returns)",
+      "returns": "Bloomingdale's: free returns (window not stated)",
+      "caveat": "Beautiful but small and fiddly: the hook closure is slow, the bag holds little, and smooth calf shows corner wear within a few years.",
+      "closure_type": "Hook on the Cassandre logo into a small front leather tab; otherwise open top",
+      "closure_ease": "Owner calls it awkward to open and close on the move; an ex-owner says small items fall out. Poor for stiff fingers.",
+      "strap_options": "One adjustable shoulder strap (buckle, three holes); carries on shoulder or crook of arm; no crossbody length on the structured hobo",
+      "stands_on_own": "Structured hobo; slouchy Soft version does not",
+      "fits_essentials": "Small structured size: phone, small wallet or card case, sunglasses in a soft pouch; a regular wallet is tight (owner review)",
+      "sources": [
+       "https://www.purseblog.com/reviews/reviewing-my-saint-laurent-le-5-a-7-bag",
+       "https://forum.purseblog.com/threads/ysl-le-5-a-7-bag-reviews.1057714/",
+       "https://www.mytheresa.com/gb/en/women/saint-laurent-le-5-a-7-leather-shoulder-bag-black-p00555132",
+       "https://www.fashionphile.com/blogs/academy/ysl-le-5-a-7-collection",
+       "https://pursemaison.com/blogs/journal/saint-laurent-smooth-calfskin-look-feel-durability-and-care",
+       "https://www.fashionphile.com/products/saint-laurent-smooth-calfskin-le-5-a-7-hobo-crema-soft-1760073"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 85,
+     "quality_score_0_5": 3.38,
+     "sources": [
+      "https://forum.purseblog.com/threads/ysl-le-5-a-7-bag-reviews.1057714/",
+      "https://pursemaison.com/blogs/journal/saint-laurent-smooth-calfskin-look-feel-durability-and-care",
+      "https://www.fashionphile.com/products/saint-laurent-smooth-calfskin-le-5-a-7-hobo-crema-soft-1760073",
+      "https://www.mytheresa.com/gb/en/women/saint-laurent-le-5-a-7-leather-shoulder-bag-black-p00555132",
+      "https://www.purseblog.com/reviews/reviewing-my-saint-laurent-le-5-a-7-bag"
+     ]
+    },
+    {
+     "name": "Icare Maxi Shopping Tote in quilted leather",
+     "why_core": "The house's best-selling large quilted leather tote since 2021 and its main everyday-carry alternative to the Sac de Jour; heavily traded on resale.",
+     "price_usd": null,
+     "price_source": "US retail not verified (ysl.com blocked; resale listings show no retail). Fashionphile 2022 examples resold around $3,500 (asking).",
+     "spec_sheet": {
+      "composition": "Diamond-quilted leather; resale listings conflict (title says lambskin, description says calfskin); black fabric interior with zip pocket and removable pouch",
+      "mill": "unknown",
+      "made_in": null,
+      "construction": "Unstructured quilted tote, chain-link latch, metal YSL monogram, removable pouch",
+      "disclosure": 1,
+      "sources": [
+       "https://www.fashionphile.com/products/saint-laurent-lambskin-quilted-maxi-icare-shopping-tote-black-1944448",
+       "https://www.fashionphile.com/products/saint-laurent-lambskin-quilted-maxi-icare-shopping-tote-black-1367840"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "resale spec (conflicting lamb vs calf)",
+       "evidence": "Soft quilted leather; species not reliably stated (lambskin in titles, calfskin in descriptions). Not coated per photos; held at a spec-level 3.5 because the hide cannot be confirmed.",
+       "sources": [
+        "https://www.fashionphile.com/products/saint-laurent-lambskin-quilted-maxi-icare-shopping-tote-black-1944448",
+        "https://www.fashionphile.com/products/saint-laurent-lambskin-quilted-maxi-icare-shopping-tote-black-1367840"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "resale spec",
+       "evidence": "Fabric (textile) interior rather than leather or suede on a large-format luxury tote; quilting and chain latch; no feet on a soft base. Below the leather-lined house peers.",
+       "sources": [
+        "https://www.fashionphile.com/products/saint-laurent-lambskin-quilted-maxi-icare-shopping-tote-black-1944448",
+        "https://www.fashionphile.com/products/saint-laurent-lambskin-quilted-maxi-icare-shopping-tote-black-1367840"
+       ]
+      },
+      "Durability": {
+       "score": 3,
+       "basis": "anecdotal (n=3)",
+       "evidence": "Two 2022 resale examples graded Very Good after about three years, both with corner wear and creasing, one with hardware plating wear; one forum owner says hers held up well over about a year of travel use. Mixed and thin, held at 3.",
+       "sources": [
+        "https://www.fashionphile.com/products/saint-laurent-lambskin-quilted-maxi-icare-shopping-tote-black-1944448",
+        "https://www.fashionphile.com/products/saint-laurent-lambskin-quilted-maxi-icare-shopping-tote-black-1367840",
+        "https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817/"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.fashionphile.com/products/saint-laurent-lambskin-quilted-maxi-icare-shopping-tote-black-1944448",
+       "https://www.fashionphile.com/products/saint-laurent-lambskin-quilted-maxi-icare-shopping-tote-black-1367840",
+       "https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817/"
+      ],
+      "n": 3,
+      "defect_mentions": {
+       "corner wear": 2,
+       "hardware plating wear": 1
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0,
+      "notes": "Resale condition notes for wear, one owner post; anecdotal."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "About 14 x 15.5-16 x 3.25-3.5 in; handle drop about 9 in (Fashionphile)",
+      "care": null,
+      "weight_or_warmth": null,
+      "weight": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": "Bloomingdale's lists it (free shipping and returns)",
+      "returns": "Bloomingdale's: free returns (window not stated)",
+      "caveat": "A big, soft logo tote: easy to carry and fill, but the corners wear early and the YSL hardware is not discreet.",
+      "closure_type": "Chain-link latch at top; open tote otherwise",
+      "closure_ease": "Inferred from mechanism: a simple latch, easy, but the tote is largely open",
+      "strap_options": "Two shoulder handles (about 9 in drop); no crossbody",
+      "stands_on_own": "No, soft quilted body",
+      "fits_essentials": "Yes, large tote: laptop-size, plus removable pouch for small items",
+      "sources": [
+       "https://www.fashionphile.com/products/saint-laurent-lambskin-quilted-maxi-icare-shopping-tote-black-1944448",
+       "https://www.fashionphile.com/products/saint-laurent-lambskin-quilted-maxi-icare-shopping-tote-black-1367840",
+       "https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817/"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 85,
+     "quality_score_0_5": 3.21,
+     "sources": [
+      "https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817/",
+      "https://www.fashionphile.com/products/saint-laurent-lambskin-quilted-maxi-icare-shopping-tote-black-1367840",
+      "https://www.fashionphile.com/products/saint-laurent-lambskin-quilted-maxi-icare-shopping-tote-black-1944448"
+     ]
+    }
+   ],
+   "brand_quality_note": "All three pieces score in a narrow 3.2-3.4 band: decent calf, suede or fabric linings, and corner wear on resale examples. The grained Sac de Jour remains the best buy; the Icare's fabric interior is the weakest spec.",
+   "brand_quality_score_0_5": 3.32,
+   "piece_spread": 0.17,
+   "pieces_in_brand_mean": 3,
+   "desirability": {
+    "brand": "Saint Laurent",
+    "resale_score": 6.4,
+    "demand_score": 6.5,
+    "insider_score": 5,
+    "fullprice_score": 5,
+    "taste_score": 6,
+    "momentum": 6,
+    "staying_power": 6,
+    "since_year": 2012,
+    "since_year_source": "Sac de Jour launched 2012: unverified launch year (widely reported; not re-checked this pass)",
+    "trend_volatility": false,
+    "score": 5.88,
+    "score_excl_resale_normalized": 5.7,
+    "evidence": {
+     "resale": {
+      "note": "64% of retail; Rebag Clair 2021 brand chart read: about 64%.",
+      "sources": [
+       "/home/claude/w/research/desirability.json"
+      ]
+     },
+     "demand": {
+      "note": "Lyst #1 Q4-25 sliding to #5 Q3-26; Lou Camera and Loulou are the resale hits, not Sac de Jour.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+       "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+       "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+       "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+      ]
+     },
+     "insider": {
+      "note": "Manhattan on WWW quiet-luxury bag list and Le 5 a 7 on WWW spring 2026 list; not on brand-level quiet-luxury lists.",
+      "sources": [
+       "https://www.whowhatwear.com/best-quiet-luxury-bags",
+       "https://www.whowhatwear.com/fashion/shopping/best-quiet-luxury-spring-bags-2026",
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "SL on The Outnet, Mytheresa RTW sale and Woodbury Common outlet; bags not in Mytheresa bag-sale facet.",
+      "sources": [
+       "https://www.theoutnet.com/en-us/designers",
+       "https://www.mytheresa.com/us/en/women/sale",
+       "https://www.mytheresa.com/us/en/women/sale/bags",
+       "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+      ]
+     },
+     "taste": {
+      "note": "Sac de Jour: small stamped Saint Laurent wordmark on front.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Steady Lyst presence, mid resale, model 14 years old.",
+      "sources": []
+     }
+    },
+    "confidence": "medium"
+   },
+   "desirability_source": "research/desirability_8b/handbags.json (copied unchanged)",
+   "red_team": "Evidence for the added pieces is thin (resale condition notes, one owner review). ysl.com blocked automated access, so the Le 5 à 7 price is owner-reported and the Icare retail is unverified; Icare hide species is inconsistently described.",
+   "positive_evidence": [
+    "Owners praise Le 5 à 7 stitching",
+    "One Icare owner reports good wear over a year of travel"
+   ],
+   "confidence": "low",
+   "status": "ranked"
+  },
+  {
+   "brand": "Valextra",
+   "pieces": [
+    {
+     "name": "Iside Top Handle Medium Bag, Black, Millepunte calf (WBES0056028LOC99NN)",
+     "piece_role": "piece 1 (current locked reference bag, copied unchanged)",
+     "why_core": "The house's signature structured top handle and locked reference.",
+     "price_usd": 4550,
+     "price_source": "https://valextra.com/en-us/products/iside-top-handle-medium-bag-wbes0056028loc99nn | US full retail on valextra.com, checked 2026-11-30.",
+     "spec_sheet": {
+      "composition": "Shell Millepunte calf leather; lining not stated",
+      "mill": "unknown",
+      "made_in": "Italy (brand page)",
+      "construction": "hand-painted lacquered Costa edges; artisan-numbered; detachable strap",
+      "disclosure": 2,
+      "sources": [
+       "https://valextra.com/en-us/products/iside-top-handle-medium-bag-wbes0056028loc99nn"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Calf disclosed, finished with the house micro-grain; if Millepunte is a pressed grain on corrected calf, the 3.0 gate would apply. Not confirmed this wave.",
+       "sources": [
+        "https://valextra.com/en-us/products/iside-top-handle-medium-bag-wbes0056028loc99nn"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Hand-painted multi-coat lacquered edges and artisan numbering indicate high finishing labour; stitch method and lining undisclosed. [v3 cap applied 2026-12-01: was 4; brand copy or spec alone caps at 3.5, coated canvas at 3.]",
+       "sources": [
+        "https://valextra.com/en-us/products/iside-top-handle-medium-bag-wbes0056028loc99nn"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": "owner_report",
+       "evidence": "A PurseForum thread asking owners about a Valextra defect exists but could not be fetched; no wear evidence.",
+       "sources": [
+        "https://forum.purseblog.com/threads/calling-all-valextra-owners-is-your-bag-like-this.985963/"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": "owner_report",
+       "evidence": "Not scored.",
+       "sources": []
+      }
+     },
+     "gates_applied": [
+      "possible: corrected/printed grain (Millepunte) -> max 3, unconfirmed, not applied"
+     ],
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Owner thread not fetchable (site error)."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "26 x 20 x 12 cm",
+      "care": "Keep from humidity, rain, heat, sun, cosmetics; store upright with stuffing; wipe with dry soft cloth; no waterproofing sprays",
+      "weight_or_warmth": "0.6 kg (light)",
+      "weight": "0.6 kg (light)",
+      "alteration": null,
+      "repair": "Yes: cleaning, edge repainting and hardware polishing via stores or customer care",
+      "where_to_try": null,
+      "returns": "valextra.com: 14 days, Valextra pays return shipping; unused with labels",
+      "caveat": "Retail markdowns on older stock; leather grain may be pressed",
+      "closure_type": "Gold-tone clasp with leather insert",
+      "closure_ease": null,
+      "strap_options": "Top handle (8.5 cm drop) plus detachable adjustable strap (114-124 cm), shoulder or crossbody",
+      "stands_on_own": null,
+      "fits_essentials": "Diary, tech devices and essentials, per brand",
+      "sources": [
+       "https://valextra.com/en-us/products/iside-top-handle-medium-bag-wbes0056028loc99nn",
+       "https://www.italist.com/us/women/bags/totes/iside-bag/13273942/13441634/valextra"
+      ],
+      "guidance_source": "research_v3/guidance_handbags_cashmere.json (copied)"
+     },
+     "sources": [
+      "https://forum.purseblog.com/threads/calling-all-valextra-owners-is-your-bag-like-this.985963/",
+      "https://valextra.com/en-us/products/iside-top-handle-medium-bag-wbes0056028loc99nn"
+     ],
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.73,
+     "copied_from": "research/additions/handbags.json",
+     "red_team_source": "Grain type unconfirmed (may be pressed). Lining undisclosed. Italist shows heavy retail markdowns on older Iside stock.",
+     "topup_note": null
+    },
+    {
+     "name": "Brera Crossbody Micro Bag, Millepunte calf, black (WBBR0088028LOC99NN)",
+     "why_core": "Brera is Valextra's long-running second family after Iside, offered in many colours and sizes; the current US range is crossbody and micro formats, so the leather crossbody is the representative piece. Tric Trac showed no US products and Milano is newer, so neither was added.",
+     "price_usd": 2580,
+     "price_source": "https://valextra.com/en-us/products/brera-crossbody-micro-bag-wbbr0088028loc99nn (US brand site, checked 2026-12-01; listed unavailable, email-when-available)",
+     "spec_sheet": {
+      "composition": "Millepunte calf leather (brand care guide states full-grain leather across products); lining not stated",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Hand-painted black lacquered Costa edges, hand-painted Inchiostro lines, artisan code number, Pignone clasp, detachable shoulder strap",
+      "disclosure": 2,
+      "sources": [
+       "https://valextra.com/en-us/products/brera-crossbody-micro-bag-wbbr0088028loc99nn"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Same house Millepunte micro-grain calf as the Iside; brand says full-grain. Whether the micro-grain is pressed is unconfirmed, so held at 3.5 like piece 1.",
+       "sources": [
+        "https://valextra.com/en-us/products/brera-crossbody-micro-bag-wbbr0088028loc99nn"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand copy only (cap 3.5)",
+       "evidence": "Hand-painted multi-layer lacquered edges and per-artisan code numbers indicate high finishing labour, but all claims are brand copy; lining undisclosed. Note: piece 1 carries 4 on the same kind of evidence, above the v3 brand-copy cap.",
+       "sources": [
+        "https://valextra.com/en-us/products/brera-crossbody-micro-bag-wbbr0088028loc99nn"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner wear evidence; the PurseForum Valextra owners thread failed to load.",
+       "sources": [
+        "https://forum.purseblog.com/threads/calling-all-valextra-owners-is-your-bag-like-this.985963/"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Owner thread unfetchable (site error)."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "20 x 14 x 9 cm",
+      "care": "Keep from humidity, rain, heat, sun, cosmetics; store upright with stuffing; wipe with dry soft cloth; no waterproofing sprays",
+      "weight_or_warmth": "0.38 kg (light)",
+      "weight": "0.38 kg (light)",
+      "alteration": null,
+      "repair": "Yes: cleaning, edge repainting and hardware polishing via stores or customer care",
+      "where_to_try": null,
+      "returns": "valextra.com: 14 days, Valextra pays return shipping; unused with labels",
+      "caveat": "Lacquered edges are repainted by Valextra if they chip, but this is a very small bag and is often out of stock in the US.",
+      "closure_type": "Not stated on brand page",
+      "closure_ease": null,
+      "strap_options": "Small top handle (6 cm drop) plus detachable shoulder/crossbody strap 115-125 cm",
+      "stands_on_own": "Boxy structured shape; standing not confirmed",
+      "fits_essentials": "Micro size: phone and cards (internal card slot); glasses case unlikely to fit",
+      "sources": [
+       "https://valextra.com/en-us/products/brera-crossbody-micro-bag-wbbr0088028loc99nn",
+       "https://valextra.com/en-us/collections/brera",
+       "https://valextra.com/en-us/collections/top-handle-bags"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.5,
+     "sources": [
+      "https://forum.purseblog.com/threads/calling-all-valextra-owners-is-your-bag-like-this.985963/",
+      "https://valextra.com/en-us/products/brera-crossbody-micro-bag-wbbr0088028loc99nn"
+     ]
+    }
+   ],
+   "brand_quality_note": "Both pieces rest on brand specs: Millepunte calf and hand-lacquered edges. Scores are within 0.25; the Iside's higher Construction is pre-v3 and exceeds the brand-copy cap.",
+   "brand_quality_score_0_5": 3.62,
+   "piece_spread": 0.23,
+   "pieces_in_brand_mean": 2,
+   "desirability": {
+    "brand": "Valextra",
+    "resale_score": null,
+    "demand_score": 3,
+    "insider_score": 5,
+    "fullprice_score": 4,
+    "taste_score": 10,
+    "momentum": 3,
+    "staying_power": 4,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": false,
+    "score": null,
+    "score_excl_resale_normalized": 5.13,
+    "evidence": {
+     "resale": {
+      "note": "No resale % in existing research; left null for pipeline imputation. ",
+      "sources": []
+     },
+     "demand": {
+      "note": "Not in Lyst or Fashionphile 2026; Italist shows older Iside at about 58% of retail.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Milanese no-logo house; not on fetched quiet-luxury lists (insider status from brand positioning only).",
+      "sources": [
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+       "https://luxurycolumnist.com/quiet-luxury-brands/"
+      ]
+     },
+     "fullprice": {
+      "note": "Not in Mytheresa sale facets or outlets, but Italist markdowns to about 58% of retail on older stock.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/sale"
+      ]
+     },
+     "taste": {
+      "note": "No external logo by design.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Iside launch year not sourced.",
+      "sources": []
+     }
+    },
+    "confidence": "low"
+   },
+   "desirability_source": "research/desirability_8b/handbags.json (copied unchanged)",
+   "red_team": "No owner durability evidence for either piece; the house owner thread could not be loaded. Micro-grain may be pressed (unconfirmed).",
+   "positive_evidence": [
+    "Brand publishes weight, dimensions and repair service (edge repainting)"
+   ],
+   "confidence": "low",
+   "status": "ranked"
+  },
+  {
+   "brand": "Mark Cross",
+   "pieces": [
+    {
+     "name": "Grace 21 (Grace Box) in smooth calf",
+     "piece_role": "piece 1 (current locked reference bag, copied unchanged)",
+     "why_core": "The house signature (the Grace Box from Rear Window) and locked reference.",
+     "price_usd": 2990,
+     "price_source": "https://airmail.news/shop/products/mark-cross-grace-21-in-black | US retail at Airmail (authorized stockist). Brand site Grace 18 smooth calf $2,690 (https://www.markcross.com/products/grace-box-dover-box-black). Checked 2026-11-30.",
+     "spec_sheet": {
+      "composition": "Shell 100% smooth calfskin; lining not stated",
+      "mill": "unknown",
+      "made_in": "Italy (brand page)",
+      "construction": "cut, stitched and finished by hand (brand claim); gold-plated brass hardware; brass feet",
+      "disclosure": 2,
+      "sources": [
+       "https://www.markcross.com/products/grace-box-dover-box-black",
+       "https://airmail.news/shop/products/mark-cross-grace-21-in-black"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 4,
+       "basis": "owner_report/spec as recorded in source file",
+       "evidence": "100% smooth calfskin, Italian made. Tannery not named. Avoid the Saffiano version, which would trigger the coated-grain cap.",
+       "sources": [
+        "https://www.markcross.com/products/grace-box-dover-box-black"
+       ]
+      },
+      "Construction": {
+       "score": 4,
+       "basis": "owner_report/spec as recorded in source file",
+       "evidence": "Brand states hand cutting, stitching and finishing; solid gold-plated brass lock and feet; rigid box frame. One owner reports the bag survived being sat on by a 100 kg adult without dent or scratch.",
+       "sources": [
+        "https://www.markcross.com/products/grace-box-dover-box-black",
+        "https://forum.purseblog.com/threads/mark-cross-oldest-american-luxury-brand.1039732/page-7"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only one anecdote (sat-on test). No multi-year wear reports.",
+       "sources": [
+        "https://forum.purseblog.com/threads/mark-cross-oldest-american-luxury-brand.1039732/page-7"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC evidence found.",
+       "sources": []
+      }
+     },
+     "gates_applied": [],
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "8.3 x 6.1 x 4.3 in",
+      "care": "Clean with a soft dry cloth; avoid water, oils, sun; store in dust bag",
+      "weight_or_warmth": null,
+      "weight": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": "markcross.com (Grace 18 page): full-price items, full refund within 14 days, unworn",
+      "caveat": "Rigid box limits what fits; evidence base is thin",
+      "closure_type": "Push-lock with Grace lock and key",
+      "closure_ease": "Inferred from mechanism, not from owner reports: push-locks open with one press; easier than turn-locks.",
+      "strap_options": "Top handle plus detachable adjustable strap, shoulder or crossbody",
+      "stands_on_own": "Yes: rigid box on four brass feet",
+      "fits_essentials": "Not stated; one interior zip pocket (8.3 x 6.1 x 4.3 in)",
+      "sources": [
+       "https://overthemoon.com/products/grace-21-smooth-calf-black",
+       "https://www.markcross.com/products/grace-box-dover-box-black"
+      ],
+      "guidance_source": "research_v3/guidance_handbags_cashmere.json (copied)"
+     },
+     "sources": [
+      "https://airmail.news/shop/products/mark-cross-grace-21-in-black",
+      "https://forum.purseblog.com/threads/mark-cross-oldest-american-luxury-brand.1039732/page-7",
+      "https://www.markcross.com/products/grace-box-dover-box-black"
+     ],
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 4.0,
+     "copied_from": "research/handbags.json",
+     "red_team_source": "Hand-made claim is brand copy, not independently verified. Lining material not disclosed. Brand frequently appears at sample sales (pricing pressure).",
+     "topup_note": {
+      "note": "Later top-up wave (research/additions/handbags.json topups) kept separate, not merged into piece-1 scores: its samples are brand-level or sibling-model, which rubric rule 2 excludes from this piece.",
+      "topup": {
+       "reference_item": "Grace 21 (Grace Box) in smooth calf",
+       "review_sample": {
+        "sources": [],
+        "n": 0,
+        "defect_mentions": {},
+        "long_term_positive": 0,
+        "long_term_negative": 0,
+        "notes": "Not mined this wave."
+       },
+       "Durability": {
+        "score": null,
+        "basis": "owner_report",
+        "evidence": "No new evidence.",
+        "sources": []
+       },
+       "Finishing and consistency": null
+      }
+     }
+    },
+    {
+     "name": "Jane in vacchetta calfskin, black (W483491GBLK)",
+     "why_core": "An archive shoulder bag the brand reissues close to its original form, carried in five leather colours plus canvas; the house's everyday leather bag alongside the Grace.",
+     "price_usd": 2450,
+     "price_source": "https://www.markcross.com/products/jane-vacchetta-black (US brand site, checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "100% vacchetta calfskin; 100% lambskin suede lining",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Flap shoulder bag, brushed gold-plated brass hexagon turn-lock, collar-stud strap converts to crossbody; brand says cut, stitched and finished by hand in Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://www.markcross.com/products/jane-vacchetta-black"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Vacchetta calf that the brand says ages to a patina, i.e. a lightly finished full-grain hide, with suede lining. Tannery not named.",
+       "sources": [
+        "https://www.markcross.com/products/jane-vacchetta-black"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand copy only (cap 3.5)",
+       "evidence": "Suede-lined, solid brass turn-lock, hand cutting and stitching claimed by the brand only; not independently verified.",
+       "sources": [
+        "https://www.markcross.com/products/jane-vacchetta-black"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports for the Jane.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None found."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "22.6 x 17.5 x 7.5 cm",
+      "care": "Clean with a soft dry cloth; avoid water, oils, sun; store in dust bag",
+      "weight_or_warmth": null,
+      "weight": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": "markcross.com: unworn full-price items within 14 days for a full refund; monograms final sale",
+      "caveat": "Vacchetta will darken and water-spot as it patinas; buy it if you like that, avoid it if you want a bag that stays pristine.",
+      "closure_type": "Brass turn-lock on the flap",
+      "closure_ease": "Inferred from mechanism: a turn-lock needs a twist, manageable but slower than a magnet",
+      "strap_options": "Adjustable shoulder strap 22-41 cm drop, collar studs convert to crossbody; no top handle",
+      "stands_on_own": "Not stated",
+      "fits_essentials": "Small: phone, card case, glasses likely; front pocket under the flap",
+      "sources": [
+       "https://www.markcross.com/products/jane-vacchetta-black",
+       "https://www.markcross.com/collections/handbags"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.77,
+     "sources": [
+      "https://www.markcross.com/products/jane-vacchetta-black"
+     ]
+    }
+   ],
+   "brand_quality_note": "Both pieces score on brand specs only (about 3.8 to 4.0); construction claims are brand copy. Evidence base is thin, so the brand rests mostly on specification.",
+   "brand_quality_score_0_5": 3.88,
+   "piece_spread": 0.23,
+   "pieces_in_brand_mean": 2,
+   "desirability": {
+    "brand": "Mark Cross",
+    "resale_score": null,
+    "demand_score": 3,
+    "insider_score": 4,
+    "fullprice_score": 4,
+    "taste_score": 8,
+    "momentum": 3,
+    "staying_power": 5,
+    "since_year": 1954,
+    "since_year_source": "Grace box associated with Rear Window (1954): unverified launch year (widely reported; not re-checked this pass)",
+    "trend_volatility": false,
+    "score": null,
+    "score_excl_resale_normalized": 4.47,
+    "evidence": {
+     "resale": {
+      "note": "No resale % in existing research; left null for pipeline imputation. ",
+      "sources": []
+     },
+     "demand": {
+      "note": "Not in Lyst top 20 or resale-report rankings.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+       "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+       "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+      ]
+     },
+     "insider": {
+      "note": "Heritage name (Grace box) but not on fetched quiet-luxury lists.",
+      "sources": [
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "Earlier research: brand frequently appears at sample sales.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Box silhouette is the signature; small stamp.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Old design, thin current demand.",
+      "sources": []
+     }
+    },
+    "confidence": "low"
+   },
+   "desirability_source": "research/desirability_8b/handbags.json (copied unchanged)",
+   "red_team": "Hand-made claims unverified; no owner durability data for either piece; frequent sample sales.",
+   "positive_evidence": [
+    "Leather and suede lining disclosed; solid brass hardware"
+   ],
+   "confidence": "low",
+   "status": "ranked"
+  },
+  {
+   "brand": "Métier",
+   "pieces": [
+    {
+     "name": "Incognito 36 leather tote (smooth calfskin)",
+     "piece_role": "piece 1 (current locked reference bag, copied unchanged)",
+     "why_core": "Métier's everyday leather tote, sold in four sizes and several leathers; the locked reference.",
+     "price_usd": 2950,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/metier/bags/tote-bags/incognito-36-leather-tote/1647597336411400 | Net-a-Porter US full retail (sold out at check). Brand site prices in GBP (Incognito 30 smooth calfskin £2,120). Checked 2026-11-30.",
+     "spec_sheet": {
+      "composition": "Shell calfskin; interior leather in contrasting shade (Who What Wear)",
+      "mill": "unknown",
+      "made_in": "Italy (editorial); assembly country not on brand page",
+      "construction": "handles and pressure points reinforced by hand stitching; glazed edges; ring-and-bar strap attachments",
+      "disclosure": 2,
+      "sources": [
+       "https://metier.com/products/incognito-30-smooth-calfskin-black",
+       "https://whowhatwear.com/best-metier-bags"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 4,
+       "basis": "owner_report/spec as recorded in source file",
+       "evidence": "Italian fine-grain calf with only a light protective coat and leather interior. Tannery not named.",
+       "sources": [
+        "https://metier.com/products/incognito-30-smooth-calfskin-black",
+        "https://whowhatwear.com/best-metier-bags"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "owner_report/spec as recorded in source file",
+       "evidence": "Hand-stitch reinforcement at handles and stress points, good glazing and stitching per a new owner; but the same owner found handle ends lifting within weeks and others call the ring-and-bar strap fittings flimsy for the price.",
+       "sources": [
+        "https://metier.com/products/incognito-30-smooth-calfskin-black",
+        "https://forum.purseblog.com/threads/yvonne-kone-and-metier-london-items.1050633/page-2"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only first-weeks owner reports; long-term wear unproven.",
+       "sources": [
+        "https://forum.purseblog.com/threads/yvonne-kone-and-metier-london-items.1050633/page-2"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 3,
+       "basis": "owner_report/spec as recorded in source file",
+       "evidence": "Glazing and stitching praised, but handle-end lifting reported early.",
+       "sources": [
+        "https://forum.purseblog.com/threads/yvonne-kone-and-metier-london-items.1050633/page-2"
+       ]
+      }
+     },
+     "gates_applied": [],
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": null,
+      "care": "Keep from light, heat, water, oils, cosmetics; no polishes or solvents; store in dustbag",
+      "weight_or_warmth": null,
+      "weight": null,
+      "alteration": null,
+      "repair": "Annual maintenance service (clientservices@metier.com); no separate repair service described",
+      "where_to_try": "Métier New York flagship",
+      "returns": "metier.com: full refund within 14 days of delivery; free returns or in person at London or New York flagship",
+      "caveat": "One owner saw handle ends lift within weeks; strap ring fittings called flimsy",
+      "closure_type": "Top zip (specs from the Incognito 30 page)",
+      "closure_ease": null,
+      "strap_options": "Handles plus removable adjustable strap for crossbody",
+      "stands_on_own": null,
+      "fits_essentials": "The smaller Incognito 30 fits a 13-in laptop; the 36 is larger",
+      "sources": [
+       "https://metier.com/products/incognito-30-smooth-calfskin-black",
+       "https://metier.com/pages/product-care",
+       "https://forum.purseblog.com/threads/yvonne-kone-and-metier-london-items.1050633/page-2"
+      ],
+      "guidance_source": "research_v3/guidance_handbags_cashmere.json (copied)"
+     },
+     "sources": [
+      "https://forum.purseblog.com/threads/yvonne-kone-and-metier-london-items.1050633/page-2",
+      "https://metier.com/products/incognito-30-smooth-calfskin-black",
+      "https://whowhatwear.com/best-metier-bags"
+     ],
+     "evidenced_weight_pct": 80,
+     "quality_score_0_5": 3.62,
+     "copied_from": "research/handbags.json",
+     "red_team_source": "Assembly country not stated on brand product page. Early handle-end lifting report. No outsourcing evidence found.",
+     "topup_note": {
+      "note": "Later top-up wave (research/additions/handbags.json topups) kept separate, not merged into piece-1 scores: its samples are brand-level or sibling-model, which rubric rule 2 excludes from this piece.",
+      "topup": {
+       "reference_item": "Incognito 36 leather tote",
+       "review_sample": {
+        "sources": [],
+        "n": 0,
+        "defect_mentions": {},
+        "long_term_positive": 0,
+        "long_term_negative": 0,
+        "notes": "Not mined this wave."
+       },
+       "Durability": {
+        "score": null,
+        "basis": "owner_report",
+        "evidence": "No new evidence.",
+        "sources": []
+       },
+       "Finishing and consistency": null
+      }
+     }
+    },
+    {
+     "name": "Private Eye in Soft Grain calfskin, black",
+     "why_core": "The brand calls it its signature and most coveted design; the family is sold in Mini, regular and Large in calf, suede and nappa, and it is the bag editors lead with.",
+     "price_usd": 5150,
+     "price_source": "https://us.metier.com/products/private-eye-soft-grain-leather-black (US brand site, checked 2026-12-01; UK £3,720)",
+     "spec_sheet": {
+      "composition": "Soft Grain Italian calfskin (natural grain, brand says traditionally tanned); Amarone microsuede lining (Net-a-Porter lists the black calf version as suede-lined)",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Top zip, solid brass hardware and diamond twist-lock pocket, protective feet, 13-inch laptop sleeve, snap-out centre compartment that becomes a clutch, removable strap",
+      "disclosure": 2,
+      "sources": [
+       "https://us.metier.com/products/private-eye-soft-grain-leather-black",
+       "https://metier.com/products/private-eye-soft-grain-leather-black",
+       "https://www.net-a-porter.com/en-us/shop/product/metier/bags/tote-bags/private-eye-leather-tote/1647597345304083"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Natural-grain Italian calf, not described as coated or pressed; same Soft Grain hide used across the line. Tannery not named.",
+       "sources": [
+        "https://us.metier.com/products/private-eye-soft-grain-leather-black",
+        "https://metier.com/products/private-eye-soft-grain-leather-black"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "brand/retailer spec (brand-copy cap 3.5)",
+       "evidence": "Solid brass hardware, feet and a well-organised interior, but the brand page lists a microsuede (synthetic) lining on a $5,150 bag, below suede- or leather-lined peers. Hand-craft claim is brand copy only.",
+       "sources": [
+        "https://us.metier.com/products/private-eye-soft-grain-leather-black",
+        "https://www.net-a-porter.com/en-us/shop/product/metier/bags/tote-bags/private-eye-leather-tote/1647597345304083"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only one owner (Private Eye Slim, just acquired) in the forum sample; no wear reports.",
+       "sources": [
+        "https://forum.purseblog.com/threads/yvonne-kone-and-metier-london-items.1050633/page-3"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample for this model; the handle-end lifting report in the locked record concerns the Incognito, not this piece.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://forum.purseblog.com/threads/yvonne-kone-and-metier-london-items.1050633/page-3"
+      ],
+      "n": 1,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "One new owner of the Slim variant."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "37 (base) x 26 x 18.8 cm; handle drop 9.5 cm",
+      "care": "Keep from light, heat, water, oils, cosmetics; no polishes or solvents; store in dustbag",
+      "weight_or_warmth": "1.34 kg (heavy)",
+      "weight": "1.34 kg (heavy for its size; brand figure)",
+      "alteration": null,
+      "repair": "Annual maintenance service (clientservices@metier.com); no separate repair service described",
+      "where_to_try": "Métier New York flagship",
+      "returns": "metier.com: full refund within 14 days of delivery; free returns or in person at London or New York flagship",
+      "caveat": "At 1.34 kg empty it is heavy for daily carry, and the lining is microsuede rather than leather at this price.",
+      "closure_type": "Top zip; diamond twist-lock on the front pocket",
+      "closure_ease": "Inferred from mechanism: zip is easy; the twist-lock pocket needs a turn",
+      "strap_options": "Two rounded top handles plus removable adjustable strap that goes crossbody",
+      "stands_on_own": "Has protective feet; standing not confirmed",
+      "fits_essentials": "Yes, with room: 13-inch laptop sleeve, organised interior, removable centre clutch",
+      "sources": [
+       "https://us.metier.com/products/private-eye-soft-grain-leather-black",
+       "https://metier.com/products/private-eye-soft-grain-leather-black",
+       "https://www.net-a-porter.com/en-us/shop/product/metier/bags/tote-bags/private-eye-leather-tote/1647597345304083",
+       "https://whowhatwear.com/best-metier-bags"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.54,
+     "sources": [
+      "https://forum.purseblog.com/threads/yvonne-kone-and-metier-london-items.1050633/page-3",
+      "https://metier.com/products/private-eye-soft-grain-leather-black",
+      "https://us.metier.com/products/private-eye-soft-grain-leather-black",
+      "https://www.net-a-porter.com/en-us/shop/product/metier/bags/tote-bags/private-eye-leather-tote/1647597345304083"
+     ]
+    },
+    {
+     "name": "Vérité City in Soft Grain calfskin, black (the line was earlier sold as Perriand City)",
+     "why_core": "Métier's soft tote with braided handles, sold in City, City Small, All Day and Weekend sizes; the forum owners' second most-owned Métier family (as Perriand City).",
+     "price_usd": 4850,
+     "price_source": "https://us.metier.com/products/verite-city-soft-grain-black (US brand site, checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "Soft Grain Italian calfskin; natural canvas lining",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Top zip, braided top handles, magnetic exterior seam pocket, removable crossbody strap; brand says handles and pressure points are hand-stitched",
+      "disclosure": 2,
+      "sources": [
+       "https://us.metier.com/products/verite-city-soft-grain-black"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Same natural-grain Italian calf as the Private Eye.",
+       "sources": [
+        "https://us.metier.com/products/verite-city-soft-grain-black"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "brand spec (brand-copy cap 3.5)",
+       "evidence": "Hand-stitched stress points claimed by the brand only; canvas lining on a $4,850 bag sits below leather-lined peers.",
+       "sources": [
+        "https://us.metier.com/products/verite-city-soft-grain-black"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Two forum owners own the Perriand City Small, but in suede (one rehomed within a year with minor colour transfer at the corners). Different leather, so excluded from this calf piece.",
+       "sources": [
+        "https://forum.purseblog.com/threads/yvonne-kone-and-metier-london-items.1050633/page-3"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://forum.purseblog.com/threads/yvonne-kone-and-metier-london-items.1050633/page-3"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Suede-variant owner reports (n=2: colour transfer 1) kept separate per rule 2."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "35.5 (base) / 50 (top) x 26.5 x 16 cm; handle drop 10 cm",
+      "care": "Keep from light, heat, water, oils, cosmetics; no polishes or solvents; store in dustbag",
+      "weight_or_warmth": "1.3 kg (heavy)",
+      "weight": "1.3 kg (heavy)",
+      "alteration": null,
+      "repair": "Annual maintenance service (clientservices@metier.com); no separate repair service described",
+      "where_to_try": "Métier New York flagship",
+      "returns": "metier.com: full refund within 14 days of delivery; free returns or in person at London or New York flagship",
+      "caveat": "Soft, roomy and well made per the brand, but heavy and canvas-lined; owners of the suede version report colour transfer from dark clothing.",
+      "closure_type": "Top zip; magnetic outer pocket",
+      "closure_ease": "Inferred from mechanism: easy",
+      "strap_options": "Braided top handles plus removable adjustable crossbody strap",
+      "stands_on_own": "Soft body; not confirmed",
+      "fits_essentials": "Yes, a full-size tote",
+      "sources": [
+       "https://us.metier.com/products/verite-city-soft-grain-black",
+       "https://forum.purseblog.com/threads/yvonne-kone-and-metier-london-items.1050633/page-3",
+       "https://metier.com/collections/all"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.54,
+     "sources": [
+      "https://forum.purseblog.com/threads/yvonne-kone-and-metier-london-items.1050633/page-3",
+      "https://us.metier.com/products/verite-city-soft-grain-black"
+     ]
+    }
+   ],
+   "brand_quality_note": "All three pieces use good natural-grain Italian calf (Leather 4); construction is where they differ: the leather-lined Incognito scores above the microsuede-lined Private Eye and canvas-lined Vérité. Spread is small (about 0.1).",
+   "brand_quality_score_0_5": 3.57,
+   "piece_spread": 0.08,
+   "pieces_in_brand_mean": 3,
+   "desirability": {
+    "brand": "Métier",
+    "resale_score": null,
+    "demand_score": 3,
+    "insider_score": 5,
+    "fullprice_score": 6,
+    "taste_score": 9,
+    "momentum": 3,
+    "staying_power": 3,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": false,
+    "score": null,
+    "score_excl_resale_normalized": 5.33,
+    "evidence": {
+     "resale": {
+      "note": "No resale % in existing research; left null for pipeline imputation. ",
+      "sources": []
+     },
+     "demand": {
+      "note": "Not in Lyst top 20 or resale-report rankings.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+       "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+       "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+      ]
+     },
+     "insider": {
+      "note": "Métier clutch on WWW 2026 investment bags; not on brand-level quiet-luxury lists.",
+      "sources": [
+       "/home/claude/w/research/desirability.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Not in Outnet A-Z, Mytheresa sale facets or Woodbury directory; own-site sale policy not verified.",
+      "sources": [
+       "https://www.theoutnet.com/en-us/designers",
+       "https://www.mytheresa.com/us/en/women/sale",
+       "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+      ]
+     },
+     "taste": {
+      "note": "Incognito: no external logo.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Young brand; no sustained-demand evidence.",
+      "sources": []
+     }
+    },
+    "confidence": "low"
+   },
+   "desirability_source": "research/desirability_8b/handbags.json (copied unchanged)",
+   "red_team": "Brand-copy hand-work claims unverified; linings on the two pricier bags are synthetic microsuede or canvas; durability unproven for all three; Permanent Style coverage could not be fetched.",
+   "positive_evidence": [
+    "Leather is uncoated natural grain on all three",
+    "Owners find straps comfortable"
+   ],
+   "confidence": "low",
+   "status": "ranked"
+  },
+  {
+   "brand": "Gucci",
+   "pieces": [
+    {
+     "name": "Gucci Bamboo 1947 Medium top-handle bag (calf leather)",
+     "piece_role": "piece 1 (current locked reference bag, copied unchanged)",
+     "why_core": "The house's all-leather heritage top handle (Bamboo, 1947) and the locked reference; chosen because the Horsebit 1955 and Ophidia are mostly GG coated canvas.",
+     "price_usd": 5850,
+     "price_source": "https://www.mytheresa.com/us/en/women/gucci-gucci-bamboo-1947-medium-top-handle-bag-black-p01151157 | Mytheresa US price incl. duties; gucci.com blocked automated fetch. Small size $4,900. Checked 2026-11-30.",
+     "spec_sheet": {
+      "composition": "Shell calf leather (glossy finish); lining leather",
+      "mill": "unknown",
+      "made_in": "Italy (retailer)",
+      "construction": "heat-shaped bamboo handle, turn-lock closure, leather lining; stitch/edge method undisclosed",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/gucci-gucci-bamboo-1947-medium-top-handle-bag-black-p01151157",
+       "https://www.mytheresa.com/us/en/women/gucci-gucci-bamboo-1947-small-top-handle-bag-brown-p01151158"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "owner_report/spec as recorded in source file",
+       "evidence": "Calf leather with a glossy finish; a long-time PurseForum owner describes it as neither natural full-grain nor heavily pressed, varying by batch. Finish level suggests a surface coat; tannery unknown.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/gucci-gucci-bamboo-1947-medium-top-handle-bag-black-p01151157",
+        "https://forum.purseblog.com/threads/gucci-bamboo-top-handle-club-1947-till-now.592003/page-121"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "owner_report/spec as recorded in source file",
+       "evidence": "Full leather lining, Italian made, heat-bent bamboo handle and turn-lock. No teardown or stitch detail available.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/gucci-gucci-bamboo-1947-medium-top-handle-bag-black-p01151157"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only anecdotal vintage examples stretched from overloading; no recent multi-month wear reports found.",
+       "sources": [
+        "https://forum.purseblog.com/threads/gucci-bamboo-top-handle-club-1947-till-now.592003/page-121"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC evidence found either way for the current 1947.",
+       "sources": []
+      }
+     },
+     "gates_applied": [],
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "17 x 23.5-26 x 6.5 cm",
+      "care": null,
+      "weight_or_warmth": null,
+      "weight": null,
+      "alteration": null,
+      "repair": "Gucci 2-year warranty covers functional defects (stitching, zips, clasps), not scuffs",
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "Thin owner evidence; leather finish reportedly varies by batch",
+      "closure_type": "Bamboo turn-lock",
+      "closure_ease": "Inferred from mechanism, not from owner reports: turn-lock needs a twisting grip.",
+      "strap_options": "Bamboo top handle plus detachable adjustable shoulder strap, 87-103 cm",
+      "stands_on_own": null,
+      "fits_essentials": "Not stated; one zip pocket and slot pockets; 17 x 26 x 6.5 cm",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/gucci-gucci-bamboo-1947-medium-top-handle-bag-black-p01151157",
+       "https://www.surebright.com/blog/luxury-handbag-repair-warranty-what-brands-offer-vs-what-you-actually-need",
+       "https://forum.purseblog.com/threads/gucci-bamboo-top-handle-club-1947-till-now.592003/page-121"
+      ],
+      "guidance_source": "research_v3/guidance_handbags_cashmere.json (copied)"
+     },
+     "sources": [
+      "https://forum.purseblog.com/threads/gucci-bamboo-top-handle-club-1947-till-now.592003/page-121",
+      "https://www.mytheresa.com/us/en/women/gucci-gucci-bamboo-1947-medium-top-handle-bag-black-p01151157",
+      "https://www.mytheresa.com/us/en/women/gucci-gucci-bamboo-1947-small-top-handle-bag-brown-p01151158"
+     ],
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.5,
+     "copied_from": "research/handbags.json",
+     "red_team_source": "No specific decline evidence found for the 1947 in this pass. Gucci's best-known lines (GG Supreme) are coated canvas; this score applies only to the all-leather 1947. Leather finish appears coated-glossy; if confirmed corrected grain, Leather would cap at 3.",
+     "topup_note": {
+      "note": "Later top-up wave (research/additions/handbags.json topups) kept separate, not merged into piece-1 scores: its samples are brand-level or sibling-model, which rubric rule 2 excludes from this piece.",
+      "topup": {
+       "reference_item": "Gucci Bamboo 1947 Medium top-handle bag (calf leather)",
+       "review_sample": {
+        "sources": [],
+        "n": 0,
+        "defect_mentions": {},
+        "long_term_positive": 0,
+        "long_term_negative": 0,
+        "notes": "Not mined this wave (search budget and fetch rate limit)."
+       },
+       "Durability": {
+        "score": null,
+        "basis": "owner_report",
+        "evidence": "No new evidence.",
+        "sources": []
+       },
+       "Finishing and consistency": null
+      }
+     },
+     "new_evidence_not_scored": "This job found one long-term owner (4 Bamboo top-handle bags bought 2010-2022) who rates them her best-wearing bags (https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817/). Recorded only; piece-1 scores are copied unchanged."
+    },
+    {
+     "name": "Jackie 1961 Medium in smooth leather, black",
+     "why_core": "Gucci's 1961 hobo, reissued in 2020 and carried since in mini, small and medium in plain leather; the house's main all-leather shoulder bag. The Horsebit 1955 was not added because most of it is sold in GG coated canvas.",
+     "price_usd": null,
+     "price_source": "US retail not verified (gucci.com blocks automated fetch; Farfetch medium sold out with no price shown)",
+     "spec_sheet": {
+      "composition": "100% leather outer; 100% suede lining",
+      "mill": "unknown",
+      "made_in": "Italy (Farfetch)",
+      "construction": "Piston clasp (only hardware), internal zip and slip pockets, adjustable shoulder strap plus detachable adjustable strap",
+      "disclosure": 1,
+      "sources": [
+       "https://www.farfetch.com/shopping/women/gucci-medium-jackie-1961-shoulder-bag-item-17408370.aspx"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "retailer spec + editor test",
+       "evidence": "Leather outer with suede lining; Marie Claire's accessories director found it sturdy rather than supple and scuff-resistant. Several owners report underside strap wrinkling in the smooth leather after one or two uses, suggesting a thin finished surface. Hide and tannery undisclosed.",
+       "sources": [
+        "https://www.farfetch.com/shopping/women/gucci-medium-jackie-1961-shoulder-bag-item-17408370.aspx",
+        "https://www.marieclaire.com/fashion/a33456436/fashion-test-drive-gucci-jackie-1961-bag",
+        "https://forum.purseblog.com/threads/gucci-jackie-1961-smell-wear-and-tear.1060771"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "retailer spec + editor (cap 3.5)",
+       "evidence": "Suede lining, internal pockets, single piston clasp; editor found the shape holds well. No teardown.",
+       "sources": [
+        "https://www.farfetch.com/shopping/women/gucci-medium-jackie-1961-shoulder-bag-item-17408370.aspx",
+        "https://www.marieclaire.com/fashion/a33456436/fashion-test-drive-gucci-jackie-1961-bag"
+       ]
+      },
+      "Durability": {
+       "score": 3,
+       "basis": "anecdotal (n=5)",
+       "evidence": "One owner of a small Jackie reports the strap still looks new after about a year; the editor reports scuff resistance. Wrinkling under the strap appears within days for 3 of 4 forum owners (cosmetic; one commenter says it softens). Mixed, thin sample: held at 3.",
+       "sources": [
+        "https://forum.purseblog.com/threads/gucci-jackie-1961-smell-wear-and-tear.1060771",
+        "https://www.marieclaire.com/fashion/a33456436/fashion-test-drive-gucci-jackie-1961-bag"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 2.5,
+       "basis": "anecdotal (n=4 owners, same piece)",
+       "evidence": "Of 4 forum owners of the smooth Jackie 1961, 2 report a strong chemical odour on arrival (one replacement still smelled), and one received two bags in a row with strap wrinkling and worn piping. Rate is high (2 of 4) but n is small.",
+       "sources": [
+        "https://forum.purseblog.com/threads/gucci-jackie-1961-smell-wear-and-tear.1060771"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://forum.purseblog.com/threads/gucci-jackie-1961-smell-wear-and-tear.1060771",
+       "https://www.marieclaire.com/fashion/a33456436/fashion-test-drive-gucci-jackie-1961-bag"
+      ],
+      "n": 5,
+      "defect_mentions": {
+       "odour on arrival": 2,
+       "strap underside wrinkling": 3,
+       "piping wear on arrival": 1
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0,
+      "notes": "Thread is a complaint-seeking thread (selection bias toward problems). All counted mentions concern the smooth-leather Jackie 1961."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": null,
+      "care": "Wipe moisture without rubbing, air-dry, keep from heat and sun; overfilling distorts the curved rim (reseller guide)",
+      "weight_or_warmth": null,
+      "weight": null,
+      "alteration": null,
+      "repair": "Gucci 2-year warranty covers functional defects (stitching, zips, clasps), not scuffs",
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "A good-looking classic, but check a new bag for odour and strap wrinkling before you leave the store.",
+      "closure_type": "Piston clasp (press-and-slide lock on the front)",
+      "closure_ease": "Inferred from mechanism: the piston needs a pinch and push; manageable, slower than a magnet",
+      "strap_options": "Fixed adjustable shoulder strap plus a detachable adjustable strap (shoulder or crossbody)",
+      "stands_on_own": "No, a hobo",
+      "fits_essentials": "Small size held wallet, phone, keys, lipstick with room to spare (editor); medium is larger",
+      "sources": [
+       "https://forum.purseblog.com/threads/gucci-jackie-1961-smell-wear-and-tear.1060771",
+       "https://www.marieclaire.com/fashion/a33456436/fashion-test-drive-gucci-jackie-1961-bag",
+       "https://www.farfetch.com/shopping/women/gucci-medium-jackie-1961-shoulder-bag-item-17408370.aspx",
+       "https://pursemaison.com/blogs/journal/is-the-gucci-jackie-1961-worth-it-an-honest-buyers-guide"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 100,
+     "quality_score_0_5": 3.25,
+     "sources": [
+      "https://forum.purseblog.com/threads/gucci-jackie-1961-smell-wear-and-tear.1060771",
+      "https://www.farfetch.com/shopping/women/gucci-medium-jackie-1961-shoulder-bag-item-17408370.aspx",
+      "https://www.marieclaire.com/fashion/a33456436/fashion-test-drive-gucci-jackie-1961-bag"
+     ]
+    }
+   ],
+   "brand_quality_note": "The Jackie 1961 scores just below the Bamboo 1947 (3.25 vs 3.5): similar leather and suede lining, but owners report new-bag odour and strap wrinkling. Buy the Bamboo if choosing one.",
+   "brand_quality_score_0_5": 3.38,
+   "piece_spread": 0.25,
+   "pieces_in_brand_mean": 2,
+   "desirability": {
+    "brand": "Gucci",
+    "resale_score": 6.0,
+    "demand_score": 6.5,
+    "insider_score": 3,
+    "fullprice_score": 5,
+    "taste_score": 7,
+    "momentum": 7,
+    "staying_power": 7,
+    "since_year": 1947,
+    "since_year_source": "Bamboo handle bag lineage from 1947 (direct predecessor); the 1947 model itself is recent: unverified launch year (widely reported; not re-checked this pass)",
+    "trend_volatility": false,
+    "score": 5.53,
+    "score_excl_resale_normalized": 5.37,
+    "evidence": {
+     "resale": {
+      "note": "60% of retail; Rebag Clair 2021 brand chart read: about 60%.",
+      "sources": [
+       "/home/claude/w/research/desirability.json"
+      ]
+     },
+     "demand": {
+      "note": "Lyst #9, #5, #5, #4 (hype strong) but Gucci revenue -6% comparable in Q3-26; Bamboo 1947 is not a top-10 resale model.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+       "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+       "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+       "https://fashionunited.com/news/business/kering-q3-revenue-remains-stable-as-jewelry-and-eyewear-offset-gucci-contraction/2026102375358"
+      ]
+     },
+     "insider": {
+      "note": "Fortune contrasts Gucci with stealth-wealth brands; absent from quiet-luxury lists.",
+      "sources": [
+       "https://fortune.com/2023/07/24/stealth-wealth-clothing-succession",
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "Gucci RTW on The Outnet and Mytheresa sale; Gucci listed in Woodbury Common directory (via print page); bags not in Mytheresa bag-sale facet.",
+      "sources": [
+       "https://www.theoutnet.com/en-us/designers",
+       "https://www.mytheresa.com/us/en/women/sale",
+       "https://www.mytheresa.com/us/en/women/sale/bags",
+       "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+      ]
+     },
+     "taste": {
+      "note": "Bamboo handle and bamboo turn-lock are a signature non-logo element; no GG print on this leather reference.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Long lineage, but brand resale has fallen since 2021 peak and revenue is contracting.",
+      "sources": []
+     }
+    },
+    "confidence": "medium"
+   },
+   "desirability_source": "research/desirability_8b/handbags.json (copied unchanged)",
+   "red_team": "Gucci's best-known lines are coated canvas and are not scored here. Jackie QC complaints come from a thread started to ask about defects, so the rate is likely inflated; prices unverified because gucci.com blocks fetch.",
+   "positive_evidence": [
+    "Long-term owner rates four Bamboo top handles (2010-2022) as her best-wearing bags",
+    "Editor found the Jackie sturdy and scuff-resistant"
+   ],
+   "confidence": "low",
+   "status": "ranked"
+  },
+  {
+   "brand": "Mansur Gavriel",
+   "pieces": [
+    {
+     "name": "Small Tote in vegetable-tanned leather",
+     "piece_role": "piece 1 (current locked reference bag, copied unchanged)",
+     "why_core": "The vegetable-tanned tote that founded the brand (2013) and the locked reference.",
+     "price_usd": 525,
+     "price_source": "https://www.yoogiscloset.com/mansur-gavriel-black-flamma-vegetable-tanned-leather-small-tote-bag.html | Retail as recorded by Yoogi's Closet resale listing; brand page shows waitlist with no price. Low-confidence price, may be dated. Checked 2026-11-30.",
+     "spec_sheet": {
+      "composition": "Shell 100% Italian vegetable-tanned leather; interior side finished with contrast matte patent coating; no fabric lining",
+      "mill": "unknown",
+      "made_in": "Italy (brand page)",
+      "construction": "single-layer leather, glazed edges, stitched handles",
+      "disclosure": 2,
+      "sources": [
+       "https://mansurgavriel.com/products/black-small-tote-flamma",
+       "https://www.yoogiscloset.com/mansur-gavriel-black-flamma-vegetable-tanned-leather-small-tote-bag.html"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 4,
+       "basis": "owner_report/spec as recorded in source file",
+       "evidence": "Italian vegetable-tanned leather, uncoated exterior that patinas; owners note it starts stiff but is resilient (water spots dry out). Tannery unnamed.",
+       "sources": [
+        "https://mansurgavriel.com/products/black-small-tote-flamma",
+        "https://forum.purseblog.com/threads/mansur-gavriel-feels-like-cardboard.1069319"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "owner_report/spec as recorded in source file",
+       "evidence": "Simple unlined single-layer build with glazed edges and a coated interior face; resale bag shows hairline cracks in the edge glazing at the handle bases.",
+       "sources": [
+        "https://www.yoogiscloset.com/mansur-gavriel-black-flamma-vegetable-tanned-leather-small-tote-bag.html"
+       ]
+      },
+      "Durability": {
+       "score": 3,
+       "basis": "owner_report/spec as recorded in source file",
+       "evidence": "Veg-tan scratches and goes splotchy in rain for some owners but scratches blend with use; glazing cracks at handle bases and corner wear on a like-new resale example.",
+       "sources": [
+        "https://forum.purseblog.com/threads/coated-leather-bucket-bag-what-does-this-mean.946318/page-2",
+        "https://www.yoogiscloset.com/mansur-gavriel-black-flamma-vegetable-tanned-leather-small-tote-bag.html"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Mixed anecdotes (stiff 'cardboard' feel on a sale piece) but no systematic QC evidence.",
+       "sources": [
+        "https://forum.purseblog.com/threads/mansur-gavriel-feels-like-cardboard.1069319"
+       ]
+      }
+     },
+     "gates_applied": [],
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": null,
+      "care": "Keep from water and prolonged sun; condition regularly with leather conditioner",
+      "weight_or_warmth": "1 lb 3.3 oz (about 545 g, light-medium)",
+      "weight": "1 lb 3.3 oz (about 545 g, light-medium)",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": "This item marked final sale on mansurgavriel.com",
+      "caveat": "Veg-tan starts stiff, spots in rain and scratches; glazing can crack at handle bases",
+      "closure_type": null,
+      "closure_ease": null,
+      "strap_options": "Two handles, 8.75 in drop; no strap listed",
+      "stands_on_own": "No (unstructured tote)",
+      "fits_essentials": "13-in laptop; detachable pouch",
+      "sources": [
+       "https://mansurgavriel.com/products/black-small-tote-flamma",
+       "https://forum.purseblog.com/threads/mansur-gavriel-feels-like-cardboard.1069319",
+       "https://www.yoogiscloset.com/mansur-gavriel-black-flamma-vegetable-tanned-leather-small-tote-bag.html"
+      ],
+      "guidance_source": "research_v3/guidance_handbags_cashmere.json (copied)"
+     },
+     "sources": [
+      "https://forum.purseblog.com/threads/coated-leather-bucket-bag-what-does-this-mean.946318/page-2",
+      "https://forum.purseblog.com/threads/mansur-gavriel-feels-like-cardboard.1069319",
+      "https://mansurgavriel.com/products/black-small-tote-flamma",
+      "https://www.yoogiscloset.com/mansur-gavriel-black-flamma-vegetable-tanned-leather-small-tote-bag.html"
+     ],
+     "evidenced_weight_pct": 85,
+     "quality_score_0_5": 3.41,
+     "copied_from": "research/handbags.json",
+     "red_team_source": "Some colorways are coated (appear painted, no patina); check variant. Brand heavily discounts (65% sale banners), so full retail is rarely paid.",
+     "topup_note": null
+    },
+    {
+     "name": "Everyday Soft Tote in calf, Black/Flamma",
+     "why_core": "Carried since 2021 in several leathers and colours and still at full price while much of the range is discounted; the brand's current everyday leather tote.",
+     "price_usd": 895,
+     "price_source": "https://www.mansurgavriel.com/products/everyday-soft-tote-black-flamma.json (US brand site feed, checked 2026-12-01; RTR lists an earlier retail of $795)",
+     "spec_sheet": {
+      "composition": "Italian tumbled calf exterior; lambskin lining (Luxe Digital hands-on); brand feed does not state lining",
+      "mill": "unknown",
+      "made_in": "Italy (Luxe Digital); RTR says imported",
+      "construction": "Unstructured open tote, reinforced handles, interior pocket, detachable pouch, no hardware",
+      "disclosure": 1,
+      "sources": [
+       "https://www.mansurgavriel.com/products/everyday-soft-tote-black-flamma.json",
+       "https://luxe.digital/style/mansur-gavriel-everyday-soft-tote-review.md",
+       "https://www.renttherunway.com/shop/designers/mansur_gavriel_accessories/everyday_soft_tote_black"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "spec + hands-on editor",
+       "evidence": "Italian tumbled calf, soft but thin per a hands-on review; scratches with use. No coating reported. Tannery unnamed.",
+       "sources": [
+        "https://www.mansurgavriel.com/products/everyday-soft-tote-black-flamma.json",
+        "https://luxe.digital/style/mansur-gavriel-everyday-soft-tote-review.md"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "hands-on editor",
+       "evidence": "Leather (lambskin) lined, reinforced handles that did not stretch or twist under load, stitching held up to close inspection; simple build with no hardware to fail.",
+       "sources": [
+        "https://luxe.digital/style/mansur-gavriel-everyday-soft-tote-review.md"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No 6+ month owner reports. RTR shows 4.5/5 from 12 renters but no written wear comments on the page.",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/mansur_gavriel_accessories/everyday_soft_tote_black"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://luxe.digital/style/mansur-gavriel-everyday-soft-tote-review.md",
+       "https://www.renttherunway.com/shop/designers/mansur_gavriel_accessories/everyday_soft_tote_black"
+      ],
+      "n": 13,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "One hands-on review plus 12 RTR ratings without visible text."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "21.5 x 11.8 x 9 in; handle drop 9.8 in (RTR, Luxe Digital)",
+      "care": "Keep from water and prolonged sun; condition regularly with leather conditioner",
+      "weight_or_warmth": "About 690 g (light)",
+      "weight": "About 690 g (light for its size; Luxe Digital). Brand feed weight of 227 g looks like a placeholder.",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "Light and roomy, but it is open-topped and slouchy, and the thin calf scratches.",
+      "closure_type": "Open top, no closure",
+      "closure_ease": "Nothing to operate; contents are not secured",
+      "strap_options": "Two shoulder handles (9.8 in drop); no crossbody",
+      "stands_on_own": "No, it slumps",
+      "fits_essentials": "Yes, easily: up to a 16-inch laptop plus daily items; detachable pouch for keys and cards",
+      "sources": [
+       "https://luxe.digital/style/mansur-gavriel-everyday-soft-tote-review.md",
+       "https://www.renttherunway.com/shop/designers/mansur_gavriel_accessories/everyday_soft_tote_black",
+       "https://www.mansurgavriel.com/products/everyday-soft-tote-black-flamma.json",
+       "https://www.mansurgavriel.com/collections/tote/products.json"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.5,
+     "sources": [
+      "https://luxe.digital/style/mansur-gavriel-everyday-soft-tote-review.md",
+      "https://www.mansurgavriel.com/products/everyday-soft-tote-black-flamma.json",
+      "https://www.renttherunway.com/shop/designers/mansur_gavriel_accessories/everyday_soft_tote_black"
+     ]
+    }
+   ],
+   "brand_quality_note": "Both pieces land at about 3.4-3.5: the vegetable-tanned Tote has the better leather but an unlined, edge-glazed build; the Everyday Soft Tote has thinner calf but a lambskin lining. Spread is small.",
+   "brand_quality_score_0_5": 3.46,
+   "piece_spread": 0.09,
+   "pieces_in_brand_mean": 2,
+   "desirability": {
+    "brand": "Mansur Gavriel",
+    "resale_score": null,
+    "demand_score": 3.5,
+    "insider_score": 3,
+    "fullprice_score": 2,
+    "taste_score": 9,
+    "momentum": 3,
+    "staying_power": 4,
+    "since_year": 2013,
+    "since_year_source": "Brand debut tote 2013: unverified launch year (widely reported; not re-checked this pass)",
+    "trend_volatility": false,
+    "score": null,
+    "score_excl_resale_normalized": 4.17,
+    "evidence": {
+     "resale": {
+      "note": "No resale % in existing research; left null for pipeline imputation. ",
+      "sources": []
+     },
+     "demand": {
+      "note": "Not in Lyst top 20 or resale rankings; earlier fame (2013 tote) faded.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+       "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+       "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+      ]
+     },
+     "insider": {
+      "note": "Not on fetched quiet-luxury lists.",
+      "sources": [
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+       "https://luxurycolumnist.com/quiet-luxury-brands/"
+      ]
+     },
+     "fullprice": {
+      "note": "Earlier research: 65% sale banners; brand on The Outnet women's A-Z.",
+      "sources": [
+       "https://www.theoutnet.com/en-us/designers"
+      ]
+     },
+     "taste": {
+      "note": "No external logo; recognised by contrast-lined bucket/tote shape.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Spike in 2014-15, then faded.",
+      "sources": []
+     }
+    },
+    "confidence": "medium"
+   },
+   "desirability_source": "research/desirability_8b/handbags.json (copied unchanged)",
+   "red_team": "Heavy discounting across the range (many totes 40-55% off at check), so full price is rarely paid; durability evidence is thin for both.",
+   "positive_evidence": [
+    "Hands-on reviewer found the Everyday Soft Tote's handles held load without stretching",
+    "Veg-tan owners report water spots dry out"
+   ],
+   "confidence": "low",
+   "status": "ranked"
+  },
+  {
+   "brand": "Launer",
+   "pieces": [
+    {
+     "name": "Traviata, Ebony Black calf (3050-01)",
+     "piece_role": "piece 1 (current locked reference bag, copied unchanged)",
+     "why_core": "Launer's best-known structured top handle (the late Queen's bag) and the locked reference.",
+     "price_usd": 3580,
+     "price_source": "https://launer.com/s/traviata | US price $3,580 shown on launer.com with US currency selected (browser, checked 2026-11-30); GBP £2,850 = $3,719 at ECB 1.3048, so the US site price is used.",
+     "spec_sheet": {
+      "composition": "Shell 100% calf leather; lining suede (inkl) / 'fully lined' (Selfridges)",
+      "mill": "unknown",
+      "made_in": "England (Selfridges; inkl names Walsall)",
+      "construction": "turned edges; up to 8 hours per bag; one craftsperson per bag; steel handle plate; four feet",
+      "disclosure": 2,
+      "sources": [
+       "https://www.selfridges.com/GB/en/product/launer-traviata-leather-top-handle-bag_R04145013",
+       "https://www.inkl.com/news/launer-traviata-is-the-queen-mother-of-all-handbags",
+       "https://launer.com/s/traviata"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Calf leather disclosed; tannery and finish not named.",
+       "sources": [
+        "https://www.selfridges.com/GB/en/product/launer-traviata-leather-top-handle-bag_R04145013",
+        "https://www.inkl.com/news/launer-traviata-is-the-queen-mother-of-all-handbags"
+       ]
+      },
+      "Construction": {
+       "score": 4.5,
+       "basis": "spec",
+       "evidence": "Turned edges (more labour than painted), one craftsperson per bag, steel-reinforced handle and protective feet; stitch type undisclosed.",
+       "sources": [
+        "https://www.selfridges.com/GB/en/product/launer-traviata-leather-top-handle-bag_R04145013",
+        "https://www.inkl.com/news/launer-traviata-is-the-queen-mother-of-all-handbags"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": "owner_report",
+       "evidence": "No owner wear data found this wave.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": "owner_report",
+       "evidence": "Not scored.",
+       "sources": []
+      }
+     },
+     "gates_applied": [],
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "launer.com product pages and Trustpilot not fetched (rate limit)."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": null,
+      "care": null,
+      "weight_or_warmth": null,
+      "weight": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": "Complimentary worldwide shipping on bags; return terms not shown",
+      "caveat": "Made to order in the UK and priced in pounds; no US place to try found",
+      "closure_type": null,
+      "closure_ease": null,
+      "strap_options": "Top handle (steel-reinforced)",
+      "stands_on_own": null,
+      "fits_essentials": null,
+      "sources": [
+       "https://launer.com/s/traviata",
+       "https://launer.com/"
+      ],
+      "guidance_source": "research_v3/guidance_handbags_cashmere.json (copied)"
+     },
+     "sources": [
+      "https://launer.com/s/traviata",
+      "https://www.inkl.com/news/launer-traviata-is-the-queen-mother-of-all-handbags",
+      "https://www.selfridges.com/GB/en/product/launer-traviata-leather-top-handle-bag_R04145013"
+     ],
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 4.23,
+     "copied_from": "research/additions/handbags.json",
+     "red_team_source": "Site-wide 20% promotion running at check date, signalling softer demand. No outsourcing evidence; production consolidated in Walsall since 1981.",
+     "topup_note": null
+    },
+    {
+     "name": "Judi top-handle bag in calf (launer.com 3097-03, royal blue; also black)",
+     "why_core": "The smaller sister of the Traviata, in the range for decades and sold in calf, patent and exotics at Launer and Selfridges; the other Launer a buyer shortlists.",
+     "price_usd": 3105,
+     "price_source": "https://launer.com/p/3097-03 lists £2,380 (checked 2026-12-01); converted at ECB 1.3048 as in the locked record, not a US list price (launer.com US view not reachable this pass)",
+     "spec_sheet": {
+      "composition": "100% calf leather exterior (Selfridges); suede lining; leather interior plaque and mirror cover",
+      "mill": "unknown",
+      "made_in": "England",
+      "construction": "Rope-emblem push lock, gold-plated fittings, four gold-plated base studs, woven-lined zip pocket, detachable adjustable strap; handcrafted, up to 8 hours per bag (brand/retailer copy)",
+      "disclosure": 2,
+      "sources": [
+       "https://launer.com/p/3097-03",
+       "https://www.selfridges.com/US/en/product/launer-judi-leather-top-handle-bag_R04210636-S/"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Calf leather, suede-lined, same house leathers as the Traviata. Tannery and finish not named.",
+       "sources": [
+        "https://www.selfridges.com/US/en/product/launer-judi-leather-top-handle-bag_R04210636-S/",
+        "https://launer.com/p/3097-03"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand/retailer copy only (cap 3.5)",
+       "evidence": "Suede lining, base studs, plated hardware and a single-maker build of up to 8 hours are stated by the brand and Selfridges; turned edges are documented by press only for the Traviata, so not credited here.",
+       "sources": [
+        "https://launer.com/p/3097-03",
+        "https://www.selfridges.com/US/en/product/launer-judi-leather-top-handle-bag_R04210636-S/"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner wear data found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "launer.com robots unreachable for some pages; no owner reviews located."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "19.5 x 15 x 7.5 cm (25 cm to top of handle)",
+      "care": null,
+      "weight_or_warmth": null,
+      "weight": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": "Complimentary worldwide shipping on bags; return terms not shown",
+      "caveat": "Made to order in 5-7 weeks; a small, formal bag that suits a handbag-on-the-arm style.",
+      "closure_type": "Rope-emblem push lock (Selfridges calls it a push clasp)",
+      "closure_ease": "Inferred from mechanism: push-lock, one-handed, good for stiff fingers",
+      "strap_options": "Single top handle plus detachable adjustable shoulder strap (114-130 cm)",
+      "stands_on_own": "Structured with base studs; likely, not confirmed",
+      "fits_essentials": "Small: phone, card case, lipstick; a full wallet and glasses case unlikely together",
+      "sources": [
+       "https://launer.com/p/3097-03",
+       "https://www.selfridges.com/US/en/product/launer-judi-leather-top-handle-bag_R04210636-S/"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.77,
+     "sources": [
+      "https://launer.com/p/3097-03",
+      "https://www.selfridges.com/US/en/product/launer-judi-leather-top-handle-bag_R04210636-S/"
+     ]
+    }
+   ],
+   "brand_quality_note": "Same house leather and lining on both; the Judi scores lower (3.77 vs 4.23) only because its construction rests on brand copy, whereas the Traviata's turned edges are press-documented.",
+   "brand_quality_score_0_5": 4.0,
+   "piece_spread": 0.46,
+   "pieces_in_brand_mean": 2,
+   "desirability": {
+    "brand": "Launer",
+    "resale_score": null,
+    "demand_score": 2.5,
+    "insider_score": 4,
+    "fullprice_score": 3,
+    "taste_score": 5,
+    "momentum": 2,
+    "staying_power": 5,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": false,
+    "score": null,
+    "score_excl_resale_normalized": 3.5,
+    "evidence": {
+     "resale": {
+      "note": "No resale % in existing research; left null for pipeline imputation. ",
+      "sources": []
+     },
+     "demand": {
+      "note": "Not in Lyst or resale rankings; 20% sitewide promotion at check (earlier research).",
+      "sources": []
+     },
+     "insider": {
+      "note": "Royal heritage (late Queen's bag) rather than quiet-luxury coverage.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "20% sitewide promotion at check date.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Twisted-rope emblem hardware is a logo motif.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Royal heritage; Traviata launch year not sourced.",
+      "sources": []
+     }
+    },
+    "confidence": "low"
+   },
+   "desirability_source": "research/desirability_8b/handbags.json (copied unchanged)",
+   "red_team": "No owner durability data for either piece; site-wide promotions at the check date.",
+   "positive_evidence": [
+    "Made in Walsall, England, by one maker per bag (brand)"
+   ],
+   "confidence": "low",
+   "status": "ranked"
+  },
+  {
+   "brand": "Goyard",
+   "pieces": [
+    {
+     "name": "Saïgon Structuré PM in Goyardine canvas with Chevroches calfskin trim",
+     "piece_role": "piece 1 (current locked reference bag, copied unchanged)",
+     "why_core": "Goyard's structured top handle (2020) and the locked reference; scored under the canvas gate.",
+     "price_usd": 5490,
+     "price_source": "https://baguseek.com/knowledge-base/designers/goyard/models/saigon-bag | Goyard publishes no prices online (goyard.com blocked automated fetch). Midpoint of $5,390-5,590 PM retail estimates from myGemma/The RealReal listings (Apr 2026) as reported by BagUSeek; Sotheby's says around $5,000+. Not a brand-verified price.",
+     "spec_sheet": {
+      "composition": "Body Goyardine canvas; trim calfskin (Chevroches); lining cotton",
+      "mill": "unknown",
+      "made_in": "unknown",
+      "construction": "hand-carved beechwood handle; leather-reinforced corners; trunk-style rivets and corner brackets; removable leather strap",
+      "disclosure": 1,
+      "sources": [
+       "https://baguseek.com/knowledge-base/designers/goyard/models/saigon-bag",
+       "https://www.sothebys.com/en/articles/everything-about-the-goyard-saigon-bag"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Body is Goyardine canvas, not leather; coated-canvas gate caps materials at 2.5. Calfskin limited to trim and strap. [v3 cap applied 2026-12-01: was 2.5; brand copy or spec alone caps at 3.5, coated canvas at 3.]",
+       "sources": [
+        "https://baguseek.com/knowledge-base/designers/goyard/models/saigon-bag",
+        "https://www.sothebys.com/en/articles/everything-about-the-goyard-saigon-bag"
+       ]
+      },
+      "Construction": {
+       "score": 4,
+       "basis": "proxy",
+       "evidence": "Hand-carved wood handle, leather-reinforced corners, rivets and brackets drawn from trunk-making; lining is cotton.",
+       "sources": [
+        "https://baguseek.com/knowledge-base/designers/goyard/models/saigon-bag",
+        "https://www.sothebys.com/en/articles/everything-about-the-goyard-saigon-bag"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": "owner_report",
+       "evidence": "No owner wear data fetched.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": "owner_report",
+       "evidence": "Not scored.",
+       "sources": []
+      }
+     },
+     "gates_applied": [
+      "coated canvas body -> Leather max 2.5 (flag: coating is standard knowledge of Goyardine; fetched sources describe it only as Goyardine canvas)"
+     ],
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "No owner wear reports collected."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": null,
+      "care": null,
+      "weight_or_warmth": null,
+      "weight": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": "Goyard boutiques only (no official webshop); six US boutiques including New York (699 Madison Ave)",
+      "returns": null,
+      "caveat": "Body is coated canvas, not leather; boutique-only purchase",
+      "closure_type": null,
+      "closure_ease": null,
+      "strap_options": "Hand-carved wooden top handle plus removable leather strap",
+      "stands_on_own": null,
+      "fits_essentials": null,
+      "sources": [
+       "https://collectorscage.com/blogs/guides/where-to-buy-goyard",
+       "https://au.lifestyle.yahoo.com/sotheby-dolce-gabbana-vince-among-224700657.html",
+       "https://baguseek.com/knowledge-base/designers/goyard/models/saigon-bag"
+      ],
+      "guidance_source": "research_v3/guidance_handbags_cashmere.json (copied)"
+     },
+     "sources": [
+      "https://baguseek.com/knowledge-base/designers/goyard/models/saigon-bag",
+      "https://www.sothebys.com/en/articles/everything-about-the-goyard-saigon-bag"
+     ],
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.19,
+     "copied_from": "research/additions/handbags.json",
+     "red_team_source": "No published prices; made-in not stated in sources; canvas body at $5,000+.",
+     "topup_note": null,
+     "v3_gate_note": "Locked Leather score 2.5 was set under the old 2.5 canvas cap; the v3 cap is 3. Copied unchanged as instructed.",
+     "related_owner_evidence": "Mini Saïgon (sibling size) owners in the Goyard durability thread: 2, one with leather piping peeling within a month, one fine after 3 years; both note handle hardware squeak. Sibling, not counted against this piece. Source: https://forum.purseblog.com/threads/goyard-quality-and-durability-discussion.1047499/page-9"
+    },
+    {
+     "name": "Saint Louis PM tote in Goyardine canvas",
+     "why_core": "Goyard's defining bag and its best-seller (Fashionphile 2026 #7 most-shopped bag); there is no all-leather core Goyard bag that could be verified, so the Saint Louis is scored honestly under the coated-canvas rule.",
+     "price_usd": null,
+     "price_source": "Goyard publishes no prices; the only dated figure found ($1,200 PM classic colours, PurseBlog guide from the Barneys era) is years old and not used. https://www.purseblog.com/goyard/goyard-st-louis-tote-anjou-prices-size-comparison/",
+     "spec_sheet": {
+      "composition": "Goyardine: cotton, linen and hemp textile with a coating; leather trim and handles; unlined, reversible",
+      "mill": "n/a (house canvas)",
+      "made_in": null,
+      "construction": "Open tote, no closure, removable pouch, hand-painted chevron pattern, resin-filled handle bases (reader report)",
+      "disclosure": 1,
+      "sources": [
+       "https://www.purseblog.com/goyard/goyard-st-louis-tote-anjou-prices-size-comparison/"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 2.5,
+       "basis": "spec (coated-canvas main material, cap 3)",
+       "evidence": "Main material is coated textile, not leather; leather only at trim and handles. Scored at 2.5 to match the treatment of piece 1; within the v3 cap of 3.",
+       "sources": [
+        "https://www.purseblog.com/goyard/goyard-st-louis-tote-anjou-prices-size-comparison/"
+       ]
+      },
+      "Construction": {
+       "score": 2.5,
+       "basis": "spec + owner reports",
+       "evidence": "An unlined, unstructured tote with no closure; the handle-base joint is the recurring failure point in owner threads. Simple build with little to go wrong elsewhere.",
+       "sources": [
+        "https://www.purseblog.com/goyard/goyard-st-louis-tote-anjou-prices-size-comparison/",
+        "https://forum.purseblog.com/threads/st-louis-strap-handle-cracking-breaking-wrinkling-problems.662338/page-8",
+        "https://forum.purseblog.com/threads/is-goyard-st-louis-worth-the-money.851511/page-8"
+       ]
+      },
+      "Durability": {
+       "score": 3,
+       "basis": "owner reports (n=19, anecdotal, one complaint-seeking thread)",
+       "evidence": "Neutral thread: 9 of 10 owners report no problems, several after 2 to 5+ years; the durability thread adds 2 positive owners (one with 11 Saint Louis bags). A dedicated cracking thread shows 6 of 7 posters with handle cracking, some within weeks, but it is selection-biased. Combined raw rate 7 of 19 report handle cracking. Held at 3.",
+       "sources": [
+        "https://forum.purseblog.com/threads/is-goyard-st-louis-worth-the-money.851511/page-8",
+        "https://forum.purseblog.com/threads/goyard-quality-and-durability-discussion.1047499/page-8",
+        "https://forum.purseblog.com/threads/goyard-quality-and-durability-discussion.1047499/page-9",
+        "https://forum.purseblog.com/threads/st-louis-strap-handle-cracking-breaking-wrinkling-problems.662338/page-8"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 3,
+       "basis": "anecdotal",
+       "evidence": "Handle cracks on new bags and dye transfer from edge sealant (2 posts) indicate uneven QC between bags; most neutral-thread owners report none. Anecdotal.",
+       "sources": [
+        "https://forum.purseblog.com/threads/st-louis-strap-handle-cracking-breaking-wrinkling-problems.662338/page-8",
+        "https://forum.purseblog.com/threads/is-goyard-st-louis-worth-the-money.851511/page-8"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://forum.purseblog.com/threads/is-goyard-st-louis-worth-the-money.851511/page-8",
+       "https://forum.purseblog.com/threads/goyard-quality-and-durability-discussion.1047499/page-8",
+       "https://forum.purseblog.com/threads/goyard-quality-and-durability-discussion.1047499/page-9",
+       "https://forum.purseblog.com/threads/st-louis-strap-handle-cracking-breaking-wrinkling-problems.662338/page-8"
+      ],
+      "n": 19,
+      "defect_mentions": {
+       "handle cracking": 7,
+       "dye transfer from edging": 2,
+       "corner holes with heavy use": 1
+      },
+      "long_term_positive": 6,
+      "long_term_negative": 2,
+      "notes": "Rate 7/19 is inflated by a thread created to collect cracking reports (6 of 7 there). Excluding it: 1/12."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "PM about 11 x 19 (with handles) x 6 in",
+      "care": "Wipe the canvas; owners note it stiffens in cold weather; keep light colours from dark denim",
+      "weight_or_warmth": "Light",
+      "weight": "Light (coated textile, unlined); no gram figure found",
+      "alteration": null,
+      "repair": "Goyard boutiques take repairs; owner reports of turnaround range from about one to four months, one paid repair ($400, Hardy PM) went badly",
+      "where_to_try": "Goyard boutiques only (no official webshop); six US boutiques including New York (699 Madison Ave)",
+      "returns": null,
+      "caveat": "Light and nearly indestructible for most owners, but the handle bases can crack; inspect them before buying and avoid overloading.",
+      "closure_type": "None (open tote); pouch zips",
+      "closure_ease": "Nothing to operate; contents unsecured",
+      "strap_options": "Two shoulder handles; no crossbody",
+      "stands_on_own": "No",
+      "fits_essentials": "Yes, easily; removable pouch for small items",
+      "sources": [
+       "https://www.purseblog.com/goyard/goyard-st-louis-tote-anjou-prices-size-comparison/",
+       "https://forum.purseblog.com/threads/is-goyard-st-louis-worth-the-money.851511/page-8",
+       "https://forum.purseblog.com/threads/goyard-quality-and-durability-discussion.1047499/page-8",
+       "https://forum.purseblog.com/threads/st-louis-strap-handle-cracking-breaking-wrinkling-problems.662338/page-8"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 100,
+     "quality_score_0_5": 2.67,
+     "sources": [
+      "https://forum.purseblog.com/threads/goyard-quality-and-durability-discussion.1047499/page-8",
+      "https://forum.purseblog.com/threads/goyard-quality-and-durability-discussion.1047499/page-9",
+      "https://forum.purseblog.com/threads/is-goyard-st-louis-worth-the-money.851511/page-8",
+      "https://forum.purseblog.com/threads/st-louis-strap-handle-cracking-breaking-wrinkling-problems.662338/page-8",
+      "https://www.purseblog.com/goyard/goyard-st-louis-tote-anjou-prices-size-comparison/"
+     ]
+    }
+   ],
+   "brand_quality_note": "Both pieces are coated canvas and score low on material by rule. The Saint Louis (2.68) scores below the Saïgon (3.19 on 65% evidenced weight) because its construction is a simple unlined tote; it is the only piece with a real owner sample, which is mostly positive apart from handle-base cracking.",
+   "brand_quality_score_0_5": 2.93,
+   "piece_spread": 0.52,
+   "pieces_in_brand_mean": 2,
+   "desirability": {
+    "brand": "Goyard",
+    "resale_score": 10.0,
+    "demand_score": 8,
+    "insider_score": 6,
+    "fullprice_score": 10,
+    "taste_score": 3,
+    "momentum": 8,
+    "staying_power": 6,
+    "since_year": 2020,
+    "since_year_source": "Saïgon introduced 2020 (existing research)",
+    "trend_volatility": false,
+    "score": 7.65,
+    "score_excl_resale_normalized": 6.87,
+    "evidence": {
+     "resale": {
+      "note": "123% of retail; Rebag Clair 2025 Goyard brand 123%.",
+      "sources": [
+       "/home/claude/w/research/desirability.json"
+      ]
+     },
+     "demand": {
+      "note": "Top retention brand 2024 and 2025 (Rebag); Saint Louis #7 most-shopped bag (Fashionphile 2026); store-only, no e-commerce.",
+      "sources": [
+       "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+      ]
+     },
+     "insider": {
+      "note": "Insider favourite for scarcity and no e-commerce, but Goyardine is a recognisable monogram; not on fetched quiet-luxury lists.",
+      "sources": [
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "No published prices, no e-commerce, no sales; absent from Outnet, Mytheresa and Woodbury directories.",
+      "sources": [
+       "https://www.theoutnet.com/en-us/designers",
+       "https://www.mytheresa.com/us/en/women/sale",
+       "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+      ]
+     },
+     "taste": {
+      "note": "Goyardine chevron canvas is a monogram pattern covering the body.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Brand demand long-lived; this model is 6 years old.",
+      "sources": []
+     }
+    },
+    "confidence": "medium"
+   },
+   "desirability_source": "research/desirability_8b/handbags.json (copied unchanged)",
+   "red_team": "No published prices or made-in; handle-base cracking recurs across threads; repair turnaround is slow by owner accounts. Desirability and resale are far stronger than material quality.",
+   "positive_evidence": [
+    "Most neutral-thread Saint Louis owners report years of use without wear",
+    "One owner had Artois leather replaced after about 350 wears and calls it near new (https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817/page-2)"
+   ],
+   "confidence": "medium",
+   "status": "ranked"
+  },
+  {
+   "brand": "Chloé",
+   "pieces": [
+    {
+     "name": "Paddington bag in grained leather, Crafty Brown (CH25WS802P7527M)",
+     "piece_role": "piece 1 (current locked reference bag, copied unchanged)",
+     "why_core": "The 2025 reissue of Chloé's most famous bag and the locked reference.",
+     "price_usd": 2750,
+     "price_source": "https://www.chloe.com/us/shoulder-bag_cod45915455sk.html | US full retail on chloe.com, checked 2026-11-30.",
+     "spec_sheet": {
+      "composition": "Shell buffalo leather (grained); lining cotton; outside pocket lining suede calfskin",
+      "mill": "unknown (LWG certified)",
+      "made_in": "Italy, all stages (brand page)",
+      "construction": "cotton lining; aluminum padlock; C-buckles; zip",
+      "disclosure": 3,
+      "sources": [
+       "https://www.chloe.com/us/shoulder-bag_cod45915455sk.html",
+       "https://editorialist.com/fashion/chloe-paddington-bag-review/"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Buffalo, not calf, with a grained finish; LWG-certified sourcing; editorial calls it calfskin, the brand page says buffalo (brand page used).",
+       "sources": [
+        "https://www.chloe.com/us/shoulder-bag_cod45915455sk.html",
+        "https://editorialist.com/fashion/chloe-paddington-bag-review/"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Cotton lining and an aluminum (not brass) padlock lighten the bag but sit below the leather-lined peers; stitch and edges undisclosed.",
+       "sources": [
+        "https://www.chloe.com/us/shoulder-bag_cod45915455sk.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": "owner_report",
+       "evidence": "Reissue launched 2025; no long-term reports found.",
+       "sources": [
+        "https://editorialist.com/fashion/chloe-paddington-bag-review/"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": "owner_report",
+       "evidence": "No QC data.",
+       "sources": []
+      }
+     },
+     "gates_applied": [],
+     "review_sample": {
+      "sources": [
+       "https://editorialist.com/fashion/chloe-paddington-bag-review/"
+      ],
+      "n": 1,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Single first-hand editorial review, no wear period."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "36 x 18 x 18 cm",
+      "care": "Avoid overloading, humidity, heat, liquids; dab water marks with a white cloth",
+      "weight_or_warmth": "Lighter than the original (aluminum padlock); grams not stated",
+      "weight": "Lighter than the original (aluminum padlock); grams not stated",
+      "alteration": null,
+      "repair": "Brand points to after-sales or a specialist; no repair program stated",
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "Cotton lining; no long-term wear reports for the reissue",
+      "closure_type": "Single zip (padlock is decorative)",
+      "closure_ease": null,
+      "strap_options": "Two handles, 21 cm drop; hand or shoulder",
+      "stands_on_own": "No (slouchy)",
+      "fits_essentials": "Roomy main compartment; front, back and inside zip pockets (36 x 18 x 18 cm)",
+      "sources": [
+       "https://www.chloe.com/us/shoulder-bag_cod45915455sk.html",
+       "https://editorialist.com/fashion/chloe-paddington-bag-review/"
+      ],
+      "guidance_source": "research_v3/guidance_handbags_cashmere.json (copied)"
+     },
+     "sources": [
+      "https://editorialist.com/fashion/chloe-paddington-bag-review/",
+      "https://www.chloe.com/us/shoulder-bag_cod45915455sk.html"
+     ],
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.0,
+     "copied_from": "research/additions/handbags.json",
+     "red_team_source": "Material discrepancy between editorial (calfskin) and brand page (buffalo). Aluminum padlock replaces the heavy brass original.",
+     "topup_note": null,
+     "related_owner_evidence": "Older-generation Paddingtons: two long-term owners (since 2005-2006) report the leather going strong; one says the bag is heavy and the hardware is the issue. Earlier generation (brass lock, calf), not counted against the 2025 buffalo reissue. Sources: https://forum.purseblog.com/threads/how-did-your-chloe-bags-age-and-how-long-have-you-had-them-for.1028383 ; https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817/"
+    },
+    {
+     "name": "Marcie shoulder bag in grained calf",
+     "why_core": "Launched in 2009 and reintroduced about two years ago; Chloé's long-running plain leather bag with saddle stitching and minimal hardware, the house's quiet option.",
+     "price_usd": 2590,
+     "price_source": "https://www.purseblog.com/chloe/why-the-chloe-marcie-still-matters-in-2025/ (2025 article lists the soft-leather Marcie shoulder bag at $2,590; currency not labelled, chloe.com not re-checked)",
+     "spec_sheet": {
+      "composition": "100% grained calf exterior; fully lined in 100% calf leather; hardware 85% brass 15% zamac (Selfridges)",
+      "mill": "unknown (brand uses LWG-certified tanneries, per locked record)",
+      "made_in": "Italy",
+      "construction": "Flap front, saddle stitching, hand-wrapped handle (PurseBlog), adjustable shoulder strap",
+      "disclosure": 2,
+      "sources": [
+       "https://www.selfridges.com/GB/en/product/chloe-marcie-leather-shoulder-bag_R03988212/",
+       "https://www.purseblog.com/chloe/why-the-chloe-marcie-still-matters-in-2025/"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 4,
+       "basis": "retailer spec + owner reports (earlier generation)",
+       "evidence": "Grained calf, calf-lined. Owners of earlier Marcies describe the leather as thick, durable and holding up over years; current reissue described as softer. Tannery unnamed.",
+       "sources": [
+        "https://www.selfridges.com/GB/en/product/chloe-marcie-leather-shoulder-bag_R03988212/",
+        "https://forum.purseblog.com/threads/how-did-your-chloe-bags-age-and-how-long-have-you-had-them-for.1028383",
+        "https://www.purseblog.com/chloe/why-the-chloe-marcie-still-matters-in-2025/"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "retailer spec (cap 3.5)",
+       "evidence": "Full calf lining, saddle stitching, brass-dominant hardware; no teardown.",
+       "sources": [
+        "https://www.selfridges.com/GB/en/product/chloe-marcie-leather-shoulder-bag_R03988212/",
+        "https://www.purseblog.com/chloe/why-the-chloe-marcie-still-matters-in-2025/"
+       ]
+      },
+      "Durability": {
+       "score": 3.5,
+       "basis": "owner reports (n=4, earlier generation, anecdotal)",
+       "evidence": "Three owners in a Chloé ageing thread (one with five Marcies, the black satchel since 2015) report them holding up very well; a commenter has a Marcie over ten years old. No negative Marcie reports. Earlier generation, small n: capped at 3.5.",
+       "sources": [
+        "https://forum.purseblog.com/threads/how-did-your-chloe-bags-age-and-how-long-have-you-had-them-for.1028383",
+        "https://www.purseblog.com/chloe/why-the-chloe-marcie-still-matters-in-2025/"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample for the reissue.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://forum.purseblog.com/threads/how-did-your-chloe-bags-age-and-how-long-have-you-had-them-for.1028383",
+       "https://www.purseblog.com/chloe/why-the-chloe-marcie-still-matters-in-2025/"
+      ],
+      "n": 4,
+      "defect_mentions": {},
+      "long_term_positive": 3,
+      "long_term_negative": 0,
+      "notes": "All Marcie owner evidence predates the reissue; Rule 4 means no decline is assumed, but none is ruled out."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "Small shoulder: 19 x 16 x 9.5 cm (Selfridges); larger sizes sold",
+      "care": "Avoid overloading, humidity, heat, liquids; dab water marks with a white cloth",
+      "weight_or_warmth": null,
+      "weight": "Reader comments call Chloé bags heavy; no figure",
+      "alteration": null,
+      "repair": "Brand points to after-sales or a specialist; no repair program stated",
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "A proven long-lasting design in its earlier version; the softer reissue has no long-term record yet.",
+      "closure_type": "Flap front",
+      "closure_ease": "Inferred from mechanism: a flap is easy to lift; securing it depends on version",
+      "strap_options": "Adjustable shoulder strap (54 cm drop on the small); hand-wrapped top handle on the reissue",
+      "stands_on_own": "Not stated",
+      "fits_essentials": "Small fits a lot as a crossbody, medium a laptop (reader comments); one finds the opening narrow",
+      "sources": [
+       "https://www.selfridges.com/GB/en/product/chloe-marcie-leather-shoulder-bag_R03988212/",
+       "https://www.purseblog.com/chloe/why-the-chloe-marcie-still-matters-in-2025/",
+       "https://forum.purseblog.com/threads/how-did-your-chloe-bags-age-and-how-long-have-you-had-them-for.1028383"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 85,
+     "quality_score_0_5": 3.71,
+     "sources": [
+      "https://forum.purseblog.com/threads/how-did-your-chloe-bags-age-and-how-long-have-you-had-them-for.1028383",
+      "https://www.purseblog.com/chloe/why-the-chloe-marcie-still-matters-in-2025/",
+      "https://www.selfridges.com/GB/en/product/chloe-marcie-leather-shoulder-bag_R03988212/"
+     ]
+    }
+   ],
+   "brand_quality_note": "The Marcie (3.71) scores well above the Paddington reissue (3.0): calf with a calf lining versus buffalo with cotton lining and an aluminium lock. If buying one Chloé, the Marcie.",
+   "brand_quality_score_0_5": 3.35,
+   "piece_spread": 0.71,
+   "pieces_in_brand_mean": 2,
+   "desirability": {
+    "brand": "Chloé",
+    "resale_score": null,
+    "demand_score": 7.5,
+    "insider_score": 3,
+    "fullprice_score": 3,
+    "taste_score": 6,
+    "momentum": 8,
+    "staying_power": 4,
+    "since_year": 2005,
+    "since_year_source": "Paddington 2005, reissued 2025 (existing research)",
+    "trend_volatility": true,
+    "score": null,
+    "score_excl_resale_normalized": 5.1,
+    "evidence": {
+     "resale": {
+      "note": "No resale % in existing research; left null for pipeline imputation. ",
+      "sources": []
+     },
+     "demand": {
+      "note": "Lyst #9 Q3-26 (+2); Paddington searches +610% (Fashionphile 2026).",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+      ]
+     },
+     "insider": {
+      "note": "Not cited in quiet-luxury coverage.",
+      "sources": [
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "Chloé on The Outnet, in the Mytheresa bag sale and Woodbury outlet directory.",
+      "sources": [
+       "https://www.theoutnet.com/en-us/designers",
+       "https://www.mytheresa.com/us/en/women/sale/bags",
+       "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+      ]
+     },
+     "taste": {
+      "note": "Padlock is the signature; engraved Chloé on the lock.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Spike-then-gap history; reissue revival.",
+      "sources": []
+     }
+    },
+    "confidence": "medium"
+   },
+   "desirability_source": "research/desirability_8b/handbags.json (copied unchanged)",
+   "red_team": "Marcie durability evidence is from earlier production; the reissue is softer and untested. Price is from a 2025 article.",
+   "positive_evidence": [
+    "Chloé ageing thread: 17 of 18 owner model-reports positive, Marcie 3 of 3"
+   ],
+   "confidence": "low",
+   "status": "ranked"
+  },
+  {
+   "brand": "Strathberry",
+   "pieces": [
+    {
+     "name": "The Strathberry Midi Tote (smooth calf)",
+     "piece_role": "piece 1 (current locked reference bag, copied unchanged)",
+     "why_core": "The house's structured tote with the music-bar closure and the locked reference.",
+     "price_usd": 875,
+     "price_source": "https://us.strathberry.com/collections/sale/products/the-strathberry-midi-tote-black | US full retail $875 (on 30% promotion at check). Checked 2026-11-30.",
+     "spec_sheet": {
+      "composition": "Shell 100% calf leather; lining soft fibre (textile)",
+      "mill": "unknown (Italian)",
+      "made_in": "Spain (brand page)",
+      "construction": "edge-painted, metal feet, zip pocket; brand claims 20+ hours of handwork",
+      "disclosure": 3,
+      "sources": [
+       "https://us.strathberry.com/collections/sale/products/the-strathberry-midi-tote-black"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "owner_report/spec as recorded in source file",
+       "evidence": "100% Italian calf, smooth finish; tannery and finish level not stated. Disclosure of leather origin and assembly is better than most luxury houses.",
+       "sources": [
+        "https://us.strathberry.com/collections/sale/products/the-strathberry-midi-tote-black"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "owner_report/spec as recorded in source file",
+       "evidence": "Painted edges, metal feet, structured body; Tanner Leatherstein's deconstruction (as republished by the brand) judged materials and craft comparable to top luxury houses. Textile lining.",
+       "sources": [
+        "https://us.strathberry.com/collections/sale/products/the-strathberry-midi-tote-black",
+        "https://au.strathberry.com/blogs/house-of-strathberry/our-best-review-yet-from-tanner-leatherstein"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only one brief positive owner comment on Mumsnet with no duration. Insufficient.",
+       "sources": [
+        "https://www.mumsnet.com/talk/style_and_beauty/5398348-how-has-your-strathbury-bag-lasted-and-mulburry"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No independent QC evidence found.",
+       "sources": []
+      }
+     },
+     "gates_applied": [],
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "29.5 x 24 x 12.5 cm",
+      "care": null,
+      "weight_or_warmth": "0.8 kg (medium)",
+      "weight": "0.8 kg (medium)",
+      "alteration": null,
+      "repair": "12-month warranty (must register): free repair of manufacturing faults",
+      "where_to_try": null,
+      "returns": "us.strathberry.com: free returns (terms not shown)",
+      "caveat": "Textile lining; durability evidence is thin",
+      "closure_type": "Music Bar closure securing a flap",
+      "closure_ease": null,
+      "strap_options": "Top handle plus detachable adjustable strap (106-113 cm), shoulder or crossbody",
+      "stands_on_own": "Structured with gold feet",
+      "fits_essentials": "Not stated; interior slip and zip pockets",
+      "sources": [
+       "https://us.strathberry.com/collections/sale/products/the-strathberry-midi-tote-black",
+       "https://us.strathberry.com/pages/product-warranty"
+      ],
+      "guidance_source": "research_v3/guidance_handbags_cashmere.json (copied)"
+     },
+     "sources": [
+      "https://au.strathberry.com/blogs/house-of-strathberry/our-best-review-yet-from-tanner-leatherstein",
+      "https://us.strathberry.com/collections/sale/products/the-strathberry-midi-tote-black",
+      "https://www.mumsnet.com/talk/style_and_beauty/5398348-how-has-your-strathbury-bag-lasted-and-mulburry"
+     ],
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.5,
+     "copied_from": "research/handbags.json",
+     "red_team_source": "The teardown praise is presented on the brand's own blog. Frequent promotions. No decline reports found.",
+     "topup_note": {
+      "note": "Later top-up wave (research/additions/handbags.json topups) kept separate, not merged into piece-1 scores: its samples are brand-level or sibling-model, which rubric rule 2 excludes from this piece.",
+      "topup": {
+       "reference_item": "The Strathberry Midi Tote (smooth calf)",
+       "review_sample": {
+        "sources": [
+         "https://uk.trustpilot.com/review/strathberry.com?page=10"
+        ],
+        "n": 20,
+        "defect_mentions": {
+         "stitching coming away": 1,
+         "zip failure within a year": 1,
+         "colour transfer": 1,
+         "broken charm": 1
+        },
+        "long_term_positive": 0,
+        "long_term_negative": 1,
+        "notes": "Trustpilot page 10 (brand-level; TrustScore 4.3 from about 697). No Midi Tote named; models are Mosaic, Mini Tote, Tote. Defect mention rate about 10%. Mostly service reviews."
+       },
+       "Durability": {
+        "score": null,
+        "basis": "owner_report",
+        "evidence": "No Midi Tote wear reports; the one sub-one-year zip failure is a Mosaic (sibling). Not scored.",
+        "sources": [
+         "https://uk.trustpilot.com/review/strathberry.com?page=10"
+        ]
+       },
+       "Finishing and consistency": {
+        "score": 3,
+        "basis": "owner_report",
+        "evidence": "Brand-level, sibling models flagged: 2 of 20 reviews report construction defects (stitching coming away, zip detached). Anecdotal-level sample on one page.",
+        "sources": [
+         "https://uk.trustpilot.com/review/strathberry.com?page=10"
+        ]
+       }
+      }
+     }
+    },
+    {
+     "name": "Mosaic bag in grained calf",
+     "why_core": "Strathberry's best-known shoulder bag (the multi-panel flap), sold in many colours each season and the model owners mention most often.",
+     "price_usd": 745,
+     "price_source": "https://us.strathberry.com/collections/ss23/products/mosaic-bag-oat (US brand site list price; on 25% promotion at $559, checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "100% calf leather, grain finish; soft fibre (textile) lining",
+      "mill": "unknown",
+      "made_in": "Spain (handmade)",
+      "construction": "Panelled structured body, magnetic flap, music-bar hardware, leather top handle, detachable 114 cm strap, internal zip pocket",
+      "disclosure": 3,
+      "sources": [
+       "https://us.strathberry.com/collections/ss23/products/mosaic-bag-oat"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "spec + owner reports",
+       "evidence": "Grained calf; owners call it soft and supple and one praises leather and hardware as very good. Tannery and finish level not named.",
+       "sources": [
+        "https://us.strathberry.com/collections/ss23/products/mosaic-bag-oat",
+        "https://thingsbloggersliedabout.substack.com/p/strathberry-mosaic-in-oat-605",
+        "https://www.mumsnet.com/talk/style_and_beauty/5547635-what-do-people-think-of-strathberry-bags-especially-the-mosaic"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "brand spec (brand-copy cap 3.5)",
+       "evidence": "Textile lining, magnetic flap and multi-panel construction (more seams than a single-panel flap). The Tanner Leatherstein teardown credited to piece 1 was of a different model and is not transferred.",
+       "sources": [
+        "https://us.strathberry.com/collections/ss23/products/mosaic-bag-oat"
+       ]
+      },
+      "Durability": {
+       "score": 3,
+       "basis": "anecdotal owner reports (n=5)",
+       "evidence": "Three Mumsnet owners use their Mosaics regularly with no reported problems (no durations); one owner of a light Oat Mosaic reports recurring dye transfer from dark clothing (cleanable). One Trustpilot review on a sampled page reports a Mosaic zip failure within a year. Mixed and thin: 3.",
+       "sources": [
+        "https://www.mumsnet.com/talk/style_and_beauty/5547635-what-do-people-think-of-strathberry-bags-especially-the-mosaic",
+        "https://thingsbloggersliedabout.substack.com/p/strathberry-mosaic-in-oat-605",
+        "https://uk.trustpilot.com/review/strathberry.com?page=10"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No model-specific QC sample beyond the single zip report counted under Durability.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mumsnet.com/talk/style_and_beauty/5547635-what-do-people-think-of-strathberry-bags-especially-the-mosaic",
+       "https://thingsbloggersliedabout.substack.com/p/strathberry-mosaic-in-oat-605",
+       "https://uk.trustpilot.com/review/strathberry.com?page=10"
+      ],
+      "n": 5,
+      "defect_mentions": {
+       "dye transfer (light colour)": 1,
+       "zip failure under 1 year": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 1,
+      "notes": "Durations mostly not stated."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "23 x 18 x 12 cm",
+      "care": null,
+      "weight_or_warmth": "0.635 kg (medium)",
+      "weight": "0.635 kg (medium)",
+      "alteration": null,
+      "repair": "12-month warranty (must register): free repair of manufacturing faults",
+      "where_to_try": null,
+      "returns": "us.strathberry.com: free returns (terms not shown)",
+      "caveat": "Good value at its price, often discounted; light colours pick up denim dye.",
+      "closure_type": "Magnetic flap",
+      "closure_ease": "Easy; owner found it quick to open yet secure on the subway",
+      "strap_options": "Leather top handle plus detachable adjustable crossbody strap",
+      "stands_on_own": "Structured base; likely",
+      "fits_essentials": "Yes: owner found ample, easy-to-reach storage for daily items",
+      "sources": [
+       "https://us.strathberry.com/collections/ss23/products/mosaic-bag-oat",
+       "https://www.mumsnet.com/talk/style_and_beauty/5547635-what-do-people-think-of-strathberry-bags-especially-the-mosaic",
+       "https://thingsbloggersliedabout.substack.com/p/strathberry-mosaic-in-oat-605"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 85,
+     "quality_score_0_5": 3.21,
+     "sources": [
+      "https://thingsbloggersliedabout.substack.com/p/strathberry-mosaic-in-oat-605",
+      "https://uk.trustpilot.com/review/strathberry.com?page=10",
+      "https://us.strathberry.com/collections/ss23/products/mosaic-bag-oat",
+      "https://www.mumsnet.com/talk/style_and_beauty/5547635-what-do-people-think-of-strathberry-bags-especially-the-mosaic"
+     ]
+    }
+   ],
+   "brand_quality_note": "The Mosaic (3.21) scores a little below the Midi Tote (3.5): same calf and textile lining, but the Midi Tote's construction is supported by a third-party teardown while the Mosaic's rests on brand copy.",
+   "brand_quality_score_0_5": 3.35,
+   "piece_spread": 0.29,
+   "pieces_in_brand_mean": 2,
+   "desirability": {
+    "brand": "Strathberry",
+    "resale_score": null,
+    "demand_score": 3.5,
+    "insider_score": 3,
+    "fullprice_score": 3,
+    "taste_score": 6,
+    "momentum": 3,
+    "staying_power": 4,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": false,
+    "score": null,
+    "score_excl_resale_normalized": 3.77,
+    "evidence": {
+     "resale": {
+      "note": "No resale % in existing research; left null for pipeline imputation. ",
+      "sources": []
+     },
+     "demand": {
+      "note": "Not in Lyst; Kite Hobo on WWW spring 2026 'shop more' list.",
+      "sources": [
+       "https://www.whowhatwear.com/fashion/shopping/best-quiet-luxury-spring-bags-2026"
+      ]
+     },
+     "insider": {
+      "note": "Only a 'shop more' mention on a WWW bag list.",
+      "sources": [
+       "https://www.whowhatwear.com/fashion/shopping/best-quiet-luxury-spring-bags-2026"
+      ]
+     },
+     "fullprice": {
+      "note": "Earlier research: frequent promotions.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Metal music-bar closure is signature hardware (not a wordmark) but conspicuous.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Royal-association bump, otherwise steady mid demand.",
+      "sources": []
+     }
+    },
+    "confidence": "low"
+   },
+   "desirability_source": "research/desirability_8b/handbags.json (copied unchanged)",
+   "red_team": "Frequent promotions; textile linings; the only teardown is republished on the brand's own blog; Mosaic owner reports lack durations.",
+   "positive_evidence": [
+    "Owners praise leather and hardware; magnetic flap is easy to use"
+   ],
+   "confidence": "low",
+   "status": "ranked"
+  },
+  {
+   "brand": "Fendi",
+   "pieces": [
+    {
+     "name": "Baguette Black leather bag (8BR600AT57F15ZW), calfskin with embossed FF motif",
+     "piece_role": "piece 1 (current locked reference bag, copied unchanged)",
+     "why_core": "Fendi's 1997 icon and the locked reference; the only regular leather Baguette open on the US site was the embossed-FF version.",
+     "price_usd": 3850,
+     "price_source": "https://www.fendi.com/us-en/woman/bags/baguette-black-leather-bag-8br600at57f15zw | US full retail on fendi.com, checked 2026-11-30. The plain nappa Baguettes shown were sold out or not listed in the US; this is the regular-size leather Baguette available.",
+     "spec_sheet": {
+      "composition": "Shell 100% calfskin; interior/lining 100% lambskin (nappa)",
+      "mill": "unknown",
+      "made_in": "Italy (brand page)",
+      "construction": "leather-lined; metal FF clasp over magnetic closure; detachable strap",
+      "disclosure": 2,
+      "sources": [
+       "https://www.fendi.com/us-en/woman/bags/baguette-black-leather-bag-8br600at57f15zw"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Calfskin is disclosed, but the 3D embossed FF surface is a pressed finish, so grain quality cannot be read; tannery not named. Not capped at 3 because no evidence of corrected grain.",
+       "sources": [
+        "https://www.fendi.com/us-en/woman/bags/baguette-black-leather-bag-8br600at57f15zw"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Full lambskin interior is above standard for the price band; metal clasp; stitch method and edge finish undisclosed.",
+       "sources": [
+        "https://www.fendi.com/us-en/woman/bags/baguette-black-leather-bag-8br600at57f15zw"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": "owner_report",
+       "evidence": "No 6+ month wear reports found for leather Baguettes.",
+       "sources": [
+        "https://forum.purseblog.com/threads/hardware-on-my-new-baguette.1033925/"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": "owner_report",
+       "evidence": "One owner reports a new boutique Baguette arriving scratched and looking handled; single report, not scored.",
+       "sources": [
+        "https://forum.purseblog.com/threads/hardware-on-my-new-baguette.1033925/"
+       ]
+      }
+     },
+     "gates_applied": [],
+     "review_sample": {
+      "sources": [
+       "https://forum.purseblog.com/threads/hardware-on-my-new-baguette.1033925/"
+      ],
+      "n": 2,
+      "defect_mentions": {
+       "hardware/surface scratches on arrival": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Anecdotal; separate PurseForum threads flag quality issues on sequin Baguettes and jacquard pilling, not the leather reference."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "27 x 15 x 6 cm",
+      "care": null,
+      "weight_or_warmth": "0.49 kg (light)",
+      "weight": "0.49 kg (light)",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": "fendi.com: free returns within 14 days, unused with tags, online or in selected boutiques",
+      "caveat": "One owner's new boutique Baguette arrived scratched",
+      "closure_type": "Magnetic flap with decorative FF clasp",
+      "closure_ease": "Inferred from mechanism, not from owner reports: magnetic flap opens with no grip needed.",
+      "strap_options": "Detachable handle and detachable shoulder strap (46 cm drop); hand, shoulder or crossbody",
+      "stands_on_own": null,
+      "fits_essentials": "6.7-in phone, a large wallet or glasses case, keys, headphones; one inner zip pocket",
+      "sources": [
+       "https://www.fendi.com/us-en/woman/bags/baguette-black-leather-bag-8br600at57f15zw",
+       "https://forum.purseblog.com/threads/hardware-on-my-new-baguette.1033925/"
+      ],
+      "guidance_source": "research_v3/guidance_handbags_cashmere.json (copied)"
+     },
+     "sources": [
+      "https://forum.purseblog.com/threads/hardware-on-my-new-baguette.1033925/",
+      "https://www.fendi.com/us-en/woman/bags/baguette-black-leather-bag-8br600at57f15zw"
+     ],
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.5,
+     "copied_from": "research/additions/handbags.json",
+     "red_team_source": "PurseForum threads question QC on sequin Baguettes and pilling on FF jacquard versions (not this leather model). Embossed logo leather hides grain quality.",
+     "topup_note": null
+    },
+    {
+     "name": "Peekaboo ISeeU Medium in calf leather (8BN321A6V3F1CK0)",
+     "why_core": "Fendi's quiet, logo-light leather top handle, in the line since 2009 (ISeeU version since 2020); the house's defining leather bag for this buyer per the rubric addendum.",
+     "price_usd": null,
+     "price_source": "US price not verified (fendi.com US product page failed to load; the international page shows no price)",
+     "spec_sheet": {
+      "composition": "100% calf leather exterior; 100% lamb leather interior; nappa leather lining",
+      "mill": "unknown (tannery LWG certified per brand)",
+      "made_in": "Italy",
+      "construction": "Two compartments with stiff partition, twist locks on both sides, removable customisable inner pocket, top handle plus detachable strap",
+      "disclosure": 2,
+      "sources": [
+       "https://www.fendi.com/ii-en/woman/peekaboo-iseeu-medium-beige-leather-bag-8bn321a6v3f1ck0"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Plain calf outside, lamb inside; finish and grain not described. Fendi's Selleria version (hand-stitched, Cuoio Romano) is a different, pricier piece.",
+       "sources": [
+        "https://www.fendi.com/ii-en/woman/peekaboo-iseeu-medium-beige-leather-bag-8bn321a6v3f1ck0",
+        "https://fendi.com/us-en/man/peekaboo-iseeu-medium-black-selleria-bag-with-713-hand-sewn-topstitches-7va529arm1f0qa1"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand spec (cap 3.5)",
+       "evidence": "Fully leather-lined (nappa) with a lamb interior, a rigid partition and twin twist locks; above standard for the band, but all from brand copy.",
+       "sources": [
+        "https://www.fendi.com/ii-en/woman/peekaboo-iseeu-medium-beige-leather-bag-8bn321a6v3f1ck0"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "One forum owner (small, Selleria) with no wear notes; non-owners note it is heavy. A long-term owner rates a Fendi Selleria hobo among her best-wearing bags (different model, not counted).",
+       "sources": [
+        "https://forum.purseblog.com/threads/any-thoughts-on-fendis-iseeu.1044046/",
+        "https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817/page-2"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://forum.purseblog.com/threads/any-thoughts-on-fendis-iseeu.1044046/",
+       "https://marieclaire.com/fashion/a34509878/fendi-peekaboo-iseeu-bag-review"
+      ],
+      "n": 2,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "One owner (small Selleria) and one editor test of a flannel version; neither reports wear."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "33.5 x 25.5 x 13 cm",
+      "care": null,
+      "weight_or_warmth": "1.2 kg (heavy)",
+      "weight": "1.2 kg (heavy)",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": "fendi.com: free returns within 14 days, unused with tags, online or in selected boutiques",
+      "caveat": "Beautifully lined and logo-light, but heavy (1.2 kg) and the twin twist locks are fiddly.",
+      "closure_type": "Twist locks on both sides",
+      "closure_ease": "Inferred from mechanism: two small twist locks; fiddly for stiff fingers",
+      "strap_options": "Top handle plus detachable adjustable shoulder strap (50 cm drop)",
+      "stands_on_own": "Structured with a rigid partition; likely",
+      "fits_essentials": "Yes, two compartments; a store visitor reports a 13-inch laptop did not fit the medium",
+      "sources": [
+       "https://www.fendi.com/ii-en/woman/peekaboo-iseeu-medium-beige-leather-bag-8bn321a6v3f1ck0",
+       "https://forum.purseblog.com/threads/any-thoughts-on-fendis-iseeu.1044046/",
+       "https://marieclaire.com/fashion/a34509878/fendi-peekaboo-iseeu-bag-review"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.5,
+     "sources": [
+      "https://fendi.com/us-en/man/peekaboo-iseeu-medium-black-selleria-bag-with-713-hand-sewn-topstitches-7va529arm1f0qa1",
+      "https://forum.purseblog.com/threads/any-thoughts-on-fendis-iseeu.1044046/",
+      "https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817/page-2",
+      "https://www.fendi.com/ii-en/woman/peekaboo-iseeu-medium-beige-leather-bag-8bn321a6v3f1ck0"
+     ]
+    }
+   ],
+   "brand_quality_note": "The Peekaboo (3.5) and the Baguette (3.5) score the same on spec-only evidence; the Peekaboo is the quieter choice with a full leather lining.",
+   "brand_quality_score_0_5": 3.5,
+   "piece_spread": 0.0,
+   "pieces_in_brand_mean": 2,
+   "desirability": {
+    "brand": "Fendi",
+    "resale_score": 10.0,
+    "demand_score": 8,
+    "insider_score": 3,
+    "fullprice_score": 6,
+    "taste_score": 2,
+    "momentum": 8,
+    "staying_power": 8,
+    "since_year": 1997,
+    "since_year_source": "Baguette since 1997 (in existing research)",
+    "trend_volatility": false,
+    "score": 6.3,
+    "score_excl_resale_normalized": 5.07,
+    "evidence": {
+     "resale": {
+      "note": "100% of retail; Rebag Clair 2024 Baguette 1997 100% (variant).",
+      "sources": [
+       "/home/claude/w/research/desirability.json"
+      ]
+     },
+     "demand": {
+      "note": "Baguette tied with Birkin as most-hunted (+215% searches); #10 most-shopped bag; Fendi #9 brand shopped (Fashionphile 2026).",
+      "sources": [
+       "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+      ]
+     },
+     "insider": {
+      "note": "Not cited in quiet-luxury coverage.",
+      "sources": [
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "RTW on Mytheresa sale; bags not in bag-sale facet; Fendi Woodbury Common outlet store (verified).",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/sale",
+       "https://www.mytheresa.com/us/en/women/sale/bags",
+       "https://www.premiumoutlets.com/outlet/woodbury-common/stores"
+      ]
+     },
+     "taste": {
+      "note": "Embossed FF motif over the whole body = logo as dominant pattern.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Icon since 1997, revived; resale at retail.",
+      "sources": []
+     }
+    },
+    "confidence": "medium"
+   },
+   "desirability_source": "research/desirability_8b/handbags.json (copied unchanged)",
+   "red_team": "No durability evidence for either piece; US prices for the Peekaboo unverified; Baguette QC complaints in the locked record concern sequin and jacquard versions.",
+   "positive_evidence": [
+    "Full nappa lining and lamb interior on the Peekaboo",
+    "Fendi Selleria owner reports strong long-term wear (different model)"
+   ],
+   "confidence": "low",
+   "status": "ranked"
+  },
+  {
+   "brand": "Balenciaga",
+   "pieces": [
+    {
+     "name": "Rodeo Handbag Medium in Black, smooth calfskin (7897722AA4V1000)",
+     "piece_role": "piece 1 (current locked reference bag, copied unchanged)",
+     "why_core": "The house's current demand-led top handle (Lyst top 10) and the locked reference.",
+     "price_usd": 4590,
+     "price_source": "https://www.balenciaga.com/en-us/rodeo-handbag-medium-black-7897722AA4V1000.html | US full retail on balenciaga.com, checked 2026-11-30.",
+     "spec_sheet": {
+      "composition": "Shell calf leather; lining nappa lambskin",
+      "mill": "unknown",
+      "made_in": "Italy (brand page)",
+      "construction": "leather lining; brass feet; turn-lock closure; side snaps; stitch and edge method not stated",
+      "disclosure": 2,
+      "sources": [
+       "https://www.balenciaga.com/en-us/rodeo-handbag-medium-black-7897722AA4V1000.html"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Calfskin disclosed; one reader found it less supple and somewhat shiny, hinting at a surface finish; tannery not named.",
+       "sources": [
+        "https://www.balenciaga.com/en-us/rodeo-handbag-medium-black-7897722AA4V1000.html",
+        "https://www.purseblog.com/balenciaga/i-keep-coming-back-to-the-balenciaga-rodeo-bag/"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Full lambskin lining and brass feet are above standard; one reader returned a bag as not well sewn.",
+       "sources": [
+        "https://www.balenciaga.com/en-us/rodeo-handbag-medium-black-7897722AA4V1000.html",
+        "https://www.purseblog.com/balenciaga/i-keep-coming-back-to-the-balenciaga-rodeo-bag/"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": "owner_report",
+       "evidence": "No 6+ month reports; one mini owner says it softens with use.",
+       "sources": [
+        "https://www.purseblog.com/balenciaga/i-keep-coming-back-to-the-balenciaga-rodeo-bag/"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 3,
+       "basis": "owner_report",
+       "evidence": "Anecdotal: of 5 blog-comment owners, 2 report poor quality or sewing, 1 shiny leather, 1 positive; one Substack owner reports design issues (loose front pocket, heavy) but no defects.",
+       "sources": [
+        "https://www.purseblog.com/balenciaga/i-keep-coming-back-to-the-balenciaga-rodeo-bag/",
+        "https://xue235.substack.com/p/bested-by-a-bag"
+       ]
+      }
+     },
+     "gates_applied": [],
+     "review_sample": {
+      "sources": [
+       "https://www.purseblog.com/balenciaga/i-keep-coming-back-to-the-balenciaga-rodeo-bag/",
+       "https://xue235.substack.com/p/bested-by-a-bag"
+      ],
+      "n": 6,
+      "defect_mentions": {
+       "poor overall quality": 1,
+       "sewing": 1,
+       "leather too shiny/stiff": 2,
+       "design (pocket, weight)": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Blog comments plus one Substack; n far below 20, anecdotal."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": null,
+      "care": null,
+      "weight_or_warmth": "Heavy even when empty, per one owner",
+      "weight": "Heavy even when empty, per one owner",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": "balenciaga.com: free returns (window not shown)",
+      "caveat": "Heavy and slouchy; one reader returned one as poorly sewn",
+      "closure_type": "Turn-lock plus side snaps",
+      "closure_ease": "Inferred from mechanism, not from owner reports: turn-lock needs a twisting grip.",
+      "strap_options": "One handle plus removable strap with knot; hand, shoulder or crossbody",
+      "stands_on_own": "No (slouchy)",
+      "fits_essentials": "Not stated; wide front pocket, inner zip pocket, two back flat pockets",
+      "sources": [
+       "https://www.balenciaga.com/en-us/rodeo-handbag-medium-black-7897722AA4V1000.html",
+       "https://xue235.substack.com/p/bested-by-a-bag",
+       "https://www.purseblog.com/balenciaga/i-keep-coming-back-to-the-balenciaga-rodeo-bag/"
+      ],
+      "guidance_source": "research_v3/guidance_handbags_cashmere.json (copied)"
+     },
+     "sources": [
+      "https://www.balenciaga.com/en-us/rodeo-handbag-medium-black-7897722AA4V1000.html",
+      "https://www.purseblog.com/balenciaga/i-keep-coming-back-to-the-balenciaga-rodeo-bag/",
+      "https://xue235.substack.com/p/bested-by-a-bag"
+     ],
+     "evidenced_weight_pct": 80,
+     "quality_score_0_5": 3.41,
+     "copied_from": "research/additions/handbags.json",
+     "red_team_source": "Owner complaints about sewing and overall quality relative to the price; heavy when empty.",
+     "topup_note": null
+    },
+    {
+     "name": "Le City (2024 reissue) in lambskin, Small/Medium",
+     "why_core": "The City (2001) is Balenciaga's defining bag; the 2024 Le City reissue is the current version in the permanent line.",
+     "price_usd": 2590,
+     "price_source": "https://whowhatwear.com/fashion/handbags/balenciaga-city-bag (Le City listings at $2,590 in a WWW shopping module; size not stated; balenciaga.com not re-checked)",
+     "spec_sheet": {
+      "composition": "Distressed lambskin (Arena-type); lining not verified",
+      "mill": "unknown",
+      "made_in": null,
+      "construction": "Zip top, braided handles, studs and tassels, detachable strap, front zip pocket with mirror",
+      "disclosure": 1,
+      "sources": [
+       "https://whowhatwear.com/fashion/handbags/balenciaga-city-bag",
+       "https://www.purseblog.com/balenciaga/balenciaga-celebrates-the-return-of-its-iconic-le-city-bag"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3,
+       "basis": "editor + owner/visitor reports",
+       "evidence": "Supple distressed lambskin, very light, but owners and an editor note colour rubbing to white at corners (surface-dyed finish) and a store visitor found the reissue leather dry. Lambskin also scratches easily.",
+       "sources": [
+        "https://whowhatwear.com/fashion/handbags/balenciaga-city-bag",
+        "https://forum.purseblog.com/threads/new-2024-le-city-what-do-we-think.1067993/page-16"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "owner reports + editor",
+       "evidence": "Classic soft City build with no feet or rigid base; one owner's medium had a bottom thread come loose after about a year. Lining and stitch method not verified.",
+       "sources": [
+        "https://forum.purseblog.com/threads/new-2024-le-city-what-do-we-think.1067993/page-16",
+        "https://whowhatwear.com/fashion/handbags/balenciaga-city-bag"
+       ]
+      },
+      "Durability": {
+       "score": 2.5,
+       "basis": "owner reports (n=4 reissue owners, anecdotal)",
+       "evidence": "Of 4 reissue owners in the PurseForum thread, 2 report scuffed corners and slouching within about a year, one also a loose bottom thread; 2 report no problems (no wear detail). Editor notes lambskin shows wear quickly. Older City owners report the same corner wear.",
+       "sources": [
+        "https://forum.purseblog.com/threads/new-2024-le-city-what-do-we-think.1067993/page-16",
+        "https://forum.purseblog.com/threads/new-2024-le-city-what-do-we-think.1067993/page-12",
+        "https://whowhatwear.com/fashion/handbags/balenciaga-city-bag"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only the loose-thread report (counted under Construction) and one 'returned as used' order; not enough to score.",
+       "sources": [
+        "https://forum.purseblog.com/threads/new-2024-le-city-what-do-we-think.1067993/page-16"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://forum.purseblog.com/threads/new-2024-le-city-what-do-we-think.1067993/page-16",
+       "https://forum.purseblog.com/threads/new-2024-le-city-what-do-we-think.1067993/page-12",
+       "https://whowhatwear.com/fashion/handbags/balenciaga-city-bag"
+      ],
+      "n": 5,
+      "defect_mentions": {
+       "corner scuffing": 2,
+       "slouching": 1,
+       "loose bottom thread": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 2,
+      "notes": "Rates 2/4 owners for corner wear; small n. The Neo City in the time-tested thread (little wear) is an earlier generation and is not counted."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "Classic City (editor's sample) about 15 x 9.25 x 5.5 in; Le City sizes vary",
+      "care": null,
+      "weight_or_warmth": "Light",
+      "weight": "Light (editor calls the lambskin very light; no figure)",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": "balenciaga.com: free returns (window not shown)",
+      "caveat": "Light and roomy, but the corners scuff and the colour rubs within the first year; not a bag that stays pristine.",
+      "closure_type": "Zip top",
+      "closure_ease": "Inferred from mechanism: zip, easy",
+      "strap_options": "Two short braided handles (short drop) plus detachable shoulder strap",
+      "stands_on_own": "No, soft",
+      "fits_essentials": "Yes, roomy for daily essentials (editor)",
+      "sources": [
+       "https://whowhatwear.com/fashion/handbags/balenciaga-city-bag",
+       "https://forum.purseblog.com/threads/new-2024-le-city-what-do-we-think.1067993/page-16",
+       "https://forum.purseblog.com/threads/new-2024-le-city-what-do-we-think.1067993/page-12"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 85,
+     "quality_score_0_5": 2.88,
+     "sources": [
+      "https://forum.purseblog.com/threads/new-2024-le-city-what-do-we-think.1067993/page-12",
+      "https://forum.purseblog.com/threads/new-2024-le-city-what-do-we-think.1067993/page-16",
+      "https://whowhatwear.com/fashion/handbags/balenciaga-city-bag"
+     ]
+    }
+   ],
+   "brand_quality_note": "The Le City (2.88) scores below the Rodeo (3.41): lighter, cheaper lambskin with recurring corner wear versus the Rodeo's calf with lambskin lining and feet.",
+   "brand_quality_score_0_5": 3.15,
+   "piece_spread": 0.53,
+   "pieces_in_brand_mean": 2,
+   "desirability": {
+    "brand": "Balenciaga",
+    "resale_score": null,
+    "demand_score": 7,
+    "insider_score": 2,
+    "fullprice_score": 4,
+    "taste_score": 5,
+    "momentum": 8,
+    "staying_power": 3,
+    "since_year": 2024,
+    "since_year_source": "Rodeo introduced around 2024-25: unverified launch year (widely reported; not re-checked this pass)",
+    "trend_volatility": true,
+    "score": null,
+    "score_excl_resale_normalized": 4.67,
+    "evidence": {
+     "resale": {
+      "note": "No resale % in existing research; left null for pipeline imputation. ",
+      "sources": []
+     },
+     "demand": {
+      "note": "Rodeo #8 hottest product Lyst Q3-26; Fashionphile 2026 names it London's top bag; Kering notes leather goods resilience.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.fashionphile.com/blogs/academy/2026-resale-report",
+       "https://fashionunited.com/news/business/kering-q3-revenue-remains-stable-as-jewelry-and-eyewear-offset-gucci-contraction/2026102375358"
+      ]
+     },
+     "insider": {
+      "note": "Not cited in quiet-luxury coverage; hype house.",
+      "sources": [
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "Balenciaga on The Outnet, Mytheresa RTW sale and Woodbury outlet; bags not in bag-sale facet.",
+      "sources": [
+       "https://www.theoutnet.com/en-us/designers",
+       "https://www.mytheresa.com/us/en/women/sale",
+       "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+      ]
+     },
+     "taste": {
+      "note": "No dominant logo; charms and trend-driven styling.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Demand concentrated in the last 1-2 years.",
+      "sources": []
+     }
+    },
+    "confidence": "medium"
+   },
+   "desirability_source": "research/desirability_8b/handbags.json (copied unchanged)",
+   "red_team": "Both pieces have owner complaints within a year (Rodeo sewing, Le City corners) on small samples; Le City spec not verified on the brand site.",
+   "positive_evidence": [
+    "Owners praise Le City colours; older Neo City reported with little wear by one long-term owner (https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817/page-2)"
+   ],
+   "confidence": "low",
+   "status": "ranked"
+  },
+  {
+   "brand": "Prada",
+   "pieces": [
+    {
+     "name": "Prada Galleria Medium Saffiano leather bag (1BA457)",
+     "piece_role": "piece 1 (current locked reference bag, copied unchanged)",
+     "why_core": "Prada's best-known structured bag (Galleria, 2007) and the locked reference, in its default Saffiano leather.",
+     "price_usd": 4500,
+     "price_source": "https://www.prada.com/us/en/p/prada-galleria-medium-saffiano-leather-bag/1BA457_NZV_F0002_V_EOM | US full retail on prada.com, checked 2026-11-30. Non-Saffiano medium leather Galleria is $5,000.",
+     "spec_sheet": {
+      "composition": "Shell calfskin, Saffiano finish; lining logo nylon",
+      "mill": "unknown",
+      "made_in": "'Imported' only",
+      "construction": "structured, machine stitched, painted edges, metal hardware; Lifetime Repair with digital certificate",
+      "disclosure": 1,
+      "sources": [
+       "https://www.prada.com/us/en/p/prada-galleria-medium-saffiano-leather-bag/1BA457_NZV_F0002_V_EOM"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3,
+       "basis": "owner_report/spec as recorded in source file",
+       "evidence": "Saffiano is a pressed, finished calf: scratch resistant but a corrected/coated grain; owners say it feels plastic-like and older vitello/daino Prada aged better.",
+       "sources": [
+        "https://www.prada.com/us/en/p/prada-galleria-medium-saffiano-leather-bag/1BA457_NZV_F0002_V_EOM",
+        "https://forum.purseblog.com/threads/prada-saffiano-leather-peeling-in-3-weeks.940523/"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "owner_report/spec as recorded in source file",
+       "evidence": "Standard machine construction with nylon lining at $4,500; offset by Prada Lifetime Repair eligibility.",
+       "sources": [
+        "https://www.prada.com/us/en/p/prada-galleria-medium-saffiano-leather-bag/1BA457_NZV_F0002_V_EOM"
+       ]
+      },
+      "Durability": {
+       "score": 3,
+       "basis": "owner_report/spec as recorded in source file",
+       "evidence": "Mixed: Saffiano resists scratches, but owners report corner/edge peeling within a year on newer pieces while decade-old items look fine.",
+       "sources": [
+        "https://forum.purseblog.com/threads/prada-saffiano-leather-peeling-in-3-weeks.940523/"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 3,
+       "basis": "owner_report/spec as recorded in source file",
+       "evidence": "Recurring complaints that newer Saffiano quality is below older production.",
+       "sources": [
+        "https://forum.purseblog.com/threads/prada-saffiano-leather-peeling-in-3-weeks.940523/"
+       ]
+      }
+     },
+     "gates_applied": [
+      "Handbags: coated or corrected-grain leather -> Leather max 3 (Saffiano)"
+     ],
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": null,
+      "care": null,
+      "weight_or_warmth": null,
+      "weight": null,
+      "alteration": null,
+      "repair": "Yes: Prada Lifetime Repair via the digital certificate, done by Prada specialists",
+      "where_to_try": "Prada, 841 Madison Ave, NYC",
+      "returns": "prada.com: complimentary returns, extended to Jan 31, 2027",
+      "caveat": "Owners report corner and edge peeling within a year on newer pieces; nylon lining",
+      "closure_type": "Open top with snap closures at the sides",
+      "closure_ease": "Inferred from mechanism, not from owner reports: snaps press shut; no twisting.",
+      "strap_options": "Two handles plus detachable adjustable leather strap, drop 55-60 cm",
+      "stands_on_own": "Structured Saffiano; standing not confirmed",
+      "fits_essentials": "Not stated; two interior pockets (one zip), exterior zip pockets",
+      "sources": [
+       "https://www.prada.com/us/en/p/prada-galleria-medium-saffiano-leather-bag/1BA457_NZV_F0002_V_EOM",
+       "https://www.nyctourism.com/itineraries/essential-madison-avenue-luxury-shopping/",
+       "https://forum.purseblog.com/threads/prada-saffiano-leather-peeling-in-3-weeks.940523/"
+      ],
+      "guidance_source": "research_v3/guidance_handbags_cashmere.json (copied)"
+     },
+     "sources": [
+      "https://forum.purseblog.com/threads/prada-saffiano-leather-peeling-in-3-weeks.940523/",
+      "https://www.prada.com/us/en/p/prada-galleria-medium-saffiano-leather-bag/1BA457_NZV_F0002_V_EOM"
+     ],
+     "evidenced_weight_pct": 100,
+     "quality_score_0_5": 3.0,
+     "copied_from": "research/handbags.json",
+     "red_team_source": "Country of origin not stated on US product page ('Imported'). Edge/corner peeling reports on recent Saffiano. Nylon lining.",
+     "topup_note": null
+    },
+    {
+     "name": "Prada Galleria medium in calf leather, not Saffiano (1BA457_2CYS_F0002)",
+     "why_core": "The same Galleria in the plain calf the rubric addendum asks for; sold in several colours alongside the Saffiano version on prada.com.",
+     "price_usd": 5000,
+     "price_source": "https://www.prada.com/us/en/p/prada-galleria-medium-leather-bag/1BA457_2CYS_F0002_V_YO0 (US brand site, checked 2026-12-01; Saffiano medium 1BA457 is $4,500)",
+     "spec_sheet": {
+      "composition": "Calfskin (finish not stated); nappa leather interior",
+      "mill": "unknown",
+      "made_in": "'Imported' on the US page; Harrods lists the leather Galleria as made in Italy",
+      "construction": "Side snap closures, two compartments and zip pockets, leather handles (20 cm drop), detachable leather strap, leather triangle logo",
+      "disclosure": 1,
+      "sources": [
+       "https://www.prada.com/us/en/p/prada-galleria-medium-leather-bag/1BA457_2CYS_F0002_V_YO0",
+       "https://www.harrods.com/en-gb/p/prada-medium-leather-galleria-top-handle-bag-000000000007776830"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Plain calfskin rather than the pressed, wax-finished Saffiano, so the coated-grain cap does not apply; finish not described and no owner reports for this leather. Tannery unnamed.",
+       "sources": [
+        "https://www.prada.com/us/en/p/prada-galleria-medium-leather-bag/1BA457_2CYS_F0002_V_YO0",
+        "https://www.harrods.com/en-gb/p/prada-medium-leather-galleria-top-handle-bag-000000000007776830"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand spec (cap 3.5)",
+       "evidence": "Nappa leather lining replaces the Saffiano version's nylon, plus Prada Lifetime Repair; otherwise the same machine-made Galleria build.",
+       "sources": [
+        "https://www.prada.com/us/en/p/prada-galleria-medium-leather-bag/1BA457_2CYS_F0002_V_YO0"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports for the non-Saffiano Galleria. A long-term owner praises a Prada vitello daino tote (different model), not counted.",
+       "sources": [
+        "https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817/page-2"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample for this leather; the Saffiano peeling complaints in piece 1 concern Saffiano only (rule 2).",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None found."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "30 x 14 x 10.5 cm (brand page; labels as width, height, length)",
+      "care": null,
+      "weight_or_warmth": null,
+      "weight": null,
+      "alteration": null,
+      "repair": "Yes: Prada Lifetime Repair via the digital certificate, done by Prada specialists",
+      "where_to_try": "Prada, 841 Madison Ave, NYC",
+      "returns": "prada.com: complimentary returns, extended to Jan 31, 2027",
+      "caveat": "Softer and better lined than the Saffiano Galleria for $500 more, but untested over time: it will scratch more than Saffiano.",
+      "closure_type": "Snap closures at the sides; zip compartments",
+      "closure_ease": "Inferred from mechanism: snaps press shut, no twisting",
+      "strap_options": "Two leather handles (20 cm drop) plus detachable adjustable strap (55-60 cm drop)",
+      "stands_on_own": "Structured; not confirmed",
+      "fits_essentials": "Medium: wallet, phone, glasses in the zip compartments (inferred from size)",
+      "sources": [
+       "https://www.prada.com/us/en/p/prada-galleria-medium-leather-bag/1BA457_2CYS_F0002_V_YO0",
+       "https://www.prada.com/us/en/womens/essentials/prada-galleria/c/10102US",
+       "https://www.harrods.com/en-gb/p/prada-medium-leather-galleria-top-handle-bag-000000000007776830"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.5,
+     "sources": [
+      "https://forum.purseblog.com/threads/time-tested-best-and-worse-luxury-bag-after-long-usage-test-period-what-are-yours-and-why.1063817/page-2",
+      "https://www.harrods.com/en-gb/p/prada-medium-leather-galleria-top-handle-bag-000000000007776830",
+      "https://www.prada.com/us/en/p/prada-galleria-medium-leather-bag/1BA457_2CYS_F0002_V_YO0"
+     ]
+    },
+    {
+     "name": "Prada Buckle medium leather handbag with belt (1BA417)",
+     "why_core": "Prada's newer leather top handle (SS24) in small, medium and large, now carried as a permanent line; logo-light (embossed lettering, no triangle), which suits this buyer.",
+     "price_usd": null,
+     "price_source": "Reader comment on PurseBlog cites $5,100 for the medium (unverified); prada.com US product page not reached. https://www.purseblog.com/prada/presenting-the-prada-buckle-bag",
+     "spec_sheet": {
+      "composition": "Supple leather exterior (species not stated); nappa leather interior",
+      "mill": "unknown",
+      "made_in": null,
+      "construction": "Removable buckle-and-belt top, centre pocket dividing two areas, detachable adjustable strap; lettering embossed in gold leaf",
+      "disclosure": 1,
+      "sources": [
+       "https://www.purseblog.com/prada/presenting-the-prada-buckle-bag"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "spec (press description)",
+       "evidence": "Supple smooth leather per launch coverage; readers who saw it in person praise it, others call it better in photos. Species and finish not stated.",
+       "sources": [
+        "https://www.purseblog.com/prada/presenting-the-prada-buckle-bag"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "press/brand description (cap 3.5)",
+       "evidence": "Nappa leather interior and a simple soft build; closure beyond the belt is unclear (a reader asked and got no answer).",
+       "sources": [
+        "https://www.purseblog.com/prada/presenting-the-prada-buckle-bag"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Too new (2024); no wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.purseblog.com/prada/presenting-the-prada-buckle-bag"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Reader comments are impressions, not ownership reports."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": null,
+      "care": null,
+      "weight_or_warmth": null,
+      "weight": null,
+      "alteration": null,
+      "repair": "Yes: Prada Lifetime Repair via the digital certificate, done by Prada specialists",
+      "where_to_try": "Prada, 841 Madison Ave, NYC",
+      "returns": "prada.com: complimentary returns, extended to Jan 31, 2027",
+      "caveat": "Quiet and soft, but new (2024) with no wear record, and the buckle closure is slow to work.",
+      "closure_type": "Belt and buckle across the top (can be left open); no other closure confirmed",
+      "closure_ease": "Inferred from mechanism: a buckle is slow; if left open, the bag is open-topped",
+      "strap_options": "Top handles plus detachable adjustable strap (50-55 cm drop)",
+      "stands_on_own": "Soft; not confirmed",
+      "fits_essentials": "Roomy two-section interior (launch description)",
+      "sources": [
+       "https://www.purseblog.com/prada/presenting-the-prada-buckle-bag"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.5,
+     "sources": [
+      "https://www.purseblog.com/prada/presenting-the-prada-buckle-bag"
+     ]
+    }
+   ],
+   "brand_quality_note": "Both added leather pieces score 3.5 on spec evidence versus 3.0 for the Saffiano reference: plain calf and nappa linings instead of pressed Saffiano and nylon. If buying a Galleria, the leather version is the better bag on paper.",
+   "brand_quality_score_0_5": 3.33,
+   "piece_spread": 0.5,
+   "pieces_in_brand_mean": 3,
+   "desirability": {
+    "brand": "Prada",
+    "resale_score": 4.6,
+    "demand_score": 6.5,
+    "insider_score": 5,
+    "fullprice_score": 6,
+    "taste_score": 4,
+    "momentum": 7,
+    "staying_power": 6,
+    "since_year": 2007,
+    "since_year_source": "Galleria launched 2007: unverified launch year (widely reported; not re-checked this pass)",
+    "trend_volatility": false,
+    "score": 5.27,
+    "score_excl_resale_normalized": 5.5,
+    "evidence": {
+     "resale": {
+      "note": "46% of retail; Rebag Clair 2021 brand chart read about 46%; TRR 2026 says Galleria lost value since 2016.",
+      "sources": [
+       "/home/claude/w/research/desirability.json"
+      ]
+     },
+     "demand": {
+      "note": "Lyst #1 Q3-26 (hype high) but Prada brand retail +1% Q3, +2% 9M-26; demand is nylon and pouch-led, not Galleria.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+       "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+       "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+       "https://fashionunited.com/news/business/prada-delivers-resilient-nine-month-results-with-net-revenues-of-4-54-billion-euros/2026102275343",
+       "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+      ]
+     },
+     "insider": {
+      "note": "Mentioned only in passing in WWW affordable quiet-luxury piece; NYT ultrawealthy-buying piece cites Prada (via Business Insider); not on main lists.",
+      "sources": [
+       "https://www.whowhatwear.com/affordable-quiet-luxury-brands",
+       "https://www.whowhatwear.com/quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "RTW on Mytheresa sale; Prada listed in Woodbury Common directory; bags not in Mytheresa bag-sale facet.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/sale",
+       "https://www.mytheresa.com/us/en/women/sale/bags",
+       "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+      ]
+     },
+     "taste": {
+      "note": "Metal triangle logo plaque on the front.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Long-running model but resale has slid since 2016.",
+      "sources": []
+     }
+    },
+    "confidence": "medium"
+   },
+   "desirability_source": "research/desirability_8b/handbags.json (copied unchanged)",
+   "red_team": "Added pieces have no owner evidence; Buckle price is a reader report; country of origin shown only as 'Imported' on US pages.",
+   "positive_evidence": [
+    "Prada Lifetime Repair on the Galleria",
+    "Non-Saffiano versions are leather-lined"
+   ],
+   "confidence": "low",
+   "status": "ranked"
+  },
+  {
+   "brand": "Ferragamo",
+   "pieces": [
+    {
+     "name": "Medium Hug leather top-handle bag, black calfskin (Moda Operandi code 995635)",
+     "piece_role": "piece 1 (current locked reference bag, copied unchanged)",
+     "why_core": "Ferragamo's current core leather top handle (Hug, 2023) and the locked reference.",
+     "price_usd": 3400,
+     "price_source": "https://www.modaoperandi.com/women/p/ferragamo/medium-hug-bag-with-zippered-pocket/638003 | US retailer price (Moda Operandi, sold out), checked 2026-11-30. ferragamo.com US pages returned errors in both fetch and browser, so the brand price could not be verified.",
+     "spec_sheet": {
+      "composition": "Shell 100% calfskin; linings: lambskin, calfskin, and 78% cotton 22% polyurethane",
+      "mill": "unknown",
+      "made_in": "Italy (retailer)",
+      "construction": "partly leather lining, partly coated-cotton lining; Gancini metal toggle; protective base studs",
+      "disclosure": 2,
+      "sources": [
+       "https://www.modaoperandi.com/women/p/ferragamo/medium-hug-bag-with-zippered-pocket/638003",
+       "https://www.net-a-porter.com/product/46376663162885106"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Calfskin disclosed; tannery and finish not.",
+       "sources": [
+        "https://www.modaoperandi.com/women/p/ferragamo/medium-hug-bag-with-zippered-pocket/638003"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Mixed lining including a cotton/polyurethane panel; protective feet; plated Gancini hardware; stitch and edge method undisclosed.",
+       "sources": [
+        "https://www.modaoperandi.com/women/p/ferragamo/medium-hug-bag-with-zippered-pocket/638003",
+        "https://www.net-a-porter.com/product/46376663162885106"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": "resale_condition",
+       "evidence": "One resale listing in excellent condition shows plating wear and interior scuffs; age unknown. Not enough to score.",
+       "sources": [
+        "https://www.fashionphile.com/p/salvatore-ferragamo-calfskin-medium-hug-bag-camel-1673731"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": "owner_report",
+       "evidence": "No QC data found.",
+       "sources": []
+      }
+     },
+     "gates_applied": [],
+     "review_sample": {
+      "sources": [
+       "https://www.fashionphile.com/p/salvatore-ferragamo-calfskin-medium-hug-bag-camel-1673731"
+      ],
+      "n": 1,
+      "defect_mentions": {
+       "hardware plating wear": 1,
+       "interior scuffs": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Only a resale condition note; no owner reviews found."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": null,
+      "care": null,
+      "weight_or_warmth": "Unknown for this item; a larger suede Hug variant is listed at about 1.5 kg",
+      "weight": "Unknown for this item; a larger suede Hug variant is listed at about 1.5 kg",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "One lining panel is cotton/polyurethane at $3,400",
+      "closure_type": "Toggle fastening",
+      "closure_ease": null,
+      "strap_options": "Top handle plus adjustable crossbody strap",
+      "stands_on_own": null,
+      "fits_essentials": null,
+      "sources": [
+       "https://www.modaoperandi.com/women/p/ferragamo/medium-hug-bag-with-zippered-pocket/638003",
+       "https://www.net-a-porter.com/product/46376663162885106"
+      ],
+      "guidance_source": "research_v3/guidance_handbags_cashmere.json (copied)"
+     },
+     "sources": [
+      "https://www.fashionphile.com/p/salvatore-ferragamo-calfskin-medium-hug-bag-camel-1673731",
+      "https://www.modaoperandi.com/women/p/ferragamo/medium-hug-bag-with-zippered-pocket/638003",
+      "https://www.net-a-porter.com/product/46376663162885106"
+     ],
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.27,
+     "copied_from": "research/additions/handbags.json",
+     "red_team_source": "Brand price unverified (site errors). Coated-cotton lining panel at $3,400. No outsourcing stories found.",
+     "topup_note": null
+    },
+    {
+     "name": "Soft-Bag Medium in nappa leather (Gancini bar closure)",
+     "why_core": "The only other leather bag Ferragamo is pushing as a permanent family (2025, medium and large); Ferragamo has no long-running leather bag icon beyond the Hug, so this is a second core piece with little staying power yet. The Hug Soft at Moda Operandi was a lamb-hair cloth version and was not used.",
+     "price_usd": null,
+     "price_source": "UK £2,205 (Who What Wear UK shop module, Apr 2025); US price not found",
+     "spec_sheet": {
+      "composition": "Nappa leather; lining not stated; internal zip pocket",
+      "mill": "unknown",
+      "made_in": null,
+      "construction": "Concertina top threaded with two parallel Gancini bars, magnetic side fastenings, two shoulder handles, detachable crossbody strap",
+      "disclosure": 1,
+      "sources": [
+       "https://whowhatwear.com/fashion/handbags/ferragamo-soft-bag-review"
+      ]
+     },
+     "criteria": {
+      "Leather": {
+       "score": 3.5,
+       "basis": "editor hands-on (one day)",
+       "evidence": "Soft, lustrous nappa per a hands-on editor; species and finish otherwise undisclosed.",
+       "sources": [
+        "https://whowhatwear.com/fashion/handbags/ferragamo-soft-bag-review"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "editor hands-on + description",
+       "evidence": "Magnets and threaded Gancini bars; lining undisclosed; the editor warns the folded shape needs care. One-day test only.",
+       "sources": [
+        "https://whowhatwear.com/fashion/handbags/ferragamo-soft-bag-review"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports (bag launched 2025).",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://whowhatwear.com/fashion/handbags/ferragamo-soft-bag-review"
+      ],
+      "n": 1,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "One-day editor test."
+     },
+     "guidance": {
+      "fit_notes": "Not applicable to bags beyond dimensions; see dimensions.",
+      "dimensions": "Medium 13.7 x 9.6 x 4.7 in; handle drop 10.2 in",
+      "care": null,
+      "weight_or_warmth": null,
+      "weight": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "Lovely soft nappa and an easy magnetic closure, but too new to know how it wears.",
+      "closure_type": "Magnetic side fastenings with Gancini bars",
+      "closure_ease": "Easy: a gentle pull opens it and magnets close it (editor)",
+      "strap_options": "Two shoulder handles plus detachable extendable crossbody strap",
+      "stands_on_own": "No, soft",
+      "fits_essentials": "Daily essentials yes; no laptop (editor)",
+      "sources": [
+       "https://whowhatwear.com/fashion/handbags/ferragamo-soft-bag-review",
+       "https://www.whowhatwear.com/uk/fashion/handbags/ferragamo-soft-bag-review"
+      ],
+      "guidance_source": "this job"
+     },
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.27,
+     "sources": [
+      "https://whowhatwear.com/fashion/handbags/ferragamo-soft-bag-review"
+     ]
+    }
+   ],
+   "brand_quality_note": "Both pieces score close (Hug 3.27, Soft-Bag 3.27) on thin, mostly spec evidence: calf or nappa with undisclosed or mixed linings. Ferragamo has effectively one established core bag.",
+   "brand_quality_score_0_5": 3.27,
+   "piece_spread": 0.0,
+   "pieces_in_brand_mean": 2,
+   "desirability": {
+    "brand": "Ferragamo",
+    "resale_score": 5.6,
+    "demand_score": 3.5,
+    "insider_score": 4,
+    "fullprice_score": 3,
+    "taste_score": 5,
+    "momentum": 3,
+    "staying_power": 3,
+    "since_year": 2023,
+    "since_year_source": "Hug launched 2023: unverified launch year (widely reported; not re-checked this pass)",
+    "trend_volatility": false,
+    "score": 4.28,
+    "score_excl_resale_normalized": 3.83,
+    "evidence": {
+     "resale": {
+      "note": "56% of retail; Fashionphile asking vs US retail, single listing.",
+      "sources": [
+       "/home/claude/w/research/desirability.json"
+      ]
+     },
+     "demand": {
+      "note": "Absent from Lyst top 20 and Fashionphile 2026 report body.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+      ]
+     },
+     "insider": {
+      "note": "Mentioned only in passing in WWW affordable quiet-luxury piece.",
+      "sources": [
+       "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "Ferragamo on The Outnet, in Mytheresa bag sale and Woodbury outlet directory.",
+      "sources": [
+       "https://www.theoutnet.com/en-us/designers",
+       "https://www.mytheresa.com/us/en/women/sale/bags",
+       "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+      ]
+     },
+     "taste": {
+      "note": "Gancini hook hardware is the house logo motif, prominent.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "New model, weak brand demand.",
+      "sources": []
+     }
+    },
+    "confidence": "low"
+   },
+   "desirability_source": "research/desirability_8b/handbags.json (copied unchanged)",
+   "red_team": "No durability or QC evidence for either piece; Hug has a coated-cotton lining panel; ferragamo.com unreachable for prices; Soft-Bag US price not found.",
+   "positive_evidence": [
+    "Editor found the Soft-Bag's magnetic closure easy to use"
+   ],
+   "confidence": "low",
+   "status": "ranked"
+  }
+ ]
+}

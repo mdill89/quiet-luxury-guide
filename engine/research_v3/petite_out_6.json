@@ -1,0 +1,979 @@
+{
+ "checked": "2026-12-01",
+ "items": [
+  {
+   "cat": "heels",
+   "b": "Manolo Blahnik",
+   "n": "BB 70 pump, kid leather",
+   "smallest_size": "EU 35 (Mytheresa list)",
+   "half_sizes": "yes",
+   "heel_mm": 70,
+   "sizing_direction": "runs slightly large; Mytheresa says try a half size down",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Heel grips if slipping; size down per retailer rather than stretching.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/manolo-blahnik-bb-leather-pumps-brown-p01262297"
+   ],
+   "confidence": "high",
+   "note": "Mytheresa sizes EU 35 to 42 with halves; heel 7 cm on EU 38. EU 34 not listed at Mytheresa; brand site not checked."
+  },
+  {
+   "cat": "heels",
+   "b": "Gianvito Rossi",
+   "n": "Gianvito 70 leather pump",
+   "smallest_size": "IT 35 (Net-a-Porter)",
+   "half_sizes": "yes",
+   "heel_mm": 70,
+   "sizing_direction": "no retailer note; NAP size and fit section empty",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Heel grips or a half insole if between sizes.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/gianvito-rossi/shoes/mid-heel/gianvito-70-leather-pumps/1647597321400062"
+   ],
+   "confidence": "medium",
+   "note": "NAP lists IT 35 to 42 with halves (35 and 35.5 sold out at check). No sizing direction given on page."
+  },
+  {
+   "cat": "heels",
+   "b": "Roger Vivier",
+   "n": "Belle Vivier 45 pump (calf or suede)",
+   "smallest_size": "EU 34 (Mytheresa)",
+   "half_sizes": "yes",
+   "heel_mm": 45,
+   "sizing_direction": "runs slightly large; Mytheresa says try a half size down",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Size down a half; heel grips for the low vamp.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/roger-vivier-belle-vivier-leather-pumps-black-p00244960"
+   ],
+   "confidence": "high",
+   "note": "Mytheresa EU 34 to 42 including 34.5; heel 4.5 cm on EU 38."
+  },
+  {
+   "cat": "heels",
+   "b": "Prada",
+   "n": "Pointed leather pump 85",
+   "smallest_size": "EU 34 (Mytheresa)",
+   "half_sizes": "yes",
+   "heel_mm": 85,
+   "sizing_direction": "runs slightly large; Mytheresa says try a half size down; narrow at toe",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Size down a half; narrow toe suits narrow feet, stretching only modest.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/prada-leather-pumps-black-p01094263"
+   ],
+   "confidence": "high",
+   "note": "Mytheresa EU 34 to 42 including 34.5; heel 8.5 cm on EU 38."
+  },
+  {
+   "cat": "heels",
+   "b": "Chanel",
+   "n": "Two-tone cap-toe slingback (lambskin and patent calf)",
+   "smallest_size": null,
+   "half_sizes": "yes (36.5, 37.5 seen in resale examples)",
+   "heel_mm": 66,
+   "sizing_direction": "true to size per Fashionphile guide; wider feet go up a half",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Elastic slingback strap can be shortened by a cobbler if it slips.",
+   "sources": [
+    "https://www.fashionphile.com/blogs/academy/chanel-slingbacks-fit-guide"
+   ],
+   "confidence": "low",
+   "note": "Chanel does not sell shoes online; smallest size not confirmed. Fashionphile guide gives about 2.6 in heel and says they do not stretch much. Resale listings in search showed sizes down to 35 (Fashionphile 35 cap-toe slingback) but that is one resale listing, not a range."
+  },
+  {
+   "cat": "heels",
+   "b": "Gucci",
+   "n": "Signora 85 Horsebit pump",
+   "smallest_size": "IT 34 (Net-a-Porter; Mytheresa starts at EU 36)",
+   "half_sizes": "yes from 36.5 up; NAP showed 34 and 35 but no 34.5 or 35.5",
+   "heel_mm": 85,
+   "sizing_direction": "runs slightly large; Mytheresa says try a half size down",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Block heel; heel grips if sizing between whole small sizes.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/gucci-signora-85-horsebit-leather-pumps-burgundy-p01154786",
+    "https://www.net-a-porter.com/en-se/shop/product/gucci/shoes/high-heel/signora-horsebit-embellished-glossed-leather-pumps/46376663163065954"
+   ],
+   "confidence": "medium",
+   "note": "NAP (glossed leather version) lists IT 34 to 41, 34 and 35 marked coming soon. Mytheresa burgundy listing runs EU 36 to 42. Heel 8.5 cm on EU 40 (Mytheresa)."
+  },
+  {
+   "cat": "heels",
+   "b": "Saint Laurent",
+   "n": "Jeanne 75 leather slingback",
+   "smallest_size": "EU 34 (Mytheresa)",
+   "half_sizes": "yes",
+   "heel_mm": 75,
+   "sizing_direction": "runs slightly large; Mytheresa says try a half size down",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Size down a half; strap can be shortened if loose.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/saint-laurent-jeanne-75-leather-slingback-pumps-black-p01086679"
+   ],
+   "confidence": "high",
+   "note": "Mytheresa EU 34 to 42 including 34.5; heel 7.5 cm."
+  },
+  {
+   "cat": "heels",
+   "b": "Hermès",
+   "n": "Nicoletta 70 pump",
+   "smallest_size": null,
+   "half_sizes": null,
+   "heel_mm": 70,
+   "sizing_direction": null,
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Unverified sizing; heel grips or pads if slipping.",
+   "sources": [
+    "https://www.hermes.cn/gr/en/category/women/shoes/view-all/",
+    "https://www.hermes.com/us/en/category/women/shoes/view-all/"
+   ],
+   "confidence": "low",
+   "note": "Nicoletta 70 confirmed on Hermès Greece listing (EUR 1,060) but the US listing showed only a Nicoletta 40. Hermès product pages returned errors, so sizes and fit could not be read. The known PurseForum size-up advice (n=1) was not re-verified."
+  },
+  {
+   "cat": "heels",
+   "b": "Christian Louboutin",
+   "n": "Kate 70 pump",
+   "smallest_size": null,
+   "half_sizes": "yes (half-size advice given; range not listed)",
+   "heel_mm": 70,
+   "sizing_direction": "conflicting: brand page and Mytheresa (nappa listing title) say runs small, take a half size up; Harrods says true to size",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Leather version can be stretched slightly; patent less so.",
+   "sources": [
+    "https://us.christianlouboutin.com/us_en/kate-nude-3191451pk1a.html",
+    "https://www.harrods.com/en-gb/p/christian-louboutin-kate-patent-leather-pumps-70-000000000006890676",
+    "https://avantelle.co.uk/blogs/editorial/christian-louboutin-kate-guide-kate-70-85-and-100-explained"
+   ],
+   "confidence": "medium",
+   "note": "Brand page confirms 70 mm and half-size-up advice but showed no size list; Harrods out of stock, no sizes. Mytheresa Kate patent listing checked was the 100 mm (EU 35 up), not the 70, so not used for smallest size."
+  },
+  {
+   "cat": "heels",
+   "b": "Sarah Flint",
+   "n": "Perfect Pump 85, calf",
+   "smallest_size": "IT 34 (brand site)",
+   "half_sizes": "yes",
+   "heel_mm": 85,
+   "sizing_direction": "brand says true to size, snug at first, stretches in width; two reviewers suggest a half size up",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Buy snug; leather relaxes in width with wear.",
+   "sources": [
+    "https://www.sarahflint.com/products/perfect-pump-85-black-calf"
+   ],
+   "confidence": "high",
+   "note": "Brand lists IT 34 to 43 with halves (US 4 up)."
+  },
+  {
+   "cat": "heels",
+   "b": "Ferragamo",
+   "n": "Vara 70 bow pump (Carla 70), kid leather",
+   "smallest_size": null,
+   "half_sizes": null,
+   "heel_mm": 70,
+   "sizing_direction": null,
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Unverified sizing; Ferragamo offers width letters, check for a narrow width.",
+   "sources": [
+    "https://www.ferragamo.com/shop/us/en/women/shoes/pumps/carla-70-20-795026",
+    "https://www.net-a-porter.com/en-us/shop/product/ferragamo/shoes/mid-heel/vara-bow-embellished-leather-pumps/1647597283771484",
+    "https://www.mytheresa.com/nl/en/women/ferragamo-vara-leather-pumps-black-p01090793"
+   ],
+   "confidence": "low",
+   "note": "Brand page loaded with no sizes or heel. The Vara pumps found at NAP (US 5 smallest, true to size) and Mytheresa (EU 35.5 smallest, width C, runs slightly large) are the 30 mm classic, not the 70, so not used. 70 mm unverified."
+  },
+  {
+   "cat": "heels",
+   "b": "Aquazzura",
+   "n": "Bow Tie 85 suede pump",
+   "smallest_size": "EU 34 (Mytheresa)",
+   "half_sizes": "yes (no 34.5 listed; halves from 35.5 to 41.5)",
+   "heel_mm": 85,
+   "sizing_direction": "true to size per Mytheresa",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Suede stretches a little; side cutouts limit grip, heel grips help.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/aquazzura-bow-tie-85-suede-pumps-blue-p01097541"
+   ],
+   "confidence": "high",
+   "note": "Mytheresa EU 34, 35 to 42 with halves, plus 43; heel 8.5 cm on EU 38."
+  },
+  {
+   "cat": "heels",
+   "b": "Jimmy Choo",
+   "n": "Romy 85 suede pump",
+   "smallest_size": "IT 34 (brand size guide on product page)",
+   "half_sizes": "yes",
+   "heel_mm": 85,
+   "sizing_direction": "no direction stated; brand notes Italian sizing",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Suede stretches slightly; heel grips if slipping.",
+   "sources": [
+    "https://us.jimmychoo.com/en/women/shoes/romy-85/navy-suede-pointy-toe-pumps--ROMY85SUE040014.html"
+   ],
+   "confidence": "medium",
+   "note": "Product page size chart lists IT 34 to 43 with halves, but stock per size not shown, so 34 may be chart range rather than made in this colour."
+  },
+  {
+   "cat": "heels",
+   "b": "Valentino Garavani",
+   "n": "Rockstud caged pump 65 (Rockstud Strappy Pointed Toe Pump), patent leather",
+   "smallest_size": "IT 34 (Nordstrom, via reviewers and page)",
+   "half_sizes": "yes",
+   "heel_mm": 65,
+   "sizing_direction": "runs small: Nordstrom says order a half size up; fit summary runs slightly small, true to width",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Patent barely stretches; size up a half rather than plan on stretching.",
+   "sources": [
+    "https://www.nordstrom.com/s/rockstud-strappy-pointed-toe-pump-women/3139048"
+   ],
+   "confidence": "medium",
+   "note": "Nordstrom page mentions 34 and 34.5; full size list not visible. Heel 2.5 in (65 mm)."
+  },
+  {
+   "cat": "heels",
+   "b": "Stuart Weitzman",
+   "n": "Stuart 85 pump",
+   "smallest_size": null,
+   "half_sizes": null,
+   "heel_mm": 85,
+   "sizing_direction": "no fit note on brand page",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Leather stretch or heel grips; check whether narrow width is stocked.",
+   "sources": [
+    "https://www.stuartweitzman.com/products/stuart-85-pump/SA273.html",
+    "https://www.stuartweitzman.com/products/stuart-85-pump/SG192-CAP.html"
+   ],
+   "confidence": "low",
+   "note": "Brand pages load heel 3.4 in (measured on size 6) and width Medium only; size list not rendered. Smallest size not found."
+  },
+  {
+   "cat": "heels",
+   "b": "Larroudé",
+   "n": "Ines pump 64 (2.5in stiletto, instep and ankle straps), box leather",
+   "smallest_size": "US 5 / EU 35 (brand site)",
+   "half_sizes": "yes",
+   "heel_mm": 64,
+   "sizing_direction": "no brand statement",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Adjustable ankle strap holds the heel; heel pads if needed.",
+   "sources": [
+    "https://larroude.com/products/black-ines-pump-leather"
+   ],
+   "confidence": "medium",
+   "note": "Brand selector shows US 5 to 11 with halves (chart goes to 13). Final sale at check. 2.5 in stiletto."
+  },
+  {
+   "cat": "heels",
+   "b": "Bottega Veneta",
+   "n": "Allegra square-toe pump 90 (curved block heel), leather",
+   "smallest_size": null,
+   "half_sizes": null,
+   "heel_mm": 90,
+   "sizing_direction": "brand says true to size; single Nordstrom review rated large and slightly wide with heel slip",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Heel slip reported; heel grips or tongue pads, or size down a half.",
+   "sources": [
+    "https://www.nordstrom.com/s/lucy-square-toe-pump-women/8867385"
+   ],
+   "confidence": "low",
+   "note": "Nordstrom page showed no size list or heel measurement; 90 mm is from input, not re-verified."
+  },
+  {
+   "cat": "heels",
+   "b": "Casadei",
+   "n": "Blade calf pump (stainless-steel blade heel, 115mm)",
+   "smallest_size": null,
+   "half_sizes": null,
+   "heel_mm": 115,
+   "sizing_direction": null,
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Very high 115 mm heel; only heel pads realistic.",
+   "sources": [
+    "https://us.levelshoes.com/casadei-blade-pumps-pink-calf-leather-women-stiletto-heels-751ptg.html"
+   ],
+   "confidence": "low",
+   "note": "Level Shoes confirms 11.5 cm heel; size list and fit note not shown."
+  },
+  {
+   "cat": "heels",
+   "b": "Tom Ford",
+   "n": "Padlock leather pump (pointed toe, ankle strap with padlock and key, 110mm)",
+   "smallest_size": null,
+   "half_sizes": null,
+   "heel_mm": 110,
+   "sizing_direction": "true to size, slightly narrow (Mytheresa)",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Ankle strap holds the heel; strap can get an extra hole.",
+   "sources": [
+    "https://www.mytheresa.com/en-us/tom-ford-padlock-leather-pumps-1749238.html"
+   ],
+   "confidence": "medium",
+   "note": "Mytheresa heel 11 cm on EU 38; European sizes but list not visible."
+  },
+  {
+   "cat": "heels",
+   "b": "Malone Souliers",
+   "n": "Maureen 85 calf pump (curved cross straps, pointed toe)",
+   "smallest_size": "EU 36 (Level Shoes)",
+   "half_sizes": "no (whole sizes only at Level Shoes)",
+   "heel_mm": 85,
+   "sizing_direction": "runs small: take a half or full size larger (Level Shoes)",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "No size below 36 seen; small-footed readers may not fit.",
+   "sources": [
+    "https://us.levelshoes.com/malone-souliers-maureen-pumps-black-calf-leather-women-pumps-dxnapz"
+   ],
+   "confidence": "medium",
+   "note": "Level Shoes EU 36 to 41 whole sizes; heel 8.5 cm. Only one retailer checked."
+  },
+  {
+   "cat": "heels",
+   "b": "Dior",
+   "n": "J'Adior slingback pump 100, embroidered cotton",
+   "smallest_size": null,
+   "half_sizes": null,
+   "heel_mm": 100,
+   "sizing_direction": "brand page says true to size, order normal size",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Cotton upper will not stretch; slingback strap can be shortened.",
+   "sources": [
+    "https://www.dior.com/en_us/fashion/products/KCP867PYB_S66W_T35",
+    "https://dior.com/en_ca/fashion/products/KCP867EFR_S10W"
+   ],
+   "confidence": "medium",
+   "note": "Dior pages confirm 10 cm comma heel and true-to-size advice but did not render the size list. A US URL carries a T35 size suffix, suggesting EU 35 exists (not confirmed as smallest)."
+  },
+  {
+   "cat": "heels",
+   "b": "Amina Muaddi",
+   "n": "Holli slingback pump 70, leather (martini heel)",
+   "smallest_size": "EU 35 (Mytheresa)",
+   "half_sizes": "yes",
+   "heel_mm": 70,
+   "sizing_direction": "runs slightly small; Mytheresa says try a half size up",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Size up a half; slingback strap can be shortened.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/amina-muaddi-holli-70-leather-slingback-pumps-black-p01055002"
+   ],
+   "confidence": "high",
+   "note": "Mytheresa EU 35 to 43 with halves to 41.5; heel 7 cm on EU 38."
+  },
+  {
+   "cat": "heels",
+   "b": "Schutz",
+   "n": "Lou pump 100, suede",
+   "smallest_size": "US 5 (Zappos)",
+   "half_sizes": "yes",
+   "heel_mm": 100,
+   "sizing_direction": "true to size (brand; Zappos survey 83% TTS); heel slip reported",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Heel grips for slip; suede gives a little.",
+   "sources": [
+    "https://www.zappos.com/p/womens-schutz-lou/product/9357512"
+   ],
+   "confidence": "high",
+   "note": "Zappos US 5 to 11 with halves, width M only. Listed heel 3.9 in; one reviewer measured nearer 4.5 in."
+  },
+  {
+   "cat": "heels",
+   "b": "Paris Texas",
+   "n": "Lidia slingback pump 70, leather",
+   "smallest_size": "EU 35 (Mytheresa)",
+   "half_sizes": "yes",
+   "heel_mm": 70,
+   "sizing_direction": "true to size (Mytheresa)",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Slingback strap can be shortened if it slips.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/paris-texas-lidia-70-leather-slingback-pumps-white-p01143866"
+   ],
+   "confidence": "high",
+   "note": "Mytheresa EU 35 to 42 with halves; heel 7 cm on EU 40."
+  },
+  {
+   "cat": "loafers",
+   "b": "Gucci",
+   "n": "Jordaan horsebit loafer (women's, calf)",
+   "smallest_size": null,
+   "half_sizes": "likely (reviewers cite 37.5 and 38.5)",
+   "heel_mm": 13,
+   "sizing_direction": "true to size per Nordstrom; reviews mixed (one half size down, one narrow)",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Heel grips or tongue pad if heel slips.",
+   "sources": [
+    "https://www.nordstrom.com/s/gucci-jordaan-bit-loafer-women/7839283"
+   ],
+   "confidence": "medium",
+   "note": "Nordstrom lists 0.5 in heel (about 13 mm). Size selector did not render; a reviewer mentions size 5 (US). Smallest not confirmed."
+  },
+  {
+   "cat": "loafers",
+   "b": "Loro Piana",
+   "n": "Summer Charms Walk loafer (suede)",
+   "smallest_size": "35 (brand site)",
+   "half_sizes": "yes",
+   "heel_mm": null,
+   "sizing_direction": "no fit note on brand page",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Suede relaxes; heel grip if slipping.",
+   "sources": [
+    "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html"
+   ],
+   "confidence": "medium",
+   "note": "Brand lists sizes 35 to 42 with halves; flat rubber sole, height not published."
+  },
+  {
+   "cat": "loafers",
+   "b": "Hermès",
+   "n": "Paris loafer (goatskin)",
+   "smallest_size": null,
+   "half_sizes": null,
+   "heel_mm": 17,
+   "sizing_direction": "no brand note found; one guide calls Paris narrow and suggests trying a half size up for high insteps",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Narrow last; heel grips if a longer size is needed for width.",
+   "sources": [
+    "https://www.hermes.com/us/en/category/women/shoes/view-all/",
+    "https://baguseek.com/complete-guide-to-hermes-loafers"
+   ],
+   "confidence": "low",
+   "note": "Product page (H201199Zv01) returned an error. Guide's chart starts at EU 36 but is generic, not Paris-specific. 17 mm heel from input, not verified."
+  },
+  {
+   "cat": "loafers",
+   "b": "Tod's",
+   "n": "Gommino driving shoe (calf or suede)",
+   "smallest_size": "EU 35 (Mytheresa)",
+   "half_sizes": "yes",
+   "heel_mm": null,
+   "sizing_direction": "runs slightly large; Mytheresa says try a half size down",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Size down a half; soft leather moulds to the foot.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/tods-gommino-leather-driving-shoes-black-p01073506"
+   ],
+   "confidence": "high",
+   "note": "Mytheresa EU 35 to 42 with halves. Heel not published (flat pebble sole)."
+  },
+  {
+   "cat": "loafers",
+   "b": "Saint Laurent",
+   "n": "Le Loafer penny slipper, leather (gathered toe, Cassandre plaque)",
+   "smallest_size": "EU 35 (Net-a-Porter)",
+   "half_sizes": "yes",
+   "heel_mm": null,
+   "sizing_direction": "no fit note (NAP size and fit empty)",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Slipper cut; heel grips if the heel lifts.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/shoes/loafers/le-loafer-logo-embellished-slip-ons/46376663162979529"
+   ],
+   "confidence": "medium",
+   "note": "NAP EU 35 to 42 with halves; heel height not given."
+  },
+  {
+   "cat": "loafers",
+   "b": "Jamie Haller",
+   "n": "The Penny Loafer (leather)",
+   "smallest_size": "EU 36 (Shopbop)",
+   "half_sizes": "yes",
+   "heel_mm": null,
+   "sizing_direction": "conflicting: Shopbop says runs large, size down; designer (via Clare V) says slightly wide, true size for medium feet, size down for narrow half-sizers",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Leather stretches little; size down for a narrow foot, add a tongue pad if loose.",
+   "sources": [
+    "https://www.shopbop.com/penny-loafer-jamie-haller/vp/v=1/1539362619.htm",
+    "https://www.clarev.com/products/jamie-haller-the-penny-loafer-black",
+    "https://www.net-a-porter.com/en-us/shop/product/jamie-haller/shoes/loafers/leather-loafers/46376663162974989"
+   ],
+   "confidence": "medium",
+   "note": "Shopbop EU 36 to 41 with halves; no EU 35 seen. Heel height not published. NAP page unavailable."
+  },
+  {
+   "cat": "loafers",
+   "b": "The Row",
+   "n": "Soft Leather Loafer",
+   "smallest_size": "IT 35 (Net-a-Porter, suede version)",
+   "half_sizes": "yes",
+   "heel_mm": null,
+   "sizing_direction": "no fit note found for this model (NAP size and fit empty)",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Soft upper; heel grips or a half insole if between sizes.",
+   "sources": [
+    "https://www.modaoperandi.com/women/p/the-row/soft-loafer/708161",
+    "https://www.net-a-porter.com/en-us/shop/product/the-row/shoes/moccasins/soft-suede-loafers/46376663163049219",
+    "https://www.net-a-porter.com/en-ie/shop/product/the-row/shoes/loafers/soft-leather-loafers/46376663163119909"
+   ],
+   "confidence": "medium",
+   "note": "Moda page sold out with no sizes; NAP leather version sold out with no sizes; NAP suede Soft loafer lists IT 35 to 42 with halves and a stacked heel (no height). Size range taken from the suede version."
+  },
+  {
+   "cat": "loafers",
+   "b": "J.M. Weston",
+   "n": "180 moccasin loafer, women's, calf",
+   "smallest_size": "Weston 2 D (brand site; Weston's own UK-style sizing)",
+   "half_sizes": "yes (2.5 to 6.5)",
+   "heel_mm": null,
+   "sizing_direction": "no direction stated; brand offers a foot-measurement size finder",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Two widths (D, E); choose by measurement to avoid the known heel slip.",
+   "sources": [
+    "https://jmweston.com/products/mocassin-180-femme-cuir-lisse-blanc?country=US"
+   ],
+   "confidence": "high",
+   "note": "Brand lists sizes 2 to 7 in D and E widths with halves. Weston 2 is very small (roughly UK 2). Heel height not stated."
+  },
+  {
+   "cat": "loafers",
+   "b": "Sarah Flint",
+   "n": "Judy loafer (pebbled calf)",
+   "smallest_size": "IT 34 (brand site)",
+   "half_sizes": "yes",
+   "heel_mm": 15,
+   "sizing_direction": "brand says true to size; reviewers mixed, some went a half up for tightness",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Leather softens; a half size up if between sizes with a wider foot.",
+   "sources": [
+    "https://www.sarahflint.com/products/judy-loafer-black-pebbled-leather"
+   ],
+   "confidence": "high",
+   "note": "Brand lists IT 34 to 43 with halves; 15 mm heel."
+  },
+  {
+   "cat": "loafers",
+   "b": "Bottega Veneta",
+   "n": "Astaire knot loafer, calf",
+   "smallest_size": "EU 35 (Mytheresa, suede version)",
+   "half_sizes": "partial (Mytheresa shows only 37.5, 38.5, 39.5)",
+   "heel_mm": null,
+   "sizing_direction": "true to size (Mytheresa; Level Shoes)",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Heel grips if needed; limited small half sizes.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/bottega-veneta-astaire-suede-loafers-brown-p01057304",
+    "https://us.levelshoes.com/bottega-veneta-astaire-loafers-brown-calf-leather-women-loafers-abybpm",
+    "https://www.fwrd.com/v/astaire-loafers"
+   ],
+   "confidence": "medium",
+   "note": "Mytheresa suede Astaire EU 35 to 42; FWRD filter across Astaire listings starts at 36. Low stacked heel, no height published."
+  },
+  {
+   "cat": "loafers",
+   "b": "Prada",
+   "n": "Brushed leather penny loafer (low heel, rubber sole)",
+   "smallest_size": "EU 35 (Mytheresa)",
+   "half_sizes": "yes",
+   "heel_mm": 25,
+   "sizing_direction": "runs slightly large; Mytheresa says try a half size down",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Size down a half; brushed leather barely stretches.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/prada-leather-penny-loafers-black-p01125540"
+   ],
+   "confidence": "high",
+   "note": "Mytheresa EU 35 to 41 with halves; heel 2.5 cm on EU 38."
+  },
+  {
+   "cat": "loafers",
+   "b": "Ferragamo",
+   "n": "Maryan Gancini moc-toe loafer",
+   "smallest_size": null,
+   "half_sizes": null,
+   "heel_mm": null,
+   "sizing_direction": "brand says true to size (Nordstrom); width C (medium-wide)",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Soft moc construction; heel grip if heel slips.",
+   "sources": [
+    "https://www.nordstrom.com/s/ferragamo-maryan-soft-loafer/8979946"
+   ],
+   "confidence": "low",
+   "note": "Nordstrom shows width C only; size list and heel height not rendered."
+  },
+  {
+   "cat": "loafers",
+   "b": "Church's",
+   "n": "Pembrey W loafer (polished fumé calf)",
+   "smallest_size": "IT 35 (Net-a-Porter)",
+   "half_sizes": "yes",
+   "heel_mm": null,
+   "sizing_direction": "no fit note found",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Polished calf stretches little; heel grips if slipping.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/church-s/shoes/loafers/pembrey-w-leather-loafers/1647597348664287",
+    "https://church-footwear.com/us/en/p/polished-fume-loafer/DD0046_9EM_F0ADY",
+    "https://ateliernewyork.com/products/churchs-women-pembrey-w-polished-fume-loafer"
+   ],
+   "confidence": "medium",
+   "note": "NAP lists IT 35 to 42 with halves (mostly sold out). Brand URL loaded the homepage. Heel height not published."
+  },
+  {
+   "cat": "loafers",
+   "b": "Aeyde",
+   "n": "Aldous penny loafer (nappa or suede)",
+   "smallest_size": "EU 35 (Net-a-Porter)",
+   "half_sizes": "yes",
+   "heel_mm": null,
+   "sizing_direction": "no fit note (NAP size and fit empty)",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Heel grips or tongue pad if loose.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/aeyde/shoes/loafers/aldous-suede-penny-loafers/46376663163112811"
+   ],
+   "confidence": "medium",
+   "note": "NAP EU 35 to 42 with halves; leather sole; heel not given."
+  },
+  {
+   "cat": "loafers",
+   "b": "Crockett & Jones",
+   "n": "Lucy penny loafer, black calf (women's, Last 613)",
+   "smallest_size": "UK 3.5 (brand US site)",
+   "half_sizes": "yes",
+   "heel_mm": null,
+   "sizing_direction": "no direction; brand urges trying on in person",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Single C fitting; heel grips or tongue pad for a narrow foot.",
+   "sources": [
+    "https://us.crockettandjones.com/products/lucy-black-calf"
+   ],
+   "confidence": "high",
+   "note": "Brand selector UK 3.5 to 8 with halves (no 7.5); fitting C; last 613. General guide starts at UK 3. Heel height not listed."
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Chanel",
+   "n": "Two-tone cap-toe ballet flat, lambskin",
+   "smallest_size": null,
+   "half_sizes": "yes (resale examples in 35.5, 37.5, 40.5)",
+   "heel_mm": null,
+   "sizing_direction": "Fashionphile guide: French sizing runs small vs US, go up a half to a full size from US size; lambskin stretches up to a half size",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Lambskin gives; buy snug, not loose.",
+   "sources": [
+    "https://www.fashionphile.com/blogs/academy/chanel-ballet-flats-a-guide-to-finding-the-right-fit"
+   ],
+   "confidence": "low",
+   "note": "Chanel does not sell shoes online, so range unconfirmed; resale shows 35 as smallest seen. Guide gives heel about 0.6 to 1 cm; input 10 mm consistent but not exact."
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Alaïa",
+   "n": "Fishnet (mesh) ballet flat with buckle strap",
+   "smallest_size": "EU 35 (Mytheresa)",
+   "half_sizes": "yes",
+   "heel_mm": null,
+   "sizing_direction": "true to size (Mytheresa)",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Buckle strap tightens; mesh can not be stretched.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/alaia-suede-trimmed-fishnet-ballet-flats-brown-p01045937"
+   ],
+   "confidence": "high",
+   "note": "Mytheresa EU 35 to 42 with halves; heel not published."
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Le Monde Béryl",
+   "n": "Luna slipper",
+   "smallest_size": "EU/IT 35 (brand site)",
+   "half_sizes": "yes",
+   "heel_mm": 8,
+   "sizing_direction": "runs small: brand says try a half size larger",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Size up a half; leather slipper relaxes.",
+   "sources": [
+    "https://lemondeberyl.com/products/luna-slipper-black-leather"
+   ],
+   "confidence": "high",
+   "note": "Brand EU 35 (22 cm foot) to 42 with halves; 8 mm heel."
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Miu Miu",
+   "n": "Satin ballet flats (leather sole)",
+   "smallest_size": "EU 34 (Mytheresa)",
+   "half_sizes": "yes (no 34.5)",
+   "heel_mm": null,
+   "sizing_direction": "runs slightly large; Mytheresa says try a half size down",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Satin will not stretch; size down rather than pad.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/miu-miu-satin-ballet-flats-black-p00744558"
+   ],
+   "confidence": "high",
+   "note": "Mytheresa EU 34, then 35 to 42 with halves. Heel not given."
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "The Row",
+   "n": "Ava ballet flat",
+   "smallest_size": "EU 35 (Mytheresa)",
+   "half_sizes": "yes",
+   "heel_mm": null,
+   "sizing_direction": "runs slightly large; Mytheresa says try a half size down",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Size down a half; heel grips if needed.",
+   "sources": [
+    "https://www.mytheresa.com/ca/en/women/the-row-ava-leather-ballet-flats-black-p00409170"
+   ],
+   "confidence": "high",
+   "note": "Mytheresa EU 35 to 42 with halves; heel not given."
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Loro Piana",
+   "n": "Rebecca ballet flat (calfskin)",
+   "smallest_size": "35 (brand site, calfskin variant)",
+   "half_sizes": "yes",
+   "heel_mm": 20,
+   "sizing_direction": "no fit note on brand page",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Structured calf; shoehorn and heel grip if needed.",
+   "sources": [
+    "https://us.loropiana.com/en/shoes/woman/rebecca/rebecca-ballet-flat-FSW0274_E424.html",
+    "https://us.loropiana.com/en/shoes/woman/rebecca/rebecca-ballet-flat-FAR1164_F8B8.html"
+   ],
+   "confidence": "medium",
+   "note": "Input URL loaded a listing with no specs; brand calfskin Rebecca (FSW0274) gives 2 cm heel and sizes 35 to 42 with halves (system not labelled, presumably EU)."
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Manolo Blahnik",
+   "n": "Hangisi flat (satin, crystal buckle, pointed toe)",
+   "smallest_size": "IT 34 (Net-a-Porter, Hangisiflat satin)",
+   "half_sizes": "yes",
+   "heel_mm": null,
+   "sizing_direction": "no NAP fit note; input says narrow",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Satin will not stretch; heel grips for slip.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/pointed-toe-flats/hangisiflat-crystal-embellished-satin-point-toe-flats/1647597322040921",
+    "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/ballet-flats/hangisi-embellished-glittered-satin-point-toe-flats/1647597286939993"
+   ],
+   "confidence": "medium",
+   "note": "Input glittered version sold out with no sizes; the plain satin Hangisiflat at NAP lists IT 34 to 43 with halves."
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Ferragamo",
+   "n": "Varina ballet flat (calf / patent cap)",
+   "smallest_size": null,
+   "half_sizes": null,
+   "heel_mm": null,
+   "sizing_direction": "true to size per Nordstrom; widths B (narrow-medium) and C (medium-wide); reviews mixed on width",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Pick B width for a narrow heel; heel grips otherwise.",
+   "sources": [
+    "https://www.nordstrom.com/s/ferragamo-varina-leather-flat-women/2950723"
+   ],
+   "confidence": "low",
+   "note": "Nordstrom size dropdown did not render; widths B and C stated (a reviewer mentions D). Heel not stated."
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Repetto",
+   "n": "Cendrillon ballerina, nappa calf, leather sole (V086VE)",
+   "smallest_size": "34 (brand site, French sizing)",
+   "half_sizes": "yes from 35.5 up (no 34.5 or 41.5 seen)",
+   "heel_mm": 10,
+   "sizing_direction": "brand now says true to size, order normal size (input said runs small)",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Drawstring tightens the topline; soft nappa gives.",
+   "sources": [
+    "https://repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html?country=US"
+   ],
+   "confidence": "high",
+   "note": "Brand lists 34 to 42; heel 1 cm. Conflicts with the input 'runs small' note."
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Roger Vivier",
+   "n": "Belle Vivier ballerina, nappa leather (square toe, metal buckle)",
+   "smallest_size": "IT 34 (Net-a-Porter, patent version)",
+   "half_sizes": "yes (34.5 up)",
+   "heel_mm": 25,
+   "sizing_direction": "no NAP fit note",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Heel grips if slipping; buckle pressure not fixable by alteration.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/ballet-flats/belle-vivier-patent-leather-ballet-flats/19971654706666285"
+   ],
+   "confidence": "medium",
+   "note": "NAP patent version IT 34 to 42 with halves; 25 mm slanted heel. Nappa version not separately checked."
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Sarah Flint",
+   "n": "Natalie flat 10 mm (vachetta calf)",
+   "smallest_size": "IT 34 (brand site)",
+   "half_sizes": "yes",
+   "heel_mm": 10,
+   "sizing_direction": "true to size for medium feet; wider feet go up a half; snug at first, stretches in width",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Buy snug; leather stretches in width.",
+   "sources": [
+    "https://www.sarahflint.com/products/natalie-black-vachettak"
+   ],
+   "confidence": "high",
+   "note": "Brand IT 34 to 43 with halves."
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Aeyde",
+   "n": "Uma nappa ballet flat",
+   "smallest_size": "UK 3 / EU 36 (Flannels)",
+   "half_sizes": "no (whole sizes at Flannels)",
+   "heel_mm": null,
+   "sizing_direction": "runs large: Flannels says take the size down if between sizes",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "No EU 35 seen; small feet may need padding.",
+   "sources": [
+    "https://www.flannels.com/aeyde-womens-uma-nappa-leather-ballet-pumps-231990"
+   ],
+   "confidence": "medium",
+   "note": "Flannels UK 3 to 8 (EU 36 to 41), whole sizes only. Only one retailer checked."
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Khaite",
+   "n": "Marcy flat (mesh with nappa lambskin trim)",
+   "smallest_size": "IT 35 (brand size chart)",
+   "half_sizes": "not stated (chart shows whole sizes)",
+   "heel_mm": null,
+   "sizing_direction": "runs large: brand says take a half size down",
+   "petite_option": null,
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Mesh does not stretch; size down per brand.",
+   "sources": [
+    "https://khaite.com/products/marcy-flat-in-black-nude"
+   ],
+   "confidence": "medium",
+   "note": "Brand chart IT 35 to 42 whole sizes; half sizes not confirmed. Waitlist only at check."
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Valentino Garavani",
+   "n": "Rockstud pointed-toe ballet flat with ankle strap, leather",
+   "smallest_size": null,
+   "half_sizes": null,
+   "heel_mm": 10,
+   "sizing_direction": "true to size (24S)",
+   "petite_option": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Buckled ankle strap holds the heel; extra hole if needed.",
+   "sources": [
+    "https://www.24s.com/en-se/rockstud-flat-ballets-valentino-garavani_VALG3A8A",
+    "https://harrods.com/en-pt/p/valentino-garavani-leather-rockstud-ballet-flats-000000000007613076"
+   ],
+   "confidence": "low",
+   "note": "24S confirms buckled ankle strap and 1 cm heel but item discontinued, no size list; Harrods out of stock. A resale listing in search showed a size 34 Rockstud flat (strap style unknown)."
+  }
+ ]
+}

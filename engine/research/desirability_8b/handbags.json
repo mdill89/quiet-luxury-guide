@@ -1,0 +1,1852 @@
+{
+ "category": "handbags",
+ "checked_date": "2026-11-30",
+ "method": "Step 8b REVISION weights: resale 25, demand incl. hype 25, insider 20, full-price 15, taste 15. score is null where resale is null (no reweighting; pipeline imputes). score_excl_resale_normalized = the four non-resale components reweighted to 0-10, for ranking only. Full-price evidence is brand-level unless stated: presence in The Outnet women's designer A-Z, Mytheresa women's sale designer facet (all categories and bags), and Woodbury Common Premium Outlets store directory, all checked 2026-11-30 during Black Friday/Cyber Monday, plus markdown notes from earlier research waves. Insider evidence is brand-level: WWW quiet-luxury brands (upd. Aug 2026), Luxe Digital (upd. Nov 2026), Luxury Columnist (Aug 2026), PurseBlog, Bloomberg Linea (Oct 2026), Fortune (2023), TRR (2024), SCMP (2024), WWW quiet-luxury bag lists. since_year marked 'unverified' rests on widely reported launch years not re-checked this pass.",
+ "brands": [
+  {
+   "brand": "Hermès",
+   "resale_score": 10.0,
+   "demand_score": 10,
+   "insider_score": 10,
+   "fullprice_score": 10,
+   "taste_score": 9,
+   "momentum": 9,
+   "staying_power": 10,
+   "since_year": 2004,
+   "since_year_source": "unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": false,
+   "score": 9.85,
+   "score_excl_resale_normalized": 9.8,
+   "evidence": {
+    "resale": {
+     "note": "115% of retail; Rebag Clair 2025 lists Picotin above 110%; Fashionphile listing $4,930 vs $4,275 retail; brand 138% (item-level).",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "demand": {
+     "note": "Leather goods +12.4% in Q3-26 with group +5.5% while LVMH fashion fell; Birkin co-most-hunted bag (+215% searches) and Evelyne top-6 most-shopped (Fashionphile 2026); allocation-style scarcity.",
+     "sources": [
+      "https://fashionunited.com/news/business/hermes-posts-5-5-percent-q3-sales-growth-driven-by-europe-and-americas/2026102275330",
+      "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+     ]
+    },
+    "insider": {
+     "note": "Defining stealth-wealth name: on Luxe Digital and Luxury Columnist quiet-luxury lists; Kelly on WWW quiet-luxury bag list.",
+     "sources": [
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://luxurycolumnist.com/quiet-luxury-brands/",
+      "https://www.whowhatwear.com/best-quiet-luxury-bags"
+     ]
+    },
+    "fullprice": {
+     "note": "No public sales (rubric anchor); absent from The Outnet, Mytheresa sale facets and the Woodbury Common outlet directory; no wholesale.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Picotin: no external logo beyond a small heat stamp; recognised by bucket silhouette and padlock tab.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "House icon line; resale above retail for years (Rebag 2024-2025).",
+     "sources": []
+    }
+   },
+   "confidence": "high"
+  },
+  {
+   "brand": "Chanel",
+   "resale_score": 7.4,
+   "demand_score": 9,
+   "insider_score": 6,
+   "fullprice_score": 10,
+   "taste_score": 5,
+   "momentum": 9,
+   "staying_power": 10,
+   "since_year": 1983,
+   "since_year_source": "Classic 11.12 attributed to 1983 (predecessor 2.55 from 1955): unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": false,
+   "score": 7.55,
+   "score_excl_resale_normalized": 7.6,
+   "evidence": {
+    "resale": {
+     "note": "74% of retail; SACLAB 2025: medium Classic Flap about 74% of EU retail; Rebag 2024 brand 92%.",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "demand": {
+     "note": "Lyst #1 Q1/Q2-26, #2 Q3-26; #1 most-searched brand on TRR and Fashionphile 2026; Double Flap #2 most-shopped bag. Offset: 2025 revenue only +2% (USD 19.3bn).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://www.fashionphile.com/blogs/academy/2026-resale-report",
+      "https://www.theindustry.fashion/chanel-sees-revenues-rise-following-year-of-exceptional-creative-momentum/"
+     ]
+    },
+    "insider": {
+     "note": "Establishment luxury canon and department-store main-floor positioning, but absent from every quiet-luxury list fetched; CC branding keeps it out of stealth-wealth coverage.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://luxurycolumnist.com/quiet-luxury-brands/",
+      "https://www.purseblog.com/buzz-worthy/is-loro-piana-not-quiet-anymore"
+     ]
+    },
+    "fullprice": {
+     "note": "Handbags never discounted; not wholesaled online; absent from Outnet, Mytheresa sale and Woodbury Common directories.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Quilting is a signature non-logo design, but the interlocking CC turn-lock is a prominent logo closure: scored between 4 and 8 anchors.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Decades-long icon; resale stable in the 70-90% band.",
+     "sources": []
+    }
+   },
+   "confidence": "high"
+  },
+  {
+   "brand": "Loro Piana",
+   "resale_score": null,
+   "demand_score": 5,
+   "insider_score": 9,
+   "fullprice_score": 8,
+   "taste_score": 7,
+   "momentum": 4,
+   "staying_power": 6,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 7.07,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 in any quarter Q4-25 to Q3-26; absent from Fashionphile 2026 data; LVMH Fashion & Leather Goods -5% organic in Q3-26 (LP not broken out). Owner reports of rapid L19 price rises suggest pricing power, not volume.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://www.fashionphile.com/blogs/academy/2026-resale-report",
+      "https://fashionunited.com/news/business/lvmh-q3-organic-revenue-growth-slows-amid-china-downturn/2026101375147"
+     ]
+    },
+    "insider": {
+     "note": "On Luxe Digital, Luxury Columnist, Bloomberg Linea (Oct 2026), Fortune and TRR quiet-luxury lists; but PurseBlog reports critics of new script/crest branding on bags.",
+     "sources": [
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://luxurycolumnist.com/quiet-luxury-brands/",
+      "https://bloomberglinea.com/estilo-de-vida/de-loro-piana-a-the-row-10-marcas-de-lujo-silencioso-que-dominan-en-2026/",
+      "https://fortune.com/2023/07/24/stealth-wealth-clothing-succession",
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/",
+      "https://www.purseblog.com/buzz-worthy/is-loro-piana-not-quiet-anymore"
+     ]
+    },
+    "fullprice": {
+     "note": "Not in Outnet women's A-Z nor Mytheresa sale facets on 2026-11-30, but Loro Piana has a store in the Woodbury Common outlet directory (contents not checked). Brand-level.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores"
+     ]
+    },
+    "taste": {
+     "note": "Extra Pocket L19: no exterior logo panel but branded charms/hardware (PurseBlog notes scripted name or crest on bag hardware) = small discreet mark.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "No item launch year sourced; brand heritage strong but bag line is recent and resale weak (used L27 at $1,850).",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "The Row",
+   "resale_score": 10.0,
+   "demand_score": 9,
+   "insider_score": 10,
+   "fullprice_score": 7,
+   "taste_score": 10,
+   "momentum": 9,
+   "staying_power": 7,
+   "since_year": 2019,
+   "since_year_source": "Margaux introduced around 2019: unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": false,
+   "score": 9.3,
+   "score_excl_resale_normalized": 9.07,
+   "evidence": {
+    "resale": {
+     "note": "107% of retail; Rebag Clair 2025: Margaux 107%; brand bags 97% (59% in 2023, 73% in 2024).",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "demand": {
+     "note": "Lyst top 20 every quarter (#7 Q4-25, #11, #12, #14 Q3-26); TRR 2026 top-ten most-searched; Margaux follows +126% (Fashionphile 2025); $1bn valuation at 2024 minority sale with no advertising.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://www.fashionphile.com/blogs/academy/2026-resale-report",
+      "https://retailboss.co/phoebe-philo-tripled-to-41-million-the-row-is-worth-1-billion-with-zero-ads-inside-quiet-luxurys-recalibration/"
+     ]
+    },
+    "insider": {
+     "note": "Top of WWW quiet-luxury list (upd. Aug 2026); on Luxe Digital, Luxury Columnist, PurseBlog, Bloomberg Linea, Fortune, TRR, SCMP; The Row bags on WWW quiet-luxury bag lists.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://luxurycolumnist.com/quiet-luxury-brands/",
+      "https://www.purseblog.com/buzz-worthy/is-loro-piana-not-quiet-anymore",
+      "https://bloomberglinea.com/estilo-de-vida/de-loro-piana-a-the-row-10-marcas-de-lujo-silencioso-que-dominan-en-2026/",
+      "https://fortune.com/2023/07/24/stealth-wealth-clothing-succession",
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/",
+      "https://www.scmp.com/magazines/style/fashion/trends/article/3281717/how-build-wardrobe-classic-timeless-essentials-women-covet-brunello-cucinelli-loro-piana-and-row",
+      "https://www.whowhatwear.com/best-quiet-luxury-bags",
+      "https://www.whowhatwear.com/fashion/shopping/best-quiet-luxury-spring-bags-2026"
+     ]
+    },
+    "fullprice": {
+     "note": "No outlet store (absent from Woodbury directory) or Outnet; but The Row bags are in the Mytheresa bag sale (Bindle Small 30% off) and RTW up to 50% off. Margaux itself not seen discounted.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/bags",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Soft Margaux: no external branding; recognised by shape and belted gussets.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Resale rose from 59% (2023) to 97% (2025): rising, but the item is young.",
+     "sources": []
+    }
+   },
+   "confidence": "high"
+  },
+  {
+   "brand": "Bottega Veneta",
+   "resale_score": 5.2,
+   "demand_score": 8,
+   "insider_score": 8,
+   "fullprice_score": 6,
+   "taste_score": 9,
+   "momentum": 8,
+   "staying_power": 6,
+   "since_year": 2023,
+   "since_year_source": "Andiamo launched 2023: unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": false,
+   "score": 7.15,
+   "score_excl_resale_normalized": 7.8,
+   "evidence": {
+    "resale": {
+     "note": "52% of retail; Rebag Clair 2023 brand-level 52% (PurseBlog undated about 60%).",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "demand": {
+     "note": "Lyst #12, #15, #14, #11 (Q4-25 to Q3-26); Andiamo follows +304% (Fashionphile 2025); Kering says BV outperformed regionally (no figure).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://www.fashionphile.com/blogs/academy/2026-resale-report",
+      "https://fashionunited.com/news/business/kering-q3-revenue-remains-stable-as-jewelry-and-eyewear-offset-gucci-contraction/2026102375358"
+     ]
+    },
+    "insider": {
+     "note": "On Luxe Digital, Luxury Columnist and PurseBlog quiet-luxury lists; Arco on WWW quiet-luxury bags; Veneta on WWW spring 2026 list.",
+     "sources": [
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://luxurycolumnist.com/quiet-luxury-brands/",
+      "https://www.purseblog.com/buzz-worthy/is-loro-piana-not-quiet-anymore",
+      "https://www.whowhatwear.com/best-quiet-luxury-bags",
+      "https://www.whowhatwear.com/fashion/shopping/best-quiet-luxury-spring-bags-2026"
+     ]
+    },
+    "fullprice": {
+     "note": "Bags absent from Mytheresa bag-sale facet, but BV RTW is on The Outnet and BV has a Woodbury Common outlet store. Brand-level.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/bags",
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores"
+     ]
+    },
+    "taste": {
+     "note": "Intrecciato weave and knot hardware, no logo: signature design element.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Intrecciato language has decades of history but this model is about 3 years old; brand resale mid.",
+     "sources": []
+    }
+   },
+   "confidence": "high"
+  },
+  {
+   "brand": "Louis Vuitton",
+   "resale_score": 8.8,
+   "demand_score": 8,
+   "insider_score": 3,
+   "fullprice_score": 10,
+   "taste_score": 4,
+   "momentum": 7,
+   "staying_power": 8,
+   "since_year": 2013,
+   "since_year_source": "Capucines launched 2013: unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": false,
+   "score": 6.9,
+   "score_excl_resale_normalized": 6.27,
+   "evidence": {
+    "resale": {
+     "note": "88% of retail; Rebag Clair 2024 brand 88% (Capucines-specific not found).",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "demand": {
+     "note": "#1 most-shopped and most-sold brand on Fashionphile 2026 (Speedy #1 bag); not in Lyst top 20 in 2026; LVMH Fashion & Leather Goods -5% organic Q3-26.",
+     "sources": [
+      "https://www.fashionphile.com/blogs/academy/2026-resale-report",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://fashionunited.com/news/business/lvmh-q3-organic-revenue-growth-slows-amid-china-downturn/2026101375147"
+     ]
+    },
+    "insider": {
+     "note": "Cited by Fortune as a logo-heavy foil to stealth wealth; absent from all quiet-luxury lists fetched.",
+     "sources": [
+      "https://fortune.com/2023/07/24/stealth-wealth-clothing-succession",
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://luxurycolumnist.com/quiet-luxury-brands/"
+     ]
+    },
+    "fullprice": {
+     "note": "No sales, no wholesale; absent from Outnet, Mytheresa sale and Woodbury Common directory.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Capucines carries prominent LV initials hardware on the flap.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Brand resale high and stable; model 13 years in production.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Gucci",
+   "resale_score": 6.0,
+   "demand_score": 6.5,
+   "insider_score": 3,
+   "fullprice_score": 5,
+   "taste_score": 7,
+   "momentum": 7,
+   "staying_power": 7,
+   "since_year": 1947,
+   "since_year_source": "Bamboo handle bag lineage from 1947 (direct predecessor); the 1947 model itself is recent: unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": false,
+   "score": 5.53,
+   "score_excl_resale_normalized": 5.37,
+   "evidence": {
+    "resale": {
+     "note": "60% of retail; Rebag Clair 2021 brand chart read: about 60%.",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "demand": {
+     "note": "Lyst #9, #5, #5, #4 (hype strong) but Gucci revenue -6% comparable in Q3-26; Bamboo 1947 is not a top-10 resale model.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/business/kering-q3-revenue-remains-stable-as-jewelry-and-eyewear-offset-gucci-contraction/2026102375358"
+     ]
+    },
+    "insider": {
+     "note": "Fortune contrasts Gucci with stealth-wealth brands; absent from quiet-luxury lists.",
+     "sources": [
+      "https://fortune.com/2023/07/24/stealth-wealth-clothing-succession",
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Gucci RTW on The Outnet and Mytheresa sale; Gucci listed in Woodbury Common directory (via print page); bags not in Mytheresa bag-sale facet.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.mytheresa.com/us/en/women/sale/bags",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Bamboo handle and bamboo turn-lock are a signature non-logo element; no GG print on this leather reference.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Long lineage, but brand resale has fallen since 2021 peak and revenue is contracting.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Saint Laurent",
+   "resale_score": 6.4,
+   "demand_score": 6.5,
+   "insider_score": 5,
+   "fullprice_score": 5,
+   "taste_score": 6,
+   "momentum": 6,
+   "staying_power": 6,
+   "since_year": 2012,
+   "since_year_source": "Sac de Jour launched 2012: unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": false,
+   "score": 5.88,
+   "score_excl_resale_normalized": 5.7,
+   "evidence": {
+    "resale": {
+     "note": "64% of retail; Rebag Clair 2021 brand chart read: about 64%.",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "demand": {
+     "note": "Lyst #1 Q4-25 sliding to #5 Q3-26; Lou Camera and Loulou are the resale hits, not Sac de Jour.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+     ]
+    },
+    "insider": {
+     "note": "Manhattan on WWW quiet-luxury bag list and Le 5 a 7 on WWW spring 2026 list; not on brand-level quiet-luxury lists.",
+     "sources": [
+      "https://www.whowhatwear.com/best-quiet-luxury-bags",
+      "https://www.whowhatwear.com/fashion/shopping/best-quiet-luxury-spring-bags-2026",
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "SL on The Outnet, Mytheresa RTW sale and Woodbury Common outlet; bags not in Mytheresa bag-sale facet.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.mytheresa.com/us/en/women/sale/bags",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Sac de Jour: small stamped Saint Laurent wordmark on front.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Steady Lyst presence, mid resale, model 14 years old.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Celine",
+   "resale_score": 6.4,
+   "demand_score": 7,
+   "insider_score": 8,
+   "fullprice_score": 7,
+   "taste_score": 7,
+   "momentum": 7,
+   "staying_power": 6,
+   "since_year": 2019,
+   "since_year_source": "16 launched 2019: unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": false,
+   "score": 7.05,
+   "score_excl_resale_normalized": 7.27,
+   "evidence": {
+    "resale": {
+     "note": "64% of retail; Rebag Clair 2024 brand 64% (+16 pts).",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "demand": {
+     "note": "Lyst #20 Q1-26 to #10 Q3-26 (rising, Reebok sneaker-led); new #10 most-shopped brand on Fashionphile 2026; 16 is not the hero model.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+     ]
+    },
+    "insider": {
+     "note": "Top-3 on WWW and #4 on Luxe Digital quiet-luxury lists; on Luxury Columnist; Triomphe on WWW quiet-luxury bags; PurseBlog cites Philo-era Celine.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://luxurycolumnist.com/quiet-luxury-brands/",
+      "https://www.whowhatwear.com/best-quiet-luxury-bags",
+      "https://www.purseblog.com/buzz-worthy/is-loro-piana-not-quiet-anymore"
+     ]
+    },
+    "fullprice": {
+     "note": "Bags not wholesaled (Mytheresa lists only Celine Eyewear on sale); but Celine has a Woodbury Common outlet store (verified in directory).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores"
+     ]
+    },
+    "taste": {
+     "note": "16 bag: small engraved/embossed wordmark; recognised by turn-lock silhouette.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Model 7 years; brand resale improving.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Loewe",
+   "resale_score": 9.3,
+   "demand_score": 7,
+   "insider_score": 7,
+   "fullprice_score": 6,
+   "taste_score": 7,
+   "momentum": 7,
+   "staying_power": 8,
+   "since_year": 2014,
+   "since_year_source": "Puzzle launched 2014 (Edge variant later): unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": false,
+   "score": 7.43,
+   "score_excl_resale_normalized": 6.8,
+   "evidence": {
+    "resale": {
+     "note": "93% of retail; Rebag Clair 2024: Puzzle 93% (family; Edge not broken out).",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "demand": {
+     "note": "Lyst #13, #16, #17, #17; Puzzle sold 19.7% faster YoY (Fashionphile 2025); TRR 2026 Loewe saved searches +88%.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+     ]
+    },
+    "insider": {
+     "note": "On Luxe Digital, Bloomberg Linea and TRR quiet-luxury lists; Flamenco on WWW spring 2026 bags.",
+     "sources": [
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://bloomberglinea.com/estilo-de-vida/de-loro-piana-a-the-row-10-marcas-de-lujo-silencioso-que-dominan-en-2026/",
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/",
+      "https://www.whowhatwear.com/fashion/shopping/best-quiet-luxury-spring-bags-2026"
+     ]
+    },
+    "fullprice": {
+     "note": "RTW on Mytheresa sale, bags not in bag-sale facet; Loewe has a Woodbury Common outlet store.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.mytheresa.com/us/en/women/sale/bags",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores"
+     ]
+    },
+    "taste": {
+     "note": "Geometric Puzzle construction is the signature; small embossed anagram.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "12 years of steady demand and high resale.",
+     "sources": []
+    }
+   },
+   "confidence": "high"
+  },
+  {
+   "brand": "Prada",
+   "resale_score": 4.6,
+   "demand_score": 6.5,
+   "insider_score": 5,
+   "fullprice_score": 6,
+   "taste_score": 4,
+   "momentum": 7,
+   "staying_power": 6,
+   "since_year": 2007,
+   "since_year_source": "Galleria launched 2007: unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": false,
+   "score": 5.27,
+   "score_excl_resale_normalized": 5.5,
+   "evidence": {
+    "resale": {
+     "note": "46% of retail; Rebag Clair 2021 brand chart read about 46%; TRR 2026 says Galleria lost value since 2016.",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "demand": {
+     "note": "Lyst #1 Q3-26 (hype high) but Prada brand retail +1% Q3, +2% 9M-26; demand is nylon and pouch-led, not Galleria.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/business/prada-delivers-resilient-nine-month-results-with-net-revenues-of-4-54-billion-euros/2026102275343",
+      "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+     ]
+    },
+    "insider": {
+     "note": "Mentioned only in passing in WWW affordable quiet-luxury piece; NYT ultrawealthy-buying piece cites Prada (via Business Insider); not on main lists.",
+     "sources": [
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands",
+      "https://www.whowhatwear.com/quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "RTW on Mytheresa sale; Prada listed in Woodbury Common directory; bags not in Mytheresa bag-sale facet.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.mytheresa.com/us/en/women/sale/bags",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Metal triangle logo plaque on the front.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Long-running model but resale has slid since 2016.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Métier",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 5,
+   "fullprice_score": 6,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 5.33,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 or resale-report rankings.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "Métier clutch on WWW 2026 investment bags; not on brand-level quiet-luxury lists.",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "fullprice": {
+     "note": "Not in Outnet A-Z, Mytheresa sale facets or Woodbury directory; own-site sale policy not verified.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Incognito: no external logo.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Young brand; no sustained-demand evidence.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Mark Cross",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 4,
+   "fullprice_score": 4,
+   "taste_score": 8,
+   "momentum": 3,
+   "staying_power": 5,
+   "since_year": 1954,
+   "since_year_source": "Grace box associated with Rear Window (1954): unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 4.47,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 or resale-report rankings.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "Heritage name (Grace box) but not on fetched quiet-luxury lists.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Earlier research: brand frequently appears at sample sales.",
+     "sources": []
+    },
+    "taste": {
+     "note": "Box silhouette is the signature; small stamp.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Old design, thin current demand.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Mansur Gavriel",
+   "resale_score": null,
+   "demand_score": 3.5,
+   "insider_score": 3,
+   "fullprice_score": 2,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 4,
+   "since_year": 2013,
+   "since_year_source": "Brand debut tote 2013: unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 4.17,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 or resale rankings; earlier fame (2013 tote) faded.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "Not on fetched quiet-luxury lists.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://luxurycolumnist.com/quiet-luxury-brands/"
+     ]
+    },
+    "fullprice": {
+     "note": "Earlier research: 65% sale banners; brand on The Outnet women's A-Z.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "No external logo; recognised by contrast-lined bucket/tote shape.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Spike in 2014-15, then faded.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Strathberry",
+   "resale_score": null,
+   "demand_score": 3.5,
+   "insider_score": 3,
+   "fullprice_score": 3,
+   "taste_score": 6,
+   "momentum": 3,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 3.77,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst; Kite Hobo on WWW spring 2026 'shop more' list.",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/shopping/best-quiet-luxury-spring-bags-2026"
+     ]
+    },
+    "insider": {
+     "note": "Only a 'shop more' mention on a WWW bag list.",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/shopping/best-quiet-luxury-spring-bags-2026"
+     ]
+    },
+    "fullprice": {
+     "note": "Earlier research: frequent promotions.",
+     "sources": []
+    },
+    "taste": {
+     "note": "Metal music-bar closure is signature hardware (not a wordmark) but conspicuous.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Royal-association bump, otherwise steady mid demand.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Polène",
+   "resale_score": null,
+   "demand_score": 7,
+   "insider_score": 5,
+   "fullprice_score": 8,
+   "taste_score": 8,
+   "momentum": 8,
+   "staying_power": 5,
+   "since_year": 2016,
+   "since_year_source": "Numéro Un launched 2016: unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": true,
+   "score": null,
+   "score_excl_resale_normalized": 6.87,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Revenue from EUR 142.7m (2023) to over EUR 300m (2025); valuation reportedly near EUR 1bn; 20% price rises without lost customers.",
+     "sources": [
+      "https://www.laconceria.it/en/leather-goods/the-milan-store-and-a-near-billion-valuation-polenes-remarkable-boom"
+     ]
+    },
+    "insider": {
+     "note": "Cyme on WWW spring 2026 'shop more' list; Puck framed Cyme as the bobo go-to bag; not on brand-level lists.",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/shopping/best-quiet-luxury-spring-bags-2026"
+     ]
+    },
+    "fullprice": {
+     "note": "DTC only; not in Outnet, Mytheresa sale facets or Woodbury directory. Own sale policy not verified.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print",
+      "https://www.laconceria.it/en/leather-goods/the-milan-store-and-a-near-billion-valuation-polenes-remarkable-boom"
+     ]
+    },
+    "taste": {
+     "note": "Numéro Un: small embossed wordmark; recognised by curved shape.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Ten years, but demand acceleration is recent; no resale data.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Tory Burch",
+   "resale_score": null,
+   "demand_score": 4.5,
+   "insider_score": 4,
+   "fullprice_score": 2,
+   "taste_score": 7,
+   "momentum": 5,
+   "staying_power": 4,
+   "since_year": 2021,
+   "since_year_source": "Lee Radziwill bag around 2021: unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 4.37,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20; editorial features only.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "Lee Radziwill on WWW quiet-luxury bag list; Romy on WWW spring 2026 list.",
+     "sources": [
+      "https://www.whowhatwear.com/best-quiet-luxury-bags",
+      "https://www.whowhatwear.com/fashion/shopping/best-quiet-luxury-spring-bags-2026"
+     ]
+    },
+    "fullprice": {
+     "note": "Tory Burch on Mytheresa sale and in Woodbury Common outlet directory.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Lee Radziwill Double: minimal branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Recent model; no resale evidence.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Coach",
+   "resale_score": null,
+   "demand_score": 8.5,
+   "insider_score": 2,
+   "fullprice_score": 2,
+   "taste_score": 4,
+   "momentum": 9,
+   "staying_power": 5,
+   "since_year": 2019,
+   "since_year_source": "Tabby launched 2019: unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": true,
+   "score": null,
+   "score_excl_resale_normalized": 4.57,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Coach revenue +16% Q1 FY27 with handbag AUR up low double digits; Lyst #6, #8, #9, #12; Tabby was Lyst's most-searched bag 3 months running.",
+     "sources": [
+      "https://fashionunited.com/news/business/tapestry-raises-full-year-outlook-as-coach-sales-jump-16-percent/2026110575587",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "Brooklyn appears in WWW 'shop more'; otherwise not cited in quiet-luxury coverage.",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/shopping/best-quiet-luxury-spring-bags-2026"
+     ]
+    },
+    "fullprice": {
+     "note": "Coach Outlet is a major channel (Woodbury directory and ShopSimon).",
+     "sources": [
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Brass Signature C hardware on the flap.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Sustained Lyst presence 4 quarters but mass outlet channel and no resale data.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Cuyana",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 6,
+   "fullprice_score": 5,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 5.4,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst or resale rankings.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "On Luxe Digital and Luxury Columnist quiet-luxury lists.",
+     "sources": [
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://luxurycolumnist.com/quiet-luxury-brands/"
+     ]
+    },
+    "fullprice": {
+     "note": "Not in Outnet, Mytheresa or Woodbury directories; own-site sale cadence not verified.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "No external logo.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Steady niche demand.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Longchamp",
+   "resale_score": null,
+   "demand_score": 4,
+   "insider_score": 3,
+   "fullprice_score": 3,
+   "taste_score": 7,
+   "momentum": 4,
+   "staying_power": 6,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 4.13,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20; demand is Le Pliage-led, not Le Foulonné.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Longchamp outlet in Woodbury Common directory.",
+     "sources": [
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Small embossed horse logo.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Long-lived brand demand; item line age unverified.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Dior",
+   "resale_score": null,
+   "demand_score": 7,
+   "insider_score": 4,
+   "fullprice_score": 7,
+   "taste_score": 5,
+   "momentum": 7,
+   "staying_power": 9,
+   "since_year": 1995,
+   "since_year_source": "Lady Dior since 1995: unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 5.8,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Lyst #6 Q3-26 (down 3); Lady Dior #9 most-shopped bag (Fashionphile 2026); LVMH cites strong Dior leather goods demand though group fashion -5%.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.fashionphile.com/blogs/academy/2026-resale-report",
+      "https://fashionunited.com/news/business/lvmh-q3-organic-revenue-growth-slows-amid-china-downturn/2026101375147"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists; establishment luxury positioning.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://luxurycolumnist.com/quiet-luxury-brands/"
+     ]
+    },
+    "fullprice": {
+     "note": "No multi-brand sale presence for bags; but Dior has a Woodbury Common outlet store (verified).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores"
+     ]
+    },
+    "taste": {
+     "note": "Cannage quilting is signature, but dangling D.I.O.R. charms are prominent logo hardware.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "30-year continuous model in Fashionphile top 10.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Miu Miu",
+   "resale_score": 10.0,
+   "demand_score": 7.5,
+   "insider_score": 4,
+   "fullprice_score": 7,
+   "taste_score": 5,
+   "momentum": 8,
+   "staying_power": 5,
+   "since_year": 2023,
+   "since_year_source": "Wander launched about 2023: unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": true,
+   "score": 6.97,
+   "score_excl_resale_normalized": 5.97,
+   "evidence": {
+    "resale": {
+     "note": "104% of retail; Rebag Clair 2025 Miu Miu brand 104%.",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "demand": {
+     "note": "Lyst top 4 every quarter (#3 Q3-26) but Miu Miu retail -3% in Q3-26 and +1% 9M.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/business/prada-delivers-resilient-nine-month-results-with-net-revenues-of-4-54-billion-euros/2026102275343"
+     ]
+    },
+    "insider": {
+     "note": "Hype-led; not cited in quiet-luxury coverage.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "RTW on Mytheresa sale; bags not in bag-sale facet; no Woodbury outlet.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.mytheresa.com/us/en/women/sale/bags",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Matelassé is a signature but metal Miu Miu lettering logo on front.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Brand hot for 3 years; revenue now slowing; model young.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Fendi",
+   "resale_score": 10.0,
+   "demand_score": 8,
+   "insider_score": 3,
+   "fullprice_score": 6,
+   "taste_score": 2,
+   "momentum": 8,
+   "staying_power": 8,
+   "since_year": 1997,
+   "since_year_source": "Baguette since 1997 (in existing research)",
+   "trend_volatility": false,
+   "score": 6.3,
+   "score_excl_resale_normalized": 5.07,
+   "evidence": {
+    "resale": {
+     "note": "100% of retail; Rebag Clair 2024 Baguette 1997 100% (variant).",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "demand": {
+     "note": "Baguette tied with Birkin as most-hunted (+215% searches); #10 most-shopped bag; Fendi #9 brand shopped (Fashionphile 2026).",
+     "sources": [
+      "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+     ]
+    },
+    "insider": {
+     "note": "Not cited in quiet-luxury coverage.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "RTW on Mytheresa sale; bags not in bag-sale facet; Fendi Woodbury Common outlet store (verified).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.mytheresa.com/us/en/women/sale/bags",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores"
+     ]
+    },
+    "taste": {
+     "note": "Embossed FF motif over the whole body = logo as dominant pattern.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Icon since 1997, revived; resale at retail.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Ferragamo",
+   "resale_score": 5.6,
+   "demand_score": 3.5,
+   "insider_score": 4,
+   "fullprice_score": 3,
+   "taste_score": 5,
+   "momentum": 3,
+   "staying_power": 3,
+   "since_year": 2023,
+   "since_year_source": "Hug launched 2023: unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": false,
+   "score": 4.28,
+   "score_excl_resale_normalized": 3.83,
+   "evidence": {
+    "resale": {
+     "note": "56% of retail; Fashionphile asking vs US retail, single listing.",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "demand": {
+     "note": "Absent from Lyst top 20 and Fashionphile 2026 report body.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+     ]
+    },
+    "insider": {
+     "note": "Mentioned only in passing in WWW affordable quiet-luxury piece.",
+     "sources": [
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Ferragamo on The Outnet, in Mytheresa bag sale and Woodbury outlet directory.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale/bags",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Gancini hook hardware is the house logo motif, prominent.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "New model, weak brand demand.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Balenciaga",
+   "resale_score": null,
+   "demand_score": 7,
+   "insider_score": 2,
+   "fullprice_score": 4,
+   "taste_score": 5,
+   "momentum": 8,
+   "staying_power": 3,
+   "since_year": 2024,
+   "since_year_source": "Rodeo introduced around 2024-25: unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": true,
+   "score": null,
+   "score_excl_resale_normalized": 4.67,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Rodeo #8 hottest product Lyst Q3-26; Fashionphile 2026 names it London's top bag; Kering notes leather goods resilience.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.fashionphile.com/blogs/academy/2026-resale-report",
+      "https://fashionunited.com/news/business/kering-q3-revenue-remains-stable-as-jewelry-and-eyewear-offset-gucci-contraction/2026102375358"
+     ]
+    },
+    "insider": {
+     "note": "Not cited in quiet-luxury coverage; hype house.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Balenciaga on The Outnet, Mytheresa RTW sale and Woodbury outlet; bags not in bag-sale facet.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "No dominant logo; charms and trend-driven styling.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Demand concentrated in the last 1-2 years.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Chloé",
+   "resale_score": null,
+   "demand_score": 7.5,
+   "insider_score": 3,
+   "fullprice_score": 3,
+   "taste_score": 6,
+   "momentum": 8,
+   "staying_power": 4,
+   "since_year": 2005,
+   "since_year_source": "Paddington 2005, reissued 2025 (existing research)",
+   "trend_volatility": true,
+   "score": null,
+   "score_excl_resale_normalized": 5.1,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Lyst #9 Q3-26 (+2); Paddington searches +610% (Fashionphile 2026).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+     ]
+    },
+    "insider": {
+     "note": "Not cited in quiet-luxury coverage.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Chloé on The Outnet, in the Mytheresa bag sale and Woodbury outlet directory.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale/bags",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Padlock is the signature; engraved Chloé on the lock.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Spike-then-gap history; reissue revival.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Phoebe Philo",
+   "resale_score": null,
+   "demand_score": 6.5,
+   "insider_score": 8,
+   "fullprice_score": 8,
+   "taste_score": 10,
+   "momentum": 7,
+   "staying_power": 3,
+   "since_year": 2024,
+   "since_year_source": "Brand launched bags 2023-24 (existing research)",
+   "trend_volatility": true,
+   "score": null,
+   "score_excl_resale_normalized": 7.9,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Brand sales about GBP 32m in 2025, nearly triple the first year; Peak sunglasses #6 Lyst Q3-26 product; bags in small drops.",
+     "sources": [
+      "https://retailboss.co/phoebe-philo-tripled-to-41-million-the-row-is-worth-1-billion-with-zero-ads-inside-quiet-luxurys-recalibration/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Philo-era Celine cited by PurseBlog as quiet-luxury reference; mentioned in WWW affordable piece; designer is canon for minimalist insiders.",
+     "sources": [
+      "https://www.purseblog.com/buzz-worthy/is-loro-piana-not-quiet-anymore",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "DTC drops only; absent from Outnet, Mytheresa sale and outlets. Sale policy not verified.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Gig: no external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Too new for staying power.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Alaïa",
+   "resale_score": null,
+   "demand_score": 6,
+   "insider_score": 6,
+   "fullprice_score": 7,
+   "taste_score": 8,
+   "momentum": 6,
+   "staying_power": 3,
+   "since_year": 2024,
+   "since_year_source": "Le Teckel about 2024: unverified launch year (widely reported; not re-checked this pass)",
+   "trend_volatility": true,
+   "score": null,
+   "score_excl_resale_normalized": 6.6,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 Q3-26 (in watch notes); Marie Claire UK says Le Teckel trending for months.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Design-led house worn by senior editors (earlier research); not on brand-level quiet-luxury lists.",
+     "sources": []
+    },
+    "fullprice": {
+     "note": "RTW on Mytheresa sale; bags not in bag-sale facet; no Woodbury outlet.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.mytheresa.com/us/en/women/sale/bags",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "No external logo; recognised by dachshund silhouette.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Icon-in-the-making framing; young.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Valextra",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 5,
+   "fullprice_score": 4,
+   "taste_score": 10,
+   "momentum": 3,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 5.13,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst or Fashionphile 2026; Italist shows older Iside at about 58% of retail.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Milanese no-logo house; not on fetched quiet-luxury lists (insider status from brand positioning only).",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://luxurycolumnist.com/quiet-luxury-brands/"
+     ]
+    },
+    "fullprice": {
+     "note": "Not in Mytheresa sale facets or outlets, but Italist markdowns to about 58% of retail on older stock.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale"
+     ]
+    },
+    "taste": {
+     "note": "No external logo by design.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Iside launch year not sourced.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Delvaux",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 5,
+   "fullprice_score": 7,
+   "taste_score": 6,
+   "momentum": 3,
+   "staying_power": 7,
+   "since_year": 1958,
+   "since_year_source": "Brillant since 1958 (existing research)",
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 4.93,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst or Fashionphile 2026.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Old-world Belgian maison; not on fetched lists.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Not in Outnet, Mytheresa sale or Woodbury directories; sale policy unverified.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Brillant D-buckle hardware reads as house emblem.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "68-year house icon with thin current demand.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Launer",
+   "resale_score": null,
+   "demand_score": 2.5,
+   "insider_score": 4,
+   "fullprice_score": 3,
+   "taste_score": 5,
+   "momentum": 2,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 3.5,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst or resale rankings; 20% sitewide promotion at check (earlier research).",
+     "sources": []
+    },
+    "insider": {
+     "note": "Royal heritage (late Queen's bag) rather than quiet-luxury coverage.",
+     "sources": []
+    },
+    "fullprice": {
+     "note": "20% sitewide promotion at check date.",
+     "sources": []
+    },
+    "taste": {
+     "note": "Twisted-rope emblem hardware is a logo motif.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Royal heritage; Traviata launch year not sourced.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Goyard",
+   "resale_score": 10.0,
+   "demand_score": 8,
+   "insider_score": 6,
+   "fullprice_score": 10,
+   "taste_score": 3,
+   "momentum": 8,
+   "staying_power": 6,
+   "since_year": 2020,
+   "since_year_source": "Saïgon introduced 2020 (existing research)",
+   "trend_volatility": false,
+   "score": 7.65,
+   "score_excl_resale_normalized": 6.87,
+   "evidence": {
+    "resale": {
+     "note": "123% of retail; Rebag Clair 2025 Goyard brand 123%.",
+     "sources": [
+      "/home/claude/w/research/desirability.json"
+     ]
+    },
+    "demand": {
+     "note": "Top retention brand 2024 and 2025 (Rebag); Saint Louis #7 most-shopped bag (Fashionphile 2026); store-only, no e-commerce.",
+     "sources": [
+      "https://www.fashionphile.com/blogs/academy/2026-resale-report"
+     ]
+    },
+    "insider": {
+     "note": "Insider favourite for scarcity and no e-commerce, but Goyardine is a recognisable monogram; not on fetched quiet-luxury lists.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "No published prices, no e-commerce, no sales; absent from Outnet, Mytheresa and Woodbury directories.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores/print"
+     ]
+    },
+    "taste": {
+     "note": "Goyardine chevron canvas is a monogram pattern covering the body.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Brand demand long-lived; this model is 6 years old.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Khaite",
+   "resale_score": null,
+   "demand_score": 6,
+   "insider_score": 8,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 6,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": true,
+   "score": null,
+   "score_excl_resale_normalized": 6.73,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Khaite new at #20 Lyst Q3-26, denim-led, not bags.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "On WWW, Luxe Digital, Luxury Columnist, PurseBlog, Bloomberg Linea, Fortune and TRR quiet-luxury lists; Olivia on WWW quiet-luxury bag list.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://luxurycolumnist.com/quiet-luxury-brands/",
+      "https://www.purseblog.com/buzz-worthy/is-loro-piana-not-quiet-anymore",
+      "https://bloomberglinea.com/estilo-de-vida/de-loro-piana-a-the-row-10-marcas-de-lujo-silencioso-que-dominan-en-2026/",
+      "https://fortune.com/2023/07/24/stealth-wealth-clothing-succession",
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/",
+      "https://www.whowhatwear.com/best-quiet-luxury-bags"
+     ]
+    },
+    "fullprice": {
+     "note": "Khaite bags in Mytheresa bag-sale facet; Khaite on The Outnet; flats marked down 40-70% (earlier research).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/bags",
+      "https://www.theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Bag line young; brand Lyst entry new in Q3-26.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Brunello Cucinelli",
+   "resale_score": null,
+   "demand_score": 4.5,
+   "insider_score": 9,
+   "fullprice_score": 4,
+   "taste_score": 6,
+   "momentum": 4,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": null,
+   "trend_volatility": false,
+   "score": null,
+   "score_excl_resale_normalized": 5.9,
+   "evidence": {
+    "resale": {
+     "note": "No resale % in existing research; left null for pipeline imputation. ",
+     "sources": []
+    },
+    "demand": {
+     "note": "Company revenue +13.3% cc in 9M-26, guidance raised to 12%; no bag-specific demand evidence.",
+     "sources": [
+      "https://fashionunited.com/news/business/brunello-cucinelli-raises-2026-revenue-forecast/2026101575212"
+     ]
+    },
+    "insider": {
+     "note": "On Luxe Digital, Luxury Columnist, PurseBlog, Fortune and SCMP quiet-luxury coverage (brand-level, not bags).",
+     "sources": [
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://luxurycolumnist.com/quiet-luxury-brands/",
+      "https://www.purseblog.com/buzz-worthy/is-loro-piana-not-quiet-anymore",
+      "https://fortune.com/2023/07/24/stealth-wealth-clothing-succession",
+      "https://www.scmp.com/magazines/style/fashion/trends/article/3281717/how-build-wardrobe-classic-timeless-essentials-women-covet-brunello-cucinelli-loro-piana-and-row"
+     ]
+    },
+    "fullprice": {
+     "note": "Brunello Cucinelli is on The Outnet, in the Mytheresa bag-sale facet and has a Woodbury Common outlet store. Contradicts the presumed full-price discipline.",
+     "sources": [
+      "https://www.theoutnet.com/en-us/designers",
+      "https://www.mytheresa.com/us/en/women/sale/bags",
+      "https://www.premiumoutlets.com/outlet/woodbury-common/stores"
+     ]
+    },
+    "taste": {
+     "note": "BC Duo: name implies BC initial hardware; design not verified (low confidence).",
+     "sources": []
+    },
+    "staying_power": {
+     "note": "Bag line has no resale or continuity evidence.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  }
+ ]
+}

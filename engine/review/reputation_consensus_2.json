@@ -1,0 +1,672 @@
+{
+ "boots": {
+  "brands": {
+   "Hermès": {
+    "tier": "top",
+    "reason": "Women's luxury reference for riding boots (Jumping/Neo); owners report years of wear and resale is deep. Build note: handmade. Caveat: tight calf, hard to remove.",
+    "sources": [
+     "PurseForum: Hermes Jumping boots thread",
+     "Fashionphile/1stDibs/Vestiaire resale listings for Jumping boots",
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "R.M. Williams": {
+    "tier": "strong",
+    "reason": "Craftsman Chelsea is an editor and women's-wardrobe staple for flat boots. Build note: one-piece upper, Goodyear welted, factory refurbishment.",
+    "sources": [
+     "Esquire AU 'The Endorsement: R.M. Williams'",
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Crockett & Jones": {
+    "tier": "middle",
+    "reason": "Little presence in women's buying; a niche choice for a classic Chelsea. Build note: Northampton Goodyear welt, among the best-built in the list.",
+    "sources": [
+     "Mumsnet Style & Beauty threads on durable/repairable and Goodyear-welted boots",
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Paraboot": {
+    "tier": "middle",
+    "reason": "Cult editor pick for chunky Michael/Chambord styles but not a women's luxury reference. Build note: Norwegian welt, fully repairable.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)",
+     "Guardian/PressReader 2024, cobblers on durable shoes (stitched soles, no plastic, zips a weak point)"
+    ]
+   },
+   "Tricker's": {
+    "tier": "middle",
+    "reason": "Women's buyers see them as country boots, heavy and stiff. Build note: welted and near-indestructible.",
+    "sources": [
+     "Mumsnet Style & Beauty threads on durable/repairable and Goodyear-welted boots",
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Loro Piana": {
+    "tier": "top",
+    "reason": "Quiet-luxury reference for flat suede and walking boots for this exact buyer; exceptional materials and comfort. Build note: not built for resoling; price far above construction peers.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Brunello Cucinelli": {
+    "tier": "strong",
+    "reason": "Beautiful materials and finishing aimed at this buyer; boots secondary for the house, priced for the name.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "The Row": {
+    "tier": "top",
+    "reason": "Editors' go-to minimalist boot: break in to become most comfortable pair, half sizes, sells out. Build note: cemented soles at a very high price.",
+    "sources": [
+     "Who What Wear UK, 16 best designer boots",
+     "Net-a-Porter Porter 'best ankle boots' fashion memo",
+     "reviewer field knowledge (no single web source found within search budget)",
+     "Who What Wear US: 'I asked editors for their go-to designer boot brands' (Jimmy Choo, Khaite, The Row, Prada, Toteme)"
+    ]
+   },
+   "Gianvito Rossi": {
+    "tier": "top",
+    "reason": "The women's designer-boot reference on PurseForum and editor/NAP lists: soft leathers, refined Italian lasts, long-time collectors rate it highest; try on for fit.",
+    "sources": [
+     "PurseForum: Ferragamo vs Gianvito Rossi vs Stuart Weitzman boots thread",
+     "Who What Wear UK, 16 best designer boots",
+     "Net-a-Porter Porter 'best ankle boots' fashion memo",
+     "Net-a-Porter Porter 'best winter boots' fashion memo"
+    ]
+   },
+   "Grenson": {
+    "tier": "middle",
+    "reason": "Nanette is a forum favorite for repairability; fashion-forward, not a luxury reference. Build note: Goodyear welted.",
+    "sources": [
+     "Mumsnet Style & Beauty threads on durable/repairable and Goodyear-welted boots"
+    ]
+   },
+   "Bottega Veneta": {
+    "tier": "strong",
+    "reason": "Excellent leather craft and a women's buyer favorite, though much output is trend-led (Lug, Tire); choose classic shapes.",
+    "sources": [
+     "Who What Wear UK, 16 best designer boots",
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Celine": {
+    "tier": "middle",
+    "reason": "Well made Italian boots under Slimane, but styling is rock/trend-led and pricing name-driven.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Prada": {
+    "tier": "strong",
+    "reason": "Editors cite comfortable, walkable low-heel and lug boots that last; brushed-leather creasing is the usual caveat.",
+    "sources": [
+     "Who What Wear UK, 16 best designer boots",
+     "reviewer field knowledge (no single web source found within search budget)",
+     "Who What Wear US: 'I asked editors for their go-to designer boot brands' (Jimmy Choo, Khaite, The Row, Prada, Toteme)"
+    ]
+   },
+   "Khaite": {
+    "tier": "strong",
+    "reason": "Editor favorite for soft leather and classic shapes it keeps re-issuing in new colors; short long-run record as a boot house.",
+    "sources": [
+     "Who What Wear UK, 16 best designer boots",
+     "Net-a-Porter Porter 'best ankle boots' fashion memo",
+     "Who What Wear US: 'I asked editors for their go-to designer boot brands' (Jimmy Choo, Khaite, The Row, Prada, Toteme)",
+     "Net-a-Porter Porter 'best winter boots' fashion memo"
+    ]
+   },
+   "Saint Laurent": {
+    "tier": "strong",
+    "reason": "Owners report boots going strong after 6+ years and taking a resole; caveats: runs small, narrow toe, thin sole, smooth leather creases.",
+    "sources": [
+     "Net-a-Porter Porter 'best ankle boots' fashion memo",
+     "Who What Wear UK, 16 best designer boots",
+     "PurseForum 'has anyone tried Saint Laurent boots' thread",
+     "PurseForum: 'has anyone tried Saint Laurent boots & booties' owner thread"
+    ]
+   },
+   "Chloé": {
+    "tier": "middle",
+    "reason": "Susanna and Betty are recurring icons, but construction is fashion grade and value is name-led.",
+    "sources": [
+     "Net-a-Porter Porter 'best ankle boots' fashion memo"
+    ]
+   },
+   "Stuart Weitzman": {
+    "tier": "middle",
+    "reason": "5050/Highland stretch boots are the category's popularity reference, but forums treat them as fit-solution boots, not heirloom construction.",
+    "sources": [
+     "PurseForum: Ferragamo vs Gianvito Rossi vs Stuart Weitzman boots thread",
+     "PurseForum: Hermes Jumping boots thread"
+    ]
+   },
+   "Gucci": {
+    "tier": "middle",
+    "reason": "Horsebit boots are desirable but priced for the logo; quality is decent, not exceptional.",
+    "sources": [
+     "Who What Wear UK, 16 best designer boots",
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Jimmy Choo": {
+    "tier": "middle",
+    "reason": "Editors praise fit and walkability of its boots; still a glamour-heel house trading partly on name.",
+    "sources": [
+     "Net-a-Porter Porter 'best ankle boots' fashion memo",
+     "Who What Wear UK, 16 best designer boots",
+     "Who What Wear US: 'I asked editors for their go-to designer boot brands' (Jimmy Choo, Khaite, The Row, Prada, Toteme)",
+     "Net-a-Porter Porter 'best winter boots' fashion memo"
+    ]
+   },
+   "Aeyde": {
+    "tier": "middle",
+    "reason": "Italian-made, well-priced contemporary boots that editors praise for comfort; good value but not a reference.",
+    "sources": [
+     "Net-a-Porter Porter 'best ankle boots' fashion memo",
+     "Who What Wear UK, 16 best designer boots"
+    ]
+   },
+   "Toteme": {
+    "tier": "middle",
+    "reason": "Editors cite comfort and timeless styles kept in the line for years; contemporary-tier materials.",
+    "sources": [
+     "Who What Wear UK, 16 best designer boots",
+     "Who What Wear US: 'I asked editors for their go-to designer boot brands' (Jimmy Choo, Khaite, The Row, Prada, Toteme)"
+    ]
+   },
+   "Isabel Marant": {
+    "tier": "weak",
+    "reason": "Western and slouch boots are trend pieces; quality and comfort reports are mixed and value is weak for a classic buyer.",
+    "sources": [
+     "Who What Wear UK, 16 best designer boots",
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Christian Louboutin": {
+    "tier": "weak",
+    "reason": "Red-sole brand recognition dominates; tall-heel boots are not a comfort or longevity reference.",
+    "sources": [
+     "Net-a-Porter Porter 'best ankle boots' fashion memo",
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Frye": {
+    "tier": "weak",
+    "reason": "Heritage American name, but enthusiasts and owners widely report it no longer matches its earlier USA-made quality.",
+    "sources": [
+     "Styleforum 'Mexican Frye boots quality' thread",
+     "Trustpilot Frye reviews",
+     "Hellobee 'are Frye boots worth the money' thread"
+    ]
+   },
+   "Paris Texas": {
+    "tier": "weak",
+    "reason": "Cult trend label; stretch and stiletto boots sell on look, not construction.",
+    "sources": [
+     "Who What Wear UK, 16 best designer boots",
+     "Net-a-Porter Porter 'best ankle boots' fashion memo"
+    ]
+   },
+   "By Far": {
+    "tier": "weak",
+    "reason": "Trend-driven contemporary label; not cited by any trade or repair source for quality.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Larroudé": {
+    "tier": "weak",
+    "reason": "DTC trend brand; colorful fashion pieces at a lower price point; not a quality reference.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Vince": {
+    "tier": "weak",
+    "reason": "Mid-market contemporary; boots are basic and not cited for construction.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   }
+  },
+  "missing": [
+   {
+    "brand": "Manolo Blahnik",
+    "why": "Reference maker for elegant heeled and flat boots among buyers; a Bergdorf boot floor anchor."
+   },
+   {
+    "brand": "Roger Vivier",
+    "why": "Women's luxury shoe house named in Net-a-Porter boot edits; a buckle-boot classic for this buyer."
+   },
+   {
+    "brand": "Ferragamo",
+    "why": "Forum owners cite decades-long durability, comfort and service; classic choice for an older buyer."
+   },
+   {
+    "brand": "Aquatalia",
+    "why": "Italian-made weatherproof leather and suede boots; a long-running favorite of mature luxury buyers for comfort in winter."
+   },
+   {
+    "brand": "Sartore",
+    "why": "French riding/cavalier boot specialist known for tall leather boots; a quiet heritage pick."
+   },
+   {
+    "brand": "Chanel",
+    "why": "Lace-up combat and riding boots are resale-strong; missing a house that competes with Hermès in the category."
+   },
+   {
+    "brand": "Tod's",
+    "why": "Italian leather goods house with well-made flat riding and Chelsea boots; classic for this buyer."
+   },
+   {
+    "brand": "Church's",
+    "why": "Goodyear-welted Northampton maker cited alongside Tricker's and Crockett & Jones."
+   },
+   {
+    "brand": "Ralph Lauren Collection",
+    "why": "Italian-made riding boots are an American classic-luxury reference."
+   },
+   {
+    "brand": "Le Chameau",
+    "why": "Hand-made French field and rubber boots; country reference."
+   },
+   {
+    "brand": "Alaïa",
+    "why": "Sculptural heeled boots with serious luxury reputation."
+   },
+   {
+    "brand": "Santoni",
+    "why": "Hand-finished Italian maker with women's boots at a high construction standard."
+   }
+  ],
+  "sources_used": [
+   "Net-a-Porter Porter 'best ankle boots' fashion memo",
+   "Who What Wear UK, 16 best designer boots",
+   "PurseForum: Ferragamo vs Gianvito Rossi vs Stuart Weitzman boots thread",
+   "PurseForum: Hermes Jumping boots thread",
+   "Mumsnet Style & Beauty threads on durable/repairable and Goodyear-welted boots",
+   "Guardian/PressReader 2024, cobblers on durable shoes (stitched soles, no plastic, zips a weak point)",
+   "Esquire AU 'The Endorsement: R.M. Williams'",
+   "Styleforum Frye quality thread",
+   "leatherworker.net Frye thread (2015, weak signal)",
+   "Who What Wear US: 'I asked editors for their go-to designer boot brands' (Jimmy Choo, Khaite, The Row, Prada, Toteme)",
+   "PurseForum: 'has anyone tried Saint Laurent boots & booties' owner thread",
+   "Net-a-Porter Porter 'best winter boots' fashion memo"
+  ],
+  "notes": "Revised per lead-reviewer note: tiers reflect how women's buyers, editors and women's owner forums rank these brands' women's boots; cobbler/construction evidence is kept as build notes and does not by itself confer top tier. Items marked 'reviewer field knowledge' lack a confirming web source within budget."
+ },
+ "dresses_day": {
+  "brands": {
+   "Loro Piana": {
+    "tier": "top",
+    "reason": "Fabric house first: baby cashmere, silk and linen of the highest grade; dresses drape and age well. Price is extreme but the material justifies the reference status.",
+    "sources": [
+     "Petite Dressing blog: brands stylish women over 60 use to look wealthy without logos",
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Brunello Cucinelli": {
+    "tier": "top",
+    "reason": "Italian-made, exceptional fabrics and finishing, built for exactly this buyer; value is low but quality is the reference.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "The Row": {
+    "tier": "top",
+    "reason": "Precise, relaxed cuts in top natural fibers and double-face construction; editors treat it as the minimalist benchmark. Critics argue it is often too basic for its price.",
+    "sources": [
+     "Petite Dressing blog: brands stylish women over 60 use to look wealthy without logos",
+     "What Looks Good substack: 'Why I'm not obsessed with The Row' (price vs construction comparison)"
+    ]
+   },
+   "Alaïa": {
+    "tier": "top",
+    "reason": "Knit-dress construction is the technical reference in the category; silhouettes are body-conscious, so suitability for this buyer depends on style.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Max Mara": {
+    "tier": "strong",
+    "reason": "Polished, structured cuts in lustrous fabrics that stay wearable for years; dresses are good but coats remain the house's core.",
+    "sources": [
+     "Yahoo Style UK: expert's guide to clothes that quietly wow (Max Mara)",
+     "Petite Dressing blog: brands stylish women over 60 use to look wealthy without logos"
+    ]
+   },
+   "Jil Sander": {
+    "tier": "strong",
+    "reason": "Exacting minimalist tailoring and fabrics; quality respected by buyers; pricing has risen sharply.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Gabriela Hearst": {
+    "tier": "strong",
+    "reason": "Luxury fibers (cashmere, silk, wool) and serious tailoring; buyers rate fabric quality highly; price is top-of-market.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Khaite": {
+    "tier": "strong",
+    "reason": "Editor-led modern American luxury; knits and fabrics good, cuts current; long-term durability record is still short.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Victoria Beckham": {
+    "tier": "strong",
+    "reason": "Well-cut, structured day dresses that commentators offer as the sensible alternative at a lower price than The Row.",
+    "sources": [
+     "What Looks Good substack: 'Why I'm not obsessed with The Row' (price vs construction comparison)",
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "St. John": {
+    "tier": "middle",
+    "reason": "Knitwear is the house's core and wears and travels well, but the look reads as nostalgic and resale values are low; quality reputation rests partly on older eras.",
+    "sources": [
+     "TheRealReal: everything to know about St. John",
+     "Vintage Fashion Guild forum: vintage St. John thread (dealer resale comments)"
+    ]
+   },
+   "Altuzarra": {
+    "tier": "middle",
+    "reason": "Well-made, feminine designer dresses; respected but not a category reference.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Proenza Schouler": {
+    "tier": "middle",
+    "reason": "Good design and make for a New York designer label; priced on name more than material.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Chloé": {
+    "tier": "middle",
+    "reason": "Romantic silk dresses; fashion-grade construction, value led by the name.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Toteme": {
+    "tier": "middle",
+    "reason": "Contemporary-tier minimalism; fabric and make good for the price, not top tier.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Ulla Johnson": {
+    "tier": "middle",
+    "reason": "Prints and silhouettes earn steady customer praise, but it is a contemporary label priced near designer; little expert evidence on construction.",
+    "sources": [
+     "Rent the Runway member reviews (Ulla Johnson dresses)",
+     "Thingtesting Ulla Johnson reviews (n=2, weak)"
+    ]
+   }
+  },
+  "missing": [
+   {
+    "brand": "Akris",
+    "why": "Swiss family house, double-face wool and precise tailoring; arguably THE reference day-dress label for a wealthy older client. Its absence is the biggest gap."
+   },
+   {
+    "brand": "Chanel",
+    "why": "Tweed and knit day dresses are a reference point for this buyer and hold resale value."
+   },
+   {
+    "brand": "Hermès",
+    "why": "Ready-to-wear is quiet, fabric-led and of top quality."
+   },
+   {
+    "brand": "Emilia Wickstead",
+    "why": "Structured, modest day dresses favored by British society dressers; on our evening list but not day."
+   },
+   {
+    "brand": "Carolina Herrera",
+    "why": "Shirtdresses and polished day dresses are an American lady-like reference."
+   },
+   {
+    "brand": "Oscar de la Renta",
+    "why": "Day dresses and knits for the same client who buys its eveningwear."
+   },
+   {
+    "brand": "Ralph Lauren Collection",
+    "why": "Italian-made, classic American luxury day dressing."
+   },
+   {
+    "brand": "Michael Kors Collection",
+    "why": "Clean, wearable sheaths and cashmere dresses, a long-running Bergdorf staple for this client."
+   },
+   {
+    "brand": "Eskandar",
+    "why": "Loose, layered linen and silk; a cult label among older women with means."
+   },
+   {
+    "brand": "Dries Van Noten",
+    "why": "Print and fabric reference for artful day dresses."
+   },
+   {
+    "brand": "Bottega Veneta",
+    "why": "Leather-craft house with strong ready-to-wear dresses."
+   },
+   {
+    "brand": "Agnona",
+    "why": "Cashmere and fine-fiber specialist with quiet day dresses."
+   }
+  ],
+  "sources_used": [
+   "Petite Dressing blog: brands stylish women over 60 use to look wealthy without logos",
+   "Yahoo Style UK: expert's guide to clothes that quietly wow (Max Mara)",
+   "What Looks Good substack: 'Why I'm not obsessed with The Row' (price vs construction comparison)",
+   "TheRealReal: everything to know about St. John",
+   "Vintage Fashion Guild forum: vintage St. John thread (dealer resale comments)",
+   "Net-a-Porter Porter: A Masterclass in Ageless Style",
+   "Rent the Runway member reviews (Ulla Johnson dresses)",
+   "Thingtesting Ulla Johnson reviews (n=2, weak)"
+  ],
+  "notes": "Few sources rank day dresses by construction; many tiers here rely on reviewer field knowledge and are flagged as such. Search hits for tailors/alterations specialists did not name brands."
+ },
+ "dresses_evening": {
+  "brands": {
+   "Oscar de la Renta": {
+    "tier": "top",
+    "reason": "The American society-gown reference: boned, engineered bodices, hand-applied embroidery, silk faille; tops the charity-ball roll calls and runs its own resale program.",
+    "sources": [
+     "Kleinfeld Again: why Oscar de la Renta gowns remain the gold standard (resale specialist; marketing piece)",
+     "CultureMap Dallas: Crystal Charity Ball best-dressed designer roll call",
+     "PaperCity Houston: society ball gowns designer roll call",
+     "Who What Wear: Oscar de la Renta launched its own resale platform"
+    ]
+   },
+   "Carolina Herrera": {
+    "tier": "top",
+    "reason": "Co-reference with Oscar for ladylike American eveningwear; consistently among the most-worn labels at society balls.",
+    "sources": [
+     "CultureMap Dallas: Crystal Charity Ball best-dressed designer roll call",
+     "PaperCity Houston: society ball gowns designer roll call"
+    ]
+   },
+   "Valentino": {
+    "tier": "top",
+    "reason": "Couture-heritage craft, rich fabrics and capes; recurs at society balls including vintage pieces, which signals longevity.",
+    "sources": [
+     "The Wed magazine: 12 best designers for mother-of-the-bride looks",
+     "CultureMap Dallas: Crystal Charity Ball best-dressed designer roll call",
+     "PaperCity Houston: society ball gowns designer roll call"
+    ]
+   },
+   "Chanel": {
+    "tier": "top",
+    "reason": "Couture-house make in evening ready-to-wear, strong resale and a reference for this buyer.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Alaïa": {
+    "tier": "top",
+    "reason": "Technical knit and sculpted evening dresses are a category reference; very body-conscious shapes need trying on.",
+    "sources": [
+     "Net-a-Porter Porter eveningwear fashion memo",
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Dior": {
+    "tier": "strong",
+    "reason": "Couture house with excellent evening ready-to-wear; more fashion-led than Chanel for this buyer.",
+    "sources": [
+     "PaperCity Houston: society ball gowns designer roll call",
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Saint Laurent": {
+    "tier": "strong",
+    "reason": "Le Smoking and evening tailoring are a reference for the non-gown evening look; gowns are less central.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Emilia Wickstead": {
+    "tier": "strong",
+    "reason": "Discreetly luxurious, structured occasion dresses worn by British royals and society; a London reference for modest, color-led evening dressing.",
+    "sources": [
+     "Otto di San Pietro: key designers for special occasions"
+    ]
+   },
+   "Erdem": {
+    "tier": "strong",
+    "reason": "Silk florals with couture-level detailing; a favorite for romantic occasion dressing.",
+    "sources": [
+     "The Wed magazine: 12 best designers for mother-of-the-bride looks"
+    ]
+   },
+   "Safiyaa": {
+    "tier": "strong",
+    "reason": "Made-to-order demi-couture: each piece built by one artisan in stretch crepe; understated and worn by royals and first ladies; good value relative to couture.",
+    "sources": [
+     "Fashion Magazine: 5 things to know about Safiyaa",
+     "Otto di San Pietro: key designers for special occasions"
+    ]
+   },
+   "Roland Mouret": {
+    "tier": "strong",
+    "reason": "Precise, body-flattering cuts (Galaxy, Moon); respected for fit and restrained glamour; appears at society balls.",
+    "sources": [
+     "Otto di San Pietro: key designers for special occasions",
+     "The Wed magazine: 12 best designers for mother-of-the-bride looks",
+     "CultureMap Dallas: Crystal Charity Ball best-dressed designer roll call"
+    ]
+   },
+   "Giambattista Valli": {
+    "tier": "strong",
+    "reason": "Couture-trained, dramatic tulle and embroidery; craftsmanship is real but pricing is very high and the look is youthful, so value is mixed for this buyer.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Bottega Veneta": {
+    "tier": "middle",
+    "reason": "Superb craft house, but evening dresses are a secondary, fashion-led category.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Prada": {
+    "tier": "middle",
+    "reason": "Good make; evening is not a house reference and often trend-driven.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "Khaite": {
+    "tier": "middle",
+    "reason": "Strong day and knit label; evening pieces are few and not a market reference.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   },
+   "The Row": {
+    "tier": "middle",
+    "reason": "Beautiful minimal evening pieces but sparse range; not where buyers go for occasion dressing.",
+    "sources": [
+     "reviewer field knowledge (no single web source found within search budget)"
+    ]
+   }
+  },
+  "missing": [
+   {
+    "brand": "Giorgio Armani / Armani Privé",
+    "why": "Fluid evening tailoring and beaded gowns; a long-time reference for women of this age and means."
+   },
+   {
+    "brand": "Monique Lhuillier",
+    "why": "Most-mentioned label in the Houston society-ball roll call; strong mother-of-the-bride presence."
+   },
+   {
+    "brand": "Naeem Khan",
+    "why": "Hand-embroidered gowns; repeatedly worn at society balls and by first ladies."
+   },
+   {
+    "brand": "Elie Saab",
+    "why": "Lebanese couture-level embellished gowns; an evening reference worldwide."
+   },
+   {
+    "brand": "Marchesa",
+    "why": "Recurs at both Dallas and Houston balls."
+   },
+   {
+    "brand": "Reem Acra",
+    "why": "Couture-level eveningwear and mother-of-the-bride reference."
+   },
+   {
+    "brand": "Pamella Roland",
+    "why": "Embellished evening gowns tailored to a mature luxury client; Bergdorf/Neiman staple."
+   },
+   {
+    "brand": "Teri Jon (Rickie Freeman)",
+    "why": "Specialist in evening and mother-of-the-bride dressing for older clients."
+   },
+   {
+    "brand": "Jenny Packham",
+    "why": "British embellished occasion and evening wear worn by royals."
+   },
+   {
+    "brand": "Akris",
+    "why": "Swiss house whose evening pieces are a quiet-luxury favorite for this demographic."
+   },
+   {
+    "brand": "Ralph Lauren Collection",
+    "why": "American evening gowns and tuxedo dressing; appears at society balls."
+   },
+   {
+    "brand": "Andrew Gn",
+    "why": "Paris-based couture-level embellishment favored by society clients."
+   },
+   {
+    "brand": "Zuhair Murad",
+    "why": "Couture-level embellished gowns; a major evening reference (more glamour than quiet)."
+   },
+   {
+    "brand": "Alexander McQueen",
+    "why": "Tailoring-based evening pieces with strong craft reputation."
+   }
+  ],
+  "sources_used": [
+   "Kleinfeld Again: why Oscar de la Renta gowns remain the gold standard (resale specialist; marketing piece)",
+   "CultureMap Dallas: Crystal Charity Ball best-dressed designer roll call",
+   "PaperCity Houston: society ball gowns designer roll call",
+   "Otto di San Pietro: key designers for special occasions",
+   "Fashion Magazine: 5 things to know about Safiyaa",
+   "The Wed magazine: 12 best designers for mother-of-the-bride looks",
+   "Kleinfeld Again: luxury mother-of-the-bride ensembles",
+   "Who What Wear: Oscar de la Renta launched its own resale platform"
+  ],
+  "notes": "Charity-ball designer roll calls (Dallas, Houston) were used as evidence of what women with means actually wear; resale and occasion specialists for construction. Several tiers rely on reviewer field knowledge and are flagged."
+ }
+}

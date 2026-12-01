@@ -1,0 +1,1565 @@
+{
+ "category": "heels",
+ "checked_date": "2026-11-30",
+ "method": "Step 8b REVISION weights: 0.25 resale + 0.25 demand (incl. hype) + 0.20 insider + 0.15 full-price + 0.15 taste. resale_score anchors: >=100%->10; 40-99%->pct/10; 25-40%->linear 2-4; <=25%->2. Resale from TRR asking prices vs TRR est. retail where earlier research had a usable sample, else Poshmark SOLD listings (sold price vs seller-stated original; listings in the 72-77.5% band dropped as dealer new-stock clusters). Category subset used when n>=8, else brand-level (flagged). Cross-check where both sources exist (Gucci, Khaite, Louboutin, Gianvito Rossi, Chanel flats) put them within about 10 points. Full-price and insider are brand-level unless stated. trend_volatility = momentum - staying_power >= 3. Score null only if resale missing (none here).",
+ "brands": [
+  {
+   "brand": "Gianvito Rossi",
+   "reference_item": "Gianvito 85 leather pump",
+   "resale_pct": 25,
+   "resale_score": 2.0,
+   "demand_score": 4,
+   "insider_score": 5,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 6,
+   "since_year": null,
+   "since_year_source": "not found (brand founded 2006; pump is its core style)",
+   "trend_volatility": false,
+   "score": 4.3,
+   "evidence": {
+    "resale": {
+     "note": "25% of retail. TRR GR shoes asking median ~25% (n=12); Poshmark sold GR heels n=19 at 17% agrees on weakness.",
+     "sources": [
+      "https://www.therealreal.com/designers/gianvito-rossi/women/shoes/pumps",
+      "https://poshmark.com/brand/Gianvito_Rossi-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. No sell-out evidence.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Plexi pump on TRR top-20 investment heels; not named on fetched quiet-luxury lists despite a discreet reputation.",
+     "sources": [
+      "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Mytheresa sale 20-30% and NAP 30-50% (2026-11-30).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Plain pump known for its line and toe shape; no external logo.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Christian Louboutin",
+   "reference_item": "Kate 85 pump, black lamb nappa",
+   "resale_pct": 46,
+   "resale_score": 4.6,
+   "demand_score": 5,
+   "insider_score": 4,
+   "fullprice_score": 7,
+   "taste_score": 8,
+   "momentum": 5,
+   "staying_power": 7,
+   "since_year": null,
+   "since_year_source": "So Kate/Kate family; start year not verified (Tatler dates Pigalle to early 2000s)",
+   "trend_volatility": false,
+   "score": 5.45,
+   "evidence": {
+    "resale": {
+     "note": "46% of retail. Poshmark sold CL heels n=20 (median 46%; Kate/Pigalle subset n=4 at 34%). TRR CL boots asking 48% (n=30) agrees.",
+     "sources": [
+      "https://poshmark.com/brand/Christian_Louboutin-Women-Shoes-Heels?availability=sold_out",
+      "https://www.therealreal.com/designers/christian-louboutin/women/shoes/boots"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. UK subsidiary turnover -7% FY to Aug 2025.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://fashionunited.uk/news/business/christian-louboutin-uk-navigates-challenging-retail-landscape-in-fy25/2025123085521"
+     ]
+    },
+    "insider": {
+     "note": "Kate heels on woman&home quiet-luxury list; Pigalle on Tatler investment list; So Kate #2 TRR investment heels. The red sole is a statement, which limits stealth credentials.",
+     "sources": [
+      "https://www.womanandhome.com/us/fashion/best-quiet-luxury-shoes/",
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment",
+      "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: carried by Mytheresa but absent from its shoe sale on 2026-11-30. No CL tiles seen on NAP sale page 1.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/shoes",
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Red lacquered sole is a signature design element, not a logo; upper is plain.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Manolo Blahnik",
+   "reference_item": "BB 70 pump, leather",
+   "resale_pct": 32,
+   "resale_score": 2.93,
+   "demand_score": 4,
+   "insider_score": 6,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 4,
+   "staying_power": 7,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 4.88,
+   "evidence": {
+    "resale": {
+     "note": "32% of retail. TRR Manolo shoes asking median ~32% (n=10).",
+     "sources": [
+      "https://www.therealreal.com/designers/manolo-blahnik/women/shoes/shoes"
+     ]
+    },
+    "demand": {
+     "note": "Revenue -3% to EUR 83.5m in 2025 (DTC +14%, wholesale hit by Saks Global bankruptcy). Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://fashionunited.com/news/business/manolo-blahnik-accelerates-dtc-strategy-as-wholesale-weighs-on-2025-results/2026080573920",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Hangisi on Tatler investment list and TRR investment heels; Manolo mules on WWW quiet-luxury shoes list.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment",
+      "https://whowhatwear.com/quiet-luxury-shoes",
+      "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+     ]
+    },
+    "fullprice": {
+     "note": "Mytheresa sale and NAP 30-50% (2026-11-30).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Plain pump, no external branding.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Jimmy Choo",
+   "reference_item": "Romy 85 pump (suede)",
+   "resale_pct": 21,
+   "resale_score": 2.0,
+   "demand_score": 4,
+   "insider_score": 4,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 4,
+   "staying_power": 6,
+   "since_year": null,
+   "since_year_source": "Tatler dates Romy to the 2010s (decade only)",
+   "trend_volatility": false,
+   "score": 4.1,
+   "evidence": {
+    "resale": {
+     "note": "21% of retail. Poshmark sold JC heels n=24 (median 21%).",
+     "sources": [
+      "https://poshmark.com/brand/Jimmy_Choo-Women-Shoes-Heels?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Q4 FY25/26 revenue EUR 140m, +5.3% reported, about flat at constant currency (Capri). Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://fashionunited.com/news/business/capri-holdings-reduces-quarterly-loss-despite-revenue-decline/2026052772615",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Romy on Tatler investment list and #1 on TRR investment heels; Zania mules on WWW quiet-luxury shoes list.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment",
+      "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Mytheresa sale and NAP 30% (2026-11-30); outlet presence (not verified this pass).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Plain suede pump.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Aquazzura",
+   "reference_item": "Bow Tie 85 suede pump",
+   "resale_pct": 26,
+   "resale_score": 2.13,
+   "demand_score": 3,
+   "insider_score": 3,
+   "fullprice_score": 3,
+   "taste_score": 8,
+   "momentum": 3,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 3.53,
+   "evidence": {
+    "resale": {
+     "note": "26% of retail. Poshmark sold Aquazzura heels n=30 (median 26%).",
+     "sources": [
+      "https://poshmark.com/brand/Aquazzura-Women-Shoes-Heels?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Deneuve sibling on TRR investment heels; not on quiet-luxury lists.",
+     "sources": [
+      "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+     ]
+    },
+    "fullprice": {
+     "note": "Mytheresa sale and NAP 40-50% (2026-11-30).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Bow detail, no logo.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Saint Laurent",
+   "reference_item": "Jeanne 90 leather slingback pump",
+   "resale_pct": 36,
+   "resale_score": 3.47,
+   "demand_score": 7,
+   "insider_score": 4,
+   "fullprice_score": 6,
+   "taste_score": 8,
+   "momentum": 7,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": true,
+   "score": 5.52,
+   "evidence": {
+    "resale": {
+     "note": "36% of retail. TRR SL pumps/slingbacks asking median ~36% (n=23).",
+     "sources": [
+      "https://www.therealreal.com/designers/saint-laurent/women/shoes/shoes"
+     ]
+    },
+    "demand": {
+     "note": "SL #5 Lyst Q3-26 (#1 Q4-25); YSL revenue -8% in 2025 (-6% comparable).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://moodiedavittreport.com/kering-group-posts-slide-in-full-year-sales-and-profits-but-second-half-improvement-offers-positive-signals"
+     ]
+    },
+    "insider": {
+     "note": "Three SL shoes on WWW quiet-luxury shoes list (2023), mostly embellished; not on quiet-luxury brand lists.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: carried by Mytheresa but absent from its shoe sale on 2026-11-30. Kering has outlets (not verified this pass).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/shoes",
+      "https://www.mytheresa.com/us/en/women/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Plain slingback; assumed no visible logo (not photo-checked this pass).",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Roger Vivier",
+   "reference_item": "Belle Vivier suede pump",
+   "resale_pct": 24,
+   "resale_score": 2.0,
+   "demand_score": 3,
+   "insider_score": 5,
+   "fullprice_score": 4,
+   "taste_score": 8,
+   "momentum": 3,
+   "staying_power": 7,
+   "since_year": 1965,
+   "since_year_source": "Debuted at YSL's 1965 show (Wikipedia): https://en.wikipedia.org/wiki/Roger_Vivier_(brand)",
+   "trend_volatility": false,
+   "score": 4.05,
+   "evidence": {
+    "resale": {
+     "note": "24% of retail. Poshmark sold RV heels n=28 (median 24%); TRR RV ballet flats asking 17%.",
+     "sources": [
+      "https://poshmark.com/brand/Roger_Vivier-Women-Shoes-Heels?availability=sold_out",
+      "https://www.therealreal.com/designers/roger-vivier/women/shoes/flats"
+     ]
+    },
+    "demand": {
+     "note": "Tod's Group (owner) sales declined in 2025. Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.modaes.com/global/companies/tods-struggles-in-china-as-sales-decline-in-2025-and-losses-soar",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Belle Vivier #9 on TRR investment heels; Belle de Jour heritage.",
+     "sources": [
+      "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+      "https://en.wikipedia.org/wiki/Roger_Vivier_(brand)"
+     ]
+    },
+    "fullprice": {
+     "note": "On Mytheresa sale (2026-11-30).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Square metal buckle is a signature design element, not a logo.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Chanel",
+   "reference_item": "Two-tone slingback, lambskin and patent calfskin, beige/black (G47586)",
+   "resale_pct": 43,
+   "resale_score": 4.3,
+   "demand_score": 9,
+   "insider_score": 7,
+   "fullprice_score": 9,
+   "taste_score": 8,
+   "momentum": 9,
+   "staying_power": 9,
+   "since_year": 1957,
+   "since_year_source": "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment",
+   "trend_volatility": false,
+   "score": 7.28,
+   "evidence": {
+    "resale": {
+     "note": "43% of retail. TRR Chanel slingbacks asking median ~43% (n=13; 2022-23 pairs 43-96%).",
+     "sources": [
+      "https://www.therealreal.com/designers/chanel/women/shoes/pumps"
+     ]
+    },
+    "demand": {
+     "note": "Chanel #2 Lyst Q3-26; two-tone slingbacks named a 2026 It-heel (WWW).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "Tatler 2026 investment classic since 1957; WWW most iconic shoes.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment",
+      "https://www.whowhatwear.com/fashion/shoes/most-iconic-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Classics not discounted; seasonal VIP-first markdown on select seasonal items only.",
+     "sources": [
+      "https://view.asiae.co.kr/en/article/2026073114344032809"
+     ]
+    },
+    "taste": {
+     "note": "Two-tone cap toe is the signature; branding is small.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment"
+     ]
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Ferragamo",
+   "reference_item": "Vara bow pump, calf leather",
+   "resale_pct": 18,
+   "resale_score": 2.0,
+   "demand_score": 3,
+   "insider_score": 5,
+   "fullprice_score": 3,
+   "taste_score": 6,
+   "momentum": 3,
+   "staying_power": 7,
+   "since_year": 1978,
+   "since_year_source": "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment",
+   "trend_volatility": false,
+   "score": 3.6,
+   "evidence": {
+    "resale": {
+     "note": "18% of retail. Poshmark sold Ferragamo heels n=9 (median 18%).",
+     "sources": [
+      "https://poshmark.com/brand/Salvatore_Ferragamo-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Revenue -5.7% FY2025. Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://fashionunited.com/news/business/salvatore-ferragamos-fy25-revenues-decline-by-5-7-percent/2026031171117",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Vara on Tatler investment list and TRR investment heels.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment",
+      "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+     ]
+    },
+    "fullprice": {
+     "note": "Mytheresa sale (2026-11-30); outlet network.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Vara bow with small engraved metal plaque: discreet logo hardware.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Stuart Weitzman",
+   "reference_item": "Stuart 85 pump",
+   "resale_pct": 17,
+   "resale_score": 2.0,
+   "demand_score": 2,
+   "insider_score": 2,
+   "fullprice_score": 2,
+   "taste_score": 9,
+   "momentum": 2,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 3.05,
+   "evidence": {
+    "resale": {
+     "note": "17% of retail. Poshmark sold SW heels n=27 (median 17%).",
+     "sources": [
+      "https://poshmark.com/brand/Stuart_Weitzman-Women-Shoes-Heels?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. Ownership churn (Tapestry era, later Caleres per earlier research, unverified).",
+     "sources": [
+      "https://www.yahoo.com/lifestyle/history-stuart-weitzman-man-brand-162230216.html",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury or investment lists fetched.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment",
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand site showed the pump 68% off; $475 is a 'comparable value' figure (earlier research).",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Plain pump.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "The Row",
+   "reference_item": "Liisa 80 leather pump",
+   "resale_pct": 33,
+   "resale_score": 3.07,
+   "demand_score": 8,
+   "insider_score": 10,
+   "fullprice_score": 5,
+   "taste_score": 10,
+   "momentum": 7,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 7.02,
+   "evidence": {
+    "resale": {
+     "note": "33% of retail. Brand-level: Poshmark sold The Row flats n=38 (median 33%); TRR The Row boots asking 54%.",
+     "sources": [
+      "https://poshmark.com/brand/The_Row-Women-Shoes-Flats_&_Loafers?availability=sold_out",
+      "https://www.therealreal.com/designers/the-row/women/shoes/boots"
+     ]
+    },
+    "demand": {
+     "note": "Lyst top 20 every quarter 2025-26, sliding to #14 Q3-26; TRR 2026 most-searched brands.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "Defining quiet-luxury name; The Row pumps on WWW quiet-luxury shoes list, kitten pump on woman&home list.",
+     "sources": [
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/",
+      "https://whowhatwear.com/quiet-luxury-shoes",
+      "https://www.womanandhome.com/us/fashion/best-quiet-luxury-shoes/"
+     ]
+    },
+    "fullprice": {
+     "note": "Mytheresa sale and The Outnet presence; WWW says it rarely goes on sale.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.theoutnet.com/en-tw/shop/mens/designers/the-row/shoes",
+      "https://whowhatwear.com/the-row-sale"
+     ]
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "resale is brand-level (Poshmark sold flats), no heel sample"
+   ]
+  },
+  {
+   "brand": "Sarah Flint",
+   "reference_item": "Perfect Pump 85, black calf",
+   "resale_pct": 26,
+   "resale_score": 2.13,
+   "demand_score": 3,
+   "insider_score": 3,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 3.68,
+   "evidence": {
+    "resale": {
+     "note": "26% of retail. Poshmark sold SF heels n=19 (median 26%).",
+     "sources": [
+      "https://poshmark.com/brand/Sarah_Flint-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists fetched.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand site $495 on sale at $371 at check; frequent sales.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Plain pump.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Prada",
+   "reference_item": "Leather pump 85, pointed toe (black)",
+   "resale_pct": 24,
+   "resale_score": 2.0,
+   "demand_score": 9,
+   "insider_score": 5,
+   "fullprice_score": 7,
+   "taste_score": 9,
+   "momentum": 9,
+   "staying_power": 6,
+   "since_year": null,
+   "since_year_source": "Tatler dates Prada pumps to the 1990s-2000s (decade only)",
+   "trend_volatility": true,
+   "score": 6.15,
+   "evidence": {
+    "resale": {
+     "note": "24% of retail. TRR Prada pumps asking median ~24% (n=35); Poshmark active heels ~29% ex dealers.",
+     "sources": [
+      "https://www.therealreal.com/designers/prada/women/shoes/pumps"
+     ]
+    },
+    "demand": {
+     "note": "Prada #1 Lyst Q3-26; antiqued pumps lead-listed in WWW 2026 It-heels; Prada-brand retail -1% in 2025.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.theindustry.fashion/miu-miu-powers-prada-group-growth-with-35-sales-surge/",
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "Brushed pumps on Tatler investment list; #7 TRR investment heels.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment",
+      "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: carried by Mytheresa but absent from its shoe sale on 2026-11-30.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/shoes",
+      "https://www.mytheresa.com/us/en/women/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Plain pointed pump; branding not on the upper.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Gucci",
+   "reference_item": "Signora 85 Horsebit leather pump",
+   "resale_pct": 43,
+   "resale_score": 4.3,
+   "demand_score": 7,
+   "insider_score": 4,
+   "fullprice_score": 6,
+   "taste_score": 6,
+   "momentum": 7,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": "Signora line is recent; year not verified",
+   "trend_volatility": true,
+   "score": 5.43,
+   "evidence": {
+    "resale": {
+     "note": "43% of retail. TRR Gucci pumps asking, 20 listings with est. retail counted 2026-11-30: median ~43% (range 13-82%).",
+     "sources": [
+      "https://www.therealreal.com/designers/gucci/women/shoes/pumps"
+     ]
+    },
+    "demand": {
+     "note": "Gucci #4 Lyst Q3-26; Horsebit pumps in WWW 2026 It-heels; revenue -22% in 2025.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://moodiedavittreport.com/kering-group-posts-slide-in-full-year-sales-and-profits-but-second-half-improvement-offers-positive-signals",
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "Horsebit heritage on Tatler list (loafer, not this pump); not quiet-luxury.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: carried by Mytheresa but absent from its shoe sale on 2026-11-30.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/shoes",
+      "https://www.mytheresa.com/us/en/women/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Horsebit hardware across the vamp: visible branded hardware.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Bottega Veneta",
+   "reference_item": "Allegra leather pump",
+   "resale_pct": 23,
+   "resale_score": 2.0,
+   "demand_score": 7,
+   "insider_score": 6,
+   "fullprice_score": 7,
+   "taste_score": 9,
+   "momentum": 7,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": true,
+   "score": 5.85,
+   "evidence": {
+    "resale": {
+     "note": "23% of retail. Poshmark sold BV heels n=29 (median 23%).",
+     "sources": [
+      "https://poshmark.com/brand/Bottega_Veneta-Women-Shoes-Heels?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "BV #11 Lyst Q3-26 (top 15 all year); revenue flat in 2025 (+3% comparable).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://moodiedavittreport.com/kering-group-posts-slide-in-full-year-sales-and-profits-but-second-half-improvement-offers-positive-signals"
+     ]
+    },
+    "insider": {
+     "note": "BV leather mules on WWW quiet-luxury shoes list; logo-free positioning.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: carried by Mytheresa but absent from its shoe sale on 2026-11-30.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/shoes",
+      "https://www.mytheresa.com/us/en/women/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Unbranded pump.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Valentino Garavani",
+   "reference_item": "Rockstud leather pump 100 (ankle strap)",
+   "resale_pct": 36,
+   "resale_score": 3.47,
+   "demand_score": 5,
+   "insider_score": 3,
+   "fullprice_score": 3,
+   "taste_score": 5,
+   "momentum": 6,
+   "staying_power": 6,
+   "since_year": 2010,
+   "since_year_source": "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment",
+   "trend_volatility": false,
+   "score": 3.92,
+   "evidence": {
+    "resale": {
+     "note": "36% of retail. TRR Valentino pumps asking median ~36% (n=39, 29 Rockstud).",
+     "sources": [
+      "https://www.therealreal.com/designers/valentino/women/shoes/pumps"
+     ]
+    },
+    "demand": {
+     "note": "Valentino out of Lyst top 20 since Q3-25; Rockstud searches +155% after a film trailer (Fashionphile 2026), a likely short spike.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "Rockstud on Tatler investment list and TRR investment heels, but a loud signature.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment",
+      "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand site has a sale section; NAP 30%; Rockstud flats 50% off at NAP.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes",
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Pyramid studs are a signature, not a logo, but highly recognisable and statement-driven.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Dior",
+   "reference_item": "J'Adior slingback pump 100, white embroidered cotton",
+   "resale_pct": 21,
+   "resale_score": 2.0,
+   "demand_score": 7,
+   "insider_score": 3,
+   "fullprice_score": 7,
+   "taste_score": 2,
+   "momentum": 7,
+   "staying_power": 5,
+   "since_year": 2017,
+   "since_year_source": "J'Adior launched in Chiuri's first collection (SS17); widely documented, not fetched",
+   "trend_volatility": false,
+   "score": 4.2,
+   "evidence": {
+    "resale": {
+     "note": "21% of retail. Poshmark sold Dior heels n=20 (median 21%; J'Adior subset n=5 at 29%).",
+     "sources": [
+      "https://poshmark.com/brand/Dior-Women-Shoes-Heels?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Dior #6 Lyst Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "J'Adior #11 on TRR investment heels; not on quiet-luxury lists.",
+     "sources": [
+      "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+     ]
+    },
+    "fullprice": {
+     "note": "Dior shoes not wholesaled to Mytheresa; no markdown evidence found. Inferred, flagged.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/shoes"
+     ]
+    },
+    "taste": {
+     "note": "J'ADIOR wordmark ribbon across the vamp: logo as the dominant design element.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Alaïa",
+   "reference_item": "Leather cone-heel pump 90, black",
+   "resale_pct": 24,
+   "resale_score": 2.0,
+   "demand_score": 5,
+   "insider_score": 5,
+   "fullprice_score": 7,
+   "taste_score": 9,
+   "momentum": 4,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 5.15,
+   "evidence": {
+    "resale": {
+     "note": "24% of retail. Brand-level: Poshmark sold Alaïa shoes n=17 after dropping 9 dealer listings at ~77% (median 24%; heels n=3 at 35%). TRR Alaïa flats asking 64% (earlier research).",
+     "sources": [
+      "https://poshmark.com/brand/ALAIA-Women-Shoes?availability=sold_out",
+      "https://www.therealreal.com/designers/alaia/women/shoes/flats"
+     ]
+    },
+    "demand": {
+     "note": "Lyst #12 Q2-25 and #18 Q3-25, out of top 20 since; flat demand fading.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "Not on fetched quiet-luxury lists; strong designer pedigree.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: carried by Mytheresa but absent from its shoe sale on 2026-11-30.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/shoes",
+      "https://www.mytheresa.com/us/en/women/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Plain pump.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "resale brand-level; heel subset n=3"
+   ]
+  },
+  {
+   "brand": "Khaite",
+   "reference_item": "Colleen leather pump 75",
+   "resale_pct": 39,
+   "resale_score": 3.87,
+   "demand_score": 7,
+   "insider_score": 8,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 7,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": true,
+   "score": 6.12,
+   "evidence": {
+    "resale": {
+     "note": "39% of retail. Brand-level: Poshmark sold Khaite shoes n=33 after dropping dealer cluster (median 39%); heels subset n=6 only 19%.",
+     "sources": [
+      "https://poshmark.com/brand/KHAITE-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Khaite entered Lyst top 20 at #20 Q3-26 (Danielle jeans-led).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "On TRR and WWW quiet-luxury brand lists; three Khaite shoes on WWW quiet-luxury shoes list.",
+     "sources": [
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/",
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Mytheresa sale, NAP 30%, leather Marcy 70% off at Moda (earlier research).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Plain pump.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "resale brand-level (heel subset n=6 at 19%)"
+   ]
+  },
+  {
+   "brand": "Maison Margiela",
+   "reference_item": "Tabi pump 80, black nappa",
+   "resale_pct": 28,
+   "resale_score": 2.4,
+   "demand_score": 7,
+   "insider_score": 3,
+   "fullprice_score": 4,
+   "taste_score": 7,
+   "momentum": 7,
+   "staying_power": 8,
+   "since_year": 1988,
+   "since_year_source": "Tabi introduced 1988 (widely documented; Wikipedia fetch failed)",
+   "trend_volatility": false,
+   "score": 4.6,
+   "evidence": {
+    "resale": {
+     "note": "28% of retail. Brand-level: Poshmark sold Margiela shoes n=23 (median 28%); Tabi heels n=3 at 48%.",
+     "sources": [
+      "https://poshmark.com/brand/Maison_Margiela-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Tabi heels a WWW 2026 It-heel; Tabi #2 WWW most iconic shoes. Not in Lyst top 20.",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/shoes/most-iconic-shoes",
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "Avant-garde cult item, not quiet-luxury coverage.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Mytheresa sale and NAP 30% (2026-11-30).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Split toe is a recognisable signature silhouette, polarising and conspicuous to insiders.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "resale brand-level; Tabi pump n=3 at 48%"
+   ]
+  },
+  {
+   "brand": "Miu Miu",
+   "reference_item": "Leather slingback pump 85 (hand-waxed calf)",
+   "resale_pct": 13,
+   "resale_score": 2.0,
+   "demand_score": 10,
+   "insider_score": 3,
+   "fullprice_score": 7,
+   "taste_score": 7,
+   "momentum": 10,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": true,
+   "score": 5.7,
+   "evidence": {
+    "resale": {
+     "note": "13% of retail. Poshmark sold Miu Miu heels n=17 (median 13%), weakest luxury heel resale in the sample.",
+     "sources": [
+      "https://poshmark.com/brand/Miu_Miu-Women-Shoes-Heels?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Miu Miu #3 Lyst Q3-26, top 4 every quarter; retail sales +35% in 2025.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.theindustry.fashion/miu-miu-powers-prada-group-growth-with-35-sales-surge/"
+     ]
+    },
+    "insider": {
+     "note": "Hype brand; not cited in quiet-luxury coverage.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: carried by Mytheresa but absent from its shoe sale on 2026-11-30.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/shoes",
+      "https://www.mytheresa.com/us/en/women/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Plain waxed-leather slingback with small branding.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Amina Muaddi",
+   "reference_item": "Holli 70 leather slingback pump",
+   "resale_pct": 38,
+   "resale_score": 3.73,
+   "demand_score": 4,
+   "insider_score": 2,
+   "fullprice_score": 4,
+   "taste_score": 7,
+   "momentum": 4,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 3.98,
+   "evidence": {
+    "resale": {
+     "note": "38% of retail. Poshmark sold n=25 after dropping 6 dealer listings at ~77% (median 38%).",
+     "sources": [
+      "https://poshmark.com/brand/Amina_Muaddi-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. Earlier hot-brand status (BoF 2021).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.businessoffashion.com/articles/luxury/how-todays-hottest-shoe-designers-plan-to-stay-on-top/"
+     ]
+    },
+    "insider": {
+     "note": "Not in quiet-luxury coverage.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Mytheresa sale 20-30%, NAP 30%; dealer cluster selling new stock ~23% below list on Poshmark.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Martini-glass heel is a signature, trend-driven shape.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Paris Texas",
+   "reference_item": "Lidia 70 leather slingback pump",
+   "resale_pct": 28,
+   "resale_score": 2.4,
+   "demand_score": 4,
+   "insider_score": 2,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 3.8,
+   "evidence": {
+    "resale": {
+     "note": "28% of retail. Brand-level: Poshmark sold n=15 after dropping 23 dealer new-stock sales at ~72-77% (median 28%).",
+     "sources": [
+      "https://poshmark.com/brand/Paris_Texas-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not in quiet-luxury coverage.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Mytheresa 20-40% and NAP 30-50% sale; large dealer volume of new pairs ~27% off list.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Plain slingback.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "resale brand-level after dropping a 23-listing dealer cluster at ~73% of list"
+   ]
+  },
+  {
+   "brand": "Loewe",
+   "reference_item": "Toy leather slingback pump",
+   "resale_pct": 33,
+   "resale_score": 3.07,
+   "demand_score": 6,
+   "insider_score": 6,
+   "fullprice_score": 4,
+   "taste_score": 7,
+   "momentum": 6,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "Toy pump c.2021 under JW Anderson; not verified",
+   "trend_volatility": true,
+   "score": 5.12,
+   "evidence": {
+    "resale": {
+     "note": "33% of retail. Brand-level: Poshmark sold Loewe shoes n=26 (median 33%).",
+     "sources": [
+      "https://poshmark.com/brand/Loewe-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Loewe #17 Lyst Q3-26; Petal sandal on Grazia 2025 most-popular list.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://graziamagazine.com/us/?p=103316"
+     ]
+    },
+    "insider": {
+     "note": "On TRR quiet-luxury brand list.",
+     "sources": [
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/"
+     ]
+    },
+    "fullprice": {
+     "note": "Mytheresa sale and NAP 50% (2026-11-30).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "No logo; playful Toy heel is a novelty element.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "resale brand-level (heels n=2)"
+   ]
+  },
+  {
+   "brand": "Hermès",
+   "reference_item": "Nicoletta 70 pump",
+   "resale_pct": 32,
+   "resale_score": 2.93,
+   "demand_score": 6,
+   "insider_score": 10,
+   "fullprice_score": 9,
+   "taste_score": 8,
+   "momentum": 6,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 6.78,
+   "evidence": {
+    "resale": {
+     "note": "32% of retail. Brand-level: Poshmark sold Hermès shoes n=23 (median 32%); TRR Hermès boots asking 54%.",
+     "sources": [
+      "https://poshmark.com/brand/Hermes-Women-Shoes?availability=sold_out",
+      "https://www.therealreal.com/designers/hermes/women/shoes/boots"
+     ]
+    },
+    "demand": {
+     "note": "Hermès +5.5% in 2025; demand is bag- and Oran-led, not pump-led. Not in Lyst top 20.",
+     "sources": [
+      "https://leatherbiz.com/News/174314",
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "Benchmark discretion house; Oran on Tatler and woman&home lists.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment",
+      "https://www.womanandhome.com/us/fashion/best-quiet-luxury-shoes/"
+     ]
+    },
+    "fullprice": {
+     "note": "No public sales; twice-yearly Paris sample sales.",
+     "sources": [
+      "https://finance.yahoo.com/news/10-brands-never-sale-110003779.html"
+     ]
+    },
+    "taste": {
+     "note": "Plain pump; any branding small (not photo-checked this pass).",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "resale brand-level, no pump sample"
+   ]
+  },
+  {
+   "brand": "Aeyde",
+   "reference_item": "Corinne leather kitten-heel pump",
+   "resale_pct": 39,
+   "resale_score": 3.87,
+   "demand_score": 4,
+   "insider_score": 6,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 5,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 4.97,
+   "evidence": {
+    "resale": {
+     "note": "39% of retail. Brand-level: Poshmark sold Aeyde shoes n=30 (median 39%; summary-level read).",
+     "sources": [
+      "https://poshmark.com/brand/aeyde-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. WWW 2026 NYC It shoe brand.",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/shoes/popular-nyc-shoe-brands-2026"
+     ]
+    },
+    "insider": {
+     "note": "WWW 2026 understated-luxury framing; on WWW quiet-luxury shoes list.",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/shoes/popular-nyc-shoe-brands-2026",
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "NAP 40-70% off (2026-11-30).",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Plain pump.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "resale brand-level (heels n=4)"
+   ]
+  },
+  {
+   "brand": "Larroudé",
+   "reference_item": "Ines pump, black leather",
+   "resale_pct": 52,
+   "resale_score": 5.2,
+   "demand_score": 3,
+   "insider_score": 3,
+   "fullprice_score": 2,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 2,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 4.3,
+   "evidence": {
+    "resale": {
+     "note": "52% of retail. Poshmark sold Larroudé heels n=11 (median 52%).",
+     "sources": [
+      "https://poshmark.com/brand/Larroude-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Mini Annie sandal on WWW quiet-luxury shoes list.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand site 60% off at check (earlier research).",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Plain pump.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "resale is vs a list price that is heavily discounted (60% off), so it overstates value retention"
+   ]
+  },
+  {
+   "brand": "Sam Edelman",
+   "reference_item": "Hazel pointed-toe pump (leather colorways)",
+   "resale_pct": 30,
+   "resale_score": 2.67,
+   "demand_score": 4,
+   "insider_score": 1,
+   "fullprice_score": 2,
+   "taste_score": 9,
+   "momentum": 4,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 3.52,
+   "evidence": {
+    "resale": {
+     "note": "30% of retail. Brand-level: Poshmark sold Sam Edelman n=18 (median 30%).",
+     "sources": [
+      "https://poshmark.com/brand/Sam_Edelman-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. 2,183 Zappos reviews suggest volume.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "Never cited.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Mass/off-price distribution with frequent markdowns.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Plain pump.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "resale brand-level (heels n=4); list price rarely paid"
+   ]
+  },
+  {
+   "brand": "Steve Madden",
+   "reference_item": "Noir leather pointed-toe stiletto pump",
+   "resale_pct": 33,
+   "resale_score": 3.07,
+   "demand_score": 4,
+   "insider_score": 1,
+   "fullprice_score": 2,
+   "taste_score": 8,
+   "momentum": 4,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 3.47,
+   "evidence": {
+    "resale": {
+     "note": "33% of retail. Poshmark sold Steve Madden heels n=23 (median 33%).",
+     "sources": [
+      "https://poshmark.com/brand/Steve_Madden-Women-Shoes-Heels?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. Mass volume brand.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Never cited.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Mass-market with off-price distribution; no direct markdown check this pass.",
+     "sources": []
+    },
+    "taste": {
+     "note": "Plain pump.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "full-price score has no direct evidence; resale vs a rarely paid list price"
+   ]
+  },
+  {
+   "brand": "Schutz",
+   "reference_item": "Lou pump (suede/nubuck)",
+   "resale_pct": 35,
+   "resale_score": 3.33,
+   "demand_score": 3,
+   "insider_score": 1,
+   "fullprice_score": 2,
+   "taste_score": 8,
+   "momentum": 3,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 3.28,
+   "evidence": {
+    "resale": {
+     "note": "35% of retail. Poshmark sold Schutz heels n=29 (median 35%).",
+     "sources": [
+      "https://poshmark.com/brand/Schutz-Women-Shoes-Heels?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Never cited.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Contemporary mass brand; no direct markdown check this pass.",
+     "sources": []
+    },
+    "taste": {
+     "note": "Plain pump.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "full-price score has no direct evidence"
+   ]
+  },
+  {
+   "brand": "Reformation",
+   "reference_item": "Inez pump (embossed leather)",
+   "resale_pct": 29,
+   "resale_score": 2.53,
+   "demand_score": 5,
+   "insider_score": 3,
+   "fullprice_score": 4,
+   "taste_score": 7,
+   "momentum": 6,
+   "staying_power": 2,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": true,
+   "score": 4.13,
+   "evidence": {
+    "resale": {
+     "note": "29% of retail. Poshmark sold Reformation heels n=36 (median 29%; Inez n=3 at 57%).",
+     "sources": [
+      "https://poshmark.com/brand/Reformation-Women-Shoes-Heels?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Inez repeatedly worn by Hailey Bieber and on editors' wishlists (WWW titles). Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "Two Reformation shoes on WWW quiet-luxury shoes list.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "No direct markdown check this pass; neutral-low.",
+     "sources": []
+    },
+    "taste": {
+     "note": "Croc-embossed leather, trend-leaning; no logo.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "full-price score has no direct evidence"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1092 @@
+{
+ "category": "Cashmere knit",
+ "checked_date": "2026-11-30",
+ "brands": [
+  {
+   "brand": "Prada",
+   "line": "Prada women's ready-to-wear knitwear (main line)",
+   "reference_item": "Cashmere crew-neck sweater (P26590_6978_F0002_S_OOO, black)",
+   "item_type": "crewneck",
+   "price_usd": 2350,
+   "price_source": "https://www.prada.com/us/en/p/cashmere-crew-neck-sweater/P26590_6978_F0002_S_OOO",
+   "price_note": "Full retail, prada.com US, checked 2026-11-30 (remote browser).",
+   "made_in": "Imported (US page names no country); a sibling Prada cashmere crew on Mytheresa is labeled Made in Italy",
+   "maker": "unknown",
+   "specs": "100% cashmere; plain knit; boxy fit; English shoulder; ribbed cuffs and hem; knit triangle logo; body length 54 cm",
+   "spec_sheet": {
+    "composition": "Main material 100% cashmere (brand page)",
+    "recycled_share": "0% (none stated)",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown (gauge/ply not stated)",
+    "made_in": "Imported per US brand page; country not named. Sibling P01165119 on Mytheresa states Italy (not the reference item).",
+    "construction": "Plain knit, English shoulder, ribbed cuffs and hem (brand page)",
+    "disclosure": 1,
+    "sources": [
+     "https://www.prada.com/us/en/p/cashmere-crew-neck-sweater/P26590_6978_F0002_S_OOO",
+     "https://www.mytheresa.com/us/en/women/prada-cashmere-sweater-grey-p01165119"
+    ]
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 3,
+     "evidence": "Brand page lists main material as 100% cashmere; no grade, micron, origin or spinner disclosed. Anchor 3 (unspecified grade); grade-undisclosed gate (max 3.5) does not bind.",
+     "sources": [
+      "https://www.prada.com/us/en/p/cashmere-crew-neck-sweater/P26590_6978_F0002_S_OOO"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 3.5,
+     "evidence": "Brand spec lists plain knit, English shoulder and ribbed cuffs and hem. An English (fashioned) shoulder implies shaped, fully fashioned panels rather than cut-and-sew, but ply, gauge and linking are not stated, so 3.5 at most.",
+     "sources": [
+      "https://www.prada.com/us/en/p/cashmere-crew-neck-sweater/P26590_6978_F0002_S_OOO"
+     ],
+     "basis": "proxy",
+     "proxy": "brand spec detail (English shoulder) read as evidence of fashioned construction; inference, not a stated linking spec"
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "No owner wear reports found; Prada and Mytheresa do not host reviews and resale condition notes were not reachable.",
+     "sources": [],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports found.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "US product page says only 'Imported' rather than Made in Italy, which is a disclosure gap for a $2,350 sweater; the Mytheresa sibling says Italy. No quality-decline or outsourcing evidence specific to Prada knitwear found in this pass. Prada also sells Re-Cashmere (regenerated) lines; the reference is not one of them.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Reference is Prada's only plain long-sleeve 100% cashmere crew on the US site; most Prada crews are wool-cashmere blends ($2,650) or patterned. Construction score rests on one spec phrase.",
+   "review_sample": {
+    "sources": [
+     "prada.com US (no reviews hosted)",
+     "Mytheresa (no reviews hosted)"
+    ],
+    "n": 0,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No owner reviews available; Reddit and TRR not reachable from this environment."
+   },
+   "status": "verified",
+   "quality_provisional_10": 6.42,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Prada #1 Lyst Index Q3-26 (+5), #6 Q2-26; demand is bag/skirt/pouch-led (Wish pouch #1 product), not knit-specific, so capped at 7.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "No editorial best-of/investment-list check was run for this item in this pass (search budget); scored at the not-found floor used elsewhere in this file. Low confidence.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 5.2,
+    "score_if_resale_floor": 3.7,
+    "confidence": "low",
+    "notes": "Brand-level demand only; no resale % gathered for Prada knitwear."
+   }
+  },
+  {
+   "brand": "Celine",
+   "line": "Celine women's ready-to-wear knitwear",
+   "reference_item": "Crewneck Sweater in Cashmere (RY16E5590.38BR, black with red Caleche embroidery)",
+   "item_type": "crewneck",
+   "price_usd": 1800,
+   "price_source": "https://www.celine.com/en-us/women/ready-to-wear/knitwear/crewneck-sweater-in-cashmere-RY16E5590.38BR.html",
+   "price_note": "Full retail, celine.com US, checked 2026-11-30.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "100% cashmere; classic fit; crew neck; ribbed trims; small Caleche embroidery at chest; gauge not stated",
+   "spec_sheet": {
+    "composition": "100% cashmere (brand page)",
+    "recycled_share": "0% (none stated)",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "Italy (brand page)",
+    "construction": "Crew neck, ribbed trim (brand page); linking unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.celine.com/en-us/women/ready-to-wear/knitwear/crewneck-sweater-in-cashmere-RY16E5590.38BR.html",
+     "https://www.celine.com/en-us/celine-shop-women/ready-to-wear/knitwear/"
+    ]
+   },
+   "gates_applied": [],
+   "insufficient_evidence": true,
+   "criteria": {
+    "Fiber": {
+     "score": 3,
+     "evidence": "Brand page states 100% cashmere, made in Italy; no grade, micron or spinner. Anchor 3.",
+     "sources": [
+      "https://www.celine.com/en-us/women/ready-to-wear/knitwear/crewneck-sweater-in-cashmere-RY16E5590.38BR.html"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": null,
+     "evidence": "No gauge, ply or linking info; product photos (black body) not readable for fashioning marks in the browser render.",
+     "sources": [],
+     "basis": null
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "No owner wear reports found.",
+     "sources": [],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports found.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "None found. Note Celine's other 'cashmere' crews include blends (e.g. 24S lists a Triomphe jacquard crew at 65% cashmere, 32% wool, 3% polyamide), so composition must be checked item by item.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "No fully plain 100% cashmere crew on the US site; the reference carries a small embroidered logo. Only materials are evidenced, so excluded from rankings under Step 3.",
+   "review_sample": {
+    "sources": [
+     "celine.com (no reviews hosted)"
+    ],
+    "n": 0,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No owner reviews found."
+   },
+   "status": "insufficient_evidence",
+   "quality_provisional_10": 6.0,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Celine #10 Lyst Q3-26 (+5), #15 Q2-26, #20 Q1-26; demand menswear/sneaker/bag-led.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058"
+    ],
+    "demand_score": 6,
+    "icon_evidence": "No editorial best-of/investment-list check was run for this item in this pass (search budget); scored at the not-found floor used elsewhere in this file. Low confidence.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 4.5,
+    "score_if_resale_floor": 3.4,
+    "confidence": "low",
+    "notes": "Brand-level demand only."
+   }
+  },
+  {
+   "brand": "Chanel",
+   "line": "Chanel ready-to-wear (seasonal; no permanent core knit line)",
+   "reference_item": "Pullover, Cashmere, Ivory & Red (P84109 K12187 UF860), Cruise 2026/27",
+   "item_type": "crewneck (CC-structured neckline)",
+   "price_usd": 4150,
+   "price_source": "https://www.chanel.com/us/fashion/p/P84109K12187UF860/pullover-cashmere/",
+   "price_note": "Suggested retail on chanel.com US, checked 2026-11-30. Chanel has no permanent plain cashmere crew; this is the only 100%-cashmere pullover on the current US RTW page (others are wool-cashmere, cashmere-silk or cashmere-alpaca).",
+   "made_in": "unknown (not on page)",
+   "maker": "unknown (Chanel owns Barrie knitwear and 24.5% of Cariaggi, but no link to this item is documented)",
+   "specs": "Cashmere; lightweight; neckline structured by double-C motif; seasonal",
+   "spec_sheet": {
+    "composition": "Cashmere (percentage not stated)",
+    "recycled_share": "0% (none stated)",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "lightweight (no gauge)",
+    "made_in": "unknown",
+    "construction": "unknown",
+    "disclosure": 1,
+    "sources": [
+     "https://www.chanel.com/us/fashion/p/P84109K12187UF860/pullover-cashmere/",
+     "https://www.chanel.com/us/fashion/ready-to-wear/"
+    ]
+   },
+   "gates_applied": [],
+   "insufficient_evidence": true,
+   "criteria": {
+    "Fiber": {
+     "score": 3,
+     "evidence": "Brand page gives composition only as 'Cashmere' (read as 100%, not stated as a percentage); no grade, origin or spinner. Anchor 3.",
+     "sources": [
+      "https://www.chanel.com/us/fashion/p/P84109K12187UF860/pullover-cashmere/"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": null,
+     "evidence": "Page calls it lightweight cashmere; no gauge, ply or construction details; maker not named.",
+     "sources": [],
+     "basis": null
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "No owner wear reports found.",
+     "sources": [],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports found.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "Made-in not disclosed online. Chanel's group-level supply chain (Barrie in Hawick, Cariaggi stake per BoF 2023) suggests access to top-tier yarn and knitting, but nothing ties this pullover to either, so no credit given.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Chanel does not compete with a plain core crew; the reference is a seasonal logo-structured piece. Excluded from rankings (materials-only evidence).",
+   "review_sample": {
+    "sources": [
+     "chanel.com (no reviews)"
+    ],
+    "n": 0,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "RTW sold mainly in boutiques; no reviews found."
+   },
+   "status": "insufficient_evidence",
+   "quality_provisional_10": 6.0,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Chanel #2 Lyst Q3-26, #1 Q1/Q2-26 (brand-level; RTW knit not specifically cited).",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "No editorial best-of/investment-list check was run for this item in this pass (search budget); scored at the not-found floor used elsewhere in this file. Low confidence.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 5.8,
+    "score_if_resale_floor": 4.1,
+    "confidence": "low",
+    "notes": "Brand-level demand only."
+   }
+  },
+  {
+   "brand": "Miu Miu",
+   "line": "Miu Miu women's knitwear",
+   "reference_item": "Cashmere sweater with appliqued chest logo, crew neck, long sleeve (24S MIUJ27Y8, sand beige)",
+   "item_type": "crewneck",
+   "price_usd": 2640,
+   "price_source": "https://www.24s.com/en-us/cashmere-sweater-miu-miu_MIUJ27Y8",
+   "price_note": "24S US full price, checked 2026-11-30. miumiu.com US knitwear page showed no cashmere items and search was blocked (robots/404).",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "100% cashmere per material field (description also mentions wool); crew neck; long cuffed sleeves; appliqued logo",
+   "spec_sheet": {
+    "composition": "100% cashmere per 24S material field; description text says wool (conflict)",
+    "recycled_share": "0% (none stated)",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "Italy (24S; siblings on Mytheresa and Moda Operandi also Italy)",
+    "construction": "Crew neck, cuffed sleeves (24S)",
+    "disclosure": 2,
+    "sources": [
+     "https://www.24s.com/en-us/cashmere-sweater-miu-miu_MIUJ27Y8",
+     "https://www.mytheresa.com/us/en/women/miu-miu-logo-cashmere-sweater-grey-p00843980",
+     "https://www.modaoperandi.com/women/p/miu-miu/pullover-2/706296"
+    ]
+   },
+   "gates_applied": [
+    "Not-100% gate considered: 24S description mentions wool while material field says 100% cashmere; gate not applied, flagged for re-check against the garment label"
+   ],
+   "insufficient_evidence": true,
+   "criteria": {
+    "Fiber": {
+     "score": 3,
+     "evidence": "24S material field lists 100% cashmere, made in Italy, but its description text also says wool (listing inconsistency). Mytheresa and Moda Operandi siblings are 100% cashmere, made in Italy. No grade disclosed. Anchor 3; treated as 100% cashmere so the not-100% gate was not applied, flagged.",
+     "sources": [
+      "https://www.24s.com/en-us/cashmere-sweater-miu-miu_MIUJ27Y8",
+      "https://www.mytheresa.com/us/en/women/miu-miu-logo-cashmere-sweater-grey-p00843980",
+      "https://www.modaoperandi.com/women/p/miu-miu/pullover-2/706296"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": null,
+     "evidence": "No gauge, ply or linking info found.",
+     "sources": [],
+     "basis": null
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "No owner wear reports found.",
+     "sources": [],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports found.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "Composition conflict on the 24S listing. No plain unbranded long-sleeve crew found; Miu Miu cashmere crews carry logos and change by season. No construction or QC evidence found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Reference confirmation requested by the brief: the reference is 100% cashmere per the retailer material field, but the listing is internally inconsistent; Mytheresa's short-sleeve logo crew (P00843980, $1,790) is unambiguously 100% cashmere.",
+   "review_sample": {
+    "sources": [
+     "24S, Mytheresa, Moda Operandi (no reviews hosted)"
+    ],
+    "n": 0,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No owner reviews found."
+   },
+   "status": "insufficient_evidence",
+   "quality_provisional_10": 6.0,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Miu Miu #3 Lyst Q3-26 (-1). Brand-level; demand not knit-specific.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "No editorial best-of/investment-list check was run for this item in this pass (search budget); scored at the not-found floor used elsewhere in this file. Low confidence.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 5.2,
+    "score_if_resale_floor": 3.7,
+    "confidence": "low",
+    "notes": "Brand-level demand only."
+   }
+  },
+  {
+   "brand": "Ralph Lauren",
+   "line": "Polo Ralph Lauren (women's)",
+   "reference_item": "The Iconic Cable-Knit Cashmere Sweater, women's (style 532618)",
+   "item_type": "crewneck (cable knit)",
+   "price_usd": 498,
+   "price_source": "https://www.ralphlauren.com/women-clothing-sweaters/the-iconic-cable-knit-cashmere-sweater/0046014775.html",
+   "price_note": "Full retail, ralphlauren.com US, checked 2026-11-30; a $249.99 figure also appears in the colour selector (likely a sale colour).",
+   "made_in": "Imported (country not named)",
+   "maker": "unknown; yarn spun and dyed by an unnamed Italian mill",
+   "specs": "100% cashmere; cable knit; slim fit to hip; rib-knit cuffs and hem; SFA certified; M body length 24 in",
+   "spec_sheet": {
+    "composition": "100% cashmere (brand page)",
+    "recycled_share": "0% (none stated)",
+    "fiber_detail": "SFA certified cashmere; grade/micron not stated",
+    "mill": "unnamed Italian spinner ('renowned Italian mill', brand page)",
+    "weight_spec": "unknown",
+    "made_in": "Imported; country not named",
+    "construction": "Cable knit, rib cuffs and hem; linking unknown",
+    "disclosure": 1,
+    "sources": [
+     "https://www.ralphlauren.com/women-clothing-sweaters/the-iconic-cable-knit-cashmere-sweater/0046014775.html",
+     "https://www.ralphlauren.com/women-clothing-sweaters/cable-knit-cashmere-sweater/0046014767.html",
+     "https://www.ralphlauren.com/women-clothing-sweaters/cable-knit-cashmere-sweater/100044393.html"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: grade undisclosed -> max 3.5 (binding)"
+   ],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 3.5,
+     "evidence": "Brand page: 100% cashmere spun and dyed in an unnamed Italian mill; SFA certified. Italian spinning is a plus over unspecified yarn but grade and spinner are not named, so the grade-undisclosed gate caps it at 3.5.",
+     "sources": [
+      "https://www.ralphlauren.com/women-clothing-sweaters/the-iconic-cable-knit-cashmere-sweater/0046014775.html",
+      "https://www.ralphlauren.com/women-clothing-sweaters/cable-knit-cashmere-sweater/0046014767.html",
+      "https://www.ralphlauren.com/women-clothing-sweaters/cable-knit-cashmere-sweater/100044393.html"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": null,
+     "evidence": "Cable knit; no gauge, ply or linking info; not assessed from photos.",
+     "sources": [],
+     "basis": null
+    },
+    "Durability": {
+     "score": 3,
+     "evidence": "Visible reviews (4.3/5 from 188) are mixed: one reviewer says it pills easily and itches, one says recent versions are thinner and less soft than before; others praise softness. No 6+ month reports among visible reviews.",
+     "sources": [
+      "https://www.ralphlauren.com/women-clothing-sweaters/the-iconic-cable-knit-cashmere-sweater/0046014775.html",
+      "https://www.ralphlauren.com/women-clothing-sweaters/cable-knit-cashmere-sweater/0046014767.html"
+     ],
+     "basis": "anecdotal"
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "evidence": "Sizing complaints both ways: some say it runs small and short, others oversized through the upper arm; several say quality is low for the price.",
+     "sources": [
+      "https://www.ralphlauren.com/women-clothing-sweaters/the-iconic-cable-knit-cashmere-sweater/0046014775.html",
+      "https://www.ralphlauren.com/women-clothing-sweaters/cable-knit-cashmere-sweater/0046014767.html"
+     ],
+     "basis": "anecdotal"
+    }
+   },
+   "red_team": "One reviewer reports the sweater has become thinner and less soft than older versions (possible spec drift); 'Imported' with no country while highlighting Italian yarn is a made-in framing to note. Collection (purple label) line not checked in this pass; it is a materially different, higher-priced line and would need its own entry.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Brief asked for the Polo cable-knit crew; that is a cable rather than plain knit, so it is not a clean like-for-like with the plain-crew reference. Review sample is the first visible page of 188 reviews.",
+   "review_sample": {
+    "sources": [
+     "ralphlauren.com reviews (brand-moderated), first visible page of 188, two fetches"
+    ],
+    "n": 12,
+    "defect_mentions": {
+     "pilling": 1,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0,
+     "thinner_than_before": 1,
+     "sizing": 3
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Visible reviews dated mostly 2018 to 2021. Anecdotal (n under 20)."
+   },
+   "status": "provisional",
+   "quality_provisional_10": 6.47,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Ralph Lauren #8 Lyst Q3-26 (-1), #4 Q4-25; a Polo quarter-zip knit was the #1 Lyst product in Q4-25, so knitwear is a genuine demand driver.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "Brand itself markets the style as 'The Iconic Cable-Knit'; independent editorial lists not checked in this pass.",
+    "icon_sources": [
+     "https://www.ralphlauren.com/women-clothing-sweaters/the-iconic-cable-knit-cashmere-sweater/0046014775.html"
+    ],
+    "icon_score": 3,
+    "score": 6.2,
+    "score_if_resale_floor": 4.3,
+    "confidence": "low",
+    "notes": "Brand-level demand."
+   }
+  },
+  {
+   "brand": "Malo",
+   "line": "Malo women's knitwear (main line)",
+   "reference_item": "Crewneck, Cashmere (DXA407 F1Z03, wine berry)",
+   "item_type": "crewneck",
+   "price_usd": 817.05,
+   "price_source": "https://malo.com/products/dxa407f1z03e3631",
+   "price_note": "EUR 750 on malo.com (EU view) converted at ECB 1 EUR = 1.0894 USD (2026-11-30). The malo.com US view shows USD prices that run about 25% above EUR conversion on other items (e.g. a EUR 1,900 dress at $2,375), so actual US retail is likely nearer $940; US price for this item not captured.",
+   "made_in": "Italy",
+   "maker": "Malo (Florence-area brand citing its Tuscan workshops; specific factory for this item not stated)",
+   "specs": "100% cashmere; gauge 18; ultra-light featherweight; slim fit; long sleeve",
+   "spec_sheet": {
+    "composition": "100% cashmere (brand page)",
+    "recycled_share": "0% (none stated)",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "gauge 18 (brand page); ply not stated",
+    "made_in": "Italy (brand page)",
+    "construction": "unknown linking; fine-gauge featherweight knit",
+    "disclosure": 2,
+    "sources": [
+     "https://malo.com/products/dxa407f1z03e3631",
+     "https://malo.com/search?q=crewneck+cashmere&type=product",
+     "https://malo.com/pages/malo-forever"
+    ]
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 3,
+     "evidence": "Brand page: 100% cashmere, made in Italy; no grade, micron or origin for the fiber. Anchor 3.",
+     "sources": [
+      "https://malo.com/products/dxa407f1z03e3631"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 3,
+     "evidence": "Brand states gauge 18, ultra-light featherweight knit with a slightly sheer effect, slim fit. Finer than the 12gg reference and described as veiled, so density is not high; ply and linking not stated. Another Malo crew page cites fully fashioned sides, not this item.",
+     "sources": [
+      "https://malo.com/products/dxa407f1z03e3631",
+      "https://malo.com/en/products/dxa350f1b02e3498"
+     ],
+     "basis": "spec"
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "No owner wear reports found. Malo House offers members complimentary repair (service, not wear evidence).",
+     "sources": [],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports found.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "No made-in ambiguity (Italy stated). The US storefront showed broad 40% markdowns on other categories at checking time. Reference is 18gg, finer than the 12gg rubric reference, which may understate durability relative to a mid-gauge crew.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Most Malo women's crews currently listed are super-light (18gg) styles; no 12gg plain women's crew was found in stock.",
+   "review_sample": {
+    "sources": [
+     "malo.com (no reviews)"
+    ],
+    "n": 0,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No owner reviews found."
+   },
+   "status": "verified",
+   "quality_provisional_10": 6.0,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst top 20 (Q3-26). Brand storefront running 40% markdowns on many items at checking time.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://malo.com/search?q=crewneck+cashmere&type=product"
+    ],
+    "demand_score": 3,
+    "icon_evidence": "No editorial best-of/investment-list check was run for this item in this pass (search budget); scored at the not-found floor used elsewhere in this file. Low confidence.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 2.6,
+    "score_if_resale_floor": 2.3,
+    "confidence": "low",
+    "notes": "Thin evidence."
+   }
+  },
+  {
+   "brand": "Pringle of Scotland",
+   "line": "Pringle core women's cashmere (Classic crew)",
+   "reference_item": "Women's Classic Crew Neck Cashmere Jumper (PWF804)",
+   "item_type": "crewneck",
+   "price_usd": 358.82,
+   "price_source": "https://pringlescotland.com/products/womens-classic-crew-neck-cashmere-jumper-in-navy-pwf804-2200",
+   "price_note": "GBP 275 full price on pringlescotland.com (on 30% sale at GBP 192.50 when checked), converted at ECB 1 GBP = 1.3048 USD (2026-11-30).",
+   "made_in": "China",
+   "maker": "unknown (made in China per product page)",
+   "specs": "100% cashmere; 12gg; regular fit; crew neck; long sleeves",
+   "spec_sheet": {
+    "composition": "100% cashmere (product page)",
+    "recycled_share": "0% (none stated)",
+    "fiber_detail": "Brand-level: white fibre from Inner Mongolia and Shaanxi; no micron/grade",
+    "mill": "unknown",
+    "weight_spec": "12gg (product page); ply unknown",
+    "made_in": "China (product page)",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://pringlescotland.com/products/womens-classic-crew-neck-cashmere-jumper-in-navy-pwf804-2200",
+     "https://pringlescotland.com/pages/why-cashmere",
+     "https://pringlescotland.com/collections/made-in-scotland",
+     "https://pringlescotland.com/collections/womens-cashmere?page=1"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: grade undisclosed -> max 3.5 (not binding at 3)"
+   ],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 3,
+     "evidence": "Product page: 100% cashmere. Brand page says fibre is white undercoat sourced from Inner Mongolia and Shaanxi; no grade, micron or spinner named. Anchor 3 to 3.5; gate caps at 3.5; scored 3 because the sourcing claim is brand-generic, not item-level.",
+     "sources": [
+      "https://pringlescotland.com/products/womens-classic-crew-neck-cashmere-jumper-in-navy-pwf804-2200",
+      "https://pringlescotland.com/pages/why-cashmere"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 3,
+     "evidence": "Product page states 12gg, regular fit. Mid gauge matches the reference; ply and linking not stated.",
+     "sources": [
+      "https://pringlescotland.com/products/womens-classic-crew-neck-cashmere-jumper-in-navy-pwf804-2200"
+     ],
+     "basis": "spec"
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "No owner reviews on product page; no wear reports found.",
+     "sources": [],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports found.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "Key finding: the core Classic crew is made in China despite the Scottish heritage name; the separate 'Made in Scotland' collection (round necks listed at GBP 675 to 895 full price) is a different, far pricier line. Product page colour metadata inconsistent (Navy vs Grey Melange).",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Line split matters: if the Made in Scotland line were scored instead, price roughly triples and construction likely differs; not scored here.",
+   "review_sample": {
+    "sources": [
+     "pringlescotland.com (no reviews shown)"
+    ],
+    "n": 0,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No owner reviews found."
+   },
+   "status": "verified",
+   "quality_provisional_10": 6.0,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst top 20. Core crew on 30% sale plus extra promo code at checking time; Made in Scotland pieces also discounted (about 30 to 80% off).",
+    "demand_sources": [
+     "https://pringlescotland.com/products/womens-classic-crew-neck-cashmere-jumper-in-navy-pwf804-2200",
+     "https://pringlescotland.com/collections/made-in-scotland"
+    ],
+    "demand_score": 2.5,
+    "icon_evidence": "No editorial best-of/investment-list check was run for this item in this pass (search budget); scored at the not-found floor used elsewhere in this file. Low confidence.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 2.3,
+    "score_if_resale_floor": 2.2,
+    "confidence": "low",
+    "notes": "Discount-driven demand."
+   }
+  },
+  {
+   "brand": "Allude",
+   "line": "Allude women's cashmere (core)",
+   "reference_item": "Cashmere Pullover, long sleeve, round neck (265-11233, Fall/Winter 2026/27)",
+   "item_type": "crewneck",
+   "price_usd": 401.99,
+   "price_source": "https://allude-cashmere.com/en/products/265-11233-20-damen-pullover-cashmere",
+   "price_note": "EUR 369 on allude-cashmere.com (ships within EU only; no US site), converted at ECB 1 EUR = 1.0894 USD (2026-11-30). Harrods lists an Allude 100% cashmere crew at GBP 403 (about $526).",
+   "made_in": "unknown (not on retrieved pages)",
+   "maker": "unknown",
+   "specs": "100% cashmere (listing tag); long sleeve; round neck; ribbed hem and cuffs",
+   "spec_sheet": {
+    "composition": "100% cashmere (brand listing tag; Harrods sibling 100%)",
+    "recycled_share": "0% (none stated)",
+    "fiber_detail": "Brand quotes generic benchmarks only (38-42mm, 14-18 micron) not tied to its own yarn",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "unknown",
+    "construction": "Fashioning marks visible at armhole (photo); rib trims",
+    "disclosure": 1,
+    "sources": [
+     "https://allude-cashmere.com/en/products/265-11233-20-damen-pullover-cashmere",
+     "https://allude-cashmere.com/pages/cashmere-garn",
+     "https://www.harrods.com/en-gb/p/allude-cashmere-crew-neck-sweater-000000000007888878",
+     "https://www.net-a-porter.com/en-gb/shop/product/allude/clothing/round-neck/cashmere-sweater/1647597343856414"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: grade undisclosed -> max 3.5 (not binding at 3)"
+   ],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 3,
+     "evidence": "Brand listing tags the item 100% cashmere (Harrods also lists an Allude crew as 100% cashmere). Brand yarn page gives only generic quality benchmarks (38 to 42mm, 14 to 18 micron, under 0.1% guard hair) without stating Allude's own spec or spinner. Anchor 3.",
+     "sources": [
+      "https://allude-cashmere.com/en/products/265-11233-20-damen-pullover-cashmere",
+      "https://allude-cashmere.com/pages/cashmere-garn",
+      "https://www.harrods.com/en-gb/p/allude-cashmere-crew-neck-sweater-000000000007888878"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 3.5,
+     "evidence": "Proxy read of brand model photos: visible fashioning marks running along the armholes (shaped panels), cleanly attached rib crew neck, deep ribbed hem and cuffs, smooth even jersey of mid gauge. Ply, gauge and linking not stated.",
+     "sources": [
+      "https://allude-cashmere.com/en/products/265-11233-20-damen-pullover-cashmere"
+     ],
+     "basis": "proxy",
+     "proxy": "close-up model photos on allude-cashmere.com read for fashioning marks and trim attachment"
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "No owner wear reports found.",
+     "sources": [],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports found.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "Made-in not disclosed on retrieved pages; brand quality copy describes industry benchmarks rather than its own spec, which can read as implied grade. Net-a-Porter had an Allude crew at 70% off.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Brand composition detail panel could not be opened (overlay); 100% figure comes from the listing tag and image alt text.",
+   "review_sample": {
+    "sources": [
+     "allude-cashmere.com (no reviews)",
+     "Harrods, Net-a-Porter (no reviews)"
+    ],
+    "n": 0,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No owner reviews found."
+   },
+   "status": "verified",
+   "quality_provisional_10": 6.42,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst top 20; Net-a-Porter UK listed an Allude cashmere crew at 70% off (GBP 480 to 144).",
+    "demand_sources": [
+     "https://www.net-a-porter.com/en-gb/shop/product/allude/clothing/round-neck/cashmere-sweater/1647597343856414"
+    ],
+    "demand_score": 2.5,
+    "icon_evidence": "No editorial best-of/investment-list check was run for this item in this pass (search budget); scored at the not-found floor used elsewhere in this file. Low confidence.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 2.3,
+    "score_if_resale_floor": 2.2,
+    "confidence": "low",
+    "notes": "Discount evidence only."
+   }
+  },
+  {
+   "brand": "Reformation",
+   "line": "Reformation cashmere (core recycled-cashmere crews)",
+   "reference_item": "Cashmere Crew (1303678)",
+   "item_type": "crewneck",
+   "price_usd": 148,
+   "price_source": "https://www.thereformation.com/products/cashmere-crew/1303678GSS.html",
+   "price_note": "Full retail, thereformation.com US, checked 2026-11-30. No 'Fantino' style found; current crews are Cashmere Crew ($148), Nikki and Dana ($178), Lian (GBP 178 to 198), Cove (oversized).",
+   "made_in": "unknown for reference; Nikki, Dana and Lian state made in China (most recent run)",
+   "maker": "unknown",
+   "specs": "90% recycled cashmere, 10% cashmere; fine gauge",
+   "spec_sheet": {
+    "composition": "90% recycled cashmere, 10% cashmere (brand page)",
+    "recycled_share": "90%",
+    "fiber_detail": "recycled (regenerated) cashmere; no grade",
+    "mill": "unknown",
+    "weight_spec": "fine gauge (no number)",
+    "made_in": "not stated for reference; sibling crews: China",
+    "construction": "unknown",
+    "disclosure": 1,
+    "sources": [
+     "https://www.thereformation.com/products/cashmere-crew/1303678GSS.html",
+     "https://www.thereformation.com/products/nikki-cashmere-crew/1318991.html",
+     "https://www.thereformation.com/products/dana-cashmere-crew-sweater/1313276.html",
+     "https://www.thereformation.com/products/lian-cashmere-crew-sweater/1318274.html"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: recycled cashmere over 30% -> max 3.5 (not binding at 2)",
+    "Fiber: grade undisclosed -> max 3.5 (not binding)"
+   ],
+   "insufficient_evidence": true,
+   "criteria": {
+    "Fiber": {
+     "score": 2,
+     "evidence": "Brand page: 90% recycled cashmere, 10% cashmere. Recycled fibre is the rubric's 1 to 2 anchor (shorter staple after regeneration); scored 2, in line with other recycled-heavy entries. Recycled-over-30% gate (max 3.5) also fires. Every current Reformation crew checked is 90 to 95% recycled.",
+     "sources": [
+      "https://www.thereformation.com/products/cashmere-crew/1303678GSS.html",
+      "https://www.thereformation.com/products/nikki-cashmere-crew/1318991.html",
+      "https://www.thereformation.com/products/dana-cashmere-crew-sweater/1313276.html",
+      "https://www.thereformation.com/products/lian-cashmere-crew-sweater/1318274.html"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": null,
+     "evidence": "Brand says fine-gauge only; no gauge number, ply or linking info.",
+     "sources": [],
+     "basis": null
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "No owner reviews visible on product pages; WWW feature asserts durability without evidence.",
+     "sources": [],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports found.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "Marketing calls these cashmere sweaters while 90 to 95% of fibre is recycled cashmere; the Who What Wear feature itself notes newer pieces mix cashmere with recycled wool. Made-in notes apply only to the latest production run.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "No 100% virgin cashmere plain crew exists in the current Reformation line, so the gate applies to the core offering. Materials-only evidence: excluded from rankings.",
+   "review_sample": {
+    "sources": [
+     "thereformation.com product pages (no reviews rendered)",
+     "Who What Wear feature (editorial, no wear data)"
+    ],
+    "n": 0,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No owner wear reports found."
+   },
+   "status": "insufficient_evidence",
+   "quality_provisional_10": 4.0,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst top 20 Q3-26; steady mid-market editorial attention.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.whowhatwear.com/fashion/shopping/best-reformation-cashmere"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Who What Wear ran a feature naming Reformation its favourite cashmere source (brand-level, not this item).",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/shopping/best-reformation-cashmere"
+    ],
+    "icon_score": 4,
+    "score": 4.0,
+    "score_if_resale_floor": 3.1,
+    "confidence": "low",
+    "notes": "Brand-level editorial only."
+   }
+  },
+  {
+   "brand": "Banana Republic",
+   "line": "Banana Republic women's cashmere",
+   "reference_item": "Lightweight Cashmere Crew-Neck Sweater (pid 603234)",
+   "item_type": "crewneck",
+   "price_usd": 160,
+   "price_source": "https://bananarepublic.gap.com/browse/product.do?pid=603234442",
+   "price_note": "Regular price on bananarepublic.gap.com, checked 2026-11-30; shown at $96 (40% off) at checking time.",
+   "made_in": "Imported (country not named)",
+   "maker": "unknown",
+   "specs": "100% cashmere, Good Cashmere Standard; classic fit, hip length; gauge not stated (men's sibling 12gg)",
+   "spec_sheet": {
+    "composition": "100% cashmere (brand page)",
+    "recycled_share": "0% (none stated)",
+    "fiber_detail": "Good Cashmere Standard (welfare standard); grade/origin not stated",
+    "mill": "unknown",
+    "weight_spec": "not stated for women's; men's sibling 12gg",
+    "made_in": "Imported; country not named",
+    "construction": "unknown",
+    "disclosure": 1,
+    "sources": [
+     "https://bananarepublic.gap.com/browse/product.do?pid=603234442",
+     "https://bananarepublic.gap.com/browse/product.do?pid=817422",
+     "https://bananarepublic.gap.com/shop/cashmere-sweater",
+     "https://bananarepublic.gap.com/browse/product.do?pid=543409302"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: grade undisclosed -> max 3.5 (not binding at 3)"
+   ],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 3,
+     "evidence": "Brand page: 100% cashmere to the Good Cashmere Standard (an animal-welfare and farming standard, not a fibre grade); origin and grade not stated. Anchor 3.",
+     "sources": [
+      "https://bananarepublic.gap.com/browse/product.do?pid=603234442"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 2.5,
+     "evidence": "Women's page gives no gauge; men's sibling Cashmere Crew is stated 12gg. Name says lightweight; a men's-sibling reviewer calls it almost transparent and a women's midweight reviewer wanted thicker cashmere. Suggests low density for gauge; ply and linking unknown.",
+     "sources": [
+      "https://bananarepublic.gap.com/browse/product.do?pid=603234442",
+      "https://bananarepublic.gap.com/browse/product.do?pid=817422",
+      "https://bananarepublic.gap.com/browse/product.do?pid=543409302"
+     ],
+     "basis": "proxy",
+     "proxy": "sibling spec (men's 12gg) plus owner comments on thinness"
+    },
+    "Durability": {
+     "score": 2.5,
+     "evidence": "4.5/5 from 416 ratings, but 37 are 1 to 2 stars (about 9%). In the visible sample: significant pilling after one wear (across three colours), shedding fibres, loss of shape; men's sibling: hole after about 3 months and 10 to 12 wears; midweight sibling: started pilling quickly. No 6+ month positive reports.",
+     "sources": [
+      "https://bananarepublic.gap.com/browse/product.do?pid=603234442",
+      "https://bananarepublic.gap.com/browse/product.do?pid=817422",
+      "https://bananarepublic.gap.com/browse/product.do?pid=543409302"
+     ],
+     "basis": "anecdotal"
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "evidence": "No sizing defects in visible reviews; complaints are itch/shedding and off-shade colours (cream reading yellow) on the midweight sibling.",
+     "sources": [
+      "https://bananarepublic.gap.com/browse/product.do?pid=603234442",
+      "https://bananarepublic.gap.com/browse/product.do?pid=543409302"
+     ],
+     "basis": "anecdotal"
+    }
+   },
+   "red_team": "Persistent 40% markdowns make the $160 list price largely nominal. Early pilling and a hole within 3 months are reported. Women's plain crew is sold as 'Lightweight'; the 'Midweight' crew ($230) is cut ultra-oversized, so the heavier yarn is not offered in a classic plain crew.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Only the first 10 reviews render per page fetch; the rating distribution was used as a supplementary signal.",
+   "review_sample": {
+    "sources": [
+     "bananarepublic.gap.com women's Lightweight crew (10 visible of 416 ratings, brand-moderated)",
+     "men's Cashmere Crew sibling (10 visible of 383)",
+     "women's Midweight crew sibling (10 visible of 349)"
+    ],
+    "n": 30,
+    "defect_mentions": {
+     "pilling": 2,
+     "holes": 1,
+     "stretching": 1,
+     "shrinkage": 0,
+     "thin": 2,
+     "shedding_itch": 1,
+     "colour": 2
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 1,
+    "notes": "n=30 across reference and two flagged siblings; no review states 6+ months. Rating distribution for reference: 327 five-star, 41 four, 11 three, 15 two, 22 one."
+   },
+   "status": "verified",
+   "quality_provisional_10": 5.5,
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst top 20; reference and most cashmere styles shown at 40% off list at checking time (mostly sold at discount).",
+    "demand_sources": [
+     "https://bananarepublic.gap.com/shop/cashmere-sweater"
+    ],
+    "demand_score": 2.5,
+    "icon_evidence": "No editorial best-of/investment-list check was run for this item in this pass (search budget); scored at the not-found floor used elsewhere in this file. Low confidence.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "score": 2.3,
+    "score_if_resale_floor": 2.2,
+    "confidence": "low",
+    "notes": "Discount-led demand."
+   }
+  }
+ ],
+ "brunello_fiber_check": {
+  "brand": "Brunello Cucinelli",
+  "question": "Does Cucinelli cashmere use Cariaggi or comparable top-grade yarn, and is a micron/grade stated?",
+  "findings": [
+   {
+    "claim": "Brand states its cashmere comes from China and Mongolia, is combed from Hircus goats in spring, and is about 15 microns; garments are shaped by artisans in Solomeo workshops. No spinner or staple named.",
+    "source": "https://www.brunellocucinelli.com/en/company/cashmere.html",
+    "type": "primary (brand)"
+   },
+   {
+    "claim": "March 2022: Cucinelli bought 43% of Cariaggi Lanificio (Cagli, Marche) for just over EUR 15 million; Cucinelli praised Cariaggi's quality; Cariaggi family kept 57%.",
+    "source": "https://fashionunited.com/executive/report/brunello-cucinelli-buys-43-percent-stake-in-cashmere-supplier-cariaggi-lanificio/2022031646541",
+    "type": "strong secondary (trade press)"
+   },
+   {
+    "claim": "2023: Chanel and Cucinelli each hold 24.5% of Cariaggi (Chanel bought 18.5% from Cucinelli); BoF describes Cariaggi as Cucinelli's longtime cashmere supplier.",
+    "source": "https://www.businessoffashion.com/news/luxury/chanel-and-brunello-cucinelli-to-take-stake-in-italian-yarn-manufacturer/",
+    "type": "strong secondary (trade press)"
+   },
+   {
+    "claim": "Cariaggi says it selects the best fibre from several areas of China and Mongolia via its own specialists and processes it in Italy; no micron or staple published.",
+    "source": "https://www.cariaggi.it/en/fibres/cashmere/",
+    "type": "primary (spinner)"
+   },
+   {
+    "claim": "Substack post claims Cariaggi is Cucinelli's exclusive yarn supplier, with uniform 38 to 40mm fibre and anti-pilling grade 3+; cites no sources.",
+    "source": "https://pamperherself.substack.com/p/cariaggi-cashemre-yarn-brunello-cucinellis",
+    "type": "weak secondary (unsourced)"
+   }
+  ],
+  "not_found": "No document states what share of Cucinelli yarn comes from Cariaggi, or that the reference crew is Cariaggi-spun. No published staple length from brand or spinner. Annual report and Pambianco/WWD not checked in this pass (budget); the trade-press items above cover the supplier link.",
+  "assessment": "Supplier relationship is now strong-secondary documented (two trade outlets independently describe Cariaggi as Cucinelli's longtime cashmere supplier, backed by an equity stake), and the brand itself publishes a fibre fineness of about 15 microns, which meets the rubric's 5-anchor fineness. Cariaggi is named in the rubric as a top-tier spinner. Missing: item-level spinner confirmation and a primary staple figure.",
+  "gate_review": "The 'grade undisclosed -> max 3.5' gate should no longer bind: the brand discloses fineness (about 15 micron) and origin at brand level, comparable to the basis accepted for Loro Piana (brand grade claim plus a secondary micron figure, not item-specific).",
+  "recommended_fiber_score": 4.5,
+  "recommended_basis": "spec + shared supply chain (Step 6), flagged: brand-level micron, trade-press-documented Cariaggi supply",
+  "why_not_5": "Spinner and staple not confirmed for the reference item; exclusivity and 38-40mm staple rest on an unsourced blog.",
+  "effect": "Existing entry Fiber 3.5 -> 4.5; with Yarn and knit 4 and Durability 3.5 unchanged, the helper quality_provisional_10 moves from 7.29 to about 8.12 (re-weighted over evidenced criteria). Calibration check would then show Fiber >= 4.5 (pass); the Lisa Yang gap (8.17) remains a re-weighting artifact as noted in the existing entry.",
+  "checked_date": "2026-11-30",
+  "effect_check_quality_provisional_10": 8.12
+ },
+ "run_notes": "Wave 4 additions. WebSearch calls used: 15 of 40. WebFetch hit its hourly site limit once (resumed after the hour). Reddit, The RealReal and Fashionphile were not used (unreachable in prior passes); resale % left null and desirability re-weighted over demand and icon per desirability.json method (score_if_resale_floor gives resale at 2). Icon scores are a low-confidence floor (2) where no editorial check was run. Currency: ECB 2026-11-30 (1 EUR = 1.0894 USD; 1 GBP = 1.3048 USD)."
+}

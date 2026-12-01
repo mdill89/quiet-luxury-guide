@@ -1,0 +1,383 @@
+{
+ "category": "cashmere_knit",
+ "job": "hermes_followup",
+ "brands": [
+  {
+   "brand": "Hermès",
+   "pieces": [
+    {
+     "name": "Cashmere long-sleeve sweater, plain Scottish cashmere crewneck (H4H2601D1)",
+     "piece_no": 1,
+     "why_core": "Plain crewneck whose reference carries a 2024 season code yet is still sold in the Fall-Winter 2026 offer (black and beige); the brand calls it a wardrobe staple issued in seasonal colours. The closest Hermès has to a permanent plain cashmere sweater.",
+     "price_usd": 2700,
+     "price_source": "https://www.hermes.com/us/en/product/cashmere-long-sleeve-sweater-H4H2601D1MV/ (checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "100% cashmere ('plain Scottish cashmere')",
+      "fiber_detail": "Brand care text claims long, silky fibres selected by Hermès (copy; no grade or micron)",
+      "mill": null,
+      "made_in": "Great Britain",
+      "construction": "Crewneck; ribbed details on jersey; rib collar, cuffs and hem; one palladium-plated button.",
+      "garment_weight_g": null,
+      "weight_descriptor": "thick (brand copy)",
+      "ply": null,
+      "gauge": null,
+      "disclosure": 2,
+      "sources": [
+       "https://www.hermes.com/us/en/product/cashmere-long-sleeve-sweater-H4H2601D1MV/"
+      ],
+      "mill_reported": {
+       "value": null,
+       "reported_unverified": "Forum claims only, none confirmed by Hermès: UK-made Hermès knitwear from Johnstons of Elgin (one PurseForum poster, one Styleforum poster); Italy-made knitwear from Umbria Verde, not exclusively (Styleforum); older Scottish-made pieces from Barrie, Ballantyne and John Laing (Styleforum). Monocle reports that Hawick firms white-label cashmere for houses including Hermès, without naming the mill. Hermès now sells cashmere made in both Great Britain and Italy (product pages; an owner reports a new Italy-made piece).",
+       "sources": [
+        "https://forum.purseblog.com/threads/loro-piana-cucinelli-hermes.1073331/",
+        "https://styleforum.net/threads/cashmere-sweater-hierarchy.218492/post-11190132",
+        "https://styleforum.net/threads/cashmere-sweater-hierarchy.218492/post-11706969",
+        "https://monocle.com/business/manufacturing/hawick-scotland-luxury-cashmere/",
+        "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-427"
+       ],
+       "note": "Disclosure only; never moves a score (2026-12-01 clarification)."
+      }
+     },
+     "criteria": {
+      "Fiber": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "100% cashmere, Scottish-made; brand copy praises long silky fibres but gives no grade, micron or staple. Grade-undisclosed gate 3.5.",
+       "sources": [
+        "https://www.hermes.com/us/en/product/cashmere-long-sleeve-sweater-H4H2601D1MV/"
+       ]
+      },
+      "Yarn and knit": {
+       "score": 3,
+       "basis": "brand copy + photo",
+       "evidence": "Brand calls it a thick, comforting knit with ribbed jersey; product photos show a chunky rib. No ply, gauge or linking.",
+       "sources": [
+        "https://www.hermes.com/us/en/product/cashmere-long-sleeve-sweater-H4H2601D1MV/"
+       ]
+      },
+      "Durability": {
+       "score": 3.0,
+       "basis": "anecdotal (owner reports, brand-level, style not named)",
+       "raw_score": 3.0,
+       "n": 7,
+       "evidence": "Brand-level owner reports on Hermès cashmere sweaters and knits; no owner names either scored style, so this is the closest evidence: Hermès plain cashmere sweaters in general. n=7 distinct owners across 4 PurseForum threads. Positive 4/7: one owns many cashmere pieces and says 3-4-year-old sweaters still look new (dry cleaned); one says 5-6 Hermès sweaters stay beautiful after many wears and credits UK making; one says boutique and sample-sale sweaters are fine (coats pilled; coats excluded); one says own knits are fine with careful handling. Negative 3/7: one says many of their Hermès cashmere pieces pilled and stopped buying; one says Hermès cashmere does not wear as well as hoped; one stopped buying Hermès cashmere and wool over wear. Wear-disappointment rate 3/7 (43%); explicit own-piece pilling 1/7 (14%). Typical rate for luxury cashmere not established in this file. One resale listing (1stDibs, Italy-made cashmere and lambskin cardigan) graded very good with minor pilling at back and sleeves (n=1, different style, noted only). Venue skew: three of the seven came from an 'unpopular Hermès opinion' thread. Excluded: cashmere coat pilling (2 reports), cashmere-silk shawl pilling, a 2008 blogger's general remark that Hermès cashmere pills less (not an owner report). Raw score 3.0 (mixed), n=7, recorded unshrunk; single-venue anecdotal sample under 20.",
+       "sources": [
+        "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-426",
+        "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-427",
+        "https://forum.purseblog.com/threads/can-minimalism-and-hermes-go-together.1068011/page-2",
+        "https://forum.purseblog.com/threads/hermes-rtw.920133/page-36",
+        "https://www.1stdibs.com/fashion/clothing/sweaters/hermes-black-100-cashmere-lambskin-degrade-shoulder-cardigan-m/id-v_18973972/"
+       ],
+       "scope_flag": "Reports concern Hermès cashmere sweaters in general, not this reference. Same fibre and garment type, so applied to both pieces, as for other houses' brand-general cashmere reviews; coats, shawls and blends excluded."
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Still no finishing or QC evidence: no owner, tailor or reviewer comments on seams, linking, ribbing or buttons for Hermès cashmere knits. The 4-vs-3 owner split could reflect mixed UK and Italy production, but that is a guess, so it is not scored.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "PurseForum: What's your unpopular Hermès opinion (pp. 426-427)",
+       "PurseForum: Can minimalism and Hermès go together (p. 2)",
+       "PurseForum: Hermès RTW (p. 36)",
+       "1stDibs resale listing (condition only, noted separately)"
+      ],
+      "source_urls": [
+       "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-426",
+       "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-427",
+       "https://forum.purseblog.com/threads/can-minimalism-and-hermes-go-together.1068011/page-2",
+       "https://forum.purseblog.com/threads/hermes-rtw.920133/page-36",
+       "https://www.1stdibs.com/fashion/clothing/sweaters/hermes-black-100-cashmere-lambskin-degrade-shoulder-cardigan-m/id-v_18973972/"
+      ],
+      "n": 7,
+      "n_scope": "brand-level Hermès cashmere sweater/knit owners; 0 owners name either scored reference",
+      "defect_mentions": {
+       "pilling": 1,
+       "wears_poorly_unspecified": 2,
+       "holes": 0,
+       "stretching": 0,
+       "shrinkage": 0
+      },
+      "defect_rates": {
+       "pilling": "1/7",
+       "wears_poorly_any": "3/7",
+       "holes": "0/7",
+       "stretching": "0/7",
+       "shrinkage": "0/7"
+      },
+      "long_term_positive": 2,
+      "long_term_negative": 0,
+      "notes": "Long-term positive = owners who gave a duration or 'many wears' (3-4 years; many wears). The negatives give no duration. Usernames and dates were not visible in fetched pages. Excluded: cashmere coat pilling (2 owners), shawl pilling, an owner of new Italy-made cashmere with no wear yet, a sale-stock pilling observation (unworn display stock, not owner wear). The resale cardigan (n=1, minor pilling) is a different style and is noted only."
+     },
+     "guidance": {
+      "weight_or_warmth": "Thick, warm crewneck (brand)",
+      "softness_itch": "Brand claims softness from long fibres (copy)",
+      "pilling": "Mixed owner reports (n=7, brand-level): 3 say Hermès cashmere wore worse than hoped or pilled; 4 say theirs held up, two after 3-4 years or many wears.",
+      "fit_notes": "Runs true to size (brand); relaxed, dropped-shoulder look in photos",
+      "care": "Store flat away from light and humidity; keep jewellery from snagging (brand); one long-term owner dry cleans and reports no problems (PurseForum)",
+      "alteration": null,
+      "repair": "Hermès lists a maintenance and repair service (scope for knitwear not stated)",
+      "where_to_try": "Hermès boutiques (store locator on hermes.com); Hermès sells ready-to-wear only through its own stores and site",
+      "returns": "hermes.com: free returns within 30 days",
+      "caveat": "Owners split on how Hermès cashmere wears (3 of 7 disappointed). Check the label: one owner credits UK-made pieces for wearing well, and Hermès now sells Italy-made cashmere too. ",
+      "sources": [
+       "https://www.hermes.com/us/en/product/cashmere-long-sleeve-sweater-H4H2601D1MV/",
+       "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-426",
+       "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-427",
+       "https://forum.purseblog.com/threads/can-minimalism-and-hermes-go-together.1068011/page-2",
+       "https://forum.purseblog.com/threads/hermes-rtw.920133/page-36"
+      ]
+     },
+     "sources": [
+      "https://www.hermes.com/us/en/product/cashmere-long-sleeve-sweater-H4H2601D1MV/",
+      "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-426",
+      "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-427",
+      "https://forum.purseblog.com/threads/can-minimalism-and-hermes-go-together.1068011/page-2",
+      "https://forum.purseblog.com/threads/hermes-rtw.920133/page-36",
+      "https://www.1stdibs.com/fashion/clothing/sweaters/hermes-black-100-cashmere-lambskin-degrade-shoulder-cardigan-m/id-v_18973972/",
+      "https://forum.purseblog.com/threads/loro-piana-cucinelli-hermes.1073331/",
+      "https://styleforum.net/threads/cashmere-sweater-hierarchy.218492/post-11190132",
+      "https://styleforum.net/threads/cashmere-sweater-hierarchy.218492/post-11706969",
+      "https://monocle.com/business/manufacturing/hawick-scotland-luxury-cashmere/"
+     ],
+     "evidenced_weight_pct": 85,
+     "quality_score_0_5": 3.21,
+     "evidence_flag": null,
+     "rankable": true,
+     "rule_flags": [
+      "Durability from brand-level owner reports (style not named); raw and n recorded, pipeline shrinks"
+     ]
+    },
+    {
+     "name": "Cashmere 'H Lift' long-sleeve sweater (H6H2602D1)",
+     "piece_no": 2,
+     "why_core": "The lowest-priced Fall-Winter 2026 cashmere crewneck, in three colours, in the same plain Scottish cashmere as piece 1. Seasonal (2026 code), so less permanent than piece 1.",
+     "price_usd": 1850,
+     "price_source": "https://www.hermes.com/us/en/product/cashmere-h-lift-long-sleeve-sweater-H6H2602D1MV/ (checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "100% cashmere ('plain Scottish cashmere')",
+      "fiber_detail": null,
+      "mill": null,
+      "made_in": "Great Britain",
+      "construction": "Crewneck; tone-on-tone 'H' motif in relief on the front; rib collar, cuffs and bottom.",
+      "garment_weight_g": null,
+      "weight_descriptor": null,
+      "ply": null,
+      "gauge": null,
+      "disclosure": 2,
+      "sources": [
+       "https://www.hermes.com/us/en/product/cashmere-h-lift-long-sleeve-sweater-H6H2602D1MV/"
+      ],
+      "mill_reported": {
+       "value": null,
+       "reported_unverified": "Forum claims only, none confirmed by Hermès: UK-made Hermès knitwear from Johnstons of Elgin (one PurseForum poster, one Styleforum poster); Italy-made knitwear from Umbria Verde, not exclusively (Styleforum); older Scottish-made pieces from Barrie, Ballantyne and John Laing (Styleforum). Monocle reports that Hawick firms white-label cashmere for houses including Hermès, without naming the mill. Hermès now sells cashmere made in both Great Britain and Italy (product pages; an owner reports a new Italy-made piece).",
+       "sources": [
+        "https://forum.purseblog.com/threads/loro-piana-cucinelli-hermes.1073331/",
+        "https://styleforum.net/threads/cashmere-sweater-hierarchy.218492/post-11190132",
+        "https://styleforum.net/threads/cashmere-sweater-hierarchy.218492/post-11706969",
+        "https://monocle.com/business/manufacturing/hawick-scotland-luxury-cashmere/",
+        "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-427"
+       ],
+       "note": "Disclosure only; never moves a score (2026-12-01 clarification)."
+      }
+     },
+     "criteria": {
+      "Fiber": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "100% cashmere, Scottish-made, grade undisclosed. Gate 3.5 (same basis as piece 1).",
+       "sources": [
+        "https://www.hermes.com/us/en/product/cashmere-h-lift-long-sleeve-sweater-H6H2602D1MV/"
+       ]
+      },
+      "Yarn and knit": {
+       "score": 3,
+       "basis": "brand copy + photo",
+       "evidence": "Plain jersey with a relief motif; no ply, gauge or linking published.",
+       "sources": [
+        "https://www.hermes.com/us/en/product/cashmere-h-lift-long-sleeve-sweater-H6H2602D1MV/"
+       ]
+      },
+      "Durability": {
+       "score": 3.0,
+       "basis": "anecdotal (owner reports, brand-level, style not named)",
+       "raw_score": 3.0,
+       "n": 7,
+       "evidence": "Brand-level owner reports on Hermès cashmere sweaters and knits; no owner names either scored style, so this is the closest evidence: Hermès plain cashmere sweaters in general. n=7 distinct owners across 4 PurseForum threads. Positive 4/7: one owns many cashmere pieces and says 3-4-year-old sweaters still look new (dry cleaned); one says 5-6 Hermès sweaters stay beautiful after many wears and credits UK making; one says boutique and sample-sale sweaters are fine (coats pilled; coats excluded); one says own knits are fine with careful handling. Negative 3/7: one says many of their Hermès cashmere pieces pilled and stopped buying; one says Hermès cashmere does not wear as well as hoped; one stopped buying Hermès cashmere and wool over wear. Wear-disappointment rate 3/7 (43%); explicit own-piece pilling 1/7 (14%). Typical rate for luxury cashmere not established in this file. One resale listing (1stDibs, Italy-made cashmere and lambskin cardigan) graded very good with minor pilling at back and sleeves (n=1, different style, noted only). Venue skew: three of the seven came from an 'unpopular Hermès opinion' thread. Excluded: cashmere coat pilling (2 reports), cashmere-silk shawl pilling, a 2008 blogger's general remark that Hermès cashmere pills less (not an owner report). Raw score 3.0 (mixed), n=7, recorded unshrunk; single-venue anecdotal sample under 20.",
+       "sources": [
+        "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-426",
+        "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-427",
+        "https://forum.purseblog.com/threads/can-minimalism-and-hermes-go-together.1068011/page-2",
+        "https://forum.purseblog.com/threads/hermes-rtw.920133/page-36",
+        "https://www.1stdibs.com/fashion/clothing/sweaters/hermes-black-100-cashmere-lambskin-degrade-shoulder-cardigan-m/id-v_18973972/"
+       ],
+       "scope_flag": "Reports concern Hermès cashmere sweaters in general, not this reference. Same fibre and garment type, so applied to both pieces, as for other houses' brand-general cashmere reviews; coats, shawls and blends excluded."
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Still no finishing or QC evidence: no owner, tailor or reviewer comments on seams, linking, ribbing or buttons for Hermès cashmere knits. The 4-vs-3 owner split could reflect mixed UK and Italy production, but that is a guess, so it is not scored.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "PurseForum: What's your unpopular Hermès opinion (pp. 426-427)",
+       "PurseForum: Can minimalism and Hermès go together (p. 2)",
+       "PurseForum: Hermès RTW (p. 36)",
+       "1stDibs resale listing (condition only, noted separately)"
+      ],
+      "source_urls": [
+       "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-426",
+       "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-427",
+       "https://forum.purseblog.com/threads/can-minimalism-and-hermes-go-together.1068011/page-2",
+       "https://forum.purseblog.com/threads/hermes-rtw.920133/page-36",
+       "https://www.1stdibs.com/fashion/clothing/sweaters/hermes-black-100-cashmere-lambskin-degrade-shoulder-cardigan-m/id-v_18973972/"
+      ],
+      "n": 7,
+      "n_scope": "brand-level Hermès cashmere sweater/knit owners; 0 owners name either scored reference",
+      "defect_mentions": {
+       "pilling": 1,
+       "wears_poorly_unspecified": 2,
+       "holes": 0,
+       "stretching": 0,
+       "shrinkage": 0
+      },
+      "defect_rates": {
+       "pilling": "1/7",
+       "wears_poorly_any": "3/7",
+       "holes": "0/7",
+       "stretching": "0/7",
+       "shrinkage": "0/7"
+      },
+      "long_term_positive": 2,
+      "long_term_negative": 0,
+      "notes": "Long-term positive = owners who gave a duration or 'many wears' (3-4 years; many wears). The negatives give no duration. Usernames and dates were not visible in fetched pages. Excluded: cashmere coat pilling (2 owners), shawl pilling, an owner of new Italy-made cashmere with no wear yet, a sale-stock pilling observation (unworn display stock, not owner wear). The resale cardigan (n=1, minor pilling) is a different style and is noted only."
+     },
+     "guidance": {
+      "weight_or_warmth": "Mid (photo); not stated",
+      "softness_itch": null,
+      "pilling": "Mixed owner reports (n=7, brand-level): 3 say Hermès cashmere wore worse than hoped or pilled; 4 say theirs held up, two after 3-4 years or many wears.",
+      "fit_notes": "Runs true to size (brand); close fit in photos",
+      "care": "Store flat away from light and humidity (brand); one long-term owner dry cleans and reports no problems (PurseForum)",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": "Hermès boutiques (store locator on hermes.com); Hermès sells ready-to-wear only through its own stores and site",
+      "returns": "hermes.com: free returns within 30 days",
+      "caveat": "Owners split on how Hermès cashmere wears (3 of 7 disappointed). Check the label: one owner credits UK-made pieces for wearing well, and Hermès now sells Italy-made cashmere too. Large tone-on-tone H on the chest: discreet in colour, but it is a logo.",
+      "sources": [
+       "https://www.hermes.com/us/en/product/cashmere-h-lift-long-sleeve-sweater-H6H2602D1MV/",
+       "https://www.hermes.com/us/en/search/?s=cashmere%20sweater",
+       "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-426",
+       "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-427",
+       "https://forum.purseblog.com/threads/can-minimalism-and-hermes-go-together.1068011/page-2",
+       "https://forum.purseblog.com/threads/hermes-rtw.920133/page-36"
+      ]
+     },
+     "sources": [
+      "https://www.hermes.com/us/en/product/cashmere-h-lift-long-sleeve-sweater-H6H2602D1MV/",
+      "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-426",
+      "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-427",
+      "https://forum.purseblog.com/threads/can-minimalism-and-hermes-go-together.1068011/page-2",
+      "https://forum.purseblog.com/threads/hermes-rtw.920133/page-36",
+      "https://www.1stdibs.com/fashion/clothing/sweaters/hermes-black-100-cashmere-lambskin-degrade-shoulder-cardigan-m/id-v_18973972/",
+      "https://forum.purseblog.com/threads/loro-piana-cucinelli-hermes.1073331/",
+      "https://styleforum.net/threads/cashmere-sweater-hierarchy.218492/post-11190132",
+      "https://styleforum.net/threads/cashmere-sweater-hierarchy.218492/post-11706969",
+      "https://monocle.com/business/manufacturing/hawick-scotland-luxury-cashmere/"
+     ],
+     "evidenced_weight_pct": 85,
+     "quality_score_0_5": 3.21,
+     "evidence_flag": null,
+     "rankable": true,
+     "rule_flags": [
+      "Durability from brand-level owner reports (style not named); raw and n recorded, pipeline shrinks"
+     ]
+    }
+   ],
+   "brand_quality_score_0_5": 3.21,
+   "piece_spread": 0.0,
+   "pieces_in_mean": 2,
+   "brand_quality_note": "Two Scottish-made 100% cashmere crewnecks. Fibre and knit still rest on brand copy (grade, ply and gauge unpublished). New: owner evidence on Hermès cashmere sweaters in general (n=7, PurseForum) is split, 4 held up (two over 3-4 years or many wears) and 3 disappointed by wear, one with explicit pilling. That is a mid result, not a defect pattern and not a specialist-level record. Finishing remains unevidenced. Mill unconfirmed (forum claims Johnstons of Elgin for UK pieces).",
+   "desirability": {
+    "resale_pct": 59,
+    "resale_source": "TRR Hermès women's sweaters, 13 listings showing est. retail, original asking vs est. retail, median 59% (range 15-95%; cashmere-only subset n=4 median about 65%); mixed fibres, checked 2026-12-01 while TRR ran 10-20% markdowns",
+    "resale_score": 5.9,
+    "demand_score": 5.5,
+    "insider_score": 8,
+    "fullprice_score": 8,
+    "staying_power": 6,
+    "since_year": null,
+    "taste_score": 8,
+    "tackiness_penalty": 0,
+    "evidence": {
+     "resale": {
+      "note": "Asking vs TRR est. retail on 13 knit listings: 46, 27, 73, 15 (Fair), 62, 78, 41, 38, 95 (with tags), 59, 86, 35, 71 percent. Median 59%. One plain cashmere crew sold at $405 (no est. retail shown). Category subset is knitwear of all fibres (n>=8), not cashmere only.",
+      "sources": [
+       "https://www.therealreal.com/designers/hermes/women/clothing/designer_sweaters",
+       "https://www.therealreal.com/products/women/clothing/knitwear/hermes-cashmere-crew-neck-sweater-t2ax2"
+      ]
+     },
+     "demand": {
+      "note": "Hermès ready-to-wear and accessories fell 2.0% in Q3 2026 and rose only 0.6% over nine months while leather goods grew about 11%; group +4.3% Q3. Knitwear is sold only in Hermès stores and site, so there is no luxury-retailer sell-through to measure. Brand pull is strong but the category itself is flat.",
+      "sources": [
+       "https://www.ideal-investisseur.fr/en/stock-news/hermes-growth-slowed-to-4-3-in-third-quarter-leather-goods-advance-by-10-8/27708.html"
+      ]
+     },
+     "insider": {
+      "note": "Named on Luxe Digital's quiet-luxury brand list (brand-level). Not a cashmere-specialist reference: 0 Hermès owner mentions in a PurseForum high-quality-cashmere thread where Loro Piana, Barrie and Extreme Cashmere came up. Scored below the cashmere specialists' 10.",
+      "sources": [
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+       "https://forum.purseblog.com/threads/recommendations-for-high-quality-cashmere.1060416/page-5"
+      ]
+     },
+     "fullprice": {
+      "note": "Not in The Outnet designer A-Z; not in the Woodbury Common suggested store list (partial directory, so not conclusive); no third-party retailer carries Hermès knitwear; hermes.com product pages at full price. Checked during Black Friday/Cyber Monday.",
+      "sources": [
+       "https://www.theoutnet.com/en-us/designers",
+       "https://www.premiumoutlets.com/outlet/woodbury-common/stores",
+       "https://www.hermes.com/us/en/product/cashmere-long-sleeve-sweater-H4H2601D1MV/"
+      ]
+     },
+     "staying_power": {
+      "note": "Piece 1 carries a 2024 season code and is still sold in FW26 (at least three seasons); launch year of the style not found. Most Hermès knits are seasonal.",
+      "sources": [
+       "https://www.hermes.com/us/en/product/cashmere-long-sleeve-sweater-H4H2601D1MV/",
+       "https://www.hermes.com/us/en/search/?s=cashmere%20sweater"
+      ]
+     },
+     "taste": {
+      "note": "Piece 1 has no visible branding beyond one metal button; piece 2 has a large tone-on-tone H motif; many seasonal knits carry house motifs (search results). Taste 8, no penalty.",
+      "sources": [
+       "https://www.hermes.com/us/en/product/cashmere-long-sleeve-sweater-H4H2601D1MV/",
+       "https://www.hermes.com/us/en/product/cashmere-h-lift-long-sleeve-sweater-H6H2602D1MV/",
+       "https://www.hermes.com/us/en/search/?s=cashmere%20sweater"
+      ]
+     }
+    },
+    "confidence": "medium (resale and demand evidenced; insider brand-level only; full-price partly verified)",
+    "notes": "Measured fresh per rubric_v3 (weights resale 20, demand 25, insider 20, full-price 15, staying 10, taste 10). Full-price check fell in the holiday sale period.",
+    "score_v3": 6.75
+   },
+   "red_team": "No grade, ply, gauge or wear data published. The owner sample is small (7), comes from one forum, partly from a thread inviting complaints, and names no specific style. Hermès makes cashmere in both Britain and Italy, so owner reports may mix two supply chains. Not a consensus cashmere specialist.",
+   "positive_evidence": [
+    "Made in Great Britain, 100% cashmere",
+    "Strong resale (median 59% of est. retail across knitwear)",
+    "No outlet or off-price presence found",
+    "Long-term owners report Hermès cashmere sweaters still looking new after 3-4 years, or after many wears (PurseForum, 2 owners)",
+    "Forum posters say UK-made Hermès knitwear comes from Johnstons of Elgin (unconfirmed)"
+   ],
+   "confidence": "low (owner n=7, brand-level, one forum; fibre and knit from brand copy; finishing unevidenced)",
+   "status": "ranked",
+   "evidence_followup": {
+    "date": "2026-12-01",
+    "websearch_calls": 14,
+    "searched": "PurseForum Hermès and cashmere threads (unpopular opinion, Hermès RTW pp. 20/30/35/36/37, minimalism, LP/BC/Hermès, where-do-you-get-your-cashmere pp. 3-5, cashmere silk care tags), Styleforum cashmere hierarchy, TheRealReal listing grid, 1stDibs, Vestiaire, Monocle, editor and blog searches.",
+    "not_reachable": "TheRealReal product pages (blocked), PurseForum 'Hermès cashmere coat wear & tear', 'Best quality cashmere sweaters', Hermès RTW p. 1 and p. 10 (site errors), Permanent Style pilling article (site error). Vestiaire search returned no items. No editor wear test or tailor commentary on Hermès cashmere knitwear was found.",
+    "trr_grid": "TRR Hermès sweater grid (119 shown of 775) shows no condition grades on the grid, so it adds no wear data."
+   }
+  }
+ ]
+}

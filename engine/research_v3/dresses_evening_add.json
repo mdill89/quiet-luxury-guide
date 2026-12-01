@@ -1,0 +1,1671 @@
+{
+ "category": "dresses_evening",
+ "job": "dresses_evening_add",
+ "checked_date": "2026-12-01",
+ "method_notes": [
+  "Weights: Fabric 20, Cut and drape 30 (required), Construction 25, Durability 10, Finishing and consistency 15. quality_score_0_5 = weighted mean of evidenced criteria; evidenced_weight_pct = share of weight scored.",
+  "Raw scores with n recorded; no pre-shrinkage. Complaints as rates with n, only against the piece concerned. Mill disclosure never moves a score.",
+  "Cut and drape scored only with retailer fit data (RTR fit votes, Mytheresa/Nordstrom fit notes) or 2+ owner/editor observations. A single retailer 'true to size' note with no owner data is scored no higher than 3.0. Brand copy alone caps construction at 3.5.",
+  "RTR evidence for Monique Lhuillier is the ML diffusion line, flagged per piece. Neiman Marcus blocked the browser (bot page); not bypassed.",
+  "Full-price checks fell in the Black Friday/Cyber Monday window (2026-12-01).",
+  "Founding years marked 'general knowledge' were not verified this pass."
+ ],
+ "brands": [
+  {
+   "brand": "Monique Lhuillier",
+   "pieces": [
+    {
+     "name": "Black Lace Tower Gown (ML Monique Lhuillier diffusion line; long-sleeve illusion lace column)",
+     "why_core": "The house's long-sleeve lace column is the sleeved Lhuillier evening shape this buyer would shortlist; this ML version is the most-reviewed sleeved Lhuillier gown on RTR (193 reviews) and comes in two lengths. It is the diffusion line, not the main collection: read it as evidence of the house's pattern-making, not of main-line fabric.",
+     "price_usd": null,
+     "price_source": "Retail price not shown on RTR page (checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "100% polyester lace",
+      "lining": "Partially lined (RTR); purple/blue underlay noted by 5 of 40 reviewers; one reviewer called the lining silk (unverified)",
+      "boning": "not stated",
+      "closure": "Hidden back zip with hook and eye",
+      "made_in": "Imported (country not given)",
+      "sleeves": "Long illusion-lace sleeves",
+      "length": "Regular 58 in (5'2\"-5'6\"), Long 61 in (5'7\"-5'11\") shoulder to hem",
+      "sizes": "0-12 and 14W-20W",
+      "mill": null,
+      "disclosure": 1,
+      "sources": [
+       "https://www.renttherunway.com/pdp/items/MNL169"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec + rental reviews (n=40)",
+       "evidence": "Polyester lace, no stretch (4/40 say no give). Reviewers mostly find it substantial and well lined (3-4/40 praise lining), 1/40 itchy sleeves. Lace catches heels and shoes (5/40). Synthetic lace caps it at a mid score.",
+       "sources": [
+        "https://www.renttherunway.com/pdp/items/MNL169",
+        "https://www.renttherunway.com/product_reviews/MNL169"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "RTR fit votes n=126 + 40 reviews",
+       "evidence": "Fit votes: 75 true to size, 35 small, 16 large (60% TTS); runs small more often than large. Bodice fitted at waist and hip, bust roomy (3/40 loose at chest). Sleeves tight for 5/40. Length: 5/40 too long, 3/40 too short, right with 3-3.5 in heels for most. Comfort mostly praised; 3/40 negative.",
+       "sources": [
+        "https://www.renttherunway.com/pdp/items/MNL169",
+        "https://www.renttherunway.com/product_reviews/MNL169"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec + reviews",
+       "evidence": "Back zip with hook and eye; 3/40 found it hard to close and none said they zipped it alone. Partial lining. No boning or seam detail published.",
+       "sources": [
+        "https://www.renttherunway.com/pdp/items/MNL169",
+        "https://www.renttherunway.com/product_reviews/MNL169"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Rental reviews are single-evening wears; no long-term reports. Lace snag risk noted (5/40).",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "RTR reviews n=40",
+       "evidence": "0/40 reported holes, tears or failed seams on a heavily rented gown; snagging from heels is a wear risk rather than a finishing fault.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/MNL169"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR MNL169 fit votes (126 tagged of 193)",
+       "40 written reviews read"
+      ],
+      "n": 40,
+      "fit_votes": {
+       "small": 35,
+       "true": 75,
+       "large": 16
+      },
+      "defect_mentions": {
+       "lace catches heels/snags": "5/40",
+       "zip hard to close": "3/40",
+       "sleeves tight or itchy": "5/40",
+       "too long": "5/40",
+       "too short": "3/40",
+       "holes or tears": "0/40"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Mostly true to size, but when it misses it runs small (35 small vs 16 large votes). No stretch: size for hips and upper arms. Bust has room.",
+      "sleeve_and_length_options": "Long sheer lace sleeves. Two lengths (58 in and 61 in).",
+      "closure": "Back zip with hook and eye: plan on help; 3 of 40 renters struggled to close it.",
+      "undergarments": "RTR suggests a NuBra or no bra (illusion back).",
+      "care": "Dry clean (rental; label care not shown).",
+      "weight_or_warmth": "Warm (2/40), suits winter events.",
+      "alteration": "Lace hem can be shortened along the motif by a specialist; sleeves can be taken in. Letting out not evidenced.",
+      "packability": "Lace with underlay travels better than faille; hang on arrival. Untested.",
+      "where_to_try": "RTR rents it; Monique Lhuillier boutiques and trunk shows (Moda Operandi runs trunkshows) for main line. US store stock not verified.",
+      "returns": "Not checked for purchase; RTR rental.",
+      "caveat": "Pretty and sleeved, but this is the polyester diffusion line, and the lace hem catches stiletto heels."
+     },
+     "sources": [
+      "https://www.renttherunway.com/pdp/items/MNL169",
+      "https://www.renttherunway.com/product_reviews/MNL169"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 3.25,
+     "evidence_flag": null
+    },
+    {
+     "name": "Silver Mikado Gown (ML Monique Lhuillier; strapless boned ball gown with pockets)",
+     "why_core": "The structured mikado ball skirt with a boned bodice and pockets is the Lhuillier signature in its most-rented form (122 reviews). Strapless, so a poor match for this buyer without a wrap; included because it shows how the house builds structure.",
+     "price_usd": null,
+     "price_source": "Retail price not shown",
+     "spec_sheet": {
+      "composition": "Mikado (fibre not shown on page read)",
+      "lining": "Lined (reviews)",
+      "boning": "Boned corset bodice (reviews)",
+      "closure": "Back zip (reviews)",
+      "made_in": null,
+      "sleeves": "Strapless",
+      "length": "Floor, regular and long",
+      "mill": null,
+      "disclosure": 0,
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/MNL121"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "rental reviews (n=40)",
+       "evidence": "About 8/40 comment on fabric, mostly positive (thick, soft, elegant); 2/40 note it is heavy. Fibre content not read, so not higher.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/MNL121"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "RTR fit votes n=66 + 40 reviews",
+       "evidence": "42 TTS, 22 small, 2 large (64% TTS). Bodice snug or tight in ~17/40; ~7/40 pinching or soreness by the end of the night; ~11/40 advise sizing up. Length too long for ~8/40.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/MNL121"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "reviews",
+       "evidence": "Boned corset holds the strapless bodice up (praised repeatedly); hidden pockets (~13/40). Zip hard past seams for 5/40. One lining rip at pocket and slit (1/40).",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/MNL121"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Single-evening rentals only.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "RTR reviews n=40",
+       "evidence": "2/40 defects (one lining rip, one unit too damaged to ship and replaced): about 5% on a heavily rented gown.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/MNL121"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR MNL121 (122 reviews; 66 fit-tagged)",
+       "40 written reviews read"
+      ],
+      "n": 40,
+      "fit_votes": {
+       "small": 22,
+       "true": 42,
+       "large": 2
+      },
+      "defect_mentions": {
+       "bodice tight": "~17/40",
+       "discomfort over a long evening": "~7/40",
+       "zip difficulty": "5/40",
+       "too long": "~8/40",
+       "lining rip": "1/40"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs small in the bodice: size up for ribcage and bust. Boning can dig in when seated.",
+      "sleeve_and_length_options": "Strapless only; regular and long lengths.",
+      "closure": "Back zip; 5 of 40 found it hard; needs a second pair of hands.",
+      "undergarments": "None needed for most (corset); low back on some.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Heavy, warm skirt.",
+      "alteration": "Corset bodice alterations are specialist work; hem of a full mikado skirt is costly.",
+      "packability": "Poor: full structured skirt needs a garment bag and space.",
+      "where_to_try": "RTR rents it.",
+      "returns": "Not checked for purchase.",
+      "caveat": "A structured ball gown that photographs beautifully but squeezes at the ribs; no sleeves."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/MNL121"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 3.33,
+     "evidence_flag": null
+    },
+    {
+     "name": "Chantilly Lace Long-Sleeve Gown (main Monique Lhuillier collection)",
+     "why_core": "Main-line long-sleeve lace gown, made in USA, sold through Moda Operandi trunkshow: the price level and make the buyer actually pays for at Bergdorf or a trunk show.",
+     "price_usd": 6795,
+     "price_source": "https://www.modaoperandi.com/women/p/monique-lhuillier/chantilly-lace-long-sleeve-gown/767144 (full price; trunkshow expired, sold out, checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "Self 100% nylon (lace)",
+      "lining": "not listed",
+      "boning": "not listed",
+      "closure": "not listed",
+      "made_in": "USA",
+      "sleeves": "Sheer long sleeves",
+      "length": "Floor, deep V and high leg slit",
+      "mill": null,
+      "disclosure": 1,
+      "sources": [
+       "https://www.modaoperandi.com/women/p/monique-lhuillier/chantilly-lace-long-sleeve-gown/767144"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Nylon Chantilly-type lace; lining not stated. Spec only.",
+       "sources": [
+        "https://www.modaoperandi.com/women/p/monique-lhuillier/chantilly-lace-long-sleeve-gown/767144"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "No fit data for main-line gowns found; RTR stocks the ML diffusion line.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not disclosed beyond made in USA.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Brand size chart 0-18 (size 0: 32.5/24/35 in; size 18: 44.5/36/47 in). No fit notes.",
+      "sleeve_and_length_options": "Long sheer sleeves; floor length; high slit.",
+      "closure": null,
+      "undergarments": "Deep V: likely needs tape or a plunge bra (inference, not stated).",
+      "care": "Dry clean only (Moda).",
+      "alteration": null,
+      "packability": null,
+      "where_to_try": "Moda Operandi trunkshows (deposit model); Monique Lhuillier boutiques.",
+      "returns": "Moda: full-price orders placed Nov 24 to Dec 23, 2026 returnable until Jan 15, 2027; trunkshow terms not read.",
+      "caveat": "Made in USA at main-line prices, but the high slit and deep V suit a younger wearer; ask for the sleeved, higher-neck versions at a trunk show."
+     },
+     "sources": [
+      "https://www.modaoperandi.com/women/p/monique-lhuillier/chantilly-lace-long-sleeve-gown/767144"
+     ],
+     "evidenced_weight_pct": 20,
+     "quality_score_0_5": 3.0,
+     "evidence_flag": "under 50% of quality weight evidenced"
+    }
+   ],
+   "brand_quality_note": "Evidence splits by line. The rented gowns (193 and 122 reviews) are the ML diffusion line: well patterned, few finishing faults (0/40 and 2/40), but polyester lace and tight boned bodices; they run small, not large. Main-line gowns are made in USA at $6,000 to $8,000 but have no fit or owner data in this pass. Buy main line in person at a trunk show; treat the ML line as a separate, cheaper product.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 7,
+    "insider_score": 8,
+    "fullprice_score": 7,
+    "staying_power": 8,
+    "since_year": 1996,
+    "taste_score": 8,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Main line sold via Moda Operandi trunkshows and pre-order (10 of 23 listed gowns at $3,995 to $7,995, several 'only 1-3 left'); ML line heavily rented on RTR (122-193 reviews per gown).",
+      "sources": [
+       "https://www.modaoperandi.com/women/p/monique-lhuillier/crepe-back-satin-dolman-sleeved-gown/374893",
+       "https://www.renttherunway.com/pdp/items/MNL169",
+       "https://www.renttherunway.com/product_reviews/MNL121"
+      ]
+     },
+     "insider": {
+      "note": "Established Los Angeles bridal and red-carpet evening house; reputation, not measured this pass.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Moda Operandi Lhuillier listing on 2026-12-01 (holiday sale window): no markdowns shown on the 10 gowns visible. Brand site and department-store sale depth not checked; ML gowns appear on RTR clearance (one owner bought on clearance).",
+      "sources": [
+       "https://www.modaoperandi.com/women/p/monique-lhuillier/crepe-back-satin-dolman-sleeved-gown/374893",
+       "https://www.renttherunway.com/product_reviews/MNL122"
+      ]
+     },
+     "staying_power": {
+      "note": "Founded 1996 (general knowledge, not verified this pass); long-sleeve lace and mikado ball gowns recur.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos; romantic and occasionally sexy (slits, open backs); main line reads polished.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 7.5
+   },
+   "red_team": "Almost all fit and finishing evidence is from the ML diffusion line, which a Bergdorf-level buyer may never see; main-line quality is inferred from price and made-in-USA only. RTR reviewers skew 25-50 years old. Strapless and open-back styles dominate the rentals; sleeved options exist but are fewer.",
+   "positive_evidence": [
+    "Lace Tower: 0/40 holes or tears; two lengths; sleeved",
+    "Mikado gown: boned bodice that stays up, pockets praised by ~13/40",
+    "Main line made in USA (Moda)"
+   ],
+   "confidence": "medium",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.29,
+   "piece_spread": 0.08,
+   "pieces_in_brand_mean": [
+    "Black Lace Tower Gown (ML Monique Lhuillier diffusion line; long-sleeve illusion lace column)",
+    "Silver Mikado Gown (ML Monique Lhuillier; strapless boned ball gown with pockets)"
+   ]
+  },
+  {
+   "brand": "Naeem Khan",
+   "pieces": [
+    {
+     "name": "Pearl-Embellished Crepe Gown (long-sleeve column)",
+     "why_core": "Long-sleeve embellished crepe column is the Naeem Khan look a mother-of-the-bride or gala buyer buys; made in USA. Moda currently lists several siblings (Crystal Embellished Crepe Long Sleeve Midi, Crepe Floral Applique Long Sleeve Column).",
+     "price_usd": 4995,
+     "price_source": "https://www.modaoperandi.com/women/p/naeem-khan/pearl-embellished-crepe-gown/657219 (full price, sold out, checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "100% polyester (crepe)",
+      "lining": "Fully lined",
+      "boning": "not stated",
+      "closure": "Concealed back zip",
+      "made_in": "USA",
+      "sleeves": "Long",
+      "length": "Maxi",
+      "mill": null,
+      "disclosure": 1,
+      "sources": [
+       "https://www.modaoperandi.com/women/p/naeem-khan/pearl-embellished-crepe-gown/657219"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "100% polyester crepe at $4,995: the value is in the hand embellishment, not the cloth.",
+       "sources": [
+        "https://www.modaoperandi.com/women/p/naeem-khan/pearl-embellished-crepe-gown/657219"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only a sample-size note; no fit bar or owner reports for this or the long-sleeve siblings.",
+       "sources": []
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec (copy cap 3.5)",
+       "evidence": "Fully lined, concealed back zip, made in USA. No seam or embellishment-anchoring detail.",
+       "sources": [
+        "https://www.modaoperandi.com/women/p/naeem-khan/pearl-embellished-crepe-gown/657219"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "No fit note beyond sample size 2.",
+      "sleeve_and_length_options": "Long sleeves, maxi; long-sleeve midi siblings exist.",
+      "closure": "Back zip: needs help.",
+      "undergarments": null,
+      "care": "Not listed; embellished: specialist dry clean.",
+      "weight_or_warmth": null,
+      "alteration": "Embellished crepe: hem and seams must be re-beaded at the cut; specialist work.",
+      "packability": null,
+      "where_to_try": "Moda Operandi; Naeem Khan NYC showroom and department-store trunk shows (not verified this pass).",
+      "returns": "Moda: full-price orders Nov 24 to Dec 23, 2026 returnable until Jan 15, 2027.",
+      "caveat": "Polyester crepe under the pearls; you are buying the hand embroidery."
+     },
+     "sources": [
+      "https://www.modaoperandi.com/women/p/naeem-khan/pearl-embellished-crepe-gown/657219"
+     ],
+     "evidenced_weight_pct": 45,
+     "quality_score_0_5": 2.78,
+     "evidence_flag": "under 50% of quality weight evidenced"
+    },
+    {
+     "name": "Black Caviar Dress (beaded cocktail dress with feather hem)",
+     "why_core": "Most-reviewed Naeem Khan on RTR (38 reviews): shows how the house's heavy hand beading wears for an evening. Knee-length and open-backed, so a weak match for this buyer's sleeved, long preference.",
+     "price_usd": null,
+     "price_source": "Retail price not shown",
+     "spec_sheet": {
+      "composition": "Beaded, feather trim (fibre not read)",
+      "lining": "not stated",
+      "boning": "not stated",
+      "closure": "not read",
+      "made_in": null,
+      "sleeves": "Sleeveless, open back",
+      "length": "Cocktail",
+      "mill": null,
+      "disclosure": 0,
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/NMK1"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "rental reviews (n=38)",
+       "evidence": "Beading is heavy (~9/38) but reviewers mostly call the quality worth the weight; feathers shed a little (5/38).",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/NMK1"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "RTR fit votes n=18 + 38 reviews",
+       "evidence": "12 TTS, 6 large, 0 small; written reviews often say size down or loose at the waist (~5/38). Comfortable for dancing per most reviewers. Large-bust wearers found the open back unsupportive (~10/38 discuss bra issues).",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/NMK1"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction details not described.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Single-evening rentals; feather shedding 5/38.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "RTR reviews n=38",
+       "evidence": "No seam or bead failures reported; feather shedding 5/38 is minor.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/NMK1"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR NMK1"
+      ],
+      "n": 38,
+      "fit_votes": {
+       "small": 0,
+       "true": 12,
+       "large": 6
+      },
+      "defect_mentions": {
+       "heavy": "~9/38",
+       "feather shedding": "5/38",
+       "bra/support issues": "~10/38"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs large; many renters size down.",
+      "sleeve_and_length_options": "Sleeveless, cocktail length.",
+      "closure": null,
+      "undergarments": "Open back: NuBra or none.",
+      "care": "Specialist dry clean (beads and feathers).",
+      "weight_or_warmth": "Heavy from beading.",
+      "alteration": "Beaded: difficult.",
+      "packability": "Beading resists creasing but is heavy; pack flat.",
+      "where_to_try": "RTR rents it.",
+      "returns": null,
+      "caveat": "Glamorous and well made, but heavy, short and backless: not her dress."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/NMK1"
+     ],
+     "evidenced_weight_pct": 65,
+     "quality_score_0_5": 3.5,
+     "evidence_flag": null
+    },
+    {
+     "name": "Red Shimmering Jazz Dress (beaded cocktail dress with slit)",
+     "why_core": "Second most-reviewed Naeem Khan on RTR; a beaded sheath showing how the house's embellishment holds up across rentals.",
+     "price_usd": null,
+     "price_source": "Retail price not shown",
+     "spec_sheet": {
+      "composition": "Beaded (fibre not read)",
+      "lining": "Nude lining (reviews)",
+      "boning": "not stated",
+      "closure": "not read",
+      "made_in": null,
+      "sleeves": "Not stated (shoulder straps noted)",
+      "length": "Above knee with slit",
+      "mill": null,
+      "disclosure": 0,
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/NMK11"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "rental reviews (n=13)",
+       "evidence": "Heavy beading (7/13) but manageable; one unit had lost beads and looked worn (1/13). Thin sample.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/NMK11"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "RTR fit votes n=10 + 13 reviews",
+       "evidence": "7 TTS, 3 large, 0 small. Comfort praised 5/13; shoulder dug in or slipped 2/13. Thin sample.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/NMK11"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "reviews",
+       "evidence": "Nude lining rides up when moving (2/13); one found nude panels nearly transparent.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/NMK11"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.0,
+       "basis": "RTR reviews n=13",
+       "evidence": "Bead loss 1/13 (about 8%), n small.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/NMK11"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR NMK11"
+      ],
+      "n": 13,
+      "fit_votes": {
+       "small": 0,
+       "true": 7,
+       "large": 3
+      },
+      "defect_mentions": {
+       "heavy": "7/13",
+       "beads lost": "1/13",
+       "lining rides up": "2/13"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Sibling NMK19 sequin sheath (n=15): 7/15 found it boxy or too large, 4/6 negative on shoulder pads; kept as a separate note, not scored."
+     },
+     "guidance": {
+      "fit_notes": "True to size to slightly large.",
+      "sleeve_and_length_options": "Short, slit.",
+      "closure": null,
+      "undergarments": null,
+      "care": "Specialist dry clean.",
+      "weight_or_warmth": "Heavy.",
+      "alteration": "Beaded: difficult.",
+      "packability": null,
+      "where_to_try": "RTR.",
+      "returns": null,
+      "caveat": "Short and heavy; the nude lining can shift."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/NMK11",
+      "https://www.renttherunway.com/product_reviews/NMK19"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 3.17,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Naeem Khan's value is hand embellishment on fairly ordinary base cloth (the long-sleeve crepe gown is 100% polyester at $4,995). Rental evidence on beaded cocktail dresses is good on fit (runs large, not small) and finishing (few bead failures), but the RTR stock is short and backless. No fit data was found for the long-sleeve gowns that suit this buyer.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 7,
+    "fullprice_score": 3,
+    "staying_power": 7,
+    "since_year": 2003,
+    "taste_score": 7,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Stocked by Moda Operandi; heavily rented on RTR. Department-store sell-through not measured.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Known New York evening house with First Lady and red-carpet dressing (general knowledge, not verified this pass).",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Moda Operandi Naeem Khan listing on 2026-12-01 (holiday sale window): 7 of 8 items 40% off, one 75% off, most with 1-2 left. Weak discipline even allowing for the holiday window.",
+      "sources": [
+       "https://www.modaoperandi.com/women/p/naeem-khan/metallic-lace-gown/463785"
+      ]
+     },
+     "staying_power": {
+      "note": "Label founded around 2003 (general knowledge, not verified).",
+      "sources": []
+     },
+     "taste": {
+      "note": "Ornate by design (beads, sequins, feathers); long-sleeve crepe versions read elegant, the cocktail pieces can read showy.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 5.94
+   },
+   "red_team": "Scored pieces are short, backless cocktail dresses because that is what RTR stocks; the sleeved maxi gowns a 70-year-old would buy have spec only. Price is driven by embroidery labour, which we cannot assess from reviews. Holiday-window markdowns may overstate weak full-price discipline.",
+   "positive_evidence": [
+    "Caviar: no seam or bead failures in 38 rentals",
+    "Runs large, never small, in 28 fit votes",
+    "Made in USA (Moda spec)"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.33,
+   "piece_spread": 0.33,
+   "pieces_in_brand_mean": [
+    "Black Caviar Dress (beaded cocktail dress with feather hem)",
+    "Red Shimmering Jazz Dress (beaded cocktail dress with slit)"
+   ]
+  },
+  {
+   "brand": "Elie Saab",
+   "pieces": [
+    {
+     "name": "Embellished crêpe gown with extra-long draped sleeves",
+     "why_core": "Saab's signature for a covered-up buyer: a fluid crêpe column with long cape-like sleeves (the cape and sleeve column recurs; NAP also lists cape-effect georgette gowns).",
+     "price_usd": null,
+     "price_source": "https://www.mytheresa.com/me/en/women/elie-saab-embellished-crepe-gown-red-p00819590 (EUR 2,899 full, EUR 2,029 at 30% off; no USD price on page; checked 2026-12-01)",
+     "spec_sheet": {
+      "composition": "47% acetate, 50% viscose, 3% elastane",
+      "lining": "100% polyester",
+      "boning": "not stated",
+      "closure": "Back zip",
+      "made_in": "Italy",
+      "sleeves": "Extra-long, wide, draped",
+      "length": "Floor; slit 126 cm / 49.5 in",
+      "mill": null,
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/me/en/women/elie-saab-embellished-crepe-gown-red-p00819590"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "Acetate-viscose crêpe with polyester lining: drapes well but no silk at roughly EUR 2,900.",
+       "sources": [
+        "https://www.mytheresa.com/me/en/women/elie-saab-embellished-crepe-gown-red-p00819590"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, cinched waist; model 5'10\" in FR 36. No owner or editor reports.",
+       "sources": [
+        "https://www.mytheresa.com/me/en/women/elie-saab-embellished-crepe-gown-red-p00819590"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec (copy cap 3.5)",
+       "evidence": "Lined, back zip, made in Italy; no inner detail.",
+       "sources": [
+        "https://www.mytheresa.com/me/en/women/elie-saab-embellished-crepe-gown-red-p00819590"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size (Mytheresa); French sizing (FR 36 is about US 4).",
+      "sleeve_and_length_options": "Long draped sleeves; floor length with a high slit (49.5 in).",
+      "closure": "Back zip: needs help.",
+      "undergarments": null,
+      "care": "Dry clean only.",
+      "weight_or_warmth": null,
+      "alteration": "Plain crêpe hem can be shortened; long sleeves can be shortened.",
+      "packability": "Viscose crêpe creases less than faille; untested.",
+      "where_to_try": "Elie Saab boutique and US department stores (not verified this pass); Mytheresa online.",
+      "returns": "Mytheresa return terms not read.",
+      "caveat": "The long sleeves are elegant but the slit is very high; check where it falls."
+     },
+     "sources": [
+      "https://www.mytheresa.com/me/en/women/elie-saab-embellished-crepe-gown-red-p00819590"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 2.87,
+     "evidence_flag": null
+    },
+    {
+     "name": "Caped cady gown (silk-blend, boned)",
+     "why_core": "Cape-neck column in silk-blend cady with a silk lining and boning: the house's sculpted-but-covered evening shape, made in its Beirut atelier.",
+     "price_usd": null,
+     "price_source": "https://www.mytheresa.com/me/en/women/elie-saab-caped-cady-gown-burgundy-p01061107 (EUR 2,685; no USD price on page)",
+     "spec_sheet": {
+      "composition": "38% silk, 33% viscose, 27% acetate, 2% elastane",
+      "lining": "100% silk",
+      "boning": "Yes",
+      "closure": "Concealed back zip plus hook and eye",
+      "made_in": "Lebanon",
+      "sleeves": "Cape neckline knotted at chest; sleeves not specified",
+      "length": "not stated",
+      "mill": null,
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/me/en/women/elie-saab-caped-cady-gown-burgundy-p01061107"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Silk-blend cady, silk lining. Slight stretch.",
+       "sources": [
+        "https://www.mytheresa.com/me/en/women/elie-saab-caped-cady-gown-burgundy-p01061107"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: true to size, fitted with a loose outer cape layer; model 5'10\" in FR 36. No owner data.",
+       "sources": [
+        "https://www.mytheresa.com/me/en/women/elie-saab-caped-cady-gown-burgundy-p01061107"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec (copy cap 3.5)",
+       "evidence": "Boned, silk lined, concealed zip with hook and eye.",
+       "sources": [
+        "https://www.mytheresa.com/me/en/women/elie-saab-caped-cady-gown-burgundy-p01061107"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size; fitted underlayer.",
+      "sleeve_and_length_options": "Cape layer covers upper arms; not a true sleeve.",
+      "closure": "Back zip and hook: needs help.",
+      "undergarments": "Boned: may not need a bra (inference).",
+      "care": "Dry clean.",
+      "weight_or_warmth": null,
+      "alteration": "Boned bodice: specialist.",
+      "packability": null,
+      "where_to_try": "Mytheresa online; Elie Saab boutiques.",
+      "returns": null,
+      "caveat": "Cape gives arm cover without a sleeve, but check that it moves with you when seated."
+     },
+     "sources": [
+      "https://www.mytheresa.com/me/en/women/elie-saab-caped-cady-gown-burgundy-p01061107"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.3,
+     "evidence_flag": null
+    },
+    {
+     "name": "Belted velvet gown (strapless, internal corset)",
+     "why_core": "Velvet evening column with internal corset and pockets: a recurring Saab winter shape; strapless, so it needs a wrap for this buyer.",
+     "price_usd": null,
+     "price_source": "https://www.mytheresa.com/mo/en/women/elie-saab-belted-velvet-gown-black-p01103882 (EUR 3,150 full, EUR 1,890 at 40% off)",
+     "spec_sheet": {
+      "composition": "40% silk, 30% ramie, 30% polyamide",
+      "lining": "100% silk",
+      "boning": "Internal boned corset",
+      "closure": "Concealed back zip",
+      "made_in": "Lebanon",
+      "sleeves": "Strapless",
+      "length": "not stated",
+      "mill": null,
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/mo/en/women/elie-saab-belted-velvet-gown-black-p01103882"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Silk-ramie-polyamide velvet, silk lining.",
+       "sources": [
+        "https://www.mytheresa.com/mo/en/women/elie-saab-belted-velvet-gown-black-p01103882"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Mytheresa: fits large, size down; non-stretch; fitted bodice, loose skirt.",
+       "sources": [
+        "https://www.mytheresa.com/mo/en/women/elie-saab-belted-velvet-gown-black-p01103882"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec (copy cap 3.5)",
+       "evidence": "Internal corset, silk lining, side slit pockets, detachable belt.",
+       "sources": [
+        "https://www.mytheresa.com/mo/en/women/elie-saab-belted-velvet-gown-black-p01103882"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs large: one size down (Mytheresa).",
+      "sleeve_and_length_options": "Strapless.",
+      "closure": "Back zip.",
+      "undergarments": "Corset built in.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Velvet: warm.",
+      "alteration": "Velvet shows needle marks: letting out risky.",
+      "packability": "Velvet crushes; travel hanging.",
+      "where_to_try": "Mytheresa online.",
+      "returns": null,
+      "caveat": "Strapless; needs a jacket or stole."
+     },
+     "sources": [
+      "https://www.mytheresa.com/mo/en/women/elie-saab-belted-velvet-gown-black-p01103882"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.3,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Spec-level only. Cloth varies by piece: the most covered-up style is acetate-viscose with a polyester lining, while the cady and velvet gowns are silk blends with silk linings and boning. Made in Lebanon or Italy. Fit notes come from Mytheresa alone (true to size, velvet runs large); no owner or rental reports were found.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 7,
+    "fullprice_score": 4,
+    "staying_power": 7,
+    "since_year": 1982,
+    "taste_score": 6,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Stocked by Mytheresa and Net-a-Porter; luxury demand not measured.",
+      "sources": [
+       "https://www.mytheresa.com/me/en/women/elie-saab-embellished-crepe-gown-red-p00819590",
+       "https://www.net-a-porter.com/en-es/shop/product/elie-saab/clothing/gowns/cape-effect-gathered-silk-georgette-gown/46376663162918867"
+      ]
+     },
+     "insider": {
+      "note": "Beirut couture and red-carpet house (general knowledge, not verified).",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Mytheresa 2026-12-01 (holiday sale window): two of three gowns read were 30% and 40% off.",
+      "sources": [
+       "https://www.mytheresa.com/me/en/women/elie-saab-embellished-crepe-gown-red-p00819590",
+       "https://www.mytheresa.com/mo/en/women/elie-saab-belted-velvet-gown-black-p01103882"
+      ]
+     },
+     "staying_power": {
+      "note": "House founded 1982 (general knowledge, not verified); caped and sleeve-cape gowns recur.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Embellishment and sheer panels can read showy; the plain crêpe and cady gowns are restrained.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 6.0
+   },
+   "red_team": "No RTR or owner evidence found (one RTR search returned no Elie Saab listings); every score rests on spec and one retailer's fit note. The most covered-up gown uses the cheapest cloth. Markdowns observed during holiday sales.",
+   "positive_evidence": [
+    "Silk linings and boning on the cady and velvet gowns",
+    "Covered sleeve and cape options exist"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.16,
+   "piece_spread": 0.43,
+   "pieces_in_brand_mean": [
+    "Embellished crêpe gown with extra-long draped sleeves",
+    "Caped cady gown (silk-blend, boned)",
+    "Belted velvet gown (strapless, internal corset)"
+   ]
+  },
+  {
+   "brand": "Giorgio Armani",
+   "pieces": [
+    {
+     "name": "Double silk satin gown, cap sleeve (column)",
+     "why_core": "Armani's evening core is the plain silk column in a soft neutral or midnight; the cap-sleeve and high-neck double silk satin gowns recur at Neiman Marcus and Bergdorf at the lowest Armani gown price.",
+     "price_usd": 2995,
+     "price_source": "https://www.lyst.com/shop/giorgio-armani-gowns/ (Neiman Marcus via Lyst, full price, 2026-12-01)",
+     "spec_sheet": {
+      "composition": "Double silk satin (per listing title)",
+      "lining": "not read",
+      "boning": "not read",
+      "closure": "not read",
+      "made_in": null,
+      "sleeves": "Cap sleeve (high-neck sibling at Bergdorf)",
+      "length": "Gown",
+      "mill": null,
+      "disclosure": 0,
+      "sources": [
+       "https://www.lyst.com/shop/giorgio-armani-gowns/"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "listing title",
+       "evidence": "Double silk satin: heavier, more opaque silk than single satin. Listing-level only.",
+       "sources": [
+        "https://www.lyst.com/shop/giorgio-armani-gowns/"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "No fit bar or owner report reachable (Neiman and Bergdorf pages blocked or not fetched).",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": null,
+      "sleeve_and_length_options": "Cap sleeve; high-neck version.",
+      "closure": null,
+      "undergarments": "Satin shows lines: seamless underwear (general).",
+      "care": "Dry clean.",
+      "alteration": null,
+      "packability": "Satin creases; steam on arrival.",
+      "where_to_try": "Neiman Marcus, Bergdorf Goodman, Giorgio Armani Madison Ave boutique.",
+      "returns": "Not checked.",
+      "caveat": "Pure line and fabric, no ornament: worth it only if the cut fits you exactly."
+     },
+     "sources": [
+      "https://www.lyst.com/shop/giorgio-armani-gowns/"
+     ],
+     "evidenced_weight_pct": 20,
+     "quality_score_0_5": 3.5,
+     "evidence_flag": "under 50% of quality weight evidenced"
+    },
+    {
+     "name": "Zip-front long-sleeve silk chiffon layered gown",
+     "why_core": "The long-sleeved, layered chiffon gown is Armani's covered-up evening answer and the style this buyer can wear to a winter gala.",
+     "price_usd": 4995,
+     "price_source": "https://www.lyst.com/shop/giorgio-armani-gowns/ (Bergdorf Goodman via Lyst, full price)",
+     "spec_sheet": {
+      "composition": "Silk chiffon (per listing title)",
+      "lining": "not read",
+      "boning": null,
+      "closure": "Front zip (title)",
+      "made_in": null,
+      "sleeves": "Long",
+      "length": "Gown",
+      "mill": null,
+      "disclosure": 0,
+      "sources": [
+       "https://www.lyst.com/shop/giorgio-armani-gowns/",
+       "https://www.thecoolhour.com/products/giorgio-armani-zip-front-long-sleeve-silk-chiffon-layered-gown/"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "listing title",
+       "evidence": "Layered silk chiffon. Listing-level only.",
+       "sources": [
+        "https://www.lyst.com/shop/giorgio-armani-gowns/"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "No fit data.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Front zip is the one fact: she can dress herself.",
+       "sources": [
+        "https://www.lyst.com/shop/giorgio-armani-gowns/"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": null,
+      "sleeve_and_length_options": "Long sleeves, floor length.",
+      "closure": "FRONT zip: she can do it alone.",
+      "undergarments": "Layered chiffon; opacity not stated.",
+      "care": "Dry clean.",
+      "alteration": "Chiffon hems are specialist but routine.",
+      "packability": "Chiffon packs well and drops out creases.",
+      "where_to_try": "Bergdorf Goodman; Armani boutique.",
+      "returns": null,
+      "caveat": "Front zip and sleeves make it the practical Armani gown; fit unknown."
+     },
+     "sources": [
+      "https://www.lyst.com/shop/giorgio-armani-gowns/",
+      "https://www.thecoolhour.com/products/giorgio-armani-zip-front-long-sleeve-silk-chiffon-layered-gown/"
+     ],
+     "evidenced_weight_pct": 20,
+     "quality_score_0_5": 3.5,
+     "evidence_flag": "under 50% of quality weight evidenced"
+    },
+    {
+     "name": "ASV triple silk georgette long dress (long sleeve, funnel neck)",
+     "why_core": "From Armani's own line: an unlined long-sleeve silk dress with a matching slip, sold year round on armani.com; the slinky column is the Armani evening language.",
+     "price_usd": null,
+     "price_source": "https://www.armani.com/en/giorgio-armani/asv-triple-silk-georgette-long-dress-cod-GW000256-TE10814-UB092/ (no price shown on page)",
+     "spec_sheet": {
+      "composition": "Silk (title says triple silk georgette, copy says charmeuse; page inconsistent)",
+      "lining": "Unlined; matching slip included",
+      "boning": "none",
+      "closure": "Zip",
+      "made_in": "Italy",
+      "sleeves": "Long",
+      "length": "105 cm from waist",
+      "mill": null,
+      "disclosure": 1,
+      "sources": [
+       "https://www.armani.com/en/giorgio-armani/asv-triple-silk-georgette-long-dress-cod-GW000256-TE10814-UB092/"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Heavy silk (triple georgette) made in Italy; composition section empty on page.",
+       "sources": [
+        "https://www.armani.com/en/giorgio-armani/asv-triple-silk-georgette-long-dress-cod-GW000256-TE10814-UB092/"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand copy only (relaxed, slinky, smocked waist).",
+       "sources": [
+        "https://www.armani.com/en/giorgio-armani/asv-triple-silk-georgette-long-dress-cod-GW000256-TE10814-UB092/"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Unlined with separate slip: simple, easy to wear and alter.",
+       "sources": [
+        "https://www.armani.com/en/giorgio-armani/asv-triple-silk-georgette-long-dress-cod-GW000256-TE10814-UB092/"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Relaxed, smocked waist (copy).",
+      "sleeve_and_length_options": "Long sleeves; 105 cm from waist.",
+      "closure": "Zip (position not stated).",
+      "undergarments": "Matching slip included.",
+      "care": null,
+      "alteration": "Unlined silk with smocked waist: hem easy.",
+      "packability": "Silk georgette resists creasing.",
+      "where_to_try": "Armani boutiques; armani.com (free returns).",
+      "returns": "Free returns (armani.com, conditions not read).",
+      "caveat": "Forgiving smocked waist and a slip included: an easy Armani to wear."
+     },
+     "sources": [
+      "https://www.armani.com/en/giorgio-armani/asv-triple-silk-georgette-long-dress-cod-GW000256-TE10814-UB092/"
+     ],
+     "evidenced_weight_pct": 45,
+     "quality_score_0_5": 3.22,
+     "evidence_flag": "under 50% of quality weight evidenced"
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank. Armani gowns are sold through Bergdorf, Neiman Marcus and the brand's boutiques, whose pages carry no reviews or were blocked; no rental or owner reports were found. Fabrics are silk (double satin, chiffon, triple georgette) and the long-sleeve gowns include a front-zip style she can close alone. Armani Privé is couture and was not found sold ready-made at US retail; it is excluded.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 7,
+    "insider_score": 8,
+    "fullprice_score": 7,
+    "staying_power": 9,
+    "since_year": 1975,
+    "taste_score": 10,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered for evening; vintage Armani gowns trade on 1stdibs.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Lyst lists 37 Armani gown offers from 11 stores; core gowns at Neiman Marcus and Bergdorf at $2,995 to $11,500.",
+      "sources": [
+       "https://www.lyst.com/shop/giorgio-armani-gowns/"
+      ]
+     },
+     "insider": {
+      "note": "Reputation as the quiet-luxury evening reference (general knowledge).",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Lyst 2026-12-01 (holiday window): 6 of 37 listings on sale (16%), mostly at third-party boutiques at 28-45%; the Bergdorf and Neiman listings shown were full price.",
+      "sources": [
+       "https://www.lyst.com/shop/giorgio-armani-gowns/"
+      ]
+     },
+     "staying_power": {
+      "note": "House founded 1975 (general knowledge); silk column gowns are perennial.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Logo-free, muted palette: the archetype of discretion.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 7.88
+   },
+   "red_team": "The brand most likely to be a reference for this buyer has the thinnest evidence here: no fit or owner data at all. Do not rank on reputation inside this file; the pipeline's reputation prior applies.",
+   "positive_evidence": [
+    "Silk fabrics across core gowns",
+    "Front-zip long-sleeve gown (she can dress alone)",
+    "Mostly full price at Bergdorf/Neiman in the holiday window"
+   ],
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "armani_prive": "Couture, made to order; no ready-made Privé evening dress found at US retail in this pass. Excluded.",
+   "brand_quality_score_0_5": null,
+   "piece_spread": null,
+   "pieces_in_brand_mean": []
+  },
+  {
+   "brand": "Akris",
+   "pieces": [
+    {
+     "name": "Cloud Silk Gown (jewel-neck silk column)",
+     "why_core": "Plain all-silk jewel-neck column is Akris evening at its most typical: a covered neckline, no ornament, cut for a grown-up figure.",
+     "price_usd": 6290,
+     "price_source": "https://www.nordstrom.com/s/cloud-silk-gown/8517809 (full price; marked down 40% to $3,774 on 2026-12-01)",
+     "spec_sheet": {
+      "composition": "100% silk",
+      "lining": "not listed",
+      "boning": "not stated",
+      "closure": "Hidden back zip",
+      "made_in": "Imported (Nordstrom); Akris states Swiss production (secondary source)",
+      "sleeves": "Sleeveless",
+      "length": "Gown, side slit",
+      "mill": null,
+      "disclosure": 1,
+      "sources": [
+       "https://www.nordstrom.com/s/cloud-silk-gown/8517809",
+       "https://pamperherself.substack.com/p/akris-switzerlands-century-old-st"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.0,
+       "basis": "spec",
+       "evidence": "100% silk.",
+       "sources": [
+        "https://www.nordstrom.com/s/cloud-silk-gown/8517809"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Nordstrom: true to size; in-store alterations offered. No reviews (0).",
+       "sources": [
+        "https://www.nordstrom.com/s/cloud-silk-gown/8517809"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Hidden back zip; lining not listed.",
+       "sources": [
+        "https://www.nordstrom.com/s/cloud-silk-gown/8517809"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Nordstrom (0 reviews)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size (Nordstrom).",
+      "sleeve_and_length_options": "Sleeveless; long; pair with an Akris jacket.",
+      "closure": "Back zip.",
+      "undergarments": null,
+      "care": "Dry clean.",
+      "weight_or_warmth": null,
+      "alteration": "Nordstrom alterations available.",
+      "packability": null,
+      "where_to_try": "Akris Madison Ave boutique; Nordstrom; Bergdorf.",
+      "returns": "Nordstrom: free returns, in store or by mail.",
+      "caveat": "Sleeveless: plan the jacket."
+     },
+     "sources": [
+      "https://www.nordstrom.com/s/cloud-silk-gown/8517809"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.27,
+     "evidence_flag": null
+    },
+    {
+     "name": "Sheer silk georgette shift (short sleeve, slip-lined)",
+     "why_core": "Akris's evening shift with sleeves and a slip: the easy, covered dinner and cocktail option that the house repeats in georgette.",
+     "price_usd": null,
+     "price_source": "https://www.nordstrom.com/s/sheer-silk-georgette-shift-dress/7961890 (sold out; no price shown)",
+     "spec_sheet": {
+      "composition": "Silk georgette (page lists inconsistent composition including wool-silk trim)",
+      "lining": "Slip lining",
+      "boning": "none",
+      "closure": "Hidden back zip",
+      "made_in": "Switzerland",
+      "sleeves": "Short",
+      "length": "not stated; side slits",
+      "mill": null,
+      "disclosure": 2,
+      "sources": [
+       "https://www.nordstrom.com/s/sheer-silk-georgette-shift-dress/7961890"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Silk georgette with slip; sheer by design.",
+       "sources": [
+        "https://www.nordstrom.com/s/sheer-silk-georgette-shift-dress/7961890"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "retailer fit note",
+       "evidence": "Nordstrom: true to size, loose shift. No reviews.",
+       "sources": [
+        "https://www.nordstrom.com/s/sheer-silk-georgette-shift-dress/7961890"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Slip lining, back zip, made in Switzerland.",
+       "sources": [
+        "https://www.nordstrom.com/s/sheer-silk-georgette-shift-dress/7961890"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size; loose shift.",
+      "sleeve_and_length_options": "Short sleeves.",
+      "closure": "Back zip.",
+      "undergarments": "Slip included.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Light.",
+      "alteration": "Shift: easy.",
+      "packability": "Georgette packs well.",
+      "where_to_try": "Nordstrom; Akris boutiques.",
+      "returns": "Nordstrom free returns.",
+      "caveat": "Sheer: the slip is the dress."
+     },
+     "sources": [
+      "https://www.nordstrom.com/s/sheer-silk-georgette-shift-dress/7961890"
+     ],
+     "evidenced_weight_pct": 75,
+     "quality_score_0_5": 3.13,
+     "evidence_flag": null
+    },
+    {
+     "name": "Fuego Negro print gown in silk crêpe",
+     "why_core": "Printed silk crêpe gown from the current Akris collection: the house's print-led evening column.",
+     "price_usd": 7760,
+     "price_source": "https://akris.com/en-us/collections/long-sleeve-dress (full price on akris.com, 2026-12-01)",
+     "spec_sheet": {
+      "composition": "Silk crêpe (listing title)",
+      "lining": null,
+      "boning": null,
+      "closure": null,
+      "made_in": null,
+      "sleeves": "not stated",
+      "length": "Gown",
+      "mill": null,
+      "disclosure": 0,
+      "sources": [
+       "https://akris.com/en-us/collections/long-sleeve-dress"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.0,
+       "basis": "listing title",
+       "evidence": "Silk crêpe.",
+       "sources": [
+        "https://akris.com/en-us/collections/long-sleeve-dress"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": null,
+      "sleeve_and_length_options": null,
+      "closure": null,
+      "undergarments": null,
+      "care": null,
+      "alteration": null,
+      "packability": null,
+      "where_to_try": "Akris boutiques.",
+      "returns": "akris.com: complimentary returns on full-price items.",
+      "caveat": "Spec only."
+     },
+     "sources": [
+      "https://akris.com/en-us/collections/long-sleeve-dress"
+     ],
+     "evidenced_weight_pct": 20,
+     "quality_score_0_5": 4.0,
+     "evidence_flag": "under 50% of quality weight evidenced"
+    }
+   ],
+   "brand_quality_note": "All-silk fabrics and Swiss make where stated, but the only fit evidence is Nordstrom's 'true to size' notes; Nordstrom shows zero reviews on Akris evening pieces. Evening is not Akris's main strength; its day dresses and suiting are the reference.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 8,
+    "fullprice_score": 4,
+    "staying_power": 8,
+    "since_year": 1922,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "About 70 US doors (20+ Neiman Marcus, 30-some Saks) plus boutiques in NYC, Boston, Palm Beach, Bal Harbour, Chicago, Dallas, Houston, Atlanta; sells mainly via trunk shows and word of mouth with little advertising; Nordstrom lists 164 Akris items. Evening is a minor share of what it is bought for.",
+      "sources": [
+       "https://www.nordstrom.com/brands/akris--11093/women/clothing",
+       "https://en.wikipedia.org/wiki/Akris"
+      ]
+     },
+     "insider": {
+      "note": "Swiss family house (founded 1922) known for discreet professional and evening wear; clientele of executives and royalty per profile.",
+      "sources": [
+       "https://pamperherself.substack.com/p/akris-switzerlands-century-old-st"
+      ]
+     },
+     "fullprice": {
+      "note": "Holiday window 2026-12-01: Nordstrom Cloud Silk Gown 40% off; 15 of 18 Akris dresses on Nordstrom's first page at 40% off; akris.com sale items at 40-60% off.",
+      "sources": [
+       "https://www.nordstrom.com/s/cloud-silk-gown/8517809",
+       "https://www.nordstrom.com/brands/akris--11093/women/clothing",
+       "https://akris.com/en-us/collections/long-sleeve-dress"
+      ]
+     },
+     "staying_power": {
+      "note": "Founded 1922 in St. Gallen; private, third-generation Kriemler family; made in its own Swiss ateliers (St. Gallen, Zurich, Ticino) from mostly north-Italian fabrics; no licensing.",
+      "sources": [
+       "https://pamperherself.substack.com/p/akris-switzerlands-century-old-st",
+       "https://en.wikipedia.org/wiki/Akris"
+      ]
+     },
+     "taste": {
+      "note": "No logos; restrained.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 6.75
+   },
+   "red_team": "Thin: no reviews exist on the Nordstrom pages, and the brand site redirects most product links. Markdown depth was observed during Black Friday/Cyber Monday and may overstate weak discipline.",
+   "positive_evidence": [
+    "100% silk gown; silk georgette with slip",
+    "Made in Switzerland (Nordstrom, georgette shift)"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.2,
+   "piece_spread": 0.14,
+   "pieces_in_brand_mean": [
+    "Cloud Silk Gown (jewel-neck silk column)",
+    "Sheer silk georgette shift (short sleeve, slip-lined)"
+   ]
+  }
+ ]
+}

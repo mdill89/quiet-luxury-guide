@@ -1,0 +1,991 @@
+{
+ "checked": "2026-12-01",
+ "items": [
+  {
+   "cat": "coats",
+   "b": "Theory",
+   "n": "Topcoat in Double-Face Wool-Cashmere",
+   "length_cm": 82.3,
+   "length_from": null,
+   "length_size": "P",
+   "sleeve_cm": 78.7,
+   "sleeve_from": "not stated",
+   "smallest_size": "P",
+   "petite_option": "Size P is the smallest letter size; no petite length line",
+   "fit": "True to size; oversized overcoat shaped with darts; unlined.",
+   "model": "5'11\", wears S",
+   "alteration": "moderate",
+   "alter_note": "Unlined double-face cloth: sleeve shortening is possible but edges must be hand-finished; hem similar.",
+   "sources": [
+    "https://www.theory.com/topcoat-in-double-face-wool-cashmere/N0801416.html"
+   ],
+   "confidence": "medium",
+   "note": "Theory product table (units unlabelled, read as inches): P length 32.4, sleeve 31.0, shoulder 16.0; S length 33.5, sleeve 31.5. Converted x2.54. Measuring point for length and sleeve not stated; a 31 in sleeve reads like a centre-back measure but the page does not say so. Item shown Final Sale / not available on 2026-12-01."
+  },
+  {
+   "cat": "coats",
+   "b": "Mackage",
+   "n": "Mai double-face wool wrap coat (MAI-CN)",
+   "length_cm": 120,
+   "length_from": "shoulder",
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "XXS",
+   "petite_option": null,
+   "fit": "Relaxed; cut to go over heavier layers.",
+   "model": "5'11\" (180 cm), wears XS",
+   "alteration": "moderate",
+   "alter_note": "Double-face wool: shorten sleeves from cuff with hand-finished edges; hem possible.",
+   "sources": [
+    "https://www.mackage.com/products/mai-cn",
+    "https://hangar9.ca/products/mackage-mai-cn-wool-wrap-coat",
+    "https://www.renttherunway.com/shop/designers/mackage/mai_wool_wrap_coat"
+   ],
+   "confidence": "medium",
+   "note": "Sleeve length not published on Mackage, Hangar 9 (size chart is an image) or RTR. Brand: 47.5 in / 120 cm shoulder to hem, size not stated. RTR lists the Mai wool wrap coat at 49 in shoulder to hem; RTR reviewers 5'2\" to 5'4\" report it long."
+  },
+  {
+   "cat": "coats",
+   "b": "Mackage",
+   "n": "Kay down coat (non-fur hood)",
+   "length_cm": 88.9,
+   "length_from": "back neck",
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "XS",
+   "petite_option": null,
+   "fit": "Slim; size up if layering bulky knits.",
+   "model": null,
+   "alteration": "not advised",
+   "alter_note": "Down-filled baffled shell; shortening length or sleeves risks feather loss and quilting distortion.",
+   "sources": [
+    "https://www.backcountry.com/mackage-kay-non-fur-down-jacket-womens-mckb00p"
+   ],
+   "confidence": "medium",
+   "note": "Backcountry: 35 in center back, knee length; size measured not stated. Sizes XS to XL. No sleeve measure published (size chart not in page text)."
+  },
+  {
+   "cat": "coats",
+   "b": "Stella McCartney",
+   "n": "Double-faced belted coat, camel",
+   "length_cm": null,
+   "length_from": null,
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "IT 34",
+   "petite_option": null,
+   "fit": "True to size; take usual size.",
+   "model": "180 cm / 5'11\", wears IT 40",
+   "alteration": "moderate",
+   "alter_note": "Double-faced cloth needs hand-finished edges at hem and cuff; belt hides minor waist issues.",
+   "sources": [
+    "https://www.stellamccartney.com/us/en/women/fall-2025-collection/double-faced-belted-coat-660128SPB052745.html"
+   ],
+   "confidence": "medium",
+   "note": "No garment length or sleeve published. Body chart IT 34: shoulder 36, chest 75, waist 58, hip 84 cm. IT 34 = US 0."
+  },
+  {
+   "cat": "coats",
+   "b": "Stella McCartney",
+   "n": "Double-breasted brushed wool coat, brown",
+   "length_cm": null,
+   "length_from": null,
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "IT 34",
+   "petite_option": null,
+   "fit": "Regular; take usual size; longline.",
+   "model": "178 cm / 5'10\", wears IT 40",
+   "alteration": "moderate",
+   "alter_note": "Sleeve shortening from cuff is routine; hem of a longline coat is possible but involves lining and vents.",
+   "sources": [
+    "https://www.stellamccartney.com/us/en/women/ready-to-wear/double-breasted-brushed-wool-coat-6644903GU7652007.html"
+   ],
+   "confidence": "medium",
+   "note": "No garment measurements published; described as longline. Sizes IT 34 to 44 plus 50; IT 34 = US 0."
+  },
+  {
+   "cat": "coats",
+   "b": "The Frankie Shop",
+   "n": "Gaia oversized double-breasted wool-blend coat",
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "XXS",
+   "petite_option": null,
+   "fit": "Oversized, cut to be worn very loose; true to size.",
+   "model": "178 cm / 5'10\", wears XXS (Mytheresa)",
+   "alteration": "moderate",
+   "alter_note": "Dropped, padded shoulders: shorten sleeves from cuff only; shoulder work not advised.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/the-frankie-shop-gaia-oversized-wool-blend-coat-black-p00878895",
+    "https://www.net-a-porter.com/en-us/shop/product/the-frankie-shop/clothing/long/gaia-oversized-double-breasted-wool-blend-felt-coat/1647597321470239",
+    "https://www.selfridges.com/GB/en/cat/the-frankie-shop-gaia-double-breasted-wool-blend-coat_R04233037"
+   ],
+   "confidence": "low",
+   "note": "Sleeve length not published by Mytheresa, Net-a-Porter or Selfridges. For reference Selfridges lists Gaia length 54 in / 137 cm on size S. Net-a-Porter model 6'0\" wears S."
+  },
+  {
+   "cat": "coats",
+   "b": "The Frankie Shop",
+   "n": "Leroy wool-blend coat, brown",
+   "length_cm": null,
+   "length_from": null,
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "XXS",
+   "petite_option": null,
+   "fit": "Runs large: size down one; oversized with dropped shoulders.",
+   "model": "178 cm / 5'10\", wears XS (Mytheresa); NAP model 175 cm wears S",
+   "alteration": "hard",
+   "alter_note": "Maxi length plus balloon sleeves and dropped shoulders: hem possible, sleeve shaping hard to keep.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/the-frankie-shop-leroy-wool-blend-coat-brown-p01100651",
+    "https://www.net-a-porter.com/en-gb/shop/product/the-frankie-shop/clothing/long/leroy-oversized-brushed-wool-blend-coat/46376663162949539"
+   ],
+   "confidence": "medium",
+   "note": "No garment length or sleeve published by Mytheresa or Net-a-Porter."
+  },
+  {
+   "cat": "coats",
+   "b": "Weekend Max Mara",
+   "n": "Accento wool and alpaca blend double-breasted coat",
+   "length_cm": null,
+   "length_from": null,
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "US 0",
+   "petite_option": null,
+   "fit": "Wide fit; slightly flared midi; dropped shoulders.",
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Flared midi hem can be taken up; dropped shoulders mean sleeves shorten from cuff only.",
+   "sources": [
+    "https://us.maxmara.com/p-5016066206012-wkdaccento-bordeaux"
+   ],
+   "confidence": "medium",
+   "note": "No length, sleeve or model information published on the brand page. US sizes 0 to 16."
+  },
+  {
+   "cat": "coats",
+   "b": "Weekend Max Mara",
+   "n": "Tropico wool and alpaca beaver-cloth hooded coat",
+   "length_cm": null,
+   "length_from": null,
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "US 0",
+   "petite_option": null,
+   "fit": "Wide, relaxed hooded midi; low-set sleeves.",
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Beaver-cloth hem can be taken up; low-set sleeves shorten from cuff.",
+   "sources": [
+    "https://us.maxmara.com/p-5016056206002-wkdtropico-camel"
+   ],
+   "confidence": "medium",
+   "note": "No length, sleeve or model information published on the brand page. US sizes 0 to 16; size 0 showed notify-me on 2026-12-01."
+  },
+  {
+   "cat": "trousers",
+   "b": "The Row",
+   "n": "Dender pant, wool gabardine wide leg",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide",
+   "hem": null,
+   "smallest_size": "US 0",
+   "petite_option": null,
+   "fit": "Runs large: size down one; sits just below natural waist.",
+   "model": "178 cm / 5'10\", wears US 2 (Mytheresa)",
+   "alteration": "easy",
+   "alter_note": "Plain wide hem on gabardine: straightforward to shorten.",
+   "sources": [
+    "https://www.modaoperandi.com/women/p/the-row/dender-pant/707617",
+    "https://www.mytheresa.com/us/en/women/the-row-dender-wool-wide-leg-pants-grey-p01149351"
+   ],
+   "confidence": "medium",
+   "note": "Inseam and rise not published. Mytheresa calls it high rise with a full-length hem; Moda says just below the natural waist. Hem state inferred from 'full-length hem' wording, not stated as unhemmed."
+  },
+  {
+   "cat": "trousers",
+   "b": "The Row",
+   "n": "Gala pant, double-faced cady, pull-on wide leg",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide",
+   "hem": null,
+   "smallest_size": "US 0",
+   "petite_option": null,
+   "fit": "True to size; sits low on the hips; elastic waist; semi-sheer.",
+   "model": "178 cm / 5'10\", wears US 4",
+   "alteration": "easy",
+   "alter_note": "Plain wide hem on cady shortens easily; low rise cannot be raised.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/the-row-gala-cady-wide-leg-pants-white-p01160375"
+   ],
+   "confidence": "medium",
+   "note": "No inseam, rise or length published. Sizes US 0 to 14."
+  },
+  {
+   "cat": "trousers",
+   "b": "Loro Piana",
+   "n": "Becker Pants, virgin wool-silk barathea",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": "finished",
+   "smallest_size": "IT 36",
+   "petite_option": null,
+   "fit": "Regular fit label, but described as slim with pressed crease; mid rise.",
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Straight hem with pressed crease: routine shortening; re-press crease after.",
+   "sources": [
+    "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html"
+   ],
+   "confidence": "medium",
+   "note": "No measurements or model published. Brand lists 'straight hem'. Sizes 36 to 52."
+  },
+  {
+   "cat": "trousers",
+   "b": "Loro Piana",
+   "n": "Kelsey Pants, wool-cashmere melton",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight, ankle length",
+   "hem": "finished",
+   "smallest_size": "IT 36",
+   "petite_option": null,
+   "fit": "Regular fit; high rise; straight; ankle length.",
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Ankle-length straight hem; melton is thick but shortens cleanly.",
+   "sources": [
+    "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html"
+   ],
+   "confidence": "medium",
+   "note": "No measurements or model published. Sizes 36 to 52."
+  },
+  {
+   "cat": "trousers",
+   "b": "Loro Piana",
+   "n": "Hector Pants, Wish wool-cashmere, pleated",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": "finished",
+   "smallest_size": "IT 36",
+   "petite_option": null,
+   "fit": "Regular fit; high rise; front pleats; straight leg.",
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Straight plain hem with crease: routine shortening.",
+   "sources": [
+    "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html"
+   ],
+   "confidence": "medium",
+   "note": "No measurements or model published. Sizes 36 to 52; page said only 1 size available on 2026-12-01."
+  },
+  {
+   "cat": "trousers",
+   "b": "Max Mara",
+   "n": "Pleated high-rise wide-leg trousers, virgin wool with stretch",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide",
+   "hem": "unhemmed",
+   "smallest_size": "US 0",
+   "petite_option": "Sold unhemmed, so length is set to the wearer",
+   "fit": "True to size; high rise; slightly stretchy.",
+   "model": "173 cm, wears DE 34 (US 4)",
+   "alteration": "easy",
+   "alter_note": "Delivered unhemmed for tailoring; a hem is expected.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/max-mara-wool-blend-wide-leg-pants-grey-p01217144"
+   ],
+   "confidence": "high",
+   "note": "No inseam or rise measurement. Sizes DE 30/US 0 to DE 46/US 16."
+  },
+  {
+   "cat": "trousers",
+   "b": "Max Mara",
+   "n": "Catullo wide-leg cuffed trousers, 100% virgin wool",
+   "inseam_in": [
+    34.5
+   ],
+   "rise_in": 13,
+   "leg": "very wide, 30 in opening",
+   "hem": "finished",
+   "smallest_size": null,
+   "petite_option": null,
+   "fit": "True to size; regular fit; high rise; non-stretch.",
+   "model": "5'11\" / 1.80 m, wears UK 8",
+   "alteration": "moderate",
+   "alter_note": "Cuffed hem must be unpicked and rebuilt at the new length.",
+   "sources": [
+    "https://www.selfridges.com/US/en/cat/max-mara-catullo-wide-leg-high-rise-virgin-wool-trousers_R03966063/"
+   ],
+   "confidence": "high",
+   "note": "Selfridges, UK 8: inside leg 34.5 in / 88 cm, rise 13 in / 33 cm, leg opening 30 in / 76.5 cm. Size range not shown. Hem treated as finished because the product is described as cuffed."
+  },
+  {
+   "cat": "trousers",
+   "b": "Joseph",
+   "n": "Coleman Long Gabardine Stretch Trousers",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "slim",
+   "hem": "finished",
+   "smallest_size": "FR 32",
+   "petite_option": "Shorter length offered in every size (outer leg 97 to 101 cm vs Regular 101 to 104 cm)",
+   "fit": "Slim fit; mid rise; full length.",
+   "model": "wears FR 36; height not given",
+   "alteration": "easy",
+   "alter_note": "Slim plain hem in stretch gabardine: simple shortening.",
+   "sources": [
+    "https://joseph-fashion.com/en-us/products/coleman-long-gabardine-stretch-trousers-black-jf0096460010"
+   ],
+   "confidence": "high",
+   "note": "Brand gives outer leg only: Regular 101 to 104 cm (39.8 to 40.9 in), Shorter 97 to 101 cm (38.2 to 39.8 in) across sizes. No inseam published. FR 32 = US 0."
+  },
+  {
+   "cat": "trousers",
+   "b": "Ralph Lauren Collection",
+   "n": "Stamford Wool Gabardine Pant, belted cuffed straight leg",
+   "inseam_in": [
+    34.5
+   ],
+   "rise_in": 11.75,
+   "leg": "straight, 18.75 in opening (size 8)",
+   "hem": "finished",
+   "smallest_size": "US 0",
+   "petite_option": null,
+   "fit": "High rise, straight, cuffed, self-belt; hits below the ankle.",
+   "model": "5'10\" / 178 cm, wears US 2",
+   "alteration": "moderate",
+   "alter_note": "Cuffed hem has to be rebuilt; a long take-up is likely on a 34.5 in inseam.",
+   "sources": [
+    "https://www.ralphlauren.com/women-clothing-pants/stamford-wool-gabardine-pant/0044515435.html"
+   ],
+   "confidence": "high",
+   "note": "Inseam 34.5 in all sizes; rise 11.75 in and leg opening 18.75 in measured on size 8. Sizes 0 to 14; all shown unavailable in two colours on 2026-12-01."
+  },
+  {
+   "cat": "trousers",
+   "b": "Brunello Cucinelli",
+   "n": "Monili wool-blend wide-leg pants, elastic waist",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide",
+   "hem": null,
+   "smallest_size": "IT 34",
+   "petite_option": null,
+   "fit": "True to size; mid rise; elasticated waist; non-stretch cloth.",
+   "model": "178 cm / 5'10\", wears IT 40",
+   "alteration": "moderate",
+   "alter_note": "Hem is simple, but Monili bead trim, if at the hem, must be removed and reset.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-wool-blend-wide-leg-pants-grey-p01186828"
+   ],
+   "confidence": "medium",
+   "note": "No inseam or length published. IT 34 = US 00 (last piece on 2026-12-01). Location of Monili trim not confirmed on page."
+  },
+  {
+   "cat": "trousers",
+   "b": "Brunello Cucinelli",
+   "n": "Flared sartorial trousers, virgin wool flannel",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "flare",
+   "hem": null,
+   "smallest_size": null,
+   "petite_option": null,
+   "fit": "Regular through the hip, opening to a wide flare.",
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Shortening a flare narrows the opening; take up modestly or have the flare re-cut.",
+   "sources": [
+    "https://shop.brunellocucinelli.com/en-us/women/ready-to-wear/pants/flared-sartorial-trousers-252M038PP9106C006.html"
+   ],
+   "confidence": "low",
+   "note": "Brand page showed no sizes, measurements or model on 2026-12-01."
+  },
+  {
+   "cat": "trousers",
+   "b": "Khaite",
+   "n": "Dugan high-rise tapered pants, 100% wool",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "tapered",
+   "hem": null,
+   "smallest_size": "US 0",
+   "petite_option": null,
+   "fit": "True to size; high rise; tapered; non-stretch.",
+   "model": "178 cm / 5'10\", wears US 4",
+   "alteration": "moderate",
+   "alter_note": "Tapered leg: shortening raises the hem into a wider part, so re-taper the opening.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/khaite-dugan-high-rise-wool-wide-leg-pants-black-p01107124"
+   ],
+   "confidence": "medium",
+   "note": "No inseam or rise published. Sizes US 0 to 12."
+  },
+  {
+   "cat": "trousers",
+   "b": "Khaite",
+   "n": "August Pant, wool-cashmere shirting, reverse pleats",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight, pleated",
+   "hem": null,
+   "smallest_size": "US 0",
+   "petite_option": null,
+   "fit": "True to size; mid rise dipping lower at front.",
+   "model": "5'10\", wears size 2",
+   "alteration": "easy",
+   "alter_note": "Pleated straight leg with plain hem: routine shortening.",
+   "sources": [
+    "https://khaite.com/collections/pants/products/august-pant-in-black-wool"
+   ],
+   "confidence": "medium",
+   "note": "No inseam or rise. Size 0 sold out on 2026-12-01. Brand chart size 0: waist 25.5 in, low hip 35.75 in."
+  },
+  {
+   "cat": "trousers",
+   "b": "Khaite",
+   "n": "Hunter Pant, black virgin wool, narrow low-slung",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "narrow",
+   "hem": null,
+   "smallest_size": "US 0",
+   "petite_option": null,
+   "fit": "Runs large: size down one; low on the waist.",
+   "model": "5'10\", wears size 0",
+   "alteration": "easy",
+   "alter_note": "Narrow plain hem shortens simply; low rise cannot be raised.",
+   "sources": [
+    "https://khaite.com/collections/pants/products/hunter-pant-in-black-wool"
+   ],
+   "confidence": "medium",
+   "note": "No inseam or rise. Sizes 0 to 12; 10 and 12 sold out in black on 2026-12-01."
+  },
+  {
+   "cat": "trousers",
+   "b": "Phoebe Philo",
+   "n": "Boyish Trousers, charcoal wool flannel",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "smallest_size": "FR 32",
+   "petite_option": null,
+   "fit": "Mid-waist, straight, easy fit, dropped rise; waist buttons adjust.",
+   "model": "wears FR 36; height not given",
+   "alteration": "moderate",
+   "alter_note": "Hem is simple, but the dropped rise cannot be shortened without recutting.",
+   "sources": [
+    "https://www.phoebephilo.com/products/boyish-trousers-charcoal-wool"
+   ],
+   "confidence": "medium",
+   "note": "No garment measurements on this page (sibling styles publish side length). FR 32 = US 0; FR 32 and 34 notify-me, FR 44 notify-me on 2026-12-01."
+  },
+  {
+   "cat": "trousers",
+   "b": "Phoebe Philo",
+   "n": "Tux Drop Trousers, black wool barathea",
+   "length_cm": 113,
+   "length_from": "waist (side length)",
+   "length_size": "FR 36",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide, drop crotch",
+   "hem": null,
+   "smallest_size": "FR 32",
+   "petite_option": null,
+   "fit": "Mid-rise, wide, drop crotch; take usual size.",
+   "model": "wears FR 36; height not given",
+   "alteration": "moderate",
+   "alter_note": "Hem shortens easily under the satin stripe; drop crotch depth stays.",
+   "sources": [
+    "https://www.phoebephilo.com/products/tux-drop-trousers-black-wool"
+   ],
+   "confidence": "high",
+   "note": "Brand flat garment side length: FR 32 112 cm, 34 112.5, 36 113 (44.5 in), 38 113.5, 40 114, 42 114.5, 44 115. Waist FR 32 73.5 cm. Sold out in all sizes on 2026-12-01."
+  },
+  {
+   "cat": "trousers",
+   "b": "Phoebe Philo",
+   "n": "Drop Trousers, khaki/white wool crepe",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide, pooling",
+   "hem": null,
+   "smallest_size": "FR 32",
+   "petite_option": null,
+   "fit": "Exaggerated fit; low on the hips; pools at the ankle.",
+   "model": "wears FR 36; height not given",
+   "alteration": "moderate",
+   "alter_note": "Delicate textured crepe: hem carefully; low rise cannot be changed.",
+   "sources": [
+    "https://www.phoebephilo.com/products/drop-trousers-khaki-white-wool",
+    "https://www.phoebephilo.com/products/pressed-drop-trousers-green-bronze-wool"
+   ],
+   "confidence": "medium",
+   "note": "No garment measurements on this colourway page. Sibling Pressed Drop Trousers list side length FR 32 112.5 cm to FR 36 113.5 cm (not this piece). In stock FR 36 to 42; FR 32, 34, 44 out on 2026-12-01."
+  },
+  {
+   "cat": "trousers",
+   "b": "Toteme",
+   "n": "Straight Suit Trousers",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "smallest_size": "30",
+   "petite_option": null,
+   "fit": "Mid waist, straight leg; true to size per brand.",
+   "model": "181 cm / 5'11\", wears 36",
+   "alteration": "easy",
+   "alter_note": "Plain straight hem in suiting canvas: routine shortening.",
+   "sources": [
+    "https://toteme.com/en-us/products/straight-suit-trousers-black",
+    "https://www.libertylondon.com/us/straight-suit-trousers-000843383.html"
+   ],
+   "confidence": "medium",
+   "note": "Brand page has a per-size garment measurement panel but no values loaded in fetch. Liberty: model 175.5 cm wears 8. Sizes 30 to 44 (Toteme EU-style numbering)."
+  },
+  {
+   "cat": "trousers",
+   "b": "Toteme",
+   "n": "Pleated tapered trousers, recycled wool-blend",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "tapered",
+   "hem": null,
+   "smallest_size": "DK 32",
+   "petite_option": null,
+   "fit": "True to size; high rise; slim, tapered at hem.",
+   "model": "180 cm / 5'11\", wears DK 36",
+   "alteration": "moderate",
+   "alter_note": "Tapered leg: shortening means re-tapering the opening.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/pleated-recycled-woven-tapered-pants/1647597325595247"
+   ],
+   "confidence": "medium",
+   "note": "No garment measurements. DK 32 = US 0. Only DK 34 in stock on 2026-12-01."
+  },
+  {
+   "cat": "trousers",
+   "b": "Celine",
+   "n": "Jazz Trousers (pleated, straight)",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "smallest_size": "34",
+   "petite_option": null,
+   "fit": "Classic fit; true to size; mid-rise; two pleats.",
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Straight pleated leg with plain hem: routine shortening.",
+   "sources": [
+    "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/jazz-trousers-RP12U650D.38NO.html"
+   ],
+   "confidence": "medium",
+   "note": "No measurements or model on page. Sizes 34 to 44 (Celine FR sizing)."
+  },
+  {
+   "cat": "trousers",
+   "b": "Celine",
+   "n": "Kick-Flare Trousers",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "kick flare",
+   "hem": null,
+   "smallest_size": "34",
+   "petite_option": null,
+   "fit": "Classic fit; mid-rise; flare leg.",
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Shortening a kick flare narrows the flare; hem with intended shoes on.",
+   "sources": [
+    "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/kick-flare-trousers-RP0XA092D.38NO.html"
+   ],
+   "confidence": "medium",
+   "note": "No measurements or model on page. Sizes 34 to 44."
+  },
+  {
+   "cat": "trousers",
+   "b": "Saint Laurent",
+   "n": "Pleated wool gabardine wide-leg pants",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide",
+   "hem": "unhemmed",
+   "smallest_size": "FR 34",
+   "petite_option": "Sold unhemmed, so length is set to the wearer",
+   "fit": "Runs small: size up one; high rise; non-stretch.",
+   "model": "178 cm / 5'10\", wears FR 36",
+   "alteration": "easy",
+   "alter_note": "Delivered unhemmed for tailoring; a hem is expected.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/saint-laurent-pleated-wool-gabardine-wide-leg-pants-brown-p01180553"
+   ],
+   "confidence": "high",
+   "note": "No inseam published. Sizes FR 34/US 2 to FR 42/US 10; no US 0 equivalent."
+  },
+  {
+   "cat": "trousers",
+   "b": "Saint Laurent",
+   "n": "Satin-trimmed grain de poudre wool wide-leg pants",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide",
+   "hem": null,
+   "smallest_size": "IT 34",
+   "petite_option": null,
+   "fit": "Runs large; between sizes take the smaller.",
+   "model": "177 cm / 5'10\", wears IT 34",
+   "alteration": "moderate",
+   "alter_note": "Satin side trim must be finished neatly at the new hem.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/satin-trimmed-grain-de-poudre-wool-wide-leg-pants/1647597320249545"
+   ],
+   "confidence": "medium",
+   "note": "NAP labels IT 34 = FR 34 / UK 6 / US 2. IT 34 sold out on 2026-12-01; IT 36 and 38 in stock. Satin trim placement assumed from name; check before hemming."
+  },
+  {
+   "cat": "trousers",
+   "b": "Saint Laurent",
+   "n": "Pleated grain de poudre wool straight-leg pants",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "smallest_size": "IT 34",
+   "petite_option": null,
+   "fit": null,
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Straight pleated leg with plain hem: routine shortening.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/pleated-grain-de-poudre-wool-straight-leg-pants/46376663163029921"
+   ],
+   "confidence": "medium",
+   "note": "NAP Size & Fit section empty. Sizes IT 34 to 42."
+  },
+  {
+   "cat": "trousers",
+   "b": "Studio Nicholson",
+   "n": "Sperro Wool Tailored Pant, melton, double reverse pleats",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "gently tapered",
+   "hem": null,
+   "smallest_size": "UK 4",
+   "petite_option": null,
+   "fit": "Gentle taper; double reverse pleats; pressed creases.",
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Tapered leg in thick melton: re-taper when shortening.",
+   "sources": [
+    "https://www.studionicholson.com/products/sperro-wool-tailored-pant-in-black",
+    "https://www.studionicholson.com/products/sperro-wool-tailored-pant-in-black.json"
+   ],
+   "confidence": "medium",
+   "note": "Garment measurement block present but values not rendered in fetch. UK 4 / IT 36 sold out on 2026-12-01; smallest in stock UK 6."
+  },
+  {
+   "cat": "trousers",
+   "b": "Studio Nicholson",
+   "n": "Dordoni Volume Pant, peached Italian cotton twill",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide, curved, cropped",
+   "hem": null,
+   "smallest_size": "UK 4",
+   "petite_option": "Cropped length by design",
+   "fit": "High waist; drop crotch; voluminous curved leg; cropped.",
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Curved leg and drop crotch: hem only lightly or the shape changes.",
+   "sources": [
+    "https://www.studionicholson.com/products/dordoni-volume-pant-in-tan-aw24w"
+   ],
+   "confidence": "medium",
+   "note": "Garment measurement values not rendered in fetch. Sizes UK 4 to 14."
+  },
+  {
+   "cat": "trousers",
+   "b": "Theory",
+   "n": "Treeca Pull-On Pant in Admiral Crepe",
+   "inseam_in": [
+    27
+   ],
+   "rise_in": 9,
+   "leg": "slim, cropped, 14 in opening (size 0)",
+   "hem": "finished",
+   "smallest_size": null,
+   "petite_option": null,
+   "fit": "True to size; slim cropped; elastic pull-on waist.",
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Short slim plain hem; little or no take-up usually needed.",
+   "sources": [
+    "https://www.bloomingdales.com/shop/product/theory-admiral-crepe-treeca-pull-on-pant?ID=3786660"
+   ],
+   "confidence": "low",
+   "note": "Bloomingdale's page did not render product details in fetch; inseam 27 in, rise 9 in, opening 14 in (size 0) carried from input, not re-verified 2026-12-01. Theory also sells Treeca in petite lengths historically; not verified."
+  },
+  {
+   "cat": "trousers",
+   "b": "Gabriela Hearst",
+   "n": "Rhein Flare Pant, wool-cashmere flannel",
+   "inseam_in": [
+    34.3
+   ],
+   "rise_in": 7.9,
+   "leg": "flare",
+   "hem": "finished",
+   "smallest_size": "34",
+   "petite_option": null,
+   "fit": "True to size; slim through hip, flares slightly.",
+   "model": "5'11\", wears IT 38",
+   "alteration": "moderate",
+   "alter_note": "Shortening a flare narrows the opening; long take-up needed on this inseam.",
+   "sources": [
+    "https://gabrielahearst.com/products/rhein-pant-dark-navy-wool-cashmere-flannel"
+   ],
+   "confidence": "high",
+   "note": "Brand chart (cm, units unlabelled but consistent with cm): size 34 inseam 87, front rise 20, opening 72 (circumference); size 38 inseam 88, rise 21. Inseam/rise above are size 34 converted (87 cm = 34.3 in, 20 cm = 7.9 in). Sizes 34 to 48."
+  },
+  {
+   "cat": "trousers",
+   "b": "Prada",
+   "n": "Wool pants with fabric belt (wide leg, navy)",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide",
+   "hem": null,
+   "smallest_size": "36S",
+   "petite_option": "S (shorter) length offered in sizes 36 to 44",
+   "fit": "Menswear fit; wide leg; unlined.",
+   "model": "180 cm, wears 38",
+   "alteration": "easy",
+   "alter_note": "Plain wide hem; choose the S length first to limit take-up.",
+   "sources": [
+    "https://www.prada.com/fr/en/p/wool-pants/P286IH_1XMY_F0008_S_OOO"
+   ],
+   "confidence": "medium",
+   "note": "Prada P286IH. Sizes 36S, 36 to 44S, 44, plus 46 to 50 regular only. Page lists 'Height: 125 cm' without saying what or on which size, so not used as length. S read as short length (not spelled out on page)."
+  },
+  {
+   "cat": "trousers",
+   "b": "Prada",
+   "n": "Checked wool wide-leg pants (cupro-lined)",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide",
+   "hem": null,
+   "smallest_size": "IT 36",
+   "petite_option": null,
+   "fit": "True to size; adjustable waist; high rise; non-stretch.",
+   "model": "176 cm, wears IT 40",
+   "alteration": "easy",
+   "alter_note": "Plain wide hem; lining must be shortened too, but routine.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/prada-checked-wool-wide-leg-pants-grey-p01154886"
+   ],
+   "confidence": "medium",
+   "note": "No inseam published. IT 36 = US 0."
+  },
+  {
+   "cat": "trousers",
+   "b": "Prada",
+   "n": "Pleated virgin wool straight pants",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight (Mytheresa also tags wide-leg)",
+   "hem": null,
+   "smallest_size": "IT 36",
+   "petite_option": null,
+   "fit": "True to size; high rise; non-stretch.",
+   "model": "173 cm, wears IT 38",
+   "alteration": "easy",
+   "alter_note": "Pleated straight leg with plain hem: routine shortening.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/prada-pleated-virgin-wool-straight-pants-brown-p01256129"
+   ],
+   "confidence": "medium",
+   "note": "No inseam published. IT 36 = US 0 (low stock 2026-12-01)."
+  },
+  {
+   "cat": "trousers",
+   "b": "ME+EM",
+   "n": "Icon Pant (light wool tailoring, double pleat)",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide",
+   "hem": null,
+   "smallest_size": null,
+   "petite_option": null,
+   "fit": "Mid rise; generous wide leg.",
+   "model": "178 cm, usually UK 8, wears UK 10 (Harrods)",
+   "alteration": "easy",
+   "alter_note": "Plain wide hem: routine shortening.",
+   "sources": [
+    "https://www.harrods.com/en-gb/p/meem-wool-pleated-wide-leg-trousers-000000000007975663"
+   ],
+   "confidence": "low",
+   "note": "Harrods listing out of stock and shows no measurements. Input's about 31 in inside leg (US 4) not re-verified; brand page not reached (search budget exhausted)."
+  },
+  {
+   "cat": "trousers",
+   "b": "Weekend Max Mara",
+   "n": "Hateley stretch wool flannel trousers, elastic waist",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight, relaxed",
+   "hem": null,
+   "smallest_size": "US 0",
+   "petite_option": null,
+   "fit": "Relaxed straight leg; elasticated waist; regular fit.",
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Straight plain hem on stretch flannel: simple shortening.",
+   "sources": [
+    "https://us.weekendmaxmara.com/p-we5136046206003-wkdhateley-medium-grey"
+   ],
+   "confidence": "medium",
+   "note": "No measurements or model on brand page. Sizes US 0 to 16."
+  },
+  {
+   "cat": "trousers",
+   "b": "Giuliva Heritage",
+   "n": "The Janice Trousers (wool)",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "smallest_size": "IT 38",
+   "petite_option": null,
+   "fit": "Straight leg with pressed creases.",
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Straight leg; input says delivered unhemmed, so a hem is expected.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/product/46376663162879103"
+   ],
+   "confidence": "low",
+   "note": "NAP Size & Fit empty; final sale. Sizes IT 38 to 48 (IT 38 sold out; IT 44 and 46 one left on 2026-12-01). Unhemmed status from input, not confirmed on this page."
+  },
+  {
+   "cat": "trousers",
+   "b": "Giuliva Heritage",
+   "n": "The Elsa Trousers (wool)",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "relaxed (Moda says straight)",
+   "hem": null,
+   "smallest_size": null,
+   "petite_option": null,
+   "fit": "Relaxed fit.",
+   "model": "5'10\" (bust 31, waist 23.5, hip 33.5 in), wears IT 38",
+   "alteration": "easy",
+   "alter_note": "Plain hem on a relaxed leg: routine shortening.",
+   "sources": [
+    "https://www.modaoperandi.com/women/p/giuliva-heritage-collection/the-elsa-trousers-wool-windowpane/634479"
+   ],
+   "confidence": "low",
+   "note": "No size range or measurements published on Moda."
+  },
+  {
+   "cat": "trousers",
+   "b": "Victoria Beckham",
+   "n": "Alina Tailored Trouser (ponte, black)",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "flare",
+   "hem": "finished",
+   "smallest_size": "UK 4",
+   "petite_option": null,
+   "fit": "Fitted: take a size up for comfort.",
+   "model": "180 cm, wears size 6",
+   "alteration": "moderate",
+   "alter_note": "4 cm hem allowance for lengthening; shortening a flare narrows it.",
+   "sources": [
+    "https://victoriabeckham.com/products/alina-tailored-trouser-in-black"
+   ],
+   "confidence": "medium",
+   "note": "No inseam/rise published. Size chart starts at UK 4-6 band (US 0-2); stock of UK 4 not confirmed."
+  },
+  {
+   "cat": "trousers",
+   "b": "Bottega Veneta",
+   "n": "Wool Twill Pants (box pleat, wide tapered leg)",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide tapered",
+   "hem": null,
+   "smallest_size": "IT 36",
+   "petite_option": null,
+   "fit": "Mid waist; box pleat; wide tapered leg.",
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Tapered leg: shortening needs re-tapering at the opening.",
+   "sources": [
+    "https://www.bottegaveneta.com/en-us/wool-twill-pants-tarragon-A002ZYV6YC03167.html"
+   ],
+   "confidence": "medium",
+   "note": "No measurements or model on page. Sizes 36 to 42 only."
+  },
+  {
+   "cat": "trousers",
+   "b": "Bottega Veneta",
+   "n": "Pleated virgin wool wide-leg pants",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide",
+   "hem": null,
+   "smallest_size": "IT 36",
+   "petite_option": null,
+   "fit": "True to size; high rise; non-stretch.",
+   "model": "180 cm, wears IT 38",
+   "alteration": "easy",
+   "alter_note": "Plain wide hem: routine shortening.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/bottega-veneta-pleated-virgin-wool-wide-leg-pants-beige-p01264870"
+   ],
+   "confidence": "medium",
+   "note": "No inseam published. IT 36 = US 0."
+  },
+  {
+   "cat": "trousers",
+   "b": "Stella McCartney",
+   "n": "High-Rise Wide-Leg Wool Pants",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide, pleated",
+   "hem": null,
+   "smallest_size": "IT 34",
+   "petite_option": null,
+   "fit": "True to size; regular fit; high rise; non-stretch.",
+   "model": null,
+   "alteration": "easy",
+   "alter_note": "Plain wide hem: routine shortening.",
+   "sources": [
+    "https://www.stellamccartney.com/women/trousers-6402063CU7032011.html"
+   ],
+   "confidence": "medium",
+   "note": "Only body measurements published (IT 34 waist 58, hip 84 cm). IT 34 = US 0."
+  }
+ ]
+}

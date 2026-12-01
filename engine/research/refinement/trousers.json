@@ -1,0 +1,1645 @@
+{
+ "category": "trousers",
+ "checked_date": "2026-11-30",
+ "method": "Refinement sub-criteria per rubric 'Tailored apparel refinement' (Cut and drape 35%, Tailoring finish 35%, Hand and surface of cloth 15%, Details and lining 15%). score_1_10 = 2 x weighted average of evidenced sub-criteria, re-weighted; computed only when at least 2 sub-criteria are evidenced and one of them is Cut and drape or Tailoring finish, otherwise insufficient_evidence=true and score_1_10=null. rankable=true only with 3+ evidenced sub-criteria; 2-sub-criterion scores lean on brand copy and should not be ranked against photo-verified ones. Basis tags: photo = high-resolution retailer or brand image viewed directly (URL in sources); expert = named editor or specialist; owner_report = customer or forum reports; spec = brand or retailer product copy. Spec-only sub-scores are capped at 4 for Tailoring finish unless hand work is specifically claimed. Cloth re-score per 'Mill rule revision': anchor read from recorded composition and evidence, composition gates applied as hard caps, then minus 0.5 if the mill is undisclosed. Trouser anchor convention: pure wool in a documented tailoring weave (gabardine, twill, flannel, barathea) = 4, plus 0.5 where a close-up photo or reviewer shows a dense, crisp cloth; pure wool with undocumented or less suitable weave = 3.5; small elastane or recycled shares read 0.5 lower. Coat anchor convention: 100% cashmere double-face = 5; cashmere 30%+ = 4.5; 80/20 to 90/10 wool-cashmere = 4 (4.5 with documented density); pure wool = 3.5; recycled or blended wool lower; gates cap.",
+ "brands": [
+  {
+   "brand": "Loro Piana",
+   "reference_item": "Becker Pants, virgin wool and silk barathea (FRW1315)",
+   "source_file": "trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Brand on-body image: slim straight leg with a sharp centre crease that runs unbroken to a clean break; extended tab waistband sits flat with no pull at the fly. Image only 690px.",
+     "sources": [
+      "https://media.loropiana.com/PRODUCTS/HYBRIS/FRW/FRW1315/8000/L3/E2CD6DC0-1742-4B94-ACE7-CE4AF25BC119_FRW1315_8000_MEDIUM.jpg",
+      "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Pressed crease from darts, flat tab waistband visible; brand lists covered-button back welts and horn button with metal hook. Inside build not shown.",
+     "sources": [
+      "https://media.loropiana.com/PRODUCTS/HYBRIS/FRW/FRW1315/8000/L3/E2CD6DC0-1742-4B94-ACE7-CE4AF25BC119_FRW1315_8000_MEDIUM.jpg",
+      "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Barathea shows a fine, smooth, low-lustre face at on-body distance; no close-up.",
+     "sources": [
+      "https://media.loropiana.com/PRODUCTS/HYBRIS/FRW/FRW1315/8000/L3/E2CD6DC0-1742-4B94-ACE7-CE4AF25BC119_FRW1315_8000_MEDIUM.jpg",
+      "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html"
+     ]
+    },
+    "Details and lining": {
+     "score": 4.5,
+     "basis": "spec",
+     "evidence": "Silk pocketing, horn waist button, fabric-covered back-welt buttons, cashmere zibeline side panel.",
+     "sources": [
+      "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html"
+     ]
+    },
+    "score_1_10": 8.5,
+    "evidenced_subcriteria": 4,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium",
+    "notes": "One Trustpilot report of unnamed Loro Piana trousers losing stitching within two weeks (style unknown; not counted here)."
+   },
+   "cloth_rescore": {
+    "score": 4.5,
+    "anchor_before_mill_penalty": 4.5,
+    "after_composition_gates": 4.5,
+    "gates": [
+     "Mill disclosed or in-house: no mill penalty"
+    ],
+    "evidence": "83% virgin wool / 17% silk barathea from a house that weaves its own cloth; not 5 because weight is unstated and silk can shine at wear points.",
+    "sources": [
+     "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html"
+    ],
+    "previous_cloth_score": 4.5
+   }
+  },
+  {
+   "brand": "Brunello Cucinelli",
+   "reference_item": "Flared sartorial trousers, virgin wool flannel (252M038PP9106)",
+   "source_file": "trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Single front pleat, zip and button, back welts, monili embroidery; no waistband or hand finishing detail; no image could be retrieved.",
+     "sources": [
+      "https://shop.brunellocucinelli.com/en-us/women/ready-to-wear/pants/flared-sartorial-trousers-252M038PP9106C006.html"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Monili trim; lining and pocketing not stated.",
+     "sources": [
+      "https://shop.brunellocucinelli.com/en-us/women/ready-to-wear/pants/flared-sartorial-trousers-252M038PP9106C006.html"
+     ]
+    },
+    "score_1_10": 7.0,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low",
+    "notes": "Brand copy only; treat as provisional."
+   },
+   "cloth_rescore": {
+    "score": 3.5,
+    "anchor_before_mill_penalty": 4,
+    "after_composition_gates": 4,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% worsted virgin wool flannel (documented tailoring weave); no density evidence beyond copy; mill unnamed. Calibration: below 4.5 because of the mill penalty; evidence holds.",
+    "sources": [
+     "https://shop.brunellocucinelli.com/en-us/women/ready-to-wear/pants/flared-sartorial-trousers-252M038PP9106C006.html",
+     "https://shop.brunellocucinelli.com/en-us/women/ready-to-wear/pants/sartorial-baggy-trousers-252MG908P8995C040.html"
+    ],
+    "previous_cloth_score": 4
+   }
+  },
+  {
+   "brand": "The Row",
+   "reference_item": "Dender pant, wool twill (wide-leg)",
+   "source_file": "trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Mytheresa detail: clean flat front, crease falls straight from the waistband, no drag lines at the fly or hip; pocket lies flat. Runs large per retailer.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/the-row-dender-wool-wide-leg-pants-blue-p01149350",
+      "https://www.mytheresa.com/image/1094/1238/100/44/P01149350_d1.jpg"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Sharp pressed crease, smooth waistband without rippling, narrow evenly set belt loops, invisible fly line.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/44/P01149350_d1.jpg"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Smooth, dense gabardine with a matte face; fine twill only faintly visible at this distance.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/44/P01149350_d1.jpg",
+      "https://www.mytheresa.com/us/en/women/the-row-dender-wool-wide-leg-pants-blue-p01149350"
+     ]
+    },
+    "Details and lining": {
+     "score": 4.5,
+     "basis": "spec",
+     "evidence": "Full 100% silk lining (recorded spec); zip with button and hook.",
+     "sources": [
+      "https://www.modaoperandi.com/women/p/the-row/dender-pant/707617",
+      "https://www.mytheresa.com/us/en/women/the-row-dender-wool-wide-leg-pants-blue-p01149350"
+     ]
+    },
+    "score_1_10": 8.5,
+    "evidenced_subcriteria": 4,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium"
+   },
+   "cloth_rescore": {
+    "score": 4.0,
+    "anchor_before_mill_penalty": 4.5,
+    "after_composition_gates": 4.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% wool gabardine, Italian-made; detail photo shows a dense, crisp crease-holding cloth; mill unnamed.",
+    "sources": [
+     "https://www.modaoperandi.com/women/p/the-row/dender-pant/707617",
+     "https://www.mytheresa.com/us/en/women/the-row-dender-wool-wide-leg-pants-blue-p01149350"
+    ],
+    "previous_cloth_score": 4
+   }
+  },
+  {
+   "brand": "Theory",
+   "reference_item": "Treeca Pant in Good Wool (N0201217)",
+   "source_file": "trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 2.5,
+     "basis": "owner_report",
+     "evidence": "Sibling Treeca 2 Good Wool: about 6 of 14 readable Nordstrom reviews report seams or pocket seams opening, several within a few wears.",
+     "sources": [
+      "https://www.nordstrom.com/s/theory-treeca-2-good-wool-crop-suit-pants-nordstrom-exclusive/4731435",
+      "https://www.theory.com/treeca-pant-in-good-wool/N0201217.html"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "score_1_10": null,
+    "evidenced_subcriteria": 1,
+    "rankable": false,
+    "insufficient_evidence": true,
+    "confidence": "low",
+    "notes": "Only one sub-criterion evidenced; sibling items."
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "94% merino / 6% elastane; the named Tollegno mill is contradicted by the product's own traceability panel (fabric made in Turkey), so treated as undisclosed.",
+    "sources": [
+     "https://www.theory.com/treeca-pant-in-good-wool/N0201217.html",
+     "https://www.theory.com/pleated-treeca-pant-in-good-wool/M0701210.html",
+     "https://www.theory.com/good-wool-by-theory.html"
+    ],
+    "previous_cloth_score": 3.5
+   }
+  },
+  {
+   "brand": "Toteme",
+   "reference_item": "Straight suit trousers black (Garderob, style 252-WRB0296-FB0026)",
+   "source_file": "trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Brand back-view image: clean seat with little drag, crease runs straight to the floor, leg falls without twisting; long length pools at the shoe.",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_SS25_GARDEROB_TROUSERS_STRAIGHT_SUIT_TROUSERS_252-WRB0296-FB0026_BLACK_057_5c290ad8-55d3-44be-a612-da3ffdfb4052.jpg",
+      "https://toteme.com/en-us/products/straight-suit-trousers-black"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Buttoned back welts set level, pressed crease, neat belt loops; hook and zip fly per retailer; made in Portugal by a named maker.",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_SS25_GARDEROB_TROUSERS_STRAIGHT_SUIT_TROUSERS_252-WRB0296-FB0026_BLACK_057_5c290ad8-55d3-44be-a612-da3ffdfb4052.jpg",
+      "https://www.mytheresa.com/us/en/women/toteme-straight-wool-blend-pants-black-p00825762"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "score_1_10": 7.5,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "medium",
+    "notes": "Good cut on a cloth that is 55% recycled polyester: Refinement and Cloth diverge sharply here. Retailer had it 30% off, final sale, when checked."
+   },
+   "cloth_rescore": {
+    "score": 1.5,
+    "anchor_before_mill_penalty": 2,
+    "after_composition_gates": 2,
+    "gates": [
+     "Polyester over 30% (55% recycled polyester) -> max 2 (not binding)",
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "55% recycled polyester / 45% RWS wool; mill unnamed.",
+    "sources": [
+     "https://toteme.com/en-us/products/straight-suit-trousers-black",
+     "https://toteme.com/en-us/products/straight-suit-trousers-black.json"
+    ],
+    "previous_cloth_score": 2
+   }
+  },
+  {
+   "brand": "Massimo Dutti",
+   "reference_item": "100% wool suit pants, dark grey (ref. 5050/516)",
+   "source_file": "trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Brand on-body image: pleats open cleanly and the leg falls straight with a pressed crease; some twisting and rippling below the knee in motion.",
+     "sources": [
+      "https://static.massimodutti.net/assets/public/8e94/c774/b7f84c529489/eb6ac29b3c34/05050516829-o6/05050516829-o6.jpg",
+      "https://www.massimodutti.com/us/100-wool-suit-pants-l05050516"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Zip and button, belt loops, on-seam side pockets, welt back pockets; no inside detail.",
+     "sources": [
+      "https://www.massimodutti.com/us/100-wool-suit-pants-l05050516"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Fine, even grey suiting face with no visible fuzz at on-body distance.",
+     "sources": [
+      "https://static.massimodutti.net/assets/public/8e94/c774/b7f84c529489/eb6ac29b3c34/05050516829-o6/05050516829-o6.jpg"
+     ]
+    },
+    "Details and lining": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "score_1_10": 6.6,
+    "evidenced_subcriteria": 3,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium"
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% wool, weave undocumented; mill unnamed.",
+    "sources": [
+     "https://www.massimodutti.com/us/100-wool-suit-pants-l05050516",
+     "https://www.massimodutti.com/us/women/suits/trousers-n3323"
+    ],
+    "previous_cloth_score": 3
+   }
+  },
+  {
+   "brand": "Ralph Lauren Collection",
+   "reference_item": "Dean Wool Gabardine Pant",
+   "source_file": "trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Brand on-body image: fitted through hip, long fluid wide leg with pressed crease falling straight; slight pocket gape with a hand inserted.",
+     "sources": [
+      "https://dtcralphlauren.scene7.com/is/image/PoloGSI/s7-AI290956804001_alternate1?$rl_4x5_zoom$",
+      "https://www.ralphlauren.com/women-clothing-pants/dean-wool-gabardine-pant/100034124.html"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Extended tab waistband lies flat, fly is clean, crease sharp front and back; brand lists hook-and-bar plus interior stay button.",
+     "sources": [
+      "https://dtcralphlauren.scene7.com/is/image/PoloGSI/s7-AI290956804001_alternate1?$rl_4x5_zoom$",
+      "https://www.ralphlauren.com/women-clothing-pants/dean-wool-gabardine-pant/100034124.html"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Smooth compact gabardine with even surface and soft lustre at on-body distance.",
+     "sources": [
+      "https://dtcralphlauren.scene7.com/is/image/PoloGSI/s7-AI290956804001_alternate1?$rl_4x5_zoom$",
+      "https://www.ralphlauren.com/women-clothing-pants/dean-wool-gabardine-pant/100034124.html"
+     ]
+    },
+    "Details and lining": {
+     "score": 4.5,
+     "basis": "spec",
+     "evidence": "Fully lined in silk satin (91% silk, 9% elastane); extended tab, interior stay button.",
+     "sources": [
+      "https://www.ralphlauren.com/women-clothing-pants/dean-wool-gabardine-pant/100034124.html"
+     ]
+    },
+    "score_1_10": 8.5,
+    "evidenced_subcriteria": 4,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium"
+   },
+   "cloth_rescore": {
+    "score": 4.0,
+    "anchor_before_mill_penalty": 4.5,
+    "after_composition_gates": 4.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% wool compact gabardine from an unnamed Italian mill; on-body photo shows a smooth, dense cloth.",
+    "sources": [
+     "https://www.ralphlauren.com/women-clothing-pants/dean-wool-gabardine-pant/100034124.html",
+     "https://www.neimanmarcus.com/p/ralph-lauren-collection-modern-wool-wide-leg-trousers-prod272470055"
+    ],
+    "previous_cloth_score": 4
+   }
+  },
+  {
+   "brand": "Max Mara",
+   "reference_item": "High-waisted wool trousers, medium grey (1136146206)",
+   "source_file": "trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3.5,
+     "basis": "photo",
+     "evidence": "Brand back-waist close-up: straight, even waistband seam, cleanly stitched back dart; brand lists wide tab, zip fly, small hook, wing pockets and pressed crease. Inside build not shown.",
+     "sources": [
+      "https://b2c-media.maxmara.com/sys-master/m0/MM/2026/2/1136146206/006/s3details/1136146206006-e-mxmextra_normal.jpg",
+      "https://us.maxmara.com/p-1136146206006-mxmextra-medium-grey"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Close-up shows an even, dense grey mélange with a soft flannel-like nap and no shine.",
+     "sources": [
+      "https://b2c-media.maxmara.com/sys-master/m0/MM/2026/2/1136146206/006/s3details/1136146206006-e-mxmextra_normal.jpg"
+     ]
+    },
+    "Details and lining": {
+     "score": 3,
+     "basis": "photo",
+     "evidence": "Tonal embroidered logo on the back waistband; lining not stated.",
+     "sources": [
+      "https://b2c-media.maxmara.com/sys-master/m0/MM/2026/2/1136146206/006/s3details/1136146206006-e-mxmextra_normal.jpg",
+      "https://us.maxmara.com/p-1136146206006-mxmextra-medium-grey"
+     ]
+    },
+    "score_1_10": 7.0,
+    "evidenced_subcriteria": 3,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium",
+    "notes": "No on-body full-length image viewed, so Cut and drape not scored."
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "97% virgin wool / 3% elastane; weave and mill unstated.",
+    "sources": [
+     "https://us.maxmara.com/p-1136146206006-mxmextra-medium-grey",
+     "https://www.mytheresa.com/us/en/women/max-mara-virgin-wool-straight-pants-brown-p01096060"
+    ],
+    "previous_cloth_score": 3.5
+   }
+  },
+  {
+   "brand": "Weekend Max Mara",
+   "reference_item": "Stretch wool flannel trousers (WE5136046206)",
+   "source_file": "trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Elasticated waist replaces a built waistband; patch back pockets with flap and button.",
+     "sources": [
+      "https://us.weekendmaxmara.com/p-we5136046206003-wkdhateley-medium-grey"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "score_1_10": null,
+    "evidenced_subcriteria": 1,
+    "rankable": false,
+    "insufficient_evidence": true,
+    "confidence": "low",
+    "notes": "Only one sub-criterion evidenced."
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "99% virgin wool / 1% elastane stretch flannel; mill unstated.",
+    "sources": [
+     "https://us.weekendmaxmara.com/p-we5136046206003-wkdhateley-medium-grey",
+     "https://us.weekendmaxmara.com/p-we5136075206003-adelfi-medium-grey"
+    ],
+    "previous_cloth_score": 3.5
+   }
+  },
+  {
+   "brand": "Joseph",
+   "reference_item": "Coleman Long Gabardine Stretch Trousers (jf0096460010)",
+   "source_file": "trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Side pockets, belt loops, zip fly (copy and flat photo); internals not stated.",
+     "sources": [
+      "https://joseph-fashion.com/en-us/products/coleman-long-gabardine-stretch-trousers-black-jf0096460010"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "score_1_10": null,
+    "evidenced_subcriteria": 1,
+    "rankable": false,
+    "insufficient_evidence": true,
+    "confidence": "low",
+    "notes": "Only one sub-criterion evidenced."
+   },
+   "cloth_rescore": {
+    "score": 2.0,
+    "anchor_before_mill_penalty": 2.5,
+    "after_composition_gates": 2.5,
+    "gates": [
+     "Viscose over 30% (53%) -> max 2.5 (not binding)",
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "53% viscose / 42% cotton / 5% elastane; not wool.",
+    "sources": [
+     "https://joseph-fashion.com/en-us/products/coleman-long-gabardine-stretch-trousers-black-jf0096460010",
+     "https://www.next.co.uk/style/su485858/ad5316"
+    ],
+    "previous_cloth_score": 2.5
+   }
+  },
+  {
+   "brand": "Khaite",
+   "reference_item": "August Pant (recurring style; black wool and storm colorways)",
+   "source_file": "trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Paired reverse pleats set close to the waistband, on-seam pockets, back welts, belt loops; made in USA; no waistband or inside detail.",
+     "sources": [
+      "https://khaite.com/collections/pants/products/august-pant-in-black-wool"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "score_1_10": null,
+    "evidenced_subcriteria": 1,
+    "rankable": false,
+    "insufficient_evidence": true,
+    "confidence": "low",
+    "notes": "Only one sub-criterion evidenced."
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "90% virgin wool / 8% cashmere / 2% elastane at shirting weight (less suited to holding a crease); Italian mill unnamed.",
+    "sources": [
+     "https://khaite.com/collections/pants/products/august-pant-in-black-wool",
+     "https://khaite.com/products/august-pant-in-storm"
+    ],
+    "previous_cloth_score": 3.5
+   }
+  },
+  {
+   "brand": "Gabriela Hearst",
+   "reference_item": "Vesta Flare Pant in Spice Virgin Wool",
+   "source_file": "trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Custom waistband hardware, zip fly, back welts, Italian make; internals undisclosed.",
+     "sources": [
+      "https://gabrielahearst.com/products/vesta-pant-spice-virgin-wool"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Custom branded waistband hardware; lining not stated.",
+     "sources": [
+      "https://gabrielahearst.com/products/vesta-pant-spice-virgin-wool"
+     ]
+    },
+    "score_1_10": 7.0,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low"
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% virgin wool, textured barre weave rather than a gabardine; mill unnamed.",
+    "sources": [
+     "https://gabrielahearst.com/products/vesta-pant-spice-virgin-wool"
+    ],
+    "previous_cloth_score": 3.5
+   }
+  },
+  {
+   "brand": "Studio Nicholson",
+   "reference_item": "Sperro Wool Tailored Pant in Black (melton)",
+   "source_file": "trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Brand side image: leg falls cleanly from the double reverse pleats, crease straight, slight taper, no seat drag.",
+     "sources": [
+      "https://cdn.shopify.com/s/files/1/1070/4650/files/SPERROSNW-1367MELTONTAILORINGBLACK4.jpg",
+      "https://www.studionicholson.com/products/sperro-wool-tailored-pant-in-black"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Bar, tab and zip closure, buttoned rear welts, slanted front pockets, sharply pressed creases.",
+     "sources": [
+      "https://www.studionicholson.com/products/sperro-wool-tailored-pant-in-black"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Bar-and-tab closure, buttoned rear welts; lining not stated.",
+     "sources": [
+      "https://www.studionicholson.com/products/sperro-wool-tailored-pant-in-black"
+     ]
+    },
+    "score_1_10": 7.4,
+    "evidenced_subcriteria": 3,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "low"
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% virgin wool melton: dense but a felted coating-type cloth rather than a crease suiting; mill unnamed.",
+    "sources": [
+     "https://www.studionicholson.com/products/sperro-wool-tailored-pant-in-black",
+     "https://www.studionicholson.com/collections/the-sperro"
+    ],
+    "previous_cloth_score": 3.5
+   }
+  },
+  {
+   "brand": "Vince",
+   "reference_item": "High Waist Wide Leg Trouser",
+   "source_file": "trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Zip fly, hook-and-bar, slant pockets, back welts, pressed creases.",
+     "sources": [
+      "https://www.nordstrom.com/s/vince-high-waist-wide-leg-trouser/8938064"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "score_1_10": null,
+    "evidenced_subcriteria": 1,
+    "rankable": false,
+    "insufficient_evidence": true,
+    "confidence": "low",
+    "notes": "Only one sub-criterion evidenced; one rating-only review."
+   },
+   "cloth_rescore": {
+    "score": 1.5,
+    "anchor_before_mill_penalty": 2,
+    "after_composition_gates": 2,
+    "gates": [
+     "Polyester over 30% (63%) -> max 2 (not binding)",
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "63% polyester / 33% wool / 4% elastane.",
+    "sources": [
+     "https://www.nordstrom.com/s/vince-high-waist-wide-leg-trouser/8938064"
+    ],
+    "previous_cloth_score": 2
+   }
+  },
+  {
+   "brand": "The Frankie Shop",
+   "reference_item": "Layton pleated wool-blend suit pants",
+   "source_file": "trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Concealed hook and zip, pleats, slant and welt pockets.",
+     "sources": [
+      "https://www.modaoperandi.com/women/p/the-frankie-shop/layton-wool-blend-suit-pants/554500"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Partial polyester lining.",
+     "sources": [
+      "https://www.modaoperandi.com/women/p/the-frankie-shop/layton-wool-blend-suit-pants/554500"
+     ]
+    },
+    "score_1_10": 5.7,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low"
+   },
+   "cloth_rescore": {
+    "score": 1.5,
+    "anchor_before_mill_penalty": 2,
+    "after_composition_gates": 2,
+    "gates": [
+     "Synthetics over 30% (40% combined incl. acrylic) -> max 2 (not binding)",
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "60% wool / 15% polyester / 15% polyamide / 10% acrylic.",
+    "sources": [
+     "https://www.modaoperandi.com/women/p/the-frankie-shop/layton-wool-blend-suit-pants/554500",
+     "https://www.mytheresa.com/en-gb/frankie-shop-layton-wool-blend-suit-pants-2477871.html",
+     "https://www.endource.com/product/the-frankie-shop-layton-pleated-wool-wide-leg-pants/Zmf6zAphtAABeoiZ"
+    ],
+    "previous_cloth_score": 2
+   }
+  },
+  {
+   "brand": "Aritzia",
+   "reference_item": "Babaton Agency Pant (City Wool)",
+   "source_file": "trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "One reviewer: fit is acceptable but loose at the hip; n=2 written reviews.",
+     "sources": [
+      "https://www.aritzia.com/us/en/product/agency-pant/99375.html"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 2.5,
+     "basis": "owner_report",
+     "evidence": "Reviewer found the zip heavy and industrial, pockets arrived stitched shut, and notes other buyers reported a seam where a pocket should be.",
+     "sources": [
+      "https://www.aritzia.com/us/en/product/agency-pant/99375.html"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 3.5,
+     "basis": "owner_report",
+     "evidence": "Reviewer: the Italian stretch twill softens with wear, does not pill or bag out.",
+     "sources": [
+      "https://www.aritzia.com/us/en/product/agency-pant/99375.html"
+     ]
+    },
+    "Details and lining": {
+     "score": 2.5,
+     "basis": "owner_report",
+     "evidence": "Half-lined in polyester; one reviewer disliked it enough to plan a silk relining.",
+     "sources": [
+      "https://www.aritzia.com/us/en/product/agency-pant/99375.html"
+     ]
+    },
+    "score_1_10": 5.6,
+    "evidenced_subcriteria": 4,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium",
+    "notes": "Very small sample (2 written reviews)."
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "95% wool / 5% elastane Italian twill; mill unnamed.",
+    "sources": [
+     "https://www.aritzia.com/en/product/agency-pant/99375.html"
+    ],
+    "previous_cloth_score": 3.5
+   }
+  },
+  {
+   "brand": "Sézane",
+   "reference_item": "Izia Trousers",
+   "source_file": "trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 3.5,
+     "basis": "owner_report",
+     "evidence": "Independent reviewer who handled them reports good drape.",
+     "sources": [
+      "https://mademoisellejaime.substack.com/p/is-sezane-still-worth-it-fall-winter-2026-review"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 2.5,
+     "basis": "owner_report",
+     "evidence": "Seam puckering reported on another Sézane wool trouser; reference arrived unlined although listed as lined.",
+     "sources": [
+      "https://mademoisellejaime.substack.com/p/is-sezane-still-worth-it-fall-winter-2026-review",
+      "https://fabricateurialist.substack.com/p/sezane-pants-review"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 3.5,
+     "basis": "owner_report",
+     "evidence": "Reviewer: substantial, traditional wool hand, not silky; may itch unlined.",
+     "sources": [
+      "https://mademoisellejaime.substack.com/p/is-sezane-still-worth-it-fall-winter-2026-review"
+     ]
+    },
+    "Details and lining": {
+     "score": 2.5,
+     "basis": "owner_report",
+     "evidence": "Unlined despite listing; metal zip with hooks and button belt tabs.",
+     "sources": [
+      "https://mademoisellejaime.substack.com/p/is-sezane-still-worth-it-fall-winter-2026-review"
+     ]
+    },
+    "score_1_10": 6.0,
+    "evidenced_subcriteria": 4,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium"
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% wool with substantial hand per reviewer; weave and mill unstated.",
+    "sources": [
+     "https://mademoisellejaime.substack.com/p/is-sezane-still-worth-it-fall-winter-2026-review",
+     "https://fabricateurialist.substack.com/p/sezane-pants-review"
+    ],
+    "previous_cloth_score": 3
+   }
+  },
+  {
+   "brand": "COS",
+   "reference_item": "Slim Tailored Wool Trousers (1208582001)",
+   "source_file": "trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Unlined, darts, pressed creases, side button adjusters.",
+     "sources": [
+      "https://www.cos.com/en-us/women/womenswear/trousers/wool/product/slim-tailored-wool-trousers-grey-1208582001"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Cotton pocketing, side button adjusters; unlined.",
+     "sources": [
+      "https://www.cos.com/en-us/women/womenswear/trousers/wool/product/slim-tailored-wool-trousers-grey-1208582001"
+     ]
+    },
+    "score_1_10": 5.3,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low"
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% RWS wool on the reference; weave and mill unstated (sibling flannel is 39% recycled polyester).",
+    "sources": [
+     "https://www.cos.com/en-us/women/womenswear/trousers/wool/product/slim-tailored-wool-trousers-grey-1208582001",
+     "https://www.cos.com/en-gb/women/womenswear/trousers/straight-fit/product/wool-flannel-straight-leg-trousers-black-1294885002"
+    ],
+    "previous_cloth_score": 3
+   }
+  },
+  {
+   "brand": "Giuliva Heritage",
+   "reference_item": "The Elsa Trousers, wool (windowpane colorway at US retail)",
+   "source_file": "trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Made in Naples; sibling Janice has a hand-stitched concealed fastening, cotton-trimmed interior and is sold unhemmed for tailoring.",
+     "sources": [
+      "https://www.modaoperandi.com/women/p/giuliva-heritage-collection/the-elsa-trousers-wool-windowpane/634479"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Cotton-trimmed interior; lining not stated.",
+     "sources": [
+      "https://www.modaoperandi.com/women/p/giuliva-heritage-collection/the-elsa-trousers-wool-windowpane/634479"
+     ]
+    },
+    "score_1_10": 7.7,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low",
+    "notes": "Tailoring finish leans on the sibling Janice (flagged)."
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% wool (windowpane), weave and mill unstated.",
+    "sources": [
+     "https://www.modaoperandi.com/women/p/giuliva-heritage-collection/the-elsa-trousers-wool-windowpane/634479",
+     "https://giulivaheritage.com/products/elsa-trousers-in-wool",
+     "https://giulivaheritage.com/products/janice-trousers-in-wool-flannel",
+     "https://giulivaheritage.com/pages/about"
+    ],
+    "previous_cloth_score": 3.5
+   }
+  },
+  {
+   "brand": "Prada",
+   "reference_item": "Wool pants, navy, wide leg with fabric belt (P286IH_1XMY_F0008)",
+   "source_file": "additions/trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Zip fly with hook, angled slash pockets, buttoned back welts, self-fabric belt; listed unlined; no inside detail.",
+     "sources": [
+      "https://www.prada.com/us/en/p/wool-pants/P286IH_1XMY_F0008_S_OOO"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Self-fabric belt, buttoned back welts; unlined.",
+     "sources": [
+      "https://www.prada.com/us/en/p/wool-pants/P286IH_1XMY_F0008_S_OOO"
+     ]
+    },
+    "score_1_10": 7.0,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low"
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% virgin wool; weave, weight and mill not disclosed.",
+    "sources": [
+     "https://www.prada.com/us/en/p/wool-pants/P286IH_1XMY_F0008_S_OOO",
+     "https://www.mytheresa.com/us/en/women/prada-checked-wool-wide-leg-pants-grey-p01154886"
+    ],
+    "previous_cloth_score": 4
+   }
+  },
+  {
+   "brand": "Celine",
+   "reference_item": "Jazz Trousers, black (RP12U650D.38NO)",
+   "source_file": "additions/trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Brand close-up: belt loop folded and tacked cleanly, pleats pressed sharp, waistband seam straight with no puckering.",
+     "sources": [
+      "https://image.celine.com/asset/70ffeb1a-7bcc-42f6-bd3e-eeec85b08f0f/RP12U650D-38NO_3_SPR27_W_V1.jpg",
+      "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/jazz-trousers-RP12U650D.38NO.html"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Crisp, tight, steep twill with clean definition (gabardine-type face), dense and even.",
+     "sources": [
+      "https://image.celine.com/asset/70ffeb1a-7bcc-42f6-bd3e-eeec85b08f0f/RP12U650D-38NO_3_SPR27_W_V1.jpg"
+     ]
+    },
+    "Details and lining": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Horn buttons on back welt pockets, zip with hook-and-eye; lining not stated.",
+     "sources": [
+      "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/jazz-trousers-RP12U650D.38NO.html"
+     ]
+    },
+    "score_1_10": 8.2,
+    "evidenced_subcriteria": 3,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium",
+    "notes": "Cut and drape not scored: no on-body image viewed."
+   },
+   "cloth_rescore": {
+    "score": 4.0,
+    "anchor_before_mill_penalty": 4.5,
+    "after_composition_gates": 4.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% wool; brand close-up shows a tight, crisp gabardine-type twill; mill unnamed.",
+    "sources": [
+     "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/jazz-trousers-RP12U650D.38NO.html",
+     "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/kick-flare-trousers-RP0XA092D.38NO.html",
+     "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/pegged-trousers-RP0SF3K78.01OW.html"
+    ],
+    "previous_cloth_score": 4
+   }
+  },
+  {
+   "brand": "Saint Laurent",
+   "reference_item": "Pleated wool gabardine wide-leg pants (Mytheresa P01180553)",
+   "source_file": "additions/trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 4.5,
+     "basis": "photo",
+     "evidence": "Mytheresa detail: deep double pleats open and fall cleanly into a pressed crease; high waist sits flat; no drag at the fly. Runs small per retailer.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/saint-laurent-pleated-wool-gabardine-wide-leg-pants-brown-p01180553",
+      "https://www.mytheresa.com/image/1094/1238/100/e3/P01180553_d1.jpg"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Flat waistband, neat belt loops, smooth fly, sharp pleat edges; hems left unfinished for tailoring.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/e3/P01180553_d1.jpg",
+      "https://www.mytheresa.com/us/en/women/saint-laurent-pleated-wool-gabardine-wide-leg-pants-brown-p01180553"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 4,
+     "basis": "photo",
+     "evidence": "Clearly defined gabardine twill, dense and even.",
+     "sources": [
+      "https://www.mytheresa.com/image/1094/1238/100/e3/P01180553_d1.jpg"
+     ]
+    },
+    "Details and lining": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Pocketing 97% cotton 3% elastane; body lining not stated.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/saint-laurent-pleated-wool-gabardine-wide-leg-pants-brown-p01180553"
+     ]
+    },
+    "score_1_10": 8.2,
+    "evidenced_subcriteria": 4,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium"
+   },
+   "cloth_rescore": {
+    "score": 4.0,
+    "anchor_before_mill_penalty": 4.5,
+    "after_composition_gates": 4.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% wool gabardine (Mytheresa), detail photo shows dense, well-defined twill; mill unnamed.",
+    "sources": [
+     "https://www.mytheresa.com/int/en/women/saint-laurent-pleated-wool-gabardine-wide-leg-pants-brown-p01180553",
+     "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/pleated-grain-de-poudre-wool-straight-leg-pants/46376663163029921",
+     "https://www.harrods.com/en-in/p/saint-laurent-wool-tailored-trousers-000000000007889888"
+    ],
+    "previous_cloth_score": 4
+   }
+  },
+  {
+   "brand": "Bottega Veneta",
+   "reference_item": "Wool Twill Pants, tarragon (A002ZYV6YC03167)",
+   "source_file": "additions/trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Box pleat, zip/hook/button; sibling sold unhemmed with cotton pocketing.",
+     "sources": [
+      "https://www.bottegaveneta.com/en-us/wool-twill-pants-tarragon-A002ZYV6YC03167.html",
+      "https://www.mytheresa.com/gb/en/women/bottega-veneta-wide-leg-wool-pants-blue-p00830095"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Sibling: 100% cotton pocketing; lining not stated.",
+     "sources": [
+      "https://www.mytheresa.com/gb/en/women/bottega-veneta-wide-leg-wool-pants-blue-p00830095"
+     ]
+    },
+    "score_1_10": 7.0,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low"
+   },
+   "cloth_rescore": {
+    "score": 3.5,
+    "anchor_before_mill_penalty": 4,
+    "after_composition_gates": 4,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "Lightweight 100% wool twill (documented weave), Italian-made; material section empty on brand page; mill unnamed.",
+    "sources": [
+     "https://www.bottegaveneta.com/en-us/wool-twill-pants-tarragon-A002ZYV6YC03167.html",
+     "https://www.bottegaveneta.com/en-us/wool-grain-de-poudre-pants-double-black-A003XTV66I01010.html",
+     "https://www.mytheresa.com/gb/en/women/bottega-veneta-wide-leg-wool-pants-blue-p00830095"
+    ],
+    "previous_cloth_score": 4
+   }
+  },
+  {
+   "brand": "Victoria Beckham",
+   "reference_item": "Alina Trouser, dark grey melange, 100% wool (22388)",
+   "source_file": "additions/trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Zip fly with double hook and bar, patch pockets; sibling VB wide-leg states a 4cm hem allowance and half lining.",
+     "sources": [
+      "https://www.victoriabeckham.com/products/alina-trouser-in-dark-grey-melange-22388"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Sibling half lining; lining fibre not stated.",
+     "sources": [
+      "https://www.victoriabeckham.com/products/alina-trouser-in-dark-grey-melange-22388"
+     ]
+    },
+    "score_1_10": 7.0,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low"
+   },
+   "cloth_rescore": {
+    "score": 3.5,
+    "anchor_before_mill_penalty": 4,
+    "after_composition_gates": 4,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% wool described by the brand as a dense flannel; Portugal; mill unnamed. Watch colourways: the Alina name is also sold in polyester-heavy blends.",
+    "sources": [
+     "https://www.victoriabeckham.com/products/alina-trouser-in-dark-grey-melange-22388",
+     "https://victoriabeckham.com/products/wide-leg-trouser-in-dark-fern-19911",
+     "https://www.victoriabeckham.com/products/alina-trouser-in-ore-melange-22386"
+    ],
+    "previous_cloth_score": 3.5
+   }
+  },
+  {
+   "brand": "Stella McCartney",
+   "reference_item": "High-Rise Wide-Leg Wool Pants (6402063CU7032011)",
+   "source_file": "additions/trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Flat waistband with belt loops, concealed zip, side pockets, pleated legs.",
+     "sources": [
+      "https://www.stellamccartney.com/women/trousers-6402063CU7032011.html"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "score_1_10": null,
+    "evidenced_subcriteria": 1,
+    "rankable": false,
+    "insufficient_evidence": true,
+    "confidence": "low",
+    "notes": "Only one sub-criterion evidenced."
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% RWS wool, midweight, weave unstated; mill unnamed.",
+    "sources": [
+     "https://www.stellamccartney.com/women/trousers-6402063CU7032011.html",
+     "https://www.mytheresa.com/us/en/women/stella-mccartney-wool-and-silk-wide-leg-pants-brown-p01210000"
+    ],
+    "previous_cloth_score": 3.5
+   }
+  },
+  {
+   "brand": "Reiss",
+   "reference_item": "Coleta Wool Pinstripe Wide-Leg Suit Trousers, grey (915-454)",
+   "source_file": "additions/trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 3.5,
+     "basis": "owner_report",
+     "evidence": "Brand-level forum comments (2) praise Reiss trousers for cut; not item-specific.",
+     "sources": [
+      "https://www.mumsnet.com/talk/style_and_beauty/4865342-how-does-reiss-survive?page=2"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Side and back welt pockets, double hook-and-bar with zip; one brand-level report of a zip failing after washes.",
+     "sources": [
+      "https://www.reiss.com/us/en/style/sv294265/915454",
+      "https://www.mumsnet.com/talk/style_and_beauty/4865342-how-does-reiss-survive?page=2"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "score_1_10": 6.5,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low"
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "98% wool / 2% elastane pinstripe; mill unnamed.",
+    "sources": [
+     "https://www.reiss.com/us/en/style/sv294265/915454"
+    ],
+    "previous_cloth_score": 3
+   }
+  },
+  {
+   "brand": "ME+EM",
+   "reference_item": "Icon Pant, Light Wool Tailoring, mole",
+   "source_file": "additions/trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Brand-level: several owners say ME+EM trousers run long or loose; two praise them.",
+     "sources": [
+      "https://www.mumsnet.com/talk/style_and_beauty/4458693-Me-Em"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Stitched-down double pleats, centre-front zip, double belt loops.",
+     "sources": [
+      "https://www.meandem.com/us/wide-pleat-front-trouser-mole"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Lined in 100% recycled polyester.",
+     "sources": [
+      "https://www.meandem.com/us/wide-pleat-front-trouser-mole"
+     ]
+    },
+    "score_1_10": 5.8,
+    "evidenced_subcriteria": 3,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "low"
+   },
+   "cloth_rescore": {
+    "score": 3.0,
+    "anchor_before_mill_penalty": 3.5,
+    "after_composition_gates": 3.5,
+    "gates": [
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% wool light brushed tailoring cloth; Turkiye; mill unnamed.",
+    "sources": [
+     "https://www.meandem.com/us/wide-pleat-front-trouser-mole",
+     "https://www.harrods.com/en-gb/p/meem-wool-pleated-wide-leg-trousers-000000000007975663"
+    ],
+    "previous_cloth_score": 3.5
+   }
+  },
+  {
+   "brand": "Reformation",
+   "reference_item": "Mason Pant, black (1305906BLK)",
+   "source_file": "additions/trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "RTR renters (n=11): 4 too short, 4 tight at the waist; editors like the silhouette but note length runs long for petites.",
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/REF110",
+      "https://thezoereport.com/fashion/reformation-mason-pants-review",
+      "https://www.whowhatwear.com/reformation-mason-pants"
+     ]
+    },
+    "Tailoring finish": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Button and zip fly, front buttons, double tucks, side pockets; no back welts or waistband build.",
+     "sources": [
+      "https://www.thereformation.com/products/mason-pant/1305906BLK.html"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": 2.5,
+     "basis": "expert",
+     "evidence": "Editors find the lyocell light and breathable but quick to wrinkle; a renter found it thin.",
+     "sources": [
+      "https://thezoereport.com/fashion/reformation-mason-pants-review",
+      "https://www.whowhatwear.com/reformation-mason-pants",
+      "https://www.renttherunway.com/product_reviews/REF110"
+     ]
+    },
+    "Details and lining": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "No lining mentioned; plain trims.",
+     "sources": [
+      "https://www.thereformation.com/products/mason-pant/1305906BLK.html"
+     ]
+    },
+    "score_1_10": 5.3,
+    "evidenced_subcriteria": 4,
+    "rankable": true,
+    "insufficient_evidence": false,
+    "confidence": "medium"
+   },
+   "cloth_rescore": {
+    "score": 1.5,
+    "anchor_before_mill_penalty": 2,
+    "after_composition_gates": 2,
+    "gates": [
+     "Cellulosic over 30% (100% lyocell) -> max 2.5 (not binding)",
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "100% TENCEL lyocell, not wool.",
+    "sources": [
+     "https://www.thereformation.com/products/mason-pant/1305906BLK.html"
+    ],
+    "previous_cloth_score": 2
+   }
+  },
+  {
+   "brand": "Zara",
+   "reference_item": "ZW Collection Wool-Blend Darted Pants, navy (2017/305/401)",
+   "source_file": "additions/trousers.json",
+   "refinement": {
+    "Cut and drape": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Tailoring finish": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Concealed side-seam pockets, front darts, zip with button and metal hook; no back welts.",
+     "sources": [
+      "https://www.zara.com/us/en/wool-blend-darted-pants-zw-collection-p02017305.html"
+     ]
+    },
+    "Hand and surface of cloth": {
+     "score": null,
+     "basis": null,
+     "evidence": "No observable evidence found (no usable detail photo, expert review or owner report for this point).",
+     "sources": []
+    },
+    "Details and lining": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Lining not stated; basic metal hook.",
+     "sources": [
+      "https://www.zara.com/us/en/wool-blend-darted-pants-zw-collection-p02017305.html"
+     ]
+    },
+    "score_1_10": 5.0,
+    "evidenced_subcriteria": 2,
+    "rankable": false,
+    "insufficient_evidence": false,
+    "confidence": "low"
+   },
+   "cloth_rescore": {
+    "score": 2.5,
+    "anchor_before_mill_penalty": 3,
+    "after_composition_gates": 3,
+    "gates": [
+     "Polyamide 8%: under the 10% gate",
+     "Mill undisclosed -> minus 0.5 (revised rule; no longer a cap)"
+    ],
+    "evidence": "88% wool / 8% polyamide / 4% elastane; mill unnamed.",
+    "sources": [
+     "https://www.zara.com/us/en/wool-blend-darted-pants-zw-collection-p02017305.html"
+    ],
+    "previous_cloth_score": 3
+   }
+  }
+ ]
+}

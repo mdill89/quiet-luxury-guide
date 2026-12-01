@@ -1,0 +1,1356 @@
+{
+ "category": "Coats",
+ "checked_date": "2026-11-30",
+ "brands": [
+  {
+   "brand": "Prada",
+   "line": "Prada women's ready-to-wear (main line)",
+   "reference_item": "Single-breasted double cashmere and wool coat, Black (P642TE_179B_F0002)",
+   "item_type": "long single-breasted coat, unlined double cloth",
+   "price_usd": 7000,
+   "price_source": "https://www.prada.com/us/en/p/single-breasted-double-cashmere-and-wool-coat/P642TE_179B_F0002_S_OOO",
+   "price_note": "Full retail on prada.com US, checked 2026-11-30 (listing and product page both $7,000; no markdown shown).",
+   "made_in": "Not stated on US page ('Imported')",
+   "maker": "unknown (Prada does not name the cloth mill)",
+   "specs": "80% virgin wool / 20% cashmere double-weave cloth; unlined; shirt collar; leather-covered buttons; angled pockets; 102 cm length",
+   "spec_sheet": {
+    "composition": "Main material 80% virgin wool, 20% cashmere (double-weave); garment unlined",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "US page says only 'Imported'; country not shown",
+    "construction": "Unlined double cloth, shirt-style collar, leather-covered buttons, angled pockets; no hand-finishing stated",
+    "disclosure": 1,
+    "sources": [
+     "https://www.prada.com/us/en/p/single-breasted-double-cashmere-and-wool-coat/P642TE_179B_F0002_S_OOO",
+     "https://www.prada.com/us/en/womens/ready-to-wear/jackets-and-coats/c/10052US"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Double-weave 80/20 virgin wool and cashmere reads 4 on the anchor; mill not named so the gate also caps at 4.",
+     "sources": [
+      "https://www.prada.com/us/en/p/single-breasted-double-cashmere-and-wool-coat/P642TE_179B_F0002_S_OOO"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Unlined double-cloth build with leather-covered buttons; no hand-set collar, pick stitching or handmade buttonholes documented. Same reading as the Loro Piana Francesca double-fabric coat.",
+     "sources": [
+      "https://www.prada.com/us/en/p/single-breasted-double-cashmere-and-wool-coat/P642TE_179B_F0002_S_OOO"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports for Prada wool coats found in Mumsnet coat threads or elsewhere in this pass.",
+     "sources": [
+      "https://www.mumsnet.com/talk/style_and_beauty/5445352-good-quality-wool-coat-that-will-not-bobble-where",
+      "https://www.mumsnet.com/talk/style_and_beauty/5417319-is-it-mad-to-buy-a-100-wool-coat"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC review sample found.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Mumsnet wool-coat threads (2), TRR listing condition grades"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No Prada coat owner reports found. Brand site has no reviews."
+   },
+   "red_team": "US page gives no country of origin (just 'Imported'), so made-in could not be confirmed. A small triangle plaque sits inside the collar (visible in product photo), not outside. TRR resale of Prada wool coats is weak (median 24.5% of est. retail across 18 listings), which suggests no special wear premium. No decline reports found.",
+   "resale_retention_pct": 24.5,
+   "resale_source": "https://www.therealreal.com/designers/prada/women/clothing/coats (18 wool/unspecified coat listings with est. retail, asking prices, 14-73%, median 24.5%; brand-level, mixed years)",
+   "confidence": "low",
+   "notes": "Single source for specs (brand page). Verified on Cloth + Construction from spec; both scores reflect non-disclosure, not defects.",
+   "desirability": {
+    "profile": "Quiet luxury (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": 24.5,
+    "resale_source": "TRR coats page, n=18, asking prices vs est. retail; brand-level",
+    "resale_level": "brand",
+    "resale_score": 2.0,
+    "demand_evidence": "Prada #1 Lyst Q3-26 (+5), #6 Q2-26, #7 Q1-26, #5 Q4-25; Prada brand retail sales only +2% organic 9M-26 (+1% Q3), so brand heat outruns revenue; demand is bag/pouch-led, not coat-specific.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/business/prada-delivers-resilient-nine-month-results-with-net-revenues-of-4-54-billion-euros/2026102275343"
+    ],
+    "demand_score": 8,
+    "insider_recognition_evidence": "Major luxury house; not a defining quiet-luxury name in coats. No quiet-luxury coverage checked this pass.",
+    "insider_recognition_score": 5,
+    "full_price_discipline_evidence": "Reference coat at full price on prada.com during Cyber Monday week; no brand-site sale seen. Retailer markdown history not checked.",
+    "full_price_discipline_sources": [
+     "https://www.prada.com/us/en/p/single-breasted-double-cashmere-and-wool-coat/P642TE_179B_F0002_S_OOO"
+    ],
+    "full_price_discipline_score": 7,
+    "taste_discretion_evidence": "Plain coat; only a small triangle plaque inside the collar; covered buttons.",
+    "taste_discretion_score": 8,
+    "icon_evidence": "Reference item not found on fetched editorial lists (WWW 2026 long wool coats list).",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats"
+    ],
+    "icon_score": 2,
+    "score": 5.8,
+    "momentum": 9,
+    "staying_power": 7,
+    "since_year": null,
+    "staying_power_evidence": "Prada in Lyst top 20 in all four quarters observed (Q4-25 to Q3-26); house has decades of history; reference coat is a seasonal style with no continuous-production evidence; resale weak.",
+    "trend_volatility": false,
+    "hype_score_step8": 4.1,
+    "confidence": "medium",
+    "notes": "Brand-level demand; coat-specific demand unknown."
+   }
+  },
+  {
+   "brand": "Celine",
+   "line": "Celine women's ready-to-wear",
+   "reference_item": "Doubleface Cashmere Coat, Madeleine (RM0KN6700.02AQ)",
+   "item_type": "long double-breasted coat, double-face cashmere",
+   "price_usd": 7400,
+   "price_source": "https://www.celine.com/en-us/women/ready-to-wear/coats/doubleface-cashmere-coat-RM0KN6700.02AQ.html",
+   "price_note": "Full retail on celine.com US (search listing and product page, tagged NEW), checked 2026-11-30.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "100% cashmere double face; loose fit, dropped shoulders; notch collar; flap pockets; back vent; 6 engraved horn buttons",
+   "spec_sheet": {
+    "composition": "100% cashmere (shell/lining split not given; double-face construction implies unlined)",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "Italy (brand page)",
+    "construction": "Double-face cashmere, notch collar, two flap pockets, centre back vent, 'Celine Paris'-engraved horn buttons; hand finishing not stated",
+    "disclosure": 2,
+    "sources": [
+     "https://www.celine.com/en-us/women/ready-to-wear/coats/doubleface-cashmere-coat-RM0KN6700.02AQ.html",
+     "https://www.celine.com/en-us/search?q=cashmere%20coat"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Pure cashmere double face made in Italy would read 4.5-5; the mill is not named, so the gate caps at 4.",
+     "sources": [
+      "https://www.celine.com/en-us/women/ready-to-wear/coats/doubleface-cashmere-coat-RM0KN6700.02AQ.html"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Double-face build with horn buttons and flap pockets; double-face seams are often hand-closed but Celine does not say so, so no credit above good construction with fine trims.",
+     "sources": [
+      "https://www.celine.com/en-us/women/ready-to-wear/coats/doubleface-cashmere-coat-RM0KN6700.02AQ.html"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports found this pass. Pure cashmere is softer and more abrasion-prone at cuffs than felted wool (fibre property).",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC sample.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Mumsnet wool-coat threads (2)",
+     "TRR condition grades"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No Celine coat owner reports found."
+   },
+   "red_team": "No made-in ambiguity (Italy). Reference is a new-season style (tagged NEW), so no continuity record. TRR resale of Celine wool and cashmere coats median 32% (n=15); several older cashmere coats listed at 15-20% of est. retail. No decline reports found.",
+   "resale_retention_pct": 32,
+   "resale_source": "https://www.therealreal.com/designers/celine/women/clothing/coats (15 wool/cashmere coat listings with est. retail, asking prices 15-54%, median 32%; brand-level)",
+   "confidence": "low",
+   "notes": "Specs from brand page only.",
+   "desirability": {
+    "profile": "Quiet luxury (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": 32,
+    "resale_source": "TRR coats page, n=15, asking vs est. retail; brand-level",
+    "resale_level": "brand",
+    "resale_score": 2.9,
+    "demand_evidence": "Celine #10 Lyst Q3-26 (+5), #15 Q2-26, #20 Q1-26, absent Q4-25: rising, but led by the Reebok sneaker and bags, not coats.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren"
+    ],
+    "demand_score": 7,
+    "insider_recognition_evidence": "Long associated with minimalist insider dressing; current-era quiet-luxury coverage not checked this pass.",
+    "insider_recognition_score": 6,
+    "full_price_discipline_evidence": "No brand-site markdowns seen on coats; reference at full price. Retailer markdown history not checked.",
+    "full_price_discipline_sources": [
+     "https://www.celine.com/en-us/women/ready-to-wear/coats/doubleface-cashmere-coat-RM0KN6700.02AQ.html"
+    ],
+    "full_price_discipline_score": 8,
+    "taste_discretion_evidence": "No external logo; small 'Celine Paris' engraving on horn buttons.",
+    "taste_discretion_score": 7,
+    "icon_evidence": "Not on the fetched editorial coat lists.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats"
+    ],
+    "icon_score": 2,
+    "score": 5.9,
+    "momentum": 8,
+    "staying_power": 5,
+    "since_year": null,
+    "staying_power_evidence": "In Lyst top 20 only 3 of 4 observed quarters and climbing from #20; reference is a new style; resale mid-30s.",
+    "trend_volatility": true,
+    "hype_score_step8": 4.2,
+    "confidence": "medium",
+    "notes": "Momentum is new-creative-director driven and brand-level."
+   }
+  },
+  {
+   "brand": "Saint Laurent",
+   "line": "Saint Laurent women's ready-to-wear",
+   "reference_item": "Cashmere and wool double-breasted long coat, Camel (Mytheresa P01078422)",
+   "item_type": "long double-breasted coat",
+   "price_usd": 7400,
+   "price_source": "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-cashmere-and-wool-coat-beige-p01078422",
+   "price_note": "Full retail at Mytheresa US, checked 2026-11-30. ysl.com could not be opened (blocked in this environment), so the brand-site price was not checked.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "60% cashmere / 40% wool brushed cloth; DB six-button; notched lapel; shoulder pads; welt pockets with 100% silk pocket lining; single vent; buttoned cuffs",
+   "spec_sheet": {
+    "composition": "Shell 60% cashmere, 40% wool; pocket lining 100% silk; body lining not stated",
+    "recycled_share": "none stated",
+    "fiber_detail": "brushed cashmere-wool; micron unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "Italy (Mytheresa)",
+    "construction": "Strong shoulders with pads, welt pockets lined in silk, buttoned cuffs, single vent; hand finishing not stated",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-cashmere-and-wool-coat-beige-p01078422",
+     "https://www.mytheresa.com/us/en/women/designers/saint-laurent/clothing/coats",
+     "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/short/double-breasted-wool-and-cashmere-blend-coat/1647597346017223"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Cashmere-majority (60/40) brushed cloth made in Italy reads 4.5 on the anchor; mill not named, gate caps at 4.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-cashmere-and-wool-coat-beige-p01078422"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Tailored build with shoulder pads, silk pocket bags, buttoned cuffs. A sibling NAP coat lists horn buttons. No hand work documented.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-cashmere-and-wool-coat-beige-p01078422",
+      "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/short/double-breasted-wool-and-cashmere-blend-coat/1647597346017223"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports found.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC sample.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Mumsnet wool-coat threads (2)"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "None found."
+   },
+   "red_team": "Brand site not checkable (blocked), so price and spec rest on Mytheresa. Sibling NAP DB coat is only 4% cashmere despite 'wool and cashmere' naming, so SL compositions vary widely by style. TRR median 29% (n=11).",
+   "resale_retention_pct": 29,
+   "resale_source": "https://www.therealreal.com/designers/saint-laurent/women/clothing/coats (11 wool/peacoat/unspecified coat listings with est. retail, 14-70%, median 29%; brand-level)",
+   "confidence": "low",
+   "notes": "Retailer-only spec.",
+   "desirability": {
+    "profile": "Quiet luxury (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": 29,
+    "resale_source": "TRR coats page, n=11; brand-level",
+    "resale_level": "brand",
+    "resale_score": 2.5,
+    "demand_evidence": "Saint Laurent #1 Lyst Q4-25, #2 Q1-26, #4 Q2-26, #5 Q3-26 (sliding but top 5 every quarter); Kering Q3-26 notes SL growth in Western Europe and North America (no brand figure given).",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://fashionunited.com/news/business/kering-q3-revenue-remains-stable-as-jewelry-and-eyewear-offset-gucci-contraction/2026102375358"
+    ],
+    "demand_score": 8,
+    "insider_recognition_evidence": "Strong fashion house but associated with logo-led accessories rather than quiet-luxury canon; not checked against quiet-luxury coverage.",
+    "insider_recognition_score": 4,
+    "full_price_discipline_evidence": "Full price at Mytheresa; markdown and outlet history not checked; brand site blocked.",
+    "full_price_discipline_sources": [
+     "https://www.mytheresa.com/us/en/women/saint-laurent-double-breasted-cashmere-and-wool-coat-beige-p01078422"
+    ],
+    "full_price_discipline_score": 6,
+    "taste_discretion_evidence": "Reference coat has no external branding; recognisable only by the strong-shoulder cut.",
+    "taste_discretion_score": 9,
+    "icon_evidence": "Not on fetched editorial coat lists.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats"
+    ],
+    "icon_score": 2,
+    "score": 5.7,
+    "momentum": 7,
+    "staying_power": 7,
+    "since_year": null,
+    "staying_power_evidence": "Top-5 Lyst brand in all four observed quarters; house history long; reference coat a seasonal style.",
+    "trend_volatility": false,
+    "hype_score_step8": 4.3,
+    "confidence": "medium",
+    "notes": ""
+   }
+  },
+  {
+   "brand": "Ralph Lauren Collection",
+   "line": "Ralph Lauren Collection (not Polo Ralph Lauren)",
+   "reference_item": "Taylan Cashmere Coat (100101327), the Collection's double-breasted polo-coat cut",
+   "item_type": "long double-breasted polo coat",
+   "price_usd": 7000,
+   "price_source": "https://www.ralphlauren.com/women-clothing-coats/taylan-cashmere-coat/100101327.html",
+   "price_note": "Standard price on ralphlauren.com US, checked 2026-11-30; Porcini colour shown as in-store only. Changed reference: no Collection 'camel cashmere polo coat' exists on the US site; Taylan has the polo-coat features (peak lapels, DB, patch flap pockets, back belt, turn-back cuffs) in 100% cashmere. The camel-hair Long Polo Coat ($2,498, 100% camel hair, cupro-lined, Italy) is Polo Ralph Lauren, a different line.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "100% cashmere ('ultrafine cashmere yarn'); unconstructed and unlined; peak lapels; DB; genuine horn buttons with RL logo; patch flap pockets; buttoned back belt; vented hem",
+   "spec_sheet": {
+    "composition": "100% cashmere; unlined",
+    "recycled_share": "none stated",
+    "fiber_detail": "'ultrafine cashmere yarn' (no micron)",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "Italy (brand page)",
+    "construction": "Unconstructed, unlined; horn buttons; welt chest pocket; flap patch pockets; buttoned back belt; vented hem; hand finishing not stated",
+    "disclosure": 2,
+    "sources": [
+     "https://www.ralphlauren.com/women-clothing-coats/taylan-cashmere-coat/100101327.html",
+     "https://www.ralphlauren.com/women-clothing-jackets-coats-vests/r/ralph-lauren-collection",
+     "https://www.ralphlauren.com/women-clothing-coats/camel-hair-long-polo-coat/100095960.html"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Pure cashmere made in Italy reads 4.5-5 on the anchor; mill unnamed so capped at 4.",
+     "sources": [
+      "https://www.ralphlauren.com/women-clothing-coats/taylan-cashmere-coat/100101327.html"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Unconstructed unlined build with genuine horn buttons and full polo-coat detailing; no canvas or hand work stated.",
+     "sources": [
+      "https://www.ralphlauren.com/women-clothing-coats/taylan-cashmere-coat/100101327.html"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner reports found.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC sample.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "ralphlauren.com (no reviews shown)",
+     "Mumsnet threads"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "None found."
+   },
+   "red_team": "Line confusion risk: the cheaper Polo camel-hair polo coat is far more visible in search and shares the name. Site-wide 'Cyber Monday 30% off select styles' banner applies to some RL coats (the Polo camel coat page noted the in-cart discount); Collection pages showed standard prices. TRR has only 3 Collection wool/camel coat listings with retail (9-51%).",
+   "resale_retention_pct": 49,
+   "resale_source": "https://www.therealreal.com/designers/ralph-lauren-collection/women/clothing/coats (only 3 listings with est. retail: 49%, 51%, 9%; median 49%; n too small, brand-level)",
+   "confidence": "low",
+   "notes": "Reference changed (see price_note).",
+   "desirability": {
+    "profile": "Quiet luxury (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": 49,
+    "resale_source": "TRR, n=3 only; unreliable",
+    "resale_level": "brand",
+    "resale_score": 4.9,
+    "demand_evidence": "Ralph Lauren #4 Lyst Q4-25, #6 Q1-26, #7 Q2-26, #8 Q3-26, but demand is Polo-led (quarter-zip #1 product Q4-25); Collection-specific demand unknown.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 6,
+    "insider_recognition_evidence": "Collection is the brand's top tier and the camel polo coat is a classic American archetype; quiet-luxury coverage not checked this pass.",
+    "insider_recognition_score": 6,
+    "full_price_discipline_evidence": "Collection pages at standard price, but the site ran a 30% off select styles promotion at the check date.",
+    "full_price_discipline_sources": [
+     "https://www.ralphlauren.com/women-clothing-jackets-coats-vests/r/ralph-lauren-collection",
+     "https://www.ralphlauren.com/women-clothing-coats/camel-hair-long-polo-coat/100095960.html"
+    ],
+    "full_price_discipline_score": 6,
+    "taste_discretion_evidence": "No external logo; RL logo engraved on horn buttons.",
+    "taste_discretion_score": 7,
+    "icon_evidence": "Not on fetched editorial lists; the polo-coat archetype is widely cited but this item was not.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats"
+    ],
+    "icon_score": 3,
+    "score": 5.9,
+    "momentum": 6,
+    "staying_power": 8,
+    "since_year": null,
+    "staying_power_evidence": "Ralph Lauren in Lyst top 10 all four observed quarters; the polo coat has long been a house staple (start year not verified).",
+    "trend_volatility": false,
+    "hype_score_step8": 4.9,
+    "confidence": "low",
+    "notes": "Resale n=3; treat resale score as indicative only."
+   }
+  },
+  {
+   "brand": "Joseph",
+   "line": "Joseph women's (double-face 'cashmere' coat programme)",
+   "reference_item": "Arlina Double Face Cashmere Coat (JF0096480370)",
+   "item_type": "double-breasted belted double-face coat",
+   "price_usd": 1925,
+   "price_source": "https://joseph-fashion.com/en-us/products/arlina-double-face-cashmere-coat-blue-jf0096480370",
+   "price_note": "Full price on joseph-fashion.com US (no compare-at price), checked 2026-11-30. Changed reference: the Double Face Cashmere Walmer Coat URL returns 404 on the US site (site migrated); Arlina is the current double-face core coat. Length not stated.",
+   "made_in": "Not stated",
+   "maker": "unknown",
+   "specs": "80% wool / 20% cashmere double face, mid-weight; regular fit; DB two-button; patch pockets; removable belt; cuff straps",
+   "spec_sheet": {
+    "composition": "80% wool, 20% cashmere (double face); lining not listed",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "'mid-weight' (no gsm)",
+    "made_in": "not stated",
+    "construction": "Double face; patch pockets; removable belt; cuff straps. A Joseph 100% cashmere double-faced coat at Harrods is described as hand-finished (sibling).",
+    "disclosure": 1,
+    "sources": [
+     "https://joseph-fashion.com/en-us/products/arlina-double-face-cashmere-coat-blue-jf0096480370",
+     "https://joseph-fashion.com/en-us/collections/coats/products.json?limit=250",
+     "https://www.harrods.com/en-gb/p/joseph-double-faced-cashmere-coat-000000000007941372"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "80/20 wool-cashmere double face is a good blend (anchor about 4); mill unnamed, gate 4. Note the 'Cashmere' product name overstates a fabric that is 80% wool.",
+     "sources": [
+      "https://joseph-fashion.com/en-us/products/arlina-double-face-cashmere-coat-blue-jf0096480370"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "basis": "proxy",
+     "evidence": "Double-face build with patch pockets and belt (spec); hand-finishing credited only via the Harrods description of a sibling Joseph double-faced cashmere coat (proxy, flagged).",
+     "sources": [
+      "https://joseph-fashion.com/en-us/products/arlina-double-face-cashmere-coat-blue-jf0096480370",
+      "https://www.harrods.com/en-gb/p/joseph-double-faced-cashmere-coat-000000000007941372"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": "anecdotal",
+     "evidence": "One owner says a Joseph cashmere coat has not bobbled after about two years; below the 3-report threshold.",
+     "sources": [
+      "https://www.mumsnet.com/talk/style_and_beauty/5445352-good-quality-wool-coat-that-will-not-bobble-where"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC sample.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Mumsnet 'wool coat that will not bobble' (Nov 2025)",
+     "Mumsnet 100% wool coat thread"
+    ],
+    "n": 1,
+    "defect_mentions": {
+     "pilling": 0
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "Single positive report (cashmere coat, ~2 years)."
+   },
+   "red_team": "Naming: every Joseph 'Double Face Cashmere' coat on the US Shopify feed describes a wool-cashmere blend; Arlina is only 20% cashmere. Origin not stated. Site was running Black Friday sale messaging (extra 10% off sale). TRR median 22% (n=7).",
+   "resale_retention_pct": 22,
+   "resale_source": "https://www.therealreal.com/designers/joseph/women/clothing/coats (7 wool/peacoat/unspecified listings with est. retail, 10-60%, median 22%; brand-level)",
+   "confidence": "low",
+   "notes": "Harrods lists a Joseph Double-Faced Cashmere Coat at GBP 1,195 (= $1,559 at 1.3048) in 100% cashmere; not confirmed as a current US style.",
+   "desirability": {
+    "profile": "Quiet luxury (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": 22,
+    "resale_source": "TRR, n=7; brand-level",
+    "resale_level": "brand",
+    "resale_score": 2.0,
+    "demand_evidence": "Not in Lyst top 20 in any of Q4-25 to Q3-26.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "insider_recognition_evidence": "Long-standing London insider label; its double-face cashmere coat was named in a Who What Wear investment-coat roundup (2020).",
+    "insider_recognition_score": 5,
+    "full_price_discipline_evidence": "Site running Black Friday sale messaging at check date; reference itself at full price.",
+    "full_price_discipline_sources": [
+     "https://www.joseph-fashion.com/en-us/double-face-cashmere-walmer-coat-jf006460_1032.html"
+    ],
+    "full_price_discipline_score": 4,
+    "taste_discretion_evidence": "No external branding.",
+    "taste_discretion_score": 10,
+    "icon_evidence": "'The Joseph Cashmere Coat' listed as an investment piece by Who What Wear (2020, Cenda/Colette double-face models).",
+    "icon_sources": [
+     "https://www.whowhatwear.com/best-investment-coats"
+    ],
+    "icon_score": 5,
+    "score": 4.3,
+    "momentum": 3,
+    "staying_power": 5,
+    "since_year": null,
+    "staying_power_evidence": "Double-face coat programme visible since at least 2020 (WWW list); no recent Lyst presence; resale weak.",
+    "trend_volatility": false,
+    "hype_score_step8": 2.9,
+    "confidence": "low",
+    "notes": ""
+   }
+  },
+  {
+   "brand": "Acne Studios",
+   "line": "Acne Studios women's",
+   "reference_item": "Double-breasted wool coat, Black (A90542-900)",
+   "item_type": "long double-breasted coat",
+   "price_usd": 1450,
+   "price_source": "https://www.acnestudios.com/us/en/double-breasted-wool-coat-black/A90542-900.html?g=woman",
+   "price_note": "Full retail on acnestudios.com US, checked 2026-11-30. No belted double-breasted wool coat found on the US site; the brand's current DB wool coat used instead.",
+   "made_in": "Not stated",
+   "maker": "unknown",
+   "specs": "Shell 80% wool / 12% polyester / 8% nylon; lining 100% viscose; exaggerated fit with shoulder pads; mid-calf; chest welt and flap pockets; fully lined",
+   "spec_sheet": {
+    "composition": "Shell 80% wool, 12% polyester, 8% nylon; lining 100% viscose",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "not stated",
+    "construction": "Fully lined, shoulder pads, chest welt pocket, two flap pockets",
+    "disclosure": 1,
+    "sources": [
+     "https://www.acnestudios.com/us/en/double-breasted-wool-coat-black/A90542-900.html?g=woman"
+    ]
+   },
+   "gates_applied": [
+    "Polyester/polyamide over 10% (20% combined) -> Cloth max 3",
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "One-fifth synthetic (12% polyester + 8% nylon) in an 80% wool shell; synthetic gate caps at 3 and the blend reads below a good wool blend.",
+     "sources": [
+      "https://www.acnestudios.com/us/en/double-breasted-wool-coat-black/A90542-900.html?g=woman"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Standard factory build: fully viscose-lined, shoulder pads, welt and flap pockets; no hand work.",
+     "sources": [
+      "https://www.acnestudios.com/us/en/double-breasted-wool-coat-black/A90542-900.html?g=woman"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports found.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC sample.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Mumsnet threads",
+     "TRR condition grades"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "None found."
+   },
+   "red_team": "Synthetic content in a $1,450 'wool coat' is the main finding. Origin not stated. TRR median 35% (n=13), several listings marked down a further 15-20%.",
+   "resale_retention_pct": 35,
+   "resale_source": "https://www.therealreal.com/designers/acne-studios/women/clothing/coats (13 wool/unspecified coat listings with est. retail, 11-69%, median 35%; brand-level; read via browser, WebFetch was refused)",
+   "confidence": "low",
+   "notes": "",
+   "desirability": {
+    "profile": "Quiet luxury (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": 35,
+    "resale_source": "TRR, n=13; brand-level",
+    "resale_level": "brand",
+    "resale_score": 3.3,
+    "demand_evidence": "Not in Lyst top 20 Q4-25 to Q3-26; TRR 2026 report notes archival Acne saved searches up 33% (from existing desirability file).",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "/home/claude/w/research/desirability.json (denim entry)"
+    ],
+    "demand_score": 5,
+    "insider_recognition_evidence": "Scandinavian fashion brand; not quiet-luxury canon.",
+    "insider_recognition_score": 3,
+    "full_price_discipline_evidence": "Not checked; reference at full price on brand site.",
+    "full_price_discipline_sources": [
+     "https://www.acnestudios.com/us/en/double-breasted-wool-coat-black/A90542-900.html?g=woman"
+    ],
+    "full_price_discipline_score": 5,
+    "taste_discretion_evidence": "No logo named in product details (not photo-verified); Acne often uses a face patch on other lines.",
+    "taste_discretion_score": 8,
+    "icon_evidence": "Acne appears in Who What Wear investment-coat roundup for shearling, not this wool coat.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/best-investment-coats"
+    ],
+    "icon_score": 3,
+    "score": 4.6,
+    "momentum": 5,
+    "staying_power": 5,
+    "since_year": null,
+    "staying_power_evidence": "Steady mid-market demand, no Lyst run.",
+    "trend_volatility": false,
+    "hype_score_step8": 3.8,
+    "confidence": "low",
+    "notes": ""
+   }
+  },
+  {
+   "brand": "Stella McCartney",
+   "line": "Stella McCartney women's ready-to-wear",
+   "reference_item": "Double-Breasted Brushed Wool Coat, Brown (6644903GU7652007)",
+   "item_type": "long double-breasted coat",
+   "price_usd": 2700,
+   "price_source": "https://www.stellamccartney.com/us/en/women/ready-to-wear/double-breasted-brushed-wool-coat-6644903GU7652007.html",
+   "price_note": "Full price on stellamccartney.com US, checked 2026-11-30. Changed reference: the Iconic Stella belted wool coat is on clearance at NAP ($2,700 list, 70% off, unavailable) and the Iconic DB wool coat is 60% off final sale; neither is a live full-price item, so the brand-site longline DB coat is used.",
+   "made_in": "Romania (brand page)",
+   "maker": "unknown",
+   "specs": "Brushed RWS wool (percentage not stated); DB; peak lapels; longline; regular fit",
+   "spec_sheet": {
+    "composition": "Not stated as percentages ('brushed wool', RWS-certified). Sibling Stella cropped wool peacoat: shell 100% wool, lining 100% viscose (Mytheresa).",
+    "recycled_share": "not stated",
+    "fiber_detail": "RWS-certified wool (animal-welfare standard, not a quality grade)",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "Romania (brand page); sibling peacoat made in Hungary",
+    "construction": "Not described beyond DB, peak lapels, button front",
+    "disclosure": 1,
+    "sources": [
+     "https://www.stellamccartney.com/us/en/women/ready-to-wear/double-breasted-brushed-wool-coat-6644903GU7652007.html",
+     "https://www.mytheresa.com/us/en/women/stella-mccartney-cropped-wool-peacoat-beige-p01170561",
+     "https://www.net-a-porter.com/en-us/shop/product/stella-mccartney/clothing/knee-length/iconic-double-breasted-wool-coat/1647597324567373",
+     "https://www.net-a-porter.com/en-us/shop/product/stella-mccartney/clothing/long/iconic-stella-belted-wool-coat/46376663162947551"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4 (not binding)"
+   ],
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 3,
+     "basis": "proxy",
+     "evidence": "Reference composition not published; sibling peacoat is 100% wool and NAP calls the Iconic coat brushed double-faced wool. No cashmere, no mill: anchor 3.",
+     "sources": [
+      "https://www.stellamccartney.com/us/en/women/ready-to-wear/double-breasted-brushed-wool-coat-6644903GU7652007.html",
+      "https://www.mytheresa.com/us/en/women/stella-mccartney-cropped-wool-peacoat-beige-p01170561",
+      "https://www.net-a-porter.com/en-us/shop/product/stella-mccartney/clothing/knee-length/iconic-double-breasted-wool-coat/1647597324567373"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "proxy",
+     "evidence": "Only the sibling peacoat spec is available (viscose lining, welt pockets): standard factory construction.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/stella-mccartney-cropped-wool-peacoat-beige-p01170561"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner reports found.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC sample.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Mumsnet threads"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "None found."
+   },
+   "red_team": "Non-disclosure of fibre percentages on the brand page. Heavy markdowns across coats: brand site 50% off several coats, Mytheresa 40-50% off peacoats, NAP Iconic coats 60-70% off. TRR median 17% (n=11), the weakest luxury resale in this batch. Production in Romania/Hungary, not Italy.",
+   "resale_retention_pct": 17,
+   "resale_source": "https://www.therealreal.com/designers/stella-mccartney/women/clothing/coats (11 wool coat/peacoat listings with est. retail, 8-33%, median 17%; brand-level; printed runway coats excluded)",
+   "confidence": "low",
+   "notes": "Provisional because both scored criteria rest on siblings (same treatment as Burberry in coats.json).",
+   "desirability": {
+    "profile": "Quiet luxury (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": 17,
+    "resale_source": "TRR, n=11; brand-level",
+    "resale_level": "brand",
+    "resale_score": 2.0,
+    "demand_evidence": "Not in Lyst top 20 Q4-25 to Q3-26.",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 3,
+    "insider_recognition_evidence": "Known for sustainability positioning rather than quiet-luxury craft.",
+    "insider_recognition_score": 3,
+    "full_price_discipline_evidence": "Brand site shows several coats at 50% off; Mytheresa 40-50% off; NAP Iconic coats 60-70% off final sale.",
+    "full_price_discipline_sources": [
+     "https://www.stellamccartney.com/us/en/women/ready-to-wear/double-breasted-brushed-wool-coat-6644903GU7652007.html",
+     "https://www.mytheresa.com/us/en/women/designers/stella-mccartney/clothing/coats",
+     "https://www.net-a-porter.com/en-us/shop/product/stella-mccartney/clothing/knee-length/iconic-double-breasted-wool-coat/1647597324567373",
+     "https://www.net-a-porter.com/en-us/shop/product/stella-mccartney/clothing/long/iconic-stella-belted-wool-coat/46376663162947551"
+    ],
+    "full_price_discipline_score": 2,
+    "taste_discretion_evidence": "No external logo on the reference coat (chain detail inside neck in product photo).",
+    "taste_discretion_score": 9,
+    "icon_evidence": "Stella Iconic DB wool coat appears on Who What Wear's 2026 long wool coat list.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats"
+    ],
+    "icon_score": 4,
+    "score": 3.5,
+    "momentum": 3,
+    "staying_power": 4,
+    "since_year": null,
+    "staying_power_evidence": "'Iconic' archive line exists but is being cleared; no Lyst run; resale weak.",
+    "trend_volatility": false,
+    "hype_score_step8": 2.8,
+    "confidence": "medium",
+    "notes": ""
+   }
+  },
+  {
+   "brand": "Fleurette",
+   "line": "Fleurette (US-made coats)",
+   "reference_item": "TATUM Shawl Collar Wrap Coat, Black (100% cashmere)",
+   "item_type": "long belted wrap coat",
+   "price_usd": 1995,
+   "price_source": "https://www.fleurette.com/products/tatum-shawl-collar-wrap-coat-black",
+   "price_note": "Price on fleurette.com (labelled 'Sale price' with no compare-at shown; treated as current list), checked 2026-11-30. No coat on the site is labelled double-face; Tatum is the brand's 100% cashmere wrap coat.",
+   "made_in": "USA of Italian fabric",
+   "maker": "Fleurette (own US production stated; fabric mill unnamed)",
+   "specs": "Italian 100% cashmere; oversized shawl collar; optional self-belt; side inset pockets. Nordstrom sibling (Shawl Collar Cashmere Wrap Coat): 100% cashmere, lined, 37in length",
+   "spec_sheet": {
+    "composition": "100% cashmere (Italian fabric); lined per Nordstrom sibling listing",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unnamed Italian fabric",
+    "weight_spec": "unknown",
+    "made_in": "USA of Italian fabric",
+    "construction": "Shawl collar, self-belt, inset side pockets, lined (sibling); hand finishing not stated",
+    "disclosure": 2,
+    "sources": [
+     "https://www.fleurette.com/products/tatum-shawl-collar-wrap-coat-black",
+     "https://www.nordstrom.com/s/fleurette-shawl-collar-cashmere-wrap-coat/4696231",
+     "https://www.fleurette.com/collections/coats"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Pure Italian cashmere would read 4.5-5; mill unnamed, capped at 4.",
+     "sources": [
+      "https://www.fleurette.com/products/tatum-shawl-collar-wrap-coat-black"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Lined wrap coat with inset pockets and self-belt (Nordstrom sibling); no tailoring detail published.",
+     "sources": [
+      "https://www.fleurette.com/products/tatum-shawl-collar-wrap-coat-black",
+      "https://www.nordstrom.com/s/fleurette-shawl-collar-cashmere-wrap-coat/4696231"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Nordstrom listing has 0 reviews; no owner reports found.",
+     "sources": [
+      "https://www.nordstrom.com/s/fleurette-shawl-collar-cashmere-wrap-coat/4696231"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC sample.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Nordstrom (0 reviews)",
+     "fleurette.com (none shown)"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "None found."
+   },
+   "red_team": "Price-anchor risk: Nordstrom Rack sells Fleurette wool coats at $300-500 against $895-1,395 compare-at prices, and Fleurette appears in Simon outlet listings; brand-site prices are labelled 'Sale price'. US assembly is a plus for traceability but no factory detail is given.",
+   "resale_retention_pct": null,
+   "resale_source": "Not found; no TRR coat sample checked for Fleurette. Off-price (Nordstrom Rack) prices are 27-36% of compare-at, which is not resale but caps realistic resale.",
+   "confidence": "low",
+   "notes": "",
+   "desirability": {
+    "profile": "Quiet luxury (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "No Lyst presence; broad off-price distribution.",
+    "demand_sources": [
+     "https://www.nordstromrack.com/brands/Fleurette"
+    ],
+    "demand_score": 2,
+    "insider_recognition_evidence": "Not cited in quiet-luxury coverage found this pass.",
+    "insider_recognition_score": 2,
+    "full_price_discipline_evidence": "Nordstrom Rack lists 12 Fleurette items at roughly 25-40% of compare-at; Simon outlet listings.",
+    "full_price_discipline_sources": [
+     "https://www.nordstromrack.com/brands/Fleurette",
+     "https://shop.simon.com/products/fleurette-long-wool-coat-2"
+    ],
+    "full_price_discipline_score": 2,
+    "taste_discretion_evidence": "No external branding.",
+    "taste_discretion_score": 10,
+    "icon_evidence": "Not on fetched editorial lists.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats"
+    ],
+    "icon_score": 1,
+    "score": 3.6,
+    "momentum": 2,
+    "staying_power": 4,
+    "since_year": null,
+    "staying_power_evidence": "Long-running US coat maker (founding year not verified); low but steady wholesale presence.",
+    "trend_volatility": false,
+    "hype_score_step8": 1.6,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over the other four components; score_if_resale_floor sets resale to 2.",
+    "score_if_resale_floor": 3.2
+   }
+  },
+  {
+   "brand": "COS",
+   "line": "COS main line",
+   "reference_item": "Double-Faced Wool Long Coat, Light Beige (1293754003)",
+   "item_type": "long single-breasted double-faced coat",
+   "price_usd": 429,
+   "price_source": "https://www.cos.com/en-us/women/womenswear/coatsjackets/coats/product/double-faced-wool-coat-light-beige-1293754003",
+   "price_note": "US full price $429; shown at $214.50 (50% off, final sale) on cos.com US at check date 2026-11-30. GB: GBP 249 reduced to GBP 199.20.",
+   "made_in": "Not stated",
+   "maker": "unknown",
+   "specs": "60% RWS wool / 40% TENCEL lyocell, double-faced; regular fit; notch lapels that fold to a funnel neck; back length 110.5 cm (size S)",
+   "spec_sheet": {
+    "composition": "Shell 60% RWS wool, 40% TENCEL lyocell (excluding trims); double-faced so no separate lining stated",
+    "recycled_share": "none stated",
+    "fiber_detail": "RWS wool (welfare standard)",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "not stated",
+    "construction": "Double-faced, button closure; no finishing detail",
+    "disclosure": 1,
+    "sources": [
+     "https://www.cos.com/en-us/women/womenswear/coatsjackets/coats/product/double-faced-wool-coat-light-beige-1293754003",
+     "https://www.cos.com/en-gb/women/womenswear/coatsjackets/coats/product/double-faced-wool-coat-light-beige-1293754003"
+    ]
+   },
+   "gates_applied": [
+    "Viscose or other cellulosic over 30% (40% lyocell) -> Cloth max 2.5",
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "40% lyocell in a 'wool' coat triggers the cellulosic gate (max 2.5).",
+     "sources": [
+      "https://www.cos.com/en-us/women/womenswear/coatsjackets/coats/product/double-faced-wool-coat-light-beige-1293754003"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Double-faced unlined build at a mass price point; no seam or edge detail published, so standard factory construction assumed only to the extent the double-face spec states.",
+     "sources": [
+      "https://www.cos.com/en-us/women/womenswear/coatsjackets/coats/product/double-faced-wool-coat-light-beige-1293754003",
+      "https://www.cos.com/en-gb/women/womenswear/coatsjackets/coats/product/double-faced-wool-coat-light-beige-1293754003"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only a second-hand Mumsnet claim that COS coats do not bobble; no first-hand reports.",
+     "sources": [
+      "https://www.mumsnet.com/talk/style_and_beauty/5445352-good-quality-wool-coat-that-will-not-bobble-where"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No reviews shown on product page.",
+     "sources": [
+      "https://www.cos.com/en-us/women/womenswear/coatsjackets/coats/product/double-faced-wool-coat-light-beige-1293754003"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "cos.com (Reviews heading, none shown)",
+     "Mumsnet"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "One second-hand positive mention, not counted."
+   },
+   "red_team": "Named a 'wool' coat but 40% cellulosic. Halved in price at US check date. Origin not stated.",
+   "resale_retention_pct": null,
+   "resale_source": "Not checked (no TRR coat sample read for COS).",
+   "confidence": "low",
+   "notes": "",
+   "desirability": {
+    "profile": "Quiet luxury (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "COS #3 Lyst Q4-25, #10 Q1-26, out of top 20 Q2/Q3-26; Trullo bag #2 product Q3-26 (not coats).",
+    "demand_sources": [
+     "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 6,
+    "insider_recognition_evidence": "High-street brand; occasional design-press nods only.",
+    "insider_recognition_score": 2,
+    "full_price_discipline_evidence": "Reference coat 50% off final sale on US site; 20% off in GB.",
+    "full_price_discipline_sources": [
+     "https://www.cos.com/en-us/women/womenswear/coatsjackets/coats/product/double-faced-wool-coat-light-beige-1293754003",
+     "https://www.cos.com/en-gb/women/womenswear/coatsjackets/coats/product/double-faced-wool-coat-light-beige-1293754003"
+    ],
+    "full_price_discipline_score": 2,
+    "taste_discretion_evidence": "No external branding.",
+    "taste_discretion_score": 10,
+    "icon_evidence": "A different COS belted coat is #1 on Who What Wear's 2026 long wool coat list.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats"
+    ],
+    "icon_score": 3,
+    "score": 4.9,
+    "momentum": 6,
+    "staying_power": 4,
+    "since_year": null,
+    "staying_power_evidence": "Brand-level Lyst spike Q4-25 to Q1-26 then out; item is seasonal.",
+    "trend_volatility": false,
+    "hype_score_step8": 4.9,
+    "confidence": "medium",
+    "notes": "No resale % found; score reweighted over the other four components; score_if_resale_floor sets resale to 2.",
+    "score_if_resale_floor": 4.2
+   }
+  },
+  {
+   "brand": "The Frankie Shop",
+   "line": "The Frankie Shop",
+   "reference_item": "Gaia double-breasted wool-blend coat",
+   "item_type": "long oversized double-breasted coat",
+   "price_usd": 550,
+   "price_source": "https://www.mytheresa.com/us/en/women/the-frankie-shop-gaia-double-breasted-wool-coat-brown-p00990203",
+   "price_note": "Full price at Mytheresa US ($550; grey version also $550, Gaia oversized $550), checked 2026-11-30. thefrankieshop.com could not be read (fetch refused).",
+   "made_in": "China (Mytheresa)",
+   "maker": "unknown",
+   "specs": "Shell 80% wool / 20% polyamide; lining 100% polyester (NAP); six-button DB; oversized shoulders with pads; slit pockets; ankle length",
+   "spec_sheet": {
+    "composition": "Shell 80% wool, 20% polyamide; lining 100% polyester",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "'weighted' fabric (NAP), no gsm",
+    "made_in": "China",
+    "construction": "Shoulder pad inserts, polyester lining, slit side pockets",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/the-frankie-shop-gaia-double-breasted-wool-coat-brown-p00990203",
+     "https://www.net-a-porter.com/en-us/shop/product/the-frankie-shop/clothing/long/gaia-double-breasted-wool-blend-coat/1647597353188545"
+    ]
+   },
+   "gates_applied": [
+    "Polyamide over 10% (20%) -> Cloth max 3",
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "One-fifth polyamide in the shell; synthetic gate caps at 3; reads below a good wool blend.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/the-frankie-shop-gaia-double-breasted-wool-coat-brown-p00990203",
+      "https://www.net-a-porter.com/en-us/shop/product/the-frankie-shop/clothing/long/gaia-double-breasted-wool-blend-coat/1647597353188545"
+     ]
+    },
+    "Construction": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Polyester lining and inserted shoulder pads; no tailoring detail; below the 'quality lining' standard.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/the-frankie-shop/clothing/long/gaia-double-breasted-wool-blend-coat/1647597353188545",
+      "https://www.mytheresa.com/us/en/women/the-frankie-shop-gaia-double-breasted-wool-coat-brown-p00990203"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Reddit could not be read (blocked); no other owner reports found.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC sample.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Reddit (blocked)",
+     "Mumsnet"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "None found."
+   },
+   "red_team": "Made in China with 20% polyamide and polyester lining at $550; value rests on cut, not cloth. Bongenie outlet lists a Gaia (outlet presence).",
+   "resale_retention_pct": null,
+   "resale_source": "Not read: TRR Frankie Shop page refused by fetch.",
+   "confidence": "low",
+   "notes": "",
+   "desirability": {
+    "profile": "Quiet luxury (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst top 20; Gaia featured on Who What Wear 2026 long wool coat list and a WWW Frankie Shop coat roundup; frequently sold out at Moda Operandi.",
+    "demand_sources": [
+     "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats",
+     "https://www.whowhatwear.com/fashion/shopping/best-frankie-shop-coats",
+     "https://www.modaoperandi.com/women/p/the-frankie-shop/gaia-double-breasted-coat/647077"
+    ],
+    "demand_score": 5,
+    "insider_recognition_evidence": "Cool-girl contemporary brand; not quiet-luxury canon.",
+    "insider_recognition_score": 3,
+    "full_price_discipline_evidence": "Full price at Mytheresa; outlet listing at Bongenie.",
+    "full_price_discipline_sources": [
+     "https://www.mytheresa.com/us/en/women/the-frankie-shop-gaia-double-breasted-wool-coat-brown-p00990203",
+     "https://outlet.bongenie.ch/en_CH/p/the-frankie-shop-gaia-double-breasted-wool-long-coat-brown-textile-women-a316064-marr"
+    ],
+    "full_price_discipline_score": 5,
+    "taste_discretion_evidence": "No external branding.",
+    "taste_discretion_score": 10,
+    "icon_evidence": "Gaia on WWW 2026 long wool coat list; dedicated WWW Frankie coat roundup.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats",
+     "https://www.whowhatwear.com/fashion/shopping/best-frankie-shop-coats"
+    ],
+    "icon_score": 5,
+    "score": 5.5,
+    "momentum": 5,
+    "staying_power": 4,
+    "since_year": null,
+    "staying_power_evidence": "Gaia sold across several seasons (multiple Moda Operandi and NAP product IDs), start year not verified.",
+    "trend_volatility": false,
+    "hype_score_step8": 5.0,
+    "confidence": "low",
+    "notes": "No resale % found; score reweighted over the other four components; score_if_resale_floor sets resale to 2.",
+    "score_if_resale_floor": 4.6
+   }
+  },
+  {
+   "brand": "Zara",
+   "line": "Zara main line",
+   "reference_item": "LONG WOOL COAT, Black (2846/107/800)",
+   "item_type": "long double-breasted coat",
+   "price_usd": 179,
+   "price_source": "https://www.zara.com/us/en/long-wool-coat-p02846107.html",
+   "price_note": "Full price on zara.com US, checked 2026-11-30 (some other Zara coats were 40% off at the same time).",
+   "made_in": "Morocco",
+   "maker": "unknown",
+   "specs": "Shell 50% wool / 32% polyester / 8% acrylic / 5% polyamide / 5% other fibres; lining 100% viscose; shoulder pads; double-welt pockets; back vent; DB",
+   "spec_sheet": {
+    "composition": "Outer shell 50% wool, 32% polyester, 8% acrylic, 5% polyamide, 5% other fibres; lining 100% viscose",
+    "recycled_share": "not stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "Morocco",
+    "construction": "Viscose lining, shoulder pads, double-welt pockets, back vent",
+    "disclosure": 2,
+    "sources": [
+     "https://www.zara.com/us/en/long-wool-coat-p02846107.html"
+    ]
+   },
+   "gates_applied": [
+    "Polyester/polyamide/acrylic over 30% (45% combined) -> Cloth max 2",
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 1.5,
+     "basis": "spec",
+     "evidence": "Only half wool; 45% synthetic (polyester, acrylic, polyamide) plus 5% unspecified. Named 'Long Wool Coat' despite this.",
+     "sources": [
+      "https://www.zara.com/us/en/long-wool-coat-p02846107.html"
+     ]
+    },
+    "Construction": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Basic factory build: viscose lining, shoulder pads, double-welt pockets; no structure detail.",
+     "sources": [
+      "https://www.zara.com/us/en/long-wool-coat-p02846107.html"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No first-hand reports for this item; Mumsnet mention is a recommendation for Zara's separate Manteco-wool coats, not this one.",
+     "sources": [
+      "https://www.mumsnet.com/talk/style_and_beauty/5445352-good-quality-wool-coat-that-will-not-bobble-where"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Zara shows no reviews.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "zara.com (no reviews)",
+     "Mumsnet"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "None found."
+   },
+   "red_team": "Composition check matters: the item called 'Long Wool Coat' is 50% wool. Zara also sells '100% WOOL LONG COAT ZW COLLECTION' at $229-269 and a Manteco wool-blend coat at $269; those would score higher on Cloth and are the better Zara pick.",
+   "resale_retention_pct": null,
+   "resale_source": "Not checked; mass-market, resale negligible.",
+   "confidence": "medium",
+   "notes": "Composition confirmed on the brand's own Composition & care panel.",
+   "desirability": {
+    "profile": "Quiet luxury (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Zara called the Lyst Q1-26 'breakout brand' but not in the top 20; two Zara coats on WWW 2026 list.",
+    "demand_sources": [
+     "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+     "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats"
+    ],
+    "demand_score": 6,
+    "insider_recognition_evidence": "Not cited as quiet luxury.",
+    "insider_recognition_score": 1,
+    "full_price_discipline_evidence": "Reference at full price, but multiple Zara wool coats were 40% off at the same time; seasonal sales.",
+    "full_price_discipline_sources": [
+     "https://www.zara.com/us/en/search?searchTerm=wool%20coat&section=WOMAN"
+    ],
+    "full_price_discipline_score": 3,
+    "taste_discretion_evidence": "No external branding.",
+    "taste_discretion_score": 10,
+    "icon_evidence": "Two Zara wool-blend coats on Who What Wear 2026 long wool coat list.",
+    "icon_sources": [
+     "https://www.whowhatwear.com/fashion/outerwear/best-long-wool-coats"
+    ],
+    "icon_score": 4,
+    "score": 4.9,
+    "momentum": 6,
+    "staying_power": 4,
+    "since_year": null,
+    "staying_power_evidence": "Brand demand perennial; individual coat styles rotate each season.",
+    "trend_volatility": false,
+    "hype_score_step8": 5.3,
+    "confidence": "medium",
+    "notes": "No resale % found; score reweighted over the other four components; score_if_resale_floor sets resale to 2.",
+    "score_if_resale_floor": 4.2
+   }
+  }
+ ],
+ "topups": [
+  {
+   "brand": "Max Mara",
+   "field": "mill_gate_check",
+   "value": {
+    "in_house_cloth_documented": false,
+    "recommended_cloth_score": 4,
+    "gate_should_bind": true,
+    "finding": "Max Mara documents in-house garment production at Manifattura di San Maurizio (described as end-to-end from raw material to finished product, about 65,000 garments a year, machine cutting, puntino stitching by a machine that mimics hand work), but no source found that it weaves the 101801 cloth itself or names a group-owned mill. Keep the mill gate at 4."
+   },
+   "sources": [
+    "https://theweek.com/89033/max-mara-a-glimpse-inside-the-iconic-brand-s-manufacture",
+    "https://us.maxmara.com/p-1018014106021-madame-white"
+   ]
+  },
+  {
+   "brand": "Agnona",
+   "field": "mill_gate_check",
+   "value": {
+    "in_house_cloth_documented": false,
+    "recommended_cloth_score": 4,
+    "gate_should_bind": true,
+    "finding": "Agnona's own heritage page describes the founder's mill in Agnona (founded 1953) but does not say current coats use in-house cloth or who operates the mill now; Monocle confirms Stefano Aimone acquired the brand in 2020 and is sole owner, with no mention of a mill. Keep the gate at 4."
+   },
+   "sources": [
+    "https://www.agnona.com/en/agnona-world",
+    "https://monocle.com/fashion/agnonas-ceo-and-creative-director-stefano-aimone/"
+   ]
+  },
+  {
+   "brand": "Loro Piana",
+   "field": "resale_retention_pct",
+   "value": 26,
+   "resale_score": 2.1,
+   "note": "TRR women's coats page, 9 cashmere coat listings with est. retail (asking prices, incl. TRR markdowns): 14-41%, median 26%. Excludes leather, linen, fur, capes and listings without est. retail. 322 LP coats listed. Est. retail values on TRR (about $5,600-8,950) sit below today's $9,250 Francesca, so retention vs current retail is lower still.",
+   "sources": [
+    "https://www.therealreal.com/designers/loro-piana/women/clothing/coats"
+   ]
+  },
+  {
+   "brand": "The Row",
+   "field": "resale_retention_pct",
+   "value": 38,
+   "resale_score": 3.7,
+   "note": "TRR women's coats page: 7 listings titled wool/virgin wool coat with est. retail: 22-85%, median 38%. Widening to all 13 non-nylon, non-leather, non-shearling coat listings with est. retail gives 22-92%, median 45%. Asking prices. 367 Row coats listed.",
+   "sources": [
+    "https://www.therealreal.com/designers/the-row/women/clothing/coats"
+   ]
+  }
+ ],
+ "run_notes": "Wave 4 additions. Converted prices: GBP 1,195 Harrods Joseph = $1,559 at ECB 1 GBP = 1.3048 USD (note only). Resale % are TRR asking prices vs TRR est. retail, brand-level, mixed seasons. ysl.com is blocked in this environment; Reddit blocked; TRR Frankie Shop page could not be read. WebSearch calls used: 23 of 30. Durability null for every new brand: no brand reached 3 first-hand wear reports."
+}

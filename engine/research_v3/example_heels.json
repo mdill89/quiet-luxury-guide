@@ -1,0 +1,266 @@
+{
+ "category": "heels",
+ "brands": [
+  {
+   "brand": "Gianvito Rossi",
+   "pieces": [
+    {
+     "name": "Gianvito 85 leather pump",
+     "why_core": "The house's signature plain pointed pump; sold every season in many colours at the top of the 70-100mm band.",
+     "price_usd": 850,
+     "price_source": "https://www.mytheresa.com/us/en/women/gianvito-rossi-gianvito-leather-pumps-blue-p01256993",
+     "heel_height_mm": 85,
+     "spec_sheet": {
+      "composition": "upper leather; lining leather; insole leather; sole leather",
+      "recycled_share": "n/a",
+      "fiber_detail": "calf (unspecified)",
+      "mill": "unknown",
+      "weight_spec": "n/a",
+      "made_in": "Italy",
+      "construction": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/gianvito-rossi-gianvito-leather-pumps-blue-p01256993"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Leather upper, leather lining, insole and sole; tannery not named.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/gianvito-rossi-gianvito-leather-pumps-blue-p01256993"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed (no shank, counter or heel-block detail from brand or retailers).",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": 3,
+       "basis": "anecdotal",
+       "evidence": "PurseForum owners split about 2 positive vs 3 negative (heel slip, crushed toes); one says fine only at 85mm or lower without a sharp point. n=8, so held near 3.",
+       "sources": [
+        "https://forum.purseblog.com/threads/gianvito-rossi.837113/page-20",
+        "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-6"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 4.5,
+       "basis": "photo",
+       "evidence": "Mytheresa close-up: smooth even calf, long finely pointed toe, slim heel, very thin natural sole edge, clean turned topline. No defect reports in the owner sample (n=8).",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/a1/P01256993.jpg",
+        "https://forum.purseblog.com/threads/gianvito-rossi.837113/page-20"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "PurseForum Gianvito Rossi thread p20",
+       "PurseForum comfortable designer heels p6"
+      ],
+      "n": 8,
+      "defect_mentions": {
+       "heel slip or toe crush": 3
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": 85,
+      "toe_box_room": "Narrow: long sharp point; owners report crushed toes.",
+      "cushioning": "Not stated for the 85; NAP notes a lightly cushioned insole on the 70.",
+      "break_in": "Not reported.",
+      "sizing_advice": "Mytheresa: true to size, slightly narrow; wide feet consider half size up (owner reports, anecdotal).",
+      "slip_risk": "Higher when new: smooth leather sole, slick on polished floors and when wet, until scuffed or half-soled.",
+      "cobbler_rubber_sole": "Yes. A cobbler can glue a thin rubber (Vibram-type) half-sole over the leather forepart; owners report this as routine on designer pumps (about $30 to $38 a pair at US cobblers in older PurseForum reports) and add it mainly for grip in wet weather.",
+      "fit_notes": "Close, narrow fit with some heel slip reported; heel grips commonly used.",
+      "care": null,
+      "weight_or_warmth": null,
+      "alteration": "A cobbler can stretch leather slightly at the toe; not reported specifically.",
+      "repair": "No brand repair programme found; cobbler for heel tips and half-soles.",
+      "where_to_try": "Mytheresa and Net-a-Porter (online); US boutique and department-store presence not verified this pass.",
+      "returns": null,
+      "caveat": "Beautiful line, but the 85 is a sharp stiletto with a narrow point; most owners who find it comfortable stay at 85 or lower."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/gianvito-rossi-gianvito-leather-pumps-blue-p01256993",
+      "https://forum.purseblog.com/threads/gianvito-rossi.837113/page-20",
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-6"
+     ],
+     "evidenced_weight": 0.65,
+     "quality_1_10": 7.15,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Gianvito 70 leather pump",
+     "why_core": "Same last at the lower core height; the more wearable everyday version, also stocked every season.",
+     "price_usd": 850,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/gianvito-rossi/shoes/mid-heel/gianvito-70-leather-pumps/1647597321400062",
+     "heel_height_mm": 70,
+     "spec_sheet": {
+      "composition": "upper leather; lining leather; insole leather; sole leather",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "lightly cushioned insole (NAP editors' notes); otherwise undisclosed",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/gianvito-rossi-gianvito-leather-pumps-pink-p01256987",
+       "https://www.net-a-porter.com/en-us/shop/product/gianvito-rossi/shoes/mid-heel/gianvito-70-leather-pumps/1647597321400062"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Leather upper, lining, insole and sole; tannery unnamed.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/gianvito-rossi-gianvito-leather-pumps-pink-p01256987"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed beyond a lightly cushioned insole (retailer copy).",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": 3,
+       "basis": "anecdotal (same model, other height, flagged)",
+       "evidence": "No 70-specific owner reports found; the brand-level owner sample (n=8, mixed) applies. One owner says the line is comfortable only at 85mm or lower, which favours this height but is one post.",
+       "sources": [
+        "https://forum.purseblog.com/threads/gianvito-rossi.837113/page-20",
+        "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-6"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 4.5,
+       "basis": "photo (same model, 85 colourway, flagged)",
+       "evidence": "Same last and finish as the 85 photographed on Mytheresa.",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/a1/P01256993.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "brand-level PurseForum sample (shared with the 85)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": 70,
+      "toe_box_room": "Narrow (same pointed last as the 85).",
+      "cushioning": "Lightly cushioned insole per NAP editors' notes.",
+      "break_in": "Not reported.",
+      "sizing_advice": "Mytheresa: true to size, slightly narrow.",
+      "slip_risk": "Higher when new: smooth leather sole, slick on polished floors and when wet, until scuffed or half-soled.",
+      "cobbler_rubber_sole": "Yes. A cobbler can glue a thin rubber (Vibram-type) half-sole over the leather forepart; owners report this as routine on designer pumps (about $30 to $38 a pair at US cobblers in older PurseForum reports) and add it mainly for grip in wet weather.",
+      "fit_notes": "Narrow and close.",
+      "care": null,
+      "weight_or_warmth": null,
+      "alteration": null,
+      "repair": "Cobbler for heel tips and half-soles.",
+      "where_to_try": "Mytheresa, Net-a-Porter (online); stores not verified.",
+      "returns": null,
+      "caveat": "The better choice of the two for long wear, but still a thin stiletto on a narrow point."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/gianvito-rossi-gianvito-leather-pumps-pink-p01256987",
+      "https://www.net-a-porter.com/en-us/shop/product/gianvito-rossi/shoes/mid-heel/gianvito-70-leather-pumps/1647597321400062",
+      "https://forum.purseblog.com/threads/gianvito-rossi.837113/page-20",
+      "https://forum.purseblog.com/threads/designer-heels-that-are-comfortable-preferably-elegant.835438/page-6"
+     ],
+     "evidenced_weight": 0.65,
+     "quality_1_10": 7.15,
+     "in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Scores rest on materials, photos and a thin, mixed owner sample; construction and durability are unknown. Buy the 70 over the 85 for comfort.",
+   "desirability": {
+    "resale_pct": 25,
+    "resale_source": "https://www.therealreal.com/designers/gianvito-rossi/women/shoes/pumps; https://poshmark.com/brand/Gianvito_Rossi-Women-Shoes?availability=sold_out",
+    "resale_score": 2.0,
+    "demand_score": 4,
+    "insider_score": 5,
+    "fullprice_score": 3,
+    "staying_power": 6,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "25% of retail. TRR GR shoes asking median ~25% (n=12); Poshmark sold GR heels n=19 at 17% agrees on weakness.",
+      "sources": [
+       "https://www.therealreal.com/designers/gianvito-rossi/women/shoes/pumps",
+       "https://poshmark.com/brand/Gianvito_Rossi-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. No sell-out evidence.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Plexi pump on TRR top-20 investment heels; not named on fetched quiet-luxury lists despite a discreet reputation.",
+      "sources": [
+       "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+       "https://whowhatwear.com/quiet-luxury-shoes"
+      ]
+     },
+     "fullprice": {
+      "note": "Mytheresa sale 20-30% and NAP 30-50% (2026-11-30). Checked 2026-11-30 during the Black Friday / Cyber Monday holiday sale period, so markdown depth may overstate normal discounting.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/sale/shoes",
+       "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+      ]
+     },
+     "staying_power": {
+      "note": "since_year: not found (brand founded 2006; pump is its core style)",
+      "sources": []
+     },
+     "taste": {
+      "note": "Plain pump known for its line and toe shape; no external logo.",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score": 4.35,
+    "tackiness_penalty": 0,
+    "carried_from": "research/desirability_8b/heels.json (components re-weighted to rubric v3: resale 20, demand 25, insider 20, full-price 15, staying power 10, taste 10)"
+   },
+   "red_team": "Searched for quality decline: a PurseForum stiletto-quality thread had no Gianvito Rossi posts; owner complaints are fit (slip, toe crush), not defects. Evidence is thin rather than clean.",
+   "positive_evidence": "Photo evidence shows the cleanest line and edge finish in the set; full leather build; heavy Mytheresa stock at $850 with no markdown on core pumps on 2026-11-30.",
+   "confidence": "low",
+   "brand_quality": {
+    "mean_1_10": 7.15,
+    "spread": 0.0,
+    "pieces_in_mean": [
+     "Gianvito 85 leather pump",
+     "Gianvito 70 leather pump"
+    ],
+    "pieces_excluded_under_half_evidenced": [],
+    "mean_evidenced_weight": 0.65
+   },
+   "status": "ranked"
+  }
+ ]
+}

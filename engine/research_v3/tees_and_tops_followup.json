@@ -1,0 +1,1779 @@
+{
+ "category": "tees_and_tops",
+ "job": "tees_followup",
+ "checked_date": "2026-12-01",
+ "brands": [
+  {
+   "brand": "Re/Done",
+   "pieces": [
+    {
+     "name": "Hanes 1950s Boxy Tee",
+     "why_core": "Re/Done's signature cropped boxy tee, sold since at least 2017 (La Garconne SKU coded PF17) and waitlisted in optic white.",
+     "price_usd": 95,
+     "price_source": "https://shopredone.com/collections/re-done-tees/products/the-1950s-boxy-tee-optic-white",
+     "spec_sheet": {
+      "composition": "70% cotton, 30% recycled cotton (brand); Shopbop lists 100% cotton (conflict)",
+      "mill": "unknown (Hanes collaboration)",
+      "made_in": "USA, knitted and sewn (brand)",
+      "construction": "Crew neck, cropped, loose; no build detail",
+      "disclosure": 2,
+      "sources": [
+       "https://shopredone.com/collections/re-done-tees/products/the-1950s-boxy-tee-optic-white",
+       "https://www.shopbop.com/1950s-boxy-tee-re-done/vp/v=1/1596375439.htm"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "Nearly a third recycled cotton (shorter average staple) per brand; Shopbop calls it lightweight jersey and Moda Operandi semi-sheer. Below the decent-combed-cotton anchor.",
+       "sources": [
+        "https://shopredone.com/collections/re-done-tees/products/the-1950s-boxy-tee-optic-white",
+        "https://www.shopbop.com/1950s-boxy-tee-re-done/vp/v=1/1596375439.htm",
+        "https://www.modaoperandi.com/women/p/re-done/1950s-boxy-tee/748514"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "retailer_fit_bar+owner_report",
+       "evidence": "Revolve customer fit bar reads true to size across 78 reviews (4.3 average); two fit-tagged reviews praise the fit. A 2024 substack owner says the boxy shape stays boxy through washing. Conflicts with Shopbop copy (runs small, size up), so held at the single-retailer cap of 3.5.",
+       "sources": [
+        "https://www.revolve.com/redone-x-hanes-1950s-boxy-tee-in-optic-white/dp/REDR-WS172/",
+        "https://commeneuf.substack.com/p/a-white-t-shirt-the-white-t-shirt"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand photos overexposed; no build reports. Null.",
+       "sources": []
+      },
+      "Durability": {
+       "score": 3,
+       "basis": "owner_report",
+       "evidence": "Anecdotal and split: one Revolve reviewer (2023) says the tee looked and felt different after one wash; a substack owner (2024) lists it among favourites that survived countless washes. Two reports, so it stays at 3.",
+       "sources": [
+        "https://www.revolve.com/redone-x-hanes-1950s-boxy-tee-in-optic-white/dp/REDR-WS172/",
+        "https://commeneuf.substack.com/p/a-white-t-shirt-the-white-t-shirt"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 2.5,
+       "basis": "retailer_quality_bar+owner_report",
+       "evidence": "Revolve's aggregate product-quality bar sits at 'fair' (78 reviews). Of the reviews tagged quality, three are 1 to 2 stars (looks cheap for the price, poor quality, changed after one wash); one buyer says the 'optic white' arrived cream. Brand itself warns colour and detail vary piece to piece.",
+       "sources": [
+        "https://www.revolve.com/redone-x-hanes-1950s-boxy-tee-in-optic-white/dp/REDR-WS172/"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Revolve (78 reviews, 4.3 average; fit bar true to size; quality bar fair; about 6 texts read via topic filters)",
+       "commeneuf.substack.com owner post (Sep 2024)"
+      ],
+      "n": 79,
+      "defect_mentions": {
+       "quality_poor_or_cheap": 2,
+       "changed_after_one_wash": 1,
+       "colour_not_as_described": 1
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Cropped and boxy. Revolve buyers (78 reviews) rate it true to size; Shopbop says it runs small, so if between sizes take the larger. S is about 19 in long, so it sits at the waist.",
+      "care": "Machine wash cold gentle, tumble dry low, remove promptly (brand).",
+      "weight_or_warmth": "Lightweight jersey (Shopbop).",
+      "alteration": "Not alterable in a useful way (already cropped).",
+      "repair": null,
+      "where_to_try": null,
+      "returns": "Revolve: free US returns by mail (product page, Dec 2026).",
+      "caveat": "A cropped, youthful cut, semi-sheer in white, and Revolve buyers rate quality only 'fair'; the 'optic white' can read cream.",
+      "stretch_or_rigid": "Cotton jersey, no elastane.",
+      "opacity": "Semi-sheer per Moda Operandi.",
+      "shrinkage_after_washing": "One buyer says it changed after one wash; one long-term owner says it keeps its boxy shape. Wash cold, low dry.",
+      "length_options": "Cropped only."
+     },
+     "sources": [
+      "https://shopredone.com/collections/re-done-tees/products/the-1950s-boxy-tee-optic-white",
+      "https://www.shopbop.com/1950s-boxy-tee-re-done/vp/v=1/1596375439.htm",
+      "https://www.modaoperandi.com/women/p/re-done/1950s-boxy-tee/748514",
+      "https://lagarconne.com/collections/newsletter-promo/products/rrdboxpf17-re-done-hanes-1950s-boxy-crop-tee",
+      "https://www.revolve.com/redone-x-hanes-1950s-boxy-tee-in-optic-white/dp/REDR-WS172/",
+      "https://commeneuf.substack.com/p/a-white-t-shirt-the-white-t-shirt"
+     ],
+     "piece_quality_1_10": 5.76,
+     "piece_evidenced_weight": 85
+    },
+    {
+     "name": "Hanes 1960s Slim Tee",
+     "why_core": "Permanent slim crew in white colours, the closer-fitting partner to the boxy tee; the only Re/Done tee with a disclosed fabric weight.",
+     "price_usd": 95,
+     "price_source": "https://shopredone.com/search/suggest.json?q=tee&resources[type]=product&resources[limit]=10",
+     "spec_sheet": {
+      "composition": "100% combed cotton, 6.5 to 7 oz fabric weight",
+      "mill": "unknown",
+      "made_in": "unknown (not in search data)",
+      "construction": "Crew neck, slim, regular length; no build detail",
+      "disclosure": 1,
+      "sources": [
+       "https://shopredone.com/search/suggest.json?q=tee&resources[type]=product&resources[limit]=10",
+       "https://shopredone.com/products/the-1960s-slim-tee-optic-white"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Combed cotton with a disclosed 6.5 to 7 oz weight (a substantial jersey); cotton type undisclosed (gate max 4). No owner opacity reports.",
+       "sources": [
+        "https://shopredone.com/search/suggest.json?q=tee&resources[type]=product&resources[limit]=10"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy only (slim). Null.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Null.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "shopredone.com (no reviews)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Slim, regular length (brand).",
+      "care": null,
+      "weight_or_warmth": "Mid-heavy, 6.5 to 7 oz (brand).",
+      "alteration": "Hem can be shortened.",
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "No reviews anywhere.",
+      "stretch_or_rigid": "Cotton jersey, no elastane.",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": "Regular."
+     },
+     "sources": [
+      "https://shopredone.com/search/suggest.json?q=tee&resources[type]=product&resources[limit]=10",
+      "https://shopredone.com/products/the-1960s-slim-tee-optic-white"
+     ],
+     "piece_quality_1_10": 7.0,
+     "piece_evidenced_weight": 30
+    },
+    {
+     "name": "Hanes Classic Tee",
+     "why_core": "Easy-fit crew in heritage cotton; a WWW senior editor named the Re/Done heritage tee a 10/10 in the non-sheer roundup.",
+     "price_usd": 95,
+     "price_source": "https://shopredone.com/search/suggest.json?q=tee&resources[type]=product&resources[limit]=10",
+     "spec_sheet": {
+      "composition": "'Heritage cotton' (percentages not given in search data)",
+      "mill": "unknown",
+      "made_in": "unknown",
+      "construction": "Crew neck, easy fit; no build detail",
+      "disclosure": 0,
+      "sources": [
+       "https://shopredone.com/search/suggest.json?q=tee&resources[type]=product&resources[limit]=10",
+       "https://shopredone.com/products/the-classic-tee-vintage-white"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": null,
+       "basis": null,
+       "evidence": "Composition not stated in the data read; one WWW editor praises a soft, worn-in feel and an off-white colour (product link mislabelled as Hanes). Not enough for a score.",
+       "sources": []
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Null.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Null.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "WWW editor note (1)"
+      ],
+      "n": 1,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Easy, slightly boxy, regular length (brand).",
+      "care": null,
+      "weight_or_warmth": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "Not a true white: a vintage off-white (WWW editor).",
+      "stretch_or_rigid": "Cotton jersey.",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": "Regular."
+     },
+     "sources": [
+      "https://shopredone.com/search/suggest.json?q=tee&resources[type]=product&resources[limit]=10",
+      "https://shopredone.com/products/the-classic-tee-vintage-white",
+      "https://www.whowhatwear.com/non-see-though-white-t-shirts"
+     ],
+     "piece_quality_1_10": null,
+     "piece_evidenced_weight": 0
+    }
+   ],
+   "brand_quality_note": "Now ranked on one piece: the 1950s Boxy Tee has a 78-review Revolve fit bar (true to size) and quality bar ('fair'), plus thin, split wash reports. It is a light, partly recycled jersey that buyers find fairly ordinary for $95. The 1960s Slim Tee (heavier 6.5 to 7 oz combed cotton) is still the better bet on specs but has no reviews.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 5,
+    "insider_score": 3,
+    "fullprice_score": 3,
+    "staying_power": 6,
+    "since_year": 2017,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "No resale market for plain tees; dropped for the category.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Optic white boxy tee sold out with a waitlist on brand site; not in Lyst top 20.",
+      "sources": [
+       "https://shopredone.com/collections/re-done-tees/products/the-1950s-boxy-tee-optic-white",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Featured by WWW editors and a Best Edit insider (rib crop tee), but not on quiet-luxury lists; vintage-denim positioning.",
+      "sources": [
+       "https://www.whowhatwear.com/non-see-though-white-t-shirts",
+       "https://thebestedit.substack.com/p/asking-cool-girls-about-their-white",
+       "https://www.whowhatwear.com/quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "Brand site full price; Shopbop at $86 with a holiday code; brand on The Outnet; a Re/Done tee sold through Nordstrom Rack. Checked during Cyber Week.",
+      "sources": [
+       "https://www.shopbop.com/1950s-boxy-tee-re-done/vp/v=1/1596375439.htm",
+       "https://theoutnet.com/en-us/designers",
+       "https://www.nordstromrack.com/s/redone-boy-tee/9277414"
+      ]
+     },
+     "staying_power": {
+      "note": "1950s Boxy Tee sold since at least Pre-Fall 2017 (La Garconne SKU code), so about 9 years.",
+      "sources": [
+       "https://lagarconne.com/collections/newsletter-promo/products/rrdboxpf17-re-done-hanes-1950s-boxy-crop-tee"
+      ]
+     },
+     "taste": {
+      "note": "No exterior branding described on core tees; some seasonal tees carry graphics. Not photo-verified.",
+      "sources": [
+       "https://shopredone.com/collections/re-done-tees/products/the-1950s-boxy-tee-optic-white"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "Composition conflict on the boxy tee (brand 70/30 recycled vs Shopbop 100% cotton); semi-sheer white; Revolve quality bar only 'fair' with 'looks cheap' complaints; colour inconsistency; sizing advice conflicts between Revolve buyers (true to size) and Shopbop (runs small). Evidenced weight rests almost entirely on one piece and one retailer.",
+   "positive_evidence": "Knitted and sewn in the USA; 1960s Slim Tee discloses fabric weight; 78 Revolve reviews average 4.3 and call the fit true to size; one owner says it survives many washes.",
+   "confidence": "low",
+   "status": "ranked",
+   "computed": {
+    "criteria_mean": {
+     "Fabric": 3.0,
+     "Fit and cut": 3.5,
+     "Construction": null,
+     "Durability": 3.0,
+     "Finishing and consistency": 2.5
+    },
+    "evidenced_weight_pct": 85,
+    "quality_1_10": 6.12,
+    "piece_quality_spread": null,
+    "note": "quality_1_10 = 2 x weighted mean of per-criterion means across pieces, re-weighted over evidenced criteria (Fabric 30, Fit and cut 20, Construction 15, Durability 25, Finishing 10). Spread uses pieces with at least 50% of weight evidenced."
+   },
+   "followup_note": "Follow-up 2026-12-01: Revolve review widget (rendered in browser) supplied a fit bar, quality bar and review texts for the 1950s Boxy Tee; one substack owner report added. Nothing found for the 1960s Slim or Classic tees."
+  },
+  {
+   "brand": "Éterne",
+   "pieces": [
+    {
+     "name": "Fitted Crewneck Short Sleeve T-Shirt (cotton modal)",
+     "why_core": "Best-seller-tagged fitted tee in the brand's core cotton-modal jersey, stocked by FWRD and Moda Operandi.",
+     "price_usd": 105,
+     "price_source": "https://eterne.com/products/fitted-crewneck-short-sleeve-t-shirt-1",
+     "spec_sheet": {
+      "composition": "50% cotton, 50% modal",
+      "mill": "unknown",
+      "made_in": "USA",
+      "construction": "Narrow rib crew, turned sleeve and body hems (brand photo read); stitch type not legible",
+      "disclosure": 2,
+      "sources": [
+       "https://eterne.com/products/fitted-crewneck-short-sleeve-t-shirt-1"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Gate: modal over 15% (50%) caps Fabric at 3. Soft drape (one owner says very soft); cotton type undisclosed.",
+       "sources": [
+        "https://eterne.com/products/fitted-crewneck-short-sleeve-t-shirt-1",
+        "https://thingtesting.com/brands/eterne/reviews"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand: slim, full length, true to size (model 5ft10 in S). One Thingtesting owner finds the fit balanced, not too tight or loose, but notes a bra strap can show. One observation is not enough. Null.",
+       "sources": []
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "proxy",
+       "evidence": "Brand close-up: narrow rib neckband lying flat, turned cuffs and hem with no puckering; stitch type not legible. Standard construction.",
+       "sources": [
+        "https://eterne.com/products/fitted-crewneck-short-sleeve-t-shirt-1"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wash or pilling reports found. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No review base. Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Thingtesting brand reviews (1 owner, several pieces)",
+       "eterne.com (no reviews)",
+       "FWRD (not readable)"
+      ],
+      "n": 1,
+      "defect_mentions": {
+       "bra_strap_shows": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Slim and full length; true to size per brand (model 5ft10 wears S). Close to the body: choose the bra with care.",
+      "care": "Machine wash cold, tumble dry low, cool iron (brand).",
+      "weight_or_warmth": "Light, soft cotton-modal jersey.",
+      "alteration": "Not worth altering.",
+      "repair": null,
+      "where_to_try": null,
+      "returns": "Brand site: 30 days from delivery, unworn with tags; refund less return shipping; final-sale items excluded.",
+      "caveat": "Half modal: very soft but less robust than all-cotton jersey.",
+      "stretch_or_rigid": "Soft, drapey jersey with give; no elastane.",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": "Full length; long-sleeve and baby-tee versions exist."
+     },
+     "sources": [
+      "https://eterne.com/products/fitted-crewneck-short-sleeve-t-shirt-1",
+      "https://thingtesting.com/brands/eterne/reviews",
+      "https://eterne.com/policies/refund-policy",
+      "https://eterne.com/search/suggest.json?q=fitted%20crewneck&resources[type]=product&resources[limit]=10",
+      "https://www.fwrd.com/product-eterne-fitted-crewneck-short-sleeve-tshirt-in-black/ETEF-WS117/"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 45
+    },
+    {
+     "name": "Short Sleeve Boxy Tee (cotton modal)",
+     "why_core": "The relaxed counterpart in the same core jersey, carried by Moda Operandi.",
+     "price_usd": 115,
+     "price_source": "https://www.modaoperandi.com/women/p/e-terne/cb3029-03-short-sleeve-boxy-tee/737262",
+     "spec_sheet": {
+      "composition": "50% cotton, 50% modal",
+      "mill": "unknown",
+      "made_in": "USA",
+      "construction": "Boxy, slightly cropped; no build detail",
+      "disclosure": 2,
+      "sources": [
+       "https://www.modaoperandi.com/women/p/e-terne/cb3029-03-short-sleeve-boxy-tee/737262"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Same capped cotton-modal blend (gate max 3).",
+       "sources": [
+        "https://www.modaoperandi.com/women/p/e-terne/cb3029-03-short-sleeve-boxy-tee/737262"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy only (boxy, slightly cropped). Null.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Null.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Moda Operandi (no reviews)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Boxy and slightly cropped (Moda Operandi).",
+      "care": "Machine wash (Moda Operandi).",
+      "weight_or_warmth": "Light.",
+      "alteration": "Not worth altering.",
+      "repair": null,
+      "where_to_try": null,
+      "returns": "Moda Operandi policy not read; brand site 30 days.",
+      "caveat": "No reviews; 30% off at Moda Operandi when checked.",
+      "stretch_or_rigid": "Soft jersey with give.",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": "Slightly cropped."
+     },
+     "sources": [
+      "https://www.modaoperandi.com/women/p/e-terne/cb3029-03-short-sleeve-boxy-tee/737262"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 30
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank. Both core tees are half modal (capped fabric) and no independent fit or wash evidence exists beyond one owner. Made in USA is a real plus; the price is positioning, not fibre.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 5,
+    "insider_score": 5,
+    "fullprice_score": 2,
+    "staying_power": 2,
+    "since_year": 2024,
+    "taste_score": 10,
+    "evidence": {
+     "resale": {
+      "note": "No resale market for plain tees; dropped for the category.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Best-seller tag on the ivory fitted tee; stocked by FWRD and Moda Operandi; not in Lyst top 20.",
+      "sources": [
+       "https://eterne.com/search/suggest.json?q=fitted%20crewneck&resources[type]=product&resources[limit]=10",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "WWW (Oct 2024) lists Eterne among tee brands well-dressed women wear; listed in WWW non-sheer roundup without notes; not on quiet-luxury lists.",
+      "sources": [
+       "https://www.whowhatwear.com/fashion/tops/t-shirt-brands",
+       "https://www.whowhatwear.com/non-see-though-white-t-shirts"
+      ]
+     },
+     "fullprice": {
+      "note": "Black Friday site event up to 70% off; this exact style in older colours at $28 (from $95); boxy tee 30% off at Moda Operandi. Holiday period, but the archive pricing is a clearance signal.",
+      "sources": [
+       "https://eterne.com/search/suggest.json?q=fitted%20crewneck&resources[type]=product&resources[limit]=10",
+       "https://www.modaoperandi.com/women/p/e-terne/cb3029-03-short-sleeve-boxy-tee/737262"
+      ]
+     },
+     "staying_power": {
+      "note": "since_year 2024 is a weak proxy (image upload date for the ivory SKU); young brand.",
+      "sources": [
+       "https://eterne.com/search/suggest.json?q=fitted%20crewneck&resources[type]=product&resources[limit]=10"
+      ]
+     },
+     "taste": {
+      "note": "No external logo on product photos.",
+      "sources": [
+       "https://eterne.com/products/fitted-crewneck-short-sleeve-t-shirt-1"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "Half modal at $105 to $115; deep archive discounts; no wash or pilling evidence; bra lines show per one owner. Composition conflict: FWRD lists one black Fitted Crewneck colourway (ETEF-WS117, $115) as 96% modal, 4% spandex, while the brand page says 50% cotton, 50% modal; check the label of the colourway you buy.",
+   "positive_evidence": "Made in USA; soft hand praised by one owner; clean neckband on close-up.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "computed": {
+    "criteria_mean": {
+     "Fabric": 3.0,
+     "Fit and cut": null,
+     "Construction": 3.0,
+     "Durability": null,
+     "Finishing and consistency": null
+    },
+    "evidenced_weight_pct": 45,
+    "quality_1_10": 6.0,
+    "piece_quality_spread": null,
+    "note": "quality_1_10 = 2 x weighted mean of per-criterion means across pieces, re-weighted over evidenced criteria (Fabric 30, Fit and cut 20, Construction 15, Durability 25, Finishing 10). Spread uses pieces with at least 50% of weight evidenced."
+   },
+   "followup_note": "Follow-up 2026-12-01: searched Reddit-indexed pages (old.reddit.com is blocked to this fetcher, and the search tool rejects a reddit.com domain filter, so Reddit was reached only through general web search, which returned product pages), PurseForum, substacks, Who What Wear, Vogue Scandinavia, Hypebeast, END., FWRD and Revolve review widgets. No fit, wash or owner evidence found for this brand's core tees. Thingtesting re-read: still a single owner review (fit balanced, very soft, bra straps show). FWRD carries the Fitted Crewneck (no reviews, FWRD #156 best seller in short-sleeve tops) and shows a conflicting all-modal composition for one colourway."
+  },
+  {
+   "brand": "Jil Sander+",
+   "pieces": [
+    {
+     "name": "3-Pack Short-Sleeved T-Shirt Set (white)",
+     "why_core": "The Jil Sander+ basics pack is the brand's only permanent plain tee and a recurring staple at Mytheresa, Selfridges and Mr Porter. Only one real core piece, so one piece is scored.",
+     "price_usd": 163.33,
+     "price_source": "https://www.jilsander.com/en-us/3-pack-short-sleeved-t-shirt-set/J02GC0161J45048100.html",
+     "spec_sheet": {
+      "composition": "100% cotton (organic per Mr Porter's men's listing; not claimed on the US women's page)",
+      "mill": "unknown",
+      "made_in": "Portugal",
+      "construction": "Narrow rib crew, slightly dropped shoulder, embroidered monogram (brand photo read)",
+      "disclosure": 2,
+      "sources": [
+       "https://www.jilsander.com/en-us/3-pack-short-sleeved-t-shirt-set/J02GC0161J45048100.html",
+       "https://www.mrporter.com/en-ro/mens/product/jil-sander/clothing/plain-t-shirts/set-of-three-organic-cotton-jersey-t-shirt/1647597295413316"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "proxy",
+       "evidence": "All-cotton jersey, Portuguese made; brand close-ups show an opaque, substantial-looking white (photo proxy). Variety, mill and gsm undisclosed.",
+       "sources": [
+        "https://www.jilsander.com/en-us/3-pack-short-sleeved-t-shirt-set/J02GC0161J45048100.html"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy only (relaxed, slightly dropped shoulder). No try-on or owner fit report found. Null.",
+       "sources": []
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "proxy",
+       "evidence": "Narrow rib collar flat and symmetric, clean dropped shoulder; stitch detail not legible. Standard.",
+       "sources": [
+        "https://www.jilsander.com/en-us/3-pack-short-sleeved-t-shirt-set/J02GC0161J45048100.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner wear reports. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No review base. Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "jilsander.com (no reviews)",
+       "Mr Porter, Mytheresa, Selfridges (no review text)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Relaxed with a slightly dropped shoulder (brand). Sold only as a pack of three, so you cannot try a single tee.",
+      "care": "Hand wash (brand label).",
+      "weight_or_warmth": null,
+      "alteration": "Not worth altering.",
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "$490 for three with hand-wash care and no disclosed cotton grade.",
+      "stretch_or_rigid": "Cotton jersey, no elastane.",
+      "opacity": "Looks opaque in brand photos (proxy only).",
+      "shrinkage_after_washing": null,
+      "length_options": "One length; a long-sleeve pack also exists."
+     },
+     "sources": [
+      "https://www.jilsander.com/en-us/3-pack-short-sleeved-t-shirt-set/J02GC0161J45048100.html",
+      "https://www.mrporter.com/en-ro/mens/product/jil-sander/clothing/plain-t-shirts/set-of-three-organic-cotton-jersey-t-shirt/1647597295413316"
+     ],
+     "piece_quality_1_10": 6.67,
+     "piece_evidenced_weight": 45
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank: no try-on, fit or wash evidence exists for the pack. Looks substantial in close-ups, but $163 per tee for undisclosed cotton with hand-wash care is a lot to take on trust.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 4,
+    "insider_score": null,
+    "fullprice_score": 5,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 6,
+    "evidence": {
+     "resale": {
+      "note": "No resale market for plain tees; dropped for the category.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Not in Lyst top 20; widely stocked staple (Mr Porter, Mytheresa, Selfridges).",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.mrporter.com/en-ro/mens/product/jil-sander/clothing/plain-t-shirts/set-of-three-organic-cotton-jersey-t-shirt/1647597295413316"
+      ]
+     },
+     "insider": {
+      "note": "Not sourced this pass: the + basics line does not appear in the tee or quiet-luxury lists fetched. Null rather than inferred from the house name.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Pack full price on brand site; men's set 50% off at Mr Porter (sold out); 30 to 40% markdowns on other categories on brand site. Checked during Cyber Week.",
+      "sources": [
+       "https://www.jilsander.com/en-us/3-pack-short-sleeved-t-shirt-set/J02GC0161J45048100.html",
+       "https://www.mrporter.com/en-ro/mens/product/jil-sander/clothing/plain-t-shirts/set-of-three-organic-cotton-jersey-t-shirt/1647597295413316"
+      ]
+     },
+     "staying_power": {
+      "note": "Recurring retailer staple; launch year unknown.",
+      "sources": [
+       "https://www.mrporter.com/en-ro/mens/product/jil-sander/clothing/plain-t-shirts/set-of-three-organic-cotton-jersey-t-shirt/1647597295413316"
+      ]
+     },
+     "taste": {
+      "note": "Small embroidered monogram per brand copy (discreet mark, taste 6).",
+      "sources": [
+       "https://www.jilsander.com/en-us/3-pack-short-sleeved-t-shirt-set/J02GC0161J45048100.html"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "Line naming: the US site no longer brands the pack as '+'. Hand-wash label; organic claim only on the men's listing; per-tee price luxury-level with no disclosed grade.",
+   "positive_evidence": "Portuguese made; opaque-looking jersey in close-ups.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "computed": {
+    "criteria_mean": {
+     "Fabric": 3.5,
+     "Fit and cut": null,
+     "Construction": 3.0,
+     "Durability": null,
+     "Finishing and consistency": null
+    },
+    "evidenced_weight_pct": 45,
+    "quality_1_10": 6.67,
+    "piece_quality_spread": null,
+    "note": "quality_1_10 = 2 x weighted mean of per-criterion means across pieces, re-weighted over evidenced criteria (Fabric 30, Fit and cut 20, Construction 15, Durability 25, Finishing 10). Spread uses pieces with at least 50% of weight evidenced."
+   },
+   "followup_note": "Follow-up 2026-12-01: searched Reddit-indexed pages (old.reddit.com is blocked to this fetcher, and the search tool rejects a reddit.com domain filter, so Reddit was reached only through general web search, which returned product pages), PurseForum, substacks, Who What Wear, Vogue Scandinavia, Hypebeast, END., FWRD and Revolve review widgets. No fit, wash or owner evidence found for this brand's core tees. END. Clothing lists the men's Jil Sander+ 3-pack (100% cotton, Italy) with no reviews."
+  },
+  {
+   "brand": "The Row",
+   "pieces": [
+    {
+     "name": "Wesler T-shirt (cotton jersey)",
+     "why_core": "The Row's permanent women's tee, stocked every season in white, black and seasonal colours at Mytheresa, FWRD, Harrods and italist. Only one real core tee, so one piece is scored.",
+     "price_usd": 650,
+     "price_source": "https://www.fwrd.com/product-the-row-wesler-tshirt-in-light-sepia/TERX-WS291/?d=Womens",
+     "spec_sheet": {
+      "composition": "100% cotton jersey with slight stretch",
+      "mill": "unknown",
+      "made_in": "Conflicting: USA (Mytheresa) vs Italy (FWRD, italist)",
+      "construction": "Ribbed crew, signature French seam down the back (Mytheresa); FWRD calls the jersey midweight",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/the-row-wesler-cotton-jersey-t-shirt-white-p00532416",
+       "https://www.mytheresa.com/us/en/women/the-row-wesler-cotton-t-shirt-black-p00208315",
+       "https://www.fwrd.com/product-the-row-wesler-tshirt-in-light-sepia/TERX-WS291/?d=Womens",
+       "https://italist.com/us/women/clothing/topwear/t-shirts/wesler-cotton-t-shirt/14562958/14730649/the-row"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "100% cotton jersey, midweight per FWRD; cotton type, mill and gsm undisclosed (gate max 4). Nothing shows better than decent cotton. No owner opacity reports.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/the-row-wesler-cotton-jersey-t-shirt-white-p00532416",
+        "https://www.fwrd.com/product-the-row-wesler-tshirt-in-light-sepia/TERX-WS291/?d=Womens"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Retailer copy only: straight fit, hip length, true to size (Mytheresa; model 5ft10 in XS). No try-on or owner fit report found in searches of retailers, Reddit-indexed pages and substacks. Null.",
+       "sources": []
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Retailer spec: French seam down the back, a cleaner-than-standard seam finish; ribbed neckline. No hem, binding or density detail; retailer copy alone caps at 3.5.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/the-row-wesler-cotton-jersey-t-shirt-white-p00532416",
+        "https://www.fwrd.com/product-the-row-wesler-tshirt-in-light-sepia/TERX-WS291/?d=Womens"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear or wash reports found. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC reports found. Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa, FWRD, italist, Harrods (no reviews)",
+       "substack comment threads searched (none mention the Wesler)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Straight, hip-length, true to size per Mytheresa (sizes XS to XL = US 4 to 12; model 5ft10 wears XS, so it runs generous).",
+      "care": "Hand wash (Mytheresa, FWRD).",
+      "weight_or_warmth": "Midweight jersey (FWRD).",
+      "alteration": "Hem can be shortened; leave the back seam alone.",
+      "repair": null,
+      "where_to_try": "Online at Mytheresa and FWRD; US boutique and department-store stock not verified this pass.",
+      "returns": "FWRD sale items: no returns or exchanges (FWRD page).",
+      "caveat": "A $650 list price for an undisclosed cotton jersey that must be hand washed.",
+      "stretch_or_rigid": "Slight stretch (Mytheresa).",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": "One length (hip)."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/the-row-wesler-cotton-jersey-t-shirt-white-p00532416",
+      "https://www.mytheresa.com/us/en/women/the-row-wesler-cotton-t-shirt-black-p00208315",
+      "https://www.fwrd.com/product-the-row-wesler-tshirt-in-light-sepia/TERX-WS291/?d=Womens",
+      "https://italist.com/us/women/clothing/topwear/t-shirts/wesler-cotton-t-shirt/14562958/14730649/the-row",
+      "https://harrods.com/en-al/p/the-row-wesler-cotton-t-shirt-000000000007628695",
+      "https://hypebeast.com/2026/5/does-your-designer-shirt-actually-suck-this-expert-has-the-answer",
+      "https://commeneuf.substack.com/p/a-white-t-shirt-the-white-t-shirt"
+     ],
+     "piece_quality_1_10": 6.33,
+     "piece_evidenced_weight": 45
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank. The Wesler's only distinguishing quality fact is a French back seam; no fit, wash or owner evidence exists anywhere we looked. Origin is reported as USA by one retailer and Italy by two.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 8,
+    "insider_score": 10,
+    "fullprice_score": 7,
+    "staying_power": 8,
+    "since_year": 2006,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "No resale market for plain tees; dropped for the category.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Lyst top 20 every quarter Q4-25 to Q3-26 (#7 to #14); TRR 2026 top-ten most-searched brand. Brand-level, not tee-specific.",
+      "sources": [
+       "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Named in WWW and Luxe Digital quiet-luxury lists; BoF profiles it as the quiet-luxury reference.",
+      "sources": [
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+       "https://www.businessoffashion.com/articles/luxury/the-row-quiet-luxury"
+      ]
+     },
+     "fullprice": {
+      "note": "Zero The Row items in NAP sale during Cyber Weekend and not on The Outnet, but FWRD has a Wesler colourway at $325 from $650 (final sale). Lowered from 9 to 7 for the tee-level markdown.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/sale/designer/the-row",
+       "https://theoutnet.com/en-us/designers",
+       "https://www.fwrd.com/product-the-row-wesler-tshirt-in-light-sepia/TERX-WS291/?d=Womens"
+      ]
+     },
+     "staying_power": {
+      "note": "Founded 2006 (proxy, not verified this pass); Wesler stocked across seasons and colours.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/the-row-wesler-cotton-t-shirt-black-p00208315",
+       "https://www.mytheresa.com/us/en/women/the-row-wesler-cotton-jersey-t-shirt-white-p00532416"
+      ]
+     },
+     "taste": {
+      "note": "Plain tee, no exterior branding described; not photo-verified.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/the-row-wesler-cotton-jersey-t-shirt-white-p00532416"
+      ]
+     }
+    },
+    "confidence": "medium"
+   },
+   "red_team": "Made-in conflict (USA vs Italy); price varies widely ($412 italist to $650 FWRD list); hand-wash only; FWRD selling a colourway at 50% off. No quality evidence beyond one seam detail. Brand-level warning (not the tee): a garment-construction reviewer cited by Hypebeast (May 2026) gave a The Row woven shirt a zero for value, citing low stitch density, no handwork and puckered seams. FWRD also listed the black Wesler at $350 against a $650 white list price on 2026-12-01, so pricing is inconsistent.",
+   "positive_evidence": "French back seam; midweight jersey per FWRD.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "computed": {
+    "criteria_mean": {
+     "Fabric": 3.0,
+     "Fit and cut": null,
+     "Construction": 3.5,
+     "Durability": null,
+     "Finishing and consistency": null
+    },
+    "evidenced_weight_pct": 45,
+    "quality_1_10": 6.33,
+    "piece_quality_spread": null,
+    "note": "quality_1_10 = 2 x weighted mean of per-criterion means across pieces, re-weighted over evidenced criteria (Fabric 30, Fit and cut 20, Construction 15, Durability 25, Finishing 10). Spread uses pieces with at least 50% of weight evidenced."
+   },
+   "followup_note": "Follow-up 2026-12-01: searched Reddit-indexed pages (old.reddit.com is blocked to this fetcher, and the search tool rejects a reddit.com domain filter, so Reddit was reached only through general web search, which returned product pages), PurseForum, substacks, Who What Wear, Vogue Scandinavia, Hypebeast, END., FWRD and Revolve review widgets. No fit, wash or owner evidence found for this brand's core tees. One substack owner (Sep 2024) owns an unnamed The Row white tee bought used, with no fit or wash detail; a Hypebeast teardown covers a The Row woven shirt, not the Wesler. Neither scores the tee."
+  },
+  {
+   "brand": "Khaite",
+   "pieces": [
+    {
+     "name": "Mae T-shirt (cotton jersey)",
+     "why_core": "Khaite's long-running plain crew, stocked in white and black at Mytheresa.",
+     "price_usd": 380,
+     "price_source": "https://www.mytheresa.com/us/en/women/khaite-mae-cotton-jersey-t-shirt-white-p00632005",
+     "spec_sheet": {
+      "composition": "100% cotton jersey; cashmere appliqué label at back",
+      "mill": "unknown",
+      "made_in": "Portugal",
+      "construction": "Fine 1x1 rib collar set flat, self-fabric back-neck tape, deep turned sleeve hems (Mytheresa close-up read)",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/hk/en/women/khaite-mae-cotton-jersey-t-shirt-white-p00632005",
+       "https://www.adamheath.com.au/products/mae-short-sleeve-tee-shirt-in-white",
+       "https://www.mytheresa.com/image/2310/2612/100/47/P00697265_d1.jpg"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "100% cotton jersey described as stretchy; variety, mill and weight undisclosed. Black jersey shows tight, even wales in close-up.",
+       "sources": [
+        "https://www.mytheresa.com/hk/en/women/khaite-mae-cotton-jersey-t-shirt-white-p00632005",
+        "https://www.mytheresa.com/image/2310/2612/100/47/P00697265_d1.jpg"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy only (dropped shoulders). No fit reports. Null.",
+       "sources": []
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "proxy",
+       "evidence": "Mytheresa 2160 px close-up: even rib collar, back-neck tape, deep sleeve hems, dense knit. Hem stitch type unreadable, so held at 3.5.",
+       "sources": [
+        "https://www.mytheresa.com/image/2310/2612/100/47/P00697265_d1.jpg",
+        "https://www.mytheresa.com/us/en/women/khaite-mae-cotton-jersey-t-shirt-white-p00632005"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "One editor says a Khaite soft-knit tee (model unconfirmed) held up for years but stretched out after two pregnancies. n=1, model unconfirmed. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC reports; care labels conflict between retailers (machine wash 30 vs dry clean only). Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa (no reviews)",
+       "Best Edit owner comment (1, model unconfirmed)"
+      ],
+      "n": 1,
+      "defect_mentions": {
+       "stretching_out": 1
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Relaxed with dropped shoulders (retailer copy); no fit reports.",
+      "care": "Conflicting: machine wash 30C (Mytheresa) vs dry clean only (Adam Heath).",
+      "weight_or_warmth": null,
+      "alteration": "Hem can be shortened.",
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "Much of the price is the cashmere logo label at the back neck.",
+      "stretch_or_rigid": "Stretchy cotton jersey per retailer, no elastane listed.",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": "One length."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/khaite-mae-cotton-jersey-t-shirt-white-p00632005",
+      "https://www.mytheresa.com/hk/en/women/khaite-mae-cotton-jersey-t-shirt-white-p00632005",
+      "https://www.mytheresa.com/image/2310/2612/100/47/P00697265_d1.jpg",
+      "https://www.adamheath.com.au/products/mae-short-sleeve-tee-shirt-in-white",
+      "https://thebestedit.substack.com/p/asking-cool-girls-about-their-white"
+     ],
+     "piece_quality_1_10": 6.33,
+     "piece_evidenced_weight": 45
+    },
+    {
+     "name": "Emmylou T-shirt",
+     "why_core": "Khaite's main current tee on its own site, offered in many colours (white, black, washed black, royal, crimson, indigo) and at Mytheresa.",
+     "price_usd": 320,
+     "price_source": "https://khaite.com/products/emmylou-tee-shirt-in-white",
+     "spec_sheet": {
+      "composition": "100% cotton jersey (brand composition field also lists a 10% trim without naming it)",
+      "mill": "unknown",
+      "made_in": "not stated on brand page",
+      "construction": "Garment dyed and washed; logo patch on back; no stitching detail",
+      "disclosure": 1,
+      "sources": [
+       "https://khaite.com/products/emmylou-tee-shirt-in-white",
+       "https://www.mytheresa.com/ca/en/women/khaite-emmylou-cotton-jersey-t-shirt-blue-p01077565"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "All-cotton jersey, garment dyed; variety, mill and weight undisclosed.",
+       "sources": [
+        "https://khaite.com/products/emmylou-tee-shirt-in-white"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand: slightly shrunken, runs small, size up (model 5ft10 in S). No independent fit reports. Null.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up read. Null.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "khaite.com (no reviews)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Shrunken cut that runs small: size up (brand).",
+      "care": "Dry clean (brand).",
+      "weight_or_warmth": null,
+      "alteration": "Not worth altering.",
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "Dry-clean label on a cotton tee, and a visible logo patch on the back.",
+      "stretch_or_rigid": "Cotton jersey.",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": "One length."
+     },
+     "sources": [
+      "https://khaite.com/products/emmylou-tee-shirt-in-white",
+      "https://www.mytheresa.com/ca/en/women/khaite-emmylou-cotton-jersey-t-shirt-blue-p01077565"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 30
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank. The Mae looks well finished in close-ups, but there is no fit, wash or owner evidence for either tee, and both carry visible logo labels at $320 to $380.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 8,
+    "fullprice_score": 4,
+    "staying_power": 5,
+    "since_year": 2016,
+    "taste_score": 6,
+    "evidence": {
+     "resale": {
+      "note": "No resale market for plain tees; dropped for the category.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Lyst top 20 new entry #20 in Q3-26, credited to denim hero pieces, not tees.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Named in WWW and Luxe Digital quiet-luxury lists.",
+      "sources": [
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "396 Khaite items in NAP sale at check, mostly 30-40% off; on The Outnet; Mae itself full price at Mytheresa. Cyber Week.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/sale/designer/khaite",
+       "https://theoutnet.com/en-us/designers",
+       "https://www.mytheresa.com/us/en/women/khaite-mae-cotton-jersey-t-shirt-white-p00632005"
+      ]
+     },
+     "staying_power": {
+      "note": "Founded 2016 (proxy, not verified); Lyst presence 1 of 4 quarters.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Exposed cashmere logo label (Mae) and logo patch (Emmylou) at the back: small but visible logo, taste 6 (penalty not triggered above 5).",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/khaite-mae-cotton-jersey-t-shirt-white-p00632005",
+       "https://khaite.com/products/emmylou-tee-shirt-in-white"
+      ]
+     }
+    },
+    "confidence": "medium"
+   },
+   "red_team": "Price rise on the Mae ($290 older listing to $380); care-label conflicts; logo labels carry much of the premium; Emmylou composition field is inconsistent.",
+   "positive_evidence": "Clean collar and back-neck tape in Mytheresa close-ups; dense jersey in black.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "computed": {
+    "criteria_mean": {
+     "Fabric": 3.0,
+     "Fit and cut": null,
+     "Construction": 3.5,
+     "Durability": null,
+     "Finishing and consistency": null
+    },
+    "evidenced_weight_pct": 45,
+    "quality_1_10": 6.33,
+    "piece_quality_spread": null,
+    "note": "quality_1_10 = 2 x weighted mean of per-criterion means across pieces, re-weighted over evidenced criteria (Fabric 30, Fit and cut 20, Construction 15, Durability 25, Finishing 10). Spread uses pieces with at least 50% of weight evidenced."
+   },
+   "followup_note": "Follow-up 2026-12-01: searched Reddit-indexed pages (old.reddit.com is blocked to this fetcher, and the search tool rejects a reddit.com domain filter, so Reddit was reached only through general web search, which returned product pages), PurseForum, substacks, Who What Wear, Vogue Scandinavia, Hypebeast, END., FWRD and Revolve review widgets. No fit, wash or owner evidence found for this brand's core tees. Searched Mae and Emmylou by name; only product pages returned."
+  },
+  {
+   "brand": "Toteme",
+   "pieces": [
+    {
+     "name": "Classic tee (Garderob permanent line)",
+     "why_core": "Toteme's permanent plain crew in its Garderob line; replaced the discontinued Curved Seam organic cotton tee.",
+     "price_usd": 230,
+     "price_source": "https://toteme.com/en-us/products/classic-tee-white",
+     "spec_sheet": {
+      "composition": "67% Lenzing lyocell, 33% organic cotton (OCS certified)",
+      "mill": "fibre supplier Lenzing named; garment maker Texmade-Teixteis Lda",
+      "made_in": "Portugal",
+      "construction": "Relaxed, dropped shoulder, narrow self-fabric crew; no stitching detail",
+      "disclosure": 3,
+      "sources": [
+       "https://toteme.com/en-us/products/classic-tee-white"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Two-thirds lyocell: soft, drapey, light washed jersey. Regenerated cellulose over 15%, so the modal gate is applied by analogy (max 3). Rubric names modal, not lyocell: flagged.",
+       "sources": [
+        "https://toteme.com/en-us/products/classic-tee-white"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy only (relaxed, dropped shoulder). No try-on or owner fit report for this style. Null.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No legible stitching detail; Curved Seam evidence does not transfer. Null.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "One blogger says Toteme jersey tees she has owned for years wash and hold up well, but not this lyocell style. Null for this piece.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews. Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "toteme.com (no reviews)",
+       "aliciamlund substack (owner of older Toteme cotton tees)",
+       "bigundies substack comments (Toteme shirt, not tee)"
+      ],
+      "n": 2,
+      "defect_mentions": {},
+      "long_term_positive": 1,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Relaxed with dropped shoulders (brand). A Who What Wear shopping editor (updated Apr 2025) found the Classic Tee slouchy without being oversized, with regular sleeve and body length. A long-time owner of older Toteme cotton tees finds them oversized and sizes down one. Two observations, but only one is confirmed as this style, so fit is not scored.",
+      "care": null,
+      "weight_or_warmth": "Light washed jersey (brand).",
+      "alteration": "Hem can be shortened.",
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "Mostly lyocell, not cotton: drapes and feels cool, but is not the crisp cotton tee the price suggests.",
+      "stretch_or_rigid": "Drapey jersey with some give.",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": "One length."
+     },
+     "sources": [
+      "https://toteme.com/en-us/products/classic-tee-white",
+      "https://www.modaoperandi.com/women/p/toteme/classic-tee/726395",
+      "https://aliciamlund.substack.com/p/this-is-a-great-tee",
+      "https://www.whowhatwear.com/uk/best-t-shirt-brands"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 30
+    },
+    {
+     "name": "Jersey long-sleeve T-shirt",
+     "why_core": "Toteme's plain long-sleeve crew in the same lyocell-cotton jersey, stocked at Mytheresa.",
+     "price_usd": 290,
+     "price_source": "https://www.mytheresa.com/us/en/women/toteme-jersey-t-shirt-white-p01075323",
+     "spec_sheet": {
+      "composition": "67% lyocell, 33% organic cotton",
+      "mill": "unknown",
+      "made_in": "Portugal",
+      "construction": "Crew neck, dropped shoulder, long sleeve",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/toteme-jersey-t-shirt-white-p01075323"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Same lyocell-majority blend; gated at 3 by analogy to the modal rule.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/toteme-jersey-t-shirt-white-p01075323"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Mytheresa copy: loose, oversized, hip length; model 5ft10 in XS. No owner reports. Null.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Null.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mytheresa (no reviews)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Loose and oversized, hip length; the model wears XS at 5ft10, so size down if you want it closer (Mytheresa).",
+      "care": "Machine wash 30C (Mytheresa).",
+      "weight_or_warmth": null,
+      "alteration": "Sleeves and hem can be shortened.",
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "$290 for a lyocell-majority jersey tee.",
+      "stretch_or_rigid": "Some stretch (Mytheresa).",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": "One length."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/toteme-jersey-t-shirt-white-p01075323"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 30
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank. Toteme's current core tees are two-thirds lyocell at $230 to $290, and no fit or wash evidence exists for them; the older all-cotton Curved Seam tee that had owner support is discontinued.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 8,
+    "fullprice_score": 4,
+    "staying_power": 6,
+    "since_year": 2014,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "No resale market for plain tees; dropped for the category.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Turnover +34% to EUR 92.8m (FY to Apr 2024); not in Lyst top 20 Q4-25 to Q3-26.",
+      "sources": [
+       "https://www.largestcompanies.com/company/Toteme-AB-1668612/closing-figures-and-key-ratios",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Named in WWW and Luxe Digital quiet-luxury lists.",
+      "sources": [
+       "https://www.whowhatwear.com/quiet-luxury-brands",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "346 Toteme items in NAP sale (mostly 30-40%), including two tees at 30% off; on The Outnet; Classic tee full price on brand site. Cyber Week.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/sale/designer/toteme",
+       "https://theoutnet.com/en-us/designers",
+       "https://toteme.com/en-us/products/classic-tee-white"
+      ]
+     },
+     "staying_power": {
+      "note": "Founded 2014 (proxy, not verified); core tee style changed recently (Curved Seam discontinued).",
+      "sources": [
+       "https://toteme.com/en-us/products/classic-tee-white"
+      ]
+     },
+     "taste": {
+      "note": "White Classic tee copy mentions no logo; an embroidered-monogram variant exists separately. Not photo-verified.",
+      "sources": [
+       "https://toteme.com/en-us/products/classic-tee-white"
+      ]
+     }
+    },
+    "confidence": "medium"
+   },
+   "red_team": "Core tee moved from organic cotton to a lyocell-majority blend while the price rose; one commenter finds Toteme construction unremarkable for the price (on a shirt).",
+   "positive_evidence": "Full disclosure of fibre supplier, certification and garment maker; Portuguese made.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "computed": {
+    "criteria_mean": {
+     "Fabric": 3.0,
+     "Fit and cut": null,
+     "Construction": null,
+     "Durability": null,
+     "Finishing and consistency": null
+    },
+    "evidenced_weight_pct": 30,
+    "quality_1_10": 6.0,
+    "piece_quality_spread": null,
+    "note": "quality_1_10 = 2 x weighted mean of per-criterion means across pieces, re-weighted over evidenced criteria (Fabric 30, Fit and cut 20, Construction 15, Durability 25, Finishing 10). Spread uses pieces with at least 50% of weight evidenced."
+   },
+   "followup_note": "Follow-up 2026-12-01: searched Reddit-indexed pages (old.reddit.com is blocked to this fetcher, and the search tool rejects a reddit.com domain filter, so Reddit was reached only through general web search, which returned product pages), PurseForum, substacks, Who What Wear, Vogue Scandinavia, Hypebeast, END., FWRD and Revolve review widgets. No fit, wash or owner evidence found for this brand's core tees. Found one editor fit comment on the Classic Tee (Who What Wear) and re-read the Alicia Lund substack (older cotton tees: oversized, size down, wash and hold up well). Not enough to score fit or durability for the current lyocell-majority Classic Tee; recorded in guidance only."
+  },
+  {
+   "brand": "Brunello Cucinelli",
+   "pieces": [
+    {
+     "name": "Cotton jersey T-shirt (plain crew)",
+     "why_core": "The un-embellished women's crew in the permanent ready-to-wear line.",
+     "price_usd": 700,
+     "price_source": "https://shop.brunellocucinelli.com/en-cl/women/ready-to-wear/t-shirts-tops/cotton-jersey-t-shirt-261M0T81BG200C6159.html",
+     "spec_sheet": {
+      "composition": "100% cotton jersey, lightweight",
+      "mill": "unknown",
+      "made_in": "Italy (Solomeo)",
+      "construction": "Ribbed crew, dropped shoulder, wide sleeves; no stitching detail",
+      "disclosure": 2,
+      "sources": [
+       "https://shop.brunellocucinelli.com/en-cl/women/ready-to-wear/t-shirts-tops/cotton-jersey-t-shirt-261M0T81BG200C6159.html",
+       "https://www.harrods.com/en-gb/p/brunello-cucinelli-cotton-jersey-t-shirt-000000000007940103"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Plain cotton jersey, lightweight, Italian made; no variety, mill or weight disclosed for a $700 tee.",
+       "sources": [
+        "https://shop.brunellocucinelli.com/en-cl/women/ready-to-wear/t-shirts-tops/cotton-jersey-t-shirt-261M0T81BG200C6159.html",
+        "https://www.harrods.com/en-gb/p/brunello-cucinelli-cotton-jersey-t-shirt-000000000007940103"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "No fit reports anywhere. Null.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No usable close-up or build report. Null.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No QC reports; care label conflict (hand wash brand vs machine wash Harrods). Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "brand site, Harrods, Mytheresa, italist (no reviews)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Dropped shoulder, wide sleeves (brand copy).",
+      "care": "Hand wash only (brand); Harrods lists machine wash.",
+      "weight_or_warmth": "Lightweight (brand).",
+      "alteration": "Not worth altering.",
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "USD 700 price is from a non-US Brunello storefront (US page did not load); verify US price.",
+      "stretch_or_rigid": "Cotton jersey.",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": "One length."
+     },
+     "sources": [
+      "https://shop.brunellocucinelli.com/en-cl/women/ready-to-wear/t-shirts-tops/cotton-jersey-t-shirt-261M0T81BG200C6159.html",
+      "https://www.harrods.com/en-gb/p/brunello-cucinelli-cotton-jersey-t-shirt-000000000007940103"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 30
+    },
+    {
+     "name": "Cotton jersey T-shirt with monili",
+     "why_core": "The house signature: a plain cotton tee with a fine line of monili beads, repeated every season in several versions.",
+     "price_usd": null,
+     "price_source": "https://shop.brunellocucinelli.com/en-eg/women/ready-to-wear/t-shirts-tops/jersey-t-shirt-252M0T81BI100C101.html",
+     "spec_sheet": {
+      "composition": "100% cotton jersey",
+      "mill": "unknown",
+      "made_in": "Italy (Solomeo)",
+      "construction": "Crew neck, flat pressed hem, nickel-free monili embroidered on the back",
+      "disclosure": 2,
+      "sources": [
+       "https://shop.brunellocucinelli.com/en-eg/women/ready-to-wear/t-shirts-tops/jersey-t-shirt-252M0T81BI100C101.html",
+       "https://shop.brunellocucinelli.com/en-fr/women/ready-to-wear/t-shirts-tops/t-shirt-with-monili-242M0T81HR200.html"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Lightweight pure cotton jersey; no variety, mill or weight disclosed.",
+       "sources": [
+        "https://shop.brunellocucinelli.com/en-eg/women/ready-to-wear/t-shirts-tops/jersey-t-shirt-252M0T81BI100C101.html"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Null.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only brand copy (pressed hem, embroidered monili). Null.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "brand site (no reviews)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": null,
+      "care": "Hand wash only; no tumble dry; low iron (brand).",
+      "weight_or_warmth": "Lightweight (brand).",
+      "alteration": "Not worth altering.",
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "Hand wash only, and the beads need care in washing.",
+      "stretch_or_rigid": "Cotton jersey.",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": "One length."
+     },
+     "sources": [
+      "https://shop.brunellocucinelli.com/en-eg/women/ready-to-wear/t-shirts-tops/jersey-t-shirt-252M0T81BI100C101.html",
+      "https://shop.brunellocucinelli.com/en-fr/women/ready-to-wear/t-shirts-tops/t-shirt-with-monili-242M0T81HR200.html"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 30
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank. Italian-made plain cotton jersey with no disclosed grade, mill or weight and no owner, fit or wash evidence; price is unsupported by any published quality fact.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 9,
+    "fullprice_score": 4,
+    "staying_power": 7,
+    "since_year": 1978,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "No resale market for plain tees; dropped for the category.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Record 2025 revenue EUR 1.41bn, +11.5% constant FX; not in Lyst top 20; no tee-specific signal.",
+      "sources": [
+       "https://fashionunited.com/news/business/cucinelli-record-2025-revenue-of-1-41-billion-euros-up-11-5-percent/2026011269957"
+      ]
+     },
+     "insider": {
+      "note": "Luxe Digital quiet-luxury list (Nov 2026); trade press frames restraint as its advantage.",
+      "sources": [
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+       "https://insideretail.asia/2026/01/16/how-brunello-cucinelli-made-restraint-a-luxury-advantage/"
+      ]
+     },
+     "fullprice": {
+      "note": "201 BC items in NAP sale at check, mostly 40-60% off; on The Outnet. Reference tee not checked for markdown. Cyber Week.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/sale/designer/brunello-cucinelli",
+       "https://theoutnet.com/en-us/designers"
+      ]
+     },
+     "staying_power": {
+      "note": "Founded 1978 (proxy, not verified); monili tees recur each season.",
+      "sources": [
+       "https://shop.brunellocucinelli.com/en-fr/women/ready-to-wear/t-shirts-tops/t-shirt-with-monili-242M0T81HR200.html"
+      ]
+     },
+     "taste": {
+      "note": "Plain tee: no branding. Monili tee: beading is a signature, not a logo (taste 8 for that piece); brand-level 9.",
+      "sources": [
+       "https://shop.brunellocucinelli.com/en-cl/women/ready-to-wear/t-shirts-tops/cotton-jersey-t-shirt-261M0T81BG200C6159.html",
+       "https://shop.brunellocucinelli.com/en-eg/women/ready-to-wear/t-shirts-tops/jersey-t-shirt-252M0T81BI100C101.html"
+      ]
+     }
+    },
+    "confidence": "medium"
+   },
+   "red_team": "No quality disclosure at the highest price in the set; care-label conflict; US price unverified.",
+   "positive_evidence": "Made in Solomeo, Italy.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "computed": {
+    "criteria_mean": {
+     "Fabric": 3.0,
+     "Fit and cut": null,
+     "Construction": null,
+     "Durability": null,
+     "Finishing and consistency": null
+    },
+    "evidenced_weight_pct": 30,
+    "quality_1_10": 6.0,
+    "piece_quality_spread": null,
+    "note": "quality_1_10 = 2 x weighted mean of per-criterion means across pieces, re-weighted over evidenced criteria (Fabric 30, Fit and cut 20, Construction 15, Durability 25, Finishing 10). Spread uses pieces with at least 50% of weight evidenced."
+   },
+   "followup_note": "Follow-up 2026-12-01: searched Reddit-indexed pages (old.reddit.com is blocked to this fetcher, and the search tool rejects a reddit.com domain filter, so Reddit was reached only through general web search, which returned product pages), PurseForum, substacks, Who What Wear, Vogue Scandinavia, Hypebeast, END., FWRD and Revolve review widgets. No fit, wash or owner evidence found for this brand's core tees."
+  },
+  {
+   "brand": "Loro Piana",
+   "pieces": [
+    {
+     "name": "Levo T-Shirt (silk-cotton jersey)",
+     "why_core": "Loro Piana's only women's jersey tee on the US site (the rest of the tops category is cashmere and silk knit tops from $1,210). Only one core tee, so one piece is scored.",
+     "price_usd": 725,
+     "price_source": "https://us.loropiana.com/en/woman/effortless-through-every-journey/levo-t-shirt-FRW1634_W000.html",
+     "spec_sheet": {
+      "composition": "60% silk, 40% cotton jersey",
+      "mill": "unknown (page does not say in-house)",
+      "made_in": "Italy",
+      "construction": "Ribbed crew, regular fit; no stitching detail",
+      "disclosure": 2,
+      "sources": [
+       "https://us.loropiana.com/en/woman/effortless-through-every-journey/levo-t-shirt-FRW1634_W000.html",
+       "https://us.loropiana.com/en/woman/top-and-t-shirts/mazzorbo-t-shirt-FAP0675_T1OV.html"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Silk-majority silk-cotton jersey fits the fine silk/cotton luxury-blend anchor; cotton type, silk grade, mill and weight undisclosed, so the gate caps at 4.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/effortless-through-every-journey/levo-t-shirt-FRW1634_W000.html"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "No fit reports. Null.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand images too small to read stitching. Null.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports; care regime (rest between wears, hand wash, dry flat) signals a delicate garment.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "us.loropiana.com (no reviews)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Regular fit (brand).",
+      "care": "Hand wash every 4 to 5 wears with gentle soap, dry flat (brand).",
+      "weight_or_warmth": "Lightweight with a sheen (brand).",
+      "alteration": "Not worth altering.",
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "A delicate silk tee, not an everyday cotton tee; for LP's real core tops look at its cashmere and silk knit tops (knitwear category).",
+      "stretch_or_rigid": "Silk-cotton jersey.",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": "One length."
+     },
+     "sources": [
+      "https://us.loropiana.com/en/woman/effortless-through-every-journey/levo-t-shirt-FRW1634_W000.html",
+      "https://us.loropiana.com/en/woman/top-and-t-shirts/mazzorbo-t-shirt-FAP0675_T1OV.html"
+     ],
+     "piece_quality_1_10": 8.0,
+     "piece_evidenced_weight": 30
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank. The fibre is the finest in the set on paper (silk-majority), but there is no fit, construction or wear evidence, and the care regime makes it a delicate piece rather than a daily tee.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 10,
+    "fullprice_score": 8,
+    "staying_power": 7,
+    "since_year": 1924,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "No resale market for plain tees; dropped for the category.",
+      "sources": []
+     },
+     "demand": {
+      "note": "EUR 2.4bn sales 2023 with controlled production (brand-level); not in Lyst top 20; tee is a niche item.",
+      "sources": [
+       "https://fashionunited.com/news/fashion/loro-pianas-quiet-ascent-to-become-lvmhs-hermes/2025031465003"
+      ]
+     },
+     "insider": {
+      "note": "The defining quiet-luxury name (SCMP; Luxe Digital).",
+      "sources": [
+       "https://www.scmp.com/magazines/style/fashion/article/3313664/why-loro-piana-has-reason-celebrate-it-turns-100-original-quiet-luxury-brand-prized-those-know",
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "Not on The Outnet; a Dec 2025 shopping blog reports rare, modest end-of-season sales and outlets. NAP sale page unreadable.",
+      "sources": [
+       "https://apartstyle.com/post/does-loro-piana-have-sales",
+       "https://theoutnet.com/en-us/designers"
+      ]
+     },
+     "staying_power": {
+      "note": "Founded 1924 (proxy); Levo tee launch year unknown.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Plain tee; no branding described.",
+      "sources": [
+       "https://us.loropiana.com/en/woman/effortless-through-every-journey/levo-t-shirt-FRW1634_W000.html"
+      ]
+     }
+    },
+    "confidence": "medium"
+   },
+   "red_team": "Not like-for-like with cotton tees; high care burden; no evidence beyond the label.",
+   "positive_evidence": "Silk-majority jersey, made in Italy.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "computed": {
+    "criteria_mean": {
+     "Fabric": 4.0,
+     "Fit and cut": null,
+     "Construction": null,
+     "Durability": null,
+     "Finishing and consistency": null
+    },
+    "evidenced_weight_pct": 30,
+    "quality_1_10": 8.0,
+    "piece_quality_spread": null,
+    "note": "quality_1_10 = 2 x weighted mean of per-criterion means across pieces, re-weighted over evidenced criteria (Fabric 30, Fit and cut 20, Construction 15, Durability 25, Finishing 10). Spread uses pieces with at least 50% of weight evidenced."
+   },
+   "followup_note": "Follow-up 2026-12-01: searched Reddit-indexed pages (old.reddit.com is blocked to this fetcher, and the search tool rejects a reddit.com domain filter, so Reddit was reached only through general web search, which returned product pages), PurseForum, substacks, Who What Wear, Vogue Scandinavia, Hypebeast, END., FWRD and Revolve review widgets. No fit, wash or owner evidence found for this brand's core tees."
+  }
+ ]
+}

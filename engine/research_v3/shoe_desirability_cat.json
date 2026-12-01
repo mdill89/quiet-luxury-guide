@@ -1,0 +1,1760 @@
+{
+ "heels": {
+  "checked_date": "2026-12-01",
+  "lists_used": [
+   {
+    "id": "H1",
+    "title": "Out of All the Designer Shoes, These Are the Ones Truly Worth Investing In (Who What Wear UK)",
+    "url": "https://www.whowhatwear.com/uk/best-designer-shoes",
+    "date": "2026-07-15 (updated)"
+   },
+   {
+    "id": "H2",
+    "title": "I Can Spot an It Heel a Mile Away: These 7 Designer Styles Will Dominate 2026 (Who What Wear)",
+    "url": "https://www.whowhatwear.com/fashion/shopping/luxury/designer-it-heels-spring-2026",
+    "date": "2025-12-16"
+   },
+   {
+    "id": "H3",
+    "title": "Best designer wedding heels for the 2026 bride (Hello! Fashion)",
+    "url": "https://hellomagazine.com/hfm/wish-list/903018/best-designer-wedding-heels-edit",
+    "date": "2026-05-22"
+   },
+   {
+    "id": "H4",
+    "title": "Slingback heels edit (Marie Claire US, Emma Childs)",
+    "url": "https://www.marieclaire.com/fashion/best-slingback-heels",
+    "date": "2026-03-16 (updated)"
+   },
+   {
+    "id": "H5",
+    "title": "PORTER Picks: Sleek Slingbacks (Net-a-Porter)",
+    "url": "https://www.net-a-porter.com/porter/article-7f92d8f2f8066617",
+    "date": "2026-10-21"
+   },
+   {
+    "id": "H6",
+    "title": "The Key Shoe Trends To Know For 2026 (Net-a-Porter PORTER), heel picks only",
+    "url": "https://www.net-a-porter.com/en-hk/porter/article-608ecabfc59bb432/fashion/fashion-memo/shoe-trends",
+    "date": "2026-07-27"
+   },
+   {
+    "id": "H7",
+    "title": "Everyone With Good Taste Will Be Wearing These Shoes Come Spring 2026 (Who What Wear), heel picks only",
+    "url": "https://www.whowhatwear.com/fashion/shoes/best-shoes-spring-summer-2026",
+    "date": "2025-10-29"
+   },
+   {
+    "id": "H8",
+    "title": "Chic, Comfortable Kitten Heels Are My New Obsession (Marie Claire US)",
+    "url": "https://marieclaire.com/fashion/chic-kitten-heels-spring-2026-tariro-makoni",
+    "date": "2026-03-02"
+   },
+   {
+    "id": "H9",
+    "title": "7 Chic Heels I'm Styling With My Jeans This Spring (Who What Wear)",
+    "url": "https://whowhatwear.com/fashion/shopping/best-heels-to-wear-with-jeans-spring-2026",
+    "date": "2026-04-25"
+   },
+   {
+    "id": "H10",
+    "title": "This Season's Best Footwear, According to our Editors (FASHION Magazine, Summer 2026 issue)",
+    "url": "https://fashionmagazine.com/style/this-seasons-best-footwear-according-to-our-editors/",
+    "date": "2026 (Summer issue)"
+   }
+  ],
+  "lyst_quarters": [
+   {
+    "quarter": "Q4-25",
+    "url": "https://www.lyst.co.uk/the-lyst-index/q4-25/"
+   },
+   {
+    "quarter": "Q1-26",
+    "url": "https://www.lyst.co.uk/the-lyst-index/q1-26/"
+   },
+   {
+    "quarter": "Q2-26",
+    "url": "https://www.lyst.co.uk/the-lyst-index/Q2-26/"
+   },
+   {
+    "quarter": "Q3-26",
+    "url": "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+   }
+  ],
+  "lists_excluded": [
+   {
+    "title": "The Best Designer Heels for Women Have Range (Harper's Bazaar via AOL)",
+    "url": "https://www.aol.com/best-designer-heels-women-range-184500797.html",
+    "reason": "no date on page; shown as undated_lists_naming only"
+   },
+   {
+    "title": "These 16 Designer Shoes Deserve a Place in Your Wardrobe (ELLE via AOL)",
+    "url": "https://www.aol.com/16-designer-shoes-deserve-place-150000180.html",
+    "reason": "no date on page; shown as undated_lists_naming only"
+   },
+   {
+    "title": "Top 20 Designer Investment Heels (TheRealReal)",
+    "url": "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+    "reason": "Nov 2024; used for insider_cat only"
+   },
+   {
+    "title": "15 Luxury Shoe Designers That Stand the Test of Time (InStyle)",
+    "url": "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html",
+    "reason": "Dec 2023; used for insider_cat only"
+   },
+   {
+    "title": "Channel Carrie Bradshaw With the Best Designer Shoes (Us Weekly)",
+    "url": "https://www.aol.com/entertainment/channel-carrie-bradshaw-best-designer-134907184.html",
+    "reason": "2024; insider_cat only"
+   },
+   {
+    "title": "ELLE Editors Share Their Go-To Comfortable Black Heels",
+    "url": "https://www.aol.com/elle-editors-share-comfortable-black-205000745.html",
+    "reason": "Jul 2024; editor-wardrobe signal for insider_cat only"
+   },
+   {
+    "title": "Who What Wear UK 17 Designer Brands",
+    "url": "https://www.whowhatwear.com/uk/designer-shoe-brands-list",
+    "reason": "last updated 2022"
+   },
+   {
+    "title": "Who What Wear best pumps",
+    "url": "https://www.whowhatwear.com/best-pumps",
+    "reason": "last updated Nov 2024"
+   },
+   {
+    "title": "TZR editors best high heels",
+    "url": "https://www.thezoereport.com/fashion/best-high-heels/amp",
+    "reason": "updated Feb 2024"
+   }
+  ],
+  "method": "demand_cat = 1 + 1.2 x (dated 2025-26 lists naming the brand for a heel, of 10) + 1.0 x (Lyst Index hottest-product heel entries, Q4-25 to Q3-26), rounded to 0.5 and capped at 10. insider_cat is a judgment score: named-icon status, investment-heel lists (TRR 2024, InStyle 2023, WWW investment 2026), and editor own-wardrobe mentions. No Vogue or Strategist heels list surfaced within the search budget. The list set leans on Who What Wear (4), Net-a-Porter (2) and Marie Claire (2), so counts are directional. Each fetch was read through a summarizer, so product attributions were not spot-checked.",
+  "brands": {
+   "Saint Laurent": {
+    "demand_cat": 10.0,
+    "insider_cat": 8,
+    "lists_naming": 7,
+    "lists_naming_ids": [
+     "H1",
+     "H2",
+     "H5",
+     "H6",
+     "H7",
+     "H8",
+     "H10"
+    ],
+    "lyst_hottest_products": [
+     "Q4-25: Vendome slingback pumps, #8"
+    ],
+    "undated_lists_naming": 0,
+    "icons": [
+     "Opyum",
+     "Tribute sandal",
+     "Vendome slingback"
+    ],
+    "note": "Most-named heel brand in 2025-26 editor edits; Vendome slingback is the current It heel and was a Lyst hottest product. FASHION magazine's publisher named an SL heel as her own pick. Opyum and Tribute are on TRR's 2024 investment-heel list.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-shoes",
+     "https://www.whowhatwear.com/fashion/shopping/luxury/designer-it-heels-spring-2026",
+     "https://www.net-a-porter.com/porter/article-7f92d8f2f8066617",
+     "https://www.net-a-porter.com/en-hk/porter/article-608ecabfc59bb432/fashion/fashion-memo/shoe-trends",
+     "https://www.whowhatwear.com/fashion/shoes/best-shoes-spring-summer-2026",
+     "https://marieclaire.com/fashion/chic-kitten-heels-spring-2026-tariro-makoni",
+     "https://fashionmagazine.com/style/this-seasons-best-footwear-according-to-our-editors/",
+     "https://www.lyst.co.uk/the-lyst-index/q4-25/",
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+     "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+    ]
+   },
+   "Manolo Blahnik": {
+    "demand_cat": 8.0,
+    "insider_cat": 10,
+    "lists_naming": 6,
+    "lists_naming_ids": [
+     "H1",
+     "H2",
+     "H3",
+     "H4",
+     "H5",
+     "H8"
+    ],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 0,
+    "icons": [
+     "Hangisi",
+     "Maysale",
+     "Maysli"
+    ],
+    "note": "Named in 6 of 10 lists, the most of any specialist. Maysale/Maysli is the current kitten-heel and slingback pick, and Hangisi is the bridal and investment icon (TRR 2024; Us Weekly). It is on InStyle's timeless shoe-designer list and in WWW's investment edit.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-shoes",
+     "https://www.whowhatwear.com/fashion/shopping/luxury/designer-it-heels-spring-2026",
+     "https://hellomagazine.com/hfm/wish-list/903018/best-designer-wedding-heels-edit",
+     "https://www.marieclaire.com/fashion/best-slingback-heels",
+     "https://www.net-a-porter.com/porter/article-7f92d8f2f8066617",
+     "https://marieclaire.com/fashion/chic-kitten-heels-spring-2026-tariro-makoni",
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+     "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html",
+     "https://www.aol.com/entertainment/channel-carrie-bradshaw-best-designer-134907184.html"
+    ]
+   },
+   "Christian Louboutin": {
+    "demand_cat": 7.0,
+    "insider_cat": 9.5,
+    "lists_naming": 5,
+    "lists_naming_ids": [
+     "H1",
+     "H2",
+     "H3",
+     "H5",
+     "H6"
+    ],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 0,
+    "icons": [
+     "So Kate",
+     "Pigalle",
+     "Miss Z"
+    ],
+    "note": "Named in 5 of 10. Miss Z is the current pick (WWW It heels, NAP slingbacks). So Kate is on TRR's investment list (steady demand for a decade+), and Pigalle appears in Us Weekly's iconic edit. The red sole is called out by InStyle.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-shoes",
+     "https://www.whowhatwear.com/fashion/shopping/luxury/designer-it-heels-spring-2026",
+     "https://hellomagazine.com/hfm/wish-list/903018/best-designer-wedding-heels-edit",
+     "https://www.net-a-porter.com/porter/article-7f92d8f2f8066617",
+     "https://www.net-a-porter.com/en-hk/porter/article-608ecabfc59bb432/fashion/fashion-memo/shoe-trends",
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+     "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html",
+     "https://www.aol.com/entertainment/channel-carrie-bradshaw-best-designer-134907184.html"
+    ]
+   },
+   "Prada": {
+    "demand_cat": 7.0,
+    "insider_cat": 8,
+    "lists_naming": 5,
+    "lists_naming_ids": [
+     "H1",
+     "H2",
+     "H3",
+     "H4",
+     "H7"
+    ],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 2,
+    "icons": [
+     "Prada slingback",
+     "pointed pump"
+    ],
+    "note": "Named in 5 of 10 and in both undated Harper's/ELLE lists. The slingback is a named icon, and the pointed-toe pump is on TRR's 2024 investment list.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-shoes",
+     "https://www.whowhatwear.com/fashion/shopping/luxury/designer-it-heels-spring-2026",
+     "https://hellomagazine.com/hfm/wish-list/903018/best-designer-wedding-heels-edit",
+     "https://www.marieclaire.com/fashion/best-slingback-heels",
+     "https://www.whowhatwear.com/fashion/shoes/best-shoes-spring-summer-2026",
+     "https://www.aol.com/best-designer-heels-women-range-184500797.html",
+     "https://www.aol.com/16-designer-shoes-deserve-place-150000180.html",
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+     "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+    ]
+   },
+   "Gucci": {
+    "demand_cat": 8.0,
+    "insider_cat": 7,
+    "lists_naming": 5,
+    "lists_naming_ids": [
+     "H1",
+     "H2",
+     "H4",
+     "H5",
+     "H10"
+    ],
+    "lyst_hottest_products": [
+     "Q2-26: Vittoria heels, #4"
+    ],
+    "undated_lists_naming": 2,
+    "icons": [
+     "Horsebit (pump/slingback)",
+     "Vittoria"
+    ],
+    "note": "Named in 5 of 10 and a Lyst hottest product (Vittoria, Q2-26). A FASHION magazine editor named the Vittoria as her own pick. Horsebit is an icon mainly as a loafer; on heels it comes from the current revival.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-shoes",
+     "https://www.whowhatwear.com/fashion/shopping/luxury/designer-it-heels-spring-2026",
+     "https://www.marieclaire.com/fashion/best-slingback-heels",
+     "https://www.net-a-porter.com/porter/article-7f92d8f2f8066617",
+     "https://fashionmagazine.com/style/this-seasons-best-footwear-according-to-our-editors/",
+     "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+     "https://www.aol.com/best-designer-heels-women-range-184500797.html",
+     "https://www.aol.com/16-designer-shoes-deserve-place-150000180.html",
+     "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+    ]
+   },
+   "Gianvito Rossi": {
+    "demand_cat": 4.5,
+    "insider_cat": 8.5,
+    "lists_naming": 3,
+    "lists_naming_ids": [
+     "H3",
+     "H6",
+     "H7"
+    ],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 2,
+    "icons": [
+     "Gianvito 105",
+     "Plexi pump"
+    ],
+    "note": "Named in 3 of 10, plus both undated Harper's/ELLE lists (5 of 12 counting those). The 105 is a named icon; the Plexi pump is on TRR's list as a collector piece. It is undercounted by trend edits because its line changes little.",
+    "sources": [
+     "https://hellomagazine.com/hfm/wish-list/903018/best-designer-wedding-heels-edit",
+     "https://www.net-a-porter.com/en-hk/porter/article-608ecabfc59bb432/fashion/fashion-memo/shoe-trends",
+     "https://www.whowhatwear.com/fashion/shoes/best-shoes-spring-summer-2026",
+     "https://www.aol.com/best-designer-heels-women-range-184500797.html",
+     "https://www.aol.com/16-designer-shoes-deserve-place-150000180.html",
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+    ]
+   },
+   "Chanel": {
+    "demand_cat": 5.5,
+    "insider_cat": 9,
+    "lists_naming": 3,
+    "lists_naming_ids": [
+     "H2",
+     "H7",
+     "H9"
+    ],
+    "lyst_hottest_products": [
+     "Q1-26: Pumps, #2"
+    ],
+    "undated_lists_naming": 1,
+    "icons": [
+     "Chanel two-tone slingback"
+    ],
+    "note": "Named in 3 of 10 heel lists but #2 Lyst hottest product in Q1-26 (pumps). The two-tone slingback (1957) is an icon called out by InStyle. It is sold only in Chanel boutiques, so retailer edits link to it less often.",
+    "sources": [
+     "https://www.whowhatwear.com/fashion/shopping/luxury/designer-it-heels-spring-2026",
+     "https://www.whowhatwear.com/fashion/shoes/best-shoes-spring-summer-2026",
+     "https://whowhatwear.com/fashion/shopping/best-heels-to-wear-with-jeans-spring-2026",
+     "https://www.lyst.co.uk/the-lyst-index/q1-26/",
+     "https://www.aol.com/16-designer-shoes-deserve-place-150000180.html",
+     "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+    ]
+   },
+   "Khaite": {
+    "demand_cat": 4.5,
+    "insider_cat": 5,
+    "lists_naming": 3,
+    "lists_naming_ids": [
+     "H1",
+     "H7",
+     "H9"
+    ],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 0,
+    "icons": [],
+    "note": "Named in 3 of 10 (Mia, Cecilia, Britt), a favorite of current editors. No named-icon heel yet.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-shoes",
+     "https://www.whowhatwear.com/fashion/shoes/best-shoes-spring-summer-2026",
+     "https://whowhatwear.com/fashion/shopping/best-heels-to-wear-with-jeans-spring-2026"
+    ]
+   },
+   "Jimmy Choo": {
+    "demand_cat": 3.5,
+    "insider_cat": 6.5,
+    "lists_naming": 2,
+    "lists_naming_ids": [
+     "H1",
+     "H3"
+    ],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 1,
+    "icons": [
+     "Romy",
+     "Love/Saeda"
+    ],
+    "note": "Named in 2 of 10. Romy and the classic pointed pump are on TRR's investment list, and it is on InStyle's timeless designers list. More mainstream than insider.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-shoes",
+     "https://hellomagazine.com/hfm/wish-list/903018/best-designer-wedding-heels-edit",
+     "https://www.aol.com/best-designer-heels-women-range-184500797.html",
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+     "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html",
+     "https://www.aol.com/entertainment/channel-carrie-bradshaw-best-designer-134907184.html"
+    ]
+   },
+   "Roger Vivier": {
+    "demand_cat": 3.5,
+    "insider_cat": 8.5,
+    "lists_naming": 2,
+    "lists_naming_ids": [
+     "H3",
+     "H5"
+    ],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 1,
+    "icons": [
+     "Roger Vivier buckle (Belle Vivier)"
+    ],
+    "note": "Named in 2 of 10 dated lists plus Harper's (undated). The Belle Vivier buckle pump is a named icon and on TRR's list ('timeless classic'); it is also on InStyle's timeless list.",
+    "sources": [
+     "https://hellomagazine.com/hfm/wish-list/903018/best-designer-wedding-heels-edit",
+     "https://www.net-a-porter.com/porter/article-7f92d8f2f8066617",
+     "https://www.aol.com/best-designer-heels-women-range-184500797.html",
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+     "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+    ]
+   },
+   "Aquazzura": {
+    "demand_cat": 3.5,
+    "insider_cat": 6,
+    "lists_naming": 2,
+    "lists_naming_ids": [
+     "H3",
+     "H6"
+    ],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 0,
+    "icons": [
+     "Deneuve bow pump"
+    ],
+    "note": "Named in 2 of 10 (bridal, wedge). The Deneuve bow pump is on TRR's 2024 investment list. Present in editor edits, but not at Manolo or Gianvito level.",
+    "sources": [
+     "https://hellomagazine.com/hfm/wish-list/903018/best-designer-wedding-heels-edit",
+     "https://www.net-a-porter.com/en-hk/porter/article-608ecabfc59bb432/fashion/fashion-memo/shoe-trends",
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+    ]
+   },
+   "Dior": {
+    "demand_cat": 3.5,
+    "insider_cat": 6,
+    "lists_naming": 2,
+    "lists_naming_ids": [
+     "H3",
+     "H7"
+    ],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 1,
+    "icons": [
+     "J'Adior slingback"
+    ],
+    "note": "Named in 2 of 10. The J'Adior slingback is on TRR's list as a recognizable heel.",
+    "sources": [
+     "https://hellomagazine.com/hfm/wish-list/903018/best-designer-wedding-heels-edit",
+     "https://www.whowhatwear.com/fashion/shoes/best-shoes-spring-summer-2026",
+     "https://www.aol.com/16-designer-shoes-deserve-place-150000180.html",
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+    ]
+   },
+   "The Row": {
+    "demand_cat": 3.5,
+    "insider_cat": 6,
+    "lists_naming": 2,
+    "lists_naming_ids": [
+     "H8",
+     "H9"
+    ],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 1,
+    "icons": [],
+    "note": "Named in 2 of 10 (Liisa kitten bootie, almond pump) plus Harper's (Lana). High insider standing as a brand, but no icon heel.",
+    "sources": [
+     "https://marieclaire.com/fashion/chic-kitten-heels-spring-2026-tariro-makoni",
+     "https://whowhatwear.com/fashion/shopping/best-heels-to-wear-with-jeans-spring-2026",
+     "https://www.aol.com/best-designer-heels-women-range-184500797.html"
+    ]
+   },
+   "Alaïa": {
+    "demand_cat": 2.0,
+    "insider_cat": 5.5,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "H1"
+    ],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 0,
+    "icons": [],
+    "note": "Named in 1 of 10 (WWW investment edit, 90 pump). Its heat in shoes is in flats (see flats_loafers).",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-shoes"
+    ]
+   },
+   "Maison Margiela": {
+    "demand_cat": 2.0,
+    "insider_cat": 6.5,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "H2"
+    ],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 0,
+    "icons": [
+     "Tabi"
+    ],
+    "note": "Named in 1 of 10 (Tabi ballerina heel in WWW It heels 2026). Tabi is a cult icon (InStyle).",
+    "sources": [
+     "https://www.whowhatwear.com/fashion/shopping/luxury/designer-it-heels-spring-2026",
+     "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+    ]
+   },
+   "Amina Muaddi": {
+    "demand_cat": 2.0,
+    "insider_cat": 4,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "H3"
+    ],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 0,
+    "icons": [],
+    "note": "Named in 1 of 10 (bridal edit). The sources checked name no icon. The pre-2025 WWW 17-brands list (2022) named Rosie and Henson; it is not counted.",
+    "sources": [
+     "https://hellomagazine.com/hfm/wish-list/903018/best-designer-wedding-heels-edit"
+    ]
+   },
+   "Paris Texas": {
+    "demand_cat": 2.0,
+    "insider_cat": 3.5,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "H5"
+    ],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 1,
+    "icons": [],
+    "note": "Named in 1 of 10 (NAP slingbacks, Lidia) plus Harper's (undated).",
+    "sources": [
+     "https://www.net-a-porter.com/porter/article-7f92d8f2f8066617",
+     "https://www.aol.com/best-designer-heels-women-range-184500797.html"
+    ]
+   },
+   "Valentino Garavani": {
+    "demand_cat": 2.0,
+    "insider_cat": 6.5,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "H6"
+    ],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 0,
+    "icons": [
+     "Rockstud"
+    ],
+    "note": "Named in 1 of 10 (NAP trends toe-cap pump). Rockstud is on TRR's list and in InStyle's timeless edit.",
+    "sources": [
+     "https://www.net-a-porter.com/en-hk/porter/article-608ecabfc59bb432/fashion/fashion-memo/shoe-trends",
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+     "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+    ]
+   },
+   "Schutz": {
+    "demand_cat": 2.0,
+    "insider_cat": 2,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "H9"
+    ],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 0,
+    "icons": [],
+    "note": "Named in 1 of 10 (jelly wedge in a mostly high-street jeans edit). Contemporary price tier.",
+    "sources": [
+     "https://whowhatwear.com/fashion/shopping/best-heels-to-wear-with-jeans-spring-2026"
+    ]
+   },
+   "Ferragamo": {
+    "demand_cat": 1.0,
+    "insider_cat": 6.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 2,
+    "icons": [
+     "Vara pump"
+    ],
+    "note": "Named in 0 of 10 dated lists, but in both undated Harper's/ELLE lists. The Vara pump is on TRR's list and in Us Weekly's iconic edit, and it is on InStyle's timeless list.",
+    "sources": [
+     "https://www.aol.com/best-designer-heels-women-range-184500797.html",
+     "https://www.aol.com/16-designer-shoes-deserve-place-150000180.html",
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+     "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html",
+     "https://www.aol.com/entertainment/channel-carrie-bradshaw-best-designer-134907184.html"
+    ]
+   },
+   "Stuart Weitzman": {
+    "demand_cat": 1.0,
+    "insider_cat": 5.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 0,
+    "icons": [
+     "Nudist sandal"
+    ],
+    "note": "Named in 0 of 10 dated lists. The Nudist is named by InStyle, and an ELLE editor wore the Nudistcurve (2024).",
+    "sources": [
+     "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html",
+     "https://www.aol.com/elle-editors-share-comfortable-black-205000745.html"
+    ]
+   },
+   "Sarah Flint": {
+    "demand_cat": 1.0,
+    "insider_cat": 4.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 0,
+    "icons": [],
+    "note": "Named in 0 of 10 dated lists; appears on InStyle's timeless designers list (2023) with no icon style. Low editor-list visibility; sold mainly direct-to-consumer, so retailer edits rarely link it.",
+    "sources": [
+     "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+    ]
+   },
+   "Bottega Veneta": {
+    "demand_cat": 1.0,
+    "insider_cat": 5.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 1,
+    "icons": [
+     "Lido sandal"
+    ],
+    "note": "Named in 0 of 10 dated heel lists (BV picks in NAP trends had no stated heel). Lido is on TRR's list, and InStyle names the intrecciato.",
+    "sources": [
+     "https://www.aol.com/best-designer-heels-women-range-184500797.html",
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+     "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+    ]
+   },
+   "Miu Miu": {
+    "demand_cat": 1.0,
+    "insider_cat": 4.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 2,
+    "icons": [],
+    "note": "Named in 0 of 10 dated lists; buckle slingback in both undated Harper's/ELLE lists. Its shoe heat is in flats and sneakers.",
+    "sources": [
+     "https://www.aol.com/best-designer-heels-women-range-184500797.html",
+     "https://www.aol.com/16-designer-shoes-deserve-place-150000180.html"
+    ]
+   },
+   "Loewe": {
+    "demand_cat": 1.0,
+    "insider_cat": 4,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 1,
+    "icons": [],
+    "note": "Named in 0 of 10 dated heel lists; Toy pump in Harper's (undated).",
+    "sources": [
+     "https://www.aol.com/best-designer-heels-women-range-184500797.html"
+    ]
+   },
+   "Hermès": {
+    "demand_cat": 1.0,
+    "insider_cat": 6,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 0,
+    "icons": [
+     "Heeled Oran"
+    ],
+    "note": "Named in 0 of 10 dated heel lists. The heeled Oran is on TRR's investment list. Heels are not its core shoe category.",
+    "sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+    ]
+   },
+   "Larroudé": {
+    "demand_cat": 1.0,
+    "insider_cat": 2.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "undated_lists_naming": 0,
+    "icons": [],
+    "note": "Named in 0 of 10 dated lists checked.",
+    "sources": []
+   }
+  }
+ },
+ "flats_loafers": {
+  "checked_date": "2026-12-01",
+  "lists_used": [
+   {
+    "id": "F1",
+    "title": "Out of All the Designer Shoes, These Are the Ones Truly Worth Investing In (Who What Wear UK), flat picks",
+    "url": "https://www.whowhatwear.com/uk/best-designer-shoes",
+    "date": "2026-07-15 (updated)"
+   },
+   {
+    "id": "F2",
+    "title": "The Key Shoe Trends To Know For 2026 (Net-a-Porter PORTER), flat picks",
+    "url": "https://www.net-a-porter.com/en-hk/porter/article-608ecabfc59bb432/fashion/fashion-memo/shoe-trends",
+    "date": "2026-07-27"
+   },
+   {
+    "id": "F3",
+    "title": "PORTER Picks: Luxe Loafers (Net-a-Porter)",
+    "url": "https://www.net-a-porter.com/porter/article-74d7d8988c53bb6b/fashion/fashion-memo/best-loafers-for-women",
+    "date": "2026-10-15"
+   },
+   {
+    "id": "F4",
+    "title": "Loafers May Be Trending, But These 14 Pairs Will Remain in Your Closet Forever (Who What Wear)",
+    "url": "https://www.whowhatwear.com/best-loafers-for-women",
+    "date": "2025-10-30 (updated)"
+   },
+   {
+    "id": "F5",
+    "title": "I Tried On Dozens of Designer Flats: These 20 Pairs Are Really Worth the Investment (Who What Wear UK)",
+    "url": "https://whowhatwear.com/fashion/designer-flat-shoes",
+    "date": "2025-02-15"
+   },
+   {
+    "id": "F6",
+    "title": "The Loafers Trend Is a Year-Round Closet Staple (Marie Claire US)",
+    "url": "https://www.marieclaire.com/fashion/g32099099/best-loafers-for-women/",
+    "date": "2025-01-10 (updated)"
+   },
+   {
+    "id": "F7",
+    "title": "Best Ballet Flats To Buy In 2026 (Net-a-Porter PORTER)",
+    "url": "https://www.net-a-porter.com/porter/article-5395e41f6e7285eb/",
+    "date": "2026-05-18"
+   },
+   {
+    "id": "F8",
+    "title": "The trendiest ballet flats of Fall 2026 (Numero)",
+    "url": "https://numero.com/en/fashion/the-coolest-ballet-flats-of-spring-summer/",
+    "date": "2026-09-15 (updated)"
+   },
+   {
+    "id": "F9",
+    "title": "The 19 Best Gathered Loafers of 2026 (Who What Wear)",
+    "url": "https://www.whowhatwear.com/fashion/shoes/best-gathered-loafers",
+    "date": "2026-02-06"
+   },
+   {
+    "id": "F10",
+    "title": "Elegant European Women Are Wearing Loafers in This Trendier Colour (Who What Wear UK)",
+    "url": "https://www.whowhatwear.com/fashion/shoes/best-brown-loafers-for-women",
+    "date": "2026-10-15 (updated)"
+   },
+   {
+    "id": "F11",
+    "title": "The 9 Best Ballet Flats That Will Never Go Out of Style (Who What Wear)",
+    "url": "https://www.whowhatwear.com/best-ballet-flats",
+    "date": "2025-03-19 (updated)"
+   },
+   {
+    "id": "F12",
+    "title": "The best women's loafers for year-round style (Luxury London)",
+    "url": "https://luxurylondon.co.uk/style/accessories/best-womens-loafers/",
+    "date": "2026-04-21"
+   },
+   {
+    "id": "F13",
+    "title": "The 23 Best Loafers for Women in 2026 (Who What Wear UK)",
+    "url": "https://www.whowhatwear.com/uk/best-loafers-for-women",
+    "date": "2026-08-10 (updated)"
+   },
+   {
+    "id": "F14",
+    "title": "The Best Loafers For Women, As Selected By Our Editors (Marie Claire Australia)",
+    "url": "https://marieclaire.com.au/shopping/best-loafers-women",
+    "date": "2026-06-10"
+   }
+  ],
+  "brands": {
+   "Gucci": {
+    "demand_cat": 9.5,
+    "insider_cat": 9.5,
+    "lists_naming": 10,
+    "lists_naming_ids": [
+     "F1",
+     "F3",
+     "F4",
+     "F6",
+     "F7",
+     "F9",
+     "F10",
+     "F12",
+     "F13",
+     "F14"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Gucci Horsebit loafer (Jordaan, 1953)",
+     "Princetown"
+    ],
+    "note": "Named in 10 of 14, the clear leader. The Horsebit loafer (1953) is named by InStyle. Luxury London calls the Princetown one of its best-selling shoes.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-shoes",
+     "https://www.net-a-porter.com/porter/article-74d7d8988c53bb6b/fashion/fashion-memo/best-loafers-for-women",
+     "https://www.whowhatwear.com/best-loafers-for-women",
+     "https://www.marieclaire.com/fashion/g32099099/best-loafers-for-women/",
+     "https://www.net-a-porter.com/porter/article-5395e41f6e7285eb/",
+     "https://www.whowhatwear.com/fashion/shoes/best-gathered-loafers",
+     "https://www.whowhatwear.com/fashion/shoes/best-brown-loafers-for-women",
+     "https://luxurylondon.co.uk/style/accessories/best-womens-loafers/",
+     "https://www.whowhatwear.com/uk/best-loafers-for-women",
+     "https://marieclaire.com.au/shopping/best-loafers-women",
+     "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+    ]
+   },
+   "Aeyde": {
+    "demand_cat": 7.0,
+    "insider_cat": 5,
+    "lists_naming": 7,
+    "lists_naming_ids": [
+     "F2",
+     "F5",
+     "F7",
+     "F9",
+     "F10",
+     "F13",
+     "F14"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 7 of 14, often as the lower-priced designer pick. A WWW UK editor says she has never disliked an Aeyde shoe. No icon style.",
+    "sources": [
+     "https://www.net-a-porter.com/en-hk/porter/article-608ecabfc59bb432/fashion/fashion-memo/shoe-trends",
+     "https://whowhatwear.com/fashion/designer-flat-shoes",
+     "https://www.net-a-porter.com/porter/article-5395e41f6e7285eb/",
+     "https://www.whowhatwear.com/fashion/shoes/best-gathered-loafers",
+     "https://www.whowhatwear.com/fashion/shoes/best-brown-loafers-for-women",
+     "https://www.whowhatwear.com/uk/best-loafers-for-women",
+     "https://marieclaire.com.au/shopping/best-loafers-women"
+    ]
+   },
+   "The Row": {
+    "demand_cat": 6.0,
+    "insider_cat": 8.5,
+    "lists_naming": 6,
+    "lists_naming_ids": [
+     "F1",
+     "F4",
+     "F5",
+     "F6",
+     "F9",
+     "F13"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Soft/Eel loafer",
+     "Canal loafer"
+    ],
+    "note": "Named in 6 of 14. The Eel loafer was #4 Lyst hottest product in Q3-25, one quarter before the window, so it is not counted. A quiet-luxury insider favorite.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-shoes",
+     "https://www.whowhatwear.com/best-loafers-for-women",
+     "https://whowhatwear.com/fashion/designer-flat-shoes",
+     "https://www.marieclaire.com/fashion/g32099099/best-loafers-for-women/",
+     "https://www.whowhatwear.com/fashion/shoes/best-gathered-loafers",
+     "https://www.whowhatwear.com/uk/best-loafers-for-women",
+     "https://www.lyst.co.uk/the-lyst-index/q3-25/"
+    ]
+   },
+   "Prada": {
+    "demand_cat": 5.5,
+    "insider_cat": 8,
+    "lists_naming": 5,
+    "lists_naming_ids": [
+     "F1",
+     "F4",
+     "F5",
+     "F9",
+     "F13"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Prada brushed-leather loafer"
+    ],
+    "note": "Named in 5 of 14. A WWW UK editor has owned the brushed loafer for about five years and says it goes with everything.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-shoes",
+     "https://www.whowhatwear.com/best-loafers-for-women",
+     "https://whowhatwear.com/fashion/designer-flat-shoes",
+     "https://www.whowhatwear.com/fashion/shoes/best-gathered-loafers",
+     "https://www.whowhatwear.com/uk/best-loafers-for-women"
+    ]
+   },
+   "Alaïa": {
+    "demand_cat": 5.5,
+    "insider_cat": 8,
+    "lists_naming": 5,
+    "lists_naming_ids": [
+     "F1",
+     "F2",
+     "F5",
+     "F7",
+     "F8"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Alaïa fishnet ballet flat"
+    ],
+    "note": "Named in 5 of 14, the ballet-flat leader of the cycle. A WWW UK editor has made every Alaïa flat since the fishnet a favorite.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-shoes",
+     "https://www.net-a-porter.com/en-hk/porter/article-608ecabfc59bb432/fashion/fashion-memo/shoe-trends",
+     "https://whowhatwear.com/fashion/designer-flat-shoes",
+     "https://www.net-a-porter.com/porter/article-5395e41f6e7285eb/",
+     "https://numero.com/en/fashion/the-coolest-ballet-flats-of-spring-summer/"
+    ]
+   },
+   "Miu Miu": {
+    "demand_cat": 5.5,
+    "insider_cat": 7.5,
+    "lists_naming": 5,
+    "lists_naming_ids": [
+     "F5",
+     "F8",
+     "F9",
+     "F11",
+     "F13"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Miu Miu ballet flat"
+    ],
+    "note": "Named in 5 of 14. A WWW UK editor has owned a pair for about six years and calls it among her most comfortable shoes.",
+    "sources": [
+     "https://whowhatwear.com/fashion/designer-flat-shoes",
+     "https://numero.com/en/fashion/the-coolest-ballet-flats-of-spring-summer/",
+     "https://www.whowhatwear.com/fashion/shoes/best-gathered-loafers",
+     "https://www.whowhatwear.com/best-ballet-flats",
+     "https://www.whowhatwear.com/uk/best-loafers-for-women"
+    ]
+   },
+   "Le Monde Béryl": {
+    "demand_cat": 5.5,
+    "insider_cat": 6.5,
+    "lists_naming": 5,
+    "lists_naming_ids": [
+     "F1",
+     "F5",
+     "F7",
+     "F10",
+     "F11"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 5 of 14. Editor own-wardrobe: a WWW UK editor has worn a pair for years and says the quality has never let her down. A specialist ballet-flat maker.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-shoes",
+     "https://whowhatwear.com/fashion/designer-flat-shoes",
+     "https://www.net-a-porter.com/porter/article-5395e41f6e7285eb/",
+     "https://www.whowhatwear.com/fashion/shoes/best-brown-loafers-for-women",
+     "https://www.whowhatwear.com/best-ballet-flats"
+    ]
+   },
+   "Khaite": {
+    "demand_cat": 4.5,
+    "insider_cat": 5.5,
+    "lists_naming": 4,
+    "lists_naming_ids": [
+     "F1",
+     "F2",
+     "F4",
+     "F12"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 4 of 14 (Jane, Billy, Milly). No icon style.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-shoes",
+     "https://www.net-a-porter.com/en-hk/porter/article-608ecabfc59bb432/fashion/fashion-memo/shoe-trends",
+     "https://www.whowhatwear.com/best-loafers-for-women",
+     "https://luxurylondon.co.uk/style/accessories/best-womens-loafers/"
+    ]
+   },
+   "Manolo Blahnik": {
+    "demand_cat": 3.5,
+    "insider_cat": 6.5,
+    "lists_naming": 3,
+    "lists_naming_ids": [
+     "F1",
+     "F5",
+     "F8"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Maysale flat",
+     "Veralli"
+    ],
+    "note": "Named in 3 of 14. WWW UK calls its flats worth the investment.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-shoes",
+     "https://whowhatwear.com/fashion/designer-flat-shoes",
+     "https://numero.com/en/fashion/the-coolest-ballet-flats-of-spring-summer/"
+    ]
+   },
+   "Tod's": {
+    "demand_cat": 3.5,
+    "insider_cat": 6.5,
+    "lists_naming": 3,
+    "lists_naming_ids": [
+     "F6",
+     "F12",
+     "F14"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Gommino"
+    ],
+    "note": "Named in 3 of 14.",
+    "sources": [
+     "https://www.marieclaire.com/fashion/g32099099/best-loafers-for-women/",
+     "https://luxurylondon.co.uk/style/accessories/best-womens-loafers/",
+     "https://marieclaire.com.au/shopping/best-loafers-women"
+    ]
+   },
+   "Chanel": {
+    "demand_cat": 3.0,
+    "insider_cat": 9,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "F8"
+    ],
+    "lyst_hottest_products": [
+     "Q3-26: Ballet Flats, #9"
+    ],
+    "icons": [
+     "Chanel ballet flat"
+    ],
+    "note": "Named in only 1 of 14 lists, but #9 Lyst hottest product in Q3-26. It is sold only in Chanel boutiques, so retailer and affiliate edits rarely link it, and list counts understate it. InStyle names Chanel ballet flats.",
+    "sources": [
+     "https://numero.com/en/fashion/the-coolest-ballet-flats-of-spring-summer/",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+    ]
+   },
+   "Repetto": {
+    "demand_cat": 2.0,
+    "insider_cat": 6,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "F8"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Cendrillon"
+    ],
+    "note": "Named in 1 of 14. Heritage ballet maker. Cendrillon icon icon named in the brief; not source-verified in this pass.",
+    "sources": [
+     "https://numero.com/en/fashion/the-coolest-ballet-flats-of-spring-summer/"
+    ]
+   },
+   "Roger Vivier": {
+    "demand_cat": 2.0,
+    "insider_cat": 7,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "F12"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Roger Vivier buckle (Viv/Belle Vivier flat)"
+    ],
+    "note": "Named in 1 of 14 (Viv loafer). Its buckle is a named icon across categories.",
+    "sources": [
+     "https://luxurylondon.co.uk/style/accessories/best-womens-loafers/",
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+    ]
+   },
+   "Hermès": {
+    "demand_cat": 1.0,
+    "insider_cat": 9,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Hermès Oran",
+     "Paris loafer"
+    ],
+    "note": "Named in 0 of 14: Hermès sells shoes only through its own stores, so retailer and affiliate edits do not cover it. TRR (2024) says the flat Oran holds resale value. Paris loafer icon named in the brief; not source-verified in this pass. A low demand_cat here reflects list coverage, not low demand.",
+    "sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+    ]
+   },
+   "Loro Piana": {
+    "demand_cat": 1.0,
+    "insider_cat": 8,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Summer Walk"
+    ],
+    "note": "Named in 0 of 14 (mostly sold in its own stores). Summer Walk icon named in the brief; not source-verified in this pass. Demand is understated for the same reason as Hermès.",
+    "sources": []
+   },
+   "Ferragamo": {
+    "demand_cat": 1.0,
+    "insider_cat": 6,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Vara/Varina"
+    ],
+    "note": "Named in 0 of 14 dated lists. Vara is on TRR's list (heel version), and InStyle cites Ferragamo's flats.",
+    "sources": [
+     "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+     "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+    ]
+   },
+   "Valentino Garavani": {
+    "demand_cat": 1.0,
+    "insider_cat": 5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Rockstud flat"
+    ],
+    "note": "Named in 0 of 14 dated lists. Rockstud ballet flat appears in the 2024 Harper's/Her World flats lists (outside window).",
+    "sources": [
+     "https://www.herworld.com/style/fashion/best-designer-flats-quiet-luxury"
+    ]
+   },
+   "J.M. Weston": {
+    "demand_cat": 1.0,
+    "insider_cat": 6,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "180 loafer"
+    ],
+    "note": "Named in 0 of 14. Heritage maker, a connoisseur pick rather than an editor-list pick. 180 loafer icon named in the brief; not source-verified in this pass.",
+    "sources": []
+   },
+   "Church's": {
+    "demand_cat": 1.0,
+    "insider_cat": 4.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 0 of 14 women's lists checked.",
+    "sources": []
+   },
+   "Crockett & Jones": {
+    "demand_cat": 1.0,
+    "insider_cat": 4.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 0 of 14.",
+    "sources": []
+   },
+   "Carmina": {
+    "demand_cat": 1.0,
+    "insider_cat": 4.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 0 of 14.",
+    "sources": []
+   },
+   "Sarah Flint": {
+    "demand_cat": 1.0,
+    "insider_cat": 4,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 0 of 14; on InStyle's 2023 timeless-designers list with no icon.",
+    "sources": [
+     "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+    ]
+   },
+   "Loewe": {
+    "demand_cat": 2.5,
+    "insider_cat": 5,
+    "lists_naming": 2,
+    "lists_naming_ids": [
+     "F2",
+     "F7"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 2 of 14 dated lists, both PORTER: F2 picks the Petal Anagram leather ballet flat; F7 (best ballet flats) includes a Loewe x Paula's Ibiza suede Mary Jane espadrille, a seasonal collaboration, not a core flat (counted because the editor placed it as a ballet-flat pick; without it demand_cat would be 2.0). Absent from all 12 other lists, including every loafer list. No Loewe flat in Lyst hottest products Q4-25 to Q3-26. The Toy slipper (FW23 runway) had buzz but is off the US brand site after the 2025 creative-director change, so no icon is credited.",
+    "sources": [
+     "https://www.net-a-porter.com/en-hk/porter/article-608ecabfc59bb432/fashion/fashion-memo/shoe-trends",
+     "https://www.net-a-porter.com/porter/article-5395e41f6e7285eb/",
+     "https://hypebeast.com/2023/8/loewe-toy-slipper-fall-winter-2023-runway-ken-kenergy-barbie-jonathan-anderson",
+     "https://www.loewe.com/usa/en/women/shoes/flats"
+    ]
+   }
+  },
+  "lyst_quarters": [
+   "Q4-25 (UGG Zora flats #6; Saint Laurent n/a)",
+   "Q1-26 (Celine ballet lace-up #4)",
+   "Q2-26 (no flats from list brands)",
+   "Q3-26 (Chanel ballet flats #9)"
+  ],
+  "method": "demand_cat = 1 + 12 x (lists naming / 14) + 1 per Lyst hottest-product flat entry (Q4-25 to Q3-26), rounded to 0.5 and capped at 10. This is the same scale as heels. insider_cat is a judgment score. Boutique-only houses (Hermès, Chanel, Loro Piana) and heritage men's-style makers (Church's, Carmina, Crockett & Jones, J.M. Weston) are structurally absent from retailer and affiliate edits. Their demand_cat measures list coverage, not demand; use insider_cat and resale for them.",
+  "brands_outside_list_but_heavily_named": {
+   "Saint Laurent": "Le Loafer: in 8 of 14 lists, plus #2 Lyst hottest product Q3-25",
+   "Jimmy Choo": "3 of 14",
+   "Christian Louboutin": "3 of 14",
+   "Bottega Veneta": "6 of 14 (Astaire, Silenzio, James)",
+   "Toteme": "2 of 14"
+  },
+  "lists_excluded": [
+   {
+    "title": "The 15 Best Designer Flats (Harper's Bazaar via AOL)",
+    "url": "https://aol.com/15-best-designer-flats-epitomize-190000851.html",
+    "reason": "appears 2024"
+   },
+   {
+    "title": "15 best designer flats that exude quiet luxury (Her World)",
+    "url": "https://www.herworld.com/style/fashion/best-designer-flats-quiet-luxury",
+    "reason": "Apr 2024"
+   }
+  ]
+ },
+ "boots": {
+  "checked_date": "2026-12-01",
+  "lists_used": [
+   {
+    "id": "B1",
+    "title": "The 16 Best Designer Boots for the Chicest Winter Ever (Who What Wear UK)",
+    "url": "https://www.whowhatwear.com/uk/best-designer-boots",
+    "date": "2025-10-07 (updated)"
+   },
+   {
+    "id": "B2",
+    "title": "The Best Boots to See You Through The Season (Net-a-Porter PORTER)",
+    "url": "https://www.net-a-porter.com/porter/article-896ea3ee8e89b01d",
+    "date": "2026-11-25"
+   },
+   {
+    "id": "B3",
+    "title": "The 16 Best Boots Brands for Women in 2026 (Marie Claire US)",
+    "url": "https://www.marieclaire.com/fashion/g29716633/best-boot-brands-women/",
+    "date": "2026-01-26 (updated)"
+   },
+   {
+    "id": "B4",
+    "title": "The 29 Best Boots on the Internet Right Now (Who What Wear)",
+    "url": "https://www.whowhatwear.com/fashion/shoes/best-boot-shopping-fall-winter-2026",
+    "date": "2026-10-14 (updated)"
+   },
+   {
+    "id": "B5",
+    "title": "Out of All the Designer Shoes, These Are the Ones Truly Worth Investing In (Who What Wear UK), boot picks",
+    "url": "https://www.whowhatwear.com/uk/best-designer-shoes",
+    "date": "2026-07-15 (updated)"
+   },
+   {
+    "id": "B6",
+    "title": "12 Best designer black boots if you're looking to invest (Hello! Fashion)",
+    "url": "https://www.hellomagazine.com/hfm/417356/best-designer-black-boots/",
+    "date": "2025-12-08 (updated)"
+   },
+   {
+    "id": "B7",
+    "title": "Why Ankle Boots Are A Perennial Fall Essential (Net-a-Porter PORTER)",
+    "url": "https://www.net-a-porter.com/porter/article-b92ce9c6e92fdaac/fashion/fashion-memo/best-ankle-boots",
+    "date": "2025-10-15"
+   },
+   {
+    "id": "B8",
+    "title": "The best knee-high boots for women (Luxury London)",
+    "url": "https://luxurylondon.co.uk/style/accessories/best-knee-high-boots-for-women/",
+    "date": "2026-10-27"
+   },
+   {
+    "id": "B9",
+    "title": "The Best Knee-High Boots, According To Fashion Editors (Grazia UK)",
+    "url": "https://graziadaily.co.uk/fashion/shopping/best-knee-high-boots-women/",
+    "date": "2025-12-19 (updated)"
+   }
+  ],
+  "brands": {
+   "Khaite": {
+    "demand_cat": 10.0,
+    "insider_cat": 9,
+    "lists_naming": 9,
+    "lists_naming_ids": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B7",
+     "B8",
+     "B9"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Khaite Dallas",
+     "Nevada",
+     "Ona"
+    ],
+    "note": "Named in 9 of 9, the only brand on every list. WWW's editor-in-chief and a senior editor own the Dallas (2024 editor survey), and Khaite leads the undated ELLE boot-brands list.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-boots",
+     "https://www.net-a-porter.com/porter/article-896ea3ee8e89b01d",
+     "https://www.marieclaire.com/fashion/g29716633/best-boot-brands-women/",
+     "https://www.whowhatwear.com/fashion/shoes/best-boot-shopping-fall-winter-2026",
+     "https://www.whowhatwear.com/uk/best-designer-shoes",
+     "https://www.hellomagazine.com/hfm/417356/best-designer-black-boots/",
+     "https://www.net-a-porter.com/porter/article-b92ce9c6e92fdaac/fashion/fashion-memo/best-ankle-boots",
+     "https://luxurylondon.co.uk/style/accessories/best-knee-high-boots-for-women/",
+     "https://graziadaily.co.uk/fashion/shopping/best-knee-high-boots-women/",
+     "https://whowhatwear.com/best-designer-boots",
+     "https://www.aol.com/articles/fall-most-stylish-boots-start-031700462.html"
+    ]
+   },
+   "Paris Texas": {
+    "demand_cat": 9.0,
+    "insider_cat": 5.5,
+    "lists_naming": 6,
+    "lists_naming_ids": [
+     "B1",
+     "B2",
+     "B3",
+     "B6",
+     "B7",
+     "B9"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 6 of 9. High trend demand, but no editor own-wardrobe or icon evidence found.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-boots",
+     "https://www.net-a-porter.com/porter/article-896ea3ee8e89b01d",
+     "https://www.marieclaire.com/fashion/g29716633/best-boot-brands-women/",
+     "https://www.hellomagazine.com/hfm/417356/best-designer-black-boots/",
+     "https://www.net-a-porter.com/porter/article-b92ce9c6e92fdaac/fashion/fashion-memo/best-ankle-boots",
+     "https://graziadaily.co.uk/fashion/shopping/best-knee-high-boots-women/",
+     "https://www.aol.com/articles/fall-most-stylish-boots-start-031700462.html"
+    ]
+   },
+   "Saint Laurent": {
+    "demand_cat": 6.5,
+    "insider_cat": 6.5,
+    "lists_naming": 4,
+    "lists_naming_ids": [
+     "B1",
+     "B2",
+     "B7",
+     "B8"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Jill",
+     "Niki"
+    ],
+    "note": "Named in 4 of 9.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-boots",
+     "https://www.net-a-porter.com/porter/article-896ea3ee8e89b01d",
+     "https://www.net-a-porter.com/porter/article-b92ce9c6e92fdaac/fashion/fashion-memo/best-ankle-boots",
+     "https://luxurylondon.co.uk/style/accessories/best-knee-high-boots-for-women/"
+    ]
+   },
+   "Aeyde": {
+    "demand_cat": 6.5,
+    "insider_cat": 5,
+    "lists_naming": 4,
+    "lists_naming_ids": [
+     "B1",
+     "B4",
+     "B5",
+     "B7"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 4 of 9; a WWW UK editor calls it a favorite contemporary brand.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-boots",
+     "https://www.whowhatwear.com/fashion/shoes/best-boot-shopping-fall-winter-2026",
+     "https://www.whowhatwear.com/uk/best-designer-shoes",
+     "https://www.net-a-porter.com/porter/article-b92ce9c6e92fdaac/fashion/fashion-memo/best-ankle-boots",
+     "https://www.aol.com/articles/fall-most-stylish-boots-start-031700462.html"
+    ]
+   },
+   "The Row": {
+    "demand_cat": 5.0,
+    "insider_cat": 8.5,
+    "lists_naming": 3,
+    "lists_naming_ids": [
+     "B1",
+     "B4",
+     "B7"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 3 of 9. An editor-at-large is in her fourth season with her pair and calls them her most comfortable boots (WWW, 2024).",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-boots",
+     "https://www.whowhatwear.com/fashion/shoes/best-boot-shopping-fall-winter-2026",
+     "https://www.net-a-porter.com/porter/article-b92ce9c6e92fdaac/fashion/fashion-memo/best-ankle-boots",
+     "https://whowhatwear.com/best-designer-boots"
+    ]
+   },
+   "Gianvito Rossi": {
+    "demand_cat": 5.0,
+    "insider_cat": 7,
+    "lists_naming": 3,
+    "lists_naming_ids": [
+     "B1",
+     "B2",
+     "B7"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Tokio",
+     "Wylie/Levy"
+    ],
+    "note": "Named in 3 of 9 and in the undated ELLE boot-brands list.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-boots",
+     "https://www.net-a-porter.com/porter/article-896ea3ee8e89b01d",
+     "https://www.net-a-porter.com/porter/article-b92ce9c6e92fdaac/fashion/fashion-memo/best-ankle-boots",
+     "https://www.aol.com/articles/fall-most-stylish-boots-start-031700462.html"
+    ]
+   },
+   "Christian Louboutin": {
+    "demand_cat": 5.0,
+    "insider_cat": 6.5,
+    "lists_naming": 3,
+    "lists_naming_ids": [
+     "B2",
+     "B5",
+     "B7"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Kate Botta",
+     "Miss Z Botta"
+    ],
+    "note": "Named in 3 of 9.",
+    "sources": [
+     "https://www.net-a-porter.com/porter/article-896ea3ee8e89b01d",
+     "https://www.whowhatwear.com/uk/best-designer-shoes",
+     "https://www.net-a-porter.com/porter/article-b92ce9c6e92fdaac/fashion/fashion-memo/best-ankle-boots"
+    ]
+   },
+   "Toteme": {
+    "demand_cat": 5.0,
+    "insider_cat": 7,
+    "lists_naming": 3,
+    "lists_naming_ids": [
+     "B1",
+     "B5",
+     "B6"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 3 of 9. A WWW senior editor has owned its sock and knee boots for years and rates them among the most comfortable (2024).",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-boots",
+     "https://www.whowhatwear.com/uk/best-designer-shoes",
+     "https://www.hellomagazine.com/hfm/417356/best-designer-black-boots/",
+     "https://whowhatwear.com/best-designer-boots"
+    ]
+   },
+   "Prada": {
+    "demand_cat": 3.5,
+    "insider_cat": 7.5,
+    "lists_naming": 2,
+    "lists_naming_ids": [
+     "B1",
+     "B4"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Monolith"
+    ],
+    "note": "Named in 2 of 9. A WWW editor wears vintage Prada boots as her go-to tall boots (2024).",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-boots",
+     "https://www.whowhatwear.com/fashion/shoes/best-boot-shopping-fall-winter-2026",
+     "https://whowhatwear.com/best-designer-boots"
+    ]
+   },
+   "Isabel Marant": {
+    "demand_cat": 3.5,
+    "insider_cat": 6,
+    "lists_naming": 2,
+    "lists_naming_ids": [
+     "B1",
+     "B3"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Dalby"
+    ],
+    "note": "Named in 2 of 9 and in the undated ELLE boot-brands list.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-boots",
+     "https://www.marieclaire.com/fashion/g29716633/best-boot-brands-women/",
+     "https://www.aol.com/articles/fall-most-stylish-boots-start-031700462.html"
+    ]
+   },
+   "Chloé": {
+    "demand_cat": 3.5,
+    "insider_cat": 6,
+    "lists_naming": 2,
+    "lists_naming_ids": [
+     "B2",
+     "B7"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Susanna"
+    ],
+    "note": "Named in 2 of 9.",
+    "sources": [
+     "https://www.net-a-porter.com/porter/article-896ea3ee8e89b01d",
+     "https://www.net-a-porter.com/porter/article-b92ce9c6e92fdaac/fashion/fashion-memo/best-ankle-boots"
+    ]
+   },
+   "Celine": {
+    "demand_cat": 3.5,
+    "insider_cat": 6,
+    "lists_naming": 2,
+    "lists_naming_ids": [
+     "B4",
+     "B6"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 2 of 9.",
+    "sources": [
+     "https://www.whowhatwear.com/fashion/shoes/best-boot-shopping-fall-winter-2026",
+     "https://www.hellomagazine.com/hfm/417356/best-designer-black-boots/"
+    ]
+   },
+   "Bottega Veneta": {
+    "demand_cat": 2.5,
+    "insider_cat": 6,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "B1"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 1 of 9.",
+    "sources": [
+     "https://www.whowhatwear.com/uk/best-designer-boots"
+    ]
+   },
+   "Stuart Weitzman": {
+    "demand_cat": 2.5,
+    "insider_cat": 7.5,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "B3"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [
+     "5050"
+    ],
+    "note": "Named in 1 of 9 dated lists. Marie Claire calls the 5050 a signature silhouette, InStyle names its stretch over-the-knee boots, and a WWW editor owns a pair (2020).",
+    "sources": [
+     "https://www.marieclaire.com/fashion/g29716633/best-boot-brands-women/",
+     "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+    ]
+   },
+   "Loro Piana": {
+    "demand_cat": 2.5,
+    "insider_cat": 6.5,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "B8"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 1 of 9 (Kilda knee boot).",
+    "sources": [
+     "https://luxurylondon.co.uk/style/accessories/best-knee-high-boots-for-women/"
+    ]
+   },
+   "Larroudé": {
+    "demand_cat": 2.5,
+    "insider_cat": 3,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "B3"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 1 of 9.",
+    "sources": [
+     "https://www.marieclaire.com/fashion/g29716633/best-boot-brands-women/"
+    ]
+   },
+   "By Far": {
+    "demand_cat": 2.5,
+    "insider_cat": 4,
+    "lists_naming": 1,
+    "lists_naming_ids": [
+     "B3"
+    ],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 1 of 9.",
+    "sources": [
+     "https://www.marieclaire.com/fashion/g29716633/best-boot-brands-women/"
+    ]
+   },
+   "R.M. Williams": {
+    "demand_cat": 1.0,
+    "insider_cat": 6.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Comfort Craftsman / Millicent"
+    ],
+    "note": "Named in 0 of 9 dated lists; Millicent in WWW UK Chelsea edit (2023, outside window). Heritage icon status icon named in the brief; not source-verified in this pass.",
+    "sources": [
+     "https://whowhatwear.com/uk/best-chelsea-boots"
+    ]
+   },
+   "Frye": {
+    "demand_cat": 1.0,
+    "insider_cat": 4.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Harness",
+     "Campus"
+    ],
+    "note": "Named in 0 of 9 dated lists; appears in the undated ELLE boot-brands list.",
+    "sources": [
+     "https://www.aol.com/articles/fall-most-stylish-boots-start-031700462.html"
+    ]
+   },
+   "Hermès": {
+    "demand_cat": 1.0,
+    "insider_cat": 6,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [
+     "Jumping boot"
+    ],
+    "note": "Named in 0 of 9; boutique-only. Jumping boot icon named in the brief; not source-verified in this pass.",
+    "sources": []
+   },
+   "Brunello Cucinelli": {
+    "demand_cat": 1.0,
+    "insider_cat": 5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 0 of 9.",
+    "sources": []
+   },
+   "Paraboot": {
+    "demand_cat": 1.0,
+    "insider_cat": 5.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 0 of 9; heritage maker with little women's-editorial coverage.",
+    "sources": []
+   },
+   "Tricker's": {
+    "demand_cat": 1.0,
+    "insider_cat": 5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 0 of 9.",
+    "sources": []
+   },
+   "Crockett & Jones": {
+    "demand_cat": 1.0,
+    "insider_cat": 5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 0 of 9.",
+    "sources": []
+   },
+   "Grenson": {
+    "demand_cat": 1.0,
+    "insider_cat": 4,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 0 of 9.",
+    "sources": []
+   },
+   "Vince": {
+    "demand_cat": 1.0,
+    "insider_cat": 2.5,
+    "lists_naming": 0,
+    "lists_naming_ids": [],
+    "lyst_hottest_products": [],
+    "icons": [],
+    "note": "Named in 0 of 9.",
+    "sources": []
+   }
+  },
+  "lyst_quarters": [
+   "Q4-25 to Q3-26: no boots in the hottest-products top 10"
+  ],
+  "method": "demand_cat = 1 + 12 x (lists naming / 9), rounded to 0.5 and capped at 10. There was no Lyst boot entry. insider_cat is a judgment score, using editor own-wardrobe evidence from WWW's 2024 editor survey (outside the demand window, used for insider only). Heritage bootmakers (R.M. Williams, Paraboot, Tricker's, Crockett & Jones, Grenson) are structurally absent from women's fashion edits.",
+  "brands_outside_list_but_named": {
+   "Jimmy Choo": "4 of 9",
+   "Gucci": "4 of 9",
+   "Manolo Blahnik": "3 of 9",
+   "Gabriela Hearst": "2 of 9",
+   "Staud": "3 of 9 (contemporary)"
+  },
+  "lists_excluded": [
+   {
+    "title": "I Asked Editors for Their Go-To Designer Boot Brands (Who What Wear)",
+    "url": "https://whowhatwear.com/best-designer-boots",
+    "reason": "Sep 2024; insider only"
+   },
+   {
+    "title": "From Khaite to the Row: Fall's Best Designer Boots (Harper's Bazaar)",
+    "url": "https://www.aol.com/khaite-row-shop-fall-best-202600083.html",
+    "reason": "Oct 2024"
+   },
+   {
+    "title": "Fall's Most Stylish Boots Start With These Brands (ELLE)",
+    "url": "https://www.aol.com/articles/fall-most-stylish-boots-start-031700462.html",
+    "reason": "undated"
+   },
+   {
+    "title": "Marie Claire best knee-high boots",
+    "url": "https://www.marieclaire.com/fashion/best-knee-high-boots/",
+    "reason": "Dec 2024"
+   },
+   {
+    "title": "WWW UK Chelsea boots",
+    "url": "https://whowhatwear.com/uk/best-chelsea-boots",
+    "reason": "Nov 2023"
+   }
+  ]
+ }
+}

@@ -1,0 +1,455 @@
+[
+ {
+  "cat": "dresses_day",
+  "b": "Reformation",
+  "n": "Monette Linen Dress (sleeveless square-neck linen midi)",
+  "url": null,
+  "only": "sleeve_cm"
+ },
+ {
+  "cat": "dresses_day",
+  "b": "Reformation",
+  "n": "Everett Linen Dress (fully lined linen midi)",
+  "url": "https://www.bloomingdales.com/shop/product/reformation-everett-linen-dress?ID=5564293",
+  "known": {
+   "Fit notes": "True to size per brand customers; fitted through the bust, easy skirt.",
+   "Sleeve and length options": "Sleeveless; midi (42 in from shoulder, so shorter than the Monette)."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Valentino",
+  "n": "Cady Couture silk sheath gown (slip-on)",
+  "url": "https://www.modaoperandi.com/women/p/valentino/cady-couture-silk-gown/555661",
+  "known": {
+   "Fit notes": "True to size, slim.",
+   "Sleeve and length options": "Floor length."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Valentino",
+  "n": "Cady Couture midi wrap dress (snap front, high collar)",
+  "url": "https://www.mytheresa.com/ca/en/women/valentino-cady-couture-midi-dress-purple-p01166001",
+  "known": {
+   "Fit notes": "True to size.",
+   "Sleeve and length options": "Cap sleeves, midi."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Valentino",
+  "n": "Cady Couture gown with three-quarter sleeves",
+  "url": "https://www.mytheresa.com/us/en/women/valentino-cady-couture-gown-red-p01108295",
+  "known": {
+   "Fit notes": "True to size, loose; Italian sizing (IT 42 = US 6).",
+   "Sleeve and length options": "Three-quarter sleeves, floor length with slit."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Carolina Herrera",
+  "n": "Kennedy Gown (silk faille one-shoulder bow trumpet gown)",
+  "url": null,
+  "only": "sleeve_cm"
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Carolina Herrera",
+  "n": "Catherine Gown (strapless jacquard trumpet with built-in corset)",
+  "url": null,
+  "known": {
+   "Fit notes": "Mostly true to size; tight in the bust for fuller busts (best for A to C cup per RTR). Fitted through waist and hip.",
+   "Sleeve and length options": "Strapless only; two lengths."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Carolina Herrera",
+  "n": "Diana Gown (origami-pleat one-shoulder column)",
+  "url": null,
+  "known": {
+   "Fit notes": "Mostly true to size; RTR says runs large. Fitted waist and hip.",
+   "Sleeve and length options": "One-shoulder; two lengths."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Alaïa",
+  "n": "Knit skater dress (fit-and-flare)",
+  "url": "https://www.modaoperandi.com/women/p/alaia/fluid-skater-dress-2/536886",
+  "known": {
+   "Fit notes": "True to size at Moda; French sizing.",
+   "Sleeve and length options": "This piece is a mini; look for the longer knit versions."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Alaïa",
+  "n": "Long-sleeve knit minidress (wool blend, flared skirt)",
+  "url": "https://www.mytheresa.com/us/en/women/alaia-knit-minidress-black-p00495498",
+  "known": {
+   "Fit notes": "Runs small: size up (Mytheresa).",
+   "Sleeve and length options": "Long sleeves; mini length."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Alaïa",
+  "n": "Knitted square-neck minidress (viscose)",
+  "url": "https://www.mytheresa.com/us/en/women/alaia-knitted-minidress-blue-p01047453",
+  "known": {
+   "Fit notes": "Runs large: size down (Mytheresa).",
+   "Sleeve and length options": "Mini."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Chanel",
+  "n": "Long silk dress with tweed trim",
+  "url": null,
+  "only": "sleeve_cm"
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Saint Laurent",
+  "n": "Long-sleeve silk-blend midi dress (oversized shoulder)",
+  "url": "https://www.mytheresa.com/us/en/women/saint-laurent-silk-blend-midi-dress-pink-p01110760",
+  "known": {
+   "Fit notes": "True to size; straight; size range stops at FR 40 (US 8).",
+   "Sleeve and length options": "Long sleeves, midi."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Saint Laurent",
+  "n": "Wool maxi dress (crew neck, side slits)",
+  "url": "https://www.mytheresa.com/us/en/women/saint-laurent-wool-maxi-dress-red-p01128207",
+  "known": {
+   "Fit notes": "True to size; straight.",
+   "Sleeve and length options": "Maxi; very long side slits."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Saint Laurent",
+  "n": "Long-sleeve V-neck jersey gown with slit",
+  "url": "https://www.mytheresa.com/euro/en/women/saint-laurent-v-neck-gown-black-p00840460",
+  "known": {
+   "Fit notes": "True to size, close cut with stretch; French sizing.",
+   "Sleeve and length options": "Long sleeves, floor length; very high slit (66 cm)."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Dior",
+  "n": "Mid-length asymmetric flared dress, silk and cotton faille",
+  "url": null,
+  "known": {
+   "Fit notes": "Brand allows 2 cm variation per measurement; sizes 34 to 46. Use the boutique.",
+   "Sleeve and length options": "Mid-calf."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Giorgio Armani",
+  "n": "Double silk satin gown, cap sleeve (column)",
+  "url": null,
+  "known": {
+   "Sleeve and length options": "Cap sleeve; high-neck version."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Giorgio Armani",
+  "n": "Zip-front long-sleeve silk chiffon layered gown",
+  "url": null,
+  "known": {
+   "Sleeve and length options": "Long sleeves, floor length."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Giorgio Armani",
+  "n": "ASV triple silk georgette long dress (long sleeve, funnel neck)",
+  "url": null,
+  "known": {
+   "Fit notes": "Relaxed, smocked waist (copy).",
+   "Sleeve and length options": "Long sleeves; 105 cm from waist."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Oscar de la Renta",
+  "n": "Floral jacquard A-line gown (crewneck, red floral)",
+  "url": null,
+  "only": "sleeve_cm"
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Oscar de la Renta",
+  "n": "Strapless stretch-knit gown with taffeta bow train",
+  "url": null,
+  "known": {
+   "Fit notes": "Runs small for half of renters; size up.",
+   "Sleeve and length options": "Strapless; tea length."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Oscar de la Renta",
+  "n": "Embroidered fringed column gown (Resort '27)",
+  "url": "https://www.modaoperandi.com/women/p/oscar-de-la-renta/embroidered-fringed-gown/756708",
+  "known": {
+   "Fit notes": "Moda: fitted through bodice, loose at hip; non-stretch.",
+   "Sleeve and length options": "Sleeveless, floor length."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Erdem",
+  "n": "Silk gown with sheer long sleeves (black, high neck)",
+  "url": null,
+  "known": {
+   "Fit notes": "True to size; non-stretch, cinched waist.",
+   "Sleeve and length options": "Sheer long sleeves (arm coverage without heat)."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Erdem",
+  "n": "Chiara printed silk gown (cape sleeves, neck bow)",
+  "url": null,
+  "known": {
+   "Fit notes": "Runs large: size down one (Mytheresa). Sizes UK 6 to 18.",
+   "Sleeve and length options": "Sheer cape sleeves; floor length."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Erdem",
+  "n": "Long Sleeve Gown (printed silk voile, blouson sleeves)",
+  "url": "https://erdem.com/products/long-sleeve-gown-ss25_g3_gcfsv",
+  "known": {
+   "Fit notes": "Brand says true to size; gathered at neck and waist, fit-and-flare.",
+   "Sleeve and length options": "Long sleeves, floor length; Erdem offers many sleeved and midi evening styles each season."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Monique Lhuillier",
+  "n": "Chantilly Lace Long-Sleeve Gown (main Monique Lhuillier collection)",
+  "url": "https://www.modaoperandi.com/women/p/monique-lhuillier/chantilly-lace-long-sleeve-gown/767144",
+  "known": {
+   "Fit notes": "Brand size chart 0-18 (size 0: 32.5/24/35 in; size 18: 44.5/36/47 in). No fit notes.",
+   "Sleeve and length options": "Long sheer sleeves; floor length; high slit."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "The Row",
+  "n": "Merita silk maxi (semi-sheer long sleeves)",
+  "url": null,
+  "known": {
+   "Fit notes": "True to size, loose.",
+   "Sleeve and length options": "Sheer long sleeves."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "The Row",
+  "n": "Stefos wool and silk gown (elbow sleeves, silk-lined)",
+  "url": "https://www.net-a-porter.com/en-us/shop/product/the-row/clothing/gowns/stefos-wool-and-silk-blend-crepe-gown/18706561955417830",
+  "known": {
+   "Fit notes": "True to size, oversized.",
+   "Sleeve and length options": "Elbow sleeves, full length."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "The Row",
+  "n": "Jery silk maxi dress (long sleeves, padded shoulders)",
+  "url": "https://www.net-a-porter.com/en-us/shop/product/the-row/clothing/midi-dresses/jery-wool-and-silk-blend-maxi-dress/1647597319851974",
+  "known": {
+   "Fit notes": "Runs small: size up (Mytheresa).",
+   "Sleeve and length options": "Long sleeves, maxi."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Roland Mouret",
+  "n": "Chafford Dress (crepe sheath, cap 'butterfly' sleeves, V-neck)",
+  "url": null,
+  "only": "sleeve_cm"
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Roland Mouret",
+  "n": "Amelin Dress (crepe sheath, butterfly short sleeves, crew neck)",
+  "url": null,
+  "known": {
+   "Fit notes": "Runs small: half of renters; size up.",
+   "Sleeve and length options": "Short flounced sleeves; knee length."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Roland Mouret",
+  "n": "Cannock Dress (sleeveless V-neck crepe sheath)",
+  "url": null,
+  "known": {
+   "Fit notes": "Runs small; straps too long for most.",
+   "Sleeve and length options": "Sleeveless."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Emilia Wickstead",
+  "n": "Long-sleeve double crepe evening dress",
+  "url": "https://emiliawickstead.com/products/seneca-dress-midnight-double-crepe",
+  "only": "sleeve_cm"
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Emilia Wickstead",
+  "n": "Long-sleeve puff-shoulder printed midi dress (Selfridges)",
+  "url": "https://wwww.selfridges.com/GB/en/product/emilia-wickstead-floral-print-long-sleeve-woven-midi-dress_R04288533/",
+  "known": {
+   "Fit notes": "True to size per Selfridges; non-stretch.",
+   "Sleeve and length options": "Long sleeves; long midi."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Emilia Wickstead",
+  "n": "Wilson Dress (silk chiffon crepe midi)",
+  "url": "https://emiliawickstead.com/products/wilson-dress-lime-chiffon-crepe",
+  "known": {
+   "Fit notes": "Brand says true to size; gathered bodice, full skirt.",
+   "Sleeve and length options": "Sleeveless only."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Prada",
+  "n": "Silk crepe midi with wool-knit sleeves and inner slip",
+  "url": null,
+  "known": {
+   "Fit notes": "True to size, loose.",
+   "Sleeve and length options": "Long knit sleeves, midi."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Prada",
+  "n": "Mockneck midi with ruched three-quarter sleeves",
+  "url": null,
+  "known": {
+   "Fit notes": "Runs large: size down.",
+   "Sleeve and length options": "3/4 sleeves, midi."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Prada",
+  "n": "Embellished crepe midi dress",
+  "url": null,
+  "known": {
+   "Fit notes": "Runs large."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Safiyaa",
+  "n": "Harley caped crepe gown",
+  "url": "https://www.mytheresa.com/us/en/women/safiyaa-harley-caped-crepe-gown-pink-p01124142",
+  "known": {
+   "Fit notes": "True to size.",
+   "Sleeve and length options": "Cape covers the back and arms partly; floor length."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Safiyaa",
+  "n": "Oria caped stretch-crepe midi",
+  "url": "https://harrods.com/en-gb/p/safiyaa-stretch-crepe-cape-oria-midi-dress-000000000007710861",
+  "known": {
+   "Fit notes": "True to size.",
+   "Sleeve and length options": "Cape overlay; midi."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Safiyaa",
+  "n": "Beverley strapless satin-chiffon cape gown (boned)",
+  "url": null,
+  "known": {
+   "Fit notes": "Runs large: size down.",
+   "Sleeve and length options": "Strapless with cape."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Rixo",
+  "n": "Rio Dress (Rixo; black viscose crew-neck gown, three lengths)",
+  "url": null,
+  "only": "sleeve_cm"
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Rixo",
+  "n": "Anela Tie Neck Dress (Rixo; long-sleeve printed viscose midi)",
+  "url": null,
+  "known": {
+   "Fit notes": "Runs large and loose (Rixo runs big, several said); size down if between sizes. Relaxed, not structured.",
+   "Sleeve and length options": "Long sleeves; midi only."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Elie Saab",
+  "n": "Caped cady gown (silk-blend, boned)",
+  "url": "https://www.mytheresa.com/us/en/women/elie-saab-caped-cady-gown-burgundy-p01061107",
+  "known": {
+   "Fit notes": "True to size; fitted underlayer.",
+   "Sleeve and length options": "Cape layer covers upper arms; not a true sleeve."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Elie Saab",
+  "n": "Belted velvet gown (strapless, internal corset)",
+  "url": "https://www.mytheresa.com/us/en/women/elie-saab-belted-velvet-gown-black-p01103882",
+  "known": {
+   "Fit notes": "Runs large: one size down (Mytheresa).",
+   "Sleeve and length options": "Strapless."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Elie Saab",
+  "n": "Embellished crêpe gown with extra-long draped sleeves",
+  "url": null,
+  "known": {
+   "Fit notes": "True to size (Mytheresa); French sizing (FR 36 is about US 4).",
+   "Sleeve and length options": "Long draped sleeves; floor length with a high slit (49.5 in)."
+  }
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Naeem Khan",
+  "n": "Black Caviar Dress (beaded cocktail dress with feather hem)",
+  "url": null,
+  "only": "sleeve_cm"
+ },
+ {
+  "cat": "dresses_evening",
+  "b": "Naeem Khan",
+  "n": "Red Shimmering Jazz Dress (beaded cocktail dress with slit)",
+  "url": null,
+  "known": {
+   "Fit notes": "True to size to slightly large.",
+   "Sleeve and length options": "Short, slit."
+  }
+ }
+]

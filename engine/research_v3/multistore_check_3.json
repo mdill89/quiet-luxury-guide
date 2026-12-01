@@ -1,0 +1,1161 @@
+{
+ "checked": "2026-12-01",
+ "items": [
+  {
+   "cat": "heels",
+   "b": "Prada",
+   "n": "Pointed leather pump 85",
+   "list_price": 1320,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.prada.com/us/en/womens/shoes/c/10070US",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Same plain 85 leather pump not found in prada.com listings"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/prada-leather-pumps-black-p01094263",
+     "status": "ok",
+     "current_price_usd": 1320,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Full price; several sizes low stock"
+    },
+    {
+     "store": "net-a-porter",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "NAP search shows no Prada results"
+    },
+    {
+     "store": "nordstrom",
+     "url": "https://www.nordstrom.com/s/pointed-toe-stiletto-pump/9069251",
+     "status": "ok",
+     "current_price_usd": 1320,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Pointed Toe Stiletto Pump, listed 3.5in; free returns"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/search?q=prada+pump",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only slingback, brushed or fabric Prada pumps found"
+    },
+    {
+     "store": "bloomingdales",
+     "url": "https://www.bloomingdales.com/shop/product/prada-womens-leather-pumps?ID=6199942",
+     "status": "ok",
+     "current_price_usd": 1320,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search tile 'Women's Leather Pumps'; heel height not verified"
+    }
+   ]
+  },
+  {
+   "cat": "heels",
+   "b": "Chanel",
+   "n": "Two-tone cap-toe slingback (lambskin and patent calf)",
+   "list_price": 1450,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.chanel.com/us/fashion/p/G31318Y50006C8378/slingbacks-goatskin-grosgrain/",
+     "status": "ok",
+     "current_price_usd": 1175,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Classic G31318 now goatskin/grosgrain; boutique only, no online checkout"
+    },
+    {
+     "store": "mytheresa",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Chanel shoes sold only through Chanel boutiques"
+    },
+    {
+     "store": "net-a-porter",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Chanel shoes sold only through Chanel boutiques"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Chanel shoes sold only through Chanel boutiques"
+    },
+    {
+     "store": "saks",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Chanel shoes sold only through Chanel boutiques"
+    },
+    {
+     "store": "bloomingdales",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Chanel shoes sold only through Chanel boutiques"
+    }
+   ]
+  },
+  {
+   "cat": "loafers",
+   "b": "Gucci",
+   "n": "Jordaan horsebit loafer (women's, calf)",
+   "list_price": 1090,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.gucci.com/us/en/",
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "gucci.com blocked for fetch and browser"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/gucci-jordaan-horsebit-leather-loafers-black-p00950173",
+     "status": "ok",
+     "current_price_usd": 1090,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Black leather, full price (category listing)"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/product/gucci/shoes/loafers/jordaan-horsebit-embellished-suede-loafers/46376663163084427",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only suede Jordaan listed ($990), no calf version"
+    },
+    {
+     "store": "nordstrom",
+     "url": "https://www.nordstrom.com/s/gucci-jordaan-bit-loafer-women/7839283",
+     "status": "ok",
+     "current_price_usd": 1090,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Calfskin, full price; free returns"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/product/gucci-jordaan-leather-loafers-0400098465760.html",
+     "status": "ok",
+     "current_price_usd": 1090,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Jordaan Leather Loafers, search tile price"
+    },
+    {
+     "store": "bloomingdales",
+     "url": "https://www.bloomingdales.com/shop/product/gucci-womens-jordaan-horsebit-loafers?ID=2732896",
+     "status": "ok",
+     "current_price_usd": 1090,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Black leather; low stock, few sizes"
+    }
+   ]
+  },
+  {
+   "cat": "loafers",
+   "b": "Loro Piana",
+   "n": "Summer Charms Walk loafer (suede)",
+   "list_price": 1190,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html",
+     "status": "ok",
+     "current_price_usd": 1575,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Full price, now above recorded list; 4 sizes left"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/designers/loro-piana/shoes/loafers",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "LP loafers page empty; Summer Charms Walk not listed"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/search/loro%20piana%20summer%20charms",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "NAP search returns no Summer Charms results"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Nordstrom search shows no Loro Piana shoes"
+    },
+    {
+     "store": "saks",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Saks search shows no Loro Piana shoes"
+    },
+    {
+     "store": "bloomingdales",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Bloomingdale's search shows no Loro Piana products"
+    }
+   ]
+  },
+  {
+   "cat": "loafers",
+   "b": "Hermès",
+   "n": "Paris loafer (goatskin)",
+   "list_price": 1450,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.hermes.com/us/en/product/paris-loafer-H201199Zv01/",
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "hermes.com Cloudflare block; fetch also refused"
+    },
+    {
+     "store": "mytheresa",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Hermès sells shoes only through its own stores"
+    },
+    {
+     "store": "net-a-porter",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Hermès sells shoes only through its own stores"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Hermès sells shoes only through its own stores"
+    },
+    {
+     "store": "saks",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Hermès sells shoes only through its own stores"
+    },
+    {
+     "store": "bloomingdales",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Hermès sells shoes only through its own stores"
+    }
+   ]
+  },
+  {
+   "cat": "loafers",
+   "b": "Tod's",
+   "n": "Gommino driving shoe (calf or suede)",
+   "list_price": 995,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.tods.com/us-en/search?q=gommino+driving+shoes+women",
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "tods.com Access Denied in browser and fetch"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/tods-gommino-leather-driving-shoes-black-p01073506",
+     "status": "ok",
+     "current_price_usd": 696,
+     "was_price_usd": 995,
+     "on_sale": true,
+     "final_sale": true,
+     "note": "30% off; final sale, no returns; mostly last sizes"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/product/tod-s/shoes/moccasins/gommino-leather-loafers/46376663162951654",
+     "status": "ok",
+     "current_price_usd": 465,
+     "was_price_usd": 775,
+     "on_sale": true,
+     "final_sale": false,
+     "note": "Light blue leather 40% off; tan full price $775"
+    },
+    {
+     "store": "nordstrom",
+     "url": "https://www.nordstrom.com/s/gommini-driving-shoe-women/5845553",
+     "status": "sold_out",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Page says item no longer available"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/product/tod-s-gommino-leather-driving-loafers-0400023363687.html",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Gommino Leather $775 listed; gender not confirmed"
+    },
+    {
+     "store": "bloomingdales",
+     "url": "https://www.bloomingdales.com/shop/product/tods-womens-city-gommino-drivers?ID=4625133",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only City Gommino model surfaced, not classic Gommino"
+    }
+   ]
+  },
+  {
+   "cat": "loafers",
+   "b": "Saint Laurent",
+   "n": "Le Loafer penny slipper, leather (gathered toe, Cassandre plaque)",
+   "list_price": 1100,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.ysl.com/en-us/search?q=le%20loafer%20mules",
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "ysl.com blocked for fetch and browser"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/saint-laurent-leather-mules-black-p01098012",
+     "status": "ok",
+     "current_price_usd": 1100,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Le Loafer leather mules, black; full price (category listing)"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/shoes/loafers/le-loafer-logo-embellished-slip-ons/46376663162979529",
+     "status": "ok",
+     "current_price_usd": 1100,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Now titled Cassandre-embellished mules; full price, some sizes low"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Not found via site search; unverified"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/search?q=saint+laurent+le+loafer",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only suede or creased-leather Le Loafer mules seen, $1,200"
+    },
+    {
+     "store": "bloomingdales",
+     "url": "https://www.bloomingdales.com/shop/product/saint-laurent-womens-le-loafer-penny-slippers?ID=5024338",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Backed Le Loafer Penny Slippers $1,200-1,450; mule not seen"
+    }
+   ]
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Chanel",
+   "n": "Two-tone cap-toe ballet flat, lambskin",
+   "list_price": 1075,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.chanel.com/us/fashion/p/G02819X08000C0204/ballet-flats-lambskin/",
+     "status": "ok",
+     "current_price_usd": 1075,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Beige/black lambskin; boutique only, no online checkout"
+    },
+    {
+     "store": "mytheresa",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Chanel shoes sold only through Chanel boutiques"
+    },
+    {
+     "store": "net-a-porter",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Chanel shoes sold only through Chanel boutiques"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Chanel shoes sold only through Chanel boutiques"
+    },
+    {
+     "store": "saks",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Chanel shoes sold only through Chanel boutiques"
+    },
+    {
+     "store": "bloomingdales",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Chanel shoes sold only through Chanel boutiques"
+    }
+   ]
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Alaïa",
+   "n": "Fishnet (mesh) ballet flat with buckle strap",
+   "list_price": 990,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.maison-alaia.com/us/flats_cod17157996ek.html",
+     "status": "ok",
+     "current_price_usd": 990,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Black fishnet; few sizes left (US 7, 8, 9.5)"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/alaia-suede-trimmed-fishnet-ballet-flats-brown-p01045937",
+     "status": "ok",
+     "current_price_usd": 990,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Full price; free 30-day returns"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/search/alaia%20fishnet%20ballet%20flats",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "NAP search returned no results"
+    },
+    {
+     "store": "nordstrom",
+     "url": "https://www.nordstrom.com/s/alaia-fishnet-ballerina-flat-women/7607141",
+     "status": "ok",
+     "current_price_usd": 990,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Fishnet Ballerina Flat, brand listing price; free returns policy"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/product/ala%C3%AFa-ballerina-strap-fishnet-flats-0400016618380.html",
+     "status": "ok",
+     "current_price_usd": 990,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Ballerina Strap Fishnet Flats, search tile price"
+    },
+    {
+     "store": "bloomingdales",
+     "url": "https://www.bloomingdales.com/shop/product/alaia-womens-fishnet-leather-ballet-flats?ID=6406625",
+     "status": "ok",
+     "current_price_usd": 990,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Fishnet Leather Ballet Flats; listed as pre-order"
+    }
+   ]
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Le Monde Béryl",
+   "n": "Luna slipper",
+   "list_price": 535,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://lemondeberyl.com/products/luna-slipper-black-leather",
+     "status": "ok",
+     "current_price_usd": 575,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Black leather full price; shearling Luna $340 (was $675), sale final"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/le-monde-beryl-luna-leather-ballet-flats-black-p00958489",
+     "status": "ok",
+     "current_price_usd": 530,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Luna leather black, full price (designer listing)"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/product/le-monde-beryl/shoes/ballet-flats/luna-suede-ballet-flats/46376663162972732",
+     "status": "sold_out",
+     "current_price_usd": 371,
+     "was_price_usd": 530,
+     "on_sale": true,
+     "final_sale": null,
+     "note": "Navy suede 30% off but unavailable; Neutral stock unknown"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Not checked in site search; unverified"
+    },
+    {
+     "store": "saks",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Saks search returns no Le Monde Béryl products"
+    },
+    {
+     "store": "bloomingdales",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Not checked in site search; unverified"
+    }
+   ]
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Miu Miu",
+   "n": "Satin ballet flats (leather sole)",
+   "list_price": null,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.miumiu.com/us/en/p/satin-ballerinas/5F794D_QU6_F0002_F_DX05",
+     "status": "ok",
+     "current_price_usd": 1120,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Black satin, leather sole; full price, most sizes online"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/miu-miu-satin-ballet-flats-black-p00744558",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Product page removed; no satin flats in Miu Miu shoes listing"
+    },
+    {
+     "store": "net-a-porter",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Not checked in site search; unverified"
+    },
+    {
+     "store": "nordstrom",
+     "url": "https://www.nordstrom.com/brands/miu-miu",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Miu Miu brand listing shows no satin ballet flat"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/search?q=miu+miu+satin+ballet",
+     "status": "ok",
+     "current_price_usd": 1120,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Satin Ballerinas in search results, full price"
+    },
+    {
+     "store": "bloomingdales",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Not checked in site search; unverified"
+    }
+   ]
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "The Row",
+   "n": "Ava ballet flat",
+   "list_price": null,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.therow.com/products/ava-black",
+     "status": "ok",
+     "current_price_usd": 820,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Black, US site; size stock unclear (waitlist form shown)"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/the-row-ava-leather-ballet-flats-black-p00409170",
+     "status": "ok",
+     "current_price_usd": 820,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Full price; free 30-day returns; few sizes low"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/product/the-row/shoes/ballet-flats/ava-leather-mary-jane-ballet-flats/17957409490770020",
+     "status": "ok",
+     "current_price_usd": 820,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Full price; only IT 35 and 41 left"
+    },
+    {
+     "store": "nordstrom",
+     "url": "https://www.nordstrom.com/brands/the-row",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "The Row brand listing (52 items) has no Ava flat"
+    },
+    {
+     "store": "saks",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Saks search shows no The Row products"
+    },
+    {
+     "store": "bloomingdales",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Not checked in site search; unverified"
+    }
+   ]
+  },
+  {
+   "cat": "boots",
+   "b": "Hermès",
+   "n": "Jumping boot (knee-high riding boot, calfskin)",
+   "list_price": 3175,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.hermes.com/us/en/",
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "hermes.com Cloudflare block; fetch also refused"
+    },
+    {
+     "store": "mytheresa",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Hermès sells shoes only through its own stores"
+    },
+    {
+     "store": "net-a-porter",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Hermès sells shoes only through its own stores"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Hermès sells shoes only through its own stores"
+    },
+    {
+     "store": "saks",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Hermès sells shoes only through its own stores"
+    },
+    {
+     "store": "bloomingdales",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Hermès sells shoes only through its own stores"
+    }
+   ]
+  },
+  {
+   "cat": "boots",
+   "b": "The Row",
+   "n": "Zipped Boot I (leather or suede)",
+   "list_price": 1490,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.therow.com/products/zipped-boot-i-brown",
+     "status": "ok",
+     "current_price_usd": 1490,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Dark brown, US site; add to bag offered"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/the-row-zipped-boot-1-suede-boots-brown-p00606230",
+     "status": "ok",
+     "current_price_usd": 1490,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Suede, full price; free 30-day returns"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/product/the-row/leather-ankle-boots/1181187",
+     "status": "ok",
+     "current_price_usd": 1490,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Leather, full price; most sizes sold out"
+    },
+    {
+     "store": "nordstrom",
+     "url": "https://www.nordstrom.com/brands/the-row",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "The Row listing has Zip Platform Bootie only, not Zipped Boot I"
+    },
+    {
+     "store": "saks",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Saks search shows no The Row products"
+    },
+    {
+     "store": "bloomingdales",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Not checked in site search; unverified"
+    }
+   ]
+  },
+  {
+   "cat": "boots",
+   "b": "Loro Piana",
+   "n": "Open Walk ankle boot (suede, calfskin-lined)",
+   "list_price": 1250,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://us.loropiana.com/en/shoes/woman/white-sole/open-walk-ankle-boot-FAE9959_W948.html",
+     "status": "sold_out",
+     "current_price_usd": 1250,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "0 sizes available; waitlist only"
+    },
+    {
+     "store": "mytheresa",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only men's Open Walk boots listed on Mytheresa"
+    },
+    {
+     "store": "net-a-porter",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Not found via web search; unverified"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Nordstrom search shows no Loro Piana shoes"
+    },
+    {
+     "store": "saks",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Saks search shows no Loro Piana shoes"
+    },
+    {
+     "store": "bloomingdales",
+     "url": null,
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Bloomingdale's search shows no Loro Piana products"
+    }
+   ]
+  },
+  {
+   "cat": "boots",
+   "b": "Khaite",
+   "n": "Marfa ankle boot",
+   "list_price": 1350,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://khaite.com/products/marfa-classic-flat-ankle-boot-in-black",
+     "status": "ok",
+     "current_price_usd": 1250,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Marfa Ankle Boot black, 1in heel; no markdown; waitlist on some sizes"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/khaite-marfa-leather-ankle-boots-black-p00805026",
+     "status": "ok",
+     "current_price_usd": 1350,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Full price; free 30-day returns; several sizes last piece"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/product/khaite/marfa-leather-ankle-boots/1647597309753223",
+     "status": "ok",
+     "current_price_usd": 1350,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Full price; only IT 40 and 41 left"
+    },
+    {
+     "store": "nordstrom",
+     "url": "https://www.nordstrom.com/brands/khaite",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Marfa not on first page of Khaite listing (276 items)"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/search?q=khaite+marfa",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search surfaced Khaite Marla boot only, not Marfa"
+    },
+    {
+     "store": "bloomingdales",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Not checked in site search; unverified"
+    }
+   ]
+  },
+  {
+   "cat": "boots",
+   "b": "Gianvito Rossi",
+   "n": "Sofia 70 ankle boot",
+   "list_price": 1395,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.gianvitorossi.com/us_en/woman/collections/sofia-heel/",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Sofia collection page lists no ankle boot"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/gianvito-rossi-sofia-leather-ankle-boots-black-p01256533",
+     "status": "ok",
+     "current_price_usd": 1395,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Full price; free 30-day returns; low stock"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/product/gianvito-rossi/shoes/ankle/leather-70-ankle-boots/46376663163082126",
+     "status": "ok",
+     "current_price_usd": 1395,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Sofia 70 leather ankle boots, full price; low stock"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Not checked in site search; unverified"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/search?q=gianvito+rossi+sofia",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only Sofia pumps and sandals in search, no ankle boot"
+    },
+    {
+     "store": "bloomingdales",
+     "url": "https://www.bloomingdales.com/shop/product/gianvito-rossi-womens-sofia-bootie-70?ID=6129189",
+     "status": "ok",
+     "current_price_usd": 1395,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Sofia Bootie 70 full price; non-70 Sofia Bootie from $837"
+    }
+   ]
+  }
+ ]
+}

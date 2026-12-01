@@ -1,0 +1,1429 @@
+{
+ "category": "dresses_evening",
+ "job": "dresses_evening_add2",
+ "checked_date": "2026-12-01",
+ "method_notes": [
+  "Weights: Fabric 20, Cut and drape 30 (required), Construction 25, Durability 10, Finishing and consistency 15. quality_score_0_5 = weighted mean of evidenced criteria; evidenced_weight_pct = share of weight scored.",
+  "Raw scores with n recorded; no pre-shrinkage. Complaints are rates (x/n) and count only against the piece concerned.",
+  "Cut and drape scored only from RTR fit votes plus 30-40 written reviews per piece. Durability null throughout: rental reviews are single wears.",
+  "Fabric capped at 3 where the main fabric is mostly synthetic (polyester). Viscose is cellulose-based and not capped. ML Silver Mikado fabric lowered from 3.5 to 3.0 because RTR lists 100% polyester.",
+  "Prices: RTR 'Original Retail' is a US full price from the season it was bought, flagged per piece; current brand-site equivalents noted where found.",
+  "Full-price checks fell in the Black Friday/Cyber Monday window (2026-12-01). Nordstrom, Nordstrom Rack, FWRD and The Outnet pages returned bot shells or errors and were not bypassed.",
+  "ML Monique Lhuillier pieces reused from research_v3/dresses_evening_add.json."
+ ],
+ "brands": [
+  {
+   "brand": "Self-Portrait",
+   "pieces": [
+    {
+     "name": "Black 3D Lace Tier Dress (Self-Portrait; short-sleeve guipure-style lace midi)",
+     "why_core": "The fitted lace midi with a flared or tiered skirt is the shape Self-Portrait has sold every season since launch; this is the most-reviewed midi-length, sleeved version on RTR (215 reviews). Current equivalents on the brand site (Black Guipure Lace Midi, Black Lace Midi) are the same build at $700.",
+     "price_usd": 520,
+     "price_source": "RTR 'Original Retail' (US full price when stocked; earlier season). Current equivalent Black Guipure Lace Midi Dress is $700 full price at us.self-portrait.com (shown at $390 on 2026-12-01). https://www.renttherunway.com/shop/designers/selfportrait/black_3d_lace_tier_dress ; https://us.self-portrait.com/products/rs26-black-guipure-lace-midi-dress",
+     "spec_sheet": {
+      "composition": "100% polyester printed lace (RTR). Current guipure midi: 96% polyester 4% elastane base, polyester embroidery, removable 100% polyester cami lining (brand site)",
+      "lining": "Partially lined (RTR); current versions use a removable cami lining",
+      "boning": "not stated",
+      "closure": "Exposed back zip (RTR)",
+      "made_in": "Imported (RTR); a Mytheresa Self-Portrait dress listing says made in China (house-level indication, not this piece)",
+      "sleeves": "Short sleeves",
+      "length": "Midi, 53 in shoulder to hem (Regular)",
+      "sizes": "Brand US 0-12 or 0-14 depending on style",
+      "mill": null,
+      "disclosure": 1,
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/selfportrait/black_3d_lace_tier_dress",
+       "https://us.self-portrait.com/products/rs26-black-guipure-lace-midi-dress",
+       "https://www.mytheresa.com/us/en/women/self-portrait-polka-dot-linen-midi-dress-white-p01147036"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec + RTR written reviews n=40; synthetic cap 3",
+       "evidence": "Polyester lace, so capped at 3. Owners mostly like it: 5/40 praise quality, 0/40 itchy. Against it: heavy or warm 9/40 (23%), see-through enough to want a slip 4/40 (10%).",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/SPT26"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "RTR fit votes n=198 + written reviews n=40",
+       "evidence": "Fit votes 120 true, 69 small, 9 large (61% true; misses run small). In text, 17/40 (43%) found it tight, mostly at bust and waist; 2/40 large. Length right for most (0/40 complaints). 2/40 comfort complaints (digging, hard to lift arms).",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/selfportrait/black_3d_lace_tier_dress",
+        "https://www.renttherunway.com/product_reviews/SPT26"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec + reviews n=40",
+       "evidence": "Partial lining, exposed back zip with 0/40 zip complaints. No boning. Partial lining is why 4/40 wanted a slip. No seam-allowance information.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/SPT26"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Rental reviews are single-evening wears; no owner reports of 6+ months found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "RTR written reviews n=40",
+       "evidence": "0/40 holes, tears, broken zips or loose trims on a heavily rented dress.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/SPT26"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR SPT26: 215 reviews, 198 fit votes",
+       "40 written reviews read (ages 19-58)"
+      ],
+      "n": 40,
+      "fit_votes": {
+       "small": 69,
+       "true": 120,
+       "large": 9
+      },
+      "defect_mentions": {
+       "runs small or tight": "17/40",
+       "runs large": "2/40",
+       "heavy or warm": "9/40",
+       "sheer, wanted slip": "4/40",
+       "zip problems": "0/40",
+       "holes, tears, failed seams": "0/40"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs small, mostly in the bust and waist; 43% of written reviews said tight and many sized up. Size for your bust. No real stretch in the lace.",
+      "sleeve_and_length_options": "Short sleeves; midi (about 53 in shoulder to hem). Self-Portrait also sells long-sleeve lace midis (see the Lace Illusion piece).",
+      "closure": "Exposed back zip; no complaints, but a back zip is easier with help.",
+      "undergarments": "A regular bra works with the short sleeves; 4/40 wanted a nude slip because the lining is partial. Current versions ship with a removable cami lining.",
+      "care": "Dry clean (rental; label care not shown on brand page).",
+      "weight_or_warmth": "Heavy and warm (9/40): good for autumn and winter, hot for summer outdoor weddings.",
+      "alteration": "Lace with scalloped or tiered hem is hard to shorten without losing the edge; bodice can be let out only if seam allowance allows (not evidenced).",
+      "packability": "Dense polyester lace resists creasing (0/40 wrinkle complaints); roll it in tissue.",
+      "where_to_try": "Rent on RTR. Buy at us.self-portrait.com, Net-a-Porter, Mytheresa; US department-store stock not verified.",
+      "returns": "Brand US site: 14 days; $10 return-label fee deducted on full-price items, $15 on sale items; free shipping on full-price orders.",
+      "caveat": "Pretty and well finished, but it runs small and warm; size up for the bust and don't buy it for a July garden wedding."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/SPT26",
+      "https://www.renttherunway.com/shop/designers/selfportrait/black_3d_lace_tier_dress",
+      "https://us.self-portrait.com/products/rs26-black-guipure-lace-midi-dress"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 3.08,
+     "evidence_flag": null
+    },
+    {
+     "name": "Lace Illusion Midi Dress (Self-Portrait; long-sleeve sheer lace midi)",
+     "why_core": "The long-sleeve sheer-lace midi is Self-Portrait's sleeved evening answer and recurs each season; this is the RTR version with the most reviews (52). Chosen over the strapless/sleeveless Azaelea for this buyer because it has sleeves and midi length.",
+     "price_usd": null,
+     "price_source": "Not shown on RTR (checked 2026-12-01). Current Self-Portrait lace midis are $690-$740 full price at us.self-portrait.com.",
+     "spec_sheet": {
+      "composition": "100% polyester lace, no stretch",
+      "lining": "Partially lined",
+      "boning": "not stated",
+      "closure": "Hidden back zip with hook and eye",
+      "made_in": "Imported (country not given)",
+      "sleeves": "Long sheer lace sleeves",
+      "length": "50 in shoulder to hem; knee to tea length on a 5'6\" model",
+      "sizes": "0-8 only on RTR",
+      "mill": null,
+      "disclosure": 1,
+      "sources": [
+       "https://www.renttherunway.com/pdp/items/SPT4"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.5,
+       "basis": "spec + RTR written reviews n=40; synthetic cap 3",
+       "evidence": "Polyester lace with no stretch (capped at 3). 7/40 praise the fabric, but 5/40 complain (mostly no give) and 5/40 found it warm.",
+       "sources": [
+        "https://www.renttherunway.com/pdp/items/SPT4",
+        "https://www.renttherunway.com/product_reviews/SPT4"
+       ]
+      },
+      "Cut and drape": {
+       "score": 2.5,
+       "basis": "RTR fit votes n=26 + written reviews n=40 + RTR stylist note",
+       "evidence": "RTR's own note says it runs small, best for A to C cups, size up for full hips. Fit votes 19 true, 6 small, 1 large, but in text 11/40 (28%) found it tight; 3/40 too short, 2/40 too long; comfort complaints 6/40 (15%). Size range on RTR is only 0-8.",
+       "sources": [
+        "https://www.renttherunway.com/pdp/items/SPT4",
+        "https://www.renttherunway.com/product_reviews/SPT4"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec + reviews n=40",
+       "evidence": "Hidden zip plus hook and eye; 3/40 had zip trouble, one a seam split at the zip. Partial lining.",
+       "sources": [
+        "https://www.renttherunway.com/pdp/items/SPT4",
+        "https://www.renttherunway.com/product_reviews/SPT4"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Rental reviews are single-evening wears; no owner reports of 6+ months found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.0,
+       "basis": "RTR written reviews n=40",
+       "evidence": "2/40 (5%) defects: one arrived ripped, one seam gave way at the zip.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/SPT4"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR SPT4: 52 reviews, 26 fit votes",
+       "40 written reviews read (ages 22-50)"
+      ],
+      "n": 40,
+      "fit_votes": {
+       "small": 6,
+       "true": 19,
+       "large": 1
+      },
+      "defect_mentions": {
+       "runs small or tight": "11/40",
+       "runs large": "2/40",
+       "too short": "3/40",
+       "too long": "2/40",
+       "zip trouble": "3/40",
+       "arrived ripped or seam split": "2/40",
+       "warm": "5/40",
+       "comfort complaints": "6/40"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs small and has no stretch: size up, especially if fuller in the bust (fits A to C cups best) or hips.",
+      "sleeve_and_length_options": "Long sheer sleeves; one length, knee to tea (50 in).",
+      "closure": "Hidden back zip with hook and eye; plan on help (3/40 struggled).",
+      "undergarments": "RTR suggests a NuBra or no bra; sheer yoke shows straps.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Warm (5/40); a cold-weather dress.",
+      "alteration": "Sleeves can be narrowed; no stretch and a fitted bodice leave little to let out (not evidenced).",
+      "packability": "Polyester lace travels without heavy creasing; untested.",
+      "where_to_try": "RTR (sizes 0-8). Similar styles at us.self-portrait.com, Net-a-Porter, Mytheresa.",
+      "returns": "Brand US site: 14 days, $10 return fee on full-price items.",
+      "caveat": "The sleeves solve the arm question, but the cut is narrow and small; anyone above a US 8 or a C cup should try before buying."
+     },
+     "sources": [
+      "https://www.renttherunway.com/pdp/items/SPT4",
+      "https://www.renttherunway.com/product_reviews/SPT4"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 2.72,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Polyester lace, well finished (0/40 and 2/40 defects) but cut small: 28-43% of written reviews say tight, mostly at the bust. Warm. The short-sleeve tiered midi is the safer buy; the long-sleeve illusion midi is narrower and only goes to a US 8 on RTR. The signature Azaelea (RTR SPT24, 348 reviews, sleeveless above-knee) shows the same pattern: 179 of 318 fit votes true, 107 small; 15/40 tight; 0/40 defects.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 7,
+    "insider_score": 6,
+    "fullprice_score": 3,
+    "staying_power": 6,
+    "since_year": 2013,
+    "taste_score": 6,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Sales of about GBP 88.8m, up 22%, in the year to Sep 2024 (CORQ summary; primary filing not seen). Stocked by Net-a-Porter, Mytheresa, Selfridges; 5 styles on RTR now.",
+      "sources": [
+       "https://corq.studio/insights/self-portrait-grows-sales-22-yoy-by-positioning-the-brand-through-content-with-cross-generational-icons/",
+       "https://www.renttherunway.com/designers/selfportrait"
+      ]
+     },
+     "insider": {
+      "note": "Known editor and celebrity wedding-guest label; not measured this pass.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Checked 2026-12-01 (Cyber Monday window): current season at full price, but prior-season lace midis on the brand site at 30-64% off (e.g. guipure midi $700 to $390, button midi $615 to $250).",
+      "sources": [
+       "https://us.self-portrait.com/search?q=azaelea",
+       "https://us.self-portrait.com/products/rs26-black-guipure-lace-midi-dress"
+      ]
+     },
+     "staying_power": {
+      "note": "Launched 2013 (Selfridges brand copy); lace midi recurs every season.",
+      "sources": [
+       "https://www.selfridges.com/DE/en/cat/self-portrait-lace-embroidered-pleated-crepe-midi-dress_R04056178/"
+      ]
+     },
+     "taste": {
+      "note": "No logos, but the current range leans to rhinestones, fishnet and sequin; the lace midis are the quiet end.",
+      "sources": [
+       "https://us.self-portrait.com/collections/dresses"
+      ]
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 5.75
+   },
+   "red_team": "Evidence is RTR rentals from earlier seasons; the current guipure midis are 96% polyester with elastane and a removable cami lining, so fit may be a little more forgiving than the 100% polyester lace rented. RTR reviewers are mostly 25-45; none over 58. Made-in is house-level (one Mytheresa listing says China), not piece-level.",
+   "positive_evidence": [
+    "Tiered lace midi: 0/40 defects on 215-review rental",
+    "Azaelea corroborates the pattern on 348 reviews",
+    "Removable cami lining on current midis"
+   ],
+   "confidence": "medium",
+   "status": "ranked",
+   "brand_quality_score_0_5": 2.9,
+   "piece_spread": 0.36,
+   "pieces_in_brand_mean": [
+    "Black 3D Lace Tier Dress (Self-Portrait; short-sleeve guipure-style lace midi)",
+    "Lace Illusion Midi Dress (Self-Portrait; long-sleeve sheer lace midi)"
+   ]
+  },
+  {
+   "brand": "Rixo",
+   "pieces": [
+    {
+     "name": "Rio Dress (Rixo; black viscose crew-neck gown, three lengths)",
+     "why_core": "A fluid, floor-length Rixo gown offered in petite, regular and long lengths: the most-reviewed Rixo evening piece on RTR (154 reviews) and the house's black-tie column. Rixo's current black-tie and wedding-guest edits use the same viscose fluid gowns.",
+     "price_usd": 670,
+     "price_source": "RTR 'Original Retail' (US full price when stocked). https://www.renttherunway.com/shop/designers/rixo/rio_dress",
+     "spec_sheet": {
+      "composition": "100% viscose",
+      "lining": "Not listed",
+      "boning": "none indicated",
+      "closure": "Back zip",
+      "made_in": "Not stated; Rixo's product feed lists Hong Kong and Hangzhou suppliers for current gowns (supplier, not country of manufacture)",
+      "sleeves": "Sleeveless, crew neck, open back",
+      "length": "Petite 56 in, Regular 58 in, Long 61 in shoulder to hem",
+      "mill": null,
+      "disclosure": 1,
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/rixo/rio_dress",
+       "https://rixolondon.com/en-us/collections/occasion-dresses/products.json?limit=80"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec + RTR written reviews n=35",
+       "evidence": "Viscose (cellulose-based, so the synthetic cap does not apply). 15/35 praise it as light and flowing, 1/35 thin, 3/35 a little sheer in sun. Not silk; no lining listed.",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/rixo/rio_dress",
+        "https://www.renttherunway.com/product_reviews/RIX71"
+       ]
+      },
+      "Cut and drape": {
+       "score": 4.0,
+       "basis": "RTR fit votes n=108 + written reviews n=35",
+       "evidence": "Fit votes 90 true, 14 large, 4 small (83% true). Text: 0/35 tight, 5/35 loose at armholes or top. Three lengths: only 1/35 length complaint. 13/35 praise comfort, 0/35 complain. Open back needs support for 5/35 (bust).",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/rixo/rio_dress",
+        "https://www.renttherunway.com/product_reviews/RIX71"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec + reviews n=35",
+       "evidence": "Simple back zip (0/35 problems); no lining listed; straps or shoulders needed pinning for 2/35.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/RIX71"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Rental reviews are single-evening wears; no owner reports of 6+ months found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "RTR written reviews n=35",
+       "evidence": "0/35 defects on a heavily rented gown.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/RIX71"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR RIX71: 154 reviews, 108 fit votes",
+       "35 written reviews with text read (ages 23-64)"
+      ],
+      "n": 35,
+      "fit_votes": {
+       "small": 4,
+       "true": 90,
+       "large": 14
+      },
+      "defect_mentions": {
+       "runs large or loose top": "5/35",
+       "runs small": "0/35",
+       "too long": "1/35",
+       "sheer in sun or needed cami": "3/35",
+       "thin": "1/35",
+       "open back needs bust support": "5/35",
+       "defects": "0/35"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size or slightly roomy; armholes can gape. If between sizes, take the smaller.",
+      "sleeve_and_length_options": "Sleeveless only. Three lengths (petite, regular, long), the best length range in this set.",
+      "closure": "Back zip; no complaints.",
+      "undergarments": "Open back: sticky bra, tape or a backless bra; a few wore a cami or shapewear underneath.",
+      "care": "Dry clean (Rixo occasion pieces are labelled dry clean only on the brand site).",
+      "weight_or_warmth": "Light and airy; good for summer and warm venues; needs a wrap in winter.",
+      "alteration": "Viscose column is easy to hem; armhole gaping can be taken in by a tailor.",
+      "packability": "Light and rollable; viscose creases, so steam on arrival (no reviewer complaints).",
+      "where_to_try": "Rent on RTR. Buy at rixolondon.com (US site) and Rixo's New York store; US department-store stock not verified.",
+      "returns": "Rixo US: 14 days online, $5 fee deducted, no exchanges; all sale and archive items final sale for US customers.",
+      "caveat": "Comfortable and easy to fit, but sleeveless with an open back and no lining; plan the bra and the wrap."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/RIX71",
+      "https://www.renttherunway.com/shop/designers/rixo/rio_dress",
+      "https://rixolondon.com/en-us/pages/returns"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 3.53,
+     "evidence_flag": null
+    },
+    {
+     "name": "Anela Tie Neck Dress (Rixo; long-sleeve printed viscose midi)",
+     "why_core": "The printed long-sleeve midi with a tie neck is what Rixo is known for (vintage-inspired, hand-painted prints) and the dress it sells for daytime weddings and garden parties; 119 RTR reviews.",
+     "price_usd": 400,
+     "price_source": "RTR 'Original Retail' (US full price when stocked). https://www.renttherunway.com/shop/designers/rixo/anela_tie_neck_dress",
+     "spec_sheet": {
+      "composition": "100% viscose, printed",
+      "lining": "Not listed (reviewers report it sheer)",
+      "boning": "none",
+      "closure": "Back zip",
+      "made_in": "Not stated",
+      "sleeves": "Long sleeves",
+      "length": "Midi, 54 in shoulder to hem",
+      "mill": null,
+      "disclosure": 1,
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/rixo/anela_tie_neck_dress"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.5,
+       "basis": "spec + RTR written reviews n=40",
+       "evidence": "Viscose; about 7/40 praise it, but 7/40 (18%) call it see-through in daylight and 3/40 call it thin. A day-weight fabric used for occasion wear.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/RIX72"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "RTR fit votes n=40 + written reviews n=40",
+       "evidence": "Fit votes 33 true, 6 large, 1 small (83% true). Text: 10/40 (25%) found it large or loose, 0/40 tight. Tie neck: 6/40 liked it for shaping, 4/40 found it unflattering or confusing. About 10/40 praise comfort, 0/40 complain.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/RIX72",
+        "https://www.renttherunway.com/shop/designers/rixo/anela_tie_neck_dress"
+       ]
+      },
+      "Construction": {
+       "score": 2.5,
+       "basis": "spec + reviews n=40",
+       "evidence": "No lining listed; the 7/40 sheerness reports point to an unlined or thin build. Back zip, 0/40 problems.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/RIX72"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Rental reviews are single-evening wears; no owner reports of 6+ months found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "RTR written reviews n=40",
+       "evidence": "0/40 defects.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/RIX72"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR RIX72: 119 reviews, 40 fit votes",
+       "40 written reviews read (ages 25-63)"
+      ],
+      "n": 40,
+      "fit_votes": {
+       "small": 1,
+       "true": 33,
+       "large": 6
+      },
+      "defect_mentions": {
+       "runs large or loose": "10/40",
+       "runs small": "0/40",
+       "sheer": "7/40",
+       "thin": "3/40",
+       "tie neck disliked": "4/40",
+       "defects": "0/40"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs large and loose (Rixo runs big, several said); size down if between sizes. Relaxed, not structured.",
+      "sleeve_and_length_options": "Long sleeves; midi only.",
+      "closure": "Back zip; no complaints.",
+      "undergarments": "Wear a slip: 7 of 40 found it see-through in sunlight.",
+      "care": "Dry clean (brand guidance for occasion pieces); viscose can shrink if washed.",
+      "weight_or_warmth": "Lightweight; spring and summer, daytime.",
+      "alteration": "Easy to take in at the side seams; hem simple on a printed viscose.",
+      "packability": "Light and travel-friendly (one reviewer said so); creases, steam it.",
+      "where_to_try": "Rent on RTR; buy at rixolondon.com or Rixo New York.",
+      "returns": "Rixo US: 14 days, $5 fee, no exchanges; sale items final sale.",
+      "caveat": "Comfortable and sleeved, but thin enough to need a slip, and more garden-party than black tie."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/RIX72",
+      "https://www.renttherunway.com/shop/designers/rixo/anela_tie_neck_dress"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 3.0,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "The easiest fit in this set: 83% of fit votes true to size on both pieces, misses run large not small, 0 defects in 75 written reviews. The trade-off is fabric: unlined viscose that is light and comfortable but sheer in daylight (18% on the printed midi). Buy the gown for evening; the printed midi is a day-wedding dress.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 5,
+    "insider_score": 6,
+    "fullprice_score": 4,
+    "staying_power": 5,
+    "since_year": 2015,
+    "taste_score": 7,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Turnover about GBP 10.3m to Jun 2025 per a company-data aggregator (rounded, unverified; looks low against press profile). 13 styles on RTR. Own stores in London and New York.",
+      "sources": [
+       "https://corpsignals.uk/companies/uk/rixo-ltd-09424938.html",
+       "https://www.renttherunway.com/designers/rixo",
+       "https://rixolondon.com/en-us/pages/returns"
+      ]
+     },
+     "insider": {
+      "note": "Known for hand-painted vintage prints; editor recognition not measured.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Checked 2026-12-01: the occasion feed tags several dresses BF26-30 (Black Friday 30% off) and EXTRA20-Bicester (outlet village); sale and archive are final sale in the US.",
+      "sources": [
+       "https://rixolondon.com/en-us/collections/occasion-dresses/products.json?limit=80",
+       "https://rixolondon.com/en-us/pages/returns"
+      ]
+     },
+     "staying_power": {
+      "note": "Company incorporated Feb 2015.",
+      "sources": [
+       "https://corpsignals.uk/companies/uk/rixo-ltd-09424938.html"
+      ]
+     },
+     "taste": {
+      "note": "Vintage-inspired, print-led, no logos; some pieces read young (minis, polka-dot theatrics).",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 5.31
+   },
+   "red_team": "Both pieces are viscose, not silk; Rixo also sells silk (Melanie silk midi $540, Ridley silk crepe de chine) and sequin long-sleeve midis (Melrose $575) that were not scored. Rental evidence is from earlier seasons. Ages on the reviews reach 63-64, the oldest in this set.",
+   "positive_evidence": [
+    "Rio gown: 83% true-to-size votes, three lengths, 0/35 defects",
+    "Anela: long sleeves, 0/40 defects",
+    "New York store for try-on"
+   ],
+   "confidence": "medium",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.26,
+   "piece_spread": 0.53,
+   "pieces_in_brand_mean": [
+    "Rio Dress (Rixo; black viscose crew-neck gown, three lengths)",
+    "Anela Tie Neck Dress (Rixo; long-sleeve printed viscose midi)"
+   ]
+  },
+  {
+   "brand": "Rachel Gilbert",
+   "pieces": [
+    {
+     "name": "Minah Gown (Rachel Gilbert; strapless sculpted satin column with slit)",
+     "why_core": "The sculpted strapless satin column is Rachel Gilbert's signature non-embellished gown, sold at Moda Operandi and rented on RTR in two lengths (gown and midi 'Minah Dress'). The house offers few sleeved options; this buyer would wear it with a jacket or wrap.",
+     "price_usd": 1095,
+     "price_source": "Moda Operandi full price, sold out (checked 2026-12-01): https://www.modaoperandi.com/women/p/rachel-gilbert/strapless-minah-gown/578445 ; RTR 'Original Retail' $1,100 for the green version",
+     "spec_sheet": {
+      "composition": "97% polyester, 3% elastane satin",
+      "lining": "Lined (Moda)",
+      "boning": "Structured bodice; 7/39 renters praise its support (boning not specified by retailer)",
+      "closure": "Back zip",
+      "made_in": "China (Moda Operandi)",
+      "sleeves": "Strapless",
+      "length": "Floor, 61 in shoulder to hem, 23.5 in slit (also sold as a 42.5 in midi, Minah Dress)",
+      "mill": null,
+      "disclosure": 2,
+      "sources": [
+       "https://www.modaoperandi.com/women/p/rachel-gilbert/strapless-minah-gown/578445",
+       "https://www.renttherunway.com/shop/designers/rachel_gilbert/green_minah_gown",
+       "https://www.renttherunway.com/shop/designers/rachel_gilbert/minah_dress"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec + RTR written reviews n=39; synthetic cap 3",
+       "evidence": "Polyester-elastane satin (capped at 3). 6/39 praise it as thick and well made; 1/39 found it warm.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/RGIL3"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "RTR fit votes n=41 + written reviews n=39 + Moda fit note",
+       "evidence": "Fit votes 24 true, 11 large, 6 small (59% true). Text splits both ways: 10/39 tight, 11/39 large, so sizing is inconsistent. 4/39 found it hard to sit, dance or stride in. Moda says true to size.",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/rachel_gilbert/green_minah_gown",
+        "https://www.renttherunway.com/product_reviews/RGIL3",
+        "https://www.modaoperandi.com/women/p/rachel-gilbert/strapless-minah-gown/578445"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec + reviews n=39",
+       "evidence": "Lined, structured strapless bodice: 7/39 praise how it holds up; 3/39 had slipping or needed a push-up bra or belt. 0/39 zip problems.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/RGIL3",
+        "https://www.modaoperandi.com/women/p/rachel-gilbert/strapless-minah-gown/578445"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Rental reviews are single-evening wears; no owner reports of 6+ months found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "RTR written reviews n=39",
+       "evidence": "0/39 defects.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/RGIL3"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR RGIL3: 45 reviews, 41 fit votes",
+       "39 written reviews read (ages 21-62)"
+      ],
+      "n": 39,
+      "fit_votes": {
+       "small": 6,
+       "true": 24,
+       "large": 11
+      },
+      "defect_mentions": {
+       "runs small or tight": "10/39",
+       "runs large": "11/39",
+       "too long": "3/39",
+       "bodice slipping or needed support": "3/39",
+       "hard to sit or move": "4/39",
+       "defects": "0/39"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Sizing is inconsistent (as many say tight as say large); try two sizes. Australian sizing (AU 0-6 maps to US 2-14). Close through the hips and legs.",
+      "sleeve_and_length_options": "Strapless only; floor gown or midi dress version.",
+      "closure": "Back zip; no complaints, but a strapless zip needs help.",
+      "undergarments": "Strapless or push-up bra for some; the bodice holds most without.",
+      "care": "Dry clean (not stated on page).",
+      "weight_or_warmth": "Medium-heavy satin; 1/39 found it warm.",
+      "alteration": "Satin shows needle marks, so letting out is risky; hemming a slit column is straightforward.",
+      "packability": "Satin creases and marks; travel in a garment bag.",
+      "where_to_try": "RTR rents it (US 2-12). Buy via Moda Operandi, Revolve, Mytheresa; brand site sells in AUD only.",
+      "returns": "Moda Operandi: 28 days for a full refund. Brand site (Australian terms): 7 days, sale final, $25 refund fee; US terms by email.",
+      "caveat": "Clean and well finished, but strapless and close-cut with uneven sizing; for this buyer, only with a jacket and after trying two sizes."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/RGIL3",
+      "https://www.modaoperandi.com/women/p/rachel-gilbert/strapless-minah-gown/578445"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 3.22,
+     "evidence_flag": null
+    },
+    {
+     "name": "Reina Gown (Rachel Gilbert; cowl-neck open-back satin gown)",
+     "why_core": "The bias-draped cowl satin gown is the other recurring Rachel Gilbert evening shape (the house's 'liquid satin' look), and the only other RG gown with RTR fit data (30 reviews).",
+     "price_usd": 995,
+     "price_source": "RTR 'Original Retail' (US full price when stocked). https://www.renttherunway.com/shop/designers/rachel_gilbert/reina_gown",
+     "spec_sheet": {
+      "composition": "95% polyester, 5% spandex satin",
+      "lining": "Not listed",
+      "boning": "none",
+      "closure": "Back zip; top clasp",
+      "made_in": "Imported (country not given)",
+      "sleeves": "Sleeveless, cowl neck, open back",
+      "length": "Floor, 57 in shoulder to hem; Regular only",
+      "sizes": "US 2-14",
+      "mill": null,
+      "disclosure": 1,
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/rachel_gilbert/reina_gown"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec + RTR written reviews n=30; synthetic cap 3",
+       "evidence": "Stretch polyester satin (capped at 3). 3/30 praise it as drapey and forgiving; 0/30 complaints.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/RGIL5"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "RTR fit votes n=27 + written reviews n=30",
+       "evidence": "Fit votes 21 true, 6 large, 0 small; but in text 12/30 (40%) found it large or swamping. One length: 4/30 too long, 2/30 too short. 6/30 praise comfort.",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/rachel_gilbert/reina_gown",
+        "https://www.renttherunway.com/product_reviews/RGIL5"
+       ]
+      },
+      "Construction": {
+       "score": 2.5,
+       "basis": "spec + reviews n=30",
+       "evidence": "Unlined per listing; 2/30 reported poor or loosening seams and 1/30 a top clasp that kept unhooking.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/RGIL5"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Rental reviews are single-evening wears; no owner reports of 6+ months found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.0,
+       "basis": "RTR written reviews n=30",
+       "evidence": "2/30 (7%) seam complaints, above the 0-5% seen on the other gowns in this set.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/RGIL5"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR RGIL5: 30 reviews, 27 fit votes",
+       "30 written reviews read (ages 18-56)"
+      ],
+      "n": 30,
+      "fit_votes": {
+       "small": 0,
+       "true": 21,
+       "large": 6
+      },
+      "defect_mentions": {
+       "runs large": "12/30",
+       "runs small": "1/30",
+       "too long": "4/30",
+       "too short": "2/30",
+       "seam problems": "2/30",
+       "clasp unhooking": "1/30",
+       "open back bra trouble": "1/30"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs large; size down if between sizes. Cowl and bias drape suit a slim frame.",
+      "sleeve_and_length_options": "Sleeveless only; one floor length (57 in).",
+      "closure": "Back zip plus a top clasp; needs help.",
+      "undergarments": "Open back: backless bra or tape.",
+      "care": "Dry clean (not stated).",
+      "weight_or_warmth": "Light satin; needs a wrap.",
+      "alteration": "Bias-draped satin is hard to alter cleanly; hem only.",
+      "packability": "Stretch satin creases less than silk but shows marks; garment bag.",
+      "where_to_try": "RTR rents it. Rachel Gilbert at Revolve, Moda Operandi, Mytheresa; no US boutique verified.",
+      "returns": "Varies by retailer; brand site is AUD with 7-day, sale-final Australian terms.",
+      "caveat": "A beautiful line on a slim figure, but loose fit, open back and a couple of seam complaints; rent it before buying."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/RGIL5",
+      "https://www.renttherunway.com/shop/designers/rachel_gilbert/reina_gown"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 2.86,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Thin evidence (30-45 reviews per gown) and no sleeved gowns with fit data. The strapless Minah is well built (structured, lined, 0/39 defects) but sizes inconsistently; the Reina cowl gown runs large and has 2/30 seam complaints. Rachel Gilbert's real signature is the embellished and beaded gown at $1,300-$4,000, which has no fit data here.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 5,
+    "insider_score": 5,
+    "fullprice_score": 3,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 5,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Stocked by Moda Operandi, Mytheresa, Revolve, Harrods; only 3 styles on RTR. Several Moda gowns sold out.",
+      "sources": [
+       "https://www.modaoperandi.com/women/p/rachel-gilbert/strapless-minah-gown/578445",
+       "https://www.revolve.com/v/rachel-gilbert-dresses",
+       "https://www.renttherunway.com/designers/rachel_gilbert"
+      ]
+     },
+     "insider": {
+      "note": "Australian red-carpet and bridal label; not measured.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Checked 2026-12-01 (Cyber Monday): Revolve had all 4 RG gowns marked down 7-51%; Moda showed one-shoulder gowns at 70% off ($3,450 to $1,035).",
+      "sources": [
+       "https://www.revolve.com/v/rachel-gilbert-dresses",
+       "https://www.modaoperandi.com/women/p/rachel-gilbert/banks-one-shoulder-gown-2/767593"
+      ]
+     },
+     "staying_power": {
+      "note": "Founding year not verified; Minah satin column has run in several colours and lengths.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Slits, open backs and high shine; polished but body-revealing for this buyer.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0.25,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 4.38
+   },
+   "red_team": "Prices put this house above the others ($995-$1,895 for plain gowns), so 'accessible' is a stretch. US buying is through third-party retailers; the brand site is AUD with 7-day Australian return terms. Fit data for older or fuller-figured wearers is thin (sizes to US 12-14).",
+   "positive_evidence": [
+    "Minah: lined, structured bodice praised by 7/39, 0/39 defects",
+    "Made in China disclosed by Moda"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.04,
+   "piece_spread": 0.36,
+   "pieces_in_brand_mean": [
+    "Minah Gown (Rachel Gilbert; strapless sculpted satin column with slit)",
+    "Reina Gown (Rachel Gilbert; cowl-neck open-back satin gown)"
+   ]
+  },
+  {
+   "brand": "Badgley Mischka",
+   "pieces": [
+    {
+     "name": "Black Puff Sleeves Gown (Badgley Mischka; 3/4-sleeve square-neck crepe column)",
+     "why_core": "Badgley Mischka's sleeved crepe column (puff or draped sleeves) is the house's most wearable black-tie shape for this buyer and recurs every season (a long-sleeve velvet puff-sleeve gown is $795 on the brand site now). 159 RTR reviews, two lengths.",
+     "price_usd": 695,
+     "price_source": "RTR 'Original Retail' (US full price when stocked). https://www.renttherunway.com/shop/designers/badgley_mischka/black_puff_sleeves_gown ; current brand-site comparable: Navy Velvet Drape Gown with Puffed Sleeves $795, https://www.badgleymischka.com/blazer-mini-dress/",
+     "spec_sheet": {
+      "composition": "98% polyester, 2% spandex crepe",
+      "lining": "Fully lined",
+      "boning": "not stated",
+      "closure": "Centre back zip with hook and eye",
+      "made_in": "Imported (brand pages say only 'Imported')",
+      "sleeves": "3/4 puff sleeves",
+      "length": "Regular 58 in, Long 61 in shoulder to hem",
+      "mill": null,
+      "disclosure": 1,
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/badgley_mischka/black_puff_sleeves_gown",
+       "https://www.badgleymischka.com/blazer-mini-dress/"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec + RTR written reviews n=40; synthetic cap 3",
+       "evidence": "Polyester crepe with a little stretch, fully lined (capped at 3). 7/40 praise it (stretch, lining, holds everything in); 0/40 complaints; 1/40 warm.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/BM682"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "RTR fit votes n=151 + written reviews n=40",
+       "evidence": "Fit votes 111 true, 22 small, 18 large (74% true). Text: 2/40 tight, 5/40 loose; 6/40 too long (in Regular, with a Long offered); 5/40 sleeve or shoulder fit issues, mostly loose. Two of four reviewers over 50 had shoulder fit trouble. 9/40 praise comfort, 0/40 complain.",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/badgley_mischka/black_puff_sleeves_gown",
+        "https://www.renttherunway.com/product_reviews/BM682"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec + reviews n=40",
+       "evidence": "Fully lined, zip plus hook and eye; 1/40 needed help to zip. The best-built of the accessible gowns here by spec.",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/badgley_mischka/black_puff_sleeves_gown",
+        "https://www.renttherunway.com/product_reviews/BM682"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Rental reviews are single-evening wears; no owner reports of 6+ months found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "RTR written reviews n=40",
+       "evidence": "1/40 (neckline facing not pressed flat, taped). No holes, tears or zip failures.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/BM682"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR BM682: 159 reviews, 151 fit votes",
+       "40 written reviews read (ages 22-64; 4 over 50)"
+      ],
+      "n": 40,
+      "fit_votes": {
+       "small": 22,
+       "true": 111,
+       "large": 18
+      },
+      "defect_mentions": {
+       "runs small": "2/40",
+       "runs large": "5/40",
+       "too long": "6/40",
+       "sleeve or shoulder fit": "5/40",
+       "zip needed help": "1/40",
+       "facing not pressed": "1/40"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size with a little stretch; shoulders can sit loose on narrow frames. Regular length runs long in low heels.",
+      "sleeve_and_length_options": "3/4 puff sleeves; Regular (58 in) and Long (61 in).",
+      "closure": "Centre back zip and hook; most managed, 1/40 needed help.",
+      "undergarments": "Square neck takes a normal bra; several went braless; light shapewear optional.",
+      "care": "Dry clean (brand-site care for comparable gowns).",
+      "weight_or_warmth": "Medium; thick crepe can be warm in hot venues (1/40).",
+      "alteration": "Plain crepe hem is easy to shorten; shoulders can be taken in by a tailor.",
+      "packability": "Stretch crepe packs well and sheds creases; one of the best travellers here.",
+      "where_to_try": "Rent on RTR. Buy at badgleymischka.com; department-store stock (Nordstrom, Bloomingdale's) not verified this pass (pages were bot shells).",
+      "returns": "Brand site: 14 days, $15 fee unless Checkout+ bought; final-sale items not returnable; some clearance for store credit only.",
+      "caveat": "Comfortable, sleeved, lined and easy to fit; the fabric is polyester, so it reads more good department-store than couture."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/BM682",
+      "https://www.renttherunway.com/shop/designers/badgley_mischka/black_puff_sleeves_gown",
+      "https://www.badgleymischka.com/shipping-returns/"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 3.39,
+     "evidence_flag": null
+    },
+    {
+     "name": "Lace Cap Sleeve Gown (Badgley Mischka; embroidered lace A-line, sweetheart neck)",
+     "why_core": "Embroidered lace A-line gowns are the Badgley Mischka mother-of-the-bride and gala staple; this is the most-reviewed BM gown on RTR (201 reviews).",
+     "price_usd": 990,
+     "price_source": "RTR 'Original Retail' (US full price when stocked). https://www.renttherunway.com/shop/designers/badgley_mischka/lace_cap_sleeve_gown",
+     "spec_sheet": {
+      "composition": "100% polyester lace",
+      "lining": "Not listed",
+      "boning": "not stated",
+      "closure": "Back zip",
+      "made_in": "Imported",
+      "sleeves": "Cap sleeves",
+      "length": "52 in shoulder to hem, one length",
+      "mill": null,
+      "disclosure": 1,
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/badgley_mischka/lace_cap_sleeve_gown"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec + RTR written reviews n=40; synthetic cap 3",
+       "evidence": "Polyester lace (capped at 3). 12/40 call it high quality or expensive-looking; 9/40 (23%) find it heavy or warm.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/BM697"
+       ]
+      },
+      "Cut and drape": {
+       "score": 2.5,
+       "basis": "RTR fit votes n=180 + written reviews n=40",
+       "evidence": "Fit votes 112 true, 38 large, 30 small (62% true). Two clear faults: 15/40 (38%) too long, dragging at the back (one length only), and 12/40 (30%) bust gaping or too low at the sweetheart neckline, needing tape or pins.",
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/badgley_mischka/lace_cap_sleeve_gown",
+        "https://www.renttherunway.com/product_reviews/BM697"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec + reviews n=40",
+       "evidence": "Back zip (2 borderline tight-zip notes); 0/40 lining issues; no boning stated, which fits the bust gaping.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/BM697"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Rental reviews are single-evening wears; no owner reports of 6+ months found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "RTR written reviews n=40",
+       "evidence": "0/40 defects.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/BM697"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR BM697: 201 reviews, 180 fit votes",
+       "40 written reviews read (ages 20-53)"
+      ],
+      "n": 40,
+      "fit_votes": {
+       "small": 30,
+       "true": 112,
+       "large": 38
+      },
+      "defect_mentions": {
+       "too long": "15/40",
+       "bust gaping or low": "12/40",
+       "heavy or warm": "9/40",
+       "runs large": "5/40",
+       "runs small": "1/40",
+       "defects": "0/40"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Mostly true to size, but the sweetheart bust gapes on smaller busts and the skirt runs long; budget for a hem.",
+      "sleeve_and_length_options": "Cap sleeves only; one long length.",
+      "closure": "Back zip; needs help.",
+      "undergarments": "Sweetheart neckline: a structured strapless bra or tape.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Heavy and warm (9/40).",
+      "alteration": "Plan on a hem (38% too long); lace skirt hems cost more; bust can be taken in by a good tailor.",
+      "packability": "Bulky; garment bag.",
+      "where_to_try": "Rent on RTR; buy at badgleymischka.com and department stores (not verified this pass).",
+      "returns": "Brand site: 14 days, $15 fee unless Checkout+; final sale not returnable.",
+      "caveat": "Looks expensive, but it comes long and gapes at the bust: buy only with a tailor booked."
+     },
+     "sources": [
+      "https://www.renttherunway.com/product_reviews/BM697",
+      "https://www.renttherunway.com/shop/designers/badgley_mischka/lace_cap_sleeve_gown"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 2.92,
+     "evidence_flag": null
+    }
+   ],
+   "brand_quality_note": "Solid, conventional evening wear: polyester crepe and lace, fully lined on the sleeved crepe gown, very few defects (1/40, 0/40). The sleeved crepe column fits most people (74% true, two lengths). The lace A-line looks expensive but has two clear faults: 38% too long and 30% bust gaping. Buy the crepe; tailor the lace.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 5,
+    "insider_score": 5,
+    "fullprice_score": 3,
+    "staying_power": 8,
+    "since_year": 1988,
+    "taste_score": 6,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Large RTR range (43 dresses and gowns; 150-200 reviews on top gowns) and own e-commerce; department-store sell-through not measured (Nordstrom pages served bot shells).",
+      "sources": [
+       "https://www.renttherunway.com/designers/badgley_mischka"
+      ]
+     },
+     "insider": {
+      "note": "Long-standing red-carpet and mother-of-the-bride name; not measured.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Brand site shows $795 full price on a current gown (2026-12-01). Off-price channels: a long-sleeve beaded gown at 50% off ($1,265 to $632.50) at 260 Sample Sale; Outnet listing at 37% off seen in search.",
+      "sources": [
+       "https://www.badgleymischka.com/blazer-mini-dress/",
+       "https://260samplesale.com/products/badgley-mischka-sept-2025-eg4575"
+      ]
+     },
+     "staying_power": {
+      "note": "Founded 1988 (general knowledge, not verified this pass).",
+      "sources": []
+     },
+     "taste": {
+      "note": "Classic and age-appropriate; some beaded pieces lean pageant.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 5.12
+   },
+   "red_team": "All fabric is polyester; 'Imported' with no country. Evidence is rental units, which RTR maintains and presses; personal ownership may differ. The beaded gowns most associated with the house were not scored.",
+   "positive_evidence": [
+    "Puff-sleeve crepe: fully lined, 74% true-to-size votes, two lengths",
+    "0-1/40 defects on both gowns",
+    "Older reviewers present (4 over 50 on the crepe gown)"
+   ],
+   "confidence": "medium",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.16,
+   "piece_spread": 0.47,
+   "pieces_in_brand_mean": [
+    "Black Puff Sleeves Gown (Badgley Mischka; 3/4-sleeve square-neck crepe column)",
+    "Lace Cap Sleeve Gown (Badgley Mischka; embroidered lace A-line, sweetheart neck)"
+   ]
+  },
+  {
+   "brand": "ML Monique Lhuillier",
+   "pieces": [
+    {
+     "name": "Black Lace Tower Gown (ML Monique Lhuillier diffusion line; long-sleeve illusion lace column)",
+     "why_core": "The house's long-sleeve lace column is the sleeved Lhuillier evening shape this buyer would shortlist; this ML version is the most-reviewed sleeved Lhuillier gown on RTR (193 reviews) and comes in two lengths. It is the diffusion line, not the main collection: read it as evidence of the house's pattern-making, not of main-line fabric.",
+     "price_usd": null,
+     "price_source": "Retail price not shown on RTR; this gown is no longer in RTR's current ML list (checked 2026-12-01). Current ML gowns on RTR carry original retail of $445-$795; Nordstrom lists 2 ML pieces ($595 gown; $695 lace dress marked down to $278). https://www.renttherunway.com/designers/ml_monique_lhuillier ; https://www.nordstrom.com/brands/ml-monique-lhuillier--7671",
+     "spec_sheet": {
+      "composition": "100% polyester lace",
+      "lining": "Partially lined (RTR); purple/blue underlay noted by 5 of 40 reviewers; one reviewer called the lining silk (unverified)",
+      "boning": "not stated",
+      "closure": "Hidden back zip with hook and eye",
+      "made_in": "Imported (country not given)",
+      "sleeves": "Long illusion-lace sleeves",
+      "length": "Regular 58 in (5'2\"-5'6\"), Long 61 in (5'7\"-5'11\") shoulder to hem",
+      "sizes": "0-12 and 14W-20W",
+      "mill": null,
+      "disclosure": 1,
+      "sources": [
+       "https://www.renttherunway.com/pdp/items/MNL169"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec + rental reviews (n=40)",
+       "evidence": "Polyester lace, no stretch (4/40 say no give). Reviewers mostly find it substantial and well lined (3-4/40 praise lining), 1/40 itchy sleeves. Lace catches heels and shoes (5/40). Synthetic lace caps it at a mid score.",
+       "sources": [
+        "https://www.renttherunway.com/pdp/items/MNL169",
+        "https://www.renttherunway.com/product_reviews/MNL169"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "RTR fit votes n=126 + 40 reviews",
+       "evidence": "Fit votes: 75 true to size, 35 small, 16 large (60% TTS); runs small more often than large. Bodice fitted at waist and hip, bust roomy (3/40 loose at chest). Sleeves tight for 5/40. Length: 5/40 too long, 3/40 too short, right with 3-3.5 in heels for most. Comfort mostly praised; 3/40 negative.",
+       "sources": [
+        "https://www.renttherunway.com/pdp/items/MNL169",
+        "https://www.renttherunway.com/product_reviews/MNL169"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec + reviews",
+       "evidence": "Back zip with hook and eye; 3/40 found it hard to close and none said they zipped it alone. Partial lining. No boning or seam detail published.",
+       "sources": [
+        "https://www.renttherunway.com/pdp/items/MNL169",
+        "https://www.renttherunway.com/product_reviews/MNL169"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Rental reviews are single-evening wears; no long-term reports. Lace snag risk noted (5/40).",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "RTR reviews n=40",
+       "evidence": "0/40 reported holes, tears or failed seams on a heavily rented gown; snagging from heels is a wear risk rather than a finishing fault.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/MNL169"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR MNL169 fit votes (126 tagged of 193)",
+       "40 written reviews read"
+      ],
+      "n": 40,
+      "fit_votes": {
+       "small": 35,
+       "true": 75,
+       "large": 16
+      },
+      "defect_mentions": {
+       "lace catches heels/snags": "5/40",
+       "zip hard to close": "3/40",
+       "sleeves tight or itchy": "5/40",
+       "too long": "5/40",
+       "too short": "3/40",
+       "holes or tears": "0/40"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Mostly true to size, but when it misses it runs small (35 small vs 16 large votes). No stretch: size for hips and upper arms. Bust has room.",
+      "sleeve_and_length_options": "Long sheer lace sleeves. Two lengths (58 in and 61 in).",
+      "closure": "Back zip with hook and eye: plan on help; 3 of 40 renters struggled to close it.",
+      "undergarments": "RTR suggests a NuBra or no bra (illusion back).",
+      "care": "Dry clean (rental; label care not shown).",
+      "weight_or_warmth": "Warm (2/40), suits winter events.",
+      "alteration": "Lace hem can be shortened along the motif by a specialist; sleeves can be taken in. Letting out not evidenced.",
+      "packability": "Lace with underlay travels better than faille; hang on arrival. Untested.",
+      "where_to_try": "RTR rents ML gowns (24 current styles). The ML line is not sold on moniquelhuillier.com, and Nordstrom showed only 2 ML pieces on 2026-12-01; this is mainly a rent-or-find-on-sale line now.",
+      "returns": "Not sold new at the brand site; RTR rental.",
+      "caveat": "Pretty and sleeved, but this is the polyester diffusion line, and the lace hem catches stiletto heels."
+     },
+     "sources": [
+      "https://www.renttherunway.com/pdp/items/MNL169",
+      "https://www.renttherunway.com/product_reviews/MNL169"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 3.25,
+     "evidence_flag": null,
+     "reused_from": "research_v3/dresses_evening_add.json (Monique Lhuillier entry)"
+    },
+    {
+     "name": "Silver Mikado Gown (ML Monique Lhuillier; strapless boned ball gown with pockets)",
+     "why_core": "The structured mikado ball skirt with a boned bodice and pockets is the Lhuillier signature in its most-rented form (122 reviews). Strapless, so a poor match for this buyer without a wrap; included because it shows how the house builds structure.",
+     "price_usd": null,
+     "price_source": "Retail price not shown on RTR; this gown is no longer in RTR's current ML list (checked 2026-12-01). Current ML gowns on RTR carry original retail of $445-$795; Nordstrom lists 2 ML pieces ($595 gown; $695 lace dress marked down to $278). https://www.renttherunway.com/designers/ml_monique_lhuillier ; https://www.nordstrom.com/brands/ml-monique-lhuillier--7671",
+     "spec_sheet": {
+      "composition": "100% polyester (RTR lists it as printed faille, 100% polyester)",
+      "lining": "Fully lined (RTR)",
+      "boning": "Boned bodice (RTR)",
+      "closure": "Hidden back zip with hook and eye (RTR)",
+      "made_in": null,
+      "sleeves": "Strapless",
+      "length": "Floor: Petite 56 in, Regular 58 in, Long 61 in",
+      "mill": null,
+      "disclosure": 1,
+      "sources": [
+       "https://www.renttherunway.com/pdp/items/MNL121",
+       "https://www.renttherunway.com/product_reviews/MNL121"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec + rental reviews (n=40); synthetic cap 3",
+       "evidence": "RTR lists 100% polyester, so capped at 3 (the earlier pass scored 3.5 without the fibre). About 8/40 comment on fabric, mostly positive; 2/40 call it heavy.",
+       "sources": [
+        "https://www.renttherunway.com/pdp/items/MNL121",
+        "https://www.renttherunway.com/product_reviews/MNL121"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.0,
+       "basis": "RTR fit votes n=66 + 40 reviews",
+       "evidence": "42 TTS, 22 small, 2 large (64% TTS). Bodice snug or tight in ~17/40; ~7/40 pinching or soreness by the end of the night; ~11/40 advise sizing up. Length too long for ~8/40.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/MNL121"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "reviews",
+       "evidence": "Boned corset holds the strapless bodice up (praised repeatedly); hidden pockets (~13/40). Zip hard past seams for 5/40. One lining rip at pocket and slit (1/40).",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/MNL121"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Single-evening rentals only.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "RTR reviews n=40",
+       "evidence": "2/40 defects (one lining rip, one unit too damaged to ship and replaced): about 5% on a heavily rented gown.",
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/MNL121"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "RTR MNL121 (122 reviews; 66 fit-tagged)",
+       "40 written reviews read"
+      ],
+      "n": 40,
+      "fit_votes": {
+       "small": 22,
+       "true": 42,
+       "large": 2
+      },
+      "defect_mentions": {
+       "bodice tight": "~17/40",
+       "discomfort over a long evening": "~7/40",
+       "zip difficulty": "5/40",
+       "too long": "~8/40",
+       "lining rip": "1/40"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Runs small in the bodice: size up for ribcage and bust. Boning can dig in when seated.",
+      "sleeve_and_length_options": "Strapless only; regular and long lengths.",
+      "closure": "Back zip; 5 of 40 found it hard; needs a second pair of hands.",
+      "undergarments": "None needed for most (corset); low back on some.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Heavy, warm skirt.",
+      "alteration": "Corset bodice alterations are specialist work; hem of a full mikado skirt is costly.",
+      "packability": "Poor: full structured skirt needs a garment bag and space.",
+      "where_to_try": "RTR rents ML gowns (24 current styles). The ML line is not sold on moniquelhuillier.com, and Nordstrom showed only 2 ML pieces on 2026-12-01; this is mainly a rent-or-find-on-sale line now.",
+      "returns": "Not sold new at the brand site; RTR rental. Nordstrom returns not checked.",
+      "caveat": "A structured ball gown that photographs beautifully but squeezes at the ribs; no sleeves."
+     },
+     "sources": [
+      "https://www.renttherunway.com/pdp/items/MNL121",
+      "https://www.renttherunway.com/product_reviews/MNL121"
+     ],
+     "evidenced_weight_pct": 90,
+     "quality_score_0_5": 3.22,
+     "evidence_flag": null,
+     "reused_from": "research_v3/dresses_evening_add.json (Monique Lhuillier entry)"
+    }
+   ],
+   "brand_quality_note": "Diffusion line of Monique Lhuillier, scored separately from the main collection. Rental evidence (193 and 122 reviews) shows good pattern-making and few defects (0/40, 2/40), but polyester fabrics (both capped at 3) and bodices that run small rather than large. The line is shrinking at retail: not on the brand site, 2 pieces at Nordstrom.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 3,
+    "insider_score": 4,
+    "fullprice_score": 2,
+    "staying_power": 4,
+    "since_year": null,
+    "taste_score": 7,
+    "evidence": {
+     "resale": {
+      "note": "Not gathered.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Not sold on moniquelhuillier.com (2026-12-01); Nordstrom brand page lists 2 pieces, both 'only a few left'; 24 styles on RTR, where the line is heavily rented.",
+      "sources": [
+       "https://www.moniquelhuillier.com/collections/ml-monique-lhuillier",
+       "https://www.nordstrom.com/brands/ml-monique-lhuillier--7671",
+       "https://www.renttherunway.com/designers/ml_monique_lhuillier"
+      ]
+     },
+     "insider": {
+      "note": "Borrows the main house's reputation; diffusion line itself not covered by editors in this pass.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Checked 2026-12-01 (Cyber Monday): 1 of 2 Nordstrom pieces at 60% off ($695 to $278); RTR clearance sales noted in the earlier pass.",
+      "sources": [
+       "https://www.nordstrom.com/brands/ml-monique-lhuillier--7671",
+       "https://www.renttherunway.com/product_reviews/MNL122"
+      ]
+     },
+     "staying_power": {
+      "note": "Launch year not verified; the two scored gowns are no longer in RTR's current list.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Romantic, no logos; open backs and strapless shapes dominate.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "tackiness_penalty": 0,
+    "components_missing": [
+     "resale_score"
+    ],
+    "score_v3": null,
+    "score_v3_excl_missing_renormalized": 3.69
+   },
+   "red_team": "The two scored gowns appear discontinued at RTR, and retail prices could not be found; current ML gowns rent at $445-$795 original retail. RTR reviewers skew 25-50. Treat this as a rental brand: buying new is hard.",
+   "positive_evidence": [
+    "Lace Tower: sleeved, two lengths, 0/40 defects",
+    "Mikado: boned bodice that stays up; pockets"
+   ],
+   "confidence": "medium",
+   "status": "ranked",
+   "brand_quality_score_0_5": 3.24,
+   "piece_spread": 0.03,
+   "pieces_in_brand_mean": [
+    "Black Lace Tower Gown (ML Monique Lhuillier diffusion line; long-sleeve illusion lace column)",
+    "Silver Mikado Gown (ML Monique Lhuillier; strapless boned ball gown with pockets)"
+   ]
+  }
+ ]
+}

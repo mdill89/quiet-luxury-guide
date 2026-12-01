@@ -1,0 +1,1970 @@
+{
+ "category": "cashmere_knit",
+ "checked_date": "2026-11-30",
+ "brands": [
+  {
+   "brand": "Loro Piana",
+   "line": "Loro Piana women's knitwear (Baby Cashmere)",
+   "reference_item": "Parksville Crewneck, Baby Cashmere (FAM9054)",
+   "item_type": "crewneck",
+   "price_usd": 2250,
+   "price_source": "https://us.loropiana.com/en/woman/knitwear/parksville-crewneck-FAM9054_100B.html",
+   "price_note": "Full retail, us.loropiana.com, checked 2026-11-30.",
+   "made_in": "Italy",
+   "maker": "Loro Piana (vertically integrated; fiber sourced in Mongolia)",
+   "specs": "100% baby cashmere; regular fit, wide crewneck, set-in sleeves, ribbed collar/cuffs/hem; gauge and ply not stated",
+   "spec_sheet": {
+    "composition": "100% baby cashmere",
+    "recycled_share": "0% (none stated)",
+    "fiber_detail": "Baby cashmere from undercoat of young Capra hircus (brand page); ~13.5 micron cited for LP baby cashmere by Gentleman's Gazette (secondary, not item-specific); staple not stated",
+    "mill": "Loro Piana in-house supply chain (brand is a fiber/yarn house); spinner for this item not named on page",
+    "weight_spec": "unknown (gauge and ply not stated)",
+    "made_in": "Italy (brand page)",
+    "construction": "Set-in sleeves; ribbed trims; Gentleman's Gazette says LP knit panels are knit separately and assembled with flat seams",
+    "disclosure": 3,
+    "sources": [
+     "https://us.loropiana.com/en/woman/knitwear/parksville-crewneck-FAM9054_100B.html",
+     "https://www.gentlemansgazette.com/loro-piana-cashmere-review/",
+     "https://lr.in.psf.lt/r/malefashionadvice/comments/15foro7/i_spent_2615_on_cashmere_sweaters_and_here_is"
+    ]
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 5,
+     "evidence": "Page states 100% baby cashmere from young goats' undercoat; GG reports LP baby cashmere around 13.5 micron with Mongolian sourcing under LP's own supply chain. A Reddit comparison also cites 13.5 micron baby cashmere and notes fewer flyaways than Quince/Naadam, though similar softness.",
+     "sources": [
+      "https://us.loropiana.com/en/woman/knitwear/parksville-crewneck-FAM9054_100B.html",
+      "https://www.gentlemansgazette.com/loro-piana-cashmere-review/",
+      "https://lr.in.psf.lt/r/malefashionadvice/comments/15foro7/i_spent_2615_on_cashmere_sweaters_and_here_is"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 4,
+     "evidence": "GG describes panels knit separately then joined with smooth seams and dense multi-ply ribbing. Ply and gauge of this item not stated, so not a 5.",
+     "sources": [
+      "https://www.gentlemansgazette.com/loro-piana-cashmere-review/",
+      "https://us.loropiana.com/en/woman/knitwear/parksville-crewneck-FAM9054_100B.html"
+     ],
+     "basis": "proxy",
+     "proxy": "specialist construction review (Gentleman's Gazette) describing panel knitting, flat seams and multi-ply ribbing; item ply/gauge unpublished"
+    },
+    "Durability": {
+     "score": 4,
+     "evidence": "GG author finds LP pure cashmere pills less than cheaper alternatives though friction areas still pill; a reader reports rollnecks keeping shape with little pilling.",
+     "sources": [
+      "https://www.gentlemansgazette.com/loro-piana-cashmere-review/",
+      "https://lr.in.psf.lt/r/malefashionadvice/comments/15foro7/i_spent_2615_on_cashmere_sweaters_and_here_is"
+     ],
+     "basis": "anecdotal"
+    },
+    "Finishing and consistency": {
+     "score": 4,
+     "evidence": "GG praises seam finishing but notes buttonholes are not as neat as handmade; no QC complaint pattern found.",
+     "sources": [
+      "https://www.gentlemansgazette.com/loro-piana-cashmere-review/"
+     ],
+     "basis": "anecdotal"
+    }
+   },
+   "red_team": "No made-in ambiguity on page. GG notes older LP cashmere felt less soft than current pieces, suggesting finishing has shifted toward softness; no evidence of outsourced knitting found. Page asks owners not to wear two days running and to hand wash with LP soap, implying a delicate baby-cashmere hand.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Highest disclosure of grade among luxury brands (baby cashmere). Ply/gauge still undisclosed. Durability evidence is from one specialist review plus reader comments.",
+   "review_sample": {
+    "sources": [
+     "Gentleman's Gazette (specialist, recorded as expert review)",
+     "Reddit r/malefashionadvice comparison post and comments"
+    ],
+    "n": 2,
+    "defect_mentions": {
+     "pilling": 1,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Owner sample is tiny (2 owners, no stated durations of 6+ months). GG notes friction-area pilling. No retailer reviews exist for LP knit (brand and NAP do not host reviews); resale condition notes not reachable (The RealReal fetch blocked). Durability and finishing are anecdotal."
+   },
+   "status": "verified",
+   "quality_provisional_10": 8.7,
+   "calibration_check": {
+    "date": "2026-11-30",
+    "fiber_score": 5,
+    "quality_provisional_10": 8.7,
+    "contemporary_brands_scoring_higher": [],
+    "outcome": "Pass. Fiber 5 (>= 4.5) and overall provisional quality is the highest in the set; no contemporary brand scores above it. No re-check trigger."
+   }
+  },
+  {
+   "brand": "Brunello Cucinelli",
+   "line": "Brunello Cucinelli women's knitwear",
+   "reference_item": "Cashmere sweater, crewneck (Mytheresa P01186849)",
+   "item_type": "crewneck",
+   "price_usd": 1450,
+   "price_source": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-cashmere-sweater-beige-p01186849",
+   "price_note": "Mytheresa US full (original) price; brand US site price not retrieved.",
+   "made_in": "Italy",
+   "maker": "Cariaggi Lanificio yarn (per secondary source; Cucinelli holds a stake), knitting unknown",
+   "specs": "100% cashmere; crew neck, ribbed cuffs and hem; straight fit to hip; gauge/ply not stated",
+   "spec_sheet": {
+    "composition": "100% cashmere",
+    "recycled_share": "0% (none stated)",
+    "fiber_detail": "Grade/micron not stated for item. Secondary source says Cariaggi supplies BC with long (about 38-40mm) uniform Mongolian-border fiber.",
+    "mill": "Cariaggi Lanificio (secondary source, not on product page)",
+    "weight_spec": "unknown",
+    "made_in": "Italy (Mytheresa)",
+    "construction": "Ribbed cuffs and hem; linking method not stated",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/brunello-cucinelli-cashmere-sweater-beige-p01186849",
+     "https://pamperherself.substack.com/p/cariaggi-cashemre-yarn-brunello-cucinellis"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: grade undisclosed -> max 3.5",
+    "Fiber grade undisclosed cap lifted: micron disclosed at brand level (wave 4 check)"
+   ],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 4.5,
+     "basis": "spec",
+     "evidence": "Brand cashmere page states about 15 micron fiber from China and Mongolia; FashionUnited (2022) and Business of Fashion (2023) report Cucinelli co-owns top-tier spinner Cariaggi, its longtime cashmere supplier. Not 5: no confirmation that Cariaggi spun the reference item.",
+     "sources": [
+      "https://www.brunellocucinelli.com/en/company/cashmere.html",
+      "https://fashionunited.com/executive/report/brunello-cucinelli-buys-43-percent-stake-in-cashmere-supplier-cariaggi-lanificio/2022031646541",
+      "https://www.businessoffashion.com/news/luxury/chanel-and-brunello-cucinelli-to-take-stake-in-italian-yarn-manufacturer/",
+      "https://www.cariaggi.it/en/fibres/cashmere/"
+     ]
+    },
+    "Yarn and knit": {
+     "score": 4,
+     "evidence": "Proxy read of the Mytheresa flat product photo: set-in sleeves with fashioning marks visible running alongside the armhole seams (shaped, fully fashioned panels), crew rib attached cleanly with no visible overlock bulk, smooth fine-gauge jersey (visually about 12gg or finer). Retailer describes the fabric as stretchy. Ply and linking method cannot be confirmed from photos, so not a 5.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/brunello-cucinelli-cashmere-sweater-beige-p01186849"
+     ],
+     "basis": "proxy",
+     "proxy": "close-up product photo (Mytheresa P01186849) read for fashioning marks, neck attachment and gauge"
+    },
+    "Durability": {
+     "score": 3.5,
+     "evidence": "Thin: a 2014 blogger who owns one BC sweater says the thin pieces pill less than cheaper cashmere; no long-term timeline. Secondary source claims Cariaggi yarn tests well for anti-pilling (lab claim).",
+     "sources": [
+      "https://www.featherfactor.com/2014/11/on-cashmere.html",
+      "https://pamperherself.substack.com/p/cariaggi-cashemre-yarn-brunello-cucinellis"
+     ],
+     "basis": "anecdotal"
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports gathered.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "Secondary source reports Chanel bought into Cariaggi in 2023; no evidence of BC switching suppliers. No made-in ambiguity found. Price-without-spec-change not assessed. Reddit commenter argues the BC premium is for brand and styling rather than fabric.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Reputation for top Italian yarn rests on Cariaggi relationship; BC discloses almost nothing on spec, so under v2 it is capped and excluded for missing knit evidence.",
+   "review_sample": {
+    "sources": [
+     "featherfactor.com blogger (2014)",
+     "Reddit comment on BC premium (no wear data)",
+     "PurseForum and Styleforum threads checked: no BC wear reports found"
+    ],
+    "n": 1,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "One owner report (thin BC pieces pill less than cheaper cashmere, no duration). Mytheresa, Saks and the brand do not expose reviews; The RealReal blocked. Durability kept at 3.5 as anecdotal; Finishing left null."
+   },
+   "v2_enrichment_log": [
+    "Yarn and knit scored 4 from photo proxy; status moves from insufficient_evidence to verified; confidence low -> medium (proxy cap)."
+   ],
+   "status": "verified",
+   "quality_provisional_10": 7.29,
+   "calibration_check": {
+    "date": "2026-11-30",
+    "fiber_score": 3.5,
+    "quality_provisional_10": 7.29,
+    "contemporary_brands_scoring_higher": [
+     "Lisa Yang (8.17)"
+    ],
+    "outcome": "Triggered on both tests (Fiber 3.5 < 4.5; overall below at least one contemporary brand). Re-checked: Mytheresa, Saks search and secondary sources still give no grade or micron, and the Cariaggi link is secondary-source only, so the grade-undisclosed gate (max 3.5) is correctly applied; anchor before gate is about 4.5. Yarn and knit now 4 from photo proxy, in line with Loro Piana's 4. The gap to Lisa Yang is a re-weighting artifact: Lisa Yang is scored on only Fiber (4.5, brand-disclosed 14 micron/36mm, unverified) and Yarn and knit, with no durability or finishing data. Evidence holds; scores kept, not adjusted toward the presumption. If BC published grade or the Cariaggi supply were documented at item level, Fiber would move to about 4.5 and BC would rank second behind Loro Piana.",
+    "wave4": "Fiber raised 3.5 -> 4.5 on primary micron disclosure and Cariaggi ownership; passes benchmark."
+   }
+  },
+  {
+   "brand": "Barrie",
+   "line": "Barrie (Chanel-owned Hawick knitter) main line",
+   "reference_item": "Iconic oversized cashmere jumper (round neck, C159395753)",
+   "item_type": "crewneck (oversized)",
+   "price_usd": 1307,
+   "price_source": "https://www.barrie.com/en/products/round-neck-cashmere-jumper-briar-rose-pink-c159395753",
+   "price_note": "Listed EUR 1,200 incl. taxes on barrie.com; converted at ECB 1 EUR = 1.0894 USD (30 Nov 2026, https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html). No US price page found.",
+   "made_in": "Scotland (Scottish Borders)",
+   "maker": "Barrie (Hawick, Scotland; Chanel-owned); yarn spun and dyed by Todd & Duncan per brand",
+   "specs": "100% cashmere; oversized round neck, draped back, side slits, ribbed trims; gauge/ply not stated",
+   "spec_sheet": {
+    "composition": "100% cashmere",
+    "recycled_share": "0% (none stated)",
+    "fiber_detail": "Retailer collab copy says Scottish cashmere; grade/micron/staple not stated",
+    "mill": "Todd & Duncan (spinning and dyeing, per Barrie's House of Barrie page; brand-level, not item-level); knitted and hand-assembled by Barrie in Hawick",
+    "weight_spec": "unknown",
+    "made_in": "Scotland (brand page)",
+    "construction": "Ribbed trims; brand states vintage Bentley Cotton frames run alongside Shima Seiki machines, with hand remeshing (linking) and all assembly done by hand, plus three QC checks (brand-level claim)",
+    "disclosure": 3,
+    "sources": [
+     "https://www.barrie.com/en/products/round-neck-cashmere-jumper-briar-rose-pink-c159395753",
+     "https://www.mackintosh.com/products/barrie-cashmere-round-neck-jumper-navy-black-w",
+     "https://www.barrie.com/en/pages/house-of-barrie"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: grade undisclosed -> max 3.5"
+   ],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 3.5,
+     "evidence": "100% cashmere knitted in Scotland; brand page says yarn is spun and dyed by Todd & Duncan (a rubric top-tier spinner, anchor about 4.5), but no grade or micron disclosed, so the 3.5 gate still applies.",
+     "sources": [
+      "https://www.barrie.com/en/products/round-neck-cashmere-jumper-briar-rose-pink-c159395753",
+      "https://www.mackintosh.com/products/barrie-cashmere-round-neck-jumper-navy-black-w",
+      "https://www.barrie.com/en/pages/house-of-barrie"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 4,
+     "evidence": "Brand-level construction claims: Cotton's patent frames (a fully fashioned technology) alongside Shima Seiki machines, hand remeshing and fully hand assembly. Not confirmed for this oversized style, and ply/gauge are unpublished, so 4 rather than 5.",
+     "sources": [
+      "https://www.barrie.com/en/products/round-neck-cashmere-jumper-briar-rose-pink-c159395753",
+      "https://www.barrie.com/en/pages/house-of-barrie"
+     ],
+     "basis": "proxy",
+     "proxy": "brand-level production description (not item spec); shared-supply-chain flag for Todd & Duncan yarn"
+    },
+    "Durability": {
+     "score": 2.5,
+     "evidence": "Only wear evidence is a Die Workwear owner report of a Barrie sweater stretching after a few wears (older, pre-current collection). Thin evidence.",
+     "sources": [
+      "https://dieworkwear.com/?p=940"
+     ],
+     "basis": "anecdotal"
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports gathered.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "Barrie nearly failed and was bought by Chanel in 2012 (Die Workwear, Derek Guy). One owner report of stretching. Made in Scotland stated; no relabel evidence.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Barrie's own plain crewneck is scarce; most styles are logo/motif or oversized. Scottish knitting heritage does not show up as disclosed specs.",
+   "review_sample": {
+    "sources": [
+     "Die Workwear owner report",
+     "PurseForum 'recommendations for high quality cashmere' thread"
+    ],
+    "n": 3,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 1,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "One older owner report of stretching after a few wears; two PurseForum posters praise Barrie quality without wear detail. No retailer reviews found."
+   },
+   "v2_enrichment_log": [
+    "Spec change: mill was 'unknown spinner'; brand House of Barrie page names Todd & Duncan for spinning and dyeing (brand-level). Disclosure 2 -> 3. Fiber score unchanged (grade gate).",
+    "Yarn and knit scored 4 from brand-level construction proxy; status -> verified; confidence low -> medium."
+   ],
+   "status": "verified",
+   "quality_provisional_10": 6.71
+  },
+  {
+   "brand": "The Row",
+   "line": "The Row women's knitwear",
+   "reference_item": "Noler cashmere sweater (crewneck)",
+   "item_type": "crewneck",
+   "price_usd": 1700,
+   "price_source": "https://www.mytheresa.com/us/en/women/the-row-noler-cashmere-sweater-brown-p01149641",
+   "price_note": "Mytheresa US original price $1,700 (on sale at $850 when checked); brand site not retrieved.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "100% cashmere; relaxed crewneck, ribbed trims; gauge/ply not stated",
+   "spec_sheet": {
+    "composition": "100% cashmere",
+    "recycled_share": "0% (none stated)",
+    "fiber_detail": "not stated",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "Italy (Mytheresa)",
+    "construction": "Ribbed trims; linking not stated",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/the-row-noler-cashmere-sweater-brown-p01149641",
+     "https://elaine-nitta-7obm.squarespace.com/blog/2021/11/23/the-row-review-cashmere-sweater"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: grade undisclosed -> max 3.5"
+   ],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 3,
+     "evidence": "100% cashmere of unspecified origin, grade and spinner.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/the-row-noler-cashmere-sweater-brown-p01149641"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 3,
+     "evidence": "Retailer copy calls the Noler lightweight, stretchy, dropped-shoulder. An owner who compared Row pieces found the regular Row crewnecks about as thick as Quince's Luxe Baby line (only a flutter-sleeve style was thicker). A knitwear blogger says she has not been impressed by The Row's basic 7gg and 12gg sweaters. Ply and linking unknown.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/the-row-noler-cashmere-sweater-brown-p01149641",
+      "https://elaine-nitta-7obm.squarespace.com/blog/2021/11/23/the-row-review-cashmere-sweater",
+      "https://thefoundjournal.substack.com/p/sweaters/comments"
+     ],
+     "basis": "proxy",
+     "proxy": "retailer weight descriptor plus owner thickness comparison"
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "No wear reports found.",
+     "sources": [],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports gathered.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "The Row's best-known knit, the Sibem, is 65% wool / 35% cashmere at about $890 (La Garconne), i.e. the signature 'cashmere' knit is majority wool. No made-in ambiguity found for Noler.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Price driven by design and brand; zero fiber disclosure. Sibem is not 100% cashmere and would trip the max-3 gate. One owner of a secondhand The Row cashmere top (different style) found it thicker than her other cashmere; no wear duration given, so not scored.",
+   "review_sample": {
+    "sources": [
+     "owner blog (Elaine Nitta, secondhand Row pieces)",
+     "The Found Journal substack comments"
+    ],
+    "n": 3,
+    "defect_mentions": {
+     "pilling": 1,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "The one pilling report (pilled within hours) is on the Ophelia, a wool-cashmere sibling, not the 100% cashmere Noler. No long-term reports. Durability left null."
+   },
+   "v2_enrichment_log": [
+    "Yarn and knit scored 3 from retailer descriptor plus owner thickness comparison; status -> verified; confidence low -> medium."
+   ],
+   "status": "verified",
+   "quality_provisional_10": 6.0
+  },
+  {
+   "brand": "Gabriela Hearst",
+   "line": "Gabriela Hearst main line knitwear",
+   "reference_item": "Lawrence Knit Sweater in Ivory Welfat Cashmere",
+   "item_type": "crewneck (hand-knit, chunky)",
+   "price_usd": 2550,
+   "price_source": "https://www.gabrielahearst.com/products/lawrence-ivr-aw22",
+   "price_note": "Full retail, gabrielahearst.com.",
+   "made_in": "Uruguay (hand-knit by Manos del Uruguay); yarn dyed and finished in Italy",
+   "maker": "Manos del Uruguay cooperative (hand knitting); spinner unknown",
+   "specs": "100% 'Welfat' cashmere; lofty yarn; relaxed crew; hand-knit; gauge not stated (chunky, not 12gg)",
+   "spec_sheet": {
+    "composition": "100% cashmere",
+    "recycled_share": "not stated (no recycled content listed)",
+    "fiber_detail": "Cashmere from Mongolia/China per page; 'Welfat' not defined; micron/staple not stated",
+    "mill": "unknown spinner; dyed and finished in Italy; knit by Manos del Uruguay",
+    "weight_spec": "unknown (hand-knit chunky)",
+    "made_in": "Uruguay (brand page)",
+    "construction": "Hand-knit pullover; seaming method not stated",
+    "disclosure": 2,
+    "sources": [
+     "https://www.gabrielahearst.com/products/lawrence-ivr-aw22"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: grade undisclosed -> max 3.5"
+   ],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 3.5,
+     "evidence": "Mongolian/Chinese cashmere processed in Italy; grade and spinner undisclosed, so capped.",
+     "sources": [
+      "https://www.gabrielahearst.com/products/lawrence-ivr-aw22"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 3.5,
+     "evidence": "Brand page states the Lawrence is hand-knit (Manos del Uruguay). Hand knitting shapes each piece to form (no cut-and-sew) and pieces are hand-seamed; yarn is lofty and chunky. Density for gauge, ply and seam type not published. Reference mismatch: chunky hand knit, not a 12gg crew.",
+     "sources": [
+      "https://www.gabrielahearst.com/products/lawrence-ivr-aw22"
+     ],
+     "basis": "proxy",
+     "proxy": "brand construction statement (hand-knit) used as a fully fashioned proxy"
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "No wear reports found.",
+     "sources": [],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports gathered.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "Reference mismatch: GH's core cashmere is a chunky hand knit, not a mid-gauge crew. 'Welfat' is a marketing name with no definition on page. Uruguay made-in plus Italian finishing is clearly disclosed.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Price reflects hand labor more than fiber grade. Origin transparency on labor is good; fiber spec is not.",
+   "review_sample": {
+    "sources": [
+     "PurseForum, Reddit-via-search, retailer pages checked"
+    ],
+    "n": 0,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No owner wear reports found for GH cashmere knits."
+   },
+   "v2_enrichment_log": [
+    "Yarn and knit scored 3.5 from brand hand-knit statement; status -> verified; confidence stays low (single source, reference mismatch)."
+   ],
+   "status": "verified",
+   "quality_provisional_10": 7.0
+  },
+  {
+   "brand": "Khaite",
+   "line": "Khaite main line knitwear",
+   "reference_item": "Mae cashmere sweater",
+   "item_type": "crewneck",
+   "price_usd": 1580,
+   "price_source": "https://www.net-a-porter.com/en-us/shop/product/khaite/clothing/round-neck/mae-cashmere-sweater/46376663162956126",
+   "price_note": "Net-a-Porter US price; brand site fetch failed.",
+   "made_in": "UK (Mytheresa label info)",
+   "maker": "unknown UK knitter; yarn spun in northern Italy (spinner unnamed)",
+   "specs": "100% cashmere; fiber from northern China/Mongolia, spun in northern Italy; thick ribbed trims; relaxed fit; gauge/ply not stated",
+   "spec_sheet": {
+    "composition": "100% cashmere (Mytheresa); NAP lists 'cashmere' without percentage",
+    "recycled_share": "0% (none stated)",
+    "fiber_detail": "Northern China/Mongolia origin; grade/micron not stated",
+    "mill": "Spun in northern Italy, spinner unnamed (NAP)",
+    "weight_spec": "unknown",
+    "made_in": "UK (Mytheresa); NAP does not state",
+    "construction": "Thick ribbed trims; linking not stated",
+    "disclosure": 2,
+    "sources": [
+     "https://www.net-a-porter.com/en-us/shop/product/khaite/clothing/round-neck/mae-cashmere-sweater/46376663162956126",
+     "https://www.mytheresa.com/us/en/women/khaite-mae-cashmere-sweater-white-p00819637"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: grade undisclosed -> max 3.5"
+   ],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 3.5,
+     "evidence": "Origin and Italian spinning disclosed, grade and spinner not; capped at 3.5.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/khaite/clothing/round-neck/mae-cashmere-sweater/46376663162956126",
+      "https://www.mytheresa.com/us/en/women/khaite-mae-cashmere-sweater-white-p00819637"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 3.5,
+     "evidence": "Proxy read of the Net-a-Porter flat photo: raglan-style shoulder lines with visible fashioning, a visibly heavier mid-to-low gauge knit (around 7gg by eye) and deep, dense ribbed trims. NAP says the yarn is spun in northern Italy. Ply and linking not published; khaite.com gives no gauge.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/khaite/clothing/round-neck/mae-cashmere-sweater/46376663162956126",
+      "https://khaite.com/collections/knitwear/products/mae-sweater-in-black"
+     ],
+     "basis": "proxy",
+     "proxy": "close-up product photo (Net-a-Porter) read for shaping, gauge and rib density; retailer yarn-origin note"
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "No wear reports found in budget.",
+     "sources": [],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports gathered.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "Secondary source says Khaite outsources knitting to UK or Mongolia factories depending on style; check label per style.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "UK knitting with Italian-spun yarn is a credible supply chain, but undisclosed beyond that.",
+   "review_sample": {
+    "sources": [
+     "The Found Journal comments",
+     "Net-a-Porter, khaite.com (no reviews hosted)"
+    ],
+    "n": 0,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Only a question about Khaite quality found, no wear reports. Mytheresa notes the Mae fits large."
+   },
+   "v2_enrichment_log": [
+    "Yarn and knit scored 3.5 from photo proxy; status -> verified; confidence low -> medium."
+   ],
+   "status": "verified",
+   "quality_provisional_10": 7.0
+  },
+  {
+   "brand": "Max Mara",
+   "line": "Max Mara (main line, not Weekend or 'S')",
+   "reference_item": "Cinema cashmere sweater (crewneck)",
+   "item_type": "crewneck",
+   "price_usd": 1120,
+   "price_source": "https://www.mytheresa.com/us/en/women/max-mara-cinema-cashmere-sweater-beige-p01090301",
+   "price_note": "Mytheresa US original (full) price $1,120 for the Cinema reference item, checked 2026-11-30 (currently 20% off at $896). Brand US site blocks automated access, so retailer price used; flag. Supersedes the Meana turtleneck proxy noted in v2.",
+   "made_in": "China (Mytheresa)",
+   "maker": "unknown",
+   "specs": "100% cashmere; crewneck; knit cuffs and hem; gauge/ply not stated",
+   "spec_sheet": {
+    "composition": "100% cashmere",
+    "recycled_share": "0% (none stated)",
+    "fiber_detail": "not stated",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "China (Mytheresa)",
+    "construction": "Knit cuffs/hem; linking not stated",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/max-mara-cinema-cashmere-sweater-beige-p01090301",
+     "https://www.mytheresa.com/us/en/women/max-mara-meana-cashmere-sweater-white-p01090276"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: grade undisclosed -> max 3.5"
+   ],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 3,
+     "evidence": "100% cashmere, unspecified grade and spinner.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/max-mara-cinema-cashmere-sweater-beige-p01090301"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 3.5,
+     "evidence": "Proxy read of the Mytheresa flat photo: dropped-shoulder body in a visibly substantial mid gauge (heavier than the BC crew), clear wale definition, small fashioning marks where the neck meets the shoulders and a clean, linked-looking join under the neck rib. Retailer calls it soft and stretchy. Ply unknown.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/max-mara-cinema-cashmere-sweater-beige-p01090301"
+     ],
+     "basis": "proxy",
+     "proxy": "close-up product photo (Mytheresa P01090301)"
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "No wear reports found.",
+     "sources": [],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports gathered.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "Main-line Max Mara cashmere crewneck labeled made in China, unlike the brand's Italian-made coats. Many Max Mara knits on the US site are wool-cashmere blends. Meana turtleneck (Mytheresa US, $935) also labeled made in China.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Max Mara's strength is coats; knitwear is a weaker, less disclosed category.",
+   "review_sample": {
+    "sources": [
+     "search for Max Mara knit wear reports; Mytheresa (no reviews)"
+    ],
+    "n": 0,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No owner wear reports found for Max Mara cashmere knits."
+   },
+   "v2_enrichment_log": [
+    "Price added ($1,120 Mytheresa US original). Made in China reconfirmed on Mytheresa 2026-11-30. Yarn and knit 3.5 from photo proxy; status -> verified; confidence stays low (single retailer source)."
+   ],
+   "status": "verified",
+   "quality_provisional_10": 6.42
+  },
+  {
+   "brand": "Johnstons of Elgin",
+   "line": "Johnstons of Elgin Classic (Lunan)",
+   "reference_item": "Lunan Classic Cashmere Crew Jumper",
+   "item_type": "crewneck",
+   "price_usd": 850,
+   "price_source": "https://johnstonsofelgin.com/en-us/products/lunan-classic-rose-pink-cashmere-crew-jumper",
+   "price_note": "Full retail, johnstonsofelgin.com US storefront.",
+   "made_in": "Scotland (Hawick mill)",
+   "maker": "Johnstons of Elgin (Elgin/Hawick mills)",
+   "specs": "100% cashmere, 2-ply woollen-spun, knitted in Hawick; classic line pieces described as hand-linked; gauge not stated",
+   "spec_sheet": {
+    "composition": "100% cashmere",
+    "recycled_share": "0% (none stated)",
+    "fiber_detail": "Woollen-spun cashmere; micron/staple/origin not stated",
+    "mill": "Johnstons of Elgin (knitted in own Hawick mill; page does not state where yarn is spun; one secondary source says it also buys Cariaggi yarn)",
+    "weight_spec": "2-ply; gauge unknown",
+    "made_in": "Scotland (brand page)",
+    "construction": "Ribbed crew, hem, cuffs; men's Classic crew page says traditionally hand-linked",
+    "disclosure": 2,
+    "sources": [
+     "https://johnstonsofelgin.com/en-us/products/lunan-classic-rose-pink-cashmere-crew-jumper",
+     "https://johnstonsofelgin.com/products/rory-red-classic-cashmere-crew-jumper",
+     "https://pamperherself.substack.com/p/cariaggi-cashemre-yarn-brunello-cucinellis"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: grade undisclosed -> max 3.5"
+   ],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 3.5,
+     "evidence": "100% woollen-spun cashmere from a vertically integrated Scottish mill (rubric's named in-house tier) but grade/micron not disclosed, so capped.",
+     "sources": [
+      "https://johnstonsofelgin.com/en-us/products/lunan-classic-rose-pink-cashmere-crew-jumper",
+      "https://pamperherself.substack.com/p/cariaggi-cashemre-yarn-brunello-cucinellis"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 4,
+     "evidence": "2-ply woollen-spun, Hawick-knitted, Classic line hand-linked; gauge/density not stated.",
+     "sources": [
+      "https://johnstonsofelgin.com/en-us/products/lunan-classic-rose-pink-cashmere-crew-jumper",
+      "https://johnstonsofelgin.com/products/rory-red-classic-cashmere-crew-jumper"
+     ],
+     "basis": "spec"
+    },
+    "Durability": {
+     "score": 3,
+     "evidence": "Mixed: Trustpilot has several praising long wear and about four complaints of pilling or baggy cuffs; Die Workwear's secondhand Johnstons pilled easily.",
+     "sources": [
+      "https://ca.trustpilot.com/review/johnstonsofelgin.com",
+      "https://dieworkwear.com/?p=940"
+     ],
+     "basis": "anecdotal"
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "evidence": "Isolated complaints (missing trim on a cardigan, misaligned pattern) alongside praise for factory QC.",
+     "sources": [
+      "https://ca.trustpilot.com/review/johnstonsofelgin.com"
+     ],
+     "basis": "anecdotal"
+    }
+   },
+   "red_team": "Pilling complaints on Trustpilot; one secondhand-owner report of easy pilling. No made-in ambiguity. Styleforum poster argues Scottish bare finishing pills less than Italian milled finishes (general, not brand-specific).",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Best disclosure of construction (ply, linking, mill) among heritage brands; still no fiber grade.",
+   "review_sample": {
+    "sources": [
+     "Trustpilot (brand-level, v2 pass)",
+     "Die Workwear owner report"
+    ],
+    "n": 12,
+    "defect_mentions": {
+     "pilling": 4,
+     "holes": 0,
+     "stretching": 1,
+     "shrinkage": 0
+    },
+    "long_term_positive": 3,
+    "long_term_negative": 1,
+    "notes": "Counts approximate, carried from the v2 pass reading of visible Trustpilot reviews (several long-wear praises, about four pilling or baggy-cuff complaints) plus Die Workwear. Brand-level, not item-level. Not re-mined this pass."
+   },
+   "status": "verified",
+   "quality_provisional_10": 7.0
+  },
+  {
+   "brand": "Extreme Cashmere",
+   "line": "extreme cashmere core (Be Classic)",
+   "reference_item": "n°36 Be Classic sweater",
+   "item_type": "crewneck (one size)",
+   "price_usd": 490,
+   "price_source": "https://marjonsnieders.nl/en/products/extreme-cashmere-trui-be-classic-grey",
+   "price_note": "EUR 450 at Dutch stockist (Marjon Snieders); converted at ECB 1 EUR = 1.0894 USD on 30 Nov 2026 (https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html). Harvey Nichols lists GBP 410. No US-dollar brand price found.",
+   "made_in": "China (brand quality page: design in Amsterdam, production with makers in Hangzhou); item label not checked",
+   "maker": "Makers in Hangzhou, China (brand page); spinner unnamed",
+   "specs": "88% cashmere, 10% nylon, 2% elastane; one size, midweight, ribbed trims; machine-washable on wool cycle",
+   "spec_sheet": {
+    "composition": "88% cashmere, 10% nylon (polyamide), 2% elastane",
+    "recycled_share": "0% (none stated)",
+    "fiber_detail": "Brand says fibers from neck/abdomen of Inner Mongolian goats, the 'longest' fibers; no grade/micron",
+    "mill": "unknown",
+    "weight_spec": "unknown (midweight)",
+    "made_in": "China, Hangzhou (brand quality page, brand-level)",
+    "construction": "Ribbed trims, side seam details, split neck; linking not stated",
+    "disclosure": 2,
+    "sources": [
+     "https://harveynichols.com/extreme-cashmere/n36-be-classic-cashmere-blend-jumper-988956-blue-blue-174317",
+     "https://marjonsnieders.nl/en/products/extreme-cashmere-trui-be-classic-grey",
+     "https://extreme-cashmere.com/products/cashmere-sweater-n-520-ordinary",
+     "https://extreme-cashmere.com/pages/cashmere-quality"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: not 100% cashmere -> max 3",
+    "Fiber: grade undisclosed -> max 3.5"
+   ],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 2,
+     "evidence": "Core Be Classic is 88% cashmere with 10% nylon and 2% elastane (two independent stockists). A synthetic-blended knit at a pure-cashmere price; gate caps at 3, anchor nearer 2.",
+     "sources": [
+      "https://harveynichols.com/extreme-cashmere/n36-be-classic-cashmere-blend-jumper-988956-blue-blue-174317",
+      "https://marjonsnieders.nl/en/products/extreme-cashmere-trui-be-classic-grey"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 3,
+     "evidence": "Stockist describes the Be Classic as midweight; it is a one-size knit with 10% nylon and 2% elastane, which the brand says makes knits more compact. Ply, gauge and seaming unpublished.",
+     "sources": [
+      "https://marjonsnieders.nl/en/products/extreme-cashmere-trui-be-classic-grey",
+      "https://extreme-cashmere.com/pages/cashmere-quality"
+     ],
+     "basis": "proxy",
+     "proxy": "retailer weight descriptor plus brand statement on blended-knit compactness"
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "No wear reports found.",
+     "sources": [],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports gathered.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "Brand named 'extreme cashmere' sells its signature crewneck as a nylon/elastane blend; Dutch stockist copy calls the nylon 'a touch' while its spec lists 10%. Some styles (e.g. n°520 ordinary, EUR 900) are 100% cashmere. Garment origin not disclosed anywhere checked. Brand quality page explains elastane only for its 'stretch' line and does not mention nylon, yet the core Be Classic carries 10% nylon per stockists.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Composition confirmed by two retailers; synthetic content likely aids machine-washability and shape recovery but is a material downgrade by rubric.",
+   "review_sample": {
+    "sources": [
+     "PurseForum recommendations thread",
+     "web search for owner reviews"
+    ],
+    "n": 1,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "One forum recommendation without wear detail."
+   },
+   "v2_enrichment_log": [
+    "Yarn and knit 3 from descriptor proxy; status -> verified; confidence medium unchanged."
+   ],
+   "status": "verified",
+   "quality_provisional_10": 4.83
+  },
+  {
+   "brand": "Toteme",
+   "line": "Toteme main line",
+   "reference_item": "Cashmere sweater, crewneck (Mid Grey Melange, Mytheresa P01136684)",
+   "item_type": "crewneck",
+   "price_usd": 750,
+   "price_source": "https://www.mytheresa.com/us/en/women/toteme-cashmere-sweater-grey-p01136684",
+   "price_note": "Mytheresa US original price (on sale at $525 when checked); brand site fetch failed.",
+   "made_in": "China (Mytheresa)",
+   "maker": "unknown",
+   "specs": "100% cashmere; crewneck; ribbed cuffs and hem; gauge/ply not stated",
+   "spec_sheet": {
+    "composition": "100% cashmere",
+    "recycled_share": "0% (none stated)",
+    "fiber_detail": "not stated",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "China (Mytheresa)",
+    "construction": "Ribbed cuffs/hem; linking not stated",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/toteme-cashmere-sweater-grey-p01136684"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: grade undisclosed -> max 3.5"
+   ],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 3,
+     "evidence": "100% cashmere of unspecified grade/spinner.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/toteme-cashmere-sweater-grey-p01136684"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 3,
+     "evidence": "Proxy read of the Mytheresa flat photo: dropped-shoulder construction with a visible shoulder-to-sleeve seam, mid gauge (around 12gg by eye) melange jersey with slight surface fuzz, neat rib collar. No fashioning marks visible (straight dropped-shoulder panels). Ply and linking unknown.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/toteme-cashmere-sweater-grey-p01136684"
+     ],
+     "basis": "proxy",
+     "proxy": "close-up product photo (Mytheresa P01136684)"
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "No item wear reports found.",
+     "sources": [],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports gathered.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "Made in China at $750 with no fiber disclosure; some Toteme 'cashmere' knits are wool-cashmere blends (Harvey Nichols listing).",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Design premium; specs undisclosed.",
+   "review_sample": {
+    "sources": [
+     "search for Toteme knit wear reports; Mytheresa (no reviews)"
+    ],
+    "n": 0,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No owner wear reports found."
+   },
+   "v2_enrichment_log": [
+    "Yarn and knit 3 from photo proxy; status -> verified; confidence stays low (single retailer source)."
+   ],
+   "status": "verified",
+   "quality_provisional_10": 6.0
+  },
+  {
+   "brand": "N.Peal",
+   "line": "N.Peal women's core (Evie Classic)",
+   "reference_item": "Women's Evie Classic Round Neck Cashmere Sweater",
+   "item_type": "crewneck",
+   "price_usd": 345,
+   "price_source": "https://us.npeal.com/products/round-neck-cashmere-sweater-ivory-white",
+   "price_note": "Full retail, us.npeal.com.",
+   "made_in": "unknown (not stated on page)",
+   "maker": "unknown",
+   "specs": "100% organic cashmere; 1-ply; fine rib trims; gauge not stated",
+   "spec_sheet": {
+    "composition": "100% organic cashmere",
+    "recycled_share": "0% (none stated)",
+    "fiber_detail": "Brand blog says N.Peal uses Grade A Mongolian cashmere (Grade A defined as about 14-15.5 micron, 34-36mm); not item-specific",
+    "mill": "unknown",
+    "weight_spec": "1-ply (product page); gauge unknown",
+    "made_in": "unknown",
+    "construction": "Fine rib trims; linking not stated",
+    "disclosure": 1,
+    "sources": [
+     "https://us.npeal.com/products/round-neck-cashmere-sweater-ivory-white",
+     "https://us.npeal.com/blogs/stories/how-to-tell-the-difference-between-poor-quality-and-high-quality-cashmere"
+    ]
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 4,
+     "evidence": "Brand states it uses only Grade A Mongolian cashmere (defined as about 14-15.5 micron, 34-36mm) and the item is organic; spinner unnamed and claims are brand-level, so not a 5.",
+     "sources": [
+      "https://us.npeal.com/products/round-neck-cashmere-sweater-ivory-white",
+      "https://us.npeal.com/blogs/stories/how-to-tell-the-difference-between-poor-quality-and-high-quality-cashmere"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 2,
+     "evidence": "Product page states 1-ply, while N.Peal's own guide says quality cashmere is always 2-ply. Single-ply is the rubric's low anchor; no evidence of cut-and-sew, so 2 rather than 1.",
+     "sources": [
+      "https://us.npeal.com/products/round-neck-cashmere-sweater-ivory-white",
+      "https://us.npeal.com/blogs/stories/how-to-tell-the-difference-between-poor-quality-and-high-quality-cashmere"
+     ],
+     "basis": "spec"
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "Trustpilot sample has no pilling complaints but also no long-term wear reports.",
+     "sources": [
+      "https://uk.trustpilot.com/review/npeal.com"
+     ],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "Re-check: the visible Trustpilot sample (21 reviews) contains no review of a cashmere sweater; one praises cashmere make quality generally. Absence of complaints in a sample with no relevant items is not evidence of consistency, so the v2 score of 4 is withdrawn.",
+     "sources": [
+      "https://uk.trustpilot.com/review/npeal.com",
+      "https://www.trustpilot.com/review/npeal.com"
+     ],
+     "basis": "anecdotal"
+    }
+   },
+   "red_team": "Contradiction between brand's '2-ply is quality' guidance and the 1-ply core women's crew. Garment origin not stated on product page.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Lightweight 1-ply construction will be less durable and shape-stable than 2-ply peers despite Grade A claims.",
+   "review_sample": {
+    "sources": [
+     "Trustpilot (brand-level)"
+    ],
+    "n": 21,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Of 21 visible reviews, 0 are about a cashmere sweater; mostly service. Relevant n = 0."
+   },
+   "v2_enrichment_log": [
+    "Finishing and consistency 4 -> null: visible Trustpilot sample has no sweater reviews (change from v2)."
+   ],
+   "status": "verified",
+   "quality_provisional_10": 6.33
+  },
+  {
+   "brand": "Lisa Yang",
+   "line": "Lisa Yang core",
+   "reference_item": "The Mable Sweater",
+   "item_type": "crewneck (7gg)",
+   "price_usd": 550,
+   "price_source": "https://lisa-yang.com/en-us/products/the-mable-sweater-black",
+   "price_note": "Full retail on brand US store (lisa-yang.com/en-us), checked 2026-11-30. Supersedes v2's Mytheresa figure ($505).",
+   "made_in": "Inner Mongolia, China (Mytheresa); brand says crafted in Inner Mongolia",
+   "maker": "unknown GOTS-certified factory",
+   "specs": "100% organic cashmere; 7 gauge; plain knit; ribbed trims; slightly cropped",
+   "spec_sheet": {
+    "composition": "100% cashmere",
+    "recycled_share": "not stated",
+    "fiber_detail": "Brand Cashmere Lab: Grade A organic, average 14 micron, 36mm staple, hand-combed in Inner Mongolia; GOTS yarn",
+    "mill": "unknown spinner (GOTS-certified yarn)",
+    "weight_spec": "7 gauge; ply unknown",
+    "made_in": "Inner Mongolia (Mytheresa)",
+    "construction": "Plain knit, ribbed trims; linking not stated",
+    "disclosure": 2,
+    "sources": [
+     "https://lisa-yang.com/en-de/products/the-mable-sweater-black",
+     "https://www.mytheresa.com/us/en/women/lisa-yang-mable-cashmere-sweater-blue-p01134482",
+     "https://lisa-yang.com/en-de/pages/cashmere-lab"
+    ]
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 4.5,
+     "evidence": "Brand discloses Grade A organic cashmere averaging 14 micron with 36mm staple, GOTS certified. No named spinner, so 4.5.",
+     "sources": [
+      "https://lisa-yang.com/en-de/pages/cashmere-lab",
+      "https://lisa-yang.com/en-de/products/the-mable-sweater-black"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 3.5,
+     "evidence": "Brand and Mytheresa state 7 gauge plain knit. Brand's Cashmere Lab page says shapes are engineered on the knitting machine rather than cut, and uses hand linking for details; it describes plain knits as 12gg generally. Ply unpublished. Reference mismatch: 7gg, heavier than the ~12gg reference.",
+     "sources": [
+      "https://lisa-yang.com/en-de/products/the-mable-sweater-black",
+      "https://lisa-yang.com/en-us/products/the-mable-sweater-black",
+      "https://lisa-yang.com/en-us/pages/cashmere-lab"
+     ],
+     "basis": "proxy",
+     "proxy": "gauge from retailer/brand spec field plus brand-level knit-to-shape statement"
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "Only brand claims of pilling resistance; no wear reports found.",
+     "sources": [
+      "https://lisa-yang.com/en-de/pages/cashmere-lab"
+     ],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports gathered.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "Secondary source says Lisa Yang does not spin yarn and does not use top-tier named spinners. Fiber claims are brand-level, not item-tested.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Strong fiber disclosure for price; construction undisclosed.",
+   "review_sample": {
+    "sources": [
+     "brand store (no reviews)",
+     "Mytheresa (no reviews)",
+     "web search"
+    ],
+    "n": 0,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No owner wear reports found. Brand claims grade A fibre resists pilling (untested claim)."
+   },
+   "v2_enrichment_log": [
+    "Price 505 -> 550 (brand US site). Yarn and knit 3.5 from gauge spec + brand knit-to-shape statement; status -> verified; confidence low -> medium."
+   ],
+   "status": "verified",
+   "quality_provisional_10": 8.17
+  },
+  {
+   "brand": "Guest in Residence",
+   "line": "Guest in Residence core",
+   "reference_item": "Allday Crew",
+   "item_type": "crewneck (medium weight)",
+   "price_usd": 495,
+   "price_source": "https://guestinresidence.com/products/allday-crew-cream",
+   "price_note": "Full retail, guestinresidence.com.",
+   "made_in": "China",
+   "maker": "unknown",
+   "specs": "100% cashmere from Inner Mongolia; medium-weight jersey stitch; made in China",
+   "spec_sheet": {
+    "composition": "100% cashmere",
+    "recycled_share": "not stated",
+    "fiber_detail": "Inner Mongolian origin; grade/micron not stated",
+    "mill": "unknown",
+    "weight_spec": "medium weight; gauge/ply unknown",
+    "made_in": "China (brand page)",
+    "construction": "Jersey body stitch; linking not stated",
+    "disclosure": 2,
+    "sources": [
+     "https://guestinresidence.com/products/allday-crew-cream"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: grade undisclosed -> max 3.5"
+   ],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 3.5,
+     "evidence": "Inner Mongolian origin disclosed, grade/spinner not; capped.",
+     "sources": [
+      "https://guestinresidence.com/products/allday-crew-cream"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 3,
+     "evidence": "Brand describes the Allday Crew as medium-weight jersey stitch; a Who What Wear tester found the sibling Cozy Crew warm but not heavy. Gauge, ply and linking unpublished.",
+     "sources": [
+      "https://guestinresidence.com/products/allday-crew-cream",
+      "https://www.whowhatwear.com/fashion/jumpers-sweaters/viral-cashmere-sweaters-winter-2025"
+     ],
+     "basis": "proxy",
+     "proxy": "brand weight descriptor plus owner thickness description (sibling)"
+    },
+    "Durability": {
+     "score": 3.5,
+     "evidence": "Who What Wear tester found the sister Cozy Crew ($745) pilled very little over 5+ wears. Short test and a different, heavier item.",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/jumpers-sweaters/viral-cashmere-sweaters-winter-2025"
+     ],
+     "basis": "anecdotal"
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports gathered.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "Celebrity-founded brand; made in China clearly disclosed. Durability evidence is short-term and on a different style.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "",
+   "review_sample": {
+    "sources": [
+     "brand site reviews (moderated)",
+     "Who What Wear tester"
+    ],
+    "n": 3,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Allday Crew shows 10 brand-site reviews averaging 4.8, of which 2 were readable (no defect mentions, 7-8 months old but no wear detail). WWW tester: little pilling over 5+ wears on the Cozy Crew sibling."
+   },
+   "v2_enrichment_log": [
+    "Yarn and knit 3 from descriptor proxy; status -> verified; confidence low -> medium."
+   ],
+   "status": "verified",
+   "quality_provisional_10": 6.71
+  },
+  {
+   "brand": "Chinti and Parker",
+   "line": "Chinti & Parker core knitwear",
+   "reference_item": "Brushed Cashmere Crew Neck Sweater (KAW2645)",
+   "item_type": "crewneck (12gg, brushed)",
+   "price_usd": 359,
+   "price_source": "https://www.chintiandparker.com/collections/knitwear/products/black-brushed-cashmere-crew-neck-sweater",
+   "price_note": "Full price GBP 275 (on sale GBP 137.50 when checked). Converted via ECB cross rate: 1 EUR = 1.0894 USD and 0.83490 GBP, so 1 GBP = 1.3048 USD (30 Nov 2026, https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html).",
+   "made_in": "unknown for item; brand says most cashmere is made in a vertical factory in Mongolia",
+   "maker": "Yarns from Loro Piana (Italy) and Todd & Duncan (Scotland) per brand; vertical Mongolian factory",
+   "specs": "100% cashmere; classic 12 gauge; brushed after knitting; relaxed crew",
+   "spec_sheet": {
+    "composition": "100% cashmere",
+    "recycled_share": "not stated",
+    "fiber_detail": "Mongolian Capra hircus fiber; grade/micron not stated",
+    "mill": "Brand names Loro Piana and Todd & Duncan as yarn sources (brand-level, not tied to this item)",
+    "weight_spec": "12 gauge; ply unknown",
+    "made_in": "unknown for item (brand: mostly vertical factory in Mongolia)",
+    "construction": "Brushed finish; linking not stated",
+    "disclosure": 2,
+    "sources": [
+     "https://www.chintiandparker.com/collections/knitwear/products/black-brushed-cashmere-crew-neck-sweater",
+     "https://www.chintiandparker.com/pages/all-about-cashemre"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: grade undisclosed -> max 3.5"
+   ],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 3.5,
+     "evidence": "Brand says it buys yarn from Loro Piana and Todd & Duncan, both rubric top-tier spinners (anchor about 4.5), but no grade is disclosed and spinner isn't tied to this item; capped.",
+     "sources": [
+      "https://www.chintiandparker.com/collections/knitwear/products/black-brushed-cashmere-crew-neck-sweater",
+      "https://www.chintiandparker.com/pages/all-about-cashemre"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 3,
+     "evidence": "Brand page states a classic 12-gauge knit, brushed after knitting for a raised surface (brushing loosens surface fibre). Ply and linking unpublished.",
+     "sources": [
+      "https://www.chintiandparker.com/collections/knitwear/products/black-brushed-cashmere-crew-neck-sweater"
+     ],
+     "basis": "proxy",
+     "proxy": "gauge from brand spec field"
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "No wear reports found.",
+     "sources": [],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "evidence": "Brand-level Trustpilot: no defect mentions among 4 cashmere-related visible reviews, but one complaint that the basic range is ordinary versus earlier purchases and several runs-large sizing complaints.",
+     "sources": [
+      "https://www.trustpilot.com/review/chintiandparker.com"
+     ],
+     "basis": "anecdotal"
+    }
+   },
+   "red_team": "Brand-level spinner claims are not item-level. Frequent 50% markdowns make full price nominal.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Names top spinners, which few brands at this price do; needs item-level spec to verify.",
+   "review_sample": {
+    "sources": [
+     "Trustpilot (brand-level)"
+    ],
+    "n": 21,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0,
+     "quality_decline": 1,
+     "sizing": 3
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "21 visible reviews, 4 about cashmere knitwear (relevant n = 4, anecdotal). One long-time customer (5-6 years) positive on quality."
+   },
+   "v2_enrichment_log": [
+    "Yarn and knit 3 from gauge spec; Finishing 3 anecdotal; status -> verified; confidence low -> medium."
+   ],
+   "status": "verified",
+   "quality_provisional_10": 6.47
+  },
+  {
+   "brand": "Vince",
+   "line": "Vince main line",
+   "reference_item": "Plush Cashmere Crew Neck Sweater (V162379817)",
+   "item_type": "crewneck",
+   "price_usd": 468,
+   "price_source": "https://www.vince.com/product/plush-cashmere-crew-neck-sweater-V162379817.html",
+   "price_note": "Full retail, vince.com (promo $327.60 shown).",
+   "made_in": "'Imported' (brand page); other Vince cashmere on Mytheresa labeled China",
+   "maker": "unknown",
+   "specs": "100% cashmere; two-ply yarn, boiled; rib trims; dropped shoulder; gauge not stated",
+   "spec_sheet": {
+    "composition": "100% cashmere",
+    "recycled_share": "not stated",
+    "fiber_detail": "not stated",
+    "mill": "unknown",
+    "weight_spec": "2-ply, boiled; gauge unknown",
+    "made_in": "'Imported' only; Mytheresa lists a Vince cashmere sweater as made in China",
+    "construction": "Rib-knit trims; linking not stated",
+    "disclosure": 1,
+    "sources": [
+     "https://www.vince.com/product/plush-cashmere-crew-neck-sweater-V162379817.html",
+     "https://www.saintbernard.com/products/vince-womens-plush-cashmere-crew-neck-sweater",
+     "https://www.mytheresa.com/us/en/women/vince-cashmere-sweater-beige-p01058959"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: grade undisclosed -> max 3.5"
+   ],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 3,
+     "evidence": "100% cashmere, grade/origin/spinner undisclosed.",
+     "sources": [
+      "https://www.vince.com/product/plush-cashmere-crew-neck-sweater-V162379817.html"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 3.5,
+     "evidence": "Two-ply yarn boiled (felted) for loft and warmth per brand and stockist; a reviewer finds Vince denser than Nordstrom's basic cashmere. Linking unknown.",
+     "sources": [
+      "https://www.vince.com/product/plush-cashmere-crew-neck-sweater-V162379817.html",
+      "https://www.saintbernard.com/products/vince-womens-plush-cashmere-crew-neck-sweater",
+      "https://jolynneshane.com/the-best-cashmere-reviews-comparison.html"
+     ],
+     "basis": "spec"
+    },
+    "Durability": {
+     "score": 3.5,
+     "evidence": "Blogger's Vince Weekend V-neck is in its third year with almost no pilling; a Wardrobe Oxygen reader wore Vince a decade with little pilling; one commenter's cable knit shed and pilled within a day. Evidence is on sister styles.",
+     "sources": [
+      "https://jolynneshane.com/the-best-cashmere-reviews-comparison.html",
+      "https://www.wardrobeoxygen.com/thank-you-for-coming-to-my-cashmere-ted-talk/",
+      "https://wardrobeoxygen.com/?p=42739",
+      "https://themomedit.com/best-cashmere-sweaters-women/"
+     ],
+     "basis": "anecdotal"
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "evidence": "Style-to-style variability reported (one cable knit shedding heavily vs. durable plain knits).",
+     "sources": [
+      "https://jolynneshane.com/the-best-cashmere-reviews-comparison.html"
+     ],
+     "basis": "anecdotal"
+    }
+   },
+   "red_team": "Made-in shown only as 'Imported' on brand page. Wear evidence is for other Vince styles, not this exact sweater.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Boiled two-ply is a durable construction choice at this price.",
+   "review_sample": {
+    "sources": [
+     "JoLynne Shane blog and comments",
+     "Wardrobe Oxygen comments",
+     "The Mom Edit guide"
+    ],
+    "n": 5,
+    "defect_mentions": {
+     "pilling": 1,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0,
+     "shedding": 1
+    },
+    "long_term_positive": 2,
+    "long_term_negative": 0,
+    "notes": "Long-term positives: a blogger's Vince V-neck in its third year, a reader's decade with minimal pilling. One cable knit shed and pilled within a day. The Mom Edit says the boiled knit is denser and thicker than most cashmere. Sister styles, not the reference."
+   },
+   "status": "verified",
+   "quality_provisional_10": 6.5
+  },
+  {
+   "brand": "White + Warren",
+   "line": "White + Warren Essential",
+   "reference_item": "Essential Cashmere Crewneck",
+   "item_type": "crewneck",
+   "price_usd": 320,
+   "price_source": "https://madewell.com/p/womens/labels-we-love/white-warren/white-warren-essential-cashmere-crewneck/P0789",
+   "price_note": "Full retail at Madewell (US stockist); brand site fetch failed.",
+   "made_in": "'Import' only",
+   "maker": "unknown",
+   "specs": "100% traceable cashmere; finely ribbed trims; straight fit; ply/gauge not stated",
+   "spec_sheet": {
+    "composition": "100% cashmere (described as traceable)",
+    "recycled_share": "not stated",
+    "fiber_detail": "not stated",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "'Import' (Madewell)",
+    "construction": "Fine rib trims",
+    "disclosure": 1,
+    "sources": [
+     "https://madewell.com/p/womens/labels-we-love/white-warren/white-warren-essential-cashmere-crewneck/P0789",
+     "https://www.goodnbr.com/products/essential-cashmere-crewneck-deep-navy"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: grade undisclosed -> max 3.5"
+   ],
+   "insufficient_evidence": true,
+   "criteria": {
+    "Fiber": {
+     "score": 3,
+     "evidence": "100% cashmere described as traceable; no grade/origin/spinner.",
+     "sources": [
+      "https://madewell.com/p/womens/labels-we-love/white-warren/white-warren-essential-cashmere-crewneck/P0789",
+      "https://www.goodnbr.com/products/essential-cashmere-crewneck-deep-navy"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": null,
+     "evidence": "No ply/gauge/linking data.",
+     "sources": [
+      "https://madewell.com/p/womens/labels-we-love/white-warren/white-warren-essential-cashmere-crewneck/P0789"
+     ],
+     "basis": null
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "No wear reports found (one targeted search).",
+     "sources": [],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports gathered.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "Country of origin not disclosed beyond 'Import'. Traceability claim unexplained on stockist page.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "",
+   "review_sample": {
+    "sources": [
+     "Trustpilot (brand-level)",
+     "Madewell product page (no reviews)",
+     "Good Neighbor stockist (no reviews)"
+    ],
+    "n": 4,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0,
+     "sizing": 2
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "All 4 Trustpilot reviews are 1-star service/returns complaints; one says better cashmere exists elsewhere. No wear reports. No ply, gauge, weight or usable close-up found (stockists give only 'finely ribbed trims')."
+   },
+   "v2_enrichment_log": [
+    "No Yarn and knit proxy found (Madewell and stockist list no gauge, ply or weight; brand site product page not located). Remains insufficient_evidence."
+   ],
+   "status": "insufficient_evidence",
+   "quality_provisional_10": null
+  },
+  {
+   "brand": "Naadam",
+   "line": "Naadam Original",
+   "reference_item": "The Original Cashmere Crewneck Sweater (Women's)",
+   "item_type": "crewneck",
+   "price_usd": 98,
+   "price_source": "https://naadam.co/products/the-original-sweater-womens",
+   "price_note": "Full retail, naadam.co.",
+   "made_in": "Not stated on page (material origin Mongolia); Reddit reviewer reports made in China",
+   "maker": "unknown",
+   "specs": "100% cashmere, Mongolian origin; ribbed trims; classic fit",
+   "spec_sheet": {
+    "composition": "100% cashmere",
+    "recycled_share": "not stated",
+    "fiber_detail": "Material origin Mongolia; grade/micron not stated",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "Not stated by brand; China per reviewer",
+    "construction": "Ribbed trims",
+    "disclosure": 2,
+    "sources": [
+     "https://naadam.co/products/the-original-sweater-womens",
+     "https://lr.in.psf.lt/r/malefashionadvice/comments/15foro7/i_spent_2615_on_cashmere_sweaters_and_here_is"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: grade undisclosed -> max 3.5"
+   ],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 3.5,
+     "evidence": "Mongolian origin disclosed; grade/spinner not, so capped.",
+     "sources": [
+      "https://naadam.co/products/the-original-sweater-womens"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 3,
+     "evidence": "Two independent reviewers find it thicker than Quince's 12gg crew; ply/gauge undisclosed.",
+     "sources": [
+      "https://lr.in.psf.lt/r/malefashionadvice/comments/15foro7/i_spent_2615_on_cashmere_sweaters_and_here_is",
+      "https://cottoncashmerecathair.squarespace.com/blog/2021/11/10/cashmere-sweater-reviews-quince-naadam-everlane"
+     ],
+     "basis": "owner_report"
+    },
+    "Durability": {
+     "score": 3.5,
+     "evidence": "PureWow editor's Naadam crew had minimal pilling over almost three years; Reddit reviewer's five-year-old sweater looked worn but recovered with combing.",
+     "sources": [
+      "https://www.purewow.com/fashion/cashmere-under-150",
+      "https://lr.in.psf.lt/r/malefashionadvice/comments/15foro7/i_spent_2615_on_cashmere_sweaters_and_here_is",
+      "https://www.trustpilot.com/review/naadam.co",
+      "https://themomedit.com/best-cashmere-sweaters-women/"
+     ],
+     "basis": "anecdotal"
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "evidence": "Blog commenter reports variable thickness between Naadam pieces; Reddit commenters call quality mediocre/marketing-led.",
+     "sources": [
+      "https://jolynneshane.com/the-best-cashmere-reviews-comparison.html",
+      "https://lr.in.psf.lt/r/malefashionadvice/comments/15foro7/i_spent_2615_on_cashmere_sweaters_and_here_is"
+     ],
+     "basis": "anecdotal"
+    }
+   },
+   "red_team": "Made-in not disclosed on product page. Some users report inconsistent thickness across batches.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "",
+   "review_sample": {
+    "sources": [
+     "PureWow editor",
+     "Reddit comparison",
+     "The Mom Edit",
+     "Trustpilot (brand-level)",
+     "JoLynne Shane comments"
+    ],
+    "n": 8,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 1,
+     "stretching": 0,
+     "shrinkage": 0,
+     "thinness": 1
+    },
+    "long_term_positive": 3,
+    "long_term_negative": 0,
+    "notes": "Long-term positives: PureWow editor (~3 years, no stretching), Reddit owner (5 years, worn but recovers), Mom Edit (Apres Ski sibling, two winters). Trustpilot: 23 visible reviews, 4 about cashmere; one 2026 report of a paper-thin sweater that holed at an underarm snag after an afternoon."
+   },
+   "status": "verified",
+   "quality_provisional_10": 6.6
+  },
+  {
+   "brand": "Everlane",
+   "line": "Everlane women's cashmere",
+   "reference_item": "Cashmere Slim Crew Sweater",
+   "item_type": "crewneck",
+   "price_usd": 68,
+   "price_source": "https://www.everlane.com/products/womens-cashmere-slim-crew-sweater-black",
+   "price_note": "Page lists $68 regular with a 'previously $178' note; prices conflict between colorways (sale $34 on Heathered Toffee).",
+   "made_in": "Vietnam (page); one reviewer reports a 'Made in China' label",
+   "maker": "Factory listed as 'Global Promise'",
+   "specs": "100% cashmere of which 70% recycled (GRS) and remainder GCS virgin; doubled neckline; reinforced neck/hem/cuffs",
+   "spec_sheet": {
+    "composition": "100% cashmere (70% recycled), excluding elastic",
+    "recycled_share": "70% (GRS-certified recycled)",
+    "fiber_detail": "Virgin share is Good Cashmere Standard certified; grade/micron not stated",
+    "mill": "Garment factory 'Global Promise'; spinner unknown",
+    "weight_spec": "unknown",
+    "made_in": "Vietnam (page); China per one reviewer label photo",
+    "construction": "Doubled neckline; reinforced neck, hem, cuffs",
+    "disclosure": 2,
+    "sources": [
+     "https://www.everlane.com/products/womens-cashmere-slim-crew-sweater-black",
+     "https://www.everlane.com/products/womens-cashmere-slim-crew-sweater-heathered-toffee"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: recycled cashmere over 30% -> max 3.5",
+    "Fiber: grade undisclosed -> max 3.5"
+   ],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 2,
+     "evidence": "70% recycled cashmere: rubric low anchor names recycled fiber (shorter after re-processing). Virgin share GCS-certified. Gate 3.5, anchor about 2.",
+     "sources": [
+      "https://www.everlane.com/products/womens-cashmere-slim-crew-sweater-black"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 3,
+     "evidence": "Doubled neckline and reinforced trims per page; ply and gauge undisclosed.",
+     "sources": [
+      "https://www.everlane.com/products/womens-cashmere-slim-crew-sweater-black",
+      "https://www.everlane.com/products/womens-cashmere-slim-crew-sweater-heathered-toffee"
+     ],
+     "basis": "spec"
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "Wear reports predate the shift to 70% recycled fiber; current-version reviews are too early. Not scored.",
+     "sources": [
+      "https://www.everlane.com/products/womens-cashmere-slim-crew-sweater-black",
+      "https://cottoncashmerecathair.squarespace.com/blog/2021/11/10/cashmere-sweater-reviews-quince-naadam-everlane"
+     ],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": 2.5,
+     "evidence": "Reviewers report the blend changed and feels more like wool, some find it itchy, and one label says China vs. page's Vietnam.",
+     "sources": [
+      "https://www.everlane.com/products/womens-cashmere-slim-crew-sweater-black",
+      "https://www.everlane.com/products/womens-cashmere-slim-crew-sweater-heathered-toffee"
+     ],
+     "basis": "anecdotal"
+    }
+   },
+   "red_team": "Composition shift: older 'Grade-A' Everlane cashmere was virgin; current women's slim crew is 70% recycled. Made-in label disagreement reported. Long-time reviewer says later versions are thinner than the 2015 original.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Not to be confused with older Everlane Grade-A crew; check composition by style.",
+   "review_sample": {
+    "sources": [
+     "Wardrobe Oxygen author and comments",
+     "PureWow wearer report",
+     "Everlane product reviews (v2 pass)"
+    ],
+    "n": 5,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0,
+     "itch_or_wool_like_hand": 2
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "Wear positives (WO author ~1 year holds up; PureWow square turtleneck worn twice weekly without pilling) are on sibling styles and likely pre-date the 70% recycled composition, so Durability stays null for the reference item."
+   },
+   "status": "verified",
+   "quality_provisional_10": 4.87
+  },
+  {
+   "brand": "& Other Stories",
+   "line": "& Other Stories",
+   "reference_item": "Cashmere Jumper (1233373)",
+   "item_type": "crewneck",
+   "price_usd": 195,
+   "price_source": "https://stories.com/en-de/product/cashmere-jumper-mole-1233373003",
+   "price_note": "EUR 179 full price on stories.com DE (EUR 129 sale, out of stock); converted at ECB 1 EUR = 1.0894 USD (30 Nov 2026, https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html). US site currently lists no cashmere crewneck sweaters.",
+   "made_in": "Myanmar (supplier listing: Wanhe Garment Company Limited)",
+   "maker": "Wanhe Garment Company Limited (garment supplier); spinner unknown",
+   "specs": "100% cashmere, GCS-certified; 261 g (size S); regular fit; ribbed trims",
+   "spec_sheet": {
+    "composition": "Shell 100% cashmere",
+    "recycled_share": "not stated (none listed)",
+    "fiber_detail": "Good Cashmere Standard verified; grade/micron not stated",
+    "mill": "Garment supplier named (Wanhe, Myanmar); spinner unknown",
+    "weight_spec": "261 g; gauge/ply unknown",
+    "made_in": "Myanmar (supplier disclosure)",
+    "construction": "Ribbed neck, cuffs, hem",
+    "disclosure": 2,
+    "sources": [
+     "https://stories.com/en-de/product/cashmere-jumper-mole-1233373003",
+     "https://www.stories.com/en_usd/clothing/sweaters-and-knits/cashmere-sweaters.html"
+    ]
+   },
+   "gates_applied": [
+    "Fiber: grade undisclosed -> max 3.5"
+   ],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 3,
+     "evidence": "100% GCS-verified cashmere of unspecified grade.",
+     "sources": [
+      "https://stories.com/en-de/product/cashmere-jumper-mole-1233373003"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 3,
+     "evidence": "Brand page lists a garment weight of 261 g in size S for a regular-fit crew with ribbed trims. That is a substantial weight for a women's S, but no same-size gram weights were found for other brands in this set, so relative density cannot be placed; scored at the midpoint. Ply, gauge and linking unpublished.",
+     "sources": [
+      "https://stories.com/en-de/product/cashmere-jumper-mole-1233373003"
+     ],
+     "basis": "proxy",
+     "proxy": "garment weight in grams (brand EU page, size S)"
+    },
+    "Durability": {
+     "score": null,
+     "evidence": "No wear reports found.",
+     "sources": [],
+     "basis": null
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "evidence": "No QC reports gathered.",
+     "sources": [],
+     "basis": null
+    }
+   },
+   "red_team": "Not currently sold in the US; US cashmere category shows only scarves. Price is EU.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Supplier transparency (factory name) is unusually good for high street.",
+   "review_sample": {
+    "sources": [
+     "brand EU page (no reviews shown)",
+     "web search"
+    ],
+    "n": 0,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No owner wear reports found; item not currently sold in the US."
+   },
+   "v2_enrichment_log": [
+    "Yarn and knit 3 from garment-weight proxy; status -> verified; confidence stays low (single source)."
+   ],
+   "status": "verified",
+   "quality_provisional_10": 6.0
+  },
+  {
+   "brand": "Quince",
+   "line": "Quince Mongolian Cashmere",
+   "reference_item": "Mongolian Cashmere Crewneck Sweater",
+   "item_type": "crewneck (12gg)",
+   "price_usd": 50,
+   "price_source": "https://www.quince.com/women/cashmere/cashmere-crewneck-sweater",
+   "price_note": "Quince everyday price $50; page shows $148 as a comparison 'original' figure.",
+   "made_in": "Not stated on page; China per Reddit reviewer",
+   "maker": "unknown",
+   "specs": "100% Grade-A Mongolian cashmere; 12 gauge jersey; ribbed cuffs/hem; ply not stated",
+   "spec_sheet": {
+    "composition": "100% Mongolian cashmere",
+    "recycled_share": "not stated",
+    "fiber_detail": "Grade A (page); micron and staple not stated",
+    "mill": "unknown",
+    "weight_spec": "12 gauge; ply unknown",
+    "made_in": "Not stated; China per reviewer",
+    "construction": "Jersey knit, ribbed trims; higher yarn tension claimed",
+    "disclosure": 2,
+    "sources": [
+     "https://www.quince.com/women/cashmere/cashmere-crewneck-sweater",
+     "https://lr.in.psf.lt/r/malefashionadvice/comments/15foro7/i_spent_2615_on_cashmere_sweaters_and_here_is"
+    ]
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 3,
+     "evidence": "Grade A Mongolian disclosed (no gate), but no micron/staple/spinner; a five-year owner says Quince uses shorter fibers and pills sooner than pricier cashmere.",
+     "sources": [
+      "https://www.quince.com/women/cashmere/cashmere-crewneck-sweater",
+      "https://elisabethmcknight.com/quince-cashmere-review-every-piece-i-own-honestly-ranked/"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 2.5,
+     "evidence": "12gg; Reddit comparison found it the thinnest of four; PureWow says the knit isn't tight and lets wind through. Ply undisclosed.",
+     "sources": [
+      "https://www.quince.com/women/cashmere/cashmere-crewneck-sweater",
+      "https://lr.in.psf.lt/r/malefashionadvice/comments/15foro7/i_spent_2615_on_cashmere_sweaters_and_here_is",
+      "https://www.purewow.com/fashion/cashmere-under-150"
+     ],
+     "basis": "owner_report"
+    },
+    "Durability": {
+     "score": 2.5,
+     "evidence": "PureWow: pills fairly quickly, faster than Jenni Kayne; owner combs every 3-5 wears but pieces last about five years; Reddit: slight underarm pilling fixed with a comb.",
+     "sources": [
+      "https://www.purewow.com/fashion/cashmere-under-150",
+      "https://elisabethmcknight.com/quince-cashmere-review-every-piece-i-own-honestly-ranked/",
+      "https://lr.in.psf.lt/r/malefashionadvice/comments/15foro7/i_spent_2615_on_cashmere_sweaters_and_here_is",
+      "https://themomedit.com/best-cashmere-sweaters-women/"
+     ],
+     "basis": "anecdotal"
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "evidence": "Commenter received two V-necks a week apart, one soft and one harsh; otherwise few QC complaints.",
+     "sources": [
+      "https://jolynneshane.com/the-best-cashmere-reviews-comparison.html"
+     ],
+     "basis": "anecdotal"
+    }
+   },
+   "red_team": "Made-in not disclosed. Pill-resistance claim on page contradicted by editor testing. Batch variability reported.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Most independent wear evidence of any brand in this set.",
+   "review_sample": {
+    "sources": [
+     "PureWow editor",
+     "Elisabeth McKnight owner review",
+     "Reddit comparison",
+     "The Mom Edit",
+     "JoLynne Shane comments"
+    ],
+    "n": 7,
+    "defect_mentions": {
+     "pilling": 5,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0,
+     "inconsistent_hand": 1
+    },
+    "long_term_positive": 2,
+    "long_term_negative": 0,
+    "notes": "Pilling is the dominant theme (5 of 7 owners), but two long-term owners (about 1 year heavy wear; about 5 years with regular combing) report pieces holding up. Quince's own site has a large review base that was not mined in this pass."
+   },
+   "v2_enrichment_log": [
+    "Confidence high -> medium: Step 6b caps confidence at medium when the review sample is under 20 (n = 7 owners mined)."
+   ],
+   "status": "verified",
+   "quality_provisional_10": 5.5
+  },
+  {
+   "brand": "Jenni Kayne",
+   "line": "Jenni Kayne cashmere",
+   "reference_item": "Cashmere Leni Crewneck",
+   "item_type": "crewneck (lightweight)",
+   "price_usd": 325,
+   "price_source": "https://www.jennikayne.com/products/cashmere-leni-crewneck-burgundy",
+   "price_note": "Full retail, jennikayne.com.",
+   "made_in": "China",
+   "maker": "unknown",
+   "specs": "100% cashmere; Grade A, 15.5 micron, Mongolia/Inner Mongolia; lightweight; high rib cuffs and waist",
+   "spec_sheet": {
+    "composition": "100% cashmere",
+    "recycled_share": "not stated",
+    "fiber_detail": "Grade A, 15.5 micron, Mongolia and Inner Mongolia (product page); staple not stated",
+    "mill": "unknown",
+    "weight_spec": "lightweight; gauge/ply unknown",
+    "made_in": "China (product page)",
+    "construction": "High ribbing at cuffs/waist",
+    "disclosure": 2,
+    "sources": [
+     "https://www.jennikayne.com/products/cashmere-leni-crewneck-burgundy",
+     "https://www.jennikayne.com/blogs/ripandtan/your-guide-to-jenni-kayne-cashmere"
+    ]
+   },
+   "gates_applied": [],
+   "insufficient_evidence": false,
+   "criteria": {
+    "Fiber": {
+     "score": 4,
+     "evidence": "Product page discloses Grade A, 15.5 micron, Mongolian/Inner Mongolian fiber; no staple or spinner, so not 5.",
+     "sources": [
+      "https://www.jennikayne.com/products/cashmere-leni-crewneck-burgundy",
+      "https://www.jennikayne.com/blogs/ripandtan/your-guide-to-jenni-kayne-cashmere"
+     ],
+     "basis": "spec"
+    },
+    "Yarn and knit": {
+     "score": 3,
+     "evidence": "Product page lists knit weight as lightweight (same yarn as the Flynn line) with a high rib at cuff and waist; 10 of 91 reviewers discuss weight, mostly calling it right for spring. JK's cashmere guide mentions only an unspecified ultra-fine yarn. Gauge, ply and linking unpublished.",
+     "sources": [
+      "https://www.jennikayne.com/products/cashmere-leni-crewneck-burgundy",
+      "https://www.jennikayne.com/blogs/ripandtan/your-guide-to-jenni-kayne-cashmere"
+     ],
+     "basis": "proxy",
+     "proxy": "brand weight descriptor plus owner descriptions of thickness (Yotpo review topics)"
+    },
+    "Durability": {
+     "score": 3.5,
+     "evidence": "Leni reviews (n = 91, 4.9 average, 87 five-star): one 1-star says it did not wear well; no pilling topic among review themes; but the item launched in 2026 so no review covers 6+ months. Indirect: PureWow found Quince pills faster than JK; JK cardigan and fisherman owners report good wear (siblings).",
+     "sources": [
+      "https://www.purewow.com/fashion/cashmere-under-150",
+      "https://www.yahoo.com/lifestyle/445-jenni-kayne-cashmere-cardigan-190000917.html",
+      "https://jolynneshane.com/the-best-cashmere-reviews-comparison.html",
+      "https://www.jennikayne.com/products/cashmere-leni-crewneck-burgundy",
+      "https://themomedit.com/best-cashmere-sweaters-women/"
+     ],
+     "basis": "owner_report"
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "evidence": "Leni reviews: no finishing defects mentioned among all sub-5-star reviews read; at least 3 reviewers say it runs small, which the page itself warns about. Sibling cardigan reviewer trimmed loose threads.",
+     "sources": [
+      "https://www.yahoo.com/lifestyle/445-jenni-kayne-cashmere-cardigan-190000917.html",
+      "https://jolynneshane.com/the-best-cashmere-reviews-comparison.html",
+      "https://www.jennikayne.com/products/cashmere-leni-crewneck-burgundy"
+     ],
+     "basis": "owner_report"
+    }
+   },
+   "red_team": "Made in China at $325; wear evidence is on other JK styles.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Best fiber disclosure among US contemporary brands.",
+   "review_sample": {
+    "sources": [
+     "jennikayne.com Yotpo reviews for the Leni (brand-moderated)",
+     "PureWow",
+     "The Mom Edit",
+     "Yahoo/JoLynne Shane (siblings)"
+    ],
+    "n": 91,
+    "defect_mentions": {
+     "pilling": 0,
+     "holes": 0,
+     "stretching": 0,
+     "shrinkage": 0,
+     "did_not_wear_well_unspecified": 1,
+     "runs_small": 3
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "All 4 sub-5-star reviews plus the 6 most recent were read in full, and Yotpo's topic summary covers all 91 (top topics: color 33, fit 16, cashmere softness 12, weight 10; no pilling topic). Brand-moderated source and all reviews are under 9 months old, so long-term durability is still inferred from sibling reports."
+   },
+   "v2_enrichment_log": [
+    "Yarn and knit 3 from descriptor/owner proxy; review sample n = 91 mined; status -> verified; confidence medium."
+   ],
+   "status": "verified",
+   "quality_provisional_10": 7.1
+  }
+ ],
+ "suggested_additions": [
+  {
+   "brand": "William Lockie",
+   "why": "Hawick knitter; Die Workwear owner reports it far more durable than other cashmere he owned; Scottish-spun benchmark at ~$400."
+  },
+  {
+   "brand": "Asket",
+   "why": "Discloses 97% recycled cashmere, 16 micron, made in Romania; useful recycled-fiber comparator to Everlane."
+  },
+  {
+   "brand": "J.Crew",
+   "why": "Mass-market reference with extensive multi-year wear reports (featherweight line pilling/ripping vs. classic line)."
+  },
+  {
+   "brand": "Uniqlo",
+   "why": "Lowest-price 100% cashmere crew with editor wear tests; anchors bottom of price axis."
+  },
+  {
+   "brand": "Gobi Cashmere",
+   "why": "Vertically integrated Mongolian producer that makes for other labels; recommended in Fashionista as accessible quality."
+  }
+ ],
+ "enrichment_notes": [
+  {
+   "date": "2026-11-30",
+   "pass": "v2 enrichment (proxies + review mining)",
+   "notes": "quality_provisional_10 = 2 x weighted mean of evidenced criteria, re-weighted (helper only; the official quality is computed later). Reddit, The RealReal, Nordstrom and several brand sites were not reachable from this environment; Reddit evidence carried from the v2 pass. Review samples under 20 are tagged anecdotal and cap confidence at medium."
+  }
+ ]
+}

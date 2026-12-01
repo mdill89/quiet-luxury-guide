@@ -1,0 +1,145 @@
+{
+ "brand": "Max Mara",
+ "category": "coats",
+ "checked_date": "2026-11-30",
+ "reference_item": "101801 Icon Coat (Madame), 90% virgin wool / 10% cashmere, cupro lining. Resale units are 101801-labelled listings (seller labels on Vestiaire not verified; several are 1990s). Most forum owners describe sibling Max Mara coats (Manuela, Teddy, unnamed), flagged.",
+ "refinement": {
+  "Cut and drape": {
+   "score": 4.5,
+   "basis": "photo + owner_report",
+   "evidence": "Unchanged. NAP front and on-body images of the reference coat: balanced double-breasted front, lapels lie flat, kimono sleeves fall softly, level hem. A new Madame Icon owner (PurseForum p.11) reports room for a blazer underneath; another owner found it large even in the smallest size; TRR notes Max Mara coats run oversized. Photo is of the reference item itself (BC's 4 was from siblings).",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/max-mara/clothing/long/madame-101801-icon-double-breasted-wool-and-cashmere-blend-coat/665933303132717",
+    "https://www.net-a-porter.com/variants/images/665933303132717/in/w1000_q80.jpg",
+    "https://forum.purseblog.com/threads/the-beauty-of-max-mara-coats-photos-please.956061/page-11"
+   ]
+  },
+  "Tailoring finish": {
+   "score": 4.0,
+   "basis": "photo + independent press",
+   "evidence": "Unchanged. NAP close-up (cu image, re-viewed) shows the signature pick-style edge stitch evenly spaced along belt and fronts, crisp pressed edges and clean belt-loop attachment. The Week's factory visit says this stitch is made by a slow machine imitating hand work and describes 73 stages with supervised QC. Selfridges copy says 'hand-stitched', but that is retailer copy contradicted by the factory report, so it does not lift the score. Buttonholes and under-collar not visible at web resolution. Parity: Brunello Cucinelli 4.0 (sibling photos).",
+   "sources": [
+    "https://www.net-a-porter.com/variants/images/665933303132717/cu/w1000_q80.jpg",
+    "https://theweek.com/uk/89033/max-mara-a-glimpse-inside-the-iconic-brand-s-manufacture",
+    "https://www.selfridges.com/KW/en/cat/max-mara-madame-double-breasted-wool-and-cashmere-blend-coat_R04064717/"
+   ]
+  },
+  "Details and lining": {
+   "score": 4.5,
+   "basis": "spec + resale notes",
+   "evidence": "Unchanged. Horn buttons (NAP), full cupro lining (98% cupro, 1% viscose, 1% metallic fibre per Selfridges and brand), branded history label, self-tie belt. Resale and owners show lining wear only on old coats: two small lining-stitch tears on a 1990s 101801 (Vestiaire) and a lining that split after 10+ years on a seasonal camel coat (PurseForum p.27, Max Mara relined it once as an exception); counted under Durability. Not 5: cupro rather than silk (an earlier factory article describes silk lining), and lining durability on decade-old coats is mixed.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/max-mara/clothing/long/madame-101801-icon-double-breasted-wool-and-cashmere-blend-coat/665933303132717",
+    "https://www.selfridges.com/KW/en/cat/max-mara-madame-double-breasted-wool-and-cashmere-blend-coat_R04064717/",
+    "https://us.vestiairecollective.com/women-clothing/coats/max-mara/camel-wool-101801-max-mara-coat-61982085.shtml"
+   ]
+  },
+  "previous_scores": {"Cut and drape": 4.5, "Tailoring finish": 4.0, "Details and lining": 4.5},
+  "confidence": "high"
+ },
+ "criteria_updates": {
+  "Cloth": {
+   "score": 4.0,
+   "basis": "spec + photo",
+   "anchor_before_mill_penalty": 4.5,
+   "gates": ["none fired (no synthetics)", "mill undisclosed -> minus 0.5 (revised rule)"],
+   "evidence": "Unchanged. 90/10 virgin wool-cashmere; NAP cloth close-ups (cu and e2) show a dense, even, brushed and felted surface with no loose fibres. Owner and resale evidence supports pill resistance: no pilling mentioned in 30 owner reports, and a 1990s 101801 resale listing states no pilling. Mill still undisclosed; in-house weaving not documented.",
+   "sources": [
+    "https://www.net-a-porter.com/variants/images/665933303132717/e2/w1000_q80.jpg",
+    "https://www.net-a-porter.com/variants/images/665933303132717/cu/w1000_q80.jpg",
+    "https://us.vestiairecollective.com/women-clothing/coats/max-mara/camel-wool-101801-max-mara-coat-61982085.shtml"
+   ]
+  },
+  "Construction": {
+   "score": 3.5,
+   "basis": "independent press + photo",
+   "evidence": "Unchanged. Factory report documents 73 stages, 4 to 5 hours of sewing in supervised artisan groups, ironing and QC between steps, and a machine-made pick-style stitch; no canvas, hand-set sleeves or handmade buttonholes are documented. Retailer 'hand-stitched' copy is not corroborated and is contradicted by the factory description. Good factory construction with partial soft structure: 3.5. Parity: Brunello Cucinelli 3.5 (claim-capped).",
+   "sources": [
+    "https://theweek.com/uk/89033/max-mara-a-glimpse-inside-the-iconic-brand-s-manufacture",
+    "https://www.selfridges.com/KW/en/cat/max-mara-madame-double-breasted-wool-and-cashmere-blend-coat_R04064717/"
+   ]
+  },
+  "Durability": {
+   "score": 4.0,
+   "basis": "owner_report + proxy (resale condition notes)",
+   "evidence": "Unchanged at 4, now non-anecdotal in size (n=46 across 4 sources) though still sibling-heavy. Owners: 9 long-term positives (coats of 3 to 25+ years, including a Manuela worn about 10 years in snow, two 1990s coats described as more luxurious than new, and a 2004 coat still looking new) against 1 long-term negative (seasonal camel coat, 10+ years: lining split and pick stitching separating; fabric still looked great). Zero pilling reports. Resale (16 101801-labelled units): 1990s units still selling in Very Good condition; flagged wear limited to rubbing at pockets and sleeves (1), small lining-stitch tears (1), a missing button (1), a hand-resewn belt section (1). Not 4.5: the 101801-specific owner sample is still small, resale notes on Vestiaire are seller-written, and the one long-term failure involved Max Mara's signature stitch.",
+   "sources": [
+    "https://forum.purseblog.com/threads/the-beauty-of-max-mara-coats-photos-please.956061/page-11",
+    "https://forum.purseblog.com/threads/the-beauty-of-max-mara-coats-photos-please.956061/page-27",
+    "https://forum.purseblog.com/threads/the-beauty-of-max-mara-coats-photos-please.956061/page-38",
+    "https://forum.purseblog.com/threads/the-beauty-of-max-mara-coats-photos-please.956061/page-35",
+    "https://us.vestiairecollective.com/women-clothing/coats/max-mara/camel-wool-101801-max-mara-coat-61982085.shtml",
+    "https://us.vestiairecollective.com/women-clothing/coats/max-mara/grey-wool-101801-max-mara-coat-48794746.shtml",
+    "https://us.vestiairecollective.com/women-clothing/coats/max-mara/camel-wool-101801-max-mara-coat-64686599.shtml"
+   ]
+  },
+  "Finishing and consistency": {
+   "score": 4.0,
+   "basis": "owner_report + photo",
+   "evidence": "Unchanged. No new-coat QC complaint found in 30 owner reports or 16 resale listings (a lapel spot of unknown cause and a dry-cleaner-damaged lining are not manufacturing faults). Close-ups show consistent stitch spacing. Deduction kept for brand copy that contradicts the label (beaver wool vs 90/10) and for Max Mara initially refusing a lining repair, granted once as an exception.",
+   "sources": [
+    "https://forum.purseblog.com/threads/the-beauty-of-max-mara-coats-photos-please.956061/page-13",
+    "https://forum.purseblog.com/threads/the-beauty-of-max-mara-coats-photos-please.956061/page-27",
+    "https://www.net-a-porter.com/variants/images/665933303132717/cu/w1000_q80.jpg"
+   ]
+  }
+ },
+ "review_sample": {
+  "sources": [
+   "PurseForum 'The beauty of Max Mara coats' pages 11, 13, 27, 38 (new) plus 22, 35 (existing entry)",
+   "Mumsnet 2 threads (existing entry)",
+   "Vestiaire Collective: 13 101801-labelled listings (5 sold, 8 active)",
+   "The RealReal: 3 101801-labelled listings (2 sold, 1 active; condition notes not readable behind a sign-up modal, grades only)"
+  ],
+  "n": 46,
+  "n_breakdown": {"forum_and_mumsnet_owners": 30, "resale_listings": 16},
+  "defect_mentions": {
+   "pilling": 0,
+   "lining_split_or_stitch_tear": 2,
+   "pick_stitch_separating": 1,
+   "belt_stitching_resewn": 1,
+   "missing_button": 1,
+   "rubbing_pockets_sleeves": 1,
+   "shape_loss": 0,
+   "excluded_external_damage": 2
+  },
+  "long_term_positive": 9,
+  "long_term_negative": 1,
+  "basis": "n over 20 and 3+ sources, but most owner reports are sibling Max Mara coats, not the 101801",
+  "notes": "Vestiaire 101801 labels are seller-applied; at least 3 units are 1990s. Reddit blocked; eBay sold listings need sign-in; TRR detail pages hide condition notes behind a modal (not bypassed)."
+ },
+ "resale_retention_pct": 25,
+ "resale_source": "The RealReal, 101801-labelled listings, n=3 (2 sold at $940 and $1,700 against TRR est. retail $4,490; 1 active at $1,220 against est. retail $4,790, after TRR markdowns): ratios 21%, 38%, 25%, median 25%. Vestiaire, 101801-labelled, n=13 (5 sold: $140, $255, $498, $513, $525; 8 active $302 to $1,959; several 1990s): median $498 = 11% of $4,350 current US retail. Replaces the 37% in coats.json, which mixed several Max Mara models on TRR. Both figures are thin and include markdown and vintage effects.",
+ "resale_sources": [
+  "https://www.therealreal.com/products/women/clothing/coats/max-mara-virgin-wool-coat-x1dio",
+  "https://www.therealreal.com/products/details/women/clothing/coats/max-mara-max-mara-101801-icon-coat-virgin-wool-coat-wux7n",
+  "https://www.therealreal.com/products/women/clothing/coats/max-mara-virgin-wool-coat-xjtny",
+  "https://us.vestiairecollective.com/women-clothing/coats/max-mara/camel-wool-101801-max-mara-coat-61982085.shtml",
+  "https://us.vestiairecollective.com/women-clothing/coats/max-mara/camel-wool-101801-max-mara-coat-62177666.shtml",
+  "https://us.vestiairecollective.com/women-clothing/coats/max-mara/camel-wool-101801-max-mara-coat-65446429.shtml",
+  "https://us.vestiairecollective.com/women-clothing/coats/max-mara/grey-wool-101801-max-mara-coat-48794746.shtml",
+  "https://us.vestiairecollective.com/women-clothing/coats/max-mara/camel-wool-101801-max-mara-coat-63071307.shtml",
+  "https://us.vestiairecollective.com/women-clothing/coats/max-mara/black-wool-101801-max-mara-coat-63809661.shtml",
+  "https://us.vestiairecollective.com/women-clothing/coats/max-mara/camel-wool-101801-max-mara-coat-64738035.shtml",
+  "https://us.vestiairecollective.com/women-clothing/coats/max-mara/camel-wool-101801-max-mara-coat-64686599.shtml",
+  "https://us.vestiairecollective.com/women-clothing/coats/max-mara/camel-wool-101801-max-mara-coat-65735261.shtml",
+  "https://us.vestiairecollective.com/women-clothing/coats/max-mara/brown-wool-101801-max-mara-coat-66701815.shtml",
+  "https://us.vestiairecollective.com/women-clothing/coats/max-mara/navy-wool-101801-max-mara-coat-64735660.shtml",
+  "https://us.vestiairecollective.com/women-clothing/coats/max-mara/camel-wool-101801-max-mara-coat-49672232.shtml",
+  "https://us.vestiairecollective.com/women-clothing/coats/max-mara/red-wool-101801-max-mara-coat-60387682.shtml"
+ ],
+ "positive_evidence": [
+  "Factory report: 73 stages, supervised artisan sewing groups, in-line QC, retained cloth for repairs.",
+  "Close-ups of the reference coat: dense felted surface, even stitch spacing.",
+  "9 long-term positive owner reports (3 to 25+ years), zero pilling reports; 1990s 101801s still resell in Very Good condition."
+ ],
+ "negative_evidence": [
+  "Signature edge stitch is machine-made; no hand tailoring documented; 'hand-stitched' retailer copy uncorroborated.",
+  "One 10+ year coat: lining split and pick stitching separating; Max Mara repaired only as an exception.",
+  "Lining is cupro (earlier reporting mentioned silk); brand copy mislabels cloth as beaver wool.",
+  "Resale retention for the 101801 about 25% (TRR) and lower for vintage units."
+ ],
+ "confidence": "medium",
+ "searches_used": 5,
+ "notes": "Same check as Brunello Cucinelli coat. No score changes: Cloth 4, Construction 3.5, Durability 4, Finishing 4; Refinement Cut 4.5, Tailoring 4, Details 4.5 (score_1_10 unchanged at 8.6 with Hand 4.5 carried from refinement/coats.json). The check broadened the Durability base (n 18 -> 46) and found the first long-term failure report, which is recorded but does not move the score. Resale 37% -> 25% (item-level)."
+}

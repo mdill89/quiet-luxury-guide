@@ -1,0 +1,662 @@
+{
+ "category": "cashmere_knit",
+ "checked_date": "2026-11-30",
+ "method_notes": "Market values: vintage_and_preowned, preowned, preowned_exists_not_assessed (luxury label with an obvious resale market but no data gathered under the 30-search cap; verdict null), no_meaningful_market (no era premium or collector market expected; verdict buy_new). Prices are asking prices of active listings or figures quoted in dated articles; no sold comps (eBay sold view requires sign-in; The RealReal does not show sold prices). Era labels: documented = dated production, ownership or material change; collector_opinion = enthusiast or critic view. current_retail_usd is copied from the matrix files.",
+ "brands": [
+  {
+   "brand": "Loro Piana",
+   "in_matrix": true,
+   "reference_item": "Parksville Crewneck, Baby Cashmere (FAM9054)",
+   "current_retail_usd": 2250,
+   "market": "preowned",
+   "best_eras": [
+    {
+     "era": "Pre-2013 (before LVMH)",
+     "why": "Opinion based on a men's jacket comparison, not knitwear.",
+     "label": "collector_opinion",
+     "sources": [
+      "https://threadreaderapp.com/thread/1631657898467274753.html"
+     ]
+    }
+   ],
+   "quality_vs_current": {
+    "rating": "unknown",
+    "basis": "No knitwear-specific comparison found; the post-2013 decline claim is about a men's jacket.",
+    "sources": [
+     "https://threadreaderapp.com/thread/1631657898467274753.html"
+    ]
+   },
+   "desirability": {
+    "price_levels": [
+     "The RealReal women's knits: $100.50 to $1,401.25; crew and turtlenecks in Very Good mostly $339 to $577.50",
+     "TRR est. retail shown on those listings $1,630 to $3,250"
+    ],
+    "price_vs_current_retail": "Typical Very Good crew or turtleneck about 15% to 26% of the $2,250 Parksville crew.",
+    "price_type": "Asking prices of active listings seen 2026-11-30, not sold prices. eBay sold view needed sign-in and The RealReal does not show sold prices publicly, so no sold comps were collected.",
+    "sources": [
+     "https://www.therealreal.com/products?keywords=Loro%20Piana%20cashmere%20sweater%20women"
+    ]
+   },
+   "risks": [
+    "Baby cashmere pills and is a moth target",
+    "'As Is' listings are common at the low end; check photos of underarms",
+    "Authentication: buy authenticated"
+   ],
+   "verdict": "buy_vintage",
+   "verdict_era": "Any, pre-owned (pre-2013 if confirmable)",
+   "reason": "Pre-owned Loro Piana knits list at about a fifth of retail and cashmere has no fit risk, so new is hard to justify.",
+   "confidence": "medium",
+   "sources": [
+    "https://threadreaderapp.com/thread/1631657898467274753.html",
+    "https://www.therealreal.com/products?keywords=Loro%20Piana%20cashmere%20sweater%20women"
+   ]
+  },
+  {
+   "brand": "Brunello Cucinelli",
+   "in_matrix": true,
+   "reference_item": "Cashmere sweater, crewneck (Mytheresa P01186849)",
+   "current_retail_usd": 1450,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Barrie",
+   "in_matrix": true,
+   "reference_item": "Iconic oversized cashmere jumper (round neck, C159395753)",
+   "current_retail_usd": 1307,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "The Row",
+   "in_matrix": true,
+   "reference_item": "Noler cashmere sweater (crewneck)",
+   "current_retail_usd": 1700,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Gabriela Hearst",
+   "in_matrix": true,
+   "reference_item": "Lawrence Knit Sweater in Ivory Welfat Cashmere",
+   "current_retail_usd": 2550,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Khaite",
+   "in_matrix": true,
+   "reference_item": "Mae cashmere sweater",
+   "current_retail_usd": 1580,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Max Mara",
+   "in_matrix": true,
+   "reference_item": "Cinema cashmere sweater (crewneck)",
+   "current_retail_usd": 1120,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Johnstons of Elgin",
+   "in_matrix": true,
+   "reference_item": "Lunan Classic Cashmere Crew Jumper",
+   "current_retail_usd": 850,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "Still made in Scotland at its own mill (matrix data), so there is no era arbitrage; no collector market found. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Extreme Cashmere",
+   "in_matrix": true,
+   "reference_item": "n°36 Be Classic sweater",
+   "current_retail_usd": 490,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Toteme",
+   "in_matrix": true,
+   "reference_item": "Cashmere sweater, crewneck (Mid Grey Melange, Mytheresa P01136684)",
+   "current_retail_usd": 750,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "N.Peal",
+   "in_matrix": true,
+   "reference_item": "Women's Evie Classic Round Neck Cashmere Sweater",
+   "current_retail_usd": 345,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Lisa Yang",
+   "in_matrix": true,
+   "reference_item": "The Mable Sweater",
+   "current_retail_usd": 550,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Guest in Residence",
+   "in_matrix": true,
+   "reference_item": "Allday Crew",
+   "current_retail_usd": 495,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Chinti and Parker",
+   "in_matrix": true,
+   "reference_item": "Brushed Cashmere Crew Neck Sweater (KAW2645)",
+   "current_retail_usd": 359,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Vince",
+   "in_matrix": true,
+   "reference_item": "Plush Cashmere Crew Neck Sweater (V162379817)",
+   "current_retail_usd": 468,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "White + Warren",
+   "in_matrix": true,
+   "reference_item": "Essential Cashmere Crewneck",
+   "current_retail_usd": 320,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Naadam",
+   "in_matrix": true,
+   "reference_item": "The Original Cashmere Crewneck Sweater (Women's)",
+   "current_retail_usd": 98,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Everlane",
+   "in_matrix": true,
+   "reference_item": "Cashmere Slim Crew Sweater",
+   "current_retail_usd": 68,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "& Other Stories",
+   "in_matrix": true,
+   "reference_item": "Cashmere Jumper (1233373)",
+   "current_retail_usd": 195,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Quince",
+   "in_matrix": true,
+   "reference_item": "Mongolian Cashmere Crewneck Sweater",
+   "current_retail_usd": 50,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Jenni Kayne",
+   "in_matrix": true,
+   "reference_item": "Cashmere Leni Crewneck",
+   "current_retail_usd": 325,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Prada",
+   "in_matrix": true,
+   "reference_item": "Cashmere crew-neck sweater (P26590_6978_F0002_S_OOO, black)",
+   "current_retail_usd": 2350,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Celine",
+   "in_matrix": true,
+   "reference_item": "Crewneck Sweater in Cashmere (RY16E5590.38BR, black with red Caleche embroidery)",
+   "current_retail_usd": 1800,
+   "market": "vintage_and_preowned",
+   "best_eras": [
+    {
+     "era": "Phoebe Philo era, 2008 to 2018",
+     "why": "Oversized turtlenecks were described by The RealReal as the core of its Old Céline sales (2019).",
+     "label": "collector_opinion",
+     "sources": [
+      "https://www.wmagazine.com/story/old-celine-phoebe-philo-buy-shop"
+     ]
+    }
+   ],
+   "quality_vs_current": {
+    "rating": "unknown",
+    "basis": "No build comparison found.",
+    "sources": [
+     "https://www.wmagazine.com/story/old-celine-phoebe-philo-buy-shop"
+    ]
+   },
+   "desirability": {
+    "price_levels": [
+     "1stDibs (via Marie Claire, Oct 2023): Philo-era mohair and cashmere sweater £504.35; oversized sweater dress £1,471.03"
+    ],
+    "price_vs_current_retail": "About 30% to 40% of the $1,800 current Celine crew for the sweater, after rough currency conversion; one data point.",
+    "price_type": "Asking prices of active listings seen 2026-11-30, not sold prices. eBay sold view needed sign-in and The RealReal does not show sold prices publicly, so no sold comps were collected.",
+    "sources": [
+     "https://marieclaire.co.uk/fashion/shopping/celine-pre-loved"
+    ]
+   },
+   "risks": [
+    "Mohair blends shed; moth",
+    "Oversized fit",
+    "Check 'Céline' accent label"
+   ],
+   "verdict": "buy_vintage",
+   "verdict_era": "Phoebe Philo era",
+   "reason": "For the Philo look the secondary market is the only source and prices sit below current retail.",
+   "confidence": "low",
+   "sources": [
+    "https://marieclaire.co.uk/fashion/shopping/celine-pre-loved",
+    "https://www.wmagazine.com/story/old-celine-phoebe-philo-buy-shop"
+   ]
+  },
+  {
+   "brand": "Chanel",
+   "in_matrix": true,
+   "reference_item": "Pullover, Cashmere, Ivory & Red (P84109 K12187 UF860), Cruise 2026/27",
+   "current_retail_usd": 4150,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Miu Miu",
+   "in_matrix": true,
+   "reference_item": "Cashmere sweater with appliqued chest logo, crew neck, long sleeve (24S MIUJ27Y8, sand beige)",
+   "current_retail_usd": 2640,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Ralph Lauren",
+   "in_matrix": true,
+   "reference_item": "The Iconic Cable-Knit Cashmere Sweater, women's (style 532618)",
+   "current_retail_usd": 498,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Malo",
+   "in_matrix": true,
+   "reference_item": "Crewneck, Cashmere (DXA407 F1Z03, wine berry)",
+   "current_retail_usd": 817.05,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Pringle of Scotland",
+   "in_matrix": true,
+   "reference_item": "Women's Classic Crew Neck Cashmere Jumper (PWF804)",
+   "current_retail_usd": 358.82,
+   "market": "vintage_and_preowned",
+   "best_eras": [
+    {
+     "era": "Made-in-Scotland production, best before the 1990s",
+     "why": "Pringle sold its production facilities and most output is now offshore; vintage Pringle is more likely Scottish-made. Enthusiasts say pre-1990s Scottish cashmere held shape and resisted pilling.",
+     "label": "collector_opinion",
+     "sources": [
+      "https://putthison.com/?p=44067",
+      "https://threadreaderapp.com/scrolly/1597339373900824576"
+     ]
+    },
+    {
+     "era": "Current production",
+     "why": "Matrix reference crew is labeled made in China.",
+     "label": "documented",
+     "sources": []
+    }
+   ],
+   "quality_vs_current": {
+    "rating": "better",
+    "basis": "Documented: production moved offshore (current crew made in China). The quality gap itself is enthusiast opinion, not a measured test.",
+    "sources": [
+     "https://putthison.com/?p=44067",
+     "https://threadreaderapp.com/scrolly/1597339373900824576",
+     "https://putthison.com/its-on-ebay-vintage-pringle-cashmere-sweater"
+    ]
+   },
+   "desirability": {
+    "price_levels": [
+     "Put This On (2011): example vintage Pringle cashmere on eBay at $39.99",
+     "Derek Guy (Nov 2022): vintage knits from reputable brands on eBay from about $40"
+    ],
+    "price_vs_current_retail": "Roughly 11% of the $358.82 current crew at the low end; current price bands not collected.",
+    "price_type": "Examples from articles, not sold comps.",
+    "sources": [
+     "https://putthison.com/its-on-ebay-vintage-pringle-cashmere-sweater",
+     "https://threadreaderapp.com/scrolly/1597339373900824576"
+    ]
+   },
+   "risks": [
+    "Moth holes (check under arms, cuffs, hem)",
+    "Pilling and stretched cuffs or hems",
+    "Older sizing is shorter and boxier; 1980s intarsia and golf styles dominate supply",
+    "Confirm 'Made in Scotland' on the label; later Pringle is not"
+   ],
+   "verdict": "buy_vintage",
+   "verdict_era": "Made-in-Scotland Pringle, pre-1990s preferred",
+   "reason": "Today's Pringle crew is made in China, while a Scottish-made vintage one can be had for a fraction of the price.",
+   "confidence": "medium",
+   "sources": [
+    "https://putthison.com/?p=44067",
+    "https://putthison.com/its-on-ebay-vintage-pringle-cashmere-sweater",
+    "https://threadreaderapp.com/scrolly/1597339373900824576"
+   ]
+  },
+  {
+   "brand": "Allude",
+   "in_matrix": true,
+   "reference_item": "Cashmere Pullover, long sleeve, round neck (265-11233, Fall/Winter 2026/27)",
+   "current_retail_usd": 401.99,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Reformation",
+   "in_matrix": true,
+   "reference_item": "Cashmere Crew (1303678)",
+   "current_retail_usd": 148,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Banana Republic",
+   "in_matrix": true,
+   "reference_item": "Lightweight Cashmere Crew-Neck Sweater (pid 603234)",
+   "current_retail_usd": 160,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Ballantyne",
+   "in_matrix": false,
+   "reference_item": null,
+   "current_retail_usd": null,
+   "market": "vintage_and_preowned",
+   "best_eras": [
+    {
+     "era": "Before 2004, and before the Innerleithen mill closed in 2013",
+     "why": "Ballantyne was run from Italy after a 2004 sale to Charme Investments; its Scottish cashmere mill (Caerlee) shut in 2013.",
+     "label": "documented",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Ballantyne_(company)",
+      "https://putthison.com/?p=44067"
+     ]
+    }
+   ],
+   "quality_vs_current": {
+    "rating": "better",
+    "basis": "Scottish production ended (documented). Quality difference is enthusiast opinion.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ballantyne_(company)",
+     "https://putthison.com/?p=44067",
+     "https://threadreaderapp.com/scrolly/1597339373900824576"
+    ]
+   },
+   "desirability": {
+    "price_levels": [
+     "1stDibs: Ballantyne cashmere $114 to $750, average $176"
+    ],
+    "price_vs_current_retail": "No current Ballantyne retail in the matrix to compare.",
+    "price_type": "Asking prices of active listings seen 2026-11-30, not sold prices. eBay sold view needed sign-in and The RealReal does not show sold prices publicly, so no sold comps were collected.",
+    "sources": [
+     "https://www.1stdibs.com/buy/ballantyne-vintage-cashmere"
+    ]
+   },
+   "risks": [
+    "Moth and pilling",
+    "Intarsia and 1980s shapes dominate",
+    "Confirm Scottish label"
+   ],
+   "verdict": "buy_vintage",
+   "verdict_era": "Scottish-made, pre-2004",
+   "reason": "Scottish-made Ballantyne no longer exists new, and vintage averages under $200.",
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ballantyne_(company)",
+    "https://putthison.com/?p=44067",
+    "https://www.1stdibs.com/buy/ballantyne-vintage-cashmere"
+   ],
+   "note": "Not in the matrix brand files; added because the brief named it as a candidate."
+  }
+ ]
+}

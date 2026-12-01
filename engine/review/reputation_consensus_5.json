@@ -1,0 +1,99 @@
+{
+  "dresses_day": {
+    "brands": {
+      "ME+EM": {
+        "tier": "middle",
+        "reason": "Owners praise the polished cut and sewing, but fibre blends and full price are disputed; many buy only on sale. Well made for contemporary, not at Max Mara or Victoria Beckham level.",
+        "sources": [
+          "https://www.mumsnet.com/talk/style_and_beauty/5395968-meem?page=1",
+          "https://www.trustpilot.com/review/meandem.com?page=2"
+        ]
+      },
+      "Rixo": {
+        "tier": "middle",
+        "reason": "An editor favourite for print, fit and finishing, with good silk pieces. But fabric mixes and consistency vary, and it is liked for design more than for build.",
+        "sources": [
+          "https://www.whowhatwear.com/best-investment-dresses",
+          "https://whowhatwear.com/uk/best-dress-brands",
+          "https://www.trustpilot.com/review/www.rixo.co.uk?page=8"
+        ]
+      },
+      "Vince": {
+        "tier": "middle",
+        "reason": "Dependable silk slip and knit dresses in simple, wearable cuts. Make is decent but not exceptional, and frequent outlet markdowns weaken the value case at full price.",
+        "sources": [
+          "https://www.renttherunway.com/product_reviews/VIN112",
+          "reviewer judgment; no brand-specific source found within the 12-search cap"
+        ]
+      },
+      "Staud": {
+        "tier": "no consensus",
+        "reason": "A trend-led label with little expert or owner discussion of how its dresses wear over time. The few owner reviews are positive on value but note inconsistent fit and quality.",
+        "sources": [
+          "https://thingtesting.com/brands/staud/reviews"
+        ]
+      },
+      "Diane von Furstenberg": {
+        "tier": "middle",
+        "reason": "The wrap dress is a design icon, but the build quality is ordinary for the price and secondhand values are low. It earns its place on the silhouette, not on quality.",
+        "sources": [
+          "https://www.nzherald.co.nz/viva/fashion/what-happened-to-diane-von-furstenbergs-wrap-dress/V7MRT23W75AE3MEFJNGTRQHUEE",
+          "https://time.com/6991198/dvf-wrap-dress-history/"
+        ]
+      },
+      "Reformation": {
+        "tier": "weak",
+        "reason": "Many owners say prices have risen while woven fabrics got thinner and more synthetic, and they flag fit and construction faults. Knits are the exception.",
+        "sources": [
+          "https://thingtesting.com/brands/the-reformation/reviews",
+          "https://ca.trustpilot.com/review/thereformation.com?page=7"
+        ]
+      }
+    }
+  },
+  "dresses_evening": {
+    "brands": {
+      "Self-Portrait": {
+        "tier": "middle",
+        "reason": "Mostly polyester guipure lace that photographs far above its price, which makes it a rental and wedding-guest staple. Durability and fabric quality are below designer evening houses.",
+        "sources": [
+          "https://www.renttherunway.com/product_reviews/SPT4",
+          "https://renttherunway.com/shop/designers/selfportrait/geometric_lace_dress"
+        ]
+      },
+      "Rixo": {
+        "tier": "middle",
+        "reason": "Well-loved silk occasion and wedding-guest dresses with good finishing. It does not make gowns or structured evening pieces at the level of the reference houses.",
+        "sources": [
+          "https://www.whowhatwear.com/best-investment-dresses",
+          "https://rixolondon.com/en-eu/products/ordinia-dress-rose-dot-mix-black"
+        ]
+      },
+      "Rachel Gilbert": {
+        "tier": "middle",
+        "reason": "Heavily embellished Australian gowns sold at luxury retailers like Mytheresa and Harrods, at near-designer prices. There is little independent evidence on durability, and the look is trend-glam rather than a reference.",
+        "sources": [
+          "https://www.mytheresa.com/at/en/women/rachel-gilbert-tessa-embellished-gown-black-p01125700",
+          "https://harrods.com/en-gb/p/embellished-sadie-gown-000000000007949905",
+          "reviewer judgment; no brand-specific source found within the 12-search cap"
+        ]
+      },
+      "Badgley Mischka": {
+        "tier": "middle",
+        "reason": "A long-running American gown label. Renters praise heavy, rich fabrics but note zipper and fit lapses. Make is solid for department-store evening wear, a clear step below Monique Lhuillier's main line.",
+        "sources": [
+          "https://www.renttherunway.com/product_reviews/BM745",
+          "https://www.dillards.com/brand/Badgley+Mischka/women-dresses/occasion_wedding---mother-of-the-bride"
+        ]
+      },
+      "ML Monique Lhuillier": {
+        "tier": "middle",
+        "reason": "The diffusion line of a strong house: similar romantic designs in cheaper fabrics with simpler construction, at department-store prices. One tier below the main line.",
+        "sources": [
+          "https://theoutnet.com/en-nl/shop/designers/ml-monique-lhuillier",
+          "reviewer judgment; no brand-specific source found within the 12-search cap"
+        ]
+      }
+    }
+  }
+}

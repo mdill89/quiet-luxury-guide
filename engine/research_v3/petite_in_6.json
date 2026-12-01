@@ -1,0 +1,614 @@
+[
+ {
+  "cat": "heels",
+  "b": "Manolo Blahnik",
+  "n": "BB 70 pump, kid leather",
+  "url": "https://www.mytheresa.com/us/en/women/manolo-blahnik-bb-leather-pumps-brown-p01262297",
+  "price": 865,
+  "heel_mm": 70.0,
+  "known": {
+   "Heel height (mm)": "70",
+   "Fit notes": "Slim fit, low vamp; the 70 is the height owners praise."
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Gianvito Rossi",
+  "n": "Gianvito 70 leather pump",
+  "url": "https://www.net-a-porter.com/en-us/shop/product/gianvito-rossi/shoes/mid-heel/gianvito-70-leather-pumps/1647597321400062",
+  "price": 850,
+  "heel_mm": 70.0,
+  "known": {
+   "Heel height (mm)": "70",
+   "Fit notes": "Narrow and close."
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Roger Vivier",
+  "n": "Belle Vivier 45 pump (calf or suede)",
+  "url": "https://www.mytheresa.com/us/en/women/roger-vivier-belle-vivier-leather-pumps-black-p00244960",
+  "price": 985,
+  "heel_mm": 45.0,
+  "known": {
+   "Heel height (mm)": "45",
+   "Fit notes": "Low vamp; can gape or slip if sized up.",
+   "Alteration": "Cobbler stretching at the sides helps (owner suggestion)."
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Prada",
+  "n": "Pointed leather pump 85",
+  "url": "https://www.mytheresa.com/us/en/women/prada-leather-pumps-black-p01094263",
+  "price": 1320,
+  "heel_mm": 85.0,
+  "known": {
+   "Heel height (mm)": "85",
+   "Fit notes": "Narrow point."
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Chanel",
+  "n": "Two-tone cap-toe slingback (lambskin and patent calf)",
+  "url": null,
+  "price": 1450,
+  "heel_mm": 66.0,
+  "known": {
+   "Heel height (mm)": "66",
+   "Fit notes": "Elastic-backed slingback; mid heel."
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Gucci",
+  "n": "Signora 85 Horsebit pump",
+  "url": "https://www.mytheresa.com/us/en/women/gucci-signora-85-horsebit-leather-pumps-burgundy-p01154786",
+  "price": 1180,
+  "heel_mm": 85.0,
+  "known": {
+   "Heel height (mm)": "85",
+   "Fit notes": "Block heel is steadier than a stiletto."
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Saint Laurent",
+  "n": "Jeanne 75 leather slingback",
+  "url": "https://www.mytheresa.com/us/en/women/saint-laurent-jeanne-75-leather-slingback-pumps-black-p01086679",
+  "price": 1400,
+  "heel_mm": 75.0,
+  "known": {
+   "Heel height (mm)": "75"
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Hermès",
+  "n": "Nicoletta 70 pump",
+  "url": null,
+  "price": 1500,
+  "heel_mm": 70.0,
+  "known": {
+   "Heel height (mm)": "70",
+   "Fit notes": "One 2023 PurseForum poster advises sizing well up in Hermès pointed pumps (previous pass, n=1).",
+   "Alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly."
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Christian Louboutin",
+  "n": "Kate 70 pump",
+  "url": null,
+  "price": null,
+  "heel_mm": 70.0,
+  "known": {
+   "Heel height (mm)": "70"
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Sarah Flint",
+  "n": "Perfect Pump 85, calf",
+  "url": "https://www.sarahflint.com/products/perfect-pump-85-black-calf",
+  "price": 495,
+  "heel_mm": 85.0,
+  "known": {
+   "Heel height (mm)": "85",
+   "Fit notes": "Snug initially, relaxes in width.",
+   "Alteration": "Stretches with wear."
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Ferragamo",
+  "n": "Vara 70 bow pump (Carla 70), kid leather",
+  "url": "https://www.ferragamo.com/shop/us/en/women/shoes/pumps/carla-70-20-795026",
+  "price": 1090,
+  "heel_mm": 70.0,
+  "known": {
+   "Heel height (mm)": "70"
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Aquazzura",
+  "n": "Bow Tie 85 suede pump",
+  "url": "https://www.mytheresa.com/us/en/women/aquazzura-bow-tie-85-suede-pumps-blue-p01097541",
+  "price": 980,
+  "heel_mm": 85.0,
+  "known": {
+   "Heel height (mm)": "85",
+   "Fit notes": "Side cutouts reduce hold at the waist of the foot."
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Jimmy Choo",
+  "n": "Romy 85 suede pump",
+  "url": "https://us.jimmychoo.com/en/women/shoes/romy-85/navy-suede-pointy-toe-pumps--ROMY85SUE040014.html",
+  "price": 850,
+  "heel_mm": 85.0,
+  "known": {
+   "Heel height (mm)": "85",
+   "Fit notes": "Standard pointed pump; forgiving for a wider forefoot per owners."
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Valentino Garavani",
+  "n": "Rockstud caged pump 65 (Rockstud Strappy Pointed Toe Pump), patent leather",
+  "url": "https://www.nordstrom.com/s/rockstud-strappy-pointed-toe-pump-women/3139048",
+  "price": 1190,
+  "heel_mm": 65.0,
+  "known": {
+   "Heel height (mm)": "65",
+   "Fit notes": "Runs small: Nordstrom size note says order a half size up; customer fit meter 'slightly small', width true. One reviewer needed a full size up for toe room.",
+   "Alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly."
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Stuart Weitzman",
+  "n": "Stuart 85 pump",
+  "url": "https://www.stuartweitzman.com/products/stuart-85-pump/SA273.html",
+  "price": 475,
+  "heel_mm": 85.0,
+  "known": {
+   "Heel height (mm)": "85",
+   "Fit notes": "Wide widths offered at times (a reviewer bought 8W).",
+   "Alteration": "Cobbler stretching."
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Larroudé",
+  "n": "Ines pump 64 (2.5in stiletto, instep and ankle straps), box leather",
+  "url": "https://larroude.com/products/black-ines-pump-leather",
+  "price": 350,
+  "heel_mm": 64.0,
+  "known": {
+   "Heel height (mm)": "64",
+   "Fit notes": "No brand fit statement; one Nordstrom reviewer found it true to length but narrow.",
+   "Alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly."
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Bottega Veneta",
+  "n": "Allegra square-toe pump 90 (curved block heel), leather",
+  "url": "https://www.nordstrom.com/s/lucy-square-toe-pump-women/8867385",
+  "price": 1200,
+  "heel_mm": 90.0,
+  "known": {
+   "Heel height (mm)": "90",
+   "Fit notes": "Brand says true to size; the one Nordstrom reviewer had heel slip in both her usual and a half size smaller; reviewer tag 'runs large', width slightly wide.",
+   "Alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly."
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Casadei",
+  "n": "Blade calf pump (stainless-steel blade heel, 115mm)",
+  "url": "https://us.levelshoes.com/casadei-blade-pumps-pink-calf-leather-women-stiletto-heels-751ptg.html",
+  "price": 703,
+  "heel_mm": 115.0,
+  "known": {
+   "Heel height (mm)": "115"
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Tom Ford",
+  "n": "Padlock leather pump (pointed toe, ankle strap with padlock and key, 110mm)",
+  "url": "https://www.mytheresa.com/en-us/tom-ford-padlock-leather-pumps-1749238.html",
+  "price": 965,
+  "heel_mm": 110.0,
+  "known": {
+   "Heel height (mm)": "110",
+   "Fit notes": "Ankle strap holds the heel, which helps against heel slip."
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Malone Souliers",
+  "n": "Maureen 85 calf pump (curved cross straps, pointed toe)",
+  "url": "https://us.levelshoes.com/malone-souliers-maureen-pumps-black-calf-leather-women-pumps-dxnapz",
+  "price": 780,
+  "heel_mm": 85.0,
+  "known": {
+   "Heel height (mm)": "85",
+   "Fit notes": "Cross straps over the instep hold the foot; runs small."
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Dior",
+  "n": "J'Adior slingback pump 100, embroidered cotton",
+  "url": null,
+  "price": 1190,
+  "heel_mm": 100.0,
+  "known": {
+   "Heel height (mm)": "100",
+   "Fit notes": "Editor found it ran big and went a half size down; brand pages vary between true to size and half size up.",
+   "Alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly."
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Amina Muaddi",
+  "n": "Holli slingback pump 70, leather (martini heel)",
+  "url": "https://www.mytheresa.com/us/en/women/amina-muaddi-holli-70-leather-slingback-pumps-black-p01055002",
+  "price": 840,
+  "heel_mm": 70.0,
+  "known": {
+   "Heel height (mm)": "70",
+   "Fit notes": "Mytheresa notes runs slightly small; Nordstrom reviewers split (narrow and small vs slightly large); one bought three sizes because Amina sizing varies by style. Farfetch contributor: half size down in slingbacks.",
+   "Alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly."
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Schutz",
+  "n": "Lou pump 100, suede",
+  "url": "https://www.zappos.com/p/womens-schutz-lou/product/9357512",
+  "price": 148,
+  "heel_mm": 100.0,
+  "known": {
+   "Heel height (mm)": "100",
+   "Fit notes": "Zappos fit survey: 83% true to size; heel slip reported.",
+   "Alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly."
+  }
+ },
+ {
+  "cat": "heels",
+  "b": "Paris Texas",
+  "n": "Lidia slingback pump 70, leather",
+  "url": "https://www.mytheresa.com/us/en/women/paris-texas-lidia-70-leather-slingback-pumps-white-p01143866",
+  "price": 795,
+  "heel_mm": 70.0,
+  "known": {
+   "Heel height (mm)": "70",
+   "Alteration": "Shoes: a cobbler can stretch leather slightly and add heel grips or pads; patent and fabric stretch poorly."
+  }
+ },
+ {
+  "cat": "loafers",
+  "b": "Gucci",
+  "n": "Jordaan horsebit loafer (women's, calf)",
+  "url": "https://www.nordstrom.com/s/gucci-jordaan-bit-loafer-women/7839283",
+  "price": 1090,
+  "heel_mm": null,
+  "known": {
+   "Heel height (mm)": "13"
+  }
+ },
+ {
+  "cat": "loafers",
+  "b": "Loro Piana",
+  "n": "Summer Charms Walk loafer (suede)",
+  "url": "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html",
+  "price": 1190,
+  "heel_mm": null,
+  "known": {
+   "Heel note": "Very low cup sole; exact height not published.",
+   "Fit notes": "Soft, close fit that relaxes with wear."
+  }
+ },
+ {
+  "cat": "loafers",
+  "b": "Hermès",
+  "n": "Paris loafer (goatskin)",
+  "url": null,
+  "price": 1450,
+  "heel_mm": null,
+  "known": {
+   "Heel height (mm)": "17"
+  }
+ },
+ {
+  "cat": "loafers",
+  "b": "Tod's",
+  "n": "Gommino driving shoe (calf or suede)",
+  "url": "https://www.mytheresa.com/us/en/women/tods-gommino-leather-driving-shoes-black-p01073506",
+  "price": 995,
+  "heel_mm": null,
+  "known": {
+   "Heel note": "Flat; pebbles wrap the heel."
+  }
+ },
+ {
+  "cat": "loafers",
+  "b": "Saint Laurent",
+  "n": "Le Loafer penny slipper, leather (gathered toe, Cassandre plaque)",
+  "url": "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/shoes/loafers/le-loafer-logo-embellished-slip-ons/46376663162979529",
+  "price": 1100,
+  "heel_mm": null,
+  "known": {
+   "Fit notes": "Slipper cut: heel slip risk for narrow heels (general, not reported)."
+  }
+ },
+ {
+  "cat": "loafers",
+  "b": "Jamie Haller",
+  "n": "The Penny Loafer (leather)",
+  "url": "https://www.net-a-porter.com/en-us/shop/product/jamie-haller/shoes/loafers/leather-loafers/46376663162974989",
+  "price": 625,
+  "heel_mm": null,
+  "known": {
+   "Heel note": "Low flat heel; height not published by any stockist found.",
+   "Fit notes": "Close, glove-like fit that molds; leather does not stretch much per Clare V."
+  }
+ },
+ {
+  "cat": "loafers",
+  "b": "The Row",
+  "n": "Soft Leather Loafer",
+  "url": "https://www.modaoperandi.com/women/p/the-row/soft-loafer/708161",
+  "price": 1250,
+  "heel_mm": null,
+  "known": {
+   "Heel note": "Thin sole, essentially flat (photo)."
+  }
+ },
+ {
+  "cat": "loafers",
+  "b": "J.M. Weston",
+  "n": "180 moccasin loafer, women's, calf",
+  "url": "https://jmweston.com/products/mocassin-180-femme-cuir-lisse-blanc?country=US",
+  "price": 1070,
+  "heel_mm": null,
+  "known": {
+   "Fit notes": "Heel counter is low; heel slip is the common fitting problem."
+  }
+ },
+ {
+  "cat": "loafers",
+  "b": "Sarah Flint",
+  "n": "Judy loafer (pebbled calf)",
+  "url": "https://www.sarahflint.com/products/judy-loafer-black-pebbled-leather",
+  "price": 425,
+  "heel_mm": null,
+  "known": {
+   "Heel height (mm)": "15"
+  }
+ },
+ {
+  "cat": "loafers",
+  "b": "Bottega Veneta",
+  "n": "Astaire knot loafer, calf",
+  "url": "https://www.fwrd.com/v/astaire-loafers",
+  "price": 1100,
+  "heel_mm": null,
+  "known": {
+   "Fit notes": "True to size (retailer)."
+  }
+ },
+ {
+  "cat": "loafers",
+  "b": "Prada",
+  "n": "Brushed leather penny loafer (low heel, rubber sole)",
+  "url": "https://www.mytheresa.com/us/en/women/prada-leather-penny-loafers-black-p01125540",
+  "price": 1320,
+  "heel_mm": null,
+  "known": {
+   "Heel height (mm)": "25"
+  }
+ },
+ {
+  "cat": "loafers",
+  "b": "Ferragamo",
+  "n": "Maryan Gancini moc-toe loafer",
+  "url": "https://www.nordstrom.com/s/ferragamo-maryan-soft-loafer/8979946",
+  "price": 1090,
+  "heel_mm": null,
+  "known": {
+   "Heel note": "Slight stacked heel."
+  }
+ },
+ {
+  "cat": "loafers",
+  "b": "Church's",
+  "n": "Pembrey W loafer (polished fumé calf)",
+  "url": "https://church-footwear.com/us/en/p/polished-fume-loafer/DD0046_9EM_F0ADY",
+  "price": 1150,
+  "heel_mm": null,
+  "known": {
+   "Heel note": "Low stacked leather heel."
+  }
+ },
+ {
+  "cat": "loafers",
+  "b": "Aeyde",
+  "n": "Aldous penny loafer (nappa or suede)",
+  "url": "https://www.net-a-porter.com/en-us/shop/product/aeyde/shoes/loafers/aldous-suede-penny-loafers/46376663163112811",
+  "price": 595,
+  "heel_mm": null,
+  "known": {}
+ },
+ {
+  "cat": "loafers",
+  "b": "Crockett & Jones",
+  "n": "Lucy penny loafer, black calf (women's, Last 613)",
+  "url": "https://us.crockettandjones.com/products/lucy-black-calf",
+  "price": 920,
+  "heel_mm": null,
+  "known": {
+   "Fit notes": "Fit in person if at all possible."
+  }
+ },
+ {
+  "cat": "ballet_flats",
+  "b": "Chanel",
+  "n": "Two-tone cap-toe ballet flat, lambskin",
+  "url": null,
+  "price": 1075,
+  "heel_mm": null,
+  "known": {
+   "Heel height (mm)": "10",
+   "Fit notes": "Lambskin gives; do not size so it is snug-loose at purchase."
+  }
+ },
+ {
+  "cat": "ballet_flats",
+  "b": "Alaïa",
+  "n": "Fishnet (mesh) ballet flat with buckle strap",
+  "url": "https://www.mytheresa.com/us/en/women/alaia-suede-trimmed-fishnet-ballet-flats-brown-p01045937",
+  "price": 990,
+  "heel_mm": null,
+  "known": {
+   "Fit notes": "Buckle strap holds the foot; helpful against heel slip."
+  }
+ },
+ {
+  "cat": "ballet_flats",
+  "b": "Le Monde Béryl",
+  "n": "Luna slipper",
+  "url": "https://lemondeberyl.com/products/luna-slipper-black-leather",
+  "price": 535,
+  "heel_mm": null,
+  "known": {
+   "Heel height (mm)": "8"
+  }
+ },
+ {
+  "cat": "ballet_flats",
+  "b": "Miu Miu",
+  "n": "Satin ballet flats (leather sole)",
+  "url": "https://www.mytheresa.com/us/en/women/miu-miu-satin-ballet-flats-black-p00744558",
+  "price": null,
+  "heel_mm": null,
+  "known": {
+   "Fit notes": "Runs slightly large."
+  }
+ },
+ {
+  "cat": "ballet_flats",
+  "b": "The Row",
+  "n": "Ava ballet flat",
+  "url": "https://www.mytheresa.com/ca/en/women/the-row-ava-leather-ballet-flats-black-p00409170",
+  "price": null,
+  "heel_mm": null,
+  "known": {}
+ },
+ {
+  "cat": "ballet_flats",
+  "b": "Loro Piana",
+  "n": "Rebecca ballet flat (calfskin)",
+  "url": "https://us.loropiana.com/en/shoes/woman/rebecca/rebecca-ballet-flat-FAR1164_F8B8.html",
+  "price": 975,
+  "heel_mm": null,
+  "known": {}
+ },
+ {
+  "cat": "ballet_flats",
+  "b": "Manolo Blahnik",
+  "n": "Hangisi flat (satin, crystal buckle, pointed toe)",
+  "url": "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/ballet-flats/hangisi-embellished-glittered-satin-point-toe-flats/1647597286939993",
+  "price": 1395,
+  "heel_mm": null,
+  "known": {
+   "Fit notes": "Narrow; heel slip reported on the mule version."
+  }
+ },
+ {
+  "cat": "ballet_flats",
+  "b": "Ferragamo",
+  "n": "Varina ballet flat (calf / patent cap)",
+  "url": "https://www.nordstrom.com/s/ferragamo-varina-leather-flat-women/2950723",
+  "price": 780,
+  "heel_mm": null,
+  "known": {
+   "Heel note": "Very low; Ferragamo does not state the height on retailer pages read."
+  }
+ },
+ {
+  "cat": "ballet_flats",
+  "b": "Repetto",
+  "n": "Cendrillon ballerina, nappa calf, leather sole (V086VE)",
+  "url": "https://repetto.com/en/cendrillon-ballerinas-black-v086ve-410-en.html?country=US",
+  "price": 425,
+  "heel_mm": null,
+  "known": {
+   "Heel height (mm)": "10",
+   "Fit notes": "Runs small; drawstring helps a narrow heel."
+  }
+ },
+ {
+  "cat": "ballet_flats",
+  "b": "Roger Vivier",
+  "n": "Belle Vivier ballerina, nappa leather (square toe, metal buckle)",
+  "url": "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/ballet-flats/belle-vivier-patent-leather-ballet-flats/19971654706666285",
+  "price": 960,
+  "heel_mm": null,
+  "known": {
+   "Heel height (mm)": "25",
+   "Fit notes": "The buckle edge can press on the top of the foot when walking (1 owner, Trompette)."
+  }
+ },
+ {
+  "cat": "ballet_flats",
+  "b": "Sarah Flint",
+  "n": "Natalie flat 10 mm (vachetta calf)",
+  "url": "https://www.sarahflint.com/products/natalie-black-vachettak",
+  "price": 375,
+  "heel_mm": null,
+  "known": {
+   "Heel height (mm)": "10"
+  }
+ },
+ {
+  "cat": "ballet_flats",
+  "b": "Aeyde",
+  "n": "Uma nappa ballet flat",
+  "url": "https://www.flannels.com/aeyde-womens-uma-nappa-leather-ballet-pumps-231990",
+  "price": 450,
+  "heel_mm": null,
+  "known": {
+   "Fit notes": "Runs large (retailer)."
+  }
+ },
+ {
+  "cat": "ballet_flats",
+  "b": "Khaite",
+  "n": "Marcy flat (mesh with nappa lambskin trim)",
+  "url": "https://khaite.com/products/marcy-flat-in-black-nude",
+  "price": 790,
+  "heel_mm": null,
+  "known": {
+   "Fit notes": "Runs large."
+  }
+ },
+ {
+  "cat": "ballet_flats",
+  "b": "Valentino Garavani",
+  "n": "Rockstud pointed-toe ballet flat with ankle strap, leather",
+  "url": null,
+  "price": 890,
+  "heel_mm": null,
+  "known": {
+   "Fit notes": "Heel slip in non-strapped versions."
+  }
+ }
+]

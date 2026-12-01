@@ -1,0 +1,41 @@
+{
+ "flats_loafers": {
+  "Loewe": {
+   "demand_cat": 2.5,
+   "insider_cat": 5,
+   "lists_naming": 2,
+   "lists_naming_ids": [
+    "F2",
+    "F7"
+   ],
+   "lyst_hottest_products": [],
+   "icons": [],
+   "note": "Named in 2 of 14 dated lists, both PORTER: F2 picks the Petal Anagram leather ballet flat; F7 (best ballet flats) includes a Loewe x Paula's Ibiza suede Mary Jane espadrille, a seasonal collaboration, not a core flat (counted because the editor placed it as a ballet-flat pick; without it demand_cat would be 2.0). Absent from all 12 other lists, including every loafer list. No Loewe flat in Lyst hottest products Q4-25 to Q3-26. The Toy slipper (FW23 runway) had buzz but is off the US brand site after the 2025 creative-director change, so no icon is credited.",
+   "sources": [
+    "https://www.net-a-porter.com/en-hk/porter/article-608ecabfc59bb432/fashion/fashion-memo/shoe-trends",
+    "https://www.net-a-porter.com/porter/article-5395e41f6e7285eb/",
+    "https://hypebeast.com/2023/8/loewe-toy-slipper-fall-winter-2023-runway-ken-kenergy-barbie-jonathan-anderson",
+    "https://www.loewe.com/usa/en/women/shoes/flats"
+   ]
+  }
+ },
+ "coats": {
+  "Loewe": {
+   "demand_cat": 2.0,
+   "insider_cat": 3.5,
+   "lists_naming": 1,
+   "lists_naming_ids": [
+    "C10"
+   ],
+   "lyst_hottest_products": [],
+   "undated_lists_naming": 1,
+   "icons": [],
+   "note": "Named in 1 of 10 dated coat lists: WWW's cashmere investment coats (Jan 2025) names the double-breasted cashmere coat as best oversized cashmere coat. C8 (FASHION Magazine) names a Loewe drawstring jacket, a jacket rather than a coat, so not counted (counting it would give 3.5). Also in the undated Harper's list (Pebble corduroy-trimmed wool coat). No icon coat; seasonal styles.",
+   "sources": [
+    "https://whowhatwear.com/fashion/outerwear/best-cashmere-coats",
+    "https://fashionmagazine.com/style/best-cold-weather-coats/",
+    "https://www.aol.com/19-wool-coats-combine-classic-144200354.html"
+   ]
+  }
+ }
+}

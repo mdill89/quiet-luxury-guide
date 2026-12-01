@@ -1,0 +1,724 @@
+{
+ "category": "heels",
+ "job": "heels_add",
+ "checked_date": "2026-12-01",
+ "weights": {
+  "Upper and lining": 15,
+  "Construction": 20,
+  "Comfort and fit": 25,
+  "Durability": 15,
+  "Finishing and silhouette": 25
+ },
+ "method_notes": "Rubric v3 heels REVISED weights (Upper 15, Construction 20, Comfort and fit 25, Durability 15, Finishing and silhouette 25). Only heels 40mm or higher. Scores RAW 0-5, n recorded, no pre-shrinkage; quality_1_10_raw = 2 x weighted mean of evidenced criteria; pieces under 50% evidenced weight are excluded from the brand mean. Comfort only with an editor wear test or 3+ owner reports on that piece; editor roundups without a wear test are noted but not scored. Construction from brand or retailer copy capped at 3.5 (scored 3 here because the copy covers only the heel or assembly). Mill disclosure never moves a score. demand_cat by the heels formula in research_v3/shoe_desirability_cat.json: none of the three is in its 10 dated lists or Lyst entries, so 1.0. Full-price checks in the holiday sale period. Search budget shared with boots_add (26 total).",
+ "brands": [
+  {
+   "brand": "Tom Ford",
+   "pieces": [
+    {
+     "name": "Padlock leather pump (pointed toe, ankle strap with padlock and key, 110mm)",
+     "why_core": "Tom Ford's named heel icon since the Fall 2012 collection (1stDibs); still sold in pump, slingback and sandal versions (Mytheresa, Level Shoes, Harrods).",
+     "price_usd": 965,
+     "price_source": "https://www.mytheresa.com/en-us/tom-ford-padlock-leather-pumps-1749238.html",
+     "price_note": "$965 list; $675 on Mytheresa (30% off, final sale) on 2026-12-01.",
+     "spec_sheet": {
+      "composition": "upper goat leather; lining leather; insole leather; sole leather",
+      "heel_mm": 110,
+      "construction": "unknown",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/en-us/tom-ford-padlock-leather-pumps-1749238.html"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Goat leather upper, leather lining, insole and sole (Mytheresa).",
+       "sources": [
+        "https://www.mytheresa.com/en-us/tom-ford-padlock-leather-pumps-1749238.html"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction undisclosed (no shank, counter or heel-block detail); not assumed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear test or 3+ owner reports on the Padlock found. A decentfoot.com 'honest review' was checked and excluded: templated roundup with no wear test and self-contradicting claims.",
+       "sources": [
+        "https://decentfoot.com/?p=10633"
+       ],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": [],
+       "n": 0
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": 110,
+      "toe_box_room": "Pointed toe; Mytheresa says slightly narrow.",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "True to size, slightly narrow (Mytheresa).",
+      "slip_risk": "Leather sole on a 110mm stiletto: high slip and stability risk on polished or wet floors.",
+      "cobbler_rubber_sole": "A cobbler can glue a thin rubber half-sole over a leather forepart (routine on designer pumps; see heels_a guidance).",
+      "fit_notes": "Ankle strap holds the heel, which helps against heel slip.",
+      "care": null,
+      "weight_or_warmth": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": "Tom Ford Madison Avenue store (not verified this pass); Mytheresa online.",
+      "returns": null,
+      "caveat": "An icon, but 110mm with a sharp point: not a shoe for a buyer who puts stability first."
+     },
+     "sources": [
+      "https://www.mytheresa.com/en-us/tom-ford-padlock-leather-pumps-1749238.html",
+      "https://www.1stdibs.com/buy/tom-ford-padlock-heels",
+      "https://decentfoot.com/?p=10633"
+     ],
+     "evidenced_weight": 0.15,
+     "quality_1_10_raw": 8.0,
+     "in_brand_mean": false
+    },
+    {
+     "name": "85 patent-leather pump (pointed toe, ankle strap)",
+     "why_core": "The lower-heel version of the Tom Ford pointed pump in the current Net-a-Porter assortment; the most wearable height of the house's core pump shape.",
+     "price_usd": 1350,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/tom-ford/shoes/mid-heel/85-patent-leather-pumps/46376663163051938",
+     "price_note": "$1,350 list; $810 at NAP (40% off) on 2026-12-01.",
+     "spec_sheet": {
+      "composition": "upper patent leather; lining not stated; sole not stated",
+      "heel_mm": 85,
+      "construction": "unknown",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/tom-ford/shoes/mid-heel/85-patent-leather-pumps/46376663163051938"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Patent leather upper; lining and sole not stated (NAP).",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/tom-ford/shoes/mid-heel/85-patent-leather-pumps/46376663163051938"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction undisclosed (no shank, counter or heel-block detail); not assumed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": [],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": [],
+       "n": 0
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": 85,
+      "toe_box_room": "Sharply pointed (NAP).",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "slip_risk": "Stiletto; sole material not stated.",
+      "cobbler_rubber_sole": "A cobbler can glue a thin rubber half-sole over a leather forepart (routine on designer pumps; see heels_a guidance).",
+      "fit_notes": "Slim ankle strap.",
+      "care": null,
+      "weight_or_warmth": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": "Net-a-Porter online.",
+      "returns": null,
+      "caveat": "Lower than the Padlock, but still a pointed stiletto; patent creases at the toe."
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/tom-ford/shoes/mid-heel/85-patent-leather-pumps/46376663163051938"
+     ],
+     "evidenced_weight": 0.15,
+     "quality_1_10_raw": 6.0,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Good materials (goat leather lined in leather, Italy) and a named icon, but no construction, wear or durability evidence was found. Not enough to score.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": "https://www.1stdibs.com/buy/tom-ford-padlock-heels",
+    "resale_score": null,
+    "demand_score": 1.0,
+    "insider_score": 5,
+    "demand_basis": "demand_cat formula (0 of 10 dated heel lists, no Lyst entry) + insider judgment",
+    "fullprice_score": 3,
+    "staying_power": 8,
+    "since_year": 2012,
+    "taste_score": 6,
+    "evidence": {
+     "demand": {
+      "note": "Not named in any of the 10 dated heel lists and no Lyst hottest-product entry -> 1.0 by formula.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "insider": {
+      "note": "Blind consensus lists Tom Ford as missing, citing the Padlock pump and collector resale.",
+      "sources": [
+       "review/reputation_consensus.json"
+      ]
+     },
+     "resale": {
+      "note": "1stDibs Padlock asking prices $340-1,100 (average $629, n not given); Fashionphile sold an unworn suede Padlock at $595. No sold-vs-retail percentage computed.",
+      "sources": [
+       "https://www.1stdibs.com/buy/tom-ford-padlock-heels",
+       "https://www.fashionphile.com/products/tom-ford-suede-padlock-ankle-strap-pumps-37-brown-85348"
+      ]
+     },
+     "fullprice": {
+      "note": "Padlock 30% off at Mytheresa; 85 pump 40% off at NAP (holiday sale period).",
+      "sources": [
+       "https://www.mytheresa.com/en-us/tom-ford-padlock-leather-pumps-1749238.html",
+       "https://www.net-a-porter.com/en-us/shop/product/tom-ford/shoes/mid-heel/85-patent-leather-pumps/46376663163051938"
+      ]
+     },
+     "staying_power": {
+      "note": "Padlock introduced Fall 2012 (1stDibs).",
+      "sources": [
+       "https://www.1stdibs.com/buy/tom-ford-padlock-heels"
+      ]
+     },
+     "taste": {
+      "note": "Padlock and key charm is a conspicuous signature; the plain 85 pump is discreet.",
+      "sources": [
+       "https://www.mytheresa.com/en-us/tom-ford-padlock-leather-pumps-1749238.html"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "Only spec sheets; deep markdowns in season; the icon is a 110mm stiletto with hardware. The only 'review' found was a templated page, excluded.",
+   "positive_evidence": "Padlock has 14 years of continuity and an active resale market; ankle straps on both pumps hold the foot.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Malone Souliers",
+   "pieces": [
+    {
+     "name": "Maureen 85 calf pump (curved cross straps, pointed toe)",
+     "why_core": "Maureen is the house's signature: sold as mule, pump and slingback (Marion) and at 70 and 85mm across Level Shoes and Harrods; retailer copy calls the straps iconic.",
+     "price_usd": 780,
+     "price_source": "https://us.levelshoes.com/malone-souliers-maureen-pumps-black-calf-leather-women-pumps-dxnapz",
+     "spec_sheet": {
+      "composition": "upper calf leather; lining, insole and sole not stated",
+      "heel_mm": 85,
+      "construction": "unknown",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://us.levelshoes.com/malone-souliers-maureen-pumps-black-calf-leather-women-pumps-dxnapz"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Calf leather upper; lining not stated (Level Shoes).",
+       "sources": [
+        "https://us.levelshoes.com/malone-souliers-maureen-pumps-black-calf-leather-women-pumps-dxnapz"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Construction undisclosed (no shank, counter or heel-block detail); not assumed.",
+       "sources": []
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear test on this pump. Who What Wear (2016) credits the brand's bespoke-honed lasts for comfort, and a 2024 designdash roundup praises the Maureen mule's cushioned footbed; neither is a wear test of this piece.",
+       "sources": [
+        "https://www.whowhatwear.com/most-comfortable-high-heels",
+        "https://designdash.com/design/from-hangisi-to-oasis-the-most-comfortable-luxury-heels"
+       ],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": [],
+       "n": 0
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": 85,
+      "toe_box_room": "Pointed toe.",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Runs small: take half to a full size up (Level Shoes).",
+      "slip_risk": "Stiletto; sole material not stated.",
+      "cobbler_rubber_sole": "A cobbler can glue a thin rubber half-sole over a leather forepart (routine on designer pumps; see heels_a guidance).",
+      "fit_notes": "Cross straps over the instep hold the foot; runs small.",
+      "care": null,
+      "weight_or_warmth": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": "Online (Level Shoes US, Harrods); US store presence not verified.",
+      "returns": null,
+      "caveat": "A 70mm Maureen exists (Level Shoes) and is the better height for stability; size up."
+     },
+     "sources": [
+      "https://us.levelshoes.com/malone-souliers-maureen-pumps-black-calf-leather-women-pumps-dxnapz",
+      "https://us.levelshoes.com/malone-souliers-maureen-70-pumps-black-leather-women-stiletto-heels-fiwivr.html",
+      "https://www.whowhatwear.com/most-comfortable-high-heels",
+      "https://designdash.com/design/from-hangisi-to-oasis-the-most-comfortable-luxury-heels"
+     ],
+     "evidenced_weight": 0.15,
+     "quality_1_10_raw": 7.0,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Marion 85 leather slingback pump (buckle)",
+     "why_core": "The slingback version of the Maureen with a supportive buckled strap, per Harrods; part of the same core family.",
+     "price_usd": null,
+     "price_source": "https://www.harrods.com/en-jo/p/malone-souliers-leather-marion-slingback-pumps-85-000000000007827370",
+     "price_note": "Out of stock at Harrods; price not shown.",
+     "spec_sheet": {
+      "composition": "upper 100% leather; lining 100% leather; sole 100% leather",
+      "heel_mm": 85,
+      "construction": "hand-assembled in the label's Italian workshop (retailer copy)",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.harrods.com/en-jo/p/malone-souliers-leather-marion-slingback-pumps-85-000000000007827370"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Leather upper, lining and sole (Harrods).",
+       "sources": [
+        "https://www.harrods.com/en-jo/p/malone-souliers-leather-marion-slingback-pumps-85-000000000007827370"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "retailer_copy",
+       "evidence": "Harrods says uppers are hand-assembled in the label's Italian workshop; no shank, counter or heel detail. Copy only, so 3 (cap 3.5).",
+       "sources": [
+        "https://www.harrods.com/en-jo/p/malone-souliers-leather-marion-slingback-pumps-85-000000000007827370"
+       ]
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": [],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": [],
+       "n": 0
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": 85,
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Runs small: half a size up (Harrods).",
+      "slip_risk": "Leather sole on a stiletto: slippery when new.",
+      "cobbler_rubber_sole": "A cobbler can glue a thin rubber half-sole over a leather forepart (routine on designer pumps; see heels_a guidance).",
+      "fit_notes": "Buckled slingback plus instep straps; runs small.",
+      "care": null,
+      "weight_or_warmth": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": "Harrods online (out of stock 2026-12-01).",
+      "returns": null,
+      "caveat": "Slingbacks can slip at the heel; the buckle allows adjustment."
+     },
+     "sources": [
+      "https://www.harrods.com/en-jo/p/malone-souliers-leather-marion-slingback-pumps-85-000000000007827370"
+     ],
+     "evidenced_weight": 0.35,
+     "quality_1_10_raw": 6.86,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Sound specs (leather lined, made in Italy) and editor roundups that praise comfort, but no wear test or owner reports on these pieces. Not enough to score.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 1.0,
+    "insider_score": 4,
+    "demand_basis": "demand_cat formula (0 of 10 dated heel lists) + insider judgment",
+    "fullprice_score": null,
+    "staying_power": 6,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "demand": {
+      "note": "Not named in the 10 dated heel lists -> 1.0.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "insider": {
+      "note": "Named in the blind consensus 'missing' list; editor comfort mentions date from 2016 and a 2024 roundup.",
+      "sources": [
+       "review/reputation_consensus.json",
+       "https://www.whowhatwear.com/most-comfortable-high-heels",
+       "https://designdash.com/design/from-hangisi-to-oasis-the-most-comfortable-luxury-heels"
+      ]
+     },
+     "fullprice": {
+      "note": "Not checked.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No logos; the curved straps are the signature.",
+      "sources": [
+       "https://us.levelshoes.com/malone-souliers-maureen-pumps-black-calf-leather-women-pumps-dxnapz"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "Comfort reputation rests on editor assertion, not wear tests; runs small; thin US retail presence.",
+   "positive_evidence": "Instep straps and slingback buckles hold the foot; a 70mm version exists; leather lined and Italian made.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Casadei",
+   "pieces": [
+    {
+     "name": "Blade calf pump (stainless-steel blade heel, 115mm)",
+     "why_core": "The Blade is Casadei's signature heel (brand 'Blade legacy' page); Who What Wear profiled it in 2016 and it is still sold in pumps, sandals and boots.",
+     "price_usd": 703,
+     "price_source": "https://us.levelshoes.com/casadei-blade-pumps-pink-calf-leather-women-stiletto-heels-751ptg.html",
+     "price_note": "Level Shoes US price, out of stock 2026-12-01.",
+     "spec_sheet": {
+      "composition": "upper calf leather; lining and sole not stated",
+      "heel_mm": 115,
+      "construction": "stainless-steel blade heel (brand/retailer); otherwise undisclosed",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://us.levelshoes.com/casadei-blade-pumps-pink-calf-leather-women-stiletto-heels-751ptg.html",
+       "https://www.whowhatwear.com/casadei-blade-shoes"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Soft calf upper; lining not stated (Level Shoes).",
+       "sources": [
+        "https://us.levelshoes.com/casadei-blade-pumps-pink-calf-leather-women-stiletto-heels-751ptg.html"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "brand_copy",
+       "evidence": "Stainless-steel blade heel; creative director says the steel-reinforced heel took 6+ months of engineering (WWW 2016 interview). Brand claim only; rest of build undisclosed.",
+       "sources": [
+        "https://us.levelshoes.com/casadei-blade-pumps-pink-calf-leather-women-stiletto-heels-751ptg.html",
+        "https://www.whowhatwear.com/casadei-blade-shoes"
+       ]
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear test or owner reports; the WWW piece is a brand interview about a celebrity, not a test.",
+       "sources": [
+        "https://www.whowhatwear.com/casadei-blade-shoes"
+       ],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports. A steel heel should not snap, but tips and edges were not reported on.",
+       "sources": [],
+       "n": 0
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": 115,
+      "toe_box_room": "Pointed toe.",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Casadei says the Superblade fits large (brand page); try half a size down (not verified for the Blade).",
+      "slip_risk": "A 115mm blade stiletto: highest instability in this set.",
+      "cobbler_rubber_sole": "A cobbler can glue a thin rubber half-sole over a leather forepart (routine on designer pumps; see heels_a guidance).",
+      "fit_notes": null,
+      "care": null,
+      "weight_or_warmth": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": "Online (Level Shoes, casadei.com); US stores not verified.",
+      "returns": null,
+      "caveat": "A design statement, not a stable shoe; skip for a stability-first buyer."
+     },
+     "sources": [
+      "https://us.levelshoes.com/casadei-blade-pumps-pink-calf-leather-women-stiletto-heels-751ptg.html",
+      "https://www.whowhatwear.com/casadei-blade-shoes",
+      "https://www.casadei.com/en-be/blade-legacy/"
+     ],
+     "evidenced_weight": 0.35,
+     "quality_1_10_raw": 6.43,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Superblade Jolly 80 pump (steel blade heel, pointed)",
+     "why_core": "The lower 80mm Blade heel, introduced recently per the brand page; the wearable height of the signature line.",
+     "price_usd": null,
+     "price_source": "https://www.casadei.com/en/shoes/pumps/superblade-jolly-pump-etruria-1F940X080MC13132618.html",
+     "price_note": "Price not shown on the brand page read.",
+     "spec_sheet": {
+      "composition": "upper coated (patent-finish) calf; lining and sole not stated",
+      "heel_mm": 80,
+      "construction": "stainless-steel blade heel (brand)",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://www.casadei.com/en/shoes/pumps/superblade-jolly-pump-etruria-1F940X080MC13132618.html"
+      ]
+     },
+     "criteria": {
+      "Upper and lining": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Coated calf with a patent finish; lining not stated (brand).",
+       "sources": [
+        "https://www.casadei.com/en/shoes/pumps/superblade-jolly-pump-etruria-1F940X080MC13132618.html"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "brand_copy",
+       "evidence": "Stainless-steel blade heel (brand); rest undisclosed.",
+       "sources": [
+        "https://www.casadei.com/en/shoes/pumps/superblade-jolly-pump-etruria-1F940X080MC13132618.html"
+       ]
+      },
+      "Comfort and fit": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": [],
+       "n": 0
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": [],
+       "n": 0
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": 80,
+      "toe_box_room": "Pointed, elongated toe.",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Superblade fits large (brand page, Samurai version).",
+      "slip_risk": "Thin blade heel; sole not stated.",
+      "cobbler_rubber_sole": "A cobbler can glue a thin rubber half-sole over a leather forepart (routine on designer pumps; see heels_a guidance).",
+      "fit_notes": null,
+      "care": null,
+      "weight_or_warmth": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": "casadei.com.",
+      "returns": null,
+      "caveat": "The steel blade is narrow at the ground; at 80mm it is more manageable but still a stiletto footprint."
+     },
+     "sources": [
+      "https://www.casadei.com/en/shoes/pumps/superblade-jolly-pump-etruria-1F940X080MC13132618.html",
+      "https://www.casadei.com/en-us/shoes/pumps/superblade-samurai-pump--058055828047791.html"
+     ],
+     "evidenced_weight": 0.35,
+     "quality_1_10_raw": 6.0,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Only spec and brand claims (steel blade heel, Italian made); no wear or durability evidence. Not enough to score.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 1.0,
+    "insider_score": 5,
+    "demand_basis": "demand_cat formula (0 of 10 dated heel lists) + insider judgment",
+    "fullprice_score": null,
+    "staying_power": 7,
+    "since_year": null,
+    "taste_score": 6,
+    "evidence": {
+     "demand": {
+      "note": "Not named in the 10 dated heel lists -> 1.0.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "insider": {
+      "note": "Blind consensus lists Casadei as missing, calling the Blade pump a market classic.",
+      "sources": [
+       "review/reputation_consensus.json"
+      ]
+     },
+     "staying_power": {
+      "note": "Blade on sale since at least 2016 (WWW profile); launch year not found.",
+      "sources": [
+       "https://www.whowhatwear.com/casadei-blade-shoes"
+      ]
+     },
+     "fullprice": {
+      "note": "Not checked.",
+      "sources": []
+     },
+     "taste": {
+      "note": "The metal blade heel is a visible signature.",
+      "sources": [
+       "https://us.levelshoes.com/casadei-blade-pumps-pink-calf-leather-women-stiletto-heels-751ptg.html"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "The only comfort claim comes from the brand's creative director; core Blade heights are 100mm and up.",
+   "positive_evidence": "Steel heel is a genuine structural feature; an 80mm Superblade now exists.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  }
+ ]
+}

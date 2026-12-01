@@ -1,0 +1,1712 @@
+{
+ "category": "dresses_day",
+ "job": "dresses_day_add2",
+ "checked_date": "2026-12-01",
+ "method_notes": [
+  "Accessible tier: ME+EM, Rixo, Vince, Staud, Diane von Furstenberg, Reformation. Weights Fabric 30, Fit and cut 25 (required), Construction 15, Durability 20, Finishing and consistency 10.",
+  "Raw scores with n; no pre-shrinkage. Complaints are rates with n and counted only against the piece concerned (sibling-cloth or sibling-SKU evidence is labelled as such).",
+  "Rent the Runway rental pools are treated as wear evidence (garments worn and cleaned repeatedly); a silent pool scores 3.5, not a rave. RTR pages show 40 written reviews per style; counts are of those 40, fit votes are site-wide.",
+  "Fit and cut only from a retailer fit bar or 2+ observations; a lone 'true to size' note or brand-hosted reviews score no higher than 3.0. Brand copy alone caps at 3.5. Mill or fibre-brand disclosure never moves a score. A mostly synthetic main fabric caps Fabric at 3 (applied to the Vince knit; acetate and viscose treated as cellulosic, not synthetic).",
+  "Desirability: luxury buyers only, no resale for day dresses; full-price checks fell in the Black Friday/Cyber Monday window (2026-12-01). Unverified full-price is null.",
+  "Blocked and not bypassed: thereformation.com (Cloudflare bot check), Nordstrom listing pages, net-a-porter.com DVF and ME+EM designer pages, dvf.com returns page.",
+  "rubric_v3 Addendum lists Diane von Furstenberg and Reformation as dresses benchmarks (not ranked). They are scored here because the job asked; flagged per brand.",
+  "Founding years marked general knowledge were not verified this pass."
+ ],
+ "brands": [
+  {
+   "brand": "Diane von Furstenberg",
+   "pieces": [
+    {
+     "name": "Abigail Mini Silk Jersey Wrap Dress (the New Jeanne collared long-sleeve wrap; sold on RTR as New Jeanne Two)",
+     "why_core": "The house's founding product: the collared, long-sleeve silk-jersey true wrap. dvf.com tags it Signature, Best Seller and 'New Jeanne Wrap Dress' (the handle is still new-jeanne); it is the shape DVF has sold since the 1970s.",
+     "price_usd": 678,
+     "price_source": "https://www.dvf.com/products/new-jeanne-wrap-dress-in-chain-link-medium-black.json (full price, tagged FullPrice, 2026-12-01)",
+     "spec_sheet": {
+      "composition": "100% silk jersey ('100% spun silk' tag); 'a hint of stretch' per brand",
+      "lined": "Not stated",
+      "sheer": "No: 0 sheerness mentions in 40 RTR reviews read",
+      "mill": null,
+      "made_in": "Not stated on dvf.com",
+      "closure": "True wrap with matching waist tie; no zip, so she can dress herself",
+      "construction": "Classic collar, V-neck, long sleeves, knee length (tags also say Length_Mini: conflict)",
+      "disclosure": null,
+      "sources": [
+       "https://www.dvf.com/products/new-jeanne-wrap-dress-in-chain-link-medium-black",
+       "https://www.dvf.com/products/new-jeanne-wrap-dress-in-chain-link-medium-black.json"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.0,
+       "basis": "spec + rental owner comments (n=40 read)",
+       "evidence": "Pure silk jersey. About 10 of 40 renters (25%) praised fabric or quality; 1 thought it felt like a heavier jersey or poly; 1 of 40 said it clung enough to show lines. Not sheer. Care not stated on dvf.com.",
+       "n": 40,
+       "sources": [
+        "https://www.dvf.com/products/new-jeanne-wrap-dress-in-chain-link-medium-black.json",
+        "https://www.renttherunway.com/product_reviews/DVF306"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.0,
+       "basis": "RTR fit votes (n=58) + 40 written reviews",
+       "evidence": "Fit votes: 39 true to size, 15 small, 4 large (67% TTS, 26% small). About 12 to 14 of 40 (30 to 35%) needed a cami, pin or tape because the wrap opens; 9 to 10 of 40 (about 24%) called the neckline low; about 4 of 40 snug in the bust. About 10 of 40 called it flattering. Length rarely a complaint (1 of 40 'a little short').",
+       "n": 58,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/DVF306"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No seam, hem or finishing detail published; no teardown found.",
+       "n": null,
+       "sources": []
+      },
+      "Durability": {
+       "score": 3.5,
+       "basis": "rental-pool wear (40 of 116 read)",
+       "evidence": "No pilling, snag, seam, fading or hole reports in 40 rental reviews despite repeated wear and cleaning; 1 noted it does not wrinkle. Silence in a rental pool is not a rave.",
+       "n": 40,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/DVF306"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 3.0,
+       "basis": "fit-vote spread (n=58) + fabric-feel comments",
+       "evidence": "Two thirds vote true to size; one renter's sample felt unlike silk, suggesting some unit-to-unit variation in hand. No finishing defects reported.",
+       "n": 58,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/DVF306"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/DVF306",
+       "https://www.renttherunway.com/shop/designers/diane_von_furstenberg/new_jeanne_two_silk_wrap_dress"
+      ],
+      "n": 116,
+      "n_read": 40,
+      "defect_mentions": {
+       "wrap opens, needs cami/pin/tape (of 40)": 13,
+       "neckline too low (of 40)": 10,
+       "snug in bust (of 40)": 4,
+       "clings, shows lines (of 40)": 1,
+       "pilling/snags/seams (of 40)": 0
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "RTR rating 4.0 of 5; 10 of the 40 read were aged 50+. Product on RTR is the 'New Jeanne Two' print; identified with the current Abigail Mini by the dvf.com handle and tag (inference)."
+     },
+     "guidance": {
+      "fit_notes": "Mostly true to size; a quarter of renters found it small, mainly in the bust. Expect the wrap to open when walking or sitting: plan on a cami or a discreet pin.",
+      "sleeve_and_length_options": "This one long-sleeved with collar, knee length. Same silk jersey in the Julian (3/4 sleeve, $628), Abigail Midi ($798) and Abigail Maxi ($898).",
+      "care": "Not stated on dvf.com; silk jersey is usually dry clean or careful hand wash (check the label).",
+      "lined_or_slip": "Not stated whether lined; renters did not find it sheer. A slip is not needed, but a cami for the neckline often is.",
+      "closure": "True wrap and tie: no zip, easy to put on alone. Tie can loosen during the day.",
+      "alteration": "Hem can be shortened by a tailor who sews knits; take-in at the wrap is easy because the tie sets the waist. Letting out is not possible.",
+      "packability": "Jersey rolls without hard creases; 1 renter says it does not wrinkle (thin evidence).",
+      "weight_or_warmth": "Light to mid-weight silk jersey; three-season with a layer.",
+      "repair": "Any good tailor; no brand repair service found.",
+      "where_to_buy_online": "dvf.com (US); rent first at Rent the Runway to test the neckline.",
+      "where_to_try": "DVF boutique in NYC (address not verified this pass); Rent the Runway rental as a try-on.",
+      "returns": "dvf.com: 'Free Shipping and Returns on All Orders' (product page). Return window not read: the returns page blocked the fetch.",
+      "caveat": "The original and still the best-known wrap, but it gapes at the chest for about one wearer in three; buy it with a cami."
+     },
+     "sources": [
+      "https://www.dvf.com/products/new-jeanne-wrap-dress-in-chain-link-medium-black",
+      "https://www.dvf.com/products/new-jeanne-wrap-dress-in-chain-link-medium-black.json",
+      "https://www.renttherunway.com/product_reviews/DVF306",
+      "https://www.dvf.com/collections/wrap-dresses/products.json?limit=250"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.47,
+      "evidenced_weight_pct": 85,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Julian Silk Jersey Wrap Dress (3/4 sleeve, V-neck)",
+     "why_core": "DVF's other permanent silk-jersey wrap (tagged Signature and Best Seller on dvf.com), sold for years in the house prints; the collarless version of the icon.",
+     "price_usd": 628,
+     "price_source": "https://www.dvf.com/products/julian-wrap-dress-in-chain-link-medium-black.json (full price, 2026-12-01)",
+     "spec_sheet": {
+      "composition": "100% silk jersey",
+      "lined": "Not stated",
+      "sheer": "No sheer mentions in 40 RTR reviews read",
+      "mill": null,
+      "made_in": "Not stated",
+      "closure": "True wrap with waist tie",
+      "construction": "V-neck, 3/4 sleeves, knee length per brand (tags say Length_Mini; RTR sample 37.5 in shoulder to hem)",
+      "disclosure": null,
+      "sources": [
+       "https://www.dvf.com/products/julian-wrap-dress-in-chain-link-medium-black.json",
+       "https://www.renttherunway.com/shop/designers/diane_von_furstenberg/julian_dress"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.0,
+       "basis": "spec + rental owner comments (n=40 read)",
+       "evidence": "Pure silk jersey; 3 of 40 called it lightweight, about 4 of 40 praised the quality; 1 said it did not feel like silk to her.",
+       "n": 40,
+       "sources": [
+        "https://www.dvf.com/products/julian-wrap-dress-in-chain-link-medium-black.json",
+        "https://www.renttherunway.com/product_reviews/DVF282"
+       ]
+      },
+      "Fit and cut": {
+       "score": 2.5,
+       "basis": "RTR fit votes (n=72) + 40 written reviews",
+       "evidence": "Fit votes: 47 true to size, 25 small, 0 large (35% runs small). About 25 of 40 (63%) found it short (RTR sample is 37.5 in shoulder to hem); about 12 of 40 (30%) needed a cami, pin or tape; about 9 of 40 (23%) called the neckline very low; 2 of 40 tight or short in the arms.",
+       "n": 72,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/DVF282"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No build detail published.",
+       "n": null,
+       "sources": []
+      },
+      "Durability": {
+       "score": 3.5,
+       "basis": "rental-pool wear (40 of 117 read)",
+       "evidence": "No pilling, snag, hole or fading reports in 40 rental reviews.",
+       "n": 40,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/DVF282"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 2.5,
+       "basis": "fit-vote spread (n=72)",
+       "evidence": "One vote in three says it runs small and none say large: sizing is skewed small. No finishing defects reported.",
+       "n": 72,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/DVF282"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/DVF282"
+      ],
+      "n": 117,
+      "n_read": 40,
+      "defect_mentions": {
+       "too short (of 40)": 25,
+       "wrap opens, needs cami/pin (of 40)": 12,
+       "neckline too low (of 40)": 9,
+       "tight in arms (of 40)": 2,
+       "pilling/snags/seams (of 40)": 0
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "RTR rating 3.5; 5 of the 40 read aged 50+. The RTR unit is an older print; the current dvf.com listing says knee length."
+     },
+     "guidance": {
+      "fit_notes": "Runs small (a third of renters); size up if between sizes or full in the bust. Short on most women over 5'5\" in the RTR length: check the current knee-length measurement before buying.",
+      "sleeve_and_length_options": "3/4 sleeve, knee length (per brand). For more coverage choose the Abigail Midi or Maxi in the same silk jersey.",
+      "care": "Not stated on dvf.com; check the label (silk jersey is usually dry clean or gentle hand wash).",
+      "lined_or_slip": "No slip needed per renters; a cami for the low V is common.",
+      "closure": "Wrap and tie, no zip.",
+      "alteration": "Cannot be lengthened; sleeves and hem can be shortened by a knit-capable tailor.",
+      "packability": "Jersey packs well (inference from cloth type; no direct test).",
+      "weight_or_warmth": "Lightweight.",
+      "repair": "Any good tailor.",
+      "where_to_buy_online": "dvf.com; rent at Rent the Runway to test length.",
+      "where_to_try": "DVF boutique NYC (not verified); Rent the Runway.",
+      "returns": "dvf.com: free shipping and returns on all orders (window not read).",
+      "caveat": "Same lovely cloth as the original but cut shorter and lower; it is the less forgiving of the two."
+     },
+     "sources": [
+      "https://www.dvf.com/products/julian-wrap-dress-in-chain-link-medium-black.json",
+      "https://www.renttherunway.com/product_reviews/DVF282",
+      "https://www.dvf.com/collections/wrap-dresses/products.json?limit=250"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.26,
+      "evidenced_weight_pct": 85,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "Genuine 100% silk jersey on both core wraps, with large rental samples showing no wear failures. The weak point is the cut, not the cloth: about a third of wearers need a cami or pin because the wrap opens, and the Julian runs small and short. Buy the collared long-sleeve New Jeanne (Abigail Mini) over the Julian.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 4,
+    "insider_score": 6,
+    "fullprice_score": 5,
+    "staying_power": 10,
+    "since_year": 1974,
+    "taste_score": 7,
+    "evidence": {
+     "demand": {
+      "note": "Not in the Lyst Q3-26 top 20 or movers. Luxury-retailer presence not verified (Net-a-Porter designer page blocked the fetch). Demand is broad rather than luxury-retailer led.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "The wrap dress is a recognised design icon; the brand itself is not on quiet-luxury lists. Judgment score.",
+      "sources": [
+       "https://www.dvf.com/products/new-jeanne-wrap-dress-in-chain-link-medium-black"
+      ]
+     },
+     "fullprice": {
+      "note": "Both core silk-jersey wraps at full price and tagged FullPrice on 2026-12-01, while a Black Friday 'up to 30% off' banner ran and non-core wraps (Maria, Jessa, Kristen) were 50% off. Checked in the holiday sale window.",
+      "sources": [
+       "https://www.dvf.com/collections/wrap-dresses/products.json?limit=250",
+       "https://www.dvf.com/collections/wrap-dresses"
+      ]
+     },
+     "staying_power": {
+      "note": "Silk-jersey wrap sold since the 1970s (brand says silk jersey was 'discovered by Diane in the 70s'; 1974 launch year is general knowledge, not verified this pass).",
+      "sources": [
+       "https://www.dvf.com/products/new-jeanne-wrap-dress-in-chain-link-medium-black"
+      ]
+     },
+     "taste": {
+      "note": "No logos, but the core wraps come mainly in loud house prints (Chain Link, Twigs); plain colours are scarcer. Reads as recognisable rather than quiet.",
+      "sources": [
+       "https://www.dvf.com/collections/wrap-dresses/products.json?limit=250"
+      ]
+     },
+     "resale": {
+      "note": "No resale component for day dresses (rubric_v3 addendum).",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_note": "Weighted mean of present components, resale excluded; taste penalty only if taste <= 5.",
+    "score_preview": 5.81
+   },
+   "red_team": "The wrap's best-known flaw shows up as a rate, not an anecdote: 30 to 35% of renters across both styles needed a cami or pin. $628 to $678 is a lot for an unlined jersey dress with no published origin or care. Rubric_v3 lists DVF as a dresses benchmark (not ranked); it is scored here because this job asked for it.",
+   "positive_evidence": "Over 230 rental reviews across the two styles with zero pilling, seam or hole reports; pure silk jersey; no zip; the house still sells the original shape at full price.",
+   "confidence": "medium",
+   "status": "ranked",
+   "rubric_benchmark_flag": "rubric_v3 Addendum lists Diane von Furstenberg as a dresses benchmark (not ranked). Status left as the evidence supports; the pipeline should decide whether to rank it.",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.47,
+     3.26
+    ],
+    "spread": 0.21
+   }
+  },
+  {
+   "brand": "Reformation",
+   "pieces": [
+    {
+     "name": "Monette Linen Dress (sleeveless square-neck linen midi)",
+     "why_core": "Linen midis are Reformation's signature day dress; the Monette is the most-reviewed current linen midi found (152 RTR reviews) and is listed in Who What Wear's 2025 roundup of the brand's most popular dresses. Reformation rotates styles fast, so no single permanent midi exists (the long-running Rowan midi is now sold out at Nordstrom and RTR).",
+     "price_usd": 198,
+     "price_source": "https://www.renttherunway.com/pdp/items/REF181 ('Original Retail' $198); thereformation.com blocked by a bot check and was not bypassed. WWW UK lists it at GBP 198 (https://www.whowhatwear.com/best-reformation-dresses-uk).",
+     "spec_sheet": {
+      "composition": "100% linen",
+      "lined": "Not stated; one renter says the double layer keeps it from being see-through",
+      "sheer": "No (0 of 40 needed a slip)",
+      "mill": null,
+      "made_in": "Not stated",
+      "closure": "Back zip",
+      "construction": "Sleeveless, square neckline, adjustable straps; 51 in shoulder to hem",
+      "disclosure": null,
+      "sources": [
+       "https://www.renttherunway.com/pdp/items/REF181",
+       "https://www.renttherunway.com/product_reviews/REF181"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec + rental owner comments (n=40 read)",
+       "evidence": "Pure linen, opaque in double layer. About 8 of 40 praised it as feeling expensive and well made; 3 of 4 wrinkle comments said it resisted creasing, 1 needed ironing after a suitcase. Care not stated on the RTR page.",
+       "n": 40,
+       "sources": [
+        "https://www.renttherunway.com/pdp/items/REF181",
+        "https://www.renttherunway.com/product_reviews/REF181"
+       ]
+      },
+      "Fit and cut": {
+       "score": 4.0,
+       "basis": "RTR fit votes (n=77) + 40 written reviews",
+       "evidence": "Fit votes: 74 true to size, 1 small, 2 large (96% TTS). 2 of 40 tight in the chest; 3 of 40 strap complaints (digging in, hard-to-use adjusters). About 9 of 40 called it flattering.",
+       "n": 77,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/REF181"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "rental reviews (n=40 read); no build detail published",
+       "evidence": "0 zip or seam failures in 40; 1 renter found a strap close to breaking and 1 found the adjusters hard to work (5% strap hardware).",
+       "n": 40,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/REF181"
+       ]
+      },
+      "Durability": {
+       "score": 3.5,
+       "basis": "rental-pool wear (40 of 152 read)",
+       "evidence": "No pilling or holes in 40 rental reviews; one strap near failure (about 2.5%).",
+       "n": 40,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/REF181"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 4.0,
+       "basis": "fit-vote spread (n=77)",
+       "evidence": "Sizing unusually consistent: 96% true to size.",
+       "n": 77,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/REF181"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/REF181"
+      ],
+      "n": 152,
+      "n_read": 40,
+      "defect_mentions": {
+       "strap issues (of 40)": 3,
+       "tight in chest (of 40)": 2,
+       "needed ironing (of 40)": 1,
+       "zip/seam (of 40)": 0,
+       "pilling/holes (of 40)": 0
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "RTR rating 4.5; 2 of the 40 read aged 50+ (58, 62)."
+     },
+     "guidance": {
+      "fit_notes": "True to size for almost everyone. Fitted bodice; straps adjust.",
+      "sleeve_and_length_options": "Sleeveless only; long midi (51 in from shoulder). Reformation sells petite and extended sizes in many styles (PureWow), not verified for this one.",
+      "care": "Not stated on the pages read; Reformation's linen midi (Everett) is wash cold, dry flat.",
+      "lined_or_slip": "Double layer per a renter; no slip needed.",
+      "closure": "Back zip: may need help or a zip puller.",
+      "alteration": "Reformation's Hemster service at US stores: hem, sleeve and strap adjustments for a flat $25 (free for members); altered items cannot be returned.",
+      "packability": "Linen will crease; 3 renters found it resisted wrinkles better than expected.",
+      "weight_or_warmth": "Summer weight.",
+      "repair": "Hemster service for straps and hems; any tailor.",
+      "where_to_buy_online": "thereformation.com; Rent the Runway to rent.",
+      "where_to_try": "Reformation stores (several in NYC; locations not re-verified).",
+      "returns": "Per a third-party summary verified against the brand page in Oct 2026: 30 days, tags on; $8 fee for mail returns, free in store; final sale cannot be returned.",
+      "caveat": "Pretty, honest linen at a fair price, but sleeveless only and the style may not be around next summer."
+     },
+     "sources": [
+      "https://www.renttherunway.com/pdp/items/REF181",
+      "https://www.renttherunway.com/product_reviews/REF181",
+      "https://www.whowhatwear.com/best-reformation-dresses-uk",
+      "https://www.thereformation.com/alterations.html",
+      "https://www.supermoney.com/reformation-return-policy"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.6,
+      "evidenced_weight_pct": 100,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Everett Linen Dress (fully lined linen midi)",
+     "why_core": "Current full-price linen midi on thereformation.com, also stocked by Anthropologie, Bloomingdale's and Liberty; represents the lined, square-neck linen midi Reformation repeats each summer.",
+     "price_usd": 298,
+     "price_source": "https://www.thereformation.com/products/everett-linen-dress/1317269.html",
+     "spec_sheet": {
+      "composition": "100% linen, plain-weave sheeting",
+      "lined": "Fully lined",
+      "sheer": "No (fully lined)",
+      "mill": null,
+      "made_in": "Vietnam (most recent production; brand notes other runs may differ)",
+      "closure": "Back zip (Anthropologie listing)",
+      "construction": "Fitted bodice and bust, back smocking, relaxed A-line skirt; 42 in from shoulder",
+      "disclosure": null,
+      "sources": [
+       "https://www.thereformation.com/products/everett-linen-dress/1317269.html",
+       "https://www.anthropologie.com/shop/reformation-everett-linen-midi-dress3"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Pure linen, fully lined, washable (wash cold, dry flat). Not higher: weight unstated and no wear report.",
+       "n": null,
+       "sources": [
+        "https://www.thereformation.com/products/everett-linen-dress/1317269.html"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.0,
+       "basis": "brand-site customer fit summary (lone TTS note)",
+       "evidence": "Brand page says customers find it true to size; model 5'10\" in size 0. No fit bar counts or independent try-on found, so capped at 3.0.",
+       "n": null,
+       "sources": [
+        "https://www.thereformation.com/products/everett-linen-dress/1317269.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "brand copy",
+       "evidence": "Full lining and back smocking per brand; no internal finishing evidence.",
+       "n": null,
+       "sources": [
+        "https://www.thereformation.com/products/everett-linen-dress/1317269.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear or wash reports found; Anthropologie showed 10 reviews but no text.",
+       "n": null,
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports.",
+       "n": null,
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.anthropologie.com/shop/reformation-everett-linen-midi-dress3"
+      ],
+      "n": 10,
+      "n_read": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Anthropologie listing sold out; review text not rendered."
+     },
+     "guidance": {
+      "fit_notes": "True to size per brand customers; fitted through the bust, easy skirt.",
+      "sleeve_and_length_options": "Sleeveless; midi (42 in from shoulder, so shorter than the Monette).",
+      "care": "Wash cold, dry flat.",
+      "lined_or_slip": "Fully lined: no slip needed.",
+      "closure": "Back zip.",
+      "alteration": "Hemster at US stores: $25 hem or strap change; lining means a hem takes two layers.",
+      "packability": "Linen creases; lining helps it hang. Steam on arrival.",
+      "weight_or_warmth": "Summer.",
+      "repair": "Hemster or any tailor.",
+      "where_to_buy_online": "thereformation.com; Bloomingdale's (free returns per its page).",
+      "where_to_try": "Reformation stores; Bloomingdale's.",
+      "returns": "Reformation: 30 days, $8 mail fee, free in store, final sale not returnable (third-party summary). Bloomingdale's: free returns.",
+      "caveat": "Lined, washable linen, but no one has reported how it wears; buy it for one or two summers, not ten."
+     },
+     "sources": [
+      "https://www.thereformation.com/products/everett-linen-dress/1317269.html",
+      "https://www.anthropologie.com/shop/reformation-everett-linen-midi-dress3",
+      "https://www.bloomingdales.com/shop/product/reformation-everett-linen-dress?ID=5564293",
+      "https://www.thereformation.com/alterations.html",
+      "https://www.supermoney.com/reformation-return-policy"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.21,
+      "evidenced_weight_pct": 70,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "Honest pure-linen dresses with very consistent sizing (96% true to size on 77 votes for the Monette) and no wear failures in the rental pool. The house has no permanent core midi: styles turn over each season (Rowan and Belgium midis are gone), which limits long-term evidence. Buy the Monette if available; the Everett adds a full lining.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 4,
+    "insider_score": 3,
+    "fullprice_score": null,
+    "staying_power": 4,
+    "since_year": 2009,
+    "taste_score": 8,
+    "evidence": {
+     "demand": {
+      "note": "Not in Lyst Q3-26 top 20; Net-a-Porter US shows about 77 results under its Reformation designer page. Demand is mass-premium rather than luxury-retailer led.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://www.net-a-porter.com/en-us/shop/designer/reformation"
+      ]
+     },
+     "insider": {
+      "note": "Editor coverage is high-volume affiliate roundups (Who What Wear, PureWow), not luxury-insider endorsement. Judgment score.",
+      "sources": [
+       "https://www.whowhatwear.com/best-reformation-dresses-uk",
+       "https://www.purewow.com/fashion/guide-to-reformation-dresses"
+      ]
+     },
+     "fullprice": {
+      "note": "Not verified: thereformation.com blocked the fetch with a bot check (not bypassed). Null, not 5.",
+      "sources": []
+     },
+     "staying_power": {
+      "note": "Brand founded 2009 (general knowledge, not verified this pass). Individual styles rotate quickly: Rowan midi no longer available at Nordstrom or RTR.",
+      "sources": [
+       "https://www.nordstrom.com/s/reformation-rowan-midi-dress/5151481",
+       "https://www.renttherunway.com/pdp/items/REF50"
+      ]
+     },
+     "taste": {
+      "note": "No exterior branding; some styles are trend-led (smocking, high slits) but the linen midis are plain.",
+      "sources": [
+       "https://www.thereformation.com/products/everett-linen-dress/1317269.html"
+      ]
+     },
+     "resale": {
+      "note": "No resale component for day dresses.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_note": "Weighted mean of present components; fullprice null.",
+    "score_preview": 4.31
+   },
+   "red_team": "No single style lasts long enough to accumulate wear evidence; the Everett has no owner data at all. Rubric_v3 lists Reformation as a dresses benchmark (not ranked). Mail returns cost $8.",
+   "positive_evidence": "Monette: 152 rental reviews at 4.5, 96% true to size, zero pilling or holes in 40 read; Everett is fully lined and washable with a disclosed country of make.",
+   "confidence": "medium",
+   "status": "ranked",
+   "rubric_benchmark_flag": "rubric_v3 Addendum lists Reformation as a dresses benchmark (not ranked). Status left as the evidence supports; the pipeline should decide.",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.6,
+     3.21
+    ],
+    "spread": 0.39
+   }
+  },
+  {
+   "brand": "ME+EM",
+   "pieces": [
+    {
+     "name": "Fit + Flare Midi Dress (Smooth Stretch jersey, collared, short sleeve)",
+     "why_core": "'Fit + Flare' is ME+EM's signature dress shape: about 30 of the first 50 dresses on meandem.com/us carry the name, and the brand calls this jersey version a fresh take on a 'signature style'. The jersey cut is the house's day-dress archetype.",
+     "price_usd": 425,
+     "price_source": "https://www.meandem.com/us/stitch-detail-fit-and-flare-midi-dress-black (full price, 2026-12-01)",
+     "spec_sheet": {
+      "composition": "77% LENZING ECOVERO viscose, 20% polyamide, 3% elastane",
+      "lined": "Not stated",
+      "sheer": "Not stated",
+      "mill": "Lenzing (fibre brand named)",
+      "made_in": "Türkiye",
+      "closure": "Zip with hook-and-eye at the neckline (position not stated)",
+      "construction": "Collared, short sleeves, fitted bodice, flared midi skirt with level hem",
+      "disclosure": null,
+      "sources": [
+       "https://www.meandem.com/us/stitch-detail-fit-and-flare-midi-dress-black"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Viscose-majority stretch jersey (23% synthetic, so not capped). Gentle machine wash. No hand-feel or pilling report for this cloth.",
+       "n": null,
+       "sources": [
+        "https://www.meandem.com/us/stitch-detail-fit-and-flare-midi-dress-black"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.0,
+       "basis": "brand fit note + brand-level owner observations",
+       "evidence": "Brand says it fits true to size (model 5'7\" in UK 8). Mumsnet owners (brand-level, not this piece) say ME+EM dresses run long and sizes are generous; one says items are designed to be shortened. Only one piece-level source, so capped at 3.0.",
+       "n": null,
+       "sources": [
+        "https://www.meandem.com/us/stitch-detail-fit-and-flare-midi-dress-black",
+        "https://www.mumsnet.com/talk/style_and_beauty/5395968-meem?page=1"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "brand copy",
+       "evidence": "Collar, zip and hook closure; no seam or finishing evidence.",
+       "n": null,
+       "sources": [
+        "https://www.meandem.com/us/stitch-detail-fit-and-flare-midi-dress-black"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear or wash reports for this piece. Brand-level Mumsnet comments ('wash well') are not counted against or for a specific piece.",
+       "n": null,
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No piece-level reports; one Mumsnet owner had a lost button and an unravelling hem on an unnamed item (brand note only).",
+       "n": null,
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.meandem.com/us/stitch-detail-fit-and-flare-midi-dress-black",
+       "https://www.mumsnet.com/talk/style_and_beauty/5395968-meem?page=1"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "No product reviews on meandem.com; not on Rent the Runway. Mumsnet thread (Aug 2025): 11 of 13 posters commenting on quality were positive, 2 mixed, 0 negative (brand-level)."
+     },
+     "guidance": {
+      "fit_notes": "True to size per brand; owners say the brand cuts long and a little generous.",
+      "sleeve_and_length_options": "Short sleeve here; the Fit + Flare name covers long-sleeve, midi and maxi versions in other cloths ($345 to $675).",
+      "care": "Gentle machine wash.",
+      "lined_or_slip": "Lining not stated; jersey of this weight is usually opaque (not verified).",
+      "closure": "Zip and hook at the neck: if it is at the back, she may need help.",
+      "alteration": "Flared jersey hems shorten easily; owners say ME+EM pieces are made to be taken up.",
+      "packability": "Stretch jersey packs well (inference).",
+      "weight_or_warmth": "Mid-weight; year-round.",
+      "repair": "Any tailor.",
+      "where_to_buy_online": "meandem.com/us (duties paid).",
+      "where_to_try": "ME+EM stores in NYC (from prior research, not re-verified).",
+      "returns": "meandem.com US: 14 days, free returns online, instant size exchanges; online orders cannot be returned in store; final sale not returnable.",
+      "caveat": "A well-priced, washable signature shape, but there is no independent wear evidence; 14 days is a short return window."
+     },
+     "sources": [
+      "https://www.meandem.com/us/stitch-detail-fit-and-flare-midi-dress-black",
+      "https://www.meandem.com/us/dresses",
+      "https://www.mumsnet.com/talk/style_and_beauty/5395968-meem?page=1",
+      "https://www.meandem.com/us/knit-mix-crepe-feature-button-midi-dress-french-navy"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.0,
+      "evidenced_weight_pct": 70,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Belted Midi Shirt Dress (organic cotton cheesecloth, cotton lined)",
+     "why_core": "ME+EM's shirt dress is the house's other day staple; this belted cheesecloth version is the current full-price midi shirt dress on meandem.com/us.",
+     "price_usd": 345,
+     "price_source": "https://www.meandem.com/us/cheesecloth-grand-paisley-print-midi-shirt-dress-belt-soft-white-multi (full price, pre-order, 2026-12-01)",
+     "spec_sheet": {
+      "composition": "100% organic cotton double-gauze cheesecloth; lining 100% cotton",
+      "lined": "Yes, cotton",
+      "sheer": "Not stated (lightweight but lined)",
+      "mill": null,
+      "made_in": "India",
+      "closure": "Not specified on the page; optional tie belt",
+      "construction": "Short sleeves, fit-and-flare shirt dress, pockets, iron-free finish",
+      "disclosure": null,
+      "sources": [
+       "https://www.meandem.com/us/cheesecloth-grand-paisley-print-midi-shirt-dress-belt-soft-white-multi"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Organic cotton with a cotton lining, washable, iron-free finish: practical natural fibre. Not higher: no wear report.",
+       "n": null,
+       "sources": [
+        "https://www.meandem.com/us/cheesecloth-grand-paisley-print-midi-shirt-dress-belt-soft-white-multi"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.0,
+       "basis": "brand fit note + brand-level owner observations",
+       "evidence": "Brand: fits true to size (model 5'7\" US 4); about 49 in front length on US 4. Owners say the brand cuts long.",
+       "n": null,
+       "sources": [
+        "https://www.meandem.com/us/cheesecloth-grand-paisley-print-midi-shirt-dress-belt-soft-white-multi",
+        "https://www.mumsnet.com/talk/style_and_beauty/5395968-meem?page=1"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "brand copy",
+       "evidence": "Fully cotton lined with pockets; no build detail.",
+       "n": null,
+       "sources": [
+        "https://www.meandem.com/us/cheesecloth-grand-paisley-print-midi-shirt-dress-belt-soft-white-multi"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "n": null,
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports.",
+       "n": null,
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.meandem.com/us/cheesecloth-grand-paisley-print-midi-shirt-dress-belt-soft-white-multi"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "No reviews shown."
+     },
+     "guidance": {
+      "fit_notes": "True to size per brand; long cut (49 in on a US 4), so petite women will want a hem.",
+      "sleeve_and_length_options": "Short sleeves, midi.",
+      "care": "Gentle machine wash; iron-free finish.",
+      "lined_or_slip": "Cotton lined: no slip needed.",
+      "closure": "Not specified; check before ordering if buttons are hard for her hands.",
+      "alteration": "Straight hem on a lined skirt: easy to shorten.",
+      "packability": "Cheesecloth is meant to look crinkled, so creases do not show (inference).",
+      "weight_or_warmth": "Lightweight; summer and resort.",
+      "repair": "Any tailor.",
+      "where_to_buy_online": "meandem.com/us.",
+      "where_to_try": "ME+EM NYC stores (not re-verified).",
+      "returns": "14 days, free online returns; final sale excluded.",
+      "caveat": "Easy, washable and lined, but bought on brand specs alone; no owner has reported on it."
+     },
+     "sources": [
+      "https://www.meandem.com/us/cheesecloth-grand-paisley-print-midi-shirt-dress-belt-soft-white-multi",
+      "https://www.mumsnet.com/talk/style_and_beauty/5395968-meem?page=1"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.21,
+      "evidenced_weight_pct": 70,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "Sensible, washable fabrics with full disclosure of composition and origin (Türkiye, India), but no piece-level owner, rental or editor evidence: the brand is not on Rent the Runway and shows no product reviews. Brand-level owner talk is positive on quality and notes a long cut.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6.5,
+    "insider_score": 2,
+    "fullprice_score": 6,
+    "staying_power": 5,
+    "since_year": 2009,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "Carried from trousers_b: FY to Jan 2026 sales GBP 190m (+29%), US +39%; not in Lyst top 20 (re-checked Q3-26).",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_b.json",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Carried from trousers_b: absent from quiet-luxury lists; seen as a practical brand.",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_b.json"
+      ]
+     },
+     "fullprice": {
+      "note": "meandem.com/us dresses page showed no sale banner and full prices on 2026-12-01 (Cyber Week), but Mumsnet owners say they buy in seasonal sales. Checked in the holiday window.",
+      "sources": [
+       "https://www.meandem.com/us/dresses",
+       "https://www.mumsnet.com/talk/style_and_beauty/5395968-meem?page=1"
+      ]
+     },
+     "staying_power": {
+      "note": "Founded 2009 (general knowledge, carried); Fit + Flare is a repeat shape.",
+      "sources": [
+       "https://www.meandem.com/us/dresses"
+      ]
+     },
+     "taste": {
+      "note": "No exterior logo.",
+      "sources": [
+       "https://www.meandem.com/us/stitch-detail-fit-and-flare-midi-dress-black"
+      ]
+     },
+     "resale": {
+      "note": "No resale component for day dresses.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_note": "Weighted mean of present components, resale excluded.",
+    "score_preview": 5.41
+   },
+   "red_team": "Every score rests on brand copy or a brand fit note; durability and consistency are unknown. 14-day returns. The 'Fit + Flare' label covers many different cloths, so a buyer must read the composition of each.",
+   "positive_evidence": "Composition and country of make are always stated; machine-washable fabrics; owner forum views (11 of 13) positive on quality.",
+   "confidence": "low",
+   "status": "ranked",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.0,
+     3.21
+    ],
+    "spread": 0.21
+   }
+  },
+  {
+   "brand": "Rixo",
+   "pieces": [
+    {
+     "name": "Sandrine Midi Dress (bias-cut printed viscose crepe slip midi)",
+     "why_core": "Rixo's printed bias-cut midi, sold continuously since AW22 (tagged 'Continuity' and 'A RIXO signature' cut) in at least nine prints and jacquards; the brand's most-reviewed dress found (355 reviews on rixolondon.com).",
+     "price_usd": 295,
+     "price_source": "https://rixolondon.com/en-us/products/sandrine-mini-dot-navy (Mini Navy Polka Dot, full price, 2026-12-01; jacquard versions $295 to $485)",
+     "spec_sheet": {
+      "composition": "100% viscose crepe (lining listed as 100% viscose, but the same page says unlined: conflict)",
+      "lined": "Conflicting on brand page; Poppy jacquard version has a lined bust only",
+      "sheer": "Lightweight; 2 of 40 renters called the RTR version thin",
+      "mill": null,
+      "made_in": "Not stated for this colourway; jacquard versions tagged China",
+      "closure": "Slips on (Poppy jacquard version has a concealed side zip)",
+      "construction": "Bias cut, empire under-bust seam, V-neck that hides a bra, open back",
+      "disclosure": null,
+      "sources": [
+       "https://rixolondon.com/en-us/products/sandrine-mini-dot-navy",
+       "https://rixolondon.com/en-us/products/sandrine-black-midi-dress.json",
+       "https://rixolondon.com/en-us/products/sandrine-poppy-1.json"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec + rental owner comments (sibling cloth, n=40 read)",
+       "evidence": "Plain viscose crepe, dry clean only. On the Rixo x RTR version (58% viscose, 42% rayon, so essentially the same fibre), 4 of 40 praised the fabric and 2 of 40 called it thin.",
+       "n": 40,
+       "sources": [
+        "https://rixolondon.com/en-us/products/sandrine-mini-dot-navy",
+        "https://www.renttherunway.com/product_reviews/RIXC18"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "RTR fit votes (n=135) + 40 written + brand-site reviews",
+       "evidence": "RTR fit votes: 110 true to size, 24 large, 1 small (81% TTS; 18% large). Bust votes lean big (14 of 27). 5 of 40 called the V low; 11 of 40 flattering, 10 of 40 comfortable. Brand-site reviewers (4.85, n=355, brand-hosted) praise fit, some advise sizing down. Bias cut is forgiving through the middle.",
+       "n": 135,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/RIXC18",
+        "https://www.renttherunway.com/pdp/items/RIXC18",
+        "https://rixolondon.com/en-us/products/sandrine-mini-dot-navy"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "rental reviews (n=40 read) + brand copy",
+       "evidence": "3 of 40 (7.5%) strap or stitching issues, including one misaligned cup seam.",
+       "n": 40,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/RIXC18"
+       ]
+      },
+      "Durability": {
+       "score": 3.5,
+       "basis": "rental-pool wear (40 of 237 read)",
+       "evidence": "No pilling, snag, hole or wear reports in 40 rental reviews.",
+       "n": 40,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/RIXC18"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 3.0,
+       "basis": "fit-vote spread (n=135) + QC mention",
+       "evidence": "Sizing consistent but leans large; one misaligned cup stitch in 40.",
+       "n": 135,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/RIXC18"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/RIXC18",
+       "https://rixolondon.com/en-us/products/sandrine-mini-dot-navy"
+      ],
+      "n": 237,
+      "n_read": 40,
+      "defect_mentions": {
+       "neckline low (of 40)": 5,
+       "runs large (of 40)": 5,
+       "strap/seam (of 40)": 3,
+       "thin fabric (of 40)": 2,
+       "top loose (of 40)": 2,
+       "pilling/holes (of 40)": 0
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "RTR unit is the Rixo x RTR Sandrine (same pattern, RTR-exclusive cloth); 1 of 40 read aged 50+. Brand-site 4.85 of 5 from 355 reviews is brand-hosted and not counted as independent."
+     },
+     "guidance": {
+      "fit_notes": "True to size for most; leans large in the bust, so size down if between sizes. Bias cut skims rather than clings.",
+      "sleeve_and_length_options": "Sleeveless only; midi to ankle depending on height (RTR unit 54.5 in from shoulder). Regular and petite fits, US 2 to 22.",
+      "care": "Dry clean only.",
+      "lined_or_slip": "Brand page contradicts itself on lining; renters rarely found it sheer, but in pale prints try it in daylight.",
+      "closure": "Slips on: no zip to reach.",
+      "alteration": "Bias-cut hems are hard to shorten evenly; use a skilled tailor (general tailoring knowledge).",
+      "packability": "Lightweight crepe folds small; no renter wrinkle complaints.",
+      "weight_or_warmth": "Lightweight; spring to autumn with a layer.",
+      "repair": "Any good tailor.",
+      "where_to_buy_online": "rixolondon.com/en-us (duties included); Net-a-Porter carries other Rixo dresses.",
+      "where_to_try": "Rixo New York store (named on the returns page); Rent the Runway carries the Rixo x RTR version.",
+      "returns": "rixolondon.com US: 14 days from delivery, $5 handling fee deducted, no exchanges; all archive and discounted items final sale.",
+      "caveat": "Flattering and easy to wear, but dry-clean viscose at $295, with a short return window and final-sale markdowns."
+     },
+     "sources": [
+      "https://rixolondon.com/en-us/products/sandrine-mini-dot-navy",
+      "https://rixolondon.com/en-us/products/sandrine-black-midi-dress.json",
+      "https://rixolondon.com/en-us/products/sandrine-poppy-1.json",
+      "https://www.renttherunway.com/product_reviews/RIXC18",
+      "https://www.renttherunway.com/pdp/items/RIXC18",
+      "https://rixolondon.com/en-us/pages/returns"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.23,
+      "evidenced_weight_pct": 100,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Maddison Shirt Midi Dress (printed, collared, long sleeve)",
+     "why_core": "Rixo's printed collared shirt midi, first sold AW19 and still at full price; the vintage-print shirt dress the label built its name on (130 brand-site reviews).",
+     "price_usd": 385,
+     "price_source": "https://rixolondon.com/en-us/products/maddison-navy-sponge-check (Sponge Check Navy, full price, 2026-12-01)",
+     "spec_sheet": {
+      "composition": "100% viscose rayon per product page (internal tags say 80% cotton, 20% silk: conflict)",
+      "lined": "Unlined",
+      "sheer": "Not stated; lightweight rayon",
+      "mill": null,
+      "made_in": "China (internal tag)",
+      "closure": "Front buttons, buttoned cuffs, adjustable waist tie",
+      "construction": "Classic collar, yoke, slightly fitted under bust, full skirt with slit, subtle balloon sleeves; about 54 in long",
+      "disclosure": null,
+      "sources": [
+       "https://rixolondon.com/en-us/products/maddison-navy-sponge-check",
+       "https://rixolondon.com/en-us/products/maddison-navy-sponge-check.json"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Lightweight viscose rayon, unlined, dry clean only. The listing's own data contradict each other on fibre.",
+       "n": null,
+       "sources": [
+        "https://rixolondon.com/en-us/products/maddison-navy-sponge-check",
+        "https://rixolondon.com/en-us/products/maddison-navy-sponge-check.json"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.0,
+       "basis": "brand-site reviews (n=130, brand-hosted)",
+       "evidence": "4.9 of 5; fit is the most-mentioned topic, usually 'perfect'. One petite buyer found it long and big through the top. Brand-hosted reviews only, so capped at 3.0.",
+       "n": null,
+       "sources": [
+        "https://rixolondon.com/en-us/products/maddison-navy-sponge-check"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "brand copy",
+       "evidence": "Collar, yoke and buttoned cuffs; no build evidence.",
+       "n": null,
+       "sources": [
+        "https://rixolondon.com/en-us/products/maddison-navy-sponge-check"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No independent wear reports found.",
+       "n": null,
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports beyond brand-hosted praise.",
+       "n": null,
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://rixolondon.com/en-us/products/maddison-navy-sponge-check"
+      ],
+      "n": 130,
+      "n_read": 0,
+      "defect_mentions": {
+       "too long/big for petite (highlights)": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Brand-hosted reviews; only the summary and highlights were readable."
+     },
+     "guidance": {
+      "fit_notes": "Relaxed shirt dress, fitted under the bust; long on petites (petite line is for 5'3\" and under).",
+      "sleeve_and_length_options": "Long sleeves with buttoned cuffs; midi with a slit. Petite fit available.",
+      "care": "Dry clean only.",
+      "lined_or_slip": "Unlined: in light prints she may want a slip.",
+      "closure": "Front buttons: she can dress herself, though small buttons and cuffs can be fiddly.",
+      "alteration": "Straight hem and sleeves shorten easily.",
+      "packability": "Rayon creases; hang and steam.",
+      "weight_or_warmth": "Lightweight.",
+      "repair": "Any tailor.",
+      "where_to_buy_online": "rixolondon.com/en-us.",
+      "where_to_try": "Rixo New York store.",
+      "returns": "14 days, $5 fee, no exchanges; discounted items final sale.",
+      "caveat": "The classic Rixo look with sleeves for coverage, but the listing cannot agree on what it is made of; ask before buying."
+     },
+     "sources": [
+      "https://rixolondon.com/en-us/products/maddison-navy-sponge-check",
+      "https://rixolondon.com/en-us/products/maddison-navy-sponge-check.json",
+      "https://rixolondon.com/en-us/pages/returns"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.0,
+      "evidenced_weight_pct": 70,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "Cheerful, flattering cuts in plain viscose, dry clean only. The Sandrine has a large rental sample with no wear failures and mostly true sizing (leans large); the Maddison rests on brand-hosted reviews. Product data are sloppy (conflicting fibre and lining). Buy the Sandrine.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 4.5,
+    "insider_score": 4,
+    "fullprice_score": 2.5,
+    "staying_power": 5,
+    "since_year": 2015,
+    "taste_score": 7,
+    "evidence": {
+     "demand": {
+      "note": "Net-a-Porter US carries 63 Rixo items; not in Lyst Q3-26.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/designer/rixo",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Known editor label for printed dresses; not on quiet-luxury lists. Judgment score.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "On 2026-12-01 every Rixo item on NAP US was 20 to 60% off (34 dresses); rixolondon.com marks some Sandrine colourways down ($248 from $355) while core prints stay full price. Holiday sale window.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/designer/rixo",
+       "https://rixolondon.com/en-us/search/suggest.json?q=sandra&resources[type]=product&resources[limit]=10"
+      ]
+     },
+     "staying_power": {
+      "note": "Maddison since AW19 and Sandrine since AW22 per brand tags; founding year 2015 is general knowledge, not verified.",
+      "sources": [
+       "https://rixolondon.com/en-us/products/maddison-navy-sponge-check.json",
+       "https://rixolondon.com/en-us/products/sandrine-black-midi-dress.json"
+      ]
+     },
+     "taste": {
+      "note": "No logos; vintage-style prints and lace trims are recognisable but not loud.",
+      "sources": [
+       "https://rixolondon.com/en-us/products/sandrine-mini-dot-navy"
+      ]
+     },
+     "resale": {
+      "note": "No resale component for day dresses.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_note": "Weighted mean of present components.",
+    "score_preview": 4.38
+   },
+   "red_team": "Viscose at $295 to $385, dry clean only, with deep and wide markdowns at NAP; 14-day returns with a fee and no exchanges. Brand-hosted 4.85 to 4.9 ratings are not independent.",
+   "positive_evidence": "Sandrine: 237 rental reviews at 4.5, 81% true to size, no wear failures in 40 read; long-running styles in many prints; sizes to US 22 with petite fit.",
+   "confidence": "medium",
+   "status": "ranked",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.23,
+     3.0
+    ],
+    "spread": 0.23
+   }
+  },
+  {
+   "brand": "Staud",
+   "pieces": [
+    {
+     "name": "Wells Dress (cotton poplin corset-bodice midi, spaghetti strap)",
+     "why_core": "Staud's defining day dress: in the core line since Spring 2020 (vendor 'STAUD SPRING 20 CORE'), sold in a dozen colourways; Who What Wear UK (May 2025) calls the black a best-seller for almost five years.",
+     "price_usd": 285,
+     "price_source": "https://staud.clothing/products/wells-dress-black.json (list $285; $185 in the sitewide sale on 2026-12-01). Mytheresa US lists $320 (https://www.mytheresa.com/us/en/women/staud-wells-cotton-poplin-midi-dress-red-p01074645).",
+     "spec_sheet": {
+      "composition": "98% cotton, 2% elastane poplin (Mytheresa, RTR); WWW UK cites 95/5 for an earlier run",
+      "lined": "Yes, 100% cotton",
+      "sheer": "No (cotton lined; 0 sheer mentions in 80 rental reviews read)",
+      "mill": null,
+      "made_in": "China (Mytheresa)",
+      "closure": "Back zip",
+      "construction": "Corset-style panelled bodice, spaghetti straps, low back, pleated A-line midi skirt; 49 in shoulder to hem",
+      "disclosure": null,
+      "sources": [
+       "https://staud.clothing/products/wells-dress-black.json",
+       "https://www.mytheresa.com/us/en/women/staud-wells-cotton-poplin-midi-dress-red-p01074645",
+       "https://www.renttherunway.com/pdp/items/STD94"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec + rental owner comments (n=80 read)",
+       "evidence": "Cotton poplin with cotton lining, opaque. 5 of 80 praised the fabric; 3 of 80 found it thick or warm for summer; 2 of 80 noted wrinkling. Dry clean per Mytheresa.",
+       "n": 80,
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/staud-wells-cotton-poplin-midi-dress-red-p01074645",
+        "https://www.renttherunway.com/product_reviews/STD94",
+        "https://www.renttherunway.com/product_reviews/STD152"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.0,
+       "basis": "RTR fit votes (n=207) + 80 written + Mytheresa fit note",
+       "evidence": "Fit votes across two colourways: 174 true to size, 16 small, 17 large (84% TTS); Mytheresa says true to size, no stretch. But 19 of 80 (24%) had strap problems (too long, slipping) and 6 of 80 (7.5%) were tight in the bust; 18 of 80 called it flattering.",
+       "n": 207,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/STD94",
+        "https://www.renttherunway.com/product_reviews/STD152",
+        "https://www.mytheresa.com/us/en/women/staud-wells-cotton-poplin-midi-dress-red-p01074645"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "retailer and editor copy (cap 3.5) + rental reviews",
+       "evidence": "Panelled corset bodice, full cotton lining. 2 of 80 zip difficulties (could not close alone or with a bra).",
+       "n": 80,
+       "sources": [
+        "https://staud.clothing/products/wells-dress-black.json",
+        "https://www.mytheresa.com/us/en/women/staud-wells-cotton-poplin-midi-dress-red-p01074645",
+        "https://www.renttherunway.com/product_reviews/STD94",
+        "https://www.renttherunway.com/product_reviews/STD152"
+       ]
+      },
+      "Durability": {
+       "score": 3.5,
+       "basis": "rental-pool wear (80 of 244 read)",
+       "evidence": "1 of 80 straps stretched with wear (about 1%); no pilling, holes or stains.",
+       "n": 80,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/STD94",
+        "https://www.renttherunway.com/product_reviews/STD152"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 3.5,
+       "basis": "fit-vote spread (n=207)",
+       "evidence": "84% true to size across colourways; no finishing defects reported.",
+       "n": 207,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/STD94",
+        "https://www.renttherunway.com/product_reviews/STD152"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/STD94",
+       "https://www.renttherunway.com/product_reviews/STD152"
+      ],
+      "n": 244,
+      "n_read": 80,
+      "defect_mentions": {
+       "strap too long or slipping (of 80)": 19,
+       "bust tight (of 80)": 6,
+       "fabric thick/warm (of 80)": 3,
+       "zip hard to close (of 80)": 2,
+       "wrinkles (of 80)": 2,
+       "straps stretched with wear (of 80)": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Pink Wells (STD94, n=150, 4.5) and Brown Wells (STD152, n=94, 4.5); 7 of the 80 read aged 50+."
+     },
+     "guidance": {
+      "fit_notes": "True to size; non-stretch bodice, so size up if busty. Straps often too long: have a tailor shorten them.",
+      "sleeve_and_length_options": "Spaghetti strap midi here; also a Short Sleeve Wells ($295) and mini and maxi versions.",
+      "care": "Dry clean (Mytheresa label).",
+      "lined_or_slip": "Cotton lined: no slip needed. Low back and thin straps need a strapless or low-back bra.",
+      "closure": "Back zip: she may need help; 2 renters struggled.",
+      "alteration": "Straps are a quick shortening job; the pleated hem can be taken up.",
+      "packability": "Poplin creases; steam on arrival.",
+      "weight_or_warmth": "Summer weight, but some find the lined poplin warm.",
+      "repair": "Any tailor.",
+      "where_to_buy_online": "staud.clothing; Net-a-Porter; Mytheresa.",
+      "where_to_try": "Rent the Runway (many colourways) as a try-on; Staud's own store not verified.",
+      "returns": "staud.clothing uses a returns portal; window and sale terms were not shown on its returns page. Mytheresa and NAP apply their own policies.",
+      "caveat": "A pretty, well-lined classic, but bare-shouldered with a back zip; the Short Sleeve Wells is the easier version for many women."
+     },
+     "sources": [
+      "https://staud.clothing/products/wells-dress-black.json",
+      "https://www.mytheresa.com/us/en/women/staud-wells-cotton-poplin-midi-dress-red-p01074645",
+      "https://www.whowhatwear.com/fashion/dresses/staud-wells-dress",
+      "https://www.renttherunway.com/product_reviews/STD94",
+      "https://www.renttherunway.com/product_reviews/STD152",
+      "https://staud.clothing/search/suggest.json?q=wells&resources[type]=product&resources[limit]=10"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.38,
+      "evidenced_weight_pct": 100,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Short Sleeve Wells Dress (cotton poplin, side zip)",
+     "why_core": "The sleeved version of Staud's core Wells pattern, sold in several colourways at full price $295; included because it is the Wells most buyers wanting arm coverage will choose. Staud has one real core day dress (the Wells); this is its main variant.",
+     "price_usd": 295,
+     "price_source": "https://staud.clothing/search/suggest.json?q=wells&resources[type]=product&resources[limit]=10 (compare-at $295; $192 in the sitewide sale on 2026-12-01); RTR original retail $295.",
+     "spec_sheet": {
+      "composition": "98% cotton, 2% spandex",
+      "lined": "Yes, 100% cotton",
+      "sheer": "No",
+      "mill": null,
+      "made_in": "Not stated (main Wells: China)",
+      "closure": "Side zip",
+      "construction": "Corset-style bodice with short sleeves; A-line midi; 49.5 in shoulder to hem",
+      "disclosure": null,
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/staud/short_sleeve_wells_dress_earth"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec + rental owner comments (n=40 read)",
+       "evidence": "Cotton poplin, cotton lined. 4 of 40 found it stiff or thick and without give; 2 of 40 praised quality.",
+       "n": 40,
+       "sources": [
+        "https://www.renttherunway.com/shop/designers/staud/short_sleeve_wells_dress_earth",
+        "https://www.renttherunway.com/product_reviews/STD161"
+       ]
+      },
+      "Fit and cut": {
+       "score": 2.5,
+       "basis": "RTR fit votes (n=49) + 40 written",
+       "evidence": "Fit votes: 30 true to size, 17 small, 2 large (35% runs small). Bust votes 9 of 16 small; 4 of 40 (10%) tight in the arms, 2 more chafing. 8 of 40 flattering; 3 of 40 found the skirt voluminous.",
+       "n": 49,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/STD161",
+        "https://www.renttherunway.com/shop/designers/staud/short_sleeve_wells_dress_earth"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "rental reviews + retailer copy",
+       "evidence": "Same panelled, lined build as the Wells; 1 of 40 zip difficulty.",
+       "n": 40,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/STD161"
+       ]
+      },
+      "Durability": {
+       "score": 3.5,
+       "basis": "rental-pool wear (40 of 76 read)",
+       "evidence": "No pilling, holes or stains reported; one mention that it shows sweat.",
+       "n": 40,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/STD161"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 3.0,
+       "basis": "fit-vote spread (n=49)",
+       "evidence": "Sizing skewed small (35%), less consistent than the strap Wells.",
+       "n": 49,
+       "sources": [
+        "https://www.renttherunway.com/product_reviews/STD161"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/product_reviews/STD161"
+      ],
+      "n": 76,
+      "n_read": 40,
+      "defect_mentions": {
+       "sleeves/arms tight (of 40)": 4,
+       "stiff/thick fabric (of 40)": 4,
+       "voluminous skirt (of 40)": 3,
+       "bust tight (of 40)": 2,
+       "zip (of 40)": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "RTR rating 4.0; 3 of the 40 read aged 50+ (51, 55, 62)."
+     },
+     "guidance": {
+      "fit_notes": "Runs small, especially in bust and upper arm: size up.",
+      "sleeve_and_length_options": "Short sleeves, midi.",
+      "care": "Dry clean (as the Wells; check label).",
+      "lined_or_slip": "Cotton lined; normal bra works.",
+      "closure": "Side zip: easier to manage alone than the Wells' back zip.",
+      "alteration": "Sleeves cannot be let out much; hem shortens easily.",
+      "packability": "Poplin creases.",
+      "weight_or_warmth": "Summer; can feel warm.",
+      "repair": "Any tailor.",
+      "where_to_buy_online": "staud.clothing.",
+      "where_to_try": "Rent the Runway.",
+      "returns": "staud.clothing returns portal; terms not shown on the page read.",
+      "caveat": "Friendlier coverage and a side zip, but tight in the arms; size up."
+     },
+     "sources": [
+      "https://www.renttherunway.com/shop/designers/staud/short_sleeve_wells_dress_earth",
+      "https://www.renttherunway.com/product_reviews/STD161",
+      "https://staud.clothing/search/suggest.json?q=wells&resources[type]=product&resources[limit]=10"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.12,
+      "evidenced_weight_pct": 100,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "One genuine core day dress, the Wells, in cotton poplin with a full cotton lining and a large rental sample with almost no wear failures. The common complaint is fit detail, not quality: straps too long on the strap version (24% of 80), tight sleeves and small sizing on the short-sleeve version.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 5.5,
+    "insider_score": 4,
+    "fullprice_score": 4,
+    "staying_power": 5,
+    "since_year": 2020,
+    "taste_score": 8,
+    "evidence": {
+     "demand": {
+      "note": "Net-a-Porter US lists 407 Staud items, several tagged BESTSELLER, plus Mytheresa; not in Lyst Q3-26.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/designer/staud",
+       "https://www.mytheresa.com/us/en/women/staud-wells-cotton-poplin-midi-dress-red-p01074645",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "WWW UK calls the Wells 'quietly iconic'; contemporary rather than luxury-insider brand. Judgment score.",
+      "sources": [
+       "https://www.whowhatwear.com/fashion/dresses/staud-wells-dress"
+      ]
+     },
+     "fullprice": {
+      "note": "staud.clothing ran a sitewide sale on 2026-12-01 (Wells $185 from $285, about 35% off; banner 'sitewide sale ends tonight'), while NAP showed Staud at full price. Holiday sale window.",
+      "sources": [
+       "https://staud.clothing/search/suggest.json?q=wells&resources[type]=product&resources[limit]=10",
+       "https://staud.clothing/collections/day-dresses/products.json?limit=100",
+       "https://staud.clothing/pages/returns",
+       "https://www.net-a-porter.com/en-us/shop/designer/staud"
+      ]
+     },
+     "staying_power": {
+      "note": "Wells in the core line since Spring 2020 (vendor field); brand founding year not verified, so since_year is the core dress.",
+      "sources": [
+       "https://staud.clothing/products/wells-dress-black.json",
+       "https://www.whowhatwear.com/fashion/dresses/staud-wells-dress"
+      ]
+     },
+     "taste": {
+      "note": "No logos; corset bodice is a recognisable but clean shape.",
+      "sources": [
+       "https://staud.clothing/products/wells-dress-black.json"
+      ]
+     },
+     "resale": {
+      "note": "No resale component for day dresses.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_note": "Weighted mean of present components.",
+    "score_preview": 5.09
+   },
+   "red_team": "Dry clean only for a cotton day dress; a back zip and bare shoulders on the main style; own-site sitewide discounting of about 35% in the holiday window. Brand has only one real core day dress, so piece 2 is a variant.",
+   "positive_evidence": "320 rental reviews across three Wells listings at 4.0 to 4.5; 84% true to size on the strap version; full cotton lining; origin disclosed by Mytheresa.",
+   "confidence": "medium",
+   "status": "ranked",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.38,
+     3.12
+    ],
+    "spread": 0.26
+   }
+  },
+  {
+   "brand": "Vince",
+   "pieces": [
+    {
+     "name": "Satin V-Neck Slip Dress (Naia Renew acetate satin)",
+     "why_core": "Vince's long-running bias slip dress, in four colourways on vince.com and made from what the brand calls its best-selling acetate satin; the slip has been a Vince day staple for years (Nordstrom shoppers praised an earlier version in 2021).",
+     "price_usd": 398,
+     "price_source": "https://www.vince.com/product/satin-v-neck-slip-dress-V172052030BLACK.html (full price, 2026-12-01)",
+     "spec_sheet": {
+      "composition": "100% Naia Renew acetate satin (cellulosic, not petroleum synthetic, so no synthetic cap)",
+      "lined": "Not stated (Nordstrom Rack sibling: unlined)",
+      "sheer": "Not stated; a Rack reviewer warns it may show panty lines",
+      "mill": "Eastman Naia (fibre brand named)",
+      "made_in": "Imported (country not named)",
+      "closure": "Slips on over the head; adjustable straps",
+      "construction": "V-neck, spaghetti straps, midi",
+      "disclosure": null,
+      "sources": [
+       "https://www.vince.com/product/satin-v-neck-slip-dress-V172052030BLACK.html",
+       "https://www.nordstromrack.com/s/vince-satin-slipdress/7558038"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Acetate satin: lustrous and drapey per brand, hand wash cold or dry clean. Acetate is weaker than silk and marks with water and heat (general fibre knowledge); no wear report on this piece.",
+       "n": null,
+       "sources": [
+        "https://www.vince.com/product/satin-v-neck-slip-dress-V172052030BLACK.html"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.0,
+       "basis": "retailer fit note on a sibling acetate slip + 2 owner reviews",
+       "evidence": "Nordstrom Rack lists a prior-season Vince acetate slip as true to size; 2 written reviews (4.8 of 5, n=4 ratings) praise drape and armholes that do not gap. Sibling SKU, thin sample: capped at 3.0.",
+       "n": 4,
+       "sources": [
+        "https://www.nordstromrack.com/s/vince-satin-slipdress/7558038",
+        "https://www.nordstromrack.com/s/vince-satin-midi-slipdress/5242774"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No build detail and no owner reports on the current piece.",
+       "n": null,
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "n": null,
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports.",
+       "n": null,
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.nordstromrack.com/s/vince-satin-slipdress/7558038",
+       "https://www.nordstromrack.com/s/vince-satin-midi-slipdress/5242774",
+       "https://ca.finance.yahoo.com/news/nordstrom-shoppers-convinced-found-perfect-030000154.html"
+      ],
+      "n": 4,
+      "defect_mentions": {
+       "may show panty lines": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "vince.com shows no reviews. A 2021 article summarised enthusiastic Nordstrom reviews of an earlier Vince satin slip (fabric unknown); not counted."
+     },
+     "guidance": {
+      "fit_notes": "True to size per Nordstrom Rack on a sibling; skims rather than clings. Model 5'10\" in S.",
+      "sleeve_and_length_options": "Sleeveless slip only; midi (Rack sibling 41 to 43 in).",
+      "care": "Hand wash cold, line dry in shade, cool iron with a cloth; or dry clean.",
+      "lined_or_slip": "Probably unlined: wear seamless underwear; layer a knit over it for day.",
+      "closure": "Pull-over, no zip.",
+      "alteration": "Bias satin hems are hard to shorten neatly; straps adjust.",
+      "packability": "Satin creases; roll it.",
+      "weight_or_warmth": "Lightweight; layer for cooler months.",
+      "repair": "Any tailor.",
+      "where_to_buy_online": "vince.com; Nordstrom; earlier seasons at Nordstrom Rack.",
+      "where_to_try": "Vince, 1003 Madison Ave NYC (carried from cashmere research).",
+      "returns": "vince.com: 30 days, free US returns; holiday purchases until 31 Jan 2027; sale items exchange or store credit only; final sale not returnable; online orders exchange only in stores.",
+      "caveat": "A clean, versatile slip, but acetate is not silk and no one has reported how it wears; earlier versions end up at Nordstrom Rack at half price."
+     },
+     "sources": [
+      "https://www.vince.com/product/satin-v-neck-slip-dress-V172052030BLACK.html",
+      "https://www.vince.com/women-dresses-jumpsuits/",
+      "https://www.nordstromrack.com/s/vince-satin-slipdress/7558038",
+      "https://www.nordstromrack.com/s/vince-satin-midi-slipdress/5242774",
+      "https://www.vince.com/returns-exchanges.html"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 3.0,
+      "evidenced_weight_pct": 55,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    },
+    {
+     "name": "Ruched-Side Knit Short-Sleeve Dress (dolman sleeve, stretch knit)",
+     "why_core": "Vince's current day jersey dress, in three colourways on vince.com; the easy knit dress is the house's other day staple alongside the slip.",
+     "price_usd": 298,
+     "price_source": "https://www.vince.com/product/ruched-side-knit-short-sleeve-dress-V194584897BLACK.html (full price, 2026-12-01)",
+     "spec_sheet": {
+      "composition": "53% polyester, 45% rayon, 2% spandex",
+      "lined": "Not stated",
+      "sheer": "Not stated",
+      "mill": null,
+      "made_in": "Imported (country not named)",
+      "closure": "Slips on",
+      "construction": "Dolman short sleeves, side ruching at waist; 47 in long",
+      "disclosure": null,
+      "sources": [
+       "https://www.vince.com/product/ruched-side-knit-short-sleeve-dress-V194584897BLACK.html"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.5,
+       "basis": "spec (mostly synthetic: capped at 3)",
+       "evidence": "Main fabric 53% polyester, so the synthetic cap of 3 applies; scored 2.5 because nothing beyond composition is known. Machine washable and tumble dry low, which is practical.",
+       "n": null,
+       "sources": [
+        "https://www.vince.com/product/ruched-side-knit-short-sleeve-dress-V194584897BLACK.html"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only model measurements (5'10\", size S); no retailer fit bar or owner reports found.",
+       "n": null,
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No build detail.",
+       "n": null,
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "n": null,
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports.",
+       "n": null,
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.vince.com/product/ruched-side-knit-short-sleeve-dress-V194584897BLACK.html"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "No reviews on vince.com."
+     },
+     "guidance": {
+      "fit_notes": "Unknown beyond model sizing; ruching and dolman sleeves are forgiving shapes.",
+      "sleeve_and_length_options": "Short dolman sleeve; 47 in long (below knee on most).",
+      "care": "Machine wash cold, gentle; tumble dry low.",
+      "lined_or_slip": "Not stated.",
+      "closure": "Pull-on.",
+      "alteration": "Knit hems need a coverstitch; a knit-capable tailor.",
+      "packability": "Stretch knit packs well (inference).",
+      "weight_or_warmth": "Mid-weight knit; year-round.",
+      "repair": "Any tailor.",
+      "where_to_buy_online": "vince.com.",
+      "where_to_try": "Vince Madison Ave NYC.",
+      "returns": "vince.com: 30 days, free US returns.",
+      "caveat": "Easy-care, but it is more polyester than anything else at nearly $300."
+     },
+     "sources": [
+      "https://www.vince.com/product/ruched-side-knit-short-sleeve-dress-V194584897BLACK.html",
+      "https://www.vince.com/women-dresses-jumpsuits/",
+      "https://www.vince.com/returns-exchanges.html"
+     ],
+     "quality_preview": {
+      "quality_0_5_raw": 2.5,
+      "evidenced_weight_pct": 30,
+      "note": "Raw, unshrunk; pipeline applies sample-size shrinkage."
+     }
+    }
+   ],
+   "brand_quality_note": "Too little evidence to rank. The slip is acetate (not silk) and the knit is majority polyester; vince.com shows no reviews and the dresses do not appear on Rent the Runway in current styles. Earlier slip seasons sit at Nordstrom Rack near half price.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 3,
+    "insider_score": 3,
+    "fullprice_score": 2,
+    "staying_power": 4,
+    "since_year": 2002,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "Carried from tees/trousers: not in Lyst top 20 (re-checked Q3-26); department-store distribution.",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_b.json",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+      ]
+     },
+     "insider": {
+      "note": "Absent from quiet-luxury lists (carried).",
+      "sources": [
+       "/home/claude/w/research_v3/trousers_b.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Current dresses at full price on vince.com on 2026-12-01 while accessories were reduced, but Vince acetate slips sit at Nordstrom Rack ($169.97 vs $328, 48% off); trousers and tees also off-price (carried). Holiday window, but Rack presence is structural.",
+      "sources": [
+       "https://www.vince.com/women-dresses-jumpsuits/",
+       "https://www.nordstromrack.com/s/vince-satin-midi-slipdress/5242774",
+       "/home/claude/w/research_v3/trousers_b.json"
+      ]
+     },
+     "staying_power": {
+      "note": "Brand since 2002 (general knowledge, carried); slip silhouette repeats.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No exterior branding.",
+      "sources": [
+       "https://www.vince.com/product/satin-v-neck-slip-dress-V172052030BLACK.html"
+      ]
+     },
+     "resale": {
+      "note": "No resale component for day dresses.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_note": "Weighted mean of present components.",
+    "score_preview": 3.69
+   },
+   "red_team": "No owner or rental evidence on either current dress; semi-synthetic and synthetic cloths at $298 to $398; heavy off-price presence.",
+   "positive_evidence": "Composition and care fully stated; free 30-day returns; small sibling sample praises the slip's drape.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "status_note": "Evidenced quality weight: slip 55%, knit 30%, mean 42.5%, under half.",
+   "quality_spread": {
+    "piece_raw_scores": [
+     3.0,
+     2.5
+    ],
+    "spread": 0.5
+   }
+  }
+ ]
+}

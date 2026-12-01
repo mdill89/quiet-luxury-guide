@@ -1,0 +1,581 @@
+{
+ "checked": "2026-12-01",
+ "items": [
+  {
+   "url": "https://www.acnestudios.com/us/en/acne-studios-2021f-mid-blue-trafalgar/A00577-863.html",
+   "status": "ok",
+   "note": "Live US product page, sizes listed",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 690
+  },
+  {
+   "url": "https://www.acnestudios.com/us/en/acne-studios-2009f-deep-dive/A00603-838.html",
+   "status": "ok",
+   "note": "Live US product page, Dark Blue 2009F",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 650
+  },
+  {
+   "url": "https://www.shopbop.com/rambler-zip-ankle-mother/vp/v=1/1574308662.htm",
+   "status": "sold_out",
+   "note": "Shopbop page live, every size marked sold out",
+   "replacement": "https://www.net-a-porter.com/en-us/shop/product/mother/clothing/straight-leg/the-rambler-zip-ankle-cropped-straight-leg-jeans/1647597358006957",
+   "replacement_status": "ok",
+   "price_usd": 138
+  },
+  {
+   "url": "https://www.modaoperandi.com/women/p/moussy-vintage/mv-wiley-straight/696462",
+   "status": "sold_out",
+   "note": "Moda page live, marked sold out",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.modaoperandi.com/women/p/moussy-vintage/mv-clarksville-straight/689280",
+   "status": "sold_out",
+   "note": "Moda page live, marked sold out",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.net-a-porter.com/en-us/shop/product/the-row/danielas-ribbed-wool-blend-maxi-dress/1647597317180980",
+   "status": "ok",
+   "note": "Live NAP US, M and L low stock, final sale",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 867
+  },
+  {
+   "url": "https://www.modaoperandi.com/women/p/the-row/reeta-dress/570915",
+   "status": "wrong_product",
+   "note": "Page is Reeta dress, not Vadira; also sold out",
+   "replacement": "https://www.mytheresa.com/us/en/women/the-row-vadira-wool-midi-dress-beige-p01115431",
+   "replacement_status": "ok",
+   "price_usd": null
+  },
+  {
+   "url": "https://us.loropiana.com/en/woman/dresses/manon-dress-FAP7706_402F_38.html",
+   "status": "sold_out",
+   "note": "Loro Piana US page live, 0 sizes available",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-midi-dress-beige-p01143584",
+   "status": "ok",
+   "note": "Live Mytheresa US, several sizes in stock",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 2730
+  },
+  {
+   "url": "https://www.net-a-porter.com/en-us/shop/product/brunello-cucinelli/clothing/maxi-dresses/belted-embellished-cotton-poplin-maxi-dress/1647597337392689",
+   "status": "sold_out",
+   "note": "NAP US page says item currently unavailable",
+   "replacement": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-cotton-maxi-dress-blue-p00931515",
+   "replacement_status": "ok",
+   "price_usd": 2796
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/alaia-knitted-wool-midi-dress-grey-p01112242",
+   "status": "ok",
+   "note": "Live Mytheresa US, all sizes available",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 4750
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/alaia-ruffled-knit-midi-dress-black-p00700685",
+   "status": "ok",
+   "note": "Live Mytheresa US, several sizes low stock",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 3900
+  },
+  {
+   "url": "https://www.nordstrom.com/s/double-face-wool-flannel-sheath-dress/8263662",
+   "status": "sold_out",
+   "note": "Nordstrom page says no longer available",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.nordstrom.com/s/long-sleeve-wool-blend-sheath-dress/8431867",
+   "status": "sold_out",
+   "note": "Nordstrom page says no longer available",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://us.akris.com/collections/sheath-dress/products/mock-neck-double-face-wool-3-4-length-sleeve-dress-aquamarine",
+   "status": "ok",
+   "note": "Live Akris US page, stock not shown",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 2790
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/jil-sander-wool-polo-dress-black-p01045486",
+   "status": "ok",
+   "note": "Live Mytheresa US, US 8 last piece",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1592
+  },
+  {
+   "url": "https://www.net-a-porter.com/en-us/shop/product/khaite/clothing/maxi-dresses/margo-merino-wool-maxi-dress/46376663162958306",
+   "status": "ok",
+   "note": "Live NAP US, XS to L low stock",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1120
+  },
+  {
+   "url": "https://modaoperandi.com/women/p/carolina-herrera/pleated-cotton-blend-midi-shirt-dress/530584",
+   "status": "sold_out",
+   "note": "Moda page live, all sizes sold out",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://victoriabeckham.com/products/long-sleeve-t-shirt-fitted-dress-in-black",
+   "status": "non_us",
+   "note": "Default VB page is UK store; en-us URL redirects to collection",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.selfridges.com/AE/en/cat/max-mara-vieste-wrap-stretch-jersey-midi-dress_168-82052654-VIESTE/",
+   "status": "non_us",
+   "note": "Selfridges UAE store page, no price shown",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/max-mara-doppia-gathered-maxi-dress-black-p01090702",
+   "status": "ok",
+   "note": "Live Mytheresa US, most sizes available",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 655
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/emilia-wickstead-harmoni-midi-dress-blue-p01149035",
+   "status": "ok",
+   "note": "Live Mytheresa US, several sizes last piece",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1543
+  },
+  {
+   "url": "https://www.selfridges.com/AU/en/cat/emilia-wickstead-meryl-flared-stretch-woven-midi-dress_R03961005/",
+   "status": "non_us",
+   "note": "Selfridges AU page; US alt is wool Meryl, not crepe",
+   "replacement": "https://www.mytheresa.com/us/en/women/emilia-wickstead-meryl-gathered-midi-dress-purple-p01180860",
+   "replacement_status": "ok",
+   "price_usd": 1936
+  },
+  {
+   "url": "https://emiliawickstead.com/products/emmett-dress-ivory",
+   "status": "non_us",
+   "note": "UK store in GBP, every size sold out",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/toteme-cotton-jersey-shirt-dress-white-p01192871",
+   "status": "ok",
+   "note": "Live Mytheresa US, all sizes available",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 560
+  },
+  {
+   "url": "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/midi-dresses/ardor-ribbed-cashmere-and-silk-blend-midi-dress/1647597337192128",
+   "status": "ok",
+   "note": "Live NAP US, XS and L low stock",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1690
+  },
+  {
+   "url": "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/midi-dresses/bradley-wool-silk-and-cashmere-blend-midi-dress/46376663162950634",
+   "status": "ok",
+   "note": "Live NAP US, XS and L available",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 895
+  },
+  {
+   "url": "https://www.modaoperandi.com/women/p/ulla-johnson/ida-dress/704465",
+   "status": "sold_out",
+   "note": "Moda page live, marked sold out",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/staud-wells-cotton-poplin-midi-dress-red-p01074645",
+   "status": "ok",
+   "note": "Live Mytheresa US, add to bag active",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 320
+  },
+  {
+   "url": "https://www.nordstromrack.com/s/vince-satin-slipdress/7558038",
+   "status": "sold_out",
+   "note": "Nordstrom Rack page says no longer available",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://stjohnknits.com/products/k11p061-darlene-dress-in-legacy-crepe-knit-pnyy",
+   "status": "sold_out",
+   "note": "St. John page live but marked sold out",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.bloomingdales.com/shop/product/reformation-everett-linen-dress?ID=5564293",
+   "status": "ok",
+   "note": "Live Bloomingdale's page, sizes 0 to 12 listed",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 298
+  },
+  {
+   "url": "https://www.modaoperandi.com/women/p/valentino/cady-couture-silk-gown/555661",
+   "status": "sold_out",
+   "note": "Moda page live, marked sold out",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.mytheresa.com/ca/en/women/valentino-cady-couture-midi-dress-purple-p01166001",
+   "status": "non_us",
+   "note": "Mytheresa Canada store, prices in CAD",
+   "replacement": "https://www.mytheresa.com/us/en/women/valentino-cady-couture-midi-dress-purple-p01166001",
+   "replacement_status": "ok",
+   "price_usd": null
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/valentino-cady-couture-gown-red-p01108295",
+   "status": "ok",
+   "note": "Live Mytheresa US, most sizes last piece",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 5760
+  },
+  {
+   "url": "https://www.modaoperandi.com/women/p/alaia/fluid-skater-dress-2/536886",
+   "status": "sold_out",
+   "note": "Moda page live, marked sold out",
+   "replacement": "https://www.mytheresa.com/us/en/women/alaia-skater-minidress-white-p01018663",
+   "replacement_status": "ok",
+   "price_usd": 4250
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/alaia-knit-minidress-black-p00495498",
+   "status": "ok",
+   "note": "Live Mytheresa US, FR 42 low stock",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 3230
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/alaia-knitted-minidress-blue-p01047453",
+   "status": "ok",
+   "note": "Live Mytheresa US, several sizes low stock",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 3550
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/saint-laurent-silk-blend-midi-dress-pink-p01110760",
+   "status": "ok",
+   "note": "Live Mytheresa US, all four sizes last piece",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/saint-laurent-wool-maxi-dress-red-p01128207",
+   "status": "ok",
+   "note": "Live Mytheresa US, XS to L available",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.mytheresa.com/euro/en/women/saint-laurent-v-neck-gown-black-p00840460",
+   "status": "non_us",
+   "note": "Mytheresa euro store, priced in EUR",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.modaoperandi.com/women/p/oscar-de-la-renta/embroidered-fringed-gown/756708",
+   "status": "ok",
+   "note": "Live Moda page, add to bag active",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 16990
+  },
+  {
+   "url": "https://erdem.com/products/long-sleeve-gown-ss25_g3_gcfsv",
+   "status": "non_us",
+   "note": "Erdem UK store priced in GBP, 1 in stock",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.modaoperandi.com/women/p/monique-lhuillier/chantilly-lace-long-sleeve-gown/767144",
+   "status": "sold_out",
+   "note": "Moda trunkshow expired, marked sold out",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.net-a-porter.com/en-us/shop/product/the-row/clothing/gowns/stefos-wool-and-silk-blend-crepe-gown/18706561955417830",
+   "status": "ok",
+   "note": "Live NAP US, US2 one left",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.net-a-porter.com/en-us/shop/product/the-row/clothing/midi-dresses/jery-wool-and-silk-blend-maxi-dress/1647597319851974",
+   "status": "ok",
+   "note": "Live NAP US, US2 one left",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1875
+  },
+  {
+   "url": "https://emiliawickstead.com/products/seneca-dress-midnight-double-crepe",
+   "status": "non_us",
+   "note": "UK store priced in GBP",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://wwww.selfridges.com/GB/en/product/emilia-wickstead-floral-print-long-sleeve-woven-midi-dress_R04288533/",
+   "status": "non_us",
+   "note": "Selfridges GB URL with wwww host typo",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://emiliawickstead.com/products/wilson-dress-lime-chiffon-crepe",
+   "status": "not_product",
+   "note": "Page renders size guides only, no product or price",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/safiyaa-harley-caped-crepe-gown-pink-p01124142",
+   "status": "ok",
+   "note": "Live Mytheresa US, most sizes available",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1948
+  },
+  {
+   "url": "https://harrods.com/en-gb/p/safiyaa-stretch-crepe-cape-oria-midi-dress-000000000007710861",
+   "status": "non_us",
+   "note": "Harrods UK page, out of stock",
+   "replacement": "https://www.mytheresa.com/us/en/women/safiyaa-oria-caped-crepe-midi-dress-green-p01124159",
+   "replacement_status": "ok",
+   "price_usd": 1815
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/elie-saab-caped-cady-gown-burgundy-p01061107",
+   "status": "ok",
+   "note": "Live Mytheresa US, add to bag active",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 3040
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/elie-saab-belted-velvet-gown-black-p01103882",
+   "status": "ok",
+   "note": "Live Mytheresa US, most sizes available",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 2874
+  },
+  {
+   "url": "https://www.modaoperandi.com/women/p/naeem-khan/pearl-embellished-crepe-gown/657219",
+   "status": "sold_out",
+   "note": "Moda page live, marked sold out",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/khaite-catto-crepe-maxi-dress-black-p01046164",
+   "status": "ok",
+   "note": "Live Mytheresa US, several sizes last piece",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 2160
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/khaite-malik-maxi-dress-black-p01046193",
+   "status": "ok",
+   "note": "Live Mytheresa US, XS to L available",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 2400
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/khaite-roxanne-crepe-midi-dress-black-p01183361",
+   "status": "ok",
+   "note": "Live Mytheresa US, all sizes available",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 3400
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/self-portrait-polka-dot-linen-midi-dress-white-p01147036",
+   "status": "wrong_product",
+   "note": "Page is white polka-dot linen midi, not black lace",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.net-a-porter.com/en-us/shop/product/giambattista-valli/clothing/gowns/gathered-floral-print-silk-chiffon-gown/1647597353840769",
+   "status": "ok",
+   "note": "Live NAP US, IT40 to IT44 available, final sale",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 2700
+  },
+  {
+   "url": "https://www.nordstrom.com/s/cloud-silk-gown/8517809",
+   "status": "ok",
+   "note": "Live Nordstrom page, 40 percent markdown",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 3774
+  },
+  {
+   "url": "https://www.nordstrom.com/s/sheer-silk-georgette-shift-dress/7961890",
+   "status": "sold_out",
+   "note": "Nordstrom page says no longer available",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://akris.com/en-us/collections/long-sleeve-dress",
+   "status": "not_product",
+   "note": "Akris US collection page, not the gown",
+   "replacement": "https://akris.com/en-us/products/fw26-panel-gown-in-printed-georgette-coffe-vicuna",
+   "replacement_status": "ok",
+   "price_usd": 7760
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/bottega-veneta-asymmetric-gathered-maxi-dress-green-p01151694",
+   "status": "ok",
+   "note": "Live Mytheresa US, US 0 to 6 available",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 3900
+  },
+  {
+   "url": "https://www.modaoperandi.com/women/p/rachel-gilbert/strapless-minah-gown/578445",
+   "status": "sold_out",
+   "note": "Moda page live, marked sold out",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.nordstrom.com/brands/ml-monique-lhuillier--7671",
+   "status": "not_product",
+   "note": "Nordstrom brand page; neither gown listed",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://leset.com/products/the-margo-white",
+   "status": "ok",
+   "note": "Live Leset page, in stock",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 78
+  },
+  {
+   "url": "https://leset.com/products/margo-long-sleeve-white",
+   "status": "ok",
+   "note": "Live Leset page, in stock",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 88
+  },
+  {
+   "url": "https://www.nordstrom.com/s/vince-pima-cotton-crewneck-t-shirt/7608721",
+   "status": "ok",
+   "note": "Live Nordstrom page, Cyber Deal markdown",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 88.5
+  },
+  {
+   "url": "https://www.nordstrom.com/s/essential-crewneck-pima-cotton-t-shirt/7558035",
+   "status": "ok",
+   "note": "Live Nordstrom page, sizes XXS to XL",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 35.2
+  },
+  {
+   "url": "https://www.nordstrom.com/s/vince-essential-long-sleeve-pima-cotton-modal-t-shirt/8388344",
+   "status": "ok",
+   "note": "Live Nordstrom page, 25 percent off",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 111
+  },
+  {
+   "url": "https://us.sunspel.com/products/womens-cotton-t-shirt-in-white-wtsh0032",
+   "status": "ok",
+   "note": "Live Sunspel US, XXS to L in stock",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 95
+  },
+  {
+   "url": "https://us.sunspel.com/products/womens-long-sleeve-classic-tshirt-in-truffle-wtsh0033-brgd",
+   "status": "ok",
+   "note": "Live Sunspel US, M and XL sold out",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 82
+  }
+ ]
+}

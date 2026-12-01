@@ -1,0 +1,742 @@
+{
+ "category": "coats",
+ "checked_date": "2026-11-30",
+ "method_notes": "Market values: vintage_and_preowned, preowned, preowned_exists_not_assessed (luxury label with an obvious resale market but no data gathered under the 30-search cap; verdict null), no_meaningful_market (no era premium or collector market expected; verdict buy_new). Prices are asking prices of active listings or figures quoted in dated articles; no sold comps (eBay sold view requires sign-in; The RealReal does not show sold prices). Era labels: documented = dated production, ownership or material change; collector_opinion = enthusiast or critic view. current_retail_usd is copied from the matrix files.",
+ "brands": [
+  {
+   "brand": "Loro Piana",
+   "in_matrix": true,
+   "reference_item": "Francesca Coat, Cashmere Double, Blue Navy (FRW0543_W000)",
+   "current_retail_usd": 9250,
+   "market": "preowned",
+   "best_eras": [
+    {
+     "era": "Pre-2013 (before LVMH)",
+     "why": "One side-by-side of two men's Roadster jackets found simplified details on the newer one (pockets, lining, cuffs). Not a women's coat and not a measured test.",
+     "label": "collector_opinion",
+     "sources": [
+      "https://threadreaderapp.com/thread/1631657898467274753.html"
+     ]
+    }
+   ],
+   "quality_vs_current": {
+    "rating": "worse",
+    "basis": "Collector opinion only, one men's jacket comparison (Mar 2023). Not verified for women's coats.",
+    "sources": [
+     "https://threadreaderapp.com/thread/1631657898467274753.html"
+    ]
+   },
+   "desirability": {
+    "price_levels": [
+     "Women's coat resale prices not collected in this pass"
+    ],
+    "price_vs_current_retail": "unknown",
+    "price_type": "Asking prices of active listings seen 2026-11-30, not sold prices. eBay sold view needed sign-in and The RealReal does not show sold prices publicly, so no sold comps were collected.",
+    "sources": [
+     "https://threadreaderapp.com/thread/1631657898467274753.html"
+    ]
+   },
+   "risks": [
+    "Cashmere coats pill and attract moths",
+    "Era hard to tell from listings",
+    "Authentication: buy authenticated"
+   ],
+   "verdict": "either",
+   "verdict_era": "Pre-2013 preferred if era can be confirmed",
+   "reason": "Evidence of a better older build is a single men's-jacket comparison, so pre-owned is a price call, not a quality call.",
+   "confidence": "low",
+   "sources": [
+    "https://threadreaderapp.com/thread/1631657898467274753.html"
+   ]
+  },
+  {
+   "brand": "Brunello Cucinelli",
+   "in_matrix": true,
+   "reference_item": "Hand-crafted coat in virgin wool and cashmere double cloth with monili (252MD5329893)",
+   "current_retail_usd": 9400,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "The Row",
+   "in_matrix": true,
+   "reference_item": "Hariet wool and cashmere coat (double-breasted)",
+   "current_retail_usd": 5200,
+   "market": "preowned",
+   "best_eras": [
+    {
+     "era": "Any (brand founded 2006)",
+     "why": "No era with a documented build or material change was found.",
+     "label": "collector_opinion",
+     "sources": [
+      "https://us.vestiairecollective.com/women-clothing/coats/the-row/"
+     ]
+    }
+   ],
+   "quality_vs_current": {
+    "rating": "unknown",
+    "basis": "No source compares older and current The Row coats.",
+    "sources": [
+     "https://us.vestiairecollective.com/women-clothing/coats/the-row/"
+    ]
+   },
+   "desirability": {
+    "price_levels": [
+     "Vestiaire: 254 The Row coats listed; most about $1,000 to $3,000; range about $794 to $14,915",
+     "Rebag (Dec 2025): The Row handbags kept 97% of retail value; this is bags only, not coats"
+    ],
+    "price_vs_current_retail": "Most coats about 19% to 58% of the $5,200 current Hariet retail.",
+    "price_type": "Asking prices of active listings seen 2026-11-30, not sold prices. eBay sold view needed sign-in and The RealReal does not show sold prices publicly, so no sold comps were collected.",
+    "sources": [
+     "https://us.vestiairecollective.com/women-clothing/coats/the-row/",
+     "https://fashionunited.com/news/retail/second-hand-the-row-follows-close-behind-hermes-and-goyard-with-97-percent-retention-rate/2025121169605"
+    ]
+   },
+   "risks": [
+    "Cashmere pilling and moth",
+    "Very oversized cuts; sizes run differently season to season",
+    "Authentication: buy authenticated"
+   ],
+   "verdict": "either",
+   "verdict_era": "Any, pre-owned",
+   "reason": "There is no better era, but pre-owned The Row coats list at roughly a fifth to half of retail, so buy pre-owned when the size and model exist.",
+   "confidence": "medium",
+   "sources": [
+    "https://fashionunited.com/news/retail/second-hand-the-row-follows-close-behind-hermes-and-goyard-with-97-percent-retention-rate/2025121169605",
+    "https://us.vestiairecollective.com/women-clothing/coats/the-row/"
+   ]
+  },
+  {
+   "brand": "Gabriela Hearst",
+   "in_matrix": true,
+   "reference_item": "Brannick Coat in Dark Navy Cashmere Wool",
+   "current_retail_usd": 5990,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Max Mara",
+   "in_matrix": true,
+   "reference_item": "101801 Icon Coat",
+   "current_retail_usd": 4350,
+   "market": "vintage_and_preowned",
+   "best_eras": [
+    {
+     "era": "Any year since 1981 (101801 label)",
+     "why": "The 101801 was designed by Anne-Marie Beretta in 1981 and is described as in continuous production and never restyled, in 90% virgin wool / 10% cashmere. If true, a pre-owned 101801 is the same coat as a new one.",
+     "label": "documented",
+     "sources": [
+      "https://luxe.digital/brands/max-mara/"
+     ]
+    }
+   ],
+   "quality_vs_current": {
+    "rating": "similar",
+    "basis": "Brand-history source says design and cloth are unchanged since 1981. No independent era-by-era construction comparison was found, so 'similar' rests on that single claim.",
+    "sources": [
+     "https://luxe.digital/brands/max-mara/"
+    ]
+   },
+   "desirability": {
+    "price_levels": [
+     "The RealReal: 101801 Icon virgin wool coat, size XS, Very Good, $1,220 (marked down from $1,525; TRR shows est. retail $4,790)",
+     "The RealReal: other Max Mara virgin wool coats in the same search $507.50 to $1,291.50; one at $945",
+     "Vestiaire lists many 101801 coats (asking prices not extracted)"
+    ],
+    "price_vs_current_retail": "About 28% of current $4,350 retail for the one confirmed 101801; other Max Mara wool coats about 12% to 30%.",
+    "price_type": "Asking prices of active listings seen 2026-11-30, not sold prices. eBay sold view needed sign-in and The RealReal does not show sold prices publicly, so no sold comps were collected.",
+    "sources": [
+     "https://www.therealreal.com/products?keywords=Max%20Mara%20101801"
+    ]
+   },
+   "risks": [
+    "Moth holes and pilling at underarms and cuffs on wool-cashmere",
+    "Oversized cut: vintage Italian sizing and shoulder drop vary; check chest and length measurements, not the label size",
+    "Search results mix 101801 with other Max Mara coats; confirm the 101801 label inside",
+    "Authentication: buy through an authenticating platform; counterfeit prevalence was not measured here",
+    "Sleeve shortening is easy; shoulder alterations on this cut are not"
+   ],
+   "verdict": "buy_vintage",
+   "verdict_era": "Any 101801 since 1981; recent (2010s onward) copies are easiest to verify",
+   "reason": "The coat is sold as unchanged since 1981, so a clean pre-owned 101801 at roughly a quarter of retail is the same purchase for far less.",
+   "confidence": "medium",
+   "sources": [
+    "https://luxe.digital/brands/max-mara/",
+    "https://www.therealreal.com/products?keywords=Max%20Mara%20101801"
+   ]
+  },
+  {
+   "brand": "Khaite",
+   "in_matrix": true,
+   "reference_item": "Lea Coat in Black (double-face wool wrap coat)",
+   "current_retail_usd": 4200,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Jil Sander",
+   "in_matrix": true,
+   "reference_item": "Wool coat, Nude (Mytheresa p00710428); current sibling: Oversized wool coat (p01045484)",
+   "current_retail_usd": 2890,
+   "market": "vintage_and_preowned",
+   "best_eras": [
+    {
+     "era": "1990s to 2000, Jil Sander's own tenure (also 2003 to 2004 and 2012 to 2013)",
+     "why": "Founder-designed minimalist tailoring. The German plant in Ellerau ran 1989 to 2005, so 1990s pieces may be German-made; all production has been in Italy since.",
+     "label": "documented",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Jil_Sander_AG"
+     ]
+    },
+    {
+     "era": "2005 to 2012, Raf Simons",
+     "why": "Designer tenure documented; collector interest assumed but no price data gathered for this era.",
+     "label": "documented",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Jil_Sander_AG"
+     ]
+    }
+   ],
+   "quality_vs_current": {
+    "rating": "unknown",
+    "basis": "Production moved from the German plant to Italy after 2005; no source compares build quality.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Jil_Sander_AG"
+    ]
+   },
+   "desirability": {
+    "price_levels": [
+     "1stDibs: 1990s Jil Sander items range $176 to $3,000, average $638 (all categories; coat listing prices not shown)"
+    ],
+    "price_vs_current_retail": "Average 90s piece ($638) is about 22% of the current $2,890 coat; coat-specific prices not observed.",
+    "price_type": "Asking prices of active listings seen 2026-11-30, not sold prices. eBay sold view needed sign-in and The RealReal does not show sold prices publicly, so no sold comps were collected.",
+    "sources": [
+     "https://www.1stdibs.com/buy/jil-sander-90s"
+    ]
+   },
+   "risks": [
+    "Shoulder pads and 1990s proportions on tailoring",
+    "Moth on wool",
+    "Size labels in German or Italian sizing",
+    "Era rarely stated; check label style and 'Made in Germany'"
+   ],
+   "verdict": "buy_vintage",
+   "verdict_era": "1990s Jil-era (and 2005 to 2012 Raf Simons)",
+   "reason": "Founder-era tailoring trades well below current retail and the design lineage is the draw; verify era from the label.",
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jil_Sander_AG",
+    "https://www.1stdibs.com/buy/jil-sander-90s"
+   ]
+  },
+  {
+   "brand": "Burberry",
+   "in_matrix": true,
+   "reference_item": "Burberry classic trench (matrix reference is the Gosford wool-cashmere coat)",
+   "current_retail_usd": 3395,
+   "market": "vintage_and_preowned",
+   "best_eras": [
+    {
+     "era": "Older 'Burberrys' (apostrophe label) made-in-England cotton gabardine trench",
+     "why": "Vintage made-in-England 100% cotton trenches are recommended over new on value; the longer, fuller original cut is only found in older coats.",
+     "label": "collector_opinion",
+     "sources": [
+      "https://www.gentlemansgazette.com/burberry-trench-coat/"
+     ]
+    },
+    {
+     "era": "Current Heritage trench (not the matrix reference coat)",
+     "why": "Heritage trenches are still made in Castleford, Yorkshire, from gabardine woven at a mill near Keighley, so the classic trench was not offshored.",
+     "label": "documented",
+     "sources": [
+      "https://www.inkl.com/news/the-hands-behind-the-heritage-inside-the-burberry-factory-in-yorkshire"
+     ]
+    }
+   ],
+   "quality_vs_current": {
+    "rating": "similar",
+    "basis": "Cloth is the same family (100% cotton gabardine, England). Older coats are longer and fuller; modern fits are slimmer with smaller armholes. Reader comments claim quality fell after the 'Burberrys' to 'Burberry' change, but that is unverified.",
+    "sources": [
+     "https://www.gentlemansgazette.com/burberry-trench-coat/",
+     "https://www.inkl.com/news/the-hands-behind-the-heritage-inside-the-burberry-factory-in-yorkshire"
+    ]
+   },
+   "desirability": {
+    "price_levels": [
+     "The RealReal: 'Burberry's' vintage trench coats $132 to $580 (Fair to Good condition)",
+     "The RealReal: current-label pre-owned Burberry trenches $374.50 to $1,020; est. retail shown $2,590 to $3,000",
+     "Burberry Prorsum 2007 trench $1,721.25 (runway line, not the classic)",
+     "Gentleman's Gazette (undated): vintage trenches about $100 to $400 by condition"
+    ],
+    "price_vs_current_retail": "Vintage 'Burberrys' trench is about 5% to 20% of the roughly $2,850 est. retail TRR shows for new trenches. The matrix reference is the Gosford wool-cashmere tailored coat ($3,395), which has no vintage equivalent; this entry covers the trench.",
+    "price_type": "Asking prices of active listings seen 2026-11-30, not sold prices. eBay sold view needed sign-in and The RealReal does not show sold prices publicly, so no sold comps were collected.",
+    "sources": [
+     "https://www.therealreal.com/products?keywords=Burberry%20trench%20vintage",
+     "https://www.gentlemansgazette.com/burberry-trench-coat/"
+    ]
+   },
+   "risks": [
+    "Collar and cuff grime, lining stains, missing belt or wool zip-in liner",
+    "Gabardine fades and loses water-repellent finish; re-proofing needed",
+    "Older cuts are long and boxy; men's coats are common in vintage listings, so check whether it is a women's coat",
+    "Some vintage coats are 70/30 cotton-polyester blends, not 100% cotton; check the label",
+    "Counterfeit and licensee coats circulate; authentication threads exist on Styleforum"
+   ],
+   "verdict": "buy_vintage",
+   "verdict_era": "Made-in-England 'Burberrys' cotton gabardine trench (older label)",
+   "reason": "The classic trench is still Yorkshire-made, but a vintage England-made one costs a fraction of new and has the fuller cut the new one lacks.",
+   "confidence": "medium",
+   "sources": [
+    "https://www.gentlemansgazette.com/burberry-trench-coat/",
+    "https://www.inkl.com/news/the-hands-behind-the-heritage-inside-the-burberry-factory-in-yorkshire",
+    "https://www.therealreal.com/products?keywords=Burberry%20trench%20vintage"
+   ]
+  },
+  {
+   "brand": "Cinzia Rocca",
+   "in_matrix": true,
+   "reference_item": "Wool and cashmere coat with high stand-up collar (UR3000164D812, page 2109)",
+   "current_retail_usd": 1125,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Toteme",
+   "in_matrix": true,
+   "reference_item": "Signature wool and cashmere coat (doublé)",
+   "current_retail_usd": 1490,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Mackage",
+   "in_matrix": true,
+   "reference_item": "Mai-CN double-face wool wrap coat",
+   "current_retail_usd": 1190,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Weekend Max Mara",
+   "in_matrix": true,
+   "reference_item": "Wool and alpaca blend coat (WKDACCENTO), double-breasted midi",
+   "current_retail_usd": 1025,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Theory",
+   "in_matrix": true,
+   "reference_item": "Belted Coat in Double-Face Wool-Cashmere (P0901416)",
+   "current_retail_usd": 755,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Harris Wharf London",
+   "in_matrix": true,
+   "reference_item": "Long Volcano Coat, pressed wool",
+   "current_retail_usd": 1095,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Sézane",
+   "in_matrix": true,
+   "reference_item": "Louis Coat, black",
+   "current_retail_usd": 495,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Aritzia",
+   "in_matrix": true,
+   "reference_item": "The Slouch coat, virgin wool and cashmere version (102568)",
+   "current_retail_usd": 375,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "J.Crew",
+   "in_matrix": true,
+   "reference_item": "Double-breasted coat in wool-blend melton (CY097)",
+   "current_retail_usd": 498,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Arket",
+   "in_matrix": true,
+   "reference_item": "Wool-Blend Double-Breasted Coat, black (1353512001)",
+   "current_retail_usd": 429,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Mango",
+   "in_matrix": true,
+   "reference_item": "Handmade oversized wool coat (37006333)",
+   "current_retail_usd": 249.99,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Agnona",
+   "in_matrix": true,
+   "reference_item": "Cashmere wrap coat, double-faced (Mytheresa p01217540)",
+   "current_retail_usd": 4785,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "'S Max Mara",
+   "in_matrix": true,
+   "reference_item": "Wool and cashmere coat with belt (SMMPAOLA)",
+   "current_retail_usd": 2990,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Prada",
+   "in_matrix": true,
+   "reference_item": "Single-breasted double cashmere and wool coat, Black (P642TE_179B_F0002)",
+   "current_retail_usd": 7000,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Celine",
+   "in_matrix": true,
+   "reference_item": "Doubleface Cashmere Coat, Madeleine (RM0KN6700.02AQ)",
+   "current_retail_usd": 7400,
+   "market": "vintage_and_preowned",
+   "best_eras": [
+    {
+     "era": "Phoebe Philo era, 2008 to 2018 ('Céline' label with accent)",
+     "why": "Philo's minimalist tailoring is the reason for demand. Slimane's line from 2018 drops the accent, so the label separates the eras.",
+     "label": "documented",
+     "sources": [
+      "https://www.wmagazine.com/story/old-celine-phoebe-philo-buy-shop",
+      "https://thegloss.ie/this-is-where-savvy-shoppers-buy-old-celine-by-phoebe-philo/"
+     ]
+    }
+   ],
+   "quality_vs_current": {
+    "rating": "unknown",
+    "basis": "No source compares Philo-era coat construction with current Celine. Current Celine coats are made in Italy (matrix data). Difference is design, not documented build.",
+    "sources": [
+     "https://www.wmagazine.com/story/old-celine-phoebe-philo-buy-shop"
+    ]
+   },
+   "desirability": {
+    "price_levels": [
+     "Vestiaire: Philo-era jacquard check coat €5,000 (via The Gloss, article undated)",
+     "BoF (Oct 2018): Philo-designed clothing resale prices up as much as 30% after Slimane's debut; Celine searches on eBay up 700%",
+     "W (Mar 2019): Rebag said about 90% of Old Céline owners do not plan to sell, so supply is thin"
+    ],
+    "price_vs_current_retail": "Single coat data point (€5,000) is close to or below the $7,400 current Celine coat. Not enough data for a ratio.",
+    "price_type": "Asking prices and press figures, not sold comps.",
+    "sources": [
+     "https://thegloss.ie/this-is-where-savvy-shoppers-buy-old-celine-by-phoebe-philo/",
+     "https://www.businessoffashion.com/articles/news-analysis/fans-of-philo-era-celine-turn-heartbreak-into-profit/",
+     "https://www.wmagazine.com/story/old-celine-phoebe-philo-buy-shop"
+    ]
+   },
+   "risks": [
+    "Thin supply in any given size; fit is Philo's oversized proportions",
+    "Era is often not stated in listings; check for the accented 'Céline' label",
+    "Moth and pilling on wool and cashmere coats",
+    "Authentication: buy authenticated"
+   ],
+   "verdict": "buy_vintage",
+   "verdict_era": "Phoebe Philo era, 2008 to 2018",
+   "reason": "If the client wants the Philo design, only the secondary market has it; build quality versus today is undocumented, so buy for design, not for construction.",
+   "confidence": "low",
+   "sources": [
+    "https://thegloss.ie/this-is-where-savvy-shoppers-buy-old-celine-by-phoebe-philo/",
+    "https://www.businessoffashion.com/articles/news-analysis/fans-of-philo-era-celine-turn-heartbreak-into-profit/",
+    "https://www.wmagazine.com/story/old-celine-phoebe-philo-buy-shop"
+   ]
+  },
+  {
+   "brand": "Saint Laurent",
+   "in_matrix": true,
+   "reference_item": "Cashmere and wool double-breasted long coat, Camel (Mytheresa P01078422)",
+   "current_retail_usd": 7400,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Ralph Lauren Collection",
+   "in_matrix": true,
+   "reference_item": "Taylan Cashmere Coat (100101327), the Collection's double-breasted polo-coat cut",
+   "current_retail_usd": 7000,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Joseph",
+   "in_matrix": true,
+   "reference_item": "Arlina Double Face Cashmere Coat (JF0096480370)",
+   "current_retail_usd": 1925,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Acne Studios",
+   "in_matrix": true,
+   "reference_item": "Double-breasted wool coat, Black (A90542-900)",
+   "current_retail_usd": 1450,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Stella McCartney",
+   "in_matrix": true,
+   "reference_item": "Double-Breasted Brushed Wool Coat, Brown (6644903GU7652007)",
+   "current_retail_usd": 2700,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Fleurette",
+   "in_matrix": true,
+   "reference_item": "TATUM Shawl Collar Wrap Coat, Black (100% cashmere)",
+   "current_retail_usd": 1995,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "COS",
+   "in_matrix": true,
+   "reference_item": "Double-Faced Wool Long Coat, Light Beige (1293754003)",
+   "current_retail_usd": 429,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "The Frankie Shop",
+   "in_matrix": true,
+   "reference_item": "Gaia double-breasted wool-blend coat",
+   "current_retail_usd": 550,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Zara",
+   "in_matrix": true,
+   "reference_item": "LONG WOOL COAT, Black (2846/107/800)",
+   "current_retail_usd": 179,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  }
+ ]
+}

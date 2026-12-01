@@ -1,0 +1,3469 @@
+{
+ "category": "boots",
+ "job": "boots_b",
+ "checked_date": "2026-12-01",
+ "method_note": "Rubric v3 boots weights: Upper and lining leather 20, Construction 30, Comfort and wear 20, Durability 20, Finishing and silhouette 10. Scores are RAW (0-5) with n recorded beside outcome criteria; NO pre-shrinkage (the pipeline shrinks). quality_1_10_raw = 2 x weighted mean of evidenced criteria; pieces under 50% evidenced weight are recorded but excluded from the brand mean. Comfort scored only with an editor wear test or 3+ owner reports on that piece. Complaints are rates (mentions/n read), counted only against the piece they concern. Construction or fit claims from brand or retailer copy alone cap at 3.5; construction undisclosed -> null. Mill or tannery disclosure is transparency only, never deducted. Finishing and silhouette reuses photo scores in research/refinement/boots.json where the piece matches. Zappos review pages read are often all-5-star or all-1-star pages; the overall star distribution is recorded to limit selection bias. Desirability: demand_cat and insider_cat from research_v3/shoe_desirability_cat.json (Jimmy Choo and Gucci from its brands_outside_list notes: 4 of 9 lists -> demand_cat 6.5 by the file's formula; insider_cat not given there, judgment noted), other components carried from research/desirability_8b/boots.json. Full-price checks were made during the Black Friday / Cyber Monday 2026 sale period.",
+ "weights": {
+  "Upper and lining leather": 20,
+  "Construction": 30,
+  "Comfort and wear": 20,
+  "Durability": 20,
+  "Finishing and silhouette": 10
+ },
+ "brands": [
+  {
+   "brand": "Grenson",
+   "pieces": [
+    {
+     "name": "Nanette leather hiker boot (black)",
+     "why_core": "Grenson's best-known women's boot since its 2017-18 sell-out run (Who What Wear calls it the hardest boot to track down in 2018); still in every season's line.",
+     "price_usd": 424,
+     "price_source": "https://coggles.com/p/womens-footwear-boots/grenson-women-s-nanette-leather-hiking-lace-up-boots-black/11719892",
+     "price_note": "GBP 325 RRP converted at 1.3048 (retailer; brand US site not read). Widely discounted to about GBP 130.",
+     "spec_sheet": {
+      "upper": "Colorado leather with suede panels",
+      "lining": "leather (retailer)",
+      "sole": "rubber Commando lug",
+      "construction": "Goodyear welted (retailer copy)",
+      "shaft_height": "above ankle, hiker height (not stated in cm)",
+      "heel_mm": null,
+      "closure": "lace-up (speed hooks); no zip",
+      "made_in": "unknown",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://coggles.com/p/womens-footwear-boots/grenson-women-s-nanette-leather-hiking-lace-up-boots-black/11719892",
+       "https://whowhatwear.com/grenson-nanette-boots"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Smooth leather with suede panels over a full leather lining (retailer).",
+       "sources": [
+        "https://coggles.com/p/womens-footwear-boots/grenson-women-s-nanette-leather-hiking-lace-up-boots-black/11719892"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Goodyear-welted Commando sole per retailer copy; capped at 3.5 because no teardown or cobbler confirmation was found; insole and shank not stated.",
+       "sources": [
+        "https://coggles.com/p/womens-footwear-boots/grenson-women-s-nanette-leather-hiking-lace-up-boots-black/11719892"
+       ]
+      },
+      "Comfort and wear": {
+       "score": 3.5,
+       "basis": "owner_reports",
+       "evidence": "6 owners (4 Mumsnet 2024, 2 Zappos 2018): 4 call them comfortable and light, 1 walked many miles in them; 2 of 6 say the leather is rigid or hard at first, 1 of 6 finds them narrow (thin sock only), 1 of 6 notes little cushioning; 2 of 6 found the length about half a size short.",
+       "sources": [
+        "https://www.mumsnet.com/talk/style_and_beauty/5221735-grenson-nanette-boots",
+        "https://www.zappos.com/product/review/8933018"
+       ],
+       "n": 6
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "One owner reports many miles with the boots still looking good (n=1). No sole-wear, resole or failure reports either way; welt makes them resoleable in principle.",
+       "sources": [
+        "https://www.mumsnet.com/talk/style_and_beauty/5221735-grenson-nanette-boots"
+       ],
+       "n": 1
+      },
+      "Finishing and silhouette": {
+       "score": 3,
+       "basis": "spec+owner",
+       "evidence": "Refinement file: leather selection 3.5 (spec), chunky hiker silhouette 2, light for the look 4 (owner). Utilitarian, not sleek.",
+       "sources": [
+        "research/refinement/boots.json"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Mumsnet Nanette thread (Dec 2024)",
+       "Zappos Nanette reviews"
+      ],
+      "n": 6,
+      "defect_mentions": {
+       "stiff leather at first": 2,
+       "narrow": 1,
+       "runs short": 2
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": null,
+      "shaft_height_and_calf": "Hiker height at the ankle; calf not an issue.",
+      "closure": "Lace-up with hooks: no zip, so getting in means loosening laces each time; manageable seated, but fiddly with arthritic fingers.",
+      "toe_box_room": "Snug to narrow per 2 of 6 owners.",
+      "cushioning": "Little cushioning (1 owner); add an insole if needed.",
+      "break_in": "Leather is rigid at first; don't walk far on day one (owner).",
+      "sizing_advice": "Runs about half a size short for some (2 of 6); try your usual and half up.",
+      "sole_grip": "Deep rubber lug Commando sole: the best-gripping sole in this set on wet ground and snow (inferred from sole type; no grip reports).",
+      "weight": "Lighter than it looks (3 owners).",
+      "resolable": "Yes in principle (Goodyear welt per retailer).",
+      "rubber_sole_option": "Rubber lug as standard.",
+      "where_to_try": "Grenson does not have a verified US boutique this pass; US retailers like Zappos (online) carry it; try at home with free returns.",
+      "returns": "Zappos: free returns within 365 days (long-standing Zappos policy; not re-checked this pass).",
+      "caveat": "Sturdy and grippy, but stiff and narrow at first, and laces are a daily chore.",
+      "fit_notes": "Narrow-ish, slightly short.",
+      "care": "Wax/cream leather; suede panels need a protector spray.",
+      "repair": "Any welt cobbler can resole.",
+      "alteration": null
+     },
+     "sources": [
+      "https://coggles.com/p/womens-footwear-boots/grenson-women-s-nanette-leather-hiking-lace-up-boots-black/11719892",
+      "https://www.mumsnet.com/talk/style_and_beauty/5221735-grenson-nanette-boots",
+      "https://www.zappos.com/product/review/8933018",
+      "research/refinement/boots.json"
+     ],
+     "evidenced_weight": 0.8,
+     "quality_1_10_raw": 7.12,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Nora leather Chelsea boot (black)",
+     "why_core": "Grenson's women's Chelsea, the brand's other repeat women's style; pull-on with welted sole.",
+     "price_usd": 287,
+     "price_source": "https://www.coggles.com/boots-clothing/women/footwear/grenson-women-s-nora-leather-chelsea-boots-black/11280168.html",
+     "price_note": "GBP 220 RRP converted at 1.3048; on sale at GBP 154 (retailer, 2026-12-01).",
+     "spec_sheet": {
+      "upper": "leather",
+      "lining": "not stated",
+      "sole": "leather",
+      "construction": "Goodyear welted (retailer copy)",
+      "shaft_height": "ankle (Chelsea)",
+      "heel_mm": null,
+      "closure": "pull-on, elastic side gores, pull loop",
+      "made_in": "unknown",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://www.coggles.com/boots-clothing/women/footwear/grenson-women-s-nora-leather-chelsea-boots-black/11280168.html"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Leather upper and leather sole; lining not stated.",
+       "sources": [
+        "https://www.coggles.com/boots-clothing/women/footwear/grenson-women-s-nora-leather-chelsea-boots-black/11280168.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Retailer says Goodyear welted; copy only, so capped at 3.5.",
+       "sources": [
+        "https://www.coggles.com/boots-clothing/women/footwear/grenson-women-s-nora-leather-chelsea-boots-black/11280168.html"
+       ]
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up photo assessed.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": null,
+      "shaft_height_and_calf": "Ankle Chelsea.",
+      "closure": "Pull-on with elastic gores and a pull loop: no zip; needs a firm tug and some bending, harder with a bad back.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Grenson women's lasts run snug in owner reports on the Nanette; try half up.",
+      "sole_grip": "Leather sole: slippery on wet pavement and ice until a cobbler adds a rubber half-sole.",
+      "weight": null,
+      "resolable": "Yes in principle (welted).",
+      "rubber_sole_option": "Cobbler can add a rubber topy/half-sole.",
+      "where_to_try": "Online only verified (UK retailers); no US store verified.",
+      "returns": "Depends on retailer; UK retailers ship to US with their own policies.",
+      "caveat": "Welted at a low price, but leather sole means a cobbler visit before winter, and evidence is thin.",
+      "fit_notes": null,
+      "care": null,
+      "repair": "Welt cobbler.",
+      "alteration": null
+     },
+     "sources": [
+      "https://www.coggles.com/boots-clothing/women/footwear/grenson-women-s-nora-leather-chelsea-boots-black/11280168.html"
+     ],
+     "evidenced_weight": 0.5,
+     "quality_1_10_raw": 7.0,
+     "in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "Only the Nanette is evidenced enough to score; the Nora is spec-only. Welted construction is the brand's strength, but it rests on retailer copy.",
+   "desirability": {
+    "resale_pct": 22,
+    "resale_source": "https://poshmark.com/brand/Grenson-Women-Shoes?availability=sold_out",
+    "resale_score": 2.0,
+    "demand_score": 1.0,
+    "insider_score": 4,
+    "demand_basis": "demand_cat/insider_cat (research_v3/shoe_desirability_cat.json)",
+    "fullprice_score": 2,
+    "staying_power": 3,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "demand": {
+      "note": "Named in 0 of 9 dated editor boot lists; heritage bootmakers structurally absent from women's edits.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Nanette GBP 130 vs 325 RRP; Nora 30% off (checked during holiday sale).",
+      "sources": [
+       "https://coggles.com/p/womens-footwear-boots/grenson-women-s-nanette-leather-hiking-lace-up-boots-black/11719892",
+       "https://www.coggles.com/boots-clothing/women/footwear/grenson-women-s-nora-leather-chelsea-boots-black/11280168.html"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "Country of origin not stated on any page read; deep discounting suggests list price is not the real price. Construction claim is retailer copy.",
+   "positive_evidence": "Owners find the Nanette light and comfortable once broken in; rubber lug sole and welt are the most practical build in this set for weather.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality": {
+    "mean_1_10_raw": 7.06,
+    "spread": 0.12,
+    "pieces_in_mean": 2,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Stuart Weitzman",
+   "pieces": [
+    {
+     "name": "5050 over-the-knee boot (nappa front, stretch back)",
+     "why_core": "The house icon since 1993: the stretch-back over-the-knee boot editors still name as its signature; sold every season in many variants (Gisele knee boot, Bold, Lift).",
+     "price_usd": 895,
+     "price_source": "https://www.shopbop.com/5050-gisele-knee-hight-boot/vp/v=1/1525445820.htm",
+     "price_note": "Classic 5050 page shows no price; the current 5050 Gisele knee boot is $895 at Shopbop (2026-12-01, holiday code shown).",
+     "spec_sheet": {
+      "upper": "nappa leather front, stretch gathered gabardine back",
+      "lining": "not stated (sibling 5050 Bold bootie: leather and textile)",
+      "sole": "rubber with traction grooves; leather insole",
+      "construction": "undisclosed (cemented flat sole by appearance)",
+      "shaft_height": "48 cm (18.9 in) over-the-knee, size 6; shaft circumference 35 cm (13.8 in)",
+      "heel_mm": 20,
+      "closure": "pull-on, stretch back, no zip",
+      "made_in": "Spain",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://stuartweitzman.com/products/5050/S6271.html",
+       "https://www.zappos.com/p/stuart-weitzman-5050-bold-booties-hickory/product/9913229/color/41726"
+      ],
+      "sibling_note": "5050 Gisele knee boot: lambskin, leather lining, rubber sole, 30 mm stacked heel, 50 cm shaft, 37 cm circumference, made in Spain, pull-on ($895)."
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Nappa front but the whole back of the shaft is stretch gabardine, and the sibling bootie uses a leather-and-textile lining; lining for this boot not stated.",
+       "sources": [
+        "https://stuartweitzman.com/products/5050/S6271.html"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed; flat rubber sole of unstated attachment.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 4,
+       "basis": "owner_reports",
+       "evidence": "Zappos 342 reviews (79% 5-star, 7% 1-2 star; fit survey 72% true to size, 74% moderate arch support). Of 67 read across pages 1, 7 and 14: most praise all-day wear including NYC pavement and with orthotics; 10 of 67 (15%) say they are hard to pull on (standing up helps); 2 of 67 report pain.",
+       "sources": [
+        "https://www.zappos.com/product/review/7648138/page/1/start/20",
+        "https://www.zappos.com/product/review/7648138/page/7/start/20",
+        "https://www.zappos.com/product/review/7648138/page/14"
+       ],
+       "n": 67
+      },
+      "Durability": {
+       "score": 3,
+       "basis": "owner_reports",
+       "evidence": "Of 67 read: back-panel or heel rips 4 (6%), material complaints 4 (6%); 5 long-term positives (three winters of near-daily wear; repeat buyers after a first pair lasted). Shaft stays up rather than stretching out in slim-leg reports. Separate PurseForum post on a different SW boot (Reserve) with disintegrated soles is excluded from this rate.",
+       "sources": [
+        "https://www.zappos.com/product/review/7648138/page/1/start/20",
+        "https://www.zappos.com/product/review/7648138/page/7/start/20",
+        "https://www.zappos.com/product/review/7648138/page/14"
+       ],
+       "n": 67,
+       "excluded": [
+        "https://forum.purseblog.com/threads/stuart-weitzman-reserve-sole-disintegrated.1065266/"
+       ]
+      },
+      "Finishing and silhouette": {
+       "score": 3.5,
+       "basis": "photo",
+       "evidence": "Refinement file: soft leather with natural creasing (3.5), slim elongating line (4), visible binding at the stretch-panel topline (3).",
+       "sources": [
+        "research/refinement/boots.json"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Zappos The 5050 Boot reviews pages 1, 7, 14"
+      ],
+      "n": 67,
+      "defect_mentions": {
+       "hard to pull on": 10,
+       "back/heel rip": 4,
+       "material quality": 4,
+       "pain": 2,
+       "arrival damage": 2
+      },
+      "long_term_positive": 5,
+      "long_term_negative": 1,
+      "notes": "Zappos total 342; star distribution recorded to offset page selection."
+     },
+     "guidance": {
+      "heel_mm": 20,
+      "shaft_height_and_calf": "48 cm over-the-knee; made for slim to average calves (35 cm at size 6); thin-calf owners praise that it stays up; 15.5 in calves found it snug.",
+      "closure": "Pull-on only. 15% of reviewers find it hard to get on; you must stand and tug: not for anyone with arthritic hands or a bad back.",
+      "toe_box_room": "Round toe; some say slightly long or roomy.",
+      "cushioning": "Moderate arch support per 74% of Zappos fit votes; flat sole with no thick cushioning.",
+      "break_in": "Little needed per owners.",
+      "sizing_advice": "Mostly true to size; several suede buyers went half a size down; suede runs larger than leather.",
+      "sole_grip": "Grooved rubber sole: decent on wet pavement; not a lug sole for ice.",
+      "weight": "Light (flat, soft leather).",
+      "resolable": "Not as a welted boot; cobbler can replace the rubber sole and heel lift.",
+      "rubber_sole_option": "Rubber as standard.",
+      "where_to_try": "Stuart Weitzman boutiques (NYC Madison Ave and others), Nordstrom, Saks, Bloomingdale's.",
+      "returns": "Zappos: free returns within 365 days (long-standing Zappos policy; not re-checked this pass).",
+      "caveat": "Flattering and comfortable once on, but a struggle to pull on and the stretch back can tear.",
+      "fit_notes": "Stays up on slim legs.",
+      "care": "Leather or suede care; keep stretch panel away from heat.",
+      "repair": "Cobbler for soles; stretch panel tears are hard to repair invisibly.",
+      "alteration": null
+     },
+     "sources": [
+      "https://stuartweitzman.com/products/5050/S6271.html",
+      "https://www.shopbop.com/5050-gisele-knee-hight-boot/vp/v=1/1525445820.htm",
+      "https://www.zappos.com/product/review/7648138/page/1/start/20",
+      "https://www.zappos.com/product/review/7648138/page/7/start/20",
+      "https://www.zappos.com/product/review/7648138/page/14",
+      "research/refinement/boots.json"
+     ],
+     "evidenced_weight": 0.7,
+     "quality_1_10_raw": 6.71,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Tieland suede over-the-knee boot",
+     "why_core": "The best-selling block-heel stretch-suede OTK in the line for a decade (127 Zappos reviews since 2016), the heeled partner to the flat 5050.",
+     "price_usd": null,
+     "price_source": null,
+     "price_note": "Current price not verified; a 2017 reviewer cites almost $800.",
+     "spec_sheet": {
+      "upper": "stretch suede",
+      "lining": "synthetic (several reviewers; brand spec not read)",
+      "sole": "not stated",
+      "construction": "undisclosed",
+      "shaft_height": "over-the-knee, tie at back of top",
+      "heel_mm": null,
+      "closure": "pull-on with back tie",
+      "made_in": "unknown",
+      "mill": "unknown",
+      "disclosure": 0,
+      "sources": [
+       "https://www.zappos.com/product/review/8818219"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3,
+       "basis": "owner_reports",
+       "evidence": "Suede upper; reviewers describe a silky synthetic lining and one asks for leather lining at this price.",
+       "sources": [
+        "https://www.zappos.com/product/review/8818219"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 4,
+       "basis": "owner_reports",
+       "evidence": "Zappos 127 reviews (84% 5-star, 3% 1-star; 76% true to size, 82% moderate arch). Of 50 read: most call the block heel comfortable for hours and stable; 2 find the toe narrow for wide feet; 2 find the shaft tight on full calves at first; 2 report bunching on slim legs. Pages read skew 5-star.",
+       "sources": [
+        "https://www.zappos.com/product/review/8818219",
+        "https://www.zappos.com/product/review/8818219/page/4"
+       ],
+       "n": 50
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only 2 durability mentions in 50 (suede still soft after about two years; back tie keeps coming undone).",
+       "sources": [
+        "https://www.zappos.com/product/review/8818219",
+        "https://www.zappos.com/product/review/8818219/page/4"
+       ],
+       "n": 2
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No photo assessment.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Zappos Tieland pages 1 and 4"
+      ],
+      "n": 50,
+      "defect_mentions": {
+       "narrow toe": 2,
+       "tight calf at first": 2,
+       "bunching on slim legs": 2,
+       "tie comes undone": 1,
+       "used-looking pair arrived": 1
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": null,
+      "heel_note": "Mid-height block heel; reviewers call it stable and walkable (exact mm not found).",
+      "shaft_height_and_calf": "Over the knee with an adjustable back tie; suede gives on full calves after a few hours.",
+      "closure": "Pull-on; the silky lining and rolling the shaft down halfway make it easier than leather-lined OTKs, but still a bend-and-pull job.",
+      "toe_box_room": "Slightly narrow; wide feet should not size down.",
+      "cushioning": "Moderate arch support (82% of fit votes).",
+      "break_in": "Minimal.",
+      "sizing_advice": "True to size for most; half down for slim legs or tights only.",
+      "sole_grip": null,
+      "weight": "Light (1 owner).",
+      "resolable": "No (not welted); heel lifts replaceable.",
+      "rubber_sole_option": "Cobbler can add a rubber half-sole.",
+      "where_to_try": "Stuart Weitzman boutiques, Nordstrom, Saks.",
+      "returns": "Zappos: free returns within 365 days (long-standing Zappos policy; not re-checked this pass).",
+      "caveat": "Very comfortable for a heeled OTK, but suede is a fair-weather choice and the lining is synthetic.",
+      "fit_notes": null,
+      "care": "Suede protector before first wear.",
+      "repair": "Cobbler for heels and soles.",
+      "alteration": null
+     },
+     "sources": [
+      "https://www.zappos.com/product/review/8818219",
+      "https://www.zappos.com/product/review/8818219/page/4"
+     ],
+     "evidenced_weight": 0.4,
+     "quality_1_10_raw": 7.0,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "5050 is the scorable piece; Tieland rests on comfort plus materials only (40% evidenced). Owners rate comfort high; materials (stretch textile panel, synthetic linings) and back-panel tears are the weak points.",
+   "desirability": {
+    "resale_pct": 25.6,
+    "resale_source": "https://www.therealreal.com/designers/stuart-weitzman/women/shoes/boots",
+    "resale_score": 2.08,
+    "demand_score": 2.5,
+    "insider_score": 7.5,
+    "demand_basis": "demand_cat/insider_cat (research_v3/shoe_desirability_cat.json)",
+    "icons": [
+     "5050"
+    ],
+    "fullprice_score": 2,
+    "staying_power": 6,
+    "since_year": 1993,
+    "taste_score": 8,
+    "evidence": {
+     "demand": {
+      "note": "Named in 1 of 9 dated lists; Marie Claire calls the 5050 a signature silhouette.",
+      "sources": [
+       "https://www.marieclaire.com/fashion/g29716633/best-boot-brands-women/"
+      ]
+     },
+     "fullprice": {
+      "note": "Retailer markdowns 30-40% common; holiday code at Shopbop (checked during holiday sale).",
+      "sources": [
+       "https://www.shopbop.com/5050-gisele-knee-hight-boot/vp/v=1/1525445820.htm"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "Owner satisfaction is high, but materials are mid-market (textile stretch back, synthetic lining on Tieland), construction undisclosed, and resale is weak.",
+   "positive_evidence": "Large owner sample (342 and 127 reviews) with 79-84% 5-star; 5050 is a low 20 mm heel with a grooved rubber sole; stays up on slim legs.",
+   "confidence": "medium",
+   "status": "ranked",
+   "brand_quality": {
+    "mean_1_10_raw": 6.71,
+    "spread": 0,
+    "pieces_in_mean": 1,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Hermès",
+   "pieces": [
+    {
+     "name": "Jumping boot (knee-high riding boot, calfskin)",
+     "why_core": "The house's signature boot, sold for decades in regular and wide shafts and a shorter version; the boot Hermès is known for.",
+     "price_usd": 3175,
+     "price_source": "https://www.therealreal.com/designers/hermes/women/shoes/boots",
+     "price_note": "TRR estimated retail for a 2025 pair; hermes.com refused the fetcher (not bypassed).",
+     "spec_sheet": {
+      "upper": "calfskin (box or swift by season; owners say box is stiffer)",
+      "lining": "not stated",
+      "sole": "leather (owners)",
+      "construction": "undisclosed; owners call it handmade (not verified)",
+      "shaft_height": "knee-high; regular, wide and shorter (Asia fit) shafts exist",
+      "heel_mm": null,
+      "closure": "pull-on with Touret buckle strap at the ankle; no zip",
+      "made_in": "unknown",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://www.therealreal.com/designers/hermes/women/shoes/boots",
+       "https://forum.purseblog.com/threads/hermes-jumping-boots.1022282",
+       "https://forum.purseblog.com/threads/glamour-puss-in-boots-the-official-ode-to-h-boots-thread.535045/page-83"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "photo",
+       "evidence": "Resale photo shows smooth calf with depth and natural creasing; owners note box calf is stiffer than swift. Lining unstated.",
+       "sources": [
+        "research/refinement/boots.json",
+        "https://forum.purseblog.com/threads/hermes-jumping-boots.1022282"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed; an owner's handmade claim is not evidence of method.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 3.5,
+       "basis": "owner_reports",
+       "evidence": "4 owners: 1 wore a full workday from day one without blisters; 1 wore them widely for years until a back injury; 1 finds the leg very narrow and needing break-in; 1 warns the calf can be too tight or tall. 2 of 4 owners (plus a non-owner) say they are very hard to take off.",
+       "sources": [
+        "https://forum.purseblog.com/threads/hermes-jumping-boots.1022282",
+        "https://forum.purseblog.com/threads/glamour-puss-in-boots-the-official-ode-to-h-boots-thread.535045/page-83"
+       ],
+       "n": 4
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner wear-out, resole or failure reports found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 4,
+       "basis": "photo",
+       "evidence": "Refinement file: fine even seams, cleanly set Touret strap, neat welt edge, classic slim riding last.",
+       "sources": [
+        "research/refinement/boots.json"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "PurseForum Jumping boots thread",
+       "PurseForum H boots thread p83"
+      ],
+      "n": 4,
+      "defect_mentions": {
+       "hard to remove": 2,
+       "narrow/tight shaft": 2
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": null,
+      "heel_note": "Low stacked riding heel.",
+      "shaft_height_and_calf": "Knee-high, fixed calf; regular and wide versions; shorter shaft in Asian stores. Try with your usual socks.",
+      "closure": "Pull-on with no zip: owners need a sales associate or a heel-step trick to get them off. For arthritis or a bad back this is the hardest boot in the set; consider a bootjack or skip.",
+      "toe_box_room": "Roomy for narrow feet (1 owner).",
+      "cushioning": null,
+      "break_in": "Easy for some; box calf needs breaking in.",
+      "sizing_advice": "Usual Hermès size; check calf in store.",
+      "sole_grip": "Leather sole: slippery; owners add rubber anti-slip soles before wearing.",
+      "weight": null,
+      "resolable": "Leather sole can be resoled by a good cobbler or the brand.",
+      "rubber_sole_option": "Owners have a cobbler add rubber soles.",
+      "where_to_try": "Hermès boutiques only (NYC Madison Ave flagship and others); not sold at department stores.",
+      "returns": "Not checked (boutique policy).",
+      "caveat": "Beautiful and lasting, but pull-on with no zip and very hard to take off.",
+      "fit_notes": null,
+      "care": "Leather cream; boot trees.",
+      "repair": "Hermès after-sales or a top cobbler.",
+      "alteration": "Some cobblers can stretch calf slightly."
+     },
+     "sources": [
+      "https://www.therealreal.com/designers/hermes/women/shoes/boots",
+      "https://forum.purseblog.com/threads/hermes-jumping-boots.1022282",
+      "https://forum.purseblog.com/threads/glamour-puss-in-boots-the-official-ode-to-h-boots-thread.535045/page-83",
+      "research/refinement/boots.json"
+     ],
+     "evidenced_weight": 0.5,
+     "quality_1_10_raw": 7.6,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Néo ankle boot (Heritage calfskin, buckle strap)",
+     "why_core": "Hermès's long-running flat ankle boot with a Kelly-style turn-lock strap; sold across regions in calf and suede.",
+     "price_usd": null,
+     "price_source": "https://www.hermes.cn/cn/en/product/neo-ankle-boot-H202255ZvA3340",
+     "price_note": "Only the China site read: CNY 16,850 (2026-12-01). No US price obtained.",
+     "spec_sheet": {
+      "upper": "Heritage calfskin",
+      "lining": "not stated",
+      "sole": "leather (resale listing)",
+      "construction": "undisclosed",
+      "shaft_height": "ankle",
+      "heel_mm": 20,
+      "closure": "strap with palladium Kelly-style turn-lock; entry method not stated",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.hermes.cn/cn/en/product/neo-ankle-boot-H202255ZvA3340",
+       "https://www.fashionphile.com/products/hermes-calfskin-neo-low-boots-41-black-346445.oembed"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Calfskin upper and leather sole; lining not stated.",
+       "sources": [
+        "https://www.hermes.cn/cn/en/product/neo-ankle-boot-H202255ZvA3340",
+        "https://www.fashionphile.com/products/hermes-calfskin-neo-low-boots-41-black-346445.oembed"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up assessed.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 20,
+      "shaft_height_and_calf": "Ankle.",
+      "closure": "Turn-lock strap; whether there is a zip or gore was not confirmed: ask in store.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "sole_grip": "Leather sole: add a rubber half-sole for wet days.",
+      "weight": null,
+      "resolable": "Leather sole, resoleable by a cobbler.",
+      "rubber_sole_option": "Cobbler half-sole.",
+      "where_to_try": "Hermès boutiques.",
+      "returns": "Not checked.",
+      "caveat": "A discreet, low-heeled Hermès boot, but we found no wearer reports.",
+      "fit_notes": null,
+      "care": null,
+      "repair": "Hermès after-sales.",
+      "alteration": null
+     },
+     "sources": [
+      "https://www.hermes.cn/cn/en/product/neo-ankle-boot-H202255ZvA3340",
+      "https://www.fashionphile.com/products/hermes-calfskin-neo-low-boots-41-black-346445.oembed"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 7.0,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Jumping is evidenced only on materials, owner comfort (n=4) and photos (50% weight); Néo is spec-only. Hermès boots are under-documented online; specs are behind a site that blocks automated reading.",
+   "desirability": {
+    "resale_pct": 57.1,
+    "resale_source": "https://www.therealreal.com/designers/hermes/women/shoes/boots",
+    "resale_score": 5.71,
+    "demand_score": 1.0,
+    "insider_score": 6,
+    "demand_basis": "demand_cat/insider_cat (research_v3/shoe_desirability_cat.json)",
+    "icons": [
+     "Jumping boot"
+    ],
+    "fullprice_score": 9,
+    "staying_power": 8,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "demand": {
+      "note": "0 of 9 editor boot lists (boutique-only distribution); category demand undercounts a boutique-only house.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "resale": {
+      "note": "Jumping TRR asking median 57% (n=7).",
+      "sources": [
+       "https://www.therealreal.com/designers/hermes/women/shoes/boots"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "No construction disclosure and no durability evidence; price is the highest in the set. Hard pull-on design is a real drawback for this buyer.",
+   "positive_evidence": "Best resale retention in the set (about 57%); owners describe wearing from day one; photo finish among the best.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality": {
+    "mean_1_10_raw": 7.6,
+    "spread": 0,
+    "pieces_in_mean": 1,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Loro Piana",
+   "pieces": [
+    {
+     "name": "Open Walk ankle boot (suede, calfskin-lined)",
+     "why_core": "Loro Piana's signature boot, sold for years for women and men; the unlined-fur suede version is the everyday one (a beaver-fur-lined version is $2,950).",
+     "price_usd": 1250,
+     "price_source": "https://us.loropiana.com/en/shoes/woman/white-sole/open-walk-ankle-boot-FAE9959_W948.html",
+     "spec_sheet": {
+      "upper": "100% suede (grade not stated; brand calls it water-treated)",
+      "lining": "100% calfskin nappa",
+      "sole": "light rubber cupsole",
+      "construction": "cupsole; glued per one critic; specialist cobbler offers sole replacement",
+      "shaft_height": "low ankle (chukka height)",
+      "heel_mm": null,
+      "closure": "slip-on; patented opening with elastic hidden under the tongue; no zip",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://us.loropiana.com/en/shoes/woman/white-sole/open-walk-ankle-boot-FAE9959_W948.html",
+       "https://us.loropiana.com/en/shoes/woman/white-sole/open-walk-ankle-boot-FAG3602_A760.html",
+       "https://maestriciccone.com/en/blogs/the-secrets-of-the-masters/loro-piana-open-walk-resoling",
+       "https://threadreaderapp.com/thread/1631657898467274753.html"
+      ],
+      "variant_note": "Fur-lined version FAG3602: beaver fur lining and removable fur/calf footbed, $2,950."
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Suede upper over a full calfskin nappa lining (brand). Suede grade unstated; a sibling Walk and Walk is labelled split suede, so top-grain is not assumed.",
+       "sources": [
+        "https://us.loropiana.com/en/shoes/woman/white-sole/open-walk-ankle-boot-FAE9959_W948.html",
+        "https://us.loropiana.com/en/shoes/woman/boots-and-ankle-boots/walk-and-walk-ankle-boot-FSW0517_H16N.html"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "specialist+critic",
+       "evidence": "Rubber cupsole; one critic says current Open Walks are glued. A specialist Italian cobbler offers Open Walk sole replacement, so it is repairable but not by any corner cobbler. Evidence is model-level (unisex Open Walk), not the women's boot specifically.",
+       "sources": [
+        "https://maestriciccone.com/en/blogs/the-secrets-of-the-masters/loro-piana-open-walk-resoling",
+        "https://threadreaderapp.com/thread/1631657898467274753.html"
+       ]
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No women's owner or editor wear reports found for the boot.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "One StyleForum owner reports a Loro Piana walking shoe still sound after two years (model not named), so not counted.",
+       "sources": [
+        "https://www.styleforum.net/threads/loro-piana-walking-shoes-thoughts-reviews.346260/post-10968061"
+       ],
+       "n": 0
+      },
+      "Finishing and silhouette": {
+       "score": 3.5,
+       "basis": "photo",
+       "evidence": "Refinement file on the fur-lined Open Walk (same last and stitching): even fine nap 4, casual moccasin silhouette 3, hand-stitched apron even 3.5.",
+       "sources": [
+        "research/refinement/boots.json"
+       ],
+       "variant_flag": "photo of fur-lined variant"
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "No women's owner sample found within budget."
+     },
+     "guidance": {
+      "heel_mm": null,
+      "heel_note": "Flat.",
+      "shaft_height_and_calf": "Low ankle; no calf issue.",
+      "closure": "Slip-on with hidden elastic: the easiest boot in this set to get on and off; no zip or laces, no bending to tug a shaft.",
+      "toe_box_room": "Almond toe; roomy moccasin shape (photo).",
+      "cushioning": "Light flexible rubber sole; fur version has a removable footbed.",
+      "break_in": null,
+      "sizing_advice": "EU half sizes 35-42; no fit advice on the brand page.",
+      "sole_grip": "Light rubber sole grips better than leather in the wet; suede and a thin sole are not for ice or slush.",
+      "weight": "Light (brand: light rubber soles).",
+      "resolable": "Sole replacement by specialist cobblers only (not a welted boot).",
+      "rubber_sole_option": "Rubber as standard.",
+      "where_to_try": "Loro Piana boutiques (NYC Madison Ave and others); Bergdorf Goodman.",
+      "returns": "Free returns within 30 days of receipt at us.loropiana.com; exchanges for size or colour of the same item only (product page, 2026-12-01).",
+      "caveat": "Effortless on and off and very light, but it is suede on a glued sole: a fair-weather boot at a high price.",
+      "fit_notes": null,
+      "care": "Brush suede; protective spray; avoid prolonged damp (cobbler).",
+      "repair": "Specialist cobbler for resoling.",
+      "alteration": null
+     },
+     "sources": [
+      "https://us.loropiana.com/en/shoes/woman/white-sole/open-walk-ankle-boot-FAE9959_W948.html",
+      "https://us.loropiana.com/en/shoes/woman/white-sole/open-walk-ankle-boot-FAG3602_A760.html",
+      "https://maestriciccone.com/en/blogs/the-secrets-of-the-masters/loro-piana-open-walk-resoling",
+      "https://threadreaderapp.com/thread/1631657898467274753.html",
+      "research/refinement/boots.json"
+     ],
+     "evidenced_weight": 0.6,
+     "quality_1_10_raw": 6.83,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Walk and Walk ankle boot (suede)",
+     "why_core": "The brand's second permanent women's ankle boot at a lower price; same easy-on family.",
+     "price_usd": 1350,
+     "price_source": "https://us.loropiana.com/en/shoes/woman/boots-and-ankle-boots/walk-and-walk-ankle-boot-FSW0517_H16N.html",
+     "spec_sheet": {
+      "upper": "suede calf split",
+      "lining": "not captured",
+      "sole": "rubber (prior research)",
+      "construction": "undisclosed",
+      "shaft_height": "ankle",
+      "heel_mm": null,
+      "closure": "not captured",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://us.loropiana.com/en/shoes/woman/boots-and-ankle-boots/walk-and-walk-ankle-boot-FSW0517_H16N.html"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Brand labels the upper suede calf split, the lower layer of the hide, at $1,350.",
+       "sources": [
+        "https://us.loropiana.com/en/shoes/woman/boots-and-ankle-boots/walk-and-walk-ankle-boot-FSW0517_H16N.html"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not assessed.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": null,
+      "shaft_height_and_calf": "Ankle.",
+      "closure": null,
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "sole_grip": "Rubber sole.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Loro Piana boutiques.",
+      "returns": "Free returns within 30 days of receipt at us.loropiana.com; exchanges for size or colour of the same item only (product page, 2026-12-01).",
+      "caveat": "Split suede at this price: the label says more than the leather.",
+      "fit_notes": null,
+      "care": "Suede care.",
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://us.loropiana.com/en/shoes/woman/boots-and-ankle-boots/walk-and-walk-ankle-boot-FSW0517_H16N.html"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 6.0,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Open Walk is scorable on materials, construction and photos (60%) but has no wear evidence; Walk and Walk is spec-only and uses split suede.",
+   "desirability": {
+    "resale_pct": 29,
+    "resale_source": "https://poshmark.com/brand/Loro_Piana-Women-Shoes?availability=sold_out",
+    "resale_score": 2.53,
+    "demand_score": 2.5,
+    "insider_score": 6.5,
+    "demand_basis": "demand_cat/insider_cat (research_v3/shoe_desirability_cat.json)",
+    "fullprice_score": 8,
+    "staying_power": 6,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "demand": {
+      "note": "Named in 1 of 9 lists (Kilda knee boot, Luxury London).",
+      "sources": [
+       "https://luxurylondon.co.uk/style/accessories/best-knee-high-boots-for-women/"
+      ]
+     }
+    },
+    "confidence": "low",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "Glued cupsole and split suede at $1,250-1,350; critic says Open Walk once cost far less with no better build now. No owner wear data.",
+   "positive_evidence": "Easiest on-off design in the set; full calfskin lining on the Open Walk; specialist resoling exists.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality": {
+    "mean_1_10_raw": 6.83,
+    "spread": 0,
+    "pieces_in_mean": 1,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Brunello Cucinelli",
+   "pieces": [
+    {
+     "name": "Monili Chelsea boot (calf or suede, lug rubber sole)",
+     "why_core": "The brand's repeat women's boot: a lug-soled Chelsea with the Monili bead band, carried season after season in calf and suede. Only one real core boot found, so one piece.",
+     "price_usd": 2400,
+     "price_source": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-chelsea-leather-ankle-boots-black-p01175360",
+     "price_note": "Mytheresa US calf version; suede version GBP 1,370 at Mytheresa UK; brand site lists a riding-calf Chelsea at EUR 1,900.",
+     "spec_sheet": {
+      "upper": "leather (calf) or suede",
+      "lining": "leather",
+      "sole": "rubber lug",
+      "construction": "undisclosed",
+      "shaft_height": "ankle Chelsea",
+      "heel_mm": 45,
+      "platform_mm": 30,
+      "closure": "pull-on, elastic side panels, pull tabs",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/brunello-cucinelli-chelsea-leather-ankle-boots-black-p01175360",
+       "https://www.mytheresa.com/gb/en/women/brunello-cucinelli-suede-ankle-boots-brown-p01175364",
+       "https://shop.brunellocucinelli.com/en-ba/women/shoes/boots/riding-calfskin-chelsea-boots-262MZSLC3050C9122.html"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Leather upper, lining and insole; rubber outsole.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/brunello-cucinelli-chelsea-leather-ankle-boots-black-p01175360",
+        "https://www.mytheresa.com/gb/en/women/brunello-cucinelli-suede-ankle-boots-brown-p01175364"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Build method undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or editor wear reports found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 3.5,
+       "basis": "photo",
+       "evidence": "Refinement file: glossy calf with depth 4, neat stitching and bead band 4, chunky lug profile 2.5.",
+       "sources": [
+        "research/refinement/boots.json"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 45,
+      "shaft_height_and_calf": "Ankle Chelsea.",
+      "closure": "Pull-on with elastic sides and tabs: no zip; needs a firm pull.",
+      "toe_box_room": "Plain round toe (photo).",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Mytheresa: runs slightly small, try half a size up.",
+      "sole_grip": "Lug rubber sole with a 30 mm platform: good on wet pavement and light snow.",
+      "weight": "Likely heavier than a leather-sole Chelsea (lug and platform); not measured.",
+      "resolable": "Unknown.",
+      "rubber_sole_option": "Rubber lug as standard.",
+      "where_to_try": "Brunello Cucinelli boutiques (NYC Madison Ave, SoHo), Bergdorf Goodman, Neiman Marcus.",
+      "returns": "Mytheresa US: free returns within 30 days (standard, not re-checked).",
+      "caveat": "Fine leather and a grippy sole, but you pay for the bead band; size up half.",
+      "fit_notes": "Runs small.",
+      "care": "Leather cream; suede protector.",
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/brunello-cucinelli-chelsea-leather-ankle-boots-black-p01175360",
+      "https://www.mytheresa.com/gb/en/women/brunello-cucinelli-suede-ankle-boots-brown-p01175364",
+      "https://shop.brunellocucinelli.com/en-ba/women/shoes/boots/riding-calfskin-chelsea-boots-262MZSLC3050C9122.html",
+      "research/refinement/boots.json"
+     ],
+     "evidenced_weight": 0.3,
+     "quality_1_10_raw": 7.67,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Only materials and photo finish are evidenced (30%), so not enough to rank. Grippy lug sole is practical for an older buyer.",
+   "desirability": {
+    "resale_pct": 50.0,
+    "resale_source": "https://www.therealreal.com/designers/brunello-cucinelli/women/shoes/boots",
+    "resale_score": 5.0,
+    "demand_score": 1.0,
+    "insider_score": 5,
+    "demand_basis": "demand_cat/insider_cat (research_v3/shoe_desirability_cat.json)",
+    "fullprice_score": 5,
+    "staying_power": 4,
+    "since_year": null,
+    "taste_score": 7,
+    "evidence": {
+     "demand": {
+      "note": "0 of 9 editor boot lists.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "$2,400 with build undisclosed and no wear reports; price premium is decoration.",
+   "positive_evidence": "Full leather lining and insole; lug rubber sole; resale holds about half.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Isabel Marant",
+   "pieces": [
+    {
+     "name": "Dicker suede ankle boot (55 mm stacked heel)",
+     "why_core": "Marant's best-known boot, a 2010s cult style still sold through the Étoile line; the only Marant boot with a real owner record found. Dalby is named as an icon in the category file but no specs or owner reports were found, so one piece.",
+     "price_usd": 690,
+     "price_source": "https://www.mytheresa.com/us/en/women/isabel-marant-dicker-suede-ankle-boots-brown-p00211167",
+     "price_note": "Mytheresa US list $690 (30% off final sale); Étoile Dicker $580 at Net-a-Porter, shown 70% off at $174 and unavailable (2026-12-01).",
+     "spec_sheet": {
+      "upper": "suede calf (retailer spec says calf leather, copy says suede)",
+      "lining": "leather",
+      "sole": "leather",
+      "construction": "undisclosed",
+      "shaft_height": "ankle, slouchy",
+      "heel_mm": 55,
+      "closure": "buckle straps; entry method not confirmed",
+      "made_in": "France (retailer)",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/isabel-marant-dicker-suede-ankle-boots-brown-p00211167",
+       "https://www.net-a-porter.com/en-us/shop/product/isabel-marant/shoes/ankle/etoile-the-dicker-suede-ankle-boots/1647597305055715"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Suede calf with leather lining, insole and sole; retailer spec and copy disagree on the upper.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/isabel-marant-dicker-suede-ankle-boots-brown-p00211167"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 4,
+       "basis": "owner_reports",
+       "evidence": "PurseForum: owners describe them as comfortable with a low heel and wore them almost daily; no pain reports.",
+       "sources": [
+        "https://forum.purseblog.com/threads/isabel-marant-boots-thread.656263/page-258"
+       ],
+       "n": 7
+      },
+      "Durability": {
+       "score": 4,
+       "basis": "owner_reports",
+       "evidence": "Of 7 owner posts: one wore them near-daily about 1.5 years before a leather resole; another over a year and fine; several added rubber soles; no zip or stitching failures (0 of 7).",
+       "sources": [
+        "https://forum.purseblog.com/threads/isabel-marant-boots-thread.656263/page-258"
+       ],
+       "n": 7
+      },
+      "Finishing and silhouette": {
+       "score": 3,
+       "basis": "photo",
+       "evidence": "Refinement file: patchy suede nap 3, relaxed slouchy shape 3, raw unbound topline 3.",
+       "sources": [
+        "research/refinement/boots.json"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "PurseForum IM boots p258",
+       "PurseForum IM boots p352 (sizing only)"
+      ],
+      "n": 10,
+      "defect_mentions": {
+       "leather sole wear needing resole": 1,
+       "slippery leather sole": 1,
+       "heel click": 1
+      },
+      "long_term_positive": 2,
+      "long_term_negative": 0,
+      "notes": "n=7 for comfort and durability (p258); 3 more owners on sizing only (p352)."
+     },
+     "guidance": {
+      "heel_mm": 55,
+      "shaft_height_and_calf": "Slouchy ankle; no calf issue.",
+      "closure": "Buckle straps; whether there is a zip was not confirmed: check in store.",
+      "toe_box_room": "Rounded almond toe.",
+      "cushioning": null,
+      "break_in": "Soft suede, comfortable early (owners).",
+      "sizing_advice": "True to size per 2 of 3 owners on p352; one size up was much too big.",
+      "sole_grip": "Leather sole: owners call it slippery and add rubber soles.",
+      "weight": "Light (owners).",
+      "resolable": "Yes, leather sole resoled by a cobbler (owner).",
+      "rubber_sole_option": "Owners routinely add rubber soles.",
+      "where_to_try": "Isabel Marant boutiques (NYC SoHo, Madison Ave); Saks.",
+      "returns": "Mytheresa sale items final sale.",
+      "caveat": "Comfortable, low-heeled and well liked by owners, but a 55 mm stacked heel on a leather sole: add rubber before winter.",
+      "fit_notes": "True to size.",
+      "care": "Suede protector.",
+      "repair": "Cobbler.",
+      "alteration": null
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/isabel-marant-dicker-suede-ankle-boots-brown-p00211167",
+      "https://www.net-a-porter.com/en-us/shop/product/isabel-marant/shoes/ankle/etoile-the-dicker-suede-ankle-boots/1647597305055715",
+      "https://forum.purseblog.com/threads/isabel-marant-boots-thread.656263/page-258",
+      "https://forum.purseblog.com/threads/isabel-marant-boots-thread.656263/page-352",
+      "research/refinement/boots.json"
+     ],
+     "evidenced_weight": 0.7,
+     "quality_1_10_raw": 7.43,
+     "in_brand_mean": true
+    }
+   ],
+   "brand_quality_note": "One core piece; scored on materials, a small owner sample and photos (50%). Being cleared at deep discount, so check stock.",
+   "desirability": {
+    "resale_pct": 30.8,
+    "resale_source": "https://www.therealreal.com/designers/isabel-marant/women/shoes/boots",
+    "resale_score": 2.77,
+    "demand_score": 3.5,
+    "insider_score": 6,
+    "demand_basis": "demand_cat/insider_cat (research_v3/shoe_desirability_cat.json)",
+    "icons": [
+     "Dalby"
+    ],
+    "fullprice_score": 3,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 6,
+    "evidence": {
+     "fullprice": {
+      "note": "Dicker 30% off at Mytheresa and 70% off at NAP (holiday sale period).",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/isabel-marant-dicker-suede-ankle-boots-brown-p00211167",
+       "https://www.net-a-porter.com/en-us/shop/product/isabel-marant/shoes/ankle/etoile-the-dicker-suede-ankle-boots/1647597305055715"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "Retailer spec contradicts copy; Dicker being cleared; raw topline finish.",
+   "positive_evidence": "Owners wear it near-daily and resole it; low heel.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality": {
+    "mean_1_10_raw": 7.43,
+    "spread": 0,
+    "pieces_in_mean": 1,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Toteme",
+   "pieces": [
+    {
+     "name": "Heeled sock boot (lamb leather, 55 mm)",
+     "why_core": "Toteme's signature boot for several seasons, sold in five colours; editors name it repeatedly (WWW 2025 try-on; a WWW senior editor has owned the sock boot for years).",
+     "price_usd": 920,
+     "price_source": "https://www.whowhatwear.com/fashion/shoes/it-boot-review-2025",
+     "price_note": "WWW lists $920-990 across retailers (Nov 2025); not re-checked.",
+     "spec_sheet": {
+      "upper": "100% lamb leather",
+      "lining": "not stated",
+      "sole": "not stated",
+      "construction": "undisclosed",
+      "shaft_height": "sock-fit ankle",
+      "heel_mm": 55,
+      "closure": "pull-on, no zip (sock fit)",
+      "made_in": "unknown",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://www.whowhatwear.com/fashion/shoes/it-boot-review-2025"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "editor",
+       "evidence": "Supple 100% lamb leather; lining unstated. Lamb is soft but less scuff-resistant than calf.",
+       "sources": [
+        "https://www.whowhatwear.com/fashion/shoes/it-boot-review-2025"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 4,
+       "basis": "editor_test",
+       "evidence": "WWW associate editor try-on (Nov 2025): stable and supported at foot and ankle; the heel set toward the middle takes getting used to. A WWW senior editor (2024) rates her long-owned Toteme sock boots among her most comfortable.",
+       "sources": [
+        "https://www.whowhatwear.com/fashion/shoes/it-boot-review-2025",
+        "https://whowhatwear.com/best-designer-boots"
+       ],
+       "n": 2
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear-out reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up assessed.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "WWW try-on 2025",
+       "WWW editor survey 2024"
+      ],
+      "n": 2,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 55,
+      "shaft_height_and_calf": "Sock-fit ankle; no calf issue.",
+      "closure": "No zip, but the editor found it extremely easy to slip on and off: one of the easier boots here for stiff hands.",
+      "toe_box_room": "Pointed toe: little room for bunions or wide forefeet.",
+      "cushioning": null,
+      "break_in": "Mid-placed heel feels odd at first.",
+      "sizing_advice": "True to size (WWW).",
+      "sole_grip": "Not stated; check for leather sole and add rubber.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Toteme boutique (NYC SoHo); Net-a-Porter, Mytheresa online; Bergdorf Goodman (department-store stock not verified this pass).",
+      "returns": "Net-a-Porter US: standard return window (not re-read); sale items may be final sale.",
+      "caveat": "Easy on and comfortable for a heel, but a pointed toe and a 55 mm heel set in an unusual place; try before buying.",
+      "fit_notes": null,
+      "care": "Lamb leather scuffs; cream regularly.",
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.whowhatwear.com/fashion/shoes/it-boot-review-2025",
+      "https://whowhatwear.com/best-designer-boots"
+     ],
+     "evidenced_weight": 0.4,
+     "quality_1_10_raw": 7.5,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Flat leather knee-high boot (calf, rubber sole)",
+     "why_core": "Toteme's long-running flat riding-style knee boot, restocked across seasons (Mytheresa item P00722836).",
+     "price_usd": null,
+     "price_source": "https://www.mytheresa.com/at/en/women/toteme-leather-knee-high-boots-black-p00722836",
+     "price_note": "Price not shown on the page read; strap at the top of the shaft.",
+     "spec_sheet": {
+      "upper": "calf leather",
+      "lining": "leather",
+      "sole": "rubber",
+      "insole": "leather",
+      "construction": "undisclosed",
+      "shaft_height": "41 cm (16 in) at EU 38; shaft width 40 cm at widest",
+      "heel_mm": 25,
+      "closure": "not stated (strap at top)",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/at/en/women/toteme-leather-knee-high-boots-black-p00722836"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Calf upper with leather lining and insole; rubber sole.",
+       "sources": [
+        "https://www.mytheresa.com/at/en/women/toteme-leather-knee-high-boots-black-p00722836"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "A 2024 WWW editor praises her Toteme knee boots but the model is not identified; Fashion magazine notes Toteme knee boots are roomier in the calf than Reformation's. Not enough for a comfort score on this piece.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 25,
+      "shaft_height_and_calf": "41 cm shaft; roomier calf than many (Fashion magazine comparison).",
+      "closure": "Not confirmed: ask whether there is a zip before buying.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Mytheresa: runs small, order one size larger.",
+      "sole_grip": "Rubber sole: better grip than leather.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": "Rubber as standard.",
+      "where_to_try": "Toteme boutique (NYC SoHo); Net-a-Porter, Mytheresa online; Bergdorf Goodman (department-store stock not verified this pass).",
+      "returns": "Mytheresa US: free returns within 30 days (standard, not re-checked).",
+      "caveat": "Promising spec (calf, leather lining, rubber sole, low heel), but no wearer evidence and it runs a full size small.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.mytheresa.com/at/en/women/toteme-leather-knee-high-boots-black-p00722836",
+      "https://fashionmagazine.com/?p=480900",
+      "https://whowhatwear.com/best-designer-boots"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 8.0,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Flat leather ankle boot (Bark)",
+     "why_core": "Toteme's minimal flat zip ankle boot, stocked at full price at Mytheresa.",
+     "price_usd": 910,
+     "price_source": "https://www.mytheresa.com/us/en/women/toteme-leather-ankle-boots-black-p01230160",
+     "spec_sheet": {
+      "upper": "leather",
+      "lining": "fabric",
+      "sole": "leather and rubber",
+      "insole": "leather",
+      "construction": "undisclosed",
+      "shaft_height": "ankle",
+      "heel_mm": 15,
+      "closure": "back zip (photo)",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/toteme-leather-ankle-boots-black-p01230160",
+       "research/refinement/boots.json"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Leather upper over a fabric lining (lining gate caps at 3).",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/toteme-leather-ankle-boots-black-p01230160"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 4,
+       "basis": "photo",
+       "evidence": "Refinement file: fine-grained leather, slim clean last, neat zip and edges; retailer notes very thin soles.",
+       "sources": [
+        "research/refinement/boots.json"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 15,
+      "shaft_height_and_calf": null,
+      "closure": "Back zip: easy to get on, though a back zip needs a reach behind.",
+      "toe_box_room": null,
+      "cushioning": "Very thin sole (retailer): little cushioning.",
+      "break_in": null,
+      "sizing_advice": null,
+      "sole_grip": "Leather and rubber sole.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Toteme boutique (NYC SoHo); Net-a-Porter, Mytheresa online; Bergdorf Goodman (department-store stock not verified this pass).",
+      "returns": "Mytheresa US: free returns within 30 days (standard, not re-checked).",
+      "caveat": "Beautifully plain, but a fabric lining and very thin sole at $910.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/toteme-leather-ankle-boots-black-p01230160",
+      "research/refinement/boots.json"
+     ],
+     "evidenced_weight": 0.3,
+     "quality_1_10_raw": 6.67,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "No piece reaches half the quality weight. The heeled sock boot has the best comfort evidence (editor try-on) and the easiest entry. The Belted ankle boot named in the brief was checked: NET SUSTAIN listing $1,520, 70% off and sold out, no specs, so not treated as core. A zipped croc-embossed Chelsea ($950) also had a positive WWW try-on (very comfortable around the ankle, roomy, true to size).",
+   "desirability": {
+    "resale_pct": 32,
+    "resale_source": "https://poshmark.com/brand/Toteme-Women-Shoes?availability=sold_out",
+    "resale_score": 2.93,
+    "demand_score": 5.0,
+    "insider_score": 7,
+    "demand_basis": "demand_cat/insider_cat (research_v3/shoe_desirability_cat.json)",
+    "fullprice_score": 4,
+    "staying_power": 3,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "fullprice": {
+      "note": "Belted boot 70% off at NAP (holiday sale).",
+      "sources": [
+       "https://www.net-a-porter.com/en-au/shop/product/toteme/shoes/ankle/plus-net-sustain-the-belted-leather-ankle-boots/1647597320492776"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "Fabric lining on the $910 ankle boot; no construction disclosure; knee boot runs a full size small.",
+   "positive_evidence": "Editors find the sock boot stable and easy on; knee boot has full leather lining and rubber sole.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Paris Texas",
+   "pieces": [
+    {
+     "name": "Jane 60 western knee boot",
+     "why_core": "Paris Texas's best-known knee boot, stocked across NAP, Revolve and FWRD for several seasons in leather and suede.",
+     "price_usd": null,
+     "price_source": "https://www.net-a-porter.com/en-ch/shop/product/paris-texas/shoes/knee-high/jane-60-leather-knee-boots/46376663162893170",
+     "price_note": "EUR 895 at NAP Europe, 30% off; US price not captured (Revolve Canada CAD 2,100).",
+     "spec_sheet": {
+      "upper": "leather",
+      "lining": "leather",
+      "sole": "leather",
+      "insole": "leather footbed",
+      "construction": "undisclosed",
+      "shaft_height": "knee-high; circumference about 19.6 in (Revolve)",
+      "heel_mm": 60,
+      "heel_note": "stacked Cuban heel; Revolve gives about 65 mm",
+      "closure": "pull-on",
+      "made_in": "unknown",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://www.net-a-porter.com/en-ch/shop/product/paris-texas/shoes/knee-high/jane-60-leather-knee-boots/46376663162893170",
+       "https://www.revolve.com/ca/v/paris-texas-jane-boot"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Leather upper, lining, footbed and sole (Revolve).",
+       "sources": [
+        "https://www.revolve.com/ca/v/paris-texas-jane-boot"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or editor wear test found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 60,
+      "shaft_height_and_calf": "Knee-high western shaft, generous at the top (about 19.6 in).",
+      "closure": "Pull-on with no zip: hard with arthritis or a bad back.",
+      "toe_box_room": "Pointed western toe: tight for wide feet.",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "sole_grip": "Leather sole: slippery; add rubber.",
+      "weight": null,
+      "resolable": "Leather sole, likely resoleable (not confirmed).",
+      "rubber_sole_option": "Cobbler half-sole.",
+      "where_to_try": "No Paris Texas US boutique verified; Saks and Revolve/FWRD (online) carry it.",
+      "returns": "Net-a-Porter US: standard return window (not re-read); sale items may be final sale.",
+      "caveat": "On-trend western shape, but pull-on with a pointed toe and leather sole; no wearer evidence.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-ch/shop/product/paris-texas/shoes/knee-high/jane-60-leather-knee-boots/46376663162893170",
+      "https://www.revolve.com/ca/v/paris-texas-jane-boot"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 8.0,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Bettina 25 leather ankle boot",
+     "why_core": "The most repeated Paris Texas style in Mytheresa's listing; low 25 mm heel.",
+     "price_usd": 875,
+     "price_source": "https://www.mytheresa.com/us/en/women/paris-texas-bettina-25-leather-ankle-boots-brown-p01078542",
+     "spec_sheet": {
+      "upper": "calf leather",
+      "lining": "leather",
+      "sole": "leather",
+      "insole": "leather",
+      "construction": "undisclosed",
+      "shaft_height": "ankle",
+      "heel_mm": 25,
+      "closure": "not stated",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/paris-texas-bettina-25-leather-ankle-boots-brown-p01078542"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Calf upper, full leather lining, insole and sole.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/paris-texas-bettina-25-leather-ankle-boots-brown-p01078542"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 4,
+       "basis": "photo",
+       "evidence": "Refinement file: sleek square-pointed last 4.5, fine stitching and thin edge 4, slightly coated-looking calf 3.5.",
+       "sources": [
+        "research/refinement/boots.json"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 25,
+      "shaft_height_and_calf": null,
+      "closure": null,
+      "toe_box_room": "Narrow square-pointed toe.",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "sole_grip": "Leather sole: add rubber for winter.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "No Paris Texas US boutique verified; Saks and Revolve/FWRD (online) carry it.",
+      "returns": "Mytheresa US: free returns within 30 days (standard, not re-checked).",
+      "caveat": "Elegant low heel, but no wear evidence at all.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/paris-texas-bettina-25-leather-ankle-boots-brown-p01078542",
+      "research/refinement/boots.json"
+     ],
+     "evidenced_weight": 0.3,
+     "quality_1_10_raw": 8.0,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Materials are good (full leather linings) but nothing about wear, construction or comfort was found; not enough to rank. High editor demand is trend-driven.",
+   "desirability": {
+    "resale_pct": 28,
+    "resale_source": "https://poshmark.com/brand/Paris_Texas-Women-Shoes?availability=sold_out",
+    "resale_score": 2.4,
+    "demand_score": 9.0,
+    "insider_score": 5.5,
+    "demand_basis": "demand_cat/insider_cat (research_v3/shoe_desirability_cat.json)",
+    "fullprice_score": 3,
+    "staying_power": 3,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "fullprice": {
+      "note": "Jane 60 30% off at NAP (holiday sale).",
+      "sources": [
+       "https://www.net-a-porter.com/en-ch/shop/product/paris-texas/shoes/knee-high/jane-60-leather-knee-boots/46376663162893170"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "Most-named brand in editor boot lists but zero owner durability or comfort evidence found; heavy markdowns.",
+   "positive_evidence": "Full leather linings on both core pieces; Bettina's low heel and refined last.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Aeyde",
+   "pieces": [
+    {
+     "name": "Henry leather knee boot (calf, 45 mm)",
+     "why_core": "Aeyde's long-running riding-style knee boot, in WWW's Nov 2026 edit of the brand's staples and stocked at NAP for several seasons.",
+     "price_usd": null,
+     "price_source": "https://www.aeyde.com/products/henry-latte-calf",
+     "price_note": "EUR 695 (on sale EUR 375) on aeyde.com; GBP 660 in WWW UK edit; no USD price captured.",
+     "spec_sheet": {
+      "upper": "100% calf leather",
+      "lining": "100% lamb leather",
+      "sole": "50% leather, 50% rubber",
+      "construction": "undisclosed",
+      "shaft_height": "40 cm; calf circumference 40 cm",
+      "heel_mm": 45,
+      "closure": "not stated",
+      "made_in": "Italy (family-run factories)",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.aeyde.com/products/henry-latte-calf",
+       "https://www.whowhatwear.com/fashion/shoes/best-aeyde-boots-winter-2026"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Calf upper, full lamb lining, leather and rubber sole.",
+       "sources": [
+        "https://www.aeyde.com/products/henry-latte-calf"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear test; WWW piece has no testing.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 45,
+      "shaft_height_and_calf": "40 cm shaft, 40 cm calf: fits fuller calves than most here.",
+      "closure": "Not stated; confirm zip.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "EU sizing; brand advises measuring foot length and width (model foot width 9 cm).",
+      "sole_grip": "Leather with rubber inserts: better than plain leather.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Aeyde has no verified US store; Net-a-Porter, Shopbop and Nordstrom carry it online.",
+      "returns": "aeyde.com policy not captured.",
+      "caveat": "Generous calf and a low heel with good materials, but no wearer evidence.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.aeyde.com/products/henry-latte-calf",
+      "https://www.whowhatwear.com/fashion/shoes/best-aeyde-boots-winter-2026"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 8.0,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Caspar leather Chelsea boot",
+     "why_core": "Aeyde's core Chelsea, full price at Mytheresa.",
+     "price_usd": 745,
+     "price_source": "https://www.mytheresa.com/us/en/women/aeyde-caspar-leather-chelsea-boots-black-p01229936",
+     "spec_sheet": {
+      "upper": "leather",
+      "lining": "leather (gore rubber)",
+      "sole": "leather",
+      "insole": "leather",
+      "construction": "undisclosed",
+      "shaft_height": "ankle Chelsea",
+      "heel_mm": null,
+      "closure": "pull-on, elastic gores, pull loops",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/aeyde-caspar-leather-chelsea-boots-black-p01229936"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Leather upper, lining and insole; tannery undisclosed.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/aeyde-caspar-leather-chelsea-boots-black-p01229936"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 4,
+       "basis": "photo",
+       "evidence": "Refinement file: fine natural-grain calf, neat slim Chelsea last, crisp edges.",
+       "sources": [
+        "research/refinement/boots.json"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": null,
+      "shaft_height_and_calf": null,
+      "closure": "Pull-on Chelsea with loops: needs a tug.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "sole_grip": "Leather sole: add rubber.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Aeyde has no verified US store; Net-a-Porter, Shopbop and Nordstrom carry it online.",
+      "returns": "Mytheresa US: free returns within 30 days (standard, not re-checked).",
+      "caveat": "Neat and well-finished, but leather-soled and unproven in wear.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/aeyde-caspar-leather-chelsea-boots-black-p01229936",
+      "research/refinement/boots.json"
+     ],
+     "evidenced_weight": 0.3,
+     "quality_1_10_raw": 7.33,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Good materials (full leather or lamb linings, Italy) but no wear, comfort or build evidence: not enough to rank.",
+   "desirability": {
+    "resale_pct": 38,
+    "resale_source": "https://poshmark.com/brand/aeyde-Women-Shoes?availability=sold_out",
+    "resale_score": 3.73,
+    "demand_score": 6.5,
+    "insider_score": 5,
+    "demand_basis": "demand_cat/insider_cat (research_v3/shoe_desirability_cat.json)",
+    "fullprice_score": 3,
+    "staying_power": 3,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "fullprice": {
+      "note": "Henry EUR 695 on sale at EUR 375 on brand site (holiday sale).",
+      "sources": [
+       "https://www.aeyde.com/products/henry-latte-calf"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "Deep brand-site discounting; no construction disclosure.",
+   "positive_evidence": "Full leather linings, generous calf on Henry.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Christian Louboutin",
+   "pieces": [
+    {
+     "name": "Miss Z Botta 80 knee boot",
+     "why_core": "One of the two Louboutin boots named as category icons (with Kate Botta); current core knee boot at full price on the brand site and NAP.",
+     "price_usd": 2195,
+     "price_source": "https://us.christianlouboutin.com/us_en/miss-z-botta-cafe-32504177164.html",
+     "spec_sheet": {
+      "upper": "calf suede (veau velours) or glossy leather",
+      "lining": "not stated",
+      "sole": "red sole, 'Everlasting Red' coating",
+      "insole": "cushioned throughout (NAP editor notes)",
+      "construction": "undisclosed",
+      "shaft_height": "knee-high (not measured)",
+      "heel_mm": 80,
+      "heel_note": "Brand page and name say 80 mm; NAP copy says 100 mm stiletto (conflict, brand figure used)",
+      "closure": "not stated",
+      "made_in": "unknown",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://us.christianlouboutin.com/us_en/miss-z-botta-cafe-32504177164.html",
+       "https://www.net-a-porter.com/en-us/shop/product/christian-louboutin/shoes/knee-high/miss-z-botta-80-leather-knee-boots/46376663163117327"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Calf suede or glossy leather upper; lining unstated.",
+       "sources": [
+        "https://us.christianlouboutin.com/us_en/miss-z-botta-cafe-32504177164.html",
+        "https://www.net-a-porter.com/en-us/shop/product/christian-louboutin/shoes/knee-high/miss-z-botta-80-leather-knee-boots/46376663163117327"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or editor wear test found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 80,
+      "shaft_height_and_calf": "Knee-high; calf not stated.",
+      "closure": "Not stated; confirm zip in store.",
+      "toe_box_room": "Pointed toe.",
+      "cushioning": "Cushioned insole (NAP).",
+      "break_in": null,
+      "sizing_advice": "Brand: runs large, take half a size down.",
+      "sole_grip": "Lacquered red leather sole: slippery when new and wet; a red rubber topy is the usual fix.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": "Cobblers fit red Vibram-type half-soles.",
+      "where_to_try": "Christian Louboutin boutiques (NYC Madison Ave, Meatpacking), Saks, Bergdorf Goodman, Neiman Marcus.",
+      "returns": "Brand site policy not read.",
+      "caveat": "An 80 mm stiletto on a slick sole: a dressy boot, not a walking boot.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://us.christianlouboutin.com/us_en/miss-z-botta-cafe-32504177164.html",
+      "https://www.net-a-porter.com/en-us/shop/product/christian-louboutin/shoes/knee-high/miss-z-botta-80-leather-knee-boots/46376663163117327"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 7.0,
+     "in_brand_mean": false
+    },
+    {
+     "name": "La Pigalle leather ankle boot (100 mm)",
+     "why_core": "The house's Pigalle pump turned into a shootie; long-running at Mytheresa.",
+     "price_usd": 1495,
+     "price_source": "https://www.mytheresa.com/us/en/women/christian-louboutin-la-pigalle-leather-ankle-boots-black-p01265527",
+     "spec_sheet": {
+      "upper": "leather",
+      "lining": "leather",
+      "sole": "red leather and rubber",
+      "insole": "fabric",
+      "construction": "undisclosed",
+      "shaft_height": "low shootie",
+      "heel_mm": 100,
+      "closure": "inside zip (photo)",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/christian-louboutin-la-pigalle-leather-ankle-boots-black-p01265527",
+       "research/refinement/boots.json"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Leather upper and lining but a fabric insole.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/christian-louboutin-la-pigalle-leather-ankle-boots-black-p01265527"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 4,
+       "basis": "photo",
+       "evidence": "Refinement file: sharply pointed, very sleek 100 mm line (4.5), clean binding and zip (4), even calf (4).",
+       "sources": [
+        "research/refinement/boots.json"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 100,
+      "shaft_height_and_calf": null,
+      "closure": "Inside zip: easy on.",
+      "toe_box_room": "Sharp point: very little room.",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "sole_grip": "Red leather with some rubber; still slick.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Christian Louboutin boutiques (NYC Madison Ave, Meatpacking), Saks, Bergdorf Goodman, Neiman Marcus.",
+      "returns": "Mytheresa US: free returns within 30 days (standard, not re-checked).",
+      "caveat": "A 100 mm stiletto shootie: not a practical choice for stability.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/christian-louboutin-la-pigalle-leather-ankle-boots-black-p01265527",
+      "research/refinement/boots.json"
+     ],
+     "evidenced_weight": 0.3,
+     "quality_1_10_raw": 7.33,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Spec and photo only; no wear evidence. Louboutin boots are dress boots on stilettos; for stability-minded buyers they are a poor fit regardless of quality.",
+   "desirability": {
+    "resale_pct": 47.8,
+    "resale_source": "https://www.therealreal.com/designers/christian-louboutin/women/shoes/boots",
+    "resale_score": 4.78,
+    "demand_score": 5.0,
+    "insider_score": 6.5,
+    "demand_basis": "demand_cat/insider_cat (research_v3/shoe_desirability_cat.json)",
+    "icons": [
+     "Kate Botta",
+     "Miss Z Botta"
+    ],
+    "fullprice_score": 7,
+    "staying_power": 4,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "fullprice": {
+      "note": "Miss Z Botta full price at NAP US with low stock (2026-12-01, holiday period).",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/christian-louboutin/shoes/knee-high/miss-z-botta-80-leather-knee-boots/46376663163117327"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "Fabric insole at $1,495; heel height conflict between brand and NAP; stilettos.",
+   "positive_evidence": "Holds full price; resale near half; refined line.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "By Far",
+   "pieces": [
+    {
+     "name": "Sofia lamb leather ankle boot (50 mm block)",
+     "why_core": "By Far's repeat ankle boot, restocked in several leathers on the brand site.",
+     "price_usd": null,
+     "price_source": "https://byfar.com/products/sofia-black-leather",
+     "price_note": "EUR 490 on byfar.com (20% off at checkout during the holiday period); USD not shown.",
+     "spec_sheet": {
+      "upper": "100% lamb leather",
+      "lining": "not stated",
+      "sole": "not stated",
+      "construction": "undisclosed",
+      "shaft_height": "short ankle (brand gives 5 cm at size 39)",
+      "heel_mm": 50,
+      "closure": "side zip",
+      "made_in": "Bulgaria",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://byfar.com/products/sofia-black-leather"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Soft lamb nappa (less abrasion-resistant than calf); lining unstated.",
+       "sources": [
+        "https://byfar.com/products/sofia-black-leather"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 3.5,
+       "basis": "photo",
+       "evidence": "Refinement file: soft but thin-looking nappa 3.5, neat slim last 4, simple tidy edges 3.5.",
+       "sources": [
+        "research/refinement/boots.json"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 50,
+      "shaft_height_and_calf": null,
+      "closure": "Side zip: the easiest closure type for stiff hands or a bad back.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Brand: runs large, size down one full size.",
+      "sole_grip": null,
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Online (byfar.com, Net-a-Porter); Bergdorf/Saks stock not verified.",
+      "returns": "byfar.com: 45-day returns for Nov 16 to Dec 31 orders; cash refund minus a return fee, or store credit plus 10%; free footwear exchanges.",
+      "caveat": "Side zip and block heel are practical; runs a full size large and lamb scuffs.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null,
+      "heel_note": "Leather-covered block heel: stable."
+     },
+     "sources": [
+      "https://byfar.com/products/sofia-black-leather",
+      "research/refinement/boots.json"
+     ],
+     "evidenced_weight": 0.3,
+     "quality_1_10_raw": 6.33,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Stevie 80 knee-high boot",
+     "why_core": "By Far's main knee boot, carried by Bloomingdale's.",
+     "price_usd": null,
+     "price_source": "https://bloomingdales.ae/stevie-80-knee-high-boots-216266744.html",
+     "spec_sheet": {
+      "upper": "leather",
+      "lining": "leather",
+      "sole": "leather",
+      "construction": "undisclosed",
+      "shaft_height": "knee-high",
+      "heel_mm": 80,
+      "closure": "pull-on",
+      "made_in": "unknown",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://bloomingdales.ae/stevie-80-knee-high-boots-216266744.html"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Leather upper, lining and sole; padded footbed.",
+       "sources": [
+        "https://bloomingdales.ae/stevie-80-knee-high-boots-216266744.html"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 80,
+      "shaft_height_and_calf": null,
+      "closure": "Pull-on: hard with arthritis or a bad back.",
+      "toe_box_room": null,
+      "cushioning": "Padded footbed (retailer).",
+      "break_in": null,
+      "sizing_advice": "True to size (retailer).",
+      "sole_grip": "Leather sole: add rubber.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Bloomingdale's (stock not verified in US).",
+      "returns": null,
+      "caveat": "80 mm angular heel and pull-on: not a stability boot.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://bloomingdales.ae/stevie-80-knee-high-boots-216266744.html"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 8.0,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Spec and photo only: not enough to rank.",
+   "desirability": {
+    "resale_pct": 34,
+    "resale_source": "https://poshmark.com/brand/BY_FAR-Women-Shoes-Ankle_Boots_&_Booties?availability=sold_out",
+    "resale_score": 3.2,
+    "demand_score": 2.5,
+    "insider_score": 4,
+    "demand_basis": "demand_cat/insider_cat (research_v3/shoe_desirability_cat.json)",
+    "fullprice_score": 3,
+    "staying_power": 3,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {},
+    "confidence": "low",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "Made in Bulgaria with lamb uppers; lining and sole undisclosed on the ankle boot.",
+   "positive_evidence": "Side zip and block heel on Sofia.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Larroudé",
+   "pieces": [
+    {
+     "name": "Kate knee boot (suede or kidskin, 90 mm stiletto)",
+     "why_core": "Larroudé's best-known boot, sold for several seasons in suede, kidskin and stamped leather (Shopbop, brand site, Quality Edit test).",
+     "price_usd": 575,
+     "price_source": "https://www.shopbop.com/kate-boots-larroude/vp/v=1/1561317698.htm",
+     "price_note": "$575 list; brand site shows black suede at $230 (60% off, final sale) on 2026-12-01.",
+     "spec_sheet": {
+      "upper": "suede or kidskin",
+      "lining": "not stated",
+      "sole": "leather with rubber heel cap",
+      "insole": "memory-foam cushioned footbed",
+      "construction": "undisclosed",
+      "shaft_height": "38 cm (15 in); calf 37-43 cm by size (14.5-16.8 in)",
+      "heel_mm": 90,
+      "heel_note": "Shopbop 3.5 in; brand 3.8 in stiletto",
+      "closure": "pull-on, no zip",
+      "made_in": "Brazil (Sapiranga, handmade per brand)",
+      "mill": "LWG Gold tanneries (Quality Edit, transparency only)",
+      "disclosure": 2,
+      "sources": [
+       "https://www.shopbop.com/kate-boots-larroude/vp/v=1/1561317698.htm",
+       "https://larroude.com/collections/black/products/black-kate-boot-suede",
+       "https://www.thequalityedit.com/articles/larroude-shoes-review"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Kidskin or suede upper, leather sole; lining unstated.",
+       "sources": [
+        "https://www.shopbop.com/kate-boots-larroude/vp/v=1/1561317698.htm",
+        "https://larroude.com/collections/black/products/black-kate-boot-suede"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 3.5,
+       "basis": "editor_test",
+       "evidence": "Quality Edit (Jan 2025, gifted pairs): two editors found the near-4-inch stiletto walkable for many blocks thanks to the foam insole, but not sneaker-comfortable. Brand site shows 4.9 from 45 reviews but only five 5-star reviews are visible, one noting the foot slides forward; not counted.",
+       "sources": [
+        "https://www.thequalityedit.com/articles/larroude-shoes-review",
+        "https://larroude.com/collections/black/products/black-kate-boot-suede"
+       ],
+       "n": 2
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Quality Edit editors"
+      ],
+      "n": 2,
+      "defect_mentions": {
+       "foot slides forward (brand site)": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 90,
+      "shaft_height_and_calf": "38 cm shaft; calf 37-43 cm by size, a published calf chart is a plus.",
+      "closure": "Pull-on stiletto knee boot with no zip: hard to get on and unstable for anyone worried about balance.",
+      "toe_box_room": null,
+      "cushioning": "Memory-foam footbed.",
+      "break_in": null,
+      "sizing_advice": "True to size per brand reviews; foot can slide forward (add a pad).",
+      "sole_grip": "Leather sole with rubber heel cap: slippery.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Larroudé stores (NYC Madison Ave and SoHo per brand; not re-verified); Shopbop online.",
+      "returns": "Brand-site sale items final sale; Shopbop standard returns otherwise.",
+      "caveat": "Cushioned for a stiletto, but it is still a 90 mm stiletto pull-on.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.shopbop.com/kate-boots-larroude/vp/v=1/1561317698.htm",
+      "https://larroude.com/collections/black/products/black-kate-boot-suede",
+      "https://www.thequalityedit.com/articles/larroude-shoes-review"
+     ],
+     "evidenced_weight": 0.4,
+     "quality_1_10_raw": 7.0,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Milan flat bootie (water-resistant leather)",
+     "why_core": "Larroudé's flat everyday bootie in its best-sellers edit.",
+     "price_usd": 490,
+     "price_source": "https://larroude.com/collections/boots",
+     "price_note": "Earlier research: $490 list, boot range 60% off.",
+     "spec_sheet": {
+      "upper": "water-resistant nappa",
+      "lining": "not stated",
+      "sole": "thin rubber (photo)",
+      "construction": "undisclosed",
+      "shaft_height": "short ankle",
+      "heel_mm": 10,
+      "closure": "pull-on with detachable buckle strap",
+      "made_in": "Brazil (brand, Kate page)",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://larroude.com/products/black-milan-flat-bootie-water-resistant-leather",
+       "research/refinement/boots.json"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": null,
+       "basis": null,
+       "evidence": "Lining and leather details not captured.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 3,
+       "basis": "photo",
+       "evidence": "Refinement file: treated-looking nappa 3, neat ordinary round-toe last 3.5, standard detailing 3.",
+       "sources": [
+        "research/refinement/boots.json"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 10,
+      "shaft_height_and_calf": null,
+      "closure": "Short pull-on: easier than a tall pull-on.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "sole_grip": "Thin rubber sole.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Larroudé stores; online.",
+      "returns": "Sale items final sale on brand site.",
+      "caveat": "Flat and practical, but no wear evidence.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://larroude.com/products/black-milan-flat-bootie-water-resistant-leather",
+      "research/refinement/boots.json"
+     ],
+     "evidenced_weight": 0.1,
+     "quality_1_10_raw": 6.0,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Not enough evidence to rank: one cushioned stiletto with an editor try-on, one flat bootie with photo evidence only.",
+   "desirability": {
+    "resale_pct": 30,
+    "resale_source": "https://poshmark.com/brand/Larroude-Women-Shoes?availability=sold_out",
+    "resale_score": 2.67,
+    "demand_score": 2.5,
+    "insider_score": 3,
+    "demand_basis": "demand_cat/insider_cat (research_v3/shoe_desirability_cat.json)",
+    "fullprice_score": 2,
+    "staying_power": 2,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "fullprice": {
+      "note": "Kate 60% off on brand site, holiday code at Shopbop (holiday sale period).",
+      "sources": [
+       "https://larroude.com/collections/black/products/black-kate-boot-suede",
+       "https://www.shopbop.com/kate-boots-larroude/vp/v=1/1561317698.htm"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "60% markdowns; gifted editor test; brand-site reviews curated.",
+   "positive_evidence": "Published calf sizes; foam footbed.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Vince",
+   "pieces": [
+    {
+     "name": "Cabria lug combat boot (side zip)",
+     "why_core": "Vince's repeat lace-up combat boot, sold 2018-2025 in smooth and lug-sole versions; the most-reviewed Vince boot found.",
+     "price_usd": null,
+     "price_source": null,
+     "price_note": "Not on current Zappos listing; current Vince boots run $350-475 MSRP and are 30-53% off at Zappos (Siena Lug $350, Pinecrest II $450).",
+     "spec_sheet": {
+      "upper": "leather",
+      "lining": "not stated",
+      "sole": "rubber lug (Cabria-Lug)",
+      "construction": "undisclosed",
+      "shaft_height": "ankle combat",
+      "heel_mm": null,
+      "closure": "laces plus side zip",
+      "made_in": "unknown",
+      "mill": "unknown",
+      "disclosure": 0,
+      "sources": [
+       "https://www.zappos.com/product/review/9447218",
+       "https://zappos.com/product/review/9121582"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": null,
+       "basis": null,
+       "evidence": "Materials not captured; owners praise soft leather (not a spec).",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 4,
+       "basis": "owner_reports",
+       "evidence": "Zappos Cabria-Lug: 20 reviews (65% 5-star, 10% 1-star; 95% moderate arch); of 19 substantive, most rate comfort 5 with no break-in; 1 stiff and hurt ankles, 1 tight at ankle, 1 hard on/off. Cabria (non-lug, same upper) 11 reviews, 91% 5-star, 8-hour wear with no issues; 1 needed a little break-in. Sizing runs large in 7 of 30.",
+       "sources": [
+        "https://www.zappos.com/product/review/9447218",
+        "https://zappos.com/product/review/9121582"
+       ],
+       "n": 30
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear-out reports; 1 dye-transfer complaint out of the box (1 of 11).",
+       "sources": [
+        "https://zappos.com/product/review/9121582"
+       ],
+       "n": 1
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Zappos Cabria-Lug (20)",
+       "Zappos Cabria (11, 1 shipping-only excluded)"
+      ],
+      "n": 30,
+      "defect_mentions": {
+       "runs large": 7,
+       "stiff/ankle pain": 2,
+       "hard on/off": 1,
+       "dye transfer": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": null,
+      "shaft_height_and_calf": "Ankle.",
+      "closure": "Side zip with laces left tied: owners call the zip essential and easy; good for stiff hands.",
+      "toe_box_room": null,
+      "cushioning": "Moderate arch support (95% of fit votes).",
+      "break_in": "Little to none for most owners.",
+      "sizing_advice": "Runs about half a size large for many; try half down, but some found that too small.",
+      "sole_grip": "Rubber lug: good on wet and snow.",
+      "weight": "Much lighter than a Doc Martens-style boot (owner).",
+      "resolable": null,
+      "rubber_sole_option": "Rubber lug as standard.",
+      "where_to_try": "Vince stores (NYC and others); Nordstrom; Zappos online.",
+      "returns": "Zappos: free returns within 365 days (long-standing Zappos policy; not re-checked this pass).",
+      "caveat": "Comfortable, light and easy with the side zip, but it is a casual combat boot and often sold off-price.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.zappos.com/product/review/9447218",
+      "https://zappos.com/product/review/9121582"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 8.0,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Rue leather Chelsea boot",
+     "why_core": "Vince's lug-sole Chelsea, carried at Net-a-Porter and DSW.",
+     "price_usd": 395,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/vince/shoes/ankle/rue-leather-chelsea-boots/1647597315441101",
+     "spec_sheet": {
+      "upper": "leather",
+      "lining": "not shown",
+      "sole": "rubber lug (photo)",
+      "construction": "cemented sole join (photo)",
+      "shaft_height": "ankle Chelsea",
+      "heel_mm": null,
+      "closure": "pull-on elastic gores",
+      "made_in": "unknown",
+      "mill": "unknown",
+      "disclosure": 0,
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/vince/shoes/ankle/rue-leather-chelsea-boots/1647597315441101",
+       "research/refinement/boots.json"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": null,
+       "basis": null,
+       "evidence": "Retailer shows no materials.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 3,
+       "basis": "photo",
+       "evidence": "Refinement file: plain slightly coated leather 3, chunky round-toe lug profile 2.5, neat but standard 3.",
+       "sources": [
+        "research/refinement/boots.json"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": null,
+      "shaft_height_and_calf": null,
+      "closure": "Pull-on Chelsea.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "sole_grip": "Rubber lug.",
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Vince stores; DSW (off-price).",
+      "returns": "NAP standard.",
+      "caveat": "A basic lug Chelsea; nothing here justifies a designer price.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/vince/shoes/ankle/rue-leather-chelsea-boots/1647597315441101",
+      "research/refinement/boots.json"
+     ],
+     "evidenced_weight": 0.1,
+     "quality_1_10_raw": 6.0,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Comfort is the only well-evidenced quality: Cabria owners rate it highly. Materials and build are undisclosed, so not enough to rank.",
+   "desirability": {
+    "resale_pct": 17,
+    "resale_source": "https://poshmark.com/brand/Vince-Women-Shoes-Ankle_Boots_&_Booties?availability=sold_out",
+    "resale_score": 2.0,
+    "demand_score": 1.0,
+    "insider_score": 2.5,
+    "demand_basis": "demand_cat/insider_cat (research_v3/shoe_desirability_cat.json)",
+    "fullprice_score": 1,
+    "staying_power": 3,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "fullprice": {
+      "note": "Zappos boots 30-53% off; DSW distribution (holiday sale period).",
+      "sources": [
+       "https://zappos.com/a/the-style-room/product/9447218/color/1091793"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "source_files": [
+     "research/desirability_8b/boots.json",
+     "research_v3/shoe_desirability_cat.json"
+    ]
+   },
+   "red_team": "Off-price distribution; no material disclosure.",
+   "positive_evidence": "High owner comfort on Cabria; side zip; light.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Jimmy Choo",
+   "pieces": [
+    {
+     "name": "Youth II buckled leather biker boot",
+     "why_core": "Jimmy Choo's long-running biker boot (Youth, then Youth II), sold every winter in calf and shearling-lined suede.",
+     "price_usd": 1075,
+     "price_source": "https://www.mytheresa.com/en-us/jimmy-choo-youth-ii-leather-ankle-boots-2379661.html",
+     "price_note": "Mytheresa US $1,075, 30% off at $752 (2026-12-01, holiday sale).",
+     "spec_sheet": {
+      "upper": "calf leather (suede shearling-lined version also sold)",
+      "lining": "leather (shearling in suede version)",
+      "sole": "rubber tread",
+      "insole": "leather",
+      "construction": "undisclosed",
+      "shaft_height": "ankle biker",
+      "heel_mm": 40,
+      "platform_mm": 25,
+      "closure": "adjustable buckles; zip not listed",
+      "made_in": "Spain",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/en-us/jimmy-choo-youth-ii-leather-ankle-boots-2379661.html",
+       "https://www.mytheresa.com/en-gb/jimmy-choo-youth-ii-leather-ankle-boots-2379661.html",
+       "https://www.mytheresa.com/en-us/jimmy-choo-youth-ii-suede-ankle-boots-1628271.html"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Calf upper with leather lining and insole; rubber sole.",
+       "sources": [
+        "https://www.mytheresa.com/en-gb/jimmy-choo-youth-ii-leather-ankle-boots-2379661.html"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only 2 owner reports (PurseForum): one owner's sister struggled to get in with a high instep and small opening; the other had not worn hers.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "PurseForum Youth II sizing thread"
+      ],
+      "n": 2,
+      "defect_mentions": {
+       "small opening / high instep": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 40,
+      "shaft_height_and_calf": "Ankle biker.",
+      "closure": "Buckles are decorative-adjustable; no zip listed and an owner reports a small opening: hard for a high instep. Confirm in store.",
+      "toe_box_room": "Round toe; retailer says slightly narrow.",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "Mytheresa: true to size, slightly narrow; wide feet consider half up.",
+      "sole_grip": "Rubber tread with 25 mm platform: good on wet pavement.",
+      "weight": "Likely heavy (biker build); not measured.",
+      "resolable": null,
+      "rubber_sole_option": "Rubber as standard.",
+      "where_to_try": "Jimmy Choo boutiques (NYC Madison Ave, Hudson Yards and others), Saks, Bloomingdale's, Neiman Marcus.",
+      "returns": "Mytheresa US: free returns within 30 days (standard, not re-checked).",
+      "caveat": "Low, grippy and warm in the shearling version, but the small opening can make it hard to get on.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.mytheresa.com/en-us/jimmy-choo-youth-ii-leather-ankle-boots-2379661.html",
+      "https://www.mytheresa.com/en-gb/jimmy-choo-youth-ii-leather-ankle-boots-2379661.html",
+      "https://www.mytheresa.com/en-us/jimmy-choo-youth-ii-suede-ankle-boots-1628271.html",
+      "https://forum.purseblog.com/threads/youth-ii-boot-sizing.1047881/"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 8.0,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Caly knee boot 65 (suede)",
+     "why_core": "Current core knee boot on the US brand site.",
+     "price_usd": 1595,
+     "price_source": "https://us.jimmychoo.com/en/women/shoes/youth-ii/black-smooth-leather-biker-boots-with-gold-buckles--YOUTHIISQM010003.html",
+     "spec_sheet": {
+      "upper": "suede",
+      "lining": "not stated",
+      "sole": "not stated",
+      "construction": "undisclosed",
+      "shaft_height": "knee-high",
+      "heel_mm": 65,
+      "closure": "not stated",
+      "made_in": "unknown",
+      "mill": "unknown",
+      "disclosure": 0,
+      "sources": [
+       "https://us.jimmychoo.com/en/women/shoes/youth-ii/black-smooth-leather-biker-boots-with-gold-buckles--YOUTHIISQM010003.html"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only the listing name (suede) seen.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 65,
+      "shaft_height_and_calf": null,
+      "closure": null,
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "sole_grip": null,
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Jimmy Choo boutiques (NYC Madison Ave, Hudson Yards and others), Saks, Bloomingdale's, Neiman Marcus.",
+      "returns": "Brand site: complimentary delivery and extended holiday returns (banner; terms not read).",
+      "caveat": "Listing only; no specs or reviews found.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://us.jimmychoo.com/en/women/shoes/youth-ii/black-smooth-leather-biker-boots-with-gold-buckles--YOUTHIISQM010003.html"
+     ],
+     "evidenced_weight": 0.0,
+     "quality_1_10_raw": null,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Youth II has a good material spec (calf, leather lining, rubber sole, Spain) but no wear evidence; not enough to rank.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6.5,
+    "insider_score": null,
+    "demand_basis": "demand_cat from brands_outside_list_but_named (4 of 9 lists) in research_v3/shoe_desirability_cat.json, formula 1 + 12 x 4/9 = 6.3, rounded to 6.5; insider_cat not given there and left null (heels file judged brand insider 4).",
+    "fullprice_score": 3,
+    "staying_power": 6,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "demand": {
+      "note": "Named in 4 of 9 dated editor boot lists.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     },
+     "fullprice": {
+      "note": "Youth II 30% off at Mytheresa (holiday sale).",
+      "sources": [
+       "https://www.mytheresa.com/en-us/jimmy-choo-youth-ii-leather-ankle-boots-2379661.html"
+      ]
+     }
+    },
+    "confidence": "low",
+    "source_files": [
+     "research_v3/shoe_desirability_cat.json",
+     "research_v3/heels_a.json"
+    ]
+   },
+   "red_team": "No construction disclosure; boot resale not measured; markdowns.",
+   "positive_evidence": "Low heel, rubber tread and full leather lining on the Youth II.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  },
+  {
+   "brand": "Gucci",
+   "pieces": [
+    {
+     "name": "Horsebit leather knee boot (85 mm)",
+     "why_core": "Gucci's Horsebit knee boot, the house signature applied to boots and carried at Mytheresa and NAP across seasons (Rosso Ancora and black).",
+     "price_usd": null,
+     "price_source": "https://www.mytheresa.com/us/en/women/gucci-leather-knee-high-boots-burgundy-p01062960",
+     "price_note": "Price not shown on the page read; sibling Donna Horsebit knee boot (120 mm) is $2,300.",
+     "spec_sheet": {
+      "upper": "leather",
+      "lining": "leather",
+      "sole": "leather",
+      "insole": "leather",
+      "construction": "undisclosed",
+      "shaft_height": "37 cm (14.5 in) at EU 38; shaft width 38 cm",
+      "heel_mm": 85,
+      "closure": "not stated",
+      "made_in": "Italy",
+      "mill": "unknown",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/gucci-leather-knee-high-boots-burgundy-p01062960"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Full leather upper, lining, insole and sole.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/gucci-leather-knee-high-boots-burgundy-p01062960"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or editor wear reports found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 85,
+      "shaft_height_and_calf": "37 cm shaft, 38 cm at widest: average calf.",
+      "closure": "Not stated: confirm zip.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "True to size (Mytheresa).",
+      "sole_grip": "Leather sole on an 85 mm heel: slippery; add rubber.",
+      "weight": null,
+      "resolable": "Leather sole, cobbler-resoleable.",
+      "rubber_sole_option": "Cobbler half-sole.",
+      "where_to_try": "Gucci boutiques (NYC Fifth Ave, Wooster St), Saks, Bergdorf Goodman, Neiman Marcus, Nordstrom.",
+      "returns": "Mytheresa US: free returns within 30 days (standard, not re-checked).",
+      "caveat": "Full leather build, but an 85 mm heel on a leather sole is not a stability boot.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/gucci-leather-knee-high-boots-burgundy-p01062960",
+      "https://www.mytheresa.com/us/en/women/gucci-donna-horsebit-knee-high-boots-black-p01227798"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 8.0,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Horsebit suede knee boot (75 mm block, side zip)",
+     "why_core": "The block-heel Horsebit knee boot, the more walkable Horsebit boot, at NAP.",
+     "price_usd": null,
+     "price_source": "https://www.net-a-porter.com/en-gb/shop/product/gucci/shoes/knee-high/horsebit-detailed-suede-knee-boots/46376663162962056",
+     "price_note": "GBP 1,550 at NAP UK; US price not captured.",
+     "spec_sheet": {
+      "upper": "goat suede",
+      "lining": "not stated",
+      "sole": "not stated",
+      "construction": "undisclosed",
+      "shaft_height": "knee-high",
+      "heel_mm": 75,
+      "closure": "side zip",
+      "made_in": "unknown",
+      "mill": "unknown",
+      "disclosure": 1,
+      "sources": [
+       "https://www.net-a-porter.com/en-gb/shop/product/gucci/shoes/knee-high/horsebit-detailed-suede-knee-boots/46376663162962056"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Goat suede upper; lining unstated.",
+       "sources": [
+        "https://www.net-a-porter.com/en-gb/shop/product/gucci/shoes/knee-high/horsebit-detailed-suede-knee-boots/46376663162962056"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence found.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_mm": 75,
+      "shaft_height_and_calf": null,
+      "closure": "Side zip: easy on and off.",
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": "True to size (NAP).",
+      "sole_grip": null,
+      "weight": null,
+      "resolable": null,
+      "rubber_sole_option": null,
+      "where_to_try": "Gucci boutiques (NYC Fifth Ave, Wooster St), Saks, Bergdorf Goodman, Neiman Marcus, Nordstrom.",
+      "returns": "NAP standard.",
+      "caveat": "The easier Horsebit boot (side zip, block heel), but suede and no wear evidence.",
+      "fit_notes": null,
+      "care": null,
+      "repair": null,
+      "alteration": null,
+      "heel_note": "Block heel, more stable than the 85 mm."
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-gb/shop/product/gucci/shoes/knee-high/horsebit-detailed-suede-knee-boots/46376663162962056"
+     ],
+     "evidenced_weight": 0.2,
+     "quality_1_10_raw": 7.0,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality_note": "Spec-only; no wear, comfort or construction evidence found. Not enough to rank.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6.5,
+    "insider_score": null,
+    "demand_basis": "demand_cat from brands_outside_list_but_named (4 of 9 lists) in research_v3/shoe_desirability_cat.json -> 6.5; insider_cat not given, left null (heels file brand insider 4; Gucci #4 Lyst Q3-26 brand-wide).",
+    "fullprice_score": null,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 6,
+    "evidence": {
+     "demand": {
+      "note": "Named in 4 of 9 dated editor boot lists.",
+      "sources": [
+       "research_v3/shoe_desirability_cat.json"
+      ]
+     }
+    },
+    "confidence": "low",
+    "source_files": [
+     "research_v3/shoe_desirability_cat.json",
+     "research_v3/heels_a.json"
+    ]
+   },
+   "red_team": "No construction disclosure; no boot reviews found; logo hardware.",
+   "positive_evidence": "Full leather build and Italian make on the 85; side-zip block-heel option.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "brand_quality": {
+    "mean_1_10_raw": null,
+    "spread": null,
+    "pieces_in_mean": 0,
+    "note": "Raw (unshrunk) scores; pipeline applies sample-size shrinkage to outcome criteria using recorded n."
+   }
+  }
+ ]
+}

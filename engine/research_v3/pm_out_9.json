@@ -1,0 +1,915 @@
+{
+ "checked": "2026-12-01",
+ "items": [
+  {
+   "cat": "heels",
+   "b": "Amina Muaddi",
+   "n": "Begum pump 70, leather (martini heel)",
+   "heel_mm": 70,
+   "smallest_size": "EU 35 (Holli 70 on Mytheresa; Begum range not listed)",
+   "half_sizes": true,
+   "sizing_direction": "half size up (Mytheresa, for Holli 70)",
+   "fit": "Mytheresa (Holli 70): fits slightly small, try a half size larger.",
+   "alteration": "not advised",
+   "alter_note": "Slingback strap can be shortened by a cobbler; the heel itself cannot change.",
+   "note": "Harrods leather Begum slingback 70 lists heel 7 cm, no sizes shown. Input URL is the Holli 70, a different style; Holli fit used as a proxy only.",
+   "sources": [
+    "https://www.harrods.com/en-gb/p/amina-muaddi-leather-begum-slingback-pumps-70-000000000007309676",
+    "https://www.mytheresa.com/us/en/women/amina-muaddi-holli-70-leather-slingback-pumps-black-p01055002"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "heels",
+   "b": "Schutz",
+   "n": "Scarlett mid slingback sandal 76, leather",
+   "heel_mm": 76,
+   "smallest_size": null,
+   "half_sizes": true,
+   "sizing_direction": "half size up (Nordstrom fit experts); reviews mixed",
+   "fit": "Fit experts: runs small; reviewers split, slightly narrow, medium width only.",
+   "alteration": "easy",
+   "alter_note": "Slingback strap can be shortened or an elastic insert added by a cobbler.",
+   "note": "Nordstrom lists a 3 in heel (76 mm). Smallest size not shown; reviewers mention 5.5.",
+   "sources": [
+    "https://www.nordstrom.com/s/scarlett-mid-slingback-sandal-women/8349484"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "heels",
+   "b": "Paris Texas",
+   "n": "Lidia pump 105, patent",
+   "heel_mm": 105,
+   "smallest_size": "IT 36",
+   "half_sizes": true,
+   "sizing_direction": "true to size (Mytheresa, Lidia 70 slingback)",
+   "fit": "Net-a-Porter size and fit empty; Mytheresa calls the Lidia 70 true to size.",
+   "alteration": "not advised",
+   "alter_note": "Stiletto height cannot be reduced; heel grips only.",
+   "note": "Net-a-Porter US Lidia 105 patent pump: sizes IT 36 to 42 in halves; heel figure from style name, page does not state it. Lidia 70 slingback on Mytheresa runs EU 35 to 42.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/paris-texas/shoes/high-heel/lidia-patent-leather-pumps/46376663162892739",
+    "https://www.mytheresa.com/us/en/women/paris-texas-lidia-70-leather-slingback-pumps-white-p01143866"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "loafers",
+   "b": "Gucci",
+   "n": "Jordaan horsebit loafer (women's, calf)",
+   "heel_mm": 13,
+   "smallest_size": null,
+   "half_sizes": true,
+   "sizing_direction": "true to size; some reviewers went half size down",
+   "fit": "Listed true to size; some reviews say slightly large or narrow.",
+   "alteration": "moderate",
+   "alter_note": "Heel grips or tongue pads fix slip; length cannot change.",
+   "note": "Nordstrom lists 0.5 in heel (13 mm). Size range not shown on page; reviews cite 6.5 to 9.5.",
+   "sources": [
+    "https://www.nordstrom.com/s/gucci-jordaan-bit-loafer-women/7839283"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "loafers",
+   "b": "Gucci",
+   "n": "Horsebit 1953 loafer (calf)",
+   "heel_mm": null,
+   "smallest_size": "IT 34",
+   "half_sizes": true,
+   "sizing_direction": null,
+   "fit": "Net-a-Porter size and fit section empty.",
+   "alteration": "moderate",
+   "alter_note": "Heel grips or tongue pads fix slip; length cannot change.",
+   "note": "Net-a-Porter US lists IT 34 to 42 in halves (IT 34 and 34.5 coming soon). Heel height not published.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/gucci/shoes/loafers/horsebit-1953-leather-loafers/1647597356260672"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "loafers",
+   "b": "Hermès",
+   "n": "Paris loafer (goatskin)",
+   "heel_mm": 18,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": null,
+   "fit": null,
+   "alteration": "moderate",
+   "alter_note": "Heel grips or tongue pads fix slip; length cannot change.",
+   "note": "Hermès product page (goatskin Paris loafer): heel 1.8 cm, with 1.5 cm difference between forefoot sole and heel. Sizes not listed in page text.",
+   "sources": [
+    "https://www.hermes.cn/gr/en/product/paris-loafer-H261032Zv02/",
+    "https://www.hermes.cn/gr/en/product/paris-loafer-H221065ZvVD/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "loafers",
+   "b": "Hermès",
+   "n": "Royal loafer",
+   "heel_mm": 20,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": "true to size (Hermès: choose your usual size)",
+   "fit": "Hermès: choose your usual size for this model.",
+   "alteration": "moderate",
+   "alter_note": "Heel grips or tongue pads fix slip; length cannot change.",
+   "note": "Hermès product page: goatskin, heel 2 cm.",
+   "sources": [
+    "https://www.hermes.cn/gr/en/product/royal-loafer-H192203Zv04/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "loafers",
+   "b": "Jamie Haller",
+   "n": "The Bit Loafer (unlined vachetta)",
+   "heel_mm": null,
+   "smallest_size": null,
+   "half_sizes": false,
+   "sizing_direction": "true to size; half sizes size up (Mohawk)",
+   "fit": "Mohawk: true to size; half sizes go up. Unlined, soft interior.",
+   "alteration": "moderate",
+   "alter_note": "Unlined leather relaxes; add a tongue pad or heel grip if it loosens.",
+   "note": "Mohawk page: sturdy heel with rubber cap, height not stated; size list not shown.",
+   "sources": [
+    "https://www.mohawkgeneralstore.com/products/jamie-haller-bit-loafer-vachetta-cognac"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "loafers",
+   "b": "Prada",
+   "n": "Monolith brushed leather loafer (lug sole)",
+   "heel_mm": 70,
+   "platform_mm": 55,
+   "smallest_size": "EU 34",
+   "half_sizes": true,
+   "sizing_direction": "true to size",
+   "fit": "Mytheresa: true to size, narrow.",
+   "alteration": "not advised",
+   "alter_note": "Lug sole and platform cannot be lowered.",
+   "note": "Mytheresa: heel 7 cm and platform 5.5 cm at EU 38 (details text says 6 cm platform). Earlier known value of 55 mm matches the platform, not the heel.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/prada-monolith-brushed-leather-loafers-black-p00587735"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "loafers",
+   "b": "J.M. Weston",
+   "n": "180 moccasin loafer, women's, calf",
+   "heel_mm": null,
+   "smallest_size": "UK 2 (D)",
+   "half_sizes": true,
+   "widths": [
+    "D",
+    "E"
+   ],
+   "sizing_direction": "measure foot; brand fit tool",
+   "fit": "Weston advises measuring foot length and width; two widths offered.",
+   "alteration": "moderate",
+   "alter_note": "Heel grips help the low counter; choose width carefully as length cannot change.",
+   "note": "jmweston.com women's 180: sizes 2 to 7 with halves, widths D and E (UK-style sizing). Heel height not stated.",
+   "sources": [
+    "https://jmweston.com/products/mocassin-180-femme-cuir-lisse-blanc?country=US"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "loafers",
+   "b": "Ferragamo",
+   "n": "Maryan Gancini moc-toe loafer",
+   "heel_mm": null,
+   "smallest_size": null,
+   "half_sizes": null,
+   "widths": [
+    "C (medium-wide)"
+   ],
+   "sizing_direction": "true to size (brand via Nordstrom)",
+   "fit": "Brand says true to size; C width only on Nordstrom.",
+   "alteration": "moderate",
+   "alter_note": "Heel grips or tongue pads fix slip; length cannot change.",
+   "note": "Nordstrom: slight stacked heel, height not given; size list not shown.",
+   "sources": [
+    "https://www.nordstrom.com/s/ferragamo-maryan-soft-loafer/8979946"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Chanel",
+   "n": "Two-tone cap-toe ballet flat, lambskin",
+   "heel_mm": null,
+   "smallest_size": null,
+   "half_sizes": true,
+   "sizing_direction": "half to full size up from US size (Fashionphile); lambskin stretches",
+   "fit": "Fashionphile: French sizing runs small; lambskin can stretch up to a half size.",
+   "alteration": "moderate",
+   "alter_note": "Lambskin stretches; a C (medium) width marking exists for more room without sizing up.",
+   "note": "Fashionphile guide: block heel about 0.6 to 1 cm across Chanel ballet flats; not a brand figure for this exact pair. Chanel.com page did not show specs.",
+   "sources": [
+    "https://www.fashionphile.com/blogs/academy/chanel-ballet-flats-a-guide-to-finding-the-right-fit",
+    "https://www.chanel.com/us/fashion/p/G02819X01000C0204/ballet-flats-lambskin/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Alaïa",
+   "n": "Leather ballet flat with strap (calf, leather sole)",
+   "heel_mm": null,
+   "smallest_size": "EU 35",
+   "half_sizes": false,
+   "sizing_direction": "true to size; half sizes take next size down",
+   "fit": "Mytheresa: true to size; between sizes, go down.",
+   "alteration": "easy",
+   "alter_note": "Strap can take an extra hole; heel grips for slip.",
+   "note": "Mytheresa US: whole sizes EU 35 to 42 only. Heel height not listed.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/alaia-leather-ballet-flats-black-p01130198"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Le Monde Béryl",
+   "n": "Ballet Mary Jane (leather)",
+   "heel_mm": null,
+   "smallest_size": "EU 36",
+   "half_sizes": true,
+   "sizing_direction": null,
+   "fit": null,
+   "alteration": "easy",
+   "alter_note": "Strap can take an extra hole; heel grips for slip.",
+   "note": "La Garconne lists EU 36 to 40 (halves 37.5 to 39.5), all sold out; rubber heel, height not stated.",
+   "sources": [
+    "https://lagarconne.com/products/ps25lb002-le-monde-beryl-ballet-mary-jane-leather"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Miu Miu",
+   "n": "Leather ballerinas with elasticated bow (goatskin, 5F850E)",
+   "heel_mm": null,
+   "smallest_size": "IT 34",
+   "half_sizes": true,
+   "sizing_direction": "half size down (runs slightly large, per known note)",
+   "fit": "Brand page gives no fit guidance.",
+   "alteration": "easy",
+   "alter_note": "Elastic topline holds; heel grips or a half insole take up slack.",
+   "note": "miumiu.com US: IT 34 to 42 in halves; IT 34 and 34.5 shown without stock status, IT 35 confirmed available. Heel not stated.",
+   "sources": [
+    "https://www.miumiu.com/us/en/p/leather-ballerinas/5F850E_034_F0003_F_D005"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Ferragamo",
+   "n": "Varina ballet flat (calf / patent cap)",
+   "heel_mm": null,
+   "smallest_size": null,
+   "half_sizes": null,
+   "widths": [
+    "B (narrow-medium)",
+    "C (medium-wide)"
+   ],
+   "sizing_direction": "true to size (brand); some reviewers half size up",
+   "fit": "Listed true to size; reviews mixed, break-in period noted.",
+   "alteration": "moderate",
+   "alter_note": "Heel grips help; choose width carefully as length cannot change.",
+   "note": "Nordstrom: widths B and C listed; heel height and size range not shown.",
+   "sources": [
+    "https://www.nordstrom.com/s/ferragamo-varina-leather-flat-women/2950723"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Manolo Blahnik",
+   "n": "Maysale flat (suede, point toe, Pilgrim buckle)",
+   "heel_mm": null,
+   "smallest_size": "IT 35",
+   "half_sizes": true,
+   "sizing_direction": null,
+   "fit": "Net-a-Porter size and fit section empty.",
+   "alteration": "moderate",
+   "alter_note": "Suede gives slightly; heel grips for slip, length cannot change.",
+   "note": "Net-a-Porter US: IT 35 to 43 in halves; IT 35 and 35.5 sold out at time of check.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/pointed-toe-flats/maysale-suede-point-toe-flats/1647597338642787"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Roger Vivier",
+   "n": "Gommettine buckled ballerina, leather (pointed toe)",
+   "heel_mm": null,
+   "smallest_size": "IT 34",
+   "half_sizes": true,
+   "sizing_direction": null,
+   "fit": "Net-a-Porter size and fit empty; slight heel per editors.",
+   "alteration": "moderate",
+   "alter_note": "Heel grips help; buckle is decorative so fit relies on length.",
+   "note": "Net-a-Porter US: IT 34 to 42 in halves; IT 34 one left.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/pointed-toe-flats/gommettine-buckled-leather-ballet-flats/17957409489836323"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Valentino Garavani",
+   "n": "Rockstud pointed-toe ballet flat with ankle strap, leather",
+   "heel_mm": 10,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": "true to size",
+   "fit": "24S: true to size, take normal size.",
+   "alteration": "easy",
+   "alter_note": "Buckled ankle strap adjusts; an extra hole is a simple cobbler job.",
+   "note": "24S lists 1 cm heel and buckled ankle strap (no longer available). Harrods Rockstud ballerina with buckle lists 0.5 cm heel; may be a different version.",
+   "sources": [
+    "https://www.24s.com/en-se/rockstud-flat-ballets-valentino-garavani_VALG3A8A",
+    "https://www.harrods.com/en-gb/p/valentino-garavani-rockstud-ballerina-flats-000000000007404492"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Valentino Garavani",
+   "n": "Rockstud caged kidskin ballerina",
+   "heel_mm": 5,
+   "smallest_size": "US 5",
+   "half_sizes": true,
+   "sizing_direction": null,
+   "fit": "Brand page gives no fit guidance.",
+   "alteration": "easy",
+   "alter_note": "Caged straps hold the foot; heel grips if needed.",
+   "note": "valentino.com US: heel 5 mm; sizes 5 to 12 with halves 5.5 to 11.5.",
+   "sources": [
+    "https://www.valentino.com/en-us/product-rockstud-kidskin-ballerinas-WS0QQ0WZD_0NO"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Loewe",
+   "n": "Pebble Soft ballerina (nappa lambskin)",
+   "heel_mm": 10,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": "24S: runs small, one size up if between sizes; Mytheresa: true to size",
+   "fit": "24S: fits small, size up if between sizes.",
+   "alteration": "easy",
+   "alter_note": "Soft nappa shapes to the foot; a half insole takes up extra length.",
+   "note": "24S lists 1 cm heel, which conflicts with the earlier 15 mm note. Loewe page text showed no specs.",
+   "sources": [
+    "https://www.24s.com/en-ie/pebble-ballerinas-in-soft-nappa-lambskin-loewe_LOE2M2KUBEI",
+    "https://www.loewe.com/usa/en/women/shoes/flats/pebble-soft-ballerina-in-nappa-lambskin/L815466X46-1100.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Loewe",
+   "n": "Petal Anagram leather ballet flat",
+   "heel_mm": null,
+   "smallest_size": "FR 35",
+   "half_sizes": false,
+   "sizing_direction": null,
+   "fit": "Net-a-Porter size and fit section empty.",
+   "alteration": "moderate",
+   "alter_note": "Whole sizes only; heel grips or a half insole bridge a half size.",
+   "note": "Net-a-Porter US: FR 35 to 41, whole sizes only.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/loewe/shoes/ballet-flats/petal-anagram-leather-ballet-flats/46376663163103481"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "boots",
+   "b": "Hermès",
+   "n": "Jumping boot (knee-high riding boot, calfskin)",
+   "shaft_cm": 35.5,
+   "calf_cm": 35,
+   "heel_mm": 25,
+   "shaft_size": null,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": null,
+   "petite_option": "Jumping shorter boot (lower upper) sold as a separate model",
+   "fit": "Fixed calf, 35 cm circumference listed; shorter-shaft version available.",
+   "alteration": "hard",
+   "alter_note": "Shaft can be shortened only by a specialist; calf width barely changes.",
+   "note": "Hermès China page (black calfskin Jumping boot H242026): upper height 35.5 cm, calf 35 cm, heel 2.5 cm, 1 cm platform; size not stated. An embroidered Jumping shorter boot page lists upper 38.5 cm and calf 36 cm, which is inconsistent, so treat shaft figures as indicative.",
+   "sources": [
+    "https://www.hermes.cn/cn/en/product/jumping-boot-H242026Zv02/",
+    "https://www.hermes.cn/cn/en/product/jumping-shorter-boot-H252158ZG02/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "boots",
+   "b": "Hermès",
+   "n": "Néo ankle boot (Heritage calfskin, buckle strap)",
+   "shaft_cm": null,
+   "heel_mm": 20,
+   "shaft_size": null,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": null,
+   "fit": null,
+   "alteration": "moderate",
+   "alter_note": "Wrap strap and buckle adjust at the ankle; length cannot change.",
+   "note": "Hermès China page: calfskin ankle boot with buckle and wrap-around ankle strap, heel 2 cm; shaft not stated.",
+   "sources": [
+    "https://www.hermes.cn/cn/en/product/neo-ankle-boot-H162133Zv02/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "boots",
+   "b": "The Row",
+   "n": "Zipped Boot I (leather or suede)",
+   "shaft_cm": null,
+   "heel_mm": 55,
+   "platform_mm": 35,
+   "shaft_size": "EU 38",
+   "smallest_size": "EU 35",
+   "half_sizes": true,
+   "sizing_direction": "true to size; half size down for narrow feet",
+   "fit": "Mytheresa: true to size, slightly narrow at the ankle.",
+   "alteration": "not advised",
+   "alter_note": "Shaped ankle shaft cannot be shortened cleanly.",
+   "note": "Mytheresa: heel 5.5 cm, platform 3.5 cm at EU 38 (as printed). therow.com lists heel 1.97 in (50 mm), sizes EU 35 to 42 in halves. Shaft height not published.",
+   "sources": [
+    "https://www.mytheresa.com/eu/en/women/the-row-zipped-1-leather-ankle-boots-black-p00409181",
+    "https://www.mytheresa.com/de/en/women/the-row-zipped-boot-1-suede-boots-brown-p00606230",
+    "https://www.therow.com/en-ap/products/zipped-boot-i-brown"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "boots",
+   "b": "Chanel",
+   "n": "Quilted / zip-across motorcycle (biker) boot",
+   "shaft_cm": 27.3,
+   "heel_mm": 32,
+   "shaft_size": "38.5",
+   "smallest_size": null,
+   "half_sizes": true,
+   "sizing_direction": null,
+   "fit": "Narrow last reported by owners.",
+   "alteration": "hard",
+   "alter_note": "Quilted shaft cannot be shortened without losing the design.",
+   "note": "Fashionphile resale (calfskin and nylon quilted motorcycle zip boot, size 38.5): shaft 10.75 in, heel 1.25 in, platform 0.75 in. Chanel biker boots vary by season; this is one version.",
+   "sources": [
+    "https://www.fashionphile.com/products/chanel-calfskin-nylon-quilted-motorcycle-zip-boots-385-black-392573"
+   ],
+   "confidence": "low"
+  },
+  {
+   "cat": "boots",
+   "b": "Loro Piana",
+   "n": "Walk and Walk ankle boot (suede)",
+   "shaft_cm": null,
+   "heel_mm": null,
+   "shaft_size": null,
+   "smallest_size": "35",
+   "half_sizes": true,
+   "sizing_direction": null,
+   "fit": "Flat rubber sole; brand page gives no fit guidance.",
+   "alteration": "not advised",
+   "alter_note": "Unstructured suede shaft; no practical alterations beyond insoles.",
+   "note": "us.loropiana.com: sizes 35 to 42 with halves; no shaft or heel figures.",
+   "sources": [
+    "https://us.loropiana.com/en/shoes/woman/boots-and-ankle-boots/walk-and-walk-ankle-boot-FSW0517_H16N.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "boots",
+   "b": "Khaite",
+   "n": "Dallas ankle boot (50mm)",
+   "shaft_cm": null,
+   "heel_mm": 50,
+   "shaft_size": "EU 38",
+   "smallest_size": "IT 35",
+   "half_sizes": true,
+   "sizing_direction": "Mytheresa: half size down; Khaite: true to size",
+   "fit": "Mytheresa: fits slightly large, try half size smaller.",
+   "alteration": "not advised",
+   "alter_note": "Western shaft cannot be shortened cleanly.",
+   "note": "Khaite: 2 in heel, IT 35 to 42 with halves, true to size. Mytheresa leather Dallas: 5 cm heel at EU 38, runs slightly large. Moda Operandi (older Dallas) lists 45 mm. Shaft not published.",
+   "sources": [
+    "https://khaite.com/products/dallas-ankle-boot-in-coffee",
+    "https://www.mytheresa.com/int/en/women/khaite-dallas-leather-ankle-boots-black-p00661707",
+    "https://MODAOPERANDI.COM/women/p/khaite/dallas-ankle-boot/552319"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "boots",
+   "b": "Gianvito Rossi",
+   "n": "Glen knee-high suede boot (60 and 85)",
+   "shaft_cm": 38,
+   "calf_cm": 37,
+   "heel_mm": 85,
+   "shaft_size": "EU 38",
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": "true to size",
+   "fit": "Mytheresa: true to size, wide calf.",
+   "alteration": "hard",
+   "alter_note": "Suede shaft can be shortened by a specialist; pricey and changes proportions.",
+   "note": "Mytheresa Glen 85: shaft 38 cm (15 in), shaft width 37 cm (14.5 in) at widest, heel 8.5 cm, all at EU 38. Selfridges Glen 60: heel 2.3 in (about 58 mm), out of stock, no shaft figure.",
+   "sources": [
+    "https://www.mytheresa.com/ar-ae/gianvito-rossi-glen-85-suede-knee-high-boots-1844330.html",
+    "https://www.selfridges.com/IT/en/product/gianvito-rossi-glen-60-knee-high-suede-boots_R04198373/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "boots",
+   "b": "Saint Laurent",
+   "n": "Jill 30 ankle boot",
+   "shaft_cm": null,
+   "heel_mm": 30,
+   "shaft_size": null,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": null,
+   "fit": null,
+   "alteration": "not advised",
+   "alter_note": "Ankle shaft; no practical alteration.",
+   "note": "Harrods: 3 cm block heel; out of stock, no sizes or shaft shown.",
+   "sources": [
+    "https://www.harrods.com/en-gb/p/saint-laurent-leather-jill-ankle-boots-30-000000000007889896"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "boots",
+   "b": "Manolo Blahnik",
+   "n": "Calassohi 90 leather knee boot",
+   "shaft_cm": null,
+   "ankle_cm": 35,
+   "heel_mm": 90,
+   "shaft_size": null,
+   "smallest_size": "IT 34.5",
+   "half_sizes": true,
+   "sizing_direction": "true to size",
+   "fit": "The Outnet: true to size, take normal size.",
+   "alteration": "hard",
+   "alter_note": "Shaft shortening is specialist work; check calf before buying.",
+   "note": "The Outnet (leather Calassohi 90): boot length 42 cm (16.5 in), ankle 35 cm, heel listed 9.5 cm (editors say 90 mm); size and how length is measured not stated. Net-a-Porter US suede: IT 34.5 to 43 in halves.",
+   "sources": [
+    "https://www.theoutnet.com/en-us/shop/product/manolo-blahnik/boots/blockheel/calassohi-90-leather-knee-boots/1647597346111519",
+    "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/knee-high/calassohi-90-suede-knee-boots/46376663163049888"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "boots",
+   "b": "Paraboot",
+   "n": "Valdaine women's Chelsea boot",
+   "shaft_cm": null,
+   "heel_mm": null,
+   "shaft_size": null,
+   "smallest_size": "UK 2 (EU 35)",
+   "half_sizes": true,
+   "sizing_direction": null,
+   "fit": "Traditional fit, almond toe; Norwegian-stitched rubber sole.",
+   "alteration": "not advised",
+   "alter_note": "Elastic-gusset Chelsea; insoles only.",
+   "note": "paraboot.com: UK 2 to 8.5 with halves. Shaft and heel not stated.",
+   "sources": [
+    "https://www.paraboot.com/en/women/ankle-boots/valdaine-griff-noire-lisse-noir-2/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "boots",
+   "b": "Bottega Veneta",
+   "n": "Tire Chelsea boot",
+   "shaft_cm": null,
+   "heel_mm": 56,
+   "shaft_size": null,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": null,
+   "fit": null,
+   "alteration": "not advised",
+   "alter_note": "Flatform and elastic gussets cannot be altered.",
+   "note": "Selfridges: flatform 2.2 in (about 56 mm); out of stock, no sizes or shaft shown.",
+   "sources": [
+    "https://www.selfridges.com/IT/en/product/bottega-veneta-tire-leather-chelsea-boots_R03831060/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "boots",
+   "b": "Tricker's",
+   "n": "Silvia country dealer boot",
+   "shaft_cm": null,
+   "heel_mm": null,
+   "shaft_size": null,
+   "smallest_size": "UK 3",
+   "half_sizes": true,
+   "sizing_direction": "true to size (last 6230)",
+   "fit": "Tricker's: last 6230 runs true to size; order usual UK size.",
+   "alteration": "not advised",
+   "alter_note": "Elastic-gusset boot; insoles only.",
+   "note": "trickers.com: UK 3 to 8 with halves.",
+   "sources": [
+    "https://trickers.com/products/silvia-country-dealer-boot-black"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "boots",
+   "b": "Tricker's",
+   "n": "Paula Chelsea boot",
+   "shaft_cm": null,
+   "heel_mm": null,
+   "shaft_size": null,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": "true to size (last 6230)",
+   "fit": "Tricker's: true to size; women's last 6230, rounder country toe.",
+   "alteration": "not advised",
+   "alter_note": "Elastic-gusset boot; insoles only.",
+   "note": "Size list not shown on page; Silvia on the same last starts at UK 3.",
+   "sources": [
+    "https://trickers.com/products/paula-chelsea-boot-black-ecopel"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "boots",
+   "b": "Jimmy Choo",
+   "n": "Youth II buckled leather biker boot",
+   "shaft_cm": null,
+   "heel_mm": 40,
+   "platform_mm": 25,
+   "shaft_size": "EU 38",
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": "true to size",
+   "fit": "Mytheresa: true to size, slightly narrow.",
+   "alteration": "not advised",
+   "alter_note": "Buckled biker shaft cannot be shortened cleanly.",
+   "note": "Mytheresa: heel 4 cm, platform 2.5 cm at EU 38 (sold out). 24S lists heel 3 cm. Shaft not published.",
+   "sources": [
+    "https://www.mytheresa.com/en-us/jimmy-choo-youth-ii-leather-ankle-boots-2379661.html",
+    "https://www.24s.com/en-ca/youth-ii-ankle-boots-jimmy-choo_JCHQ9QMB"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "boots",
+   "b": "Jimmy Choo",
+   "n": "Caly knee boot 65 (suede)",
+   "shaft_cm": null,
+   "heel_mm": 65,
+   "shaft_size": null,
+   "smallest_size": "UK 4 (EU 37), as listed",
+   "half_sizes": false,
+   "sizing_direction": null,
+   "fit": null,
+   "alteration": "hard",
+   "alter_note": "Shaft shortening is specialist work.",
+   "note": "Flannels: 65 mm block heel, knee high; only UK 4 to 7 shown, page may not list every size. Input URL was a Jimmy Choo category page.",
+   "sources": [
+    "https://www.flannels.com/jimmy-choo-womens-caly-kb-65-knee-high-boots-232066"
+   ],
+   "confidence": "low"
+  },
+  {
+   "cat": "boots",
+   "b": "Crockett & Jones",
+   "n": "Rachel Chelsea boot (black wax calf)",
+   "shaft_cm": null,
+   "heel_mm": null,
+   "shaft_size": null,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": null,
+   "fit": null,
+   "alteration": null,
+   "alter_note": null,
+   "note": "No product page for Rachel found within the search cap.",
+   "sources": [],
+   "confidence": "low"
+  },
+  {
+   "cat": "boots",
+   "b": "Frye",
+   "n": "Harness 8R",
+   "shaft_cm": 20.3,
+   "calf_cm": 35.6,
+   "heel_mm": 44,
+   "shaft_size": null,
+   "smallest_size": "5.5",
+   "half_sizes": true,
+   "sizing_direction": "half size down (reviews)",
+   "fit": "Reviews: runs big, loose at heel and ankle.",
+   "alteration": "not advised",
+   "alter_note": "Harness shaft cannot be shortened; insoles help heel slip.",
+   "note": "Frye: shaft 8 in, heel 1.75 in, calf 14 in; size not stated. Sizes 5.5 to 10 in halves plus 11, 12.",
+   "sources": [
+    "https://www.thefryecompany.com/products/harness-8r-womens-black"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "boots",
+   "b": "R.M. Williams",
+   "n": "Comfort Craftsman boot (yearling, rubber sole)",
+   "shaft_cm": null,
+   "heel_mm": null,
+   "shaft_size": null,
+   "smallest_size": "AU/UK 3 (men's sizing, EU 35)",
+   "half_sizes": true,
+   "widths": [
+    "Narrow",
+    "Regular",
+    "Wide"
+   ],
+   "sizing_direction": "men's AU/UK sizing; no women's conversion given",
+   "fit": "Men's sizing; flat heel; widths about 0.64 cm apart.",
+   "alteration": "not advised",
+   "alter_note": "Elastic-sided boot; insoles or heel grips only.",
+   "note": "rmwilliams.com US page (men's): AU/UK 3 to 17 in halves, widths N, R, W (X in chart). Heel described only as flat.",
+   "sources": [
+    "https://www.rmwilliams.com/comfort-craftsman-boot-chestnut-yearling-leather.html?lang=en_US"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "boots",
+   "b": "R.M. Williams",
+   "n": "Adelaide boot (women's Chelsea, rubber sole)",
+   "shaft_cm": null,
+   "heel_mm": null,
+   "shaft_size": null,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": "women's US sizing; between sizes go larger",
+   "fit": "Based on women's US sizing; size up between sizes.",
+   "alteration": "not advised",
+   "alter_note": "Elastic-sided boot; insoles or heel grips only.",
+   "note": "rmwilliams.com.au Adelaide page: no shaft, heel or size list in page text.",
+   "sources": [
+    "https://www.rmwilliams.com.au/adelaide-boot-rubber-sole-black-yearling-leather.html?lang=en_AU"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "boots",
+   "b": "Toteme",
+   "n": "Heeled sock boot (lamb leather, 55 mm)",
+   "shaft_cm": null,
+   "heel_mm": 55,
+   "shaft_size": null,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": null,
+   "fit": "Elasticated, snug at the ankle like a sock.",
+   "alteration": "not advised",
+   "alter_note": "Stretch sock shaft; no practical alteration.",
+   "note": "Harrods (suede heeled boots 55): heel 5.5 cm kitten heel; Moda Operandi: about 55 mm. Both sold out; no shaft figure.",
+   "sources": [
+    "https://www.harrods.com/en-gb/p/toteme-suede-heeled-boots-55-000000000007873626",
+    "https://modaoperandi.com/women/p/toteme/the-heeled-sock-boot/634800"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "boots",
+   "b": "Toteme",
+   "n": "Flat leather knee-high boot (calf, rubber sole)",
+   "shaft_cm": 41,
+   "calf_cm": 40,
+   "heel_mm": 25,
+   "shaft_size": "EU 38",
+   "smallest_size": "EU 35",
+   "half_sizes": true,
+   "sizing_direction": "one size up",
+   "fit": "Mytheresa: fits small, try one size larger.",
+   "alteration": "hard",
+   "alter_note": "Shaft shortening is specialist work; tall shaft may reach behind the knee.",
+   "note": "Mytheresa (P00722836): shaft 41 cm (16 in), shaft width 40 cm (15.5 in) at widest, heel 2.5 cm, platform 1 cm, all at EU 38.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/toteme-leather-knee-high-boots-black-p00722836"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "boots",
+   "b": "Toteme",
+   "n": "Flat leather ankle boot (Bark)",
+   "shaft_cm": null,
+   "heel_mm": 15,
+   "shaft_size": "EU 38",
+   "smallest_size": "EU 35",
+   "half_sizes": false,
+   "sizing_direction": "true to size",
+   "fit": "Mytheresa: true to size.",
+   "alteration": "not advised",
+   "alter_note": "Ankle shaft; insoles only.",
+   "note": "Mytheresa: heel 1.5 cm at EU 38; EU 35 to 42 whole sizes. Shaft not listed.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/toteme-leather-ankle-boots-black-p01230160"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "boots",
+   "b": "Aeyde",
+   "n": "Caspar leather Chelsea boot",
+   "shaft_cm": null,
+   "heel_mm": 45,
+   "shaft_size": null,
+   "smallest_size": "EU 35",
+   "half_sizes": false,
+   "sizing_direction": "true to size",
+   "fit": "Mytheresa: true to size.",
+   "alteration": "not advised",
+   "alter_note": "Elastic-gusset Chelsea; insoles only.",
+   "note": "Moda Operandi: heel about 45 mm. Mytheresa: EU 35 to 42 whole sizes (EU 35 maps to US 4 there).",
+   "sources": [
+    "https://www.modaoperandi.com/women/p/aeyde/caspar/736514",
+    "https://www.mytheresa.com/us/en/women/aeyde-caspar-leather-chelsea-boots-black-p01229936"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "boots",
+   "b": "Santoni",
+   "n": "Fortune suede ankle boot (faux-fur edging)",
+   "shaft_cm": null,
+   "heel_mm": null,
+   "shaft_size": null,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": null,
+   "fit": null,
+   "alteration": "not advised",
+   "alter_note": "Cropped shaft; insoles only.",
+   "note": "Harrods: cropped suede ankle boot, rubber sole, $860; no heel, shaft or size data shown.",
+   "sources": [
+    "https://www.harrods.com/en-do/p/santoni-suede-fortune-ankle-boots-000000000007770551"
+   ],
+   "confidence": "low"
+  },
+  {
+   "cat": "boots",
+   "b": "Gucci",
+   "n": "Horsebit suede knee boot (75 mm block, side zip)",
+   "shaft_cm": 37,
+   "calf_cm": 38,
+   "heel_mm": 75,
+   "shaft_size": "EU 38 (sibling)",
+   "smallest_size": "IT 36",
+   "half_sizes": true,
+   "sizing_direction": "true to size",
+   "fit": "Net-a-Porter: true to size, take normal size.",
+   "alteration": "hard",
+   "alter_note": "Shaft shortening is specialist work; side zip complicates it.",
+   "note": "Net-a-Porter: heel about 75 mm, IT 36 to 41 shown. Shaft and width taken from sibling Mytheresa Gucci Horsebit leather knee boot (85 mm heel): shaft 37 cm, width 38 cm at EU 38; not measured on this exact boot.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/gucci/shoes/knee-high/horsebit-detailed-suede-knee-boots/46376663162962056",
+    "https://www.mytheresa.com/us/en/women/gucci-leather-knee-high-boots-burgundy-p01062960"
+   ],
+   "confidence": "low"
+  },
+  {
+   "cat": "boots",
+   "b": "Aquatalia",
+   "n": "Rhumba 2 weatherproof tall boot (leather, 88mm heel, partial side zip)",
+   "shaft_cm": 41.9,
+   "calf_cm": 35.6,
+   "heel_mm": 88,
+   "shaft_size": "US 9",
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": "true to size; full calves size up",
+   "fit": "Listed true to size; narrow calf.",
+   "alteration": "hard",
+   "alter_note": "Tall narrow shaft; shortening is specialist work and costly.",
+   "note": "Nordstrom Rack: shaft 16.5 in, calf 14 in, heel 3.5 in, measured on size 9.",
+   "sources": [
+    "https://www.nordstromrack.com/s/aquatalia-rhumba-2-weatherproof-boot-women/4996294"
+   ],
+   "confidence": "high"
+  }
+ ]
+}

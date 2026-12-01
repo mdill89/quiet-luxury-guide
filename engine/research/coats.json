@@ -1,0 +1,1709 @@
+{
+ "category": "Coats",
+ "checked_date": "2026-11-30",
+ "brands": [
+  {
+   "brand": "Loro Piana",
+   "line": "Loro Piana women's ready-to-wear",
+   "reference_item": "Francesca Coat, Cashmere Double, Blue Navy (FRW0543_W000)",
+   "item_type": "long single-breasted belted coat",
+   "price_usd": 9250,
+   "price_source": "https://us.loropiana.com/en/woman/coats-and-outerwear/francesca-coat-FRW0543_W000.html",
+   "price_note": "Full retail on us.loropiana.com, re-checked 2026-11-30; also shown at $9,250 on the US coats listing.",
+   "made_in": "Italy",
+   "maker": "Loro Piana (vertically integrated mill; 'Cashmere Double' is a house cloth). Flagged: page names the cloth but not the specific mill site.",
+   "specs": "100% cashmere double cloth; raglan sleeves; double-fabric (unlined) construction; silk-lined pockets; notch lapel; removable belt",
+   "spec_sheet": {
+    "composition": "Shell 100% cashmere (double cloth); pockets lined in silk; no body lining stated",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown micron/grade for this cloth",
+    "mill": "Loro Piana house cloth ('Cashmere Double'); brand is itself a mill (shared-supply-chain rule, flagged)",
+    "weight_spec": "unknown",
+    "made_in": "Italy (brand page)",
+    "construction": "Double-fabric construction, raglan sleeves, silk pocket bags; hand finishing not stated",
+    "disclosure": 3,
+    "sources": [
+     "https://us.loropiana.com/en/woman/coats-and-outerwear/francesca-coat-FRW0543_W000.html",
+     "https://us.loropiana.com/en/woman/coats-and-capes/anthony-coat-FAP6972_A05O.html"
+    ]
+   },
+   "gates_applied": [],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 5,
+     "basis": "spec",
+     "evidence": "100% cashmere double cloth from the brand's own cloth programme, made in Italy. No gate fires; house cloth counts as named mill.",
+     "sources": [
+      "https://us.loropiana.com/en/woman/coats-and-outerwear/francesca-coat-FRW0543_W000.html"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Double-fabric unlined build with raglan sleeves and silk pocket bags. The page does not document hand-closed seams, hand-set collar or handmade buttonholes, so it cannot be scored above good construction with fine trims.",
+     "sources": [
+      "https://us.loropiana.com/en/woman/coats-and-outerwear/francesca-coat-FRW0543_W000.html"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only one owner report found (a partner's older LP coat said never to have pilled). Below the threshold for a score; null rather than inferred from cloth.",
+     "sources": [
+      "https://forum.purseblog.com/threads/celine-cashmere-overcoat-your-thoughts.1064985"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC complaints found, but no review sample of any size exists for LP coats; null.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "PurseForum Celine cashmere overcoat thread"
+    ],
+    "n": 1,
+    "defect_mentions": {
+     "pilling": 0
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "One second-hand report of an old LP coat with no pilling. Same thread warns that pure-cashmere cuffs on another brand's coats looked worn after a couple of years, a fibre-level caveat that would also apply here."
+   },
+   "calibration_check": "Cloth 5 meets the benchmark presumption. Overall quality rests on Cloth and Construction only; Construction 3.5 reflects non-disclosure of hand work, not a defect. Re-checked the LP coat listing and a second coat page for construction copy: none. Result kept.",
+   "red_team": "No made-in ambiguity (Italy on page). LP has been LVMH-owned since 2013; no coat-specific decline reports found. Vestiaire resale of LP cashmere coats spans $419 to $6,300 with no wear-defect pattern visible in titles. Pure cashmere is softer and more abrasion-prone than felted wool at cuffs and pocket edges (fibre property, not a brand defect).",
+   "resale_retention_pct": null,
+   "resale_source": "https://us.vestiairecollective.com/women-clothing/coats/loro-piana/ (prices visible, original retail not shown, so no % computed)",
+   "confidence": "medium",
+   "notes": "Strong materials disclosure, thin construction and wear evidence. Status verified on Cloth + Construction from specs."
+  },
+  {
+   "brand": "Brunello Cucinelli",
+   "line": "Brunello Cucinelli women's ready-to-wear",
+   "reference_item": "Hand-crafted coat in virgin wool and cashmere double cloth with monili (252MD5329893)",
+   "item_type": "long double-breasted peak-lapel coat",
+   "price_usd": 9400,
+   "price_source": "https://shop.brunellocucinelli.com/en-ch/women/ready-to-wear/coats-jackets/handcrafted-coat-252MD5329893C017.html",
+   "price_note": "Converted: US product page (en-us) renders no product, so the Swiss page price CHF 7,900 (VAT-inclusive) was converted at 1.190 USD/CHF, derived from ECB reference rates of 2026-11-30 (EUR/USD 1.0894, EUR/CHF 0.9153; https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml). Ex-Swiss-VAT (8.1%) equivalent is about $8,700. For context, BC wool-blend coats on Mytheresa US list at $7,500-$10,600.",
+   "made_in": "Italy (Solomeo, per brand copy)",
+   "maker": "Brunello Cucinelli (Solomeo); cloth mill not named",
+   "specs": "Shell 90% virgin wool / 10% cashmere double cloth; half-lined in silk-blend crepe; hand-crafted, hand-finished; horn buttons; peak lapel; flap pockets; vent; nickel-free monili",
+   "spec_sheet": {
+    "composition": "Shell 90% virgin wool, 10% cashmere (double cloth); half lining silk-blend crepe (exact % not given)",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown (not named)",
+    "weight_spec": "unknown",
+    "made_in": "Solomeo, Italy (brand copy, general)",
+    "construction": "Described as hand-crafted with hand-finished cloth; double cloth bound by fine threads; half-lined silk-blend crepe; horn buttons; flap pockets; vent",
+    "disclosure": 2,
+    "sources": [
+     "https://shop.brunellocucinelli.com/en-ch/women/ready-to-wear/coats-jackets/handcrafted-coat-252MD5329893C017.html",
+     "https://shop.brunellocucinelli.com/en-eg/women/ready-to-wear/coats-jackets/handcrafted-coat-252MD5329893C017.html"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "90/10 virgin wool-cashmere double cloth, the same headline composition as Max Mara 101801, Toteme and Theory. Mill not named, so the gate caps it at 4.",
+     "sources": [
+      "https://shop.brunellocucinelli.com/en-ch/women/ready-to-wear/coats-jackets/handcrafted-coat-252MD5329893C017.html"
+     ]
+    },
+    "Construction": {
+     "score": 4.5,
+     "basis": "spec",
+     "evidence": "Brand explicitly describes the coat as hand-crafted with hand finishing, half-lined in silk-blend crepe, horn buttons, flap pockets and vent. Not 5 because hand-set sleeves, buttonholes and canvas are not itemised.",
+     "sources": [
+      "https://shop.brunellocucinelli.com/en-ch/women/ready-to-wear/coats-jackets/handcrafted-coat-252MD5329893C017.html"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports for BC women's coats found; one Styleforum thread praises BC outerwear fit and fabric but gives no wear history. Null.",
+     "sources": [
+      "https://www.styleforum.net/threads/redemption-spalla-camicia-was-tale-of-overcoats-yoox-woe.96751/page-2"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Styleforum: three posters positive on finish, one disappointed by over-padded shoulders (styling, not QC); one hearsay comment that BC construction is weaker than its price. Too few for a score.",
+     "sources": [
+      "https://www.styleforum.net/threads/redemption-spalla-camicia-was-tale-of-overcoats-yoox-woe.96751/page-2"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Styleforum overcoats thread"
+    ],
+    "n": 4,
+    "defect_mentions": {
+     "pilling": 0,
+     "shape_loss": 0,
+     "seam_button_failure": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Menswear-oriented, no long-term reports."
+   },
+   "calibration_check": "Triggered: Cloth 4 is below 4.5. Re-checked two BC country pages for this coat; neither names the mill or gives weight, and the composition is a 90/10 blend rather than high cashmere. Evidence holds; kept at 4. BC's advantage shows in Construction (4.5, documented hand work), not cloth.",
+   "red_team": "US product page for this coat is empty (price unpublished in US). Styleforum hearsay that BC construction is not what the price implies; no corroborating teardown. TRR resale of BC coats trades near 19% of stated retail, the lowest retention found in this category, which signals price inflation relative to secondary demand rather than a defect.",
+   "resale_retention_pct": 19,
+   "resale_source": "https://www.therealreal.com/designers/brunello-cucinelli/women/clothing/coats (6 coats with est. retail: $2,100-$2,708 vs $9,995-$14,995, 18-25%, median ~19%)",
+   "confidence": "medium",
+   "notes": "Price converted from CHF; replace with en-us price when the page renders. A 100% cashmere double-cloth BC coat would likely clear the gate on composition but would still lack a named mill."
+  },
+  {
+   "brand": "The Row",
+   "line": "The Row",
+   "reference_item": "Hariet wool and cashmere coat (double-breasted)",
+   "item_type": "long double-breasted oversized coat",
+   "price_usd": 5200,
+   "price_source": "https://www.mytheresa.com/us/en/women/the-row-hariet-wool-and-cashmere-coat-grey-p01076739",
+   "price_note": "Full retail on Mytheresa US (therow.com blocked fetch). Reference changed from first-pass Ciara, whose composition was never published, to Hariet, which has full specs.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "Shell 88% wool / 12% cashmere; lining 100% silk; shoulder pads; six buttons; slit pockets; single vent",
+   "spec_sheet": {
+    "composition": "Shell 88% wool, 12% cashmere; lining 100% silk",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "Italy (Mytheresa)",
+    "construction": "Fully silk-lined, shoulder pad inserts, double-breasted, back vent; canvas and hand work not stated",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/the-row-hariet-wool-and-cashmere-coat-grey-p01076739"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "88/12 wool-cashmere, slightly richer in cashmere than the 90/10 norm; Italian-made, mill unnamed, so capped at 4.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/the-row-hariet-wool-and-cashmere-coat-grey-p01076739"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Full silk lining and shoulder pads indicate a properly built tailored coat; no hand work, canvas or buttonhole detail disclosed.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/the-row-hariet-wool-and-cashmere-coat-grey-p01076739"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports for The Row coats found (PurseForum LP-vs-Row thread failed to load; cashmere overcoat thread had no Row owners). Null.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No review sample. First pass noted a Mytheresa listing for the Cicero coat that contradicted itself on lining, a retailer copy issue rather than product QC.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/the-row-cicero-cashmere-wrap-coat-grey-p01115269"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No retailer reviews on Mytheresa/NAP; forum threads unreachable."
+   },
+   "red_team": "A Substack critique argues The Row's pricing outruns its materials; it is opinion, not teardown evidence. Coats are discounted on Mytheresa (Cicero at 50% off in first pass). Made-in Italy on Hariet; not verified for every style.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Cloth and construction from one retailer spec sheet; status verified but thin."
+  },
+  {
+   "brand": "Gabriela Hearst",
+   "line": "Gabriela Hearst",
+   "reference_item": "Brannick Coat in Dark Navy Cashmere Wool",
+   "item_type": "long tailored coat",
+   "price_usd": 5990,
+   "price_source": "https://gabrielahearst.com/products/brannick-coat-dark-navy-cashmere-wool",
+   "price_note": "Full retail on gabrielahearst.com product page (pre-order), checked 2026-11-30.",
+   "made_in": "Italy",
+   "maker": "Unnamed 'family-owned' Italian mill (brand copy)",
+   "specs": "50% cashmere / 50% wool per details list; description claims recycled cashmere, alpaca, silk and wool (conflicting); lining not stated; made in Italy",
+   "spec_sheet": {
+    "composition": "Shell 50% cashmere, 50% wool (details list); lining not stated",
+    "recycled_share": "Conflicting: description calls the fibres 100% recycled; details list gives no recycled share",
+    "fiber_detail": "unknown",
+    "mill": "Unnamed family-owned Italian mill (solar-powered, in-house wastewater treatment per brand)",
+    "weight_spec": "unknown",
+    "made_in": "Italy (brand page)",
+    "construction": "Only marketing language ('historical tailoring techniques'); sibling Barring coat is 100% silk-lined (proxy)",
+    "disclosure": 2,
+    "sources": [
+     "https://gabrielahearst.com/products/brannick-coat-dark-navy-cashmere-wool",
+     "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/long/barring-oversized-belted-wool-silk-and-cashmere-blend-coat/1647597343198610"
+    ]
+   },
+   "gates_applied": [
+    "Recycled fibre over 30% (brand description says 100% recycled; applied conservatively) -> Cloth max 3.5",
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "High 50% cashmere content would read 4.5 on the anchor, but the brand's own copy says the fibres are recycled and the mill is unnamed, so the recycled gate caps it at 3.5. Most of the GH coat range (Cantwell, Reed, Charles, Julien) is explicitly recycled cashmere.",
+     "sources": [
+      "https://gabrielahearst.com/products/brannick-coat-dark-navy-cashmere-wool",
+      "https://gabrielahearst.com/collections/wool-coats"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "proxy",
+     "evidence": "No construction facts for Brannick beyond Italian make. Proxy: sibling Barring coat uses a 100% silk lining. Scored at good factory construction pending a spec.",
+     "sources": [
+      "https://gabrielahearst.com/products/brannick-coat-dark-navy-cashmere-wool",
+      "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/long/barring-oversized-belted-wool-silk-and-cashmere-blend-coat/1647597343198610"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports found for any GH coat. Null.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No review sample. Product page contradicts itself on fibre content, a disclosure issue noted in red team.",
+     "sources": [
+      "https://gabrielahearst.com/products/brannick-coat-dark-navy-cashmere-wool"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Targeted search returned retail listings only."
+   },
+   "red_team": "Brannick page states 50/50 cashmere-wool in the details but describes 100% recycled cashmere, alpaca, silk and wool in the copy. Recycled cashmere across most of the coat line (shorter fibres). Deep markdowns: Cantwell recycled-cashmere coat at 70% off on NAP in first pass.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Construction is proxy-only, which caps confidence. Status verified by the Step 3 rule but the construction evidence is a sibling coat."
+  },
+  {
+   "brand": "Max Mara",
+   "line": "Max Mara (main line, Icon Coats)",
+   "reference_item": "101801 Icon Coat (Madame), double-breasted wool-cashmere",
+   "item_type": "long double-breasted tailored coat",
+   "price_usd": 4350,
+   "price_source": "https://us.maxmara.com/p-1018014106021-madame-white",
+   "price_note": "Full retail on us.maxmara.com product page, checked 2026-11-30. First pass recorded $4,490 for the camel from the coat listing; the camel/white price split by colour or season is unconfirmed, so the product-page figure is used.",
+   "made_in": "Italy (per Net-a-Porter; us.maxmara.com product page does not state origin)",
+   "maker": "Max Mara, Manifattura di San Maurizio coat plant (Reggio Emilia); cloth mill not named",
+   "specs": "Shell 90% virgin wool / 10% cashmere; lining 98% cupro, 1% metallised fibre, 1% viscose; pick-stitched edges; horn buttons; kimono sleeves; welt pockets; inner belt",
+   "spec_sheet": {
+    "composition": "Shell 90% virgin wool, 10% cashmere; lining 98% cupro, 1% metallised fibre, 1% viscose",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown (no micron or grade). Brand copy also mentions 'beaver wool', which conflicts with the label composition",
+    "mill": "unknown (not named on brand page; first-pass NAP copy describes a multi-step felting/finishing process but names no mill)",
+    "weight_spec": "unknown",
+    "made_in": "Italy per Net-a-Porter; brand page silent",
+    "construction": "Pick-stitched edges, branded cupro lining, horn buttons, kimono sleeves, welt pockets; canvas/fusing and hand-setting not disclosed; The Week factory report: 73 production stages, 4-5 hours of sewing per coat in supervised artisan groups, decorative 'puntino' edge stitch made by a slow machine imitating hand work, ironing and QC between steps, fabric stock kept for repairs",
+    "disclosure": 2,
+    "sources": [
+     "https://us.maxmara.com/p-1018014106021-madame-white",
+     "https://www.net-a-porter.com/en-us/shop/product/max-mara/clothing/long/madame-101801-icon-double-breasted-wool-and-cashmere-blend-coat/665933303132717",
+     "https://theweek.com/uk/89033/max-mara-a-glimpse-inside-the-iconic-brand-s-manufacture"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Dense 90/10 virgin wool-cashmere with a long-documented felted finish; anchor reading is 4.5 but the brand never names the mill, so the mill gate caps it at 4. Brand copy wrongly mentions beaver wool.",
+     "sources": [
+      "https://us.maxmara.com/p-1018014106021-madame-white",
+      "https://www.net-a-porter.com/en-us/shop/product/max-mara/clothing/long/madame-101801-icon-double-breasted-wool-and-cashmere-blend-coat/665933303132717"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Pick-stitched edges, full cupro lining, horn buttons, welt pockets. A factory report documents 73 stages and supervised QC, but the signature edge stitch is machine-made to imitate hand work and no canvas or hand-set elements are described. Strong factory construction, not hand tailoring.",
+     "sources": [
+      "https://us.maxmara.com/p-1018014106021-madame-white",
+      "https://theweek.com/uk/89033/max-mara-a-glimpse-inside-the-iconic-brand-s-manufacture"
+     ]
+    },
+    "Durability": {
+     "score": 4,
+     "basis": "owner_report",
+     "evidence": "Owner posts (mostly sibling Max Mara coats, not 101801 specifically) report coats of 3 to 22 years without pilling or holes; camel Manuela surface texture changes with wear. No defect reports found. Anecdotal sample.",
+     "sources": [
+      "https://forum.purseblog.com/threads/the-beauty-of-max-mara-coats-photos-please.956061/page-35",
+      "https://forum.purseblog.com/threads/the-beauty-of-max-mara-coats-photos-please.956061/page-22",
+      "https://www.mumsnet.com/talk/style_and_beauty/5417319-is-it-mad-to-buy-a-100-wool-coat",
+      "https://www.mumsnet.com/talk/style_and_beauty/5445352-good-quality-wool-coat-that-will-not-bobble-where"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 4,
+     "basis": "owner_report",
+     "evidence": "No seam, button or lining failure in the sample; one owner praises lining work. Deduction: brand copy contradicts the label (beaver wool vs 90/10) and origin is not shown on the brand page. Factory report describes in-line quality checks and retained cloth for repairs.",
+     "sources": [
+      "https://forum.purseblog.com/threads/the-beauty-of-max-mara-coats-photos-please.956061/page-22",
+      "https://us.maxmara.com/p-1018014106021-madame-white",
+      "https://theweek.com/uk/89033/max-mara-a-glimpse-inside-the-iconic-brand-s-manufacture"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "PurseForum Max Mara thread p.22 and p.35",
+     "Mumsnet 100% wool coat thread",
+     "Mumsnet 'wool coat that will not bobble' thread",
+     "GummySearch Reddit aggregate"
+    ],
+    "n": 18,
+    "defect_mentions": {
+     "pilling": 0,
+     "shape_loss": 0,
+     "seam_button_lining_failure": 0,
+     "surface_texture_change": 4
+    },
+    "long_term_positive": 6,
+    "long_term_negative": 0,
+    "notes": "Basis anecdotal (n<20). Mostly Manuela, Teddy and unnamed Max Mara coats; 101801 itself is discussed only for fit. Texture-change posts concern camel-hair Manuela. Added: one owner with a Max Mara coat bought 2004 still looking new; one Reddit comment calling the coats lifetime pieces."
+   },
+   "red_team": "Possible spec downgrade: an earlier factory feature (The Week) describes the 101801 as 80% wool / 20% cashmere with a pure silk lining; the current US page lists 90/10 with a cupro lining, at today's $4,350. Unresolved: a Vestiaire listing of a 1995-2000 101801 describes it as 90/10, so the 80/20 figure may be an article error or a special edition; the silk-to-cupro lining difference is the more credible change. Treat as a lead to verify against older labels. Brand page copy says 'cashmere and beaver wool' while the label reads 90/10; made-in absent from brand page (NAP: Italy). Searches for quality-decline complaints found no defect pattern; Trustpilot hits concern service. Vestiaire shows 1990s 101801s sold in very good condition. 'S Max Mara Paola ($2,990) now out-specs the 101801 on paper.",
+   "resale_retention_pct": 37,
+   "resale_source": "https://www.therealreal.com/designers/max-mara/women/clothing/coats (four main-line wool/camel coats priced $907-$2,525 against est. retail $4,490: 20-56%, median ~37%; mixed models, not 101801-specific). Vintage 101801s sell for $140-$340 on Vestiaire: https://us.vestiairecollective.com/women-clothing/coats/max-mara/grey-wool-101801-max-mara-coat-48794746.shtml",
+   "confidence": "medium",
+   "notes": "Cloth drops 5 -> 4 under the mill gate and Construction 4 -> 3.5 (machine pick stitch confirmed); Durability now owner-report based (anecdotal, n=18, sibling-heavy). Open question: whether the lining moved from silk to cupro (and possibly cashmere share from 20% to 10%); a 1990s resale listing already shows 90/10, so the composition change is doubtful."
+  },
+  {
+   "brand": "Khaite",
+   "line": "Khaite",
+   "reference_item": "Lea Coat in Black (double-face wool wrap coat)",
+   "item_type": "long belted wrap coat",
+   "price_usd": 4200,
+   "price_source": "https://www.khaite.com/products/lea-coat-in-black",
+   "price_note": "Full retail on khaite.com US, checked 2026-11-30. First pass used LuisaViaRoma's $5,370, which is a reseller figure (likely an earlier season or duty-inclusive).",
+   "made_in": "USA (LuisaViaRoma label data); fabric made in Italy (brand page)",
+   "maker": "unknown garment maker; unnamed Italian mill",
+   "specs": "100% wool double face, primarily recycled wool (brand); RWS-certified per LVR; unlined double-face; padded rounded shoulders; trench pockets; sash belt",
+   "spec_sheet": {
+    "composition": "Shell 100% wool double face; unlined (double-face)",
+    "recycled_share": "'Primarily recycled wool' (brand page; exact % not given). LVR copy says RWS-certified wool, which conflicts",
+    "fiber_detail": "unknown",
+    "mill": "unknown (Italian wool per brand)",
+    "weight_spec": "Outerwear-weight, plush (brand copy); no gsm",
+    "made_in": "Garment USA (LVR); fabric Italy (brand)",
+    "construction": "Double-face construction, light shoulder padding, trench-style pockets, belt",
+    "disclosure": 2,
+    "sources": [
+     "https://www.khaite.com/products/lea-coat-in-black",
+     "https://www.luisaviaroma.com/en-us/p/khaite/women/82I-TC1003"
+    ]
+   },
+   "gates_applied": [
+    "Recycled wool over 30% -> Cloth max 3.5",
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Plush 100% wool double face, but primarily recycled wool with no cashmere and no named mill. Recycled gate caps at 3.5; scored 3 on the anchor (good wool, unspecified mill).",
+     "sources": [
+      "https://www.khaite.com/products/lea-coat-in-black"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Unlined double-face build with light shoulder padding, made in the USA. No hand work, seam finish or buttonhole detail disclosed.",
+     "sources": [
+      "https://www.khaite.com/products/lea-coat-in-black",
+      "https://www.luisaviaroma.com/en-us/p/khaite/women/82I-TC1003"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports found. Null.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No review sample.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Search found only retail listings."
+   },
+   "red_team": "Recycled-wool content on a $4,200 coat; LVR's 'RWS-certified' copy conflicts with the brand's 'primarily recycled' copy. Origin varies by style (Lea USA; Conor felted coat listed as Italy on Vestiaire). Reseller prices run above brand retail.",
+   "resale_retention_pct": null,
+   "resale_source": "https://us.vestiairecollective.com/women-clothing/coats/khaite/camel-wool-khaite-coat-72646945.shtml (Conor coat NWT at $2,066; retail not shown, so no %)",
+   "confidence": "medium",
+   "notes": "Biggest change: recycled-wool disclosure found on brand page, which triggers a gate; price corrected to brand US retail."
+  },
+  {
+   "brand": "Jil Sander",
+   "line": "Jil Sander",
+   "reference_item": "Wool coat, Nude (Mytheresa p00710428); current sibling: Oversized wool coat (p01045484)",
+   "item_type": "long single-breasted coat",
+   "price_usd": 2890,
+   "price_source": "https://www.mytheresa.com/us/en/women/jil-sander-wool-coat-beige-p00710428",
+   "price_note": "Last full retail on Mytheresa US (prior season, sold out); jilsander.com not reachable; current oversized coat page shows no price. Price is unstable: NAP US wool-felt coat lists $3,650 full retail (on sale $1,095).",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "Shell 100% wool (melange on current sibling); lining 100% viscose (partial on reference); dropped shoulders; concealed placket; flap pockets",
+   "spec_sheet": {
+    "composition": "Shell 100% wool; lining 100% viscose",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "Italy (Mytheresa, both styles)",
+    "construction": "Partial viscose lining (reference); concealed button front, flap and slit pockets (sibling); no hand work stated",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/jil-sander-wool-coat-beige-p00710428",
+     "https://www.mytheresa.com/us/en/women/jil-sander-oversized-wool-coat-brown-p01045484"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "100% wool, Italian-made, consistent across two styles; no cashmere and no mill named.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/jil-sander-wool-coat-beige-p00710428",
+      "https://www.mytheresa.com/us/en/women/jil-sander-oversized-wool-coat-brown-p01045484"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Viscose lining (partial on reference), concealed placket and flap pockets; no tailoring or hand-finishing detail.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/jil-sander-wool-coat-beige-p00710428",
+      "https://www.mytheresa.com/us/en/women/jil-sander-oversized-wool-coat-brown-p01045484"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports found. Null.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No review sample.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "None found."
+   },
+   "red_team": "Reference price unstable across resellers (Lyst 'original' prices $2,643-$4,540 for the felt coat; NAP $3,650). Coats routinely cleared at 70% off on NAP. No made-in ambiguity found (Italy).",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Single retailer source for specs; price is prior-season."
+  },
+  {
+   "brand": "Burberry",
+   "line": "Burberry",
+   "reference_item": "Wool Cashmere Gosford Tailored Coat",
+   "item_type": "long tailored coat",
+   "price_usd": 3395,
+   "price_source": "https://us.burberry.com/l/womens-coats-jackets/coats/",
+   "price_note": "Full retail on us.burberry.com women's coats listing, re-checked 2026-11-30. Product page not reachable; composition for Gosford itself unpublished in accessible pages.",
+   "made_in": "unknown for Gosford; sibling women's wool-cashmere coat is made in Italy (Harvey Nichols)",
+   "maker": "unknown",
+   "specs": "Gosford composition unknown. Proxy sibling (women's wool cashmere coat, Harvey Nichols): 95% wool / 5% cashmere, buffalo horn buttons, viscose pocketing, made in Italy",
+   "spec_sheet": {
+    "composition": "unknown for Gosford. Sibling women's coat: shell 95% wool, 5% cashmere; pocket lining 100% viscose",
+    "recycled_share": "unknown",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "unknown for Gosford; sibling Italy",
+    "construction": "unknown for Gosford; sibling has buffalo horn buttons, welt pockets",
+    "disclosure": 0,
+    "sources": [
+     "https://us.burberry.com/l/womens-coats-jackets/coats/",
+     "https://www.harveynichols.com/burberry/wool-cashmere-coat-978357-bk01-black-167872"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 3.5,
+     "basis": "proxy",
+     "evidence": "Proxy: Burberry women's wool-cashmere coats run 95/5 wool-cashmere (sibling, Harvey Nichols); low cashmere share, unnamed mill. Gosford's own label unverified.",
+     "sources": [
+      "https://www.harveynichols.com/burberry/wool-cashmere-coat-978357-bk01-black-167872"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "proxy",
+     "evidence": "Proxy only: sibling coat has buffalo horn buttons and is made in Italy; men's equivalent is fully lined in cupro-cotton. No Gosford construction facts.",
+     "sources": [
+      "https://www.harveynichols.com/burberry/wool-cashmere-coat-978357-bk01-black-167872",
+      "https://row.burberry.com/wool-cashmere-tailored-coat-p80582611"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports found. Null.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No review sample.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "None found."
+   },
+   "red_team": "Burberry's accessible tailored-coat pages say only 'Imported' (men's 80582611/80582601) while a women's coat at Harvey Nichols says Italy, so origin varies by style. Undercollar on the men's equivalent contains 20% polyamide. Composition of the US reference coat not published in reachable pages.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Status set to provisional rather than verified because both Cloth and Construction rest on a sibling coat, not the reference item. Needs the Gosford product page or label photo."
+  },
+  {
+   "brand": "Cinzia Rocca",
+   "line": "Cinzia Rocca Icons / Permanent Collection",
+   "reference_item": "Wool and cashmere coat with high stand-up collar (UR3000164D812, page 2109)",
+   "item_type": "long single-breasted coat",
+   "price_usd": 1125,
+   "price_source": "https://www.cinziarocca.com/us/collections/2109-red-wool-and-cashmere-coat-with-high-stand-up-collar.html",
+   "price_note": "cinziarocca.com US price, tax and duties included; currently sold out. Current in-stock pure-wool 'Luxury' line coats run $2,347-$2,481.",
+   "made_in": "Italy",
+   "maker": "Cinzia Rocca (Italy); mill not named",
+   "specs": "Shell 90% virgin wool / 10% cashmere; lining 100% viscose; fully lined; set-in sleeves; hidden three-button closure; 105 cm",
+   "spec_sheet": {
+    "composition": "Shell 90% virgin wool, 10% cashmere; lining 100% viscose",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "Italy (brand page)",
+    "construction": "Fully lined, set-in sleeves, hidden buttons, on-seam pockets; no hand work stated",
+    "disclosure": 2,
+    "sources": [
+     "https://www.cinziarocca.com/us/collections/2109-red-wool-and-cashmere-coat-with-high-stand-up-collar.html",
+     "https://www.cinziarocca.com/us/collections/1725-long-double-breasted-black-coat-in-wool-and-cashmere.html"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "90/10 virgin wool-cashmere, Italian-made; no mill. Variant flag: the 1725 double-breasted 'wool and cashmere' coat, also tagged Permanent Collection, is 70% wool / 20% nylon / 10% cashmere and would gate to max 3. The 90/10 coat is used as the core reference per instruction.",
+     "sources": [
+      "https://www.cinziarocca.com/us/collections/2109-red-wool-and-cashmere-coat-with-high-stand-up-collar.html",
+      "https://www.cinziarocca.com/us/collections/1725-long-double-breasted-black-coat-in-wool-and-cashmere.html"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Fully lined in viscose, set-in sleeves, hidden placket, on-seam pockets, made in Italy. Standard good factory construction.",
+     "sources": [
+      "https://www.cinziarocca.com/us/collections/2109-red-wool-and-cashmere-coat-with-high-stand-up-collar.html"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports found. Null.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No review sample.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "None found."
+   },
+   "red_team": "Nylon content (20%) in at least one 'wool and cashmere' Permanent Collection coat sold under the same naming. Both wool-cashmere references are now sold out; current range shifted to pure wool at roughly double the price.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Score depends heavily on which variant is treated as core."
+  },
+  {
+   "brand": "Toteme",
+   "line": "Toteme",
+   "reference_item": "Signature wool and cashmere coat (doublé)",
+   "item_type": "long open-front cocoon coat",
+   "price_usd": 1490,
+   "price_source": "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/long/signature-wool-blend-coat/45666037505083681",
+   "price_note": "Full retail on Net-a-Porter US ($745 sale shown). toteme.com blocked fetch. Mytheresa EU lists EUR 1,190.",
+   "made_in": "China (Mytheresa label data)",
+   "maker": "unknown",
+   "specs": "Shell 90% wool / 10% cashmere doublé, hand-stitched; lining 53% polyester / 47% viscose; shawl collar; dropped shoulders; patch/slip pockets; heavyweight",
+   "spec_sheet": {
+    "composition": "Shell 90% wool, 10% cashmere; lining 53% polyester, 47% viscose",
+    "recycled_share": "none stated (NAP Sustain tag without detail)",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "described as heavyweight (Selfridges); no gsm",
+    "made_in": "China (Mytheresa); Liberty, NAP and Selfridges omit it",
+    "construction": "Two layers of double-faced cloth hand-stitched; exposed stitching; open front",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/it/en/women/toteme-signature-wool-and-cashmere-coat-black-p00611370",
+     "https://www.selfridges.com/SG/en/cat/toteme-signature-wool-and-cashmere-blend-coat_R03857993/",
+     "https://www.libertylondon.com/us/signature-wool-cashmere-coat-000828672.html"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "90/10 wool-cashmere doublé, heavyweight; mill unnamed (gate max 4). Scored 3.5 against the anchor: good blend, no evidence of a top mill.",
+     "sources": [
+      "https://www.mytheresa.com/it/en/women/toteme-signature-wool-and-cashmere-coat-black-p00611370",
+      "https://www.selfridges.com/SG/en/cat/toteme-signature-wool-and-cashmere-blend-coat_R03857993/"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Doublé layers hand-stitched together (retailer copy), a real labour step; offset by an unstructured cut and a polyester-viscose lining. Made in China.",
+     "sources": [
+      "https://www.mytheresa.com/it/en/women/toteme-signature-wool-and-cashmere-coat-black-p00611370",
+      "https://www.libertylondon.com/us/signature-wool-cashmere-coat-000828672.html"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Who What Wear pieces are in-store try-ons with no ownership history; no owner wear reports found. Null.",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/outerwear/toteme-winter-coat-try-on-2025"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No review sample available.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Who What Wear try-on (not ownership)"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No owner reports found."
+   },
+   "red_team": "Made in China per Mytheresa while NAP, Liberty and Selfridges omit origin. Routinely discounted 40-50% at NAP. Synthetic-blend lining at a $1,490 price.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Made-in China is new vs first pass (was unknown)."
+  },
+  {
+   "brand": "Mackage",
+   "line": "Mackage",
+   "reference_item": "Mai-CN double-face wool wrap coat",
+   "item_type": "long belted wrap coat",
+   "price_usd": 1190,
+   "price_source": "https://www.mackage.com/products/mai-cn",
+   "price_note": "Regular price $1,190 on mackage.com (US storefront), corroborated by Rent the Runway's 'original retail' of $1,190 USD (https://www.renttherunway.com/shop/designers/mackage/mai_wool_wrap_coat). Sale $714 shown.",
+   "made_in": "unknown ('Imported' per Intermix; brand page silent)",
+   "maker": "unknown",
+   "specs": "Shell 100% wool double face; lamb leather trim; unlined; described as handmade; waterfall collar; sash belt. US Intermix variant (MAI-R) is 96% wool / 4% spandex with cow leather.",
+   "spec_sheet": {
+    "composition": "Shell 100% wool; trim 100% lamb leather; unlined",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown; temperature-rated to -5C",
+    "made_in": "unknown (Intermix: 'Imported')",
+    "construction": "Handmade double-face; leather-trimmed pockets and belt loops; unlined",
+    "disclosure": 1,
+    "sources": [
+     "https://www.mackage.com/products/mai-cn",
+     "https://www.intermixonline.com/mackage/mai-wool-wrap-coat/MAI-R.html"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "100% wool double face, no cashmere, no mill; a stretch variant (4% spandex) exists under the same name at another US retailer.",
+     "sources": [
+      "https://www.mackage.com/products/mai-cn",
+      "https://www.intermixonline.com/mackage/mai-wool-wrap-coat/MAI-R.html"
+     ]
+    },
+    "Construction": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Brand describes it as handmade double-face (which steps are hand-done is not specified), with leather welts on pockets and belt loops; unlined.",
+     "sources": [
+      "https://www.mackage.com/products/mai-cn",
+      "https://www.altitude-sports.com/products/mackage-mai-double-face-wool-midi-wrap-coat-womens-llll-mak-mai-cn"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Rent the Runway shows 64 renter reviews (4.5 average, fit tags mostly true to size), but review text with condition remarks was not visible. No owner long-term reports found. Null.",
+     "sources": [
+      "https://www.renttherunway.com/shop/designers/mackage/mai_wool_wrap_coat"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Variant compositions differ across retailers (100% wool vs 96/4 with spandex), a consistency flag, but no QC sample.",
+     "sources": [
+      "https://www.intermixonline.com/mackage/mai-wool-wrap-coat/MAI-R.html"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Rent the Runway (ratings and fit tags only)"
+    ],
+    "n": 64,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Star ratings visible, text not; no defect counts possible. Rental use would be a good stress test if text becomes accessible."
+   },
+   "red_team": "Country of origin undisclosed. Same model name sold in a 96/4 wool-spandex version. Leather trim restricts cleaning to specialists.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "US price now verified ($1,190), first pass had CAD ambiguity."
+  },
+  {
+   "brand": "Weekend Max Mara",
+   "line": "Weekend Max Mara",
+   "reference_item": "Wool and alpaca blend coat (WKDACCENTO), double-breasted midi",
+   "item_type": "double-breasted lapel coat, midi",
+   "price_usd": 1025,
+   "price_source": "https://us.maxmara.com/p-5016066206012-wkdaccento-bordeaux",
+   "price_note": "Full retail on us.maxmara.com, checked 2026-11-30. Reference changed from the first-pass Tropico beaver-cloth coat ($1,285), which is hooded and contains 14% polyamide; Accento is the closest tailored lapel coat in the current Weekend range.",
+   "made_in": "unknown (page lists only the Reggio Emilia distributor)",
+   "maker": "Max Mara S.r.l. (distributor); maker unknown",
+   "specs": "Shell 67% virgin wool, 12% mohair, 12% alpaca, 9% polyamide; lining 50% acetate / 50% viscose; fully lined; lapel collar; welt pockets",
+   "spec_sheet": {
+    "composition": "Shell 67% virgin wool, 12% mohair, 12% alpaca, 9% polyamide; lining 50% acetate, 50% viscose",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "unknown",
+    "construction": "Fully lined; visible buttons; lapel collar; dropped shoulders; welt pockets",
+    "disclosure": 1,
+    "sources": [
+     "https://us.maxmara.com/p-5016066206012-wkdaccento-bordeaux",
+     "https://us.maxmara.com/p-5016056206002-wkdtropico-camel",
+     "https://us.maxmara.com/p-5016016206022-wkdepica-medium-grey"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4",
+    "Polyamide 9% is just under the 10% gate (not fired); sibling Tropico at 14% polyamide would fire max 3"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Wool blend with mohair and alpaca loft plus 9% polyamide; no mill. Range-wide, Weekend coats lean on polyamide (Tropico 14%).",
+     "sources": [
+      "https://us.maxmara.com/p-5016066206012-wkdaccento-bordeaux",
+      "https://us.maxmara.com/p-5016056206002-wkdtropico-camel"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Fully lined in acetate-viscose, welt pockets, standard construction. Sibling Tropico notes pick stitching; Epica uses a cotton body lining with poly-viscose sleeves.",
+     "sources": [
+      "https://us.maxmara.com/p-5016066206012-wkdaccento-bordeaux",
+      "https://us.maxmara.com/p-5016016206022-wkdepica-medium-grey"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports found for Weekend coats. Null.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No review sample.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Weekend Max Mara Trustpilot exists but is service-focused; not mined."
+   },
+   "red_team": "Made-in not shown for the diffusion line; do not assume Italy. Synthetic content common across the Weekend coat range (9-14% polyamide). Brand halo from main line does not transfer to cloth spec.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Reference item changed; first pass had no percentages."
+  },
+  {
+   "brand": "Theory",
+   "line": "Theory",
+   "reference_item": "Belted Coat in Double-Face Wool-Cashmere (P0901416)",
+   "item_type": "long belted coat",
+   "price_usd": 755,
+   "price_source": "https://www.theory.com/women/womens-outerwear/belted-coat-in-double-face-wool-cashmere/P0901416_001.html",
+   "price_note": "Full price on theory.com, re-checked 2026-11-30 (sale $377.50 shown).",
+   "made_in": "China (garment); fabric woven, dyed and finished in Italy",
+   "maker": "Unnamed Italian mill; garment assembled in China",
+   "specs": "Shell 90% wool / 10% cashmere double face incl. certified pre- and post-consumer recycled wool and cashmere (share not stated); unlined; slip pockets; self-tie belt",
+   "spec_sheet": {
+    "composition": "Shell 90% wool, 10% cashmere; unlined",
+    "recycled_share": "Contains recycled wool and cashmere; percentage not disclosed",
+    "fiber_detail": "unknown",
+    "mill": "unknown (Italian)",
+    "weight_spec": "unknown",
+    "made_in": "Garment China; fabric Italy (theory.com, consistent across sibling pages)",
+    "construction": "Unlined double face, seams finished with a 'special technique' for a clean finish",
+    "disclosure": 2,
+    "sources": [
+     "https://www.theory.com/women/womens-outerwear/belted-coat-in-double-face-wool-cashmere/P0901416_001.html",
+     "https://www.theory.com/topcoat-in-double-face-wool-cashmere/N0801416.html"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4",
+    "Recycled share undisclosed: recycled >30% gate not applied for lack of a figure (flagged)"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Italian 90/10 double face, but blended with an undisclosed share of recycled wool and cashmere; mill unnamed.",
+     "sources": [
+      "https://www.theory.com/women/womens-outerwear/belted-coat-in-double-face-wool-cashmere/P0901416_001.html"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Unlined double-face with cleanly finished seams; assembled in China. No hand work documented.",
+     "sources": [
+      "https://www.theory.com/women/womens-outerwear/belted-coat-in-double-face-wool-cashmere/P0901416_001.html"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "theory.com review blocks were empty on three coat pages; no owner reports found. Null.",
+     "sources": [
+      "https://www.theory.com/topcoat-in-double-face-wool-cashmere/N0801416.html"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No review sample.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "theory.com (empty review blocks)"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "One-word Reddit mention only (GummySearch aggregate)."
+   },
+   "red_team": "'Italian fabric' messaging paired with China assembly (disclosed). Recycled fibre share undisclosed. Item is final sale when discounted.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "notes": "Unusually transparent split of fabric vs garment origin."
+  },
+  {
+   "brand": "Harris Wharf London",
+   "line": "Harris Wharf London",
+   "reference_item": "Long Volcano Coat, pressed wool",
+   "item_type": "long double-breasted shawl-collar coat",
+   "price_usd": 1095,
+   "price_source": "https://www.shopbop.com/women-long-volcano-coat-pressed/vp/v=1/1565608506.htm",
+   "price_note": "Shopbop US full price, re-checked 2026-11-30; brand site not checked.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "Shell 100% virgin wool, heavyweight pressed wool; unlined; shawl collar; double-breasted; self-belt; on-seam pockets",
+   "spec_sheet": {
+    "composition": "Shell 100% virgin wool; unlined",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "heavyweight (retailer), no gsm",
+    "made_in": "Italy (Shopbop)",
+    "construction": "Unlined pressed wool, raw/cut edges typical of pressed cloth, on-seam pockets",
+    "disclosure": 2,
+    "sources": [
+     "https://www.shopbop.com/women-long-volcano-coat-pressed/vp/v=1/1565608506.htm"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Heavyweight 100% virgin wool pressed (felted) cloth, Italian-made; dense and fray-resistant by construction; no cashmere, mill unnamed.",
+     "sources": [
+      "https://www.shopbop.com/women-long-volcano-coat-pressed/vp/v=1/1565608506.htm"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Simple unlined pressed-wool construction with on-seam pockets; no tailoring structure.",
+     "sources": [
+      "https://www.shopbop.com/women-long-volcano-coat-pressed/vp/v=1/1565608506.htm"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports found. Null.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Shopbop shows only a 'runs small' fit note. No QC sample.",
+     "sources": [
+      "https://www.shopbop.com/women-long-volcano-coat-pressed/vp/v=1/1565608506.htm"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Shopbop (fit note only)"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "None found."
+   },
+   "red_team": "Searched for quality complaints; found only retail listings. No made-in ambiguity (Italy).",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Single retailer source."
+  },
+  {
+   "brand": "Sézane",
+   "line": "Sézane",
+   "reference_item": "Louis Coat, black",
+   "item_type": "long double-faced wrap coat",
+   "price_usd": 495,
+   "price_source": "https://www.sezane.com/us-en/product/louis-coat/black",
+   "price_note": "Full price on sezane.com US, re-checked 2026-11-30.",
+   "made_in": "European Union (country not given)",
+   "maker": "unknown",
+   "specs": "Double-faced wool, '100% natural' main material, RWS certified; exact % not stated; unlined; topstitched edges; shawl collar; 120 cm",
+   "spec_sheet": {
+    "composition": "Main material '100% natural' wool double face; exact fibre percentages not stated; unlined",
+    "recycled_share": "none stated",
+    "fiber_detail": "RWS-certified wool",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "European Union (no country)",
+    "construction": "Unlined double face, topstitching at front, collar and belt; low armholes",
+    "disclosure": 1,
+    "sources": [
+     "https://www.sezane.com/us-en/product/louis-coat/black"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "All-natural RWS wool double face, but exact blend and mill undisclosed.",
+     "sources": [
+      "https://www.sezane.com/us-en/product/louis-coat/black"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Unlined double face with topstitched edges and raglan/low armholes; standard construction.",
+     "sources": [
+      "https://www.sezane.com/us-en/product/louis-coat/black"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "One Mumsnet owner had worn a Sézane coat only a few times; Thingtesting has two positive outerwear mentions, neither long-term on a wool coat. Null.",
+     "sources": [
+      "https://www.mumsnet.com/talk/style_and_beauty/5445352-good-quality-wool-coat-that-will-not-bobble-where",
+      "https://thingtesting.com/brands/sezane/reviews"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC sample.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Mumsnet",
+     "Thingtesting"
+    ],
+    "n": 3,
+    "defect_mentions": {
+     "pilling": 0
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Below threshold."
+   },
+   "red_team": "Made-in stated only as 'European Union'; exact composition withheld on the product page.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Disclosure is the weakest of the mid-price group."
+  },
+  {
+   "brand": "Aritzia",
+   "line": "Babaton (Aritzia's in-house tailoring label)",
+   "reference_item": "The Slouch coat, virgin wool and cashmere version (102568)",
+   "item_type": "long double-breasted oversized coat",
+   "price_usd": 375,
+   "price_source": "https://www.dealmoon.com/en/product/aritzia-the-slouch-wool-cashmere-coat/8146418",
+   "price_note": "aritzia.com US pages blocked fetch; price taken from Dealmoon's listing of the Aritzia wool-cashmere Slouch (not marked down). A 2025 blog cites $328-$450 across Slouch fabrics. Verify on aritzia.com/us before plotting.",
+   "made_in": "unknown ('Imported'; fabric from Italy)",
+   "maker": "Unknown garment maker; cloth from Italian mill MTR (per brand page)",
+   "specs": "Shell 65% wool / 31% polyamide / 4% cashmere herringbone; body lining 100% cupro; interlining 94% polyester / 6% elastane 'vegan chamois'; dolman sleeves; welt pockets. Variant 104726: 94% virgin wool / 6% nylon melton, mill unnamed.",
+   "spec_sheet": {
+    "composition": "Shell 65% wool, 31% polyamide, 4% cashmere; body lining 100% cupro; interlining 94% polyester, 6% elastane",
+    "recycled_share": "none stated for this version (other Slouch versions use recycled camel hair)",
+    "fiber_detail": "unknown",
+    "mill": "MTR, Italy (brand page)",
+    "weight_spec": "Rated to -20C (brand); no gsm",
+    "made_in": "Not stated; 'Imported', fabric from Italy",
+    "construction": "Fully lined in cupro, wind-blocking interlining, interior and hand welt pockets, dolman sleeves",
+    "disclosure": 2,
+    "sources": [
+     "https://www.aritzia.com/fr/product/manteau-slouch/102568.html",
+     "https://www.aritzia.com/fr/product/manteau-the-slouch/104726.html"
+    ]
+   },
+   "gates_applied": [
+    "Polyamide over 30% (31%) -> Cloth max 2"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 2,
+     "basis": "spec",
+     "evidence": "Sold as wool-cashmere but only 4% cashmere and 31% polyamide; the synthetic gate caps it at 2 even though the mill is named. The 94/6 virgin-wool melton variant would score about 3.5 (mill unnamed).",
+     "sources": [
+      "https://www.aritzia.com/fr/product/manteau-slouch/102568.html",
+      "https://www.aritzia.com/fr/product/manteau-the-slouch/104726.html"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Fully lined in cupro with a wind-blocking interlining and welt pockets; competent factory construction, no hand work.",
+     "sources": [
+      "https://www.aritzia.com/fr/product/manteau-slouch/102568.html"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "One owner-author reports pilling at underarms and bag-strap friction points and a lining that survived a season. Single report; null.",
+     "sources": [
+      "https://ponderworthy.com/aritzia-the-slouch-coat-why-most-people-buy-the-wrong-size-24k9"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Brand page shows about 20 review entries, mostly without text; Slouch is sold in several fabrics under one name, so buyers get very different cloth at similar prices.",
+     "sources": [
+      "https://www.aritzia.com/fr/product/manteau-slouch/102568.html"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "aritzia.com (moderated, mostly no text)",
+     "Ponderworthy owner blog",
+     "GummySearch Reddit aggregate"
+    ],
+    "n": 3,
+    "defect_mentions": {
+     "pilling": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Reddit aggregate shows positive brand mentions (13) without durability content."
+   },
+   "red_team": "'Wool and cashmere' naming on a 31% polyamide / 4% cashmere cloth. Multiple Slouch versions (recycled camel, wool-cashmere, virgin wool) share a name, making 'the Slouch' an inconsistent reference. Country of manufacture not stated.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "New this pass (was unscored). Price needs confirmation from aritzia.com/us."
+  },
+  {
+   "brand": "J.Crew",
+   "line": "J.Crew",
+   "reference_item": "Double-breasted coat in wool-blend melton (CY097)",
+   "item_type": "long double-breasted coat",
+   "price_usd": 498,
+   "price_source": "https://www.jcrew.com/p/womens/categories/clothing/coats-and-jackets/wool-and-wool-blend/double-breasted-coat-in-wool-blend-melton/CY097?display=standard&fit=Classic&color_name=black&colorProductCode=CY097",
+   "price_note": "Full price on jcrew.com, re-checked 2026-11-30.",
+   "made_in": "unknown",
+   "maker": "unknown",
+   "specs": "Composition not published on the reference page. Proxy: J.Crew stadium-cloth coat 80% wool / 20% polyamide (Nordstrom); owners describe Lady Day and Cocoon coats as 80/20 wool blends.",
+   "spec_sheet": {
+    "composition": "unknown for CY097 (page says only 'wool-blend melton'). Sibling proxy: 80% wool, 20% polyamide",
+    "recycled_share": "unknown",
+    "fiber_detail": "unknown",
+    "mill": "unknown (some J.Crew coats say 'Italian' cloth; this one does not)",
+    "weight_spec": "unknown",
+    "made_in": "unknown",
+    "construction": "unknown",
+    "disclosure": 0,
+    "sources": [
+     "https://www.jcrew.com/p/womens/categories/clothing/coats-and-jackets/wool-and-wool-blend/double-breasted-coat-in-wool-blend-melton/CY097?display=standard&fit=Classic&color_name=black&colorProductCode=CY097",
+     "https://www.nordstrom.com/s/j-crew-stadium-cloth-cocoon-coat-regular-petite/4465133",
+     "https://ask.metafilter.com/340540/Who-makes-the-best-womens-wool-coat"
+    ]
+   },
+   "gates_applied": [
+    "Polyamide over 10% (sibling proxy 20%) -> Cloth max 3",
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "provisional",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 2.5,
+     "basis": "proxy",
+     "evidence": "Reference composition is undisclosed; sibling J.Crew wool-blend coats are 80/20 wool-polyamide, which fires the synthetic gate. One owner notes the wool went shiny in places.",
+     "sources": [
+      "https://www.nordstrom.com/s/j-crew-stadium-cloth-cocoon-coat-regular-petite/4465133",
+      "https://ask.metafilter.com/340540/Who-makes-the-best-womens-wool-coat"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "No construction details on the product page; no close-up or teardown found. Null.",
+     "sources": []
+    },
+    "Durability": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Four owner reports on sibling J.Crew wool coats: one Lady Day coat lasted about five winters with a pocket repair and some shine; two owners report good results; one says a J.Crew coat wore out faster than a Uniqlo coat. Anecdotal.",
+     "sources": [
+      "https://ask.metafilter.com/340540/Who-makes-the-best-womens-wool-coat"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "J.Crew sibling pages show 27 and 39 reviews (4.4 and 4.3 averages), but only three texts each were visible, with no defect mentions; too thin to score.",
+     "sources": [
+      "https://www.jcrew.com/m/womens/categories/clothing/coats-and-jackets/topcoat/luciana-coat-in-wool-blend-melton/MQ382?display=standard&fit=Classic&color_name=dark-camel&colorProductCode=CW424",
+      "https://www.jcrew.com/m/womens/categories/clothing/coats-and-jackets/topcoat/savoy-topcoat-in-italian-wool-blend-melton/ME203"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Ask MetaFilter",
+     "jcrew.com (Luciana, Savoy; visible texts only)"
+    ],
+    "n": 10,
+    "defect_mentions": {
+     "pocket_repair": 1,
+     "shine": 1,
+     "itchy": 1,
+     "pilling": 0
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 1,
+    "notes": "Basis anecdotal; sibling models. Reference CY097 has zero reviews."
+   },
+   "red_team": "Composition hidden on the product page. Coats routinely discounted 25-40%. Sibling coats are 20% polyamide.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Provisional: materials and durability evidenced (both via siblings), construction not."
+  },
+  {
+   "brand": "Arket",
+   "line": "Arket",
+   "reference_item": "Wool-Blend Double-Breasted Coat, black (1353512001)",
+   "item_type": "long double-breasted coat",
+   "price_usd": 429,
+   "price_source": "https://www.arket.com/en-ww/product/wool-blend-double-breasted-coat-black-1353512001/",
+   "price_note": "arket.com price shown in USD, re-checked 2026-11-30.",
+   "made_in": "unknown (not on product page)",
+   "maker": "unknown",
+   "specs": "Shell 77% wool / 23% polyamide; lining 100% viscose; regular fit",
+   "spec_sheet": {
+    "composition": "Shell 77% wool, 23% polyamide; lining 100% viscose",
+    "recycled_share": "not stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "unknown",
+    "construction": "Fully lined in viscose; no other detail",
+    "disclosure": 1,
+    "sources": [
+     "https://www.arket.com/en-ww/product/wool-blend-double-breasted-coat-black-1353512001/"
+    ]
+   },
+   "gates_applied": [
+    "Polyamide over 10% (23%) -> Cloth max 3",
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Verified 77/23 wool-polyamide; nearly a quarter synthetic, no mill. Gate caps at 3; scored 2.5 for the synthetic share.",
+     "sources": [
+      "https://www.arket.com/en-ww/product/wool-blend-double-breasted-coat-black-1353512001/"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Fully lined in viscose; no other construction facts. Thin evidence; scored at standard.",
+     "sources": [
+      "https://www.arket.com/en-ww/product/wool-blend-double-breasted-coat-black-1353512001/"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Arket appears in forum threads only as a recommendation, with no owner wear history; Who What Wear coverage is try-on only. First-pass 2.5 was spec-inferred and is withdrawn. Null.",
+     "sources": [
+      "https://www.mumsnet.com/talk/style_and_beauty/5445352-good-quality-wool-coat-that-will-not-bobble-where",
+      "https://www.whowhatwear.com/uk/best-arket-coats"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No customer reviews on the product page.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Mumsnet",
+     "GummySearch"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Mentions are recommendations without ownership."
+   },
+   "red_team": "Made-in not stated on product page. Arket is H&M Group; synthetic content in its core 'wool-blend' coat.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Composition confirmed; Cloth moves 2 -> 2.5 under explicit gate logic."
+  },
+  {
+   "brand": "Mango",
+   "line": "Mango",
+   "reference_item": "Handmade oversized wool coat (37006333)",
+   "item_type": "long double-breasted oversized coat",
+   "price_usd": 249.99,
+   "price_source": "https://shop.mango.com/us/en/p/women/coats/coats/handmade-oversized-wool-coat/37006333/32/00",
+   "price_note": "Full price $249.99 on shop.mango.com/us (sale $179.99), checked 2026-11-30. Sibling colourway 37055845 same price.",
+   "made_in": "unknown",
+   "maker": "unknown",
+   "specs": "Wool fabric with at least 50% recycled wool (UK page for the same product code); exact percentages and lining not rendered; handmade; double-breasted; back vent",
+   "spec_sheet": {
+    "composition": "'Wool fabric'; exact percentages not rendered on US or UK page",
+    "recycled_share": "At least 50% recycled wool (shop.mango.com/gb, same product code)",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "unknown",
+    "construction": "Described as handmade; dropped shoulders; back vent; lining not stated",
+    "disclosure": 0,
+    "sources": [
+     "https://shop.mango.com/gb/en/p/women/coats/handmade-wool-coat/37006333/32/00",
+     "https://shop.mango.com/us/en/p/women/coats/coats/handmade-oversized-wool-coat/37055845/99/00"
+    ]
+   },
+   "gates_applied": [
+    "Recycled wool over 30% (at least 50%) -> Cloth max 3.5",
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Wool cloth with at least half recycled wool; remaining blend unknown, so scored below the 3.5 gate. Many other Mango 'wool' coats are wool-blends with polyester (e.g., Linda: 50% wool, 45% polyester).",
+     "sources": [
+      "https://shop.mango.com/gb/en/p/women/coats/handmade-wool-coat/37006333/32/00",
+      "https://www.johnlewis.com/mango-linda-wool-blend-tailored-coat-black/p111382952"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Labelled handmade by the brand (what is done by hand is not specified), with back vent and dropped shoulders; lining unknown.",
+     "sources": [
+      "https://shop.mango.com/us/en/p/women/coats/coats/handmade-oversized-wool-coat/37055845/99/00"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "One Mumsnet owner reports a Mango coat looking as good as new after about three years; one Reddit mention is positive without wear history. Below threshold; null.",
+     "sources": [
+      "https://www.mumsnet.com/talk/style_and_beauty/5445352-good-quality-wool-coat-that-will-not-bobble-where",
+      "https://gummysearch.com/tools/best-products/wool-coat/"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No reviews on product page.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Mumsnet",
+     "GummySearch Reddit aggregate"
+    ],
+    "n": 2,
+    "defect_mentions": {
+     "pilling": 0
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "Model not specified in the long-term report."
+   },
+   "red_team": "Composition percentages not shown on product pages; recycled content of at least 50%. Mango's range mixes 100%-wool-labelled handmade coats with heavily polyester 'wool-blend' coats at similar prices, so the label 'wool coat' is not a reliable signal.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "New this pass (was unscored)."
+  },
+  {
+   "brand": "Agnona",
+   "line": "Agnona women's ready-to-wear",
+   "reference_item": "Cashmere wrap coat, double-faced (Mytheresa p01217540)",
+   "item_type": "long belted wrap coat",
+   "price_usd": 4785,
+   "price_source": "https://www.mytheresa.com/us/en/women/agnona-cashmere-wrap-coat-grey-p01217540",
+   "price_note": "Original price on Mytheresa US ($3,349 on sale), checked 2026-11-30; agnona.com blocked fetch.",
+   "made_in": "Italy",
+   "maker": "Agnona (founded 1953 as a Piedmont wool mill; independent since 2020 under Stefano and Roberto Aimone). Current in-house weaving not documented.",
+   "specs": "Shell 100% cashmere, double-faced; lining not specified; made in Italy",
+   "spec_sheet": {
+    "composition": "Shell 100% cashmere (double-faced); lining not stated",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown for this cloth. Agnona began as a mill, but a March 2026 profile does not say it still weaves its own cloth",
+    "weight_spec": "unknown",
+    "made_in": "Italy (Mytheresa)",
+    "construction": "Double-faced cashmere; hand-sewing and lining not stated",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/agnona-cashmere-wrap-coat-grey-p01217540",
+     "https://english.aawsat.com/fashion/5247822-italys-agnona-brand-lamb-among-fashion-wolves"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "100% double-faced cashmere made in Italy would read 5 on the anchor; the rubric names Agnona as an in-house example, but no current source confirms Agnona still weaves its own cloth after the 2020 sale from Zegna, so the mill gate caps at 4.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/agnona-cashmere-wrap-coat-grey-p01217540",
+      "https://english.aawsat.com/fashion/5247822-italys-agnona-brand-lamb-among-fashion-wolves"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Only 'double-faced' and Italian make are documented; no lining, hand work or seam detail.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/agnona-cashmere-wrap-coat-grey-p01217540"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports found. Null.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No review sample.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "None found."
+   },
+   "red_team": "Ownership changed in 2020 (Zegna sold to the Aimone family); the brand's mill heritage may no longer describe current cloth sourcing. Lyst shows a YOOX Agnona coat in wool/elastane/polyamide, so not all Agnona coats are pure fibre. Heavy markdowns (30% at Mytheresa, up to 50% on Lyst).",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Added this pass from suggested additions. A product page naming the cloth source would lift Cloth to 5."
+  },
+  {
+   "brand": "'S Max Mara",
+   "line": "'S Max Mara",
+   "reference_item": "Wool and cashmere coat with belt (SMMPAOLA)",
+   "item_type": "long belted wrap coat",
+   "price_usd": 2990,
+   "price_source": "https://us.maxmara.com/p-9016236306004-smmpaola-black",
+   "price_note": "Full retail on us.maxmara.com, checked 2026-11-30. Sibling double wool-cashmere robe coat (Carisma) $3,390, same 70/30 cloth.",
+   "made_in": "unknown (not stated on product page)",
+   "maker": "Max Mara Group; maker unknown",
+   "specs": "Shell 70% virgin wool / 30% cashmere drap, hand-sewn; lining 100% silk; belted",
+   "spec_sheet": {
+    "composition": "Shell 70% virgin wool, 30% cashmere; lining 100% silk",
+    "recycled_share": "none stated",
+    "fiber_detail": "unknown",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "not stated",
+    "construction": "Hand-sewn wool-cashmere drap (brand copy); silk lining (semi-lined with silk sleeves on sibling Carisma); set-in sleeves and welt pockets on sibling",
+    "disclosure": 1,
+    "sources": [
+     "https://us.maxmara.com/p-9016236306004-smmpaola-black",
+     "https://us.maxmara.com/p-9016106306005-smmcarisma-clay"
+    ]
+   },
+   "gates_applied": [
+    "Mill undisclosed -> Cloth max 4"
+   ],
+   "status": "verified",
+   "insufficient_evidence": false,
+   "criteria": {
+    "Cloth": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "70/30 virgin wool-cashmere, three times the cashmere share of the main-line 101801; capped at 4 by the mill gate.",
+     "sources": [
+      "https://us.maxmara.com/p-9016236306004-smmpaola-black",
+      "https://us.maxmara.com/p-9016106306005-smmcarisma-clay"
+     ]
+    },
+    "Construction": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Brand states the double cloth is hand-sewn and lines it in 100% silk; extent of other hand work not itemised.",
+     "sources": [
+      "https://us.maxmara.com/p-9016236306004-smmpaola-black",
+      "https://us.maxmara.com/p-9016106306005-smmcarisma-clay"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "One Reddit mention (GummySearch) of an 'S Max Mara purchase, no wear history. Null.",
+     "sources": [
+      "https://gummysearch.com/tools/best-products/wool-coat/"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No review sample.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "GummySearch Reddit aggregate"
+    ],
+    "n": 1,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Below threshold."
+   },
+   "red_team": "Made-in not stated on the product page (diffusion line; do not assume Italy). Interesting inversion: on published specs this $2,990 coat out-specs the $4,350 main-line 101801 (30% vs 10% cashmere, silk vs cupro lining, stated hand-sewing).",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "notes": "Added this pass from suggested additions. Strong value candidate if made-in Italy is confirmed."
+  }
+ ],
+ "suggested_additions": [
+  {
+   "brand": "Agnona",
+   "why": "Researched this pass and added to brands (status verified, low confidence).",
+   "status": "added"
+  },
+  {
+   "brand": "'S Max Mara",
+   "why": "Researched this pass and added to brands; on paper out-specs main-line 101801 at lower price.",
+   "status": "added"
+  },
+  {
+   "brand": "Quince",
+   "why": "Appears in search results with $300-range wool-cashmere tailored coats; a useful low-price comparator if the matrix wants a DTC anchor. Not researched."
+  }
+ ],
+ "method_notes": "v2 rebuild 2026-11-30. Durability scored only with 3+ owner reports (any model of the brand, flagged); otherwise null. Converted prices use ECB reference rates of 2026-11-30. Status per rubric Step 3, except Burberry set to provisional because both scored criteria rest on a sibling coat."
+}

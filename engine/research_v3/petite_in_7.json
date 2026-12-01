@@ -1,0 +1,428 @@
+[
+ {
+  "cat": "boots",
+  "b": "Hermès",
+  "n": "Jumping boot (knee-high riding boot, calfskin)",
+  "url": null,
+  "price": 3175,
+  "heel_mm": null,
+  "known": {
+   "Heel note": "Low stacked riding heel.",
+   "Shaft height and calf": "Knee-high, fixed calf; regular and wide versions; shorter shaft in Asian stores. Try with your usual socks.",
+   "Alteration": "Some cobblers can stretch calf slightly."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "The Row",
+  "n": "Zipped Boot I (leather or suede)",
+  "url": "https://www.therow.com/en-ap/products/zipped-boot-i-brown",
+  "price": 1490,
+  "heel_mm": null,
+  "known": {
+   "Heel height (mm)": "50",
+   "Shaft height and calf": "Ankle; snug around the ankle and lower calf, front of shin may press at first.",
+   "Fit notes": "Snug ankle, slightly long."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Loro Piana",
+  "n": "Open Walk ankle boot (suede, calfskin-lined)",
+  "url": "https://us.loropiana.com/en/shoes/woman/white-sole/open-walk-ankle-boot-FAE9959_W948.html",
+  "price": 1250,
+  "heel_mm": null,
+  "known": {
+   "Heel note": "Flat.",
+   "Shaft height and calf": "Low ankle; no calf issue."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Khaite",
+  "n": "Marfa ankle boot",
+  "url": "https://www.net-a-porter.com/en-us/shop/product/khaite/marfa-leather-ankle-boots/1647597309753223",
+  "price": 1350,
+  "heel_mm": null,
+  "known": {
+   "Heel height (mm)": "25",
+   "Shaft height and calf": "Ankle, close-fitting.",
+   "Fit notes": "Slim, elegant fit."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Gianvito Rossi",
+  "n": "Sofia 70 ankle boot",
+  "url": "https://www.mytheresa.com/us/en/women/gianvito-rossi-sofia-leather-ankle-boots-black-p01256533",
+  "price": 1395,
+  "heel_mm": null,
+  "known": {
+   "Heel height (mm)": "70",
+   "Shaft height and calf": "Ankle, slim.",
+   "Fit notes": "Narrow, close fit."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Chanel",
+  "n": "Lace-up CC cap-toe combat boot (calfskin or lambskin/calfskin)",
+  "url": null,
+  "price": null,
+  "heel_mm": null,
+  "known": {
+   "Heel mm": "38",
+   "Shaft height and calf": "Ankle, about 5 in shaft.",
+   "Fit notes": "Narrow last reported for Chanel boots generally (anecdotal)."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Saint Laurent",
+  "n": "Jill 75 knee-high boot",
+  "url": "https://www.mytheresa.com/int/en/women/saint-laurent-jill-75-leather-knee-high-boots-black-p01086687",
+  "price": 2350,
+  "heel_mm": null,
+  "known": {
+   "Heel height (mm)": "75",
+   "Shaft height and calf": "16.5 in shaft, 14.5 in widest width at EU 38: a slim-to-average calf.",
+   "Fit notes": "Slim calf."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "R.M. Williams",
+  "n": "Comfort Craftsman boot (yearling, rubber sole)",
+  "url": "https://www.rmwilliams.com/comfort-craftsman-boot-chestnut-yearling-leather.html?lang=en_US",
+  "price": 589,
+  "heel_mm": null,
+  "known": {
+   "Heel height (mm)": "low block heel, about 20 to 25 mm (not stated by brand)",
+   "Shaft height and calf": "Ankle height; the shaft sits close at the ankle so very slim trousers tuck, wide ones go over.",
+   "Fit notes": "Unisex last in men's sizes; women with narrow heels may get heel lift. Try F width first."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Manolo Blahnik",
+  "n": "Calasso 90 leather ankle boot (slouch shaft, block heel)",
+  "url": "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/ankle/calasso-90-leather-ankle-boots/15546005221838538",
+  "price": 1350,
+  "heel_mm": null,
+  "known": {
+   "Heel mm": "90",
+   "Shaft height and calf": "Ankle with a slouchy gathered shaft; calf not an issue.",
+   "Fit notes": "Conflicting: brand true to size, Mytheresa slightly small."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Paraboot",
+  "n": "Avoriaz women's lace-up ankle boot",
+  "url": "https://www.paraboot.com/en/women/boots",
+  "price": 540,
+  "heel_mm": null,
+  "known": {
+   "Heel height (mm)": "low (about 30 mm including sole; not stated)",
+   "Shaft height and calf": "Ankle with padded collar; no calf issue.",
+   "Fit notes": "Narrow-ish size range; women above UK 8.5 cannot buy it."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Brunello Cucinelli",
+  "n": "Monili Chelsea boot (calf or suede, lug rubber sole)",
+  "url": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-chelsea-leather-ankle-boots-black-p01175360",
+  "price": 2400,
+  "heel_mm": null,
+  "known": {
+   "Heel mm": "45",
+   "Shaft height and calf": "Ankle Chelsea.",
+   "Fit notes": "Runs small."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Bottega Veneta",
+  "n": "Lug ankle boot",
+  "url": "https://www.mytheresa.com/us/en/women/bottega-veneta-lug-leather-ankle-boots-black-p00415114",
+  "price": 1450,
+  "heel_mm": null,
+  "known": {
+   "Heel height (mm)": "55",
+   "Shaft height and calf": "Ankle; narrow at the ankle (Mytheresa)."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Tricker's",
+  "n": "Silvia country dealer boot",
+  "url": "https://trickers.com/products/silvia-country-dealer-boot-black",
+  "price": 776,
+  "heel_mm": null,
+  "known": {}
+ },
+ {
+  "cat": "boots",
+  "b": "Jimmy Choo",
+  "n": "Youth II buckled leather biker boot",
+  "url": "https://www.mytheresa.com/en-us/jimmy-choo-youth-ii-leather-ankle-boots-2379661.html",
+  "price": 1075,
+  "heel_mm": null,
+  "known": {
+   "Heel mm": "40",
+   "Shaft height and calf": "Ankle biker."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Crockett & Jones",
+  "n": "Poppy Chelsea boot (617 last)",
+  "url": "https://us.crockettandjones.com/products/poppy-black-calf",
+  "price": 950,
+  "heel_mm": null,
+  "known": {}
+ },
+ {
+  "cat": "boots",
+  "b": "Frye",
+  "n": "Campus 14L",
+  "url": null,
+  "price": 498,
+  "heel_mm": null,
+  "known": {
+   "Heel height (mm)": "44",
+   "Shaft height and calf": "14 in shaft, 15 in calf (size 9); slim calves may find it wide, full calves may need stretching.",
+   "Fit notes": "Runs large; wide shaft."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Toteme",
+  "n": "Heeled sock boot (lamb leather, 55 mm)",
+  "url": null,
+  "price": 920,
+  "heel_mm": null,
+  "known": {
+   "Heel mm": "55",
+   "Shaft height and calf": "Sock-fit ankle; no calf issue."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Aeyde",
+  "n": "Henry leather knee boot (calf, 45 mm)",
+  "url": "https://www.aeyde.com/products/henry-latte-calf",
+  "price": null,
+  "heel_mm": null,
+  "known": {
+   "Heel mm": "45",
+   "Shaft height and calf": "40 cm shaft, 40 cm calf: fits fuller calves than most here."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Gucci",
+  "n": "Horsebit leather knee boot (85 mm)",
+  "url": "https://www.mytheresa.com/us/en/women/gucci-leather-knee-high-boots-burgundy-p01062960",
+  "price": null,
+  "heel_mm": null,
+  "known": {
+   "Heel mm": "85",
+   "Shaft height and calf": "37 cm shaft, 38 cm at widest: average calf."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Celine",
+  "n": "Margaret boot (women's, calf)",
+  "url": "https://www.24s.com/en-ie/margaret-boots-in-calfskin-celine_CELHF8YN",
+  "price": 1079,
+  "heel_mm": null,
+  "known": {
+   "Heel height (mm)": "35"
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Stuart Weitzman",
+  "n": "5050 over-the-knee boot (nappa front, stretch back)",
+  "url": "https://www.shopbop.com/5050-gisele-knee-hight-boot/vp/v=1/1525445820.htm",
+  "price": 895,
+  "heel_mm": null,
+  "known": {
+   "Heel mm": "20",
+   "Shaft height and calf": "48 cm over-the-knee; made for slim to average calves (35 cm at size 6); thin-calf owners praise that it stays up; 15.5 in calves found it snug.",
+   "Fit notes": "Stays up on slim legs."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Christian Louboutin",
+  "n": "Miss Z Botta 80 knee boot",
+  "url": "https://us.christianlouboutin.com/us_en/miss-z-botta-cafe-32504177164.html",
+  "price": 2195,
+  "heel_mm": null,
+  "known": {
+   "Heel mm": "80",
+   "Shaft height and calf": "Knee-high; calf not stated."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Grenson",
+  "n": "Nanette leather hiker boot (black)",
+  "url": "https://coggles.com/p/womens-footwear-boots/grenson-women-s-nanette-leather-hiking-lace-up-boots-black/11719892",
+  "price": 424,
+  "heel_mm": null,
+  "known": {
+   "Shaft height and calf": "Hiker height at the ankle; calf not an issue.",
+   "Fit notes": "Narrow-ish, slightly short."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Paris Texas",
+  "n": "Jane 60 western knee boot",
+  "url": "https://www.net-a-porter.com/en-ch/shop/product/paris-texas/shoes/knee-high/jane-60-leather-knee-boots/46376663162893170",
+  "price": null,
+  "heel_mm": null,
+  "known": {
+   "Heel mm": "60",
+   "Shaft height and calf": "Knee-high western shaft, generous at the top (about 19.6 in)."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Aquatalia",
+  "n": "Ulyssa weatherproof bootie (leather, 1.5 in heel, side zip)",
+  "url": "https://www.nordstrom.com/s/aquatalia-ulyssa-weatherproof-bootie-women/4699226",
+  "price": 495,
+  "heel_mm": null,
+  "known": {
+   "Heel mm": "38",
+   "Shaft height and calf": "Ankle, 5.25 in shaft.",
+   "Fit notes": "True to size per Nordstrom; narrow profile."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Chloé",
+  "n": "Susanna studded ankle boot",
+  "url": "https://www.mytheresa.com/us/en/women/chloe-susanna-studded-leather-ankle-boots-black-p00274101",
+  "price": 1470,
+  "heel_mm": null,
+  "known": {
+   "Heel height (mm)": "40",
+   "Fit notes": "Stretches in width."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Isabel Marant",
+  "n": "Dicker suede ankle boot (55 mm stacked heel)",
+  "url": "https://www.mytheresa.com/us/en/women/isabel-marant-dicker-suede-ankle-boots-brown-p00211167",
+  "price": 690,
+  "heel_mm": null,
+  "known": {
+   "Heel mm": "55",
+   "Shaft height and calf": "Slouchy ankle; no calf issue.",
+   "Fit notes": "True to size."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Roger Vivier",
+  "n": "Viv' Rangers brushed-leather Chelsea boot (strass buckle band)",
+  "url": "https://www.mytheresa.com/en-us/roger-vivier-viv-rangers-brushed-leather-chelsea-boots-1923330.html",
+  "price": 1945,
+  "heel_mm": null,
+  "known": {
+   "Heel mm": "35",
+   "Shaft height and calf": "Ankle Chelsea; calf not an issue.",
+   "Fit notes": "True to size (retailer)."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Tod's",
+  "n": "Gomma leather Chelsea boot (lug sole, Gommino pebbles at heel)",
+  "url": "https://www.net-a-porter.com/en-us/shop/product/tod-s/shoes/ankle/gomma-leather-chelsea-boots/46376663162854937",
+  "price": 1095,
+  "heel_mm": null,
+  "known": {
+   "Heel mm": "45",
+   "Shaft height and calf": "Ankle Chelsea.",
+   "Fit notes": "Runs large (Mytheresa)."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Ferragamo",
+  "n": "Gancini bootie (calf, 60mm stacked block heel)",
+  "url": "https://us.levelshoes.com/salvatore-ferragamo-gancini-booties-black-calf-leather-women-high-heels-5yttor.html",
+  "price": 1350,
+  "heel_mm": null,
+  "known": {
+   "Heel mm": "60",
+   "Shaft height and calf": "Ankle.",
+   "Fit notes": "True to size (retailer)."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Santoni",
+  "n": "Suede low-heel ankle boot with rib-knit shaft (40mm block heel)",
+  "url": "https://www.nordstrom.com/s/womens-suede-low-heel-ankle-boot/8091000",
+  "price": 1200,
+  "heel_mm": null,
+  "known": {
+   "Heel mm": "40",
+   "Shaft height and calf": "Knit sock shaft stretches over any calf."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Prada",
+  "n": "Monolith leather ankle boot with nylon pouch",
+  "url": "https://www.mytheresa.com/us/en/women/prada-monolith-leather-ankle-boots-black-p01218731",
+  "price": 1990,
+  "heel_mm": null,
+  "known": {}
+ },
+ {
+  "cat": "boots",
+  "b": "By Far",
+  "n": "Sofia lamb leather ankle boot (50 mm block)",
+  "url": "https://byfar.com/products/sofia-black-leather",
+  "price": null,
+  "heel_mm": null,
+  "known": {
+   "Heel mm": "50",
+   "Heel note": "Leather-covered block heel: stable."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Larroudé",
+  "n": "Kate knee boot (suede or kidskin, 90 mm stiletto)",
+  "url": "https://www.shopbop.com/kate-boots-larroude/vp/v=1/1561317698.htm",
+  "price": 575,
+  "heel_mm": null,
+  "known": {
+   "Heel mm": "90",
+   "Shaft height and calf": "38 cm shaft; calf 37-43 cm by size, a published calf chart is a plus."
+  }
+ },
+ {
+  "cat": "boots",
+  "b": "Vince",
+  "n": "Cabria lug combat boot (side zip)",
+  "url": null,
+  "price": null,
+  "heel_mm": null,
+  "known": {
+   "Shaft height and calf": "Ankle."
+  }
+ }
+]

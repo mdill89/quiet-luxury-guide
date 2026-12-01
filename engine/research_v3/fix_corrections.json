@@ -1,0 +1,597 @@
+{
+ "prices": [
+  {
+   "cat": "handbags",
+   "b": "Saint Laurent",
+   "piece": "Le 5 à 7 Hobo in smooth calfskin (structured hobo; Soft Hobo variant also sold)",
+   "full_price_usd": 2500,
+   "us_url": "https://www.mytheresa.com/us/en/women/saint-laurent-le-5-a-7-leather-shoulder-bag-black-p00555132",
+   "note": "Mytheresa US lists this item code as 'Le 5 a 7 Mini leather shoulder bag', $2,500 full price, no markdown. The linked product is the Mini, not the Hobo named in the guide; re-check which bag the guide means."
+  },
+  {
+   "cat": "coats",
+   "b": "Gabriela Hearst",
+   "piece": "Reed double-breasted cashmere coat",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Net-a-Porter US page for this item errors (not available in US). Brand page gabrielahearst.com/products/reed-ivory-recycled-cashmere-coat exists (ships within US) but shows no price. No US price found."
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Loro Piana",
+   "piece": "Nevis silk shirt dress (with separate silk slip)",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Not on Mytheresa US: the same item code returns 'Page not found' on the /us/en store (checked 2026-12-01). us.loropiana.com Nevis Dress URL (FAP8234) redirects to the dresses listing, so not sold on the US brand site either."
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Brunello Cucinelli",
+   "piece": "Belted Monili-neck cotton poplin maxi dress",
+   "full_price_usd": 3995,
+   "us_url": "https://www.net-a-porter.com/en-us/shop/product/brunello-cucinelli/clothing/maxi-dresses/belted-embellished-cotton-poplin-maxi-dress/1647597337392689",
+   "note": "NAP US: full price $3,995, marked 60% off to $1,598, final sale; currently unavailable (sold out)."
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Jil Sander",
+   "piece": "Cotton poplin midi dress (partially lined)",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Not on Mytheresa US: the same item code returns 'Page not found' on the /us/en store (checked 2026-12-01). Confirmed in browser. Brand US site not checked."
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Chloé",
+   "piece": "Ribbed-knit wool midi dress (fluted sleeves)",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Old-format link. Same dress (p00782240) is not on Mytheresa US (page not found). No US source found."
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Chloé",
+   "piece": "Long-sleeve silk midi dress with belt (silk lined)",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Not on Mytheresa US: the same item code returns 'Page not found' on the /us/en store (checked 2026-12-01). Confirmed in browser."
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Max Mara",
+   "piece": "Doppia gathered jersey maxi dress",
+   "full_price_usd": 1310,
+   "us_url": "https://www.mytheresa.com/us/en/women/max-mara-doppia-gathered-maxi-dress-black-p01090702",
+   "note": "Mytheresa US: $1,310 crossed out, on sale at $655 (50% off)."
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Emilia Wickstead",
+   "piece": "Harmoni midi dress (wool-blend crêpe, fitted bodice, full skirt)",
+   "full_price_usd": 2205,
+   "us_url": "https://www.mytheresa.com/us/en/women/emilia-wickstead-harmoni-midi-dress-blue-p01149035",
+   "note": "Mytheresa US: $2,205 crossed out, on sale at $1,543."
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Toteme",
+   "piece": "Cotton jersey shirt dress",
+   "full_price_usd": 560,
+   "us_url": "https://www.mytheresa.com/us/en/women/toteme-cotton-jersey-shirt-dress-white-p01192871",
+   "note": "Mytheresa US full price $560, no markdown."
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Toteme",
+   "piece": "Ribbed-knit maxi shirt dress (poplin trim)",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Not on Mytheresa US: the same item code returns 'Page not found' on the /us/en store (checked 2026-12-01)."
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Gabriela Hearst",
+   "piece": "Amor / Ardor ribbed cashmere-silk polo midi dress",
+   "full_price_usd": 1690,
+   "us_url": "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/midi-dresses/ardor-ribbed-cashmere-and-silk-blend-midi-dress/1647597337192128",
+   "note": "NAP US full price $1,690; XS and S sold out, M and L low stock."
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Proenza Schouler",
+   "piece": "Silk-cashmere rib polo midi dress",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Old-format link resolves to item P00632519 (75% silk, 13% cashmere, 8% viscose, 4% nylon; EUR 965, on sale EUR 675 on the EU store). Not on Mytheresa US (page not found)."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Valentino",
+   "piece": "Cady Couture midi wrap dress (snap front, high collar)",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Not on Mytheresa US: the same item code returns 'Page not found' on the /us/en store (checked 2026-12-01)."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Alaïa",
+   "piece": "Long-sleeve knit minidress (wool blend, flared skirt)",
+   "full_price_usd": 3230,
+   "us_url": "https://www.mytheresa.com/us/en/women/alaia-knit-minidress-black-p00495498",
+   "note": "Mytheresa US full price $3,230, no markdown."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Alaïa",
+   "piece": "Knitted square-neck minidress (viscose)",
+   "full_price_usd": 3550,
+   "us_url": "https://www.mytheresa.com/us/en/women/alaia-knitted-minidress-blue-p01047453",
+   "note": "Mytheresa US full price $3,550, no markdown."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Saint Laurent",
+   "piece": "Long-sleeve V-neck jersey gown with slit",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Not on Mytheresa US: the same item code returns 'Page not found' on the /us/en store (checked 2026-12-01). No current US listing found by search."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Erdem",
+   "piece": "Silk gown with sheer long sleeves (black, high neck)",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Not on Mytheresa US: the same item code returns 'Page not found' on the /us/en store (checked 2026-12-01). Not found by search on erdem.com either."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Erdem",
+   "piece": "Chiara printed silk gown (cape sleeves, neck bow)",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Not on Mytheresa US: the same item code returns 'Page not found' on the /us/en store (checked 2026-12-01)."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "The Row",
+   "piece": "Merita silk maxi (semi-sheer long sleeves)",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Not on Mytheresa US: the same item code returns 'Page not found' on the /us/en store (checked 2026-12-01). Confirmed in browser. Not found on other US retailers by search."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "The Row",
+   "piece": "Stefos wool and silk gown (elbow sleeves, silk-lined)",
+   "full_price_usd": null,
+   "us_url": "https://www.net-a-porter.com/en-us/shop/product/the-row/clothing/gowns/stefos-wool-and-silk-blend-crepe-gown/18706561955417830",
+   "note": "Not on Mytheresa US (white and black codes both page not found). NAP US page exists (only US2 left) but no price was readable; full_price_usd unknown."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "The Row",
+   "piece": "Jery silk maxi dress (long sleeves, padded shoulders)",
+   "full_price_usd": 3750,
+   "us_url": "https://www.net-a-porter.com/en-us/shop/product/the-row/clothing/midi-dresses/jery-wool-and-silk-blend-maxi-dress/1647597319851974",
+   "note": "Not on Mytheresa US. NAP US: $3,750 crossed out, 50% off to $1,875; only US2 left. NAP names it a wool and silk-blend dress, not pure silk."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Prada",
+   "piece": "Silk crepe midi with wool-knit sleeves and inner slip",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Not on Mytheresa US: the same item code returns 'Page not found' on the /us/en store (checked 2026-12-01). Confirmed in browser."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Prada",
+   "piece": "Mockneck midi with ruched three-quarter sleeves",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Not on Mytheresa US: the same item code returns 'Page not found' on the /us/en store (checked 2026-12-01)."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Prada",
+   "piece": "Embellished crepe midi dress",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Not on Mytheresa US: the same item code returns 'Page not found' on the /us/en store (checked 2026-12-01)."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Safiyaa",
+   "piece": "Beverley strapless satin-chiffon cape gown (boned)",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Not on Mytheresa US: the same item code returns 'Page not found' on the /us/en store (checked 2026-12-01)."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Elie Saab",
+   "piece": "Caped cady gown (silk-blend, boned)",
+   "full_price_usd": 3800,
+   "us_url": "https://www.mytheresa.com/us/en/women/elie-saab-caped-cady-gown-burgundy-p01061107",
+   "note": "Mytheresa US: $3,800 crossed out, on sale at $3,040 (20% off). Page title was not readable, price line was."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Elie Saab",
+   "piece": "Belted velvet gown (strapless, internal corset)",
+   "full_price_usd": 4790,
+   "us_url": "https://www.mytheresa.com/us/en/women/elie-saab-belted-velvet-gown-black-p01103882",
+   "note": "Mytheresa US: $4,790 crossed out, on sale at $2,874."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Elie Saab",
+   "piece": "Embellished crêpe gown with extra-long draped sleeves",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Not on Mytheresa US: the same item code returns 'Page not found' on the /us/en store (checked 2026-12-01)."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Khaite",
+   "piece": "Catto one-shoulder crepe maxi (internal corset)",
+   "full_price_usd": 3600,
+   "us_url": "https://www.mytheresa.com/us/en/women/khaite-catto-crepe-maxi-dress-black-p01046164",
+   "note": "Mytheresa US: $3,600 crossed out, on sale at $2,160."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Khaite",
+   "piece": "Malik maxi dress (viscose with silk organza hem)",
+   "full_price_usd": 2400,
+   "us_url": "https://www.mytheresa.com/us/en/women/khaite-malik-maxi-dress-black-p01046193",
+   "note": "Mytheresa US full price $2,400, no markdown."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Khaite",
+   "piece": "Roxanne crepe midi (draped turtleneck, belted)",
+   "full_price_usd": 3400,
+   "us_url": "https://www.mytheresa.com/us/en/women/khaite-roxanne-crepe-midi-dress-black-p01183361",
+   "note": "Mytheresa US full price $3,400, no markdown."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Bottega Veneta",
+   "piece": "Gathered crepe-jersey maxi dress (long sleeves, high neck)",
+   "full_price_usd": 3900,
+   "us_url": "https://www.mytheresa.com/us/en/women/bottega-veneta-asymmetric-gathered-maxi-dress-green-p01151694",
+   "note": "Mytheresa US full price $3,900, no markdown. Guide had $2,631 (converted non-US price)."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Bottega Veneta",
+   "piece": "Draped column gown (zipped shoulder)",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Not on Mytheresa US: the same item code returns 'Page not found' on the /us/en store (checked 2026-12-01)."
+  },
+  {
+   "cat": "heels",
+   "b": "Tom Ford",
+   "piece": "Padlock leather pump (pointed toe, ankle strap with padlock and key, 110mm)",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Old-format en-us link (legacy page, item P00550881). The current Mytheresa US URL for P00550881 returns page not found. No current US listing found by search (Level Shoes US lists other Padlock colourways only)."
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "The Row",
+   "piece": "Ava ballet flat",
+   "full_price_usd": 820,
+   "us_url": "https://www.mytheresa.com/us/en/women/the-row-ava-leather-ballet-flats-black-p00409170",
+   "note": "Mytheresa US full price $820, no markdown."
+  },
+  {
+   "cat": "boots",
+   "b": "Saint Laurent",
+   "piece": "Jill 75 knee-high boot",
+   "full_price_usd": 2250,
+   "us_url": "https://www.mytheresa.com/us/en/women/saint-laurent-jill-75-leather-knee-high-boots-black-p01086687",
+   "note": "Mytheresa US full price $2,250 (guide had $2,350), no markdown."
+  },
+  {
+   "cat": "boots",
+   "b": "Manolo Blahnik",
+   "piece": "Calassohi 90 leather knee boot",
+   "full_price_usd": 1445,
+   "us_url": "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/knee-high/calassohi-90-suede-knee-boots/46376663163049888",
+   "note": "NAP US full price $1,445; several sizes sold out. NAP calls it a suede boot; the guide says leather."
+  },
+  {
+   "cat": "boots",
+   "b": "Jimmy Choo",
+   "piece": "Youth II buckled leather biker boot",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Old-format en-us link (legacy page, item P00665968). The current Mytheresa US URL for P00665968 returns no product. us.jimmychoo.com Youth II URL now redirects to a listing; brand shows Biker II instead. No current US full price found."
+  },
+  {
+   "cat": "boots",
+   "b": "Toteme",
+   "piece": "Flat leather knee-high boot (calf, rubber sole)",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Not on Mytheresa US: the same item code returns 'Page not found' on the /us/en store (checked 2026-12-01)."
+  },
+  {
+   "cat": "boots",
+   "b": "Gucci",
+   "piece": "Horsebit suede knee boot (75 mm block, side zip)",
+   "full_price_usd": 2190,
+   "us_url": "https://www.net-a-porter.com/en-us/shop/product/gucci/shoes/knee-high/horsebit-detailed-suede-knee-boots/46376663162962056",
+   "note": "NAP US full price $2,190, no markdown; two sizes sold out."
+  },
+  {
+   "cat": "boots",
+   "b": "Paris Texas",
+   "piece": "Jane 60 western knee boot",
+   "full_price_usd": 1150,
+   "us_url": "https://www.net-a-porter.com/en-us/shop/product/paris-texas/shoes/knee-high/jane-60-leather-knee-boots/46376663162893170",
+   "note": "NAP US: $1,150 crossed out, 30% off to $805; most sizes sold out."
+  },
+  {
+   "cat": "boots",
+   "b": "Roger Vivier",
+   "piece": "Viv' Rangers brushed-leather Chelsea boot (strass buckle band)",
+   "full_price_usd": null,
+   "us_url": null,
+   "note": "Old-format en-us link (legacy page, item P00591167). The current Mytheresa US URL for P00591167 returns page not found. No current US listing found."
+  }
+ ],
+ "facts": [
+  {
+   "cat": "trousers",
+   "b": "Theory",
+   "piece": "Treeca Pant in Good Wool",
+   "field": "price",
+   "value": 215,
+   "source": "https://www.theory.com/treeca-pant-in-good-wool/N0201217.html",
+   "note": "theory.com: $215 crossed out, Cyber Monday sale $87.75. The guide links a different variant: Nordstrom 'Treeca 2 Crop Suit Pants' (Nordstrom exclusive), $275 full price, 96% wool 4% elastane, unlined. Pick one variant and align URL, price and composition."
+  },
+  {
+   "cat": "trousers",
+   "b": "Theory",
+   "piece": "Treeca Pant in Good Wool",
+   "field": "composition",
+   "value": "94% wool, 6% elastane",
+   "source": "https://www.theory.com/treeca-pant-in-good-wool/N0201217.html",
+   "note": "Nordstrom Treeca 2 Crop variant lists 96% wool, 4% elastane."
+  },
+  {
+   "cat": "trousers",
+   "b": "Theory",
+   "piece": "Treeca Pant in Good Wool",
+   "field": "lin",
+   "value": "unlined",
+   "source": "https://www.nordstrom.com/s/theory-treeca-2-good-wool-crop-suit-pants-nordstrom-exclusive/4731435",
+   "note": "Nordstrom states 'Unlined'. theory.com page does not mention lining."
+  },
+  {
+   "cat": "trousers",
+   "b": "Theory",
+   "piece": "Treeca Pant in Good Wool",
+   "field": "made",
+   "value": "Morocco (garment); fabric made in Turkey",
+   "source": "https://www.theory.com/treeca-pant-in-good-wool/N0201217.html",
+   "note": "theory.com: 'Finished Garment Manufacturing: Morocco', 'Fabric Production: Turkey'. Nordstrom says only 'Imported'."
+  },
+  {
+   "cat": "trousers",
+   "b": "Max Mara",
+   "piece": "Catullo wide-leg cuffed trousers, 100% virgin wool",
+   "field": "price",
+   "value": null,
+   "source": "https://www.selfridges.com/US/en/product/max-mara-catullo-wide-leg-high-rise-virgin-wool-trousers_R03966063/",
+   "note": "Selfridges US: out of stock, no price, copy says it is from AW22. us.maxmara.com search for 'catullo' returns no results. Mytheresa US sells unnamed Max Mara 'Virgin wool wide-leg pants' ($825 brown p01217130; $1,020 burgundy p01219440) but none can be confirmed as Catullo. No current US price or URL: consider replacing the headline piece."
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "The Row",
+   "piece": "Ava ballet flat",
+   "field": "price",
+   "value": 820,
+   "source": "https://www.mytheresa.com/us/en/women/the-row-ava-leather-ballet-flats-black-p00409170",
+   "note": "Mytheresa US full price $820, no markdown. Confirms the ~$820 figure."
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Toteme",
+   "piece": "Cotton jersey shirt dress",
+   "field": "price",
+   "value": 560,
+   "source": "https://www.mytheresa.com/us/en/women/toteme-cotton-jersey-shirt-dress-white-p01192871",
+   "note": "Mytheresa US full price $560 (guide had $468, a converted non-US price)."
+  }
+ ],
+ "linings": [
+  {
+   "cat": "coats",
+   "b": "Loro Piana",
+   "piece": "Scotty Coat, Baby Cashmere",
+   "lin": "unlined",
+   "evidence": "lin was 'leather'. Piece g 'Lining': 'Unlined.'; Weight: 'unlined by design'; plain: 'It is unlined'. Leather is only the plonge trim."
+  },
+  {
+   "cat": "coats",
+   "b": "Prada",
+   "piece": "Single-breasted double cashmere and wool coat (P642TE)",
+   "lin": "unlined",
+   "evidence": "lin was 'leather'. cons 'Unlined double cloth'; g 'Lining': 'Unlined'; Caveat 'unlined'. Leather is only on the buttons."
+  },
+  {
+   "cat": "coats",
+   "b": "Mackage",
+   "piece": "Mai double-face wool wrap coat (MAI-CN)",
+   "lin": "unlined",
+   "evidence": "lin was 'leather'. g 'Lining': 'Unlined.'; plain 'It is unlined'. Leather is only trim."
+  },
+  {
+   "cat": "boots",
+   "b": "Chanel",
+   "piece": "Lace-up CC cap-toe combat boot",
+   "lin": null,
+   "evidence": "lin was 'rubber' (a sole material, duplicating sole). No lining evidence in the piece (cons 'unknown')."
+  },
+  {
+   "cat": "boots",
+   "b": "Tricker's",
+   "piece": "Silvia country dealer boot",
+   "lin": null,
+   "evidence": "lin was 'rubber' (sole material). Plain says 'the lining is not stated'."
+  },
+  {
+   "cat": "boots",
+   "b": "R.M. Williams",
+   "piece": "Comfort Craftsman boot",
+   "lin": null,
+   "evidence": "lin was 'rubber' (sole material). Piece text gives no lining material."
+  },
+  {
+   "cat": "boots",
+   "b": "Vince",
+   "piece": "Cabria lug combat boot",
+   "lin": null,
+   "evidence": "lin was 'rubber' (sole material). Piece text gives no lining (cons 'undisclosed')."
+  },
+  {
+   "cat": "loafers",
+   "b": "Church's",
+   "piece": "Pembrey W loafer",
+   "lin": "unlined",
+   "evidence": "lin was 'leather'. g 'Cushioning': 'unlined upper'; plain watch: 'the upper is unlined'."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Saint Laurent",
+   "piece": "Long-sleeve silk-blend midi dress (oversized shoulder)",
+   "lin": "unlined",
+   "evidence": "lin was 'synthetic'. g 'Undergarments': 'unlined body may need a slip'; plain: 'the body is unlined'."
+  },
+  {
+   "cat": "trousers",
+   "b": "Theory",
+   "piece": "Treeca Pant in Good Wool",
+   "lin": "unlined",
+   "evidence": "lin was 'fabric' while piece said 'lining not stated'. Nordstrom (the linked page) states 'Unlined'."
+  },
+  {
+   "cat": "trousers",
+   "b": "The Frankie Shop",
+   "piece": "Gelso pleated wide-leg trousers",
+   "lin": "unlined",
+   "evidence": "lin was 'synthetic'. g 'Lining': 'Pocketing only'; the polyester is pocket lining, not a body lining."
+  },
+  {
+   "cat": "denim",
+   "b": "The Row",
+   "piece": "Carlyl Jean",
+   "lin": "unlined",
+   "evidence": "lin was 'synthetic'. Only the pocketing is poly-cotton (mat 'pocket lining 65% polyester / 35% cotton'); jeans have no body lining."
+  },
+  {
+   "cat": "trousers",
+   "b": "Ralph Lauren Collection",
+   "piece": "Dean Wool Gabardine Pant",
+   "lin": "silk (fabric)",
+   "evidence": "lin was 'synthetic'. mat: 'lining 91% silk, 9% elastane (full silk-satin lining)'; mostly silk, so 'fabric', not synthetic."
+  },
+  {
+   "cat": "ballet_flats",
+   "b": "Repetto",
+   "piece": "Cendrillon ballerina",
+   "lin": "cotton (fabric)",
+   "evidence": "lin was 'leather'. Plain watch says 'a cotton lining'. Lining material is not in mat/cons; check against Repetto's page before publishing."
+  },
+  {
+   "cat": "boots",
+   "b": "Roger Vivier",
+   "piece": "Viv' Rangers brushed-leather Chelsea boot",
+   "lin": "leather and fabric (part fabric)",
+   "evidence": "lin was 'leather'. Plain watch: 'the lining is part fabric'. Also: sole is 'leather' but the plain summary says 'a rubber sole'; one of the two is wrong."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Valentino",
+   "piece": "Cady Couture silk sheath gown",
+   "lin": null,
+   "evidence": "lin was 'fabric'. Plain: 'construction and lining are not published'."
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "The Row",
+   "piece": "Merita silk maxi",
+   "lin": null,
+   "evidence": "lin was 'fabric' with no lining evidence in mat, g or plain (mat '100% silk' only)."
+  },
+  {
+   "cat": "coats",
+   "b": "Saint Laurent",
+   "piece": "Double-breasted cashmere and wool long coat",
+   "lin": null,
+   "evidence": "lin was 'fabric'. mat: 'body lining not stated'; the silk is pocket lining only."
+  },
+  {
+   "cat": "coats",
+   "b": "Gabriela Hearst",
+   "piece": "Brannick Coat",
+   "lin": null,
+   "evidence": "lin was 'fabric'. g 'Lining': 'Not stated.'"
+  },
+  {
+   "cat": "trousers",
+   "b": "ME+EM",
+   "piece": "Wide Tux Man Pant",
+   "lin": null,
+   "evidence": "lin was 'fabric' with no lining evidence; plain says the 'Icon Pant' is lined (another piece) and warns of recycled-polyester linings across the range."
+  },
+  {
+   "cat": "boots",
+   "b": "By Far",
+   "piece": "Sofia lamb leather ankle boot",
+   "lin": null,
+   "evidence": "lin was 'leather'. Plain: 'the lining and sole are not disclosed'."
+  },
+  {
+   "cat": "heels",
+   "b": "Malone Souliers",
+   "piece": "Maureen 85 calf pump",
+   "lin": null,
+   "evidence": "lin was 'leather'. mat: 'lining, insole and sole not stated'."
+  },
+  {
+   "cat": "heels",
+   "b": "Chanel",
+   "piece": "Two-tone cap-toe slingback",
+   "lin": null,
+   "evidence": "lin was 'leather'. mat: 'upper, lining and sole not itemized'."
+  },
+  {
+   "cat": "heels",
+   "b": "Ferragamo",
+   "piece": "Vara 70 bow pump",
+   "lin": null,
+   "evidence": "lin was 'leather'. mat: 'lining and insole not itemized'."
+  },
+  {
+   "cat": "handbags_under",
+   "b": "Tod's",
+   "piece": "T Timeless Medium tote",
+   "lin": null,
+   "evidence": "lin was 'leather' with no lining evidence; mat 'Grained calf leather' only. The suede lining in plain belongs to the Di Bag Folio, another bag."
+  },
+  {
+   "cat": "handbags_under",
+   "b": "DeMellier",
+   "piece": "The Montreal in smooth calf",
+   "lin": null,
+   "evidence": "lin was 'fabric' with no lining evidence in mat, cons or plain."
+  }
+ ]
+}

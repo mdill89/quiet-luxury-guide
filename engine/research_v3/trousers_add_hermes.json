@@ -1,0 +1,225 @@
+{
+ "category": "trousers",
+ "checked_date": "2026-12-01",
+ "brands": [
+  {
+   "brand": "Hermès",
+   "pieces": [
+    {
+     "name": "Pants in end-on-end wool canvas (H6E0430DD)",
+     "why_core": "Plain 100% wool tailored pant from the current women's line (SS26 code, still indexed on hermes.com in several countries). Hermès women's trousers are seasonal: the named permanent styles on hermes.com (Palerme, Saint Germain) carry men's-style codes and a resale listing confirms Saint Germain as menswear, so they were excluded.",
+     "price_usd": null,
+     "price_source": "hermes.com product pages returned an access error to fetches on 2026-12-01 (not bypassed); Hermès ready-to-wear is sold only in Hermès stores and on hermes.com, so no US retailer lists it. No current US price found in press or resale.",
+     "spec_sheet": {
+      "composition": "100% wool, end-on-end canvas (hermes.com product title)",
+      "mill": "not named",
+      "made_in": "not found",
+      "construction": "not available",
+      "disclosure": 1,
+      "sources": [
+       "https://www.hermes.com/uk/en/product/pants-H6E0430DD9B40/",
+       "https://www.hermes.com/ca/en/product/pants-H6E0430DD9B36/"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec (brand title only)",
+       "evidence": "100% wool end-on-end canvas per product title; weight and mill not published.",
+       "sources": [
+        "https://www.hermes.com/uk/en/product/pants-H6E0430DD9B40/"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "REQUIRED criterion, no evidence: product page and images could not be read; no try-on or owner fit report found.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "One brand-level PurseForum poster calls Hermès tailored pants and jackets practical, quiet workhorses if they suit your build; not style-specific."
+     },
+     "guidance": {
+      "fit_notes": "No piece-specific fit data. Brand-level owner reports (PurseForum, n about 4): Hermès ready-to-wear sizing is inconsistent between seasons (one owner wears a 36 in one leather coat and a 42 in another); one owner found a piece about two sizes large; one sized down one on a coat. Try on in a boutique.",
+      "care": null,
+      "weight_or_warmth": "Wool canvas, likely three-season (weight not published).",
+      "lining": null,
+      "alteration": "Brand-level owner reports (PurseForum, about 4 posters): Hermès charges for alterations, results are inconsistent, and some designs cannot be shortened; one paid about EUR 300 per dress for sleeve or hem work in Paris. Ask the boutique before buying.",
+      "repair": "Hermès lists a maintenance and repair service on hermes.com (scope for ready-to-wear not confirmed; carried from the Hermès cashmere file, checked 2026-12-01).",
+      "where_to_try": "Hermès boutiques only (store locator on hermes.com); Hermès does not sell ready-to-wear through Bergdorf, Saks, Neiman or Nordstrom.",
+      "returns": "hermes.com: free returns within 30 days (carried from the Hermès cashmere file, checked 2026-12-01; not re-read here because hermes.com blocked fetches).",
+      "caveat": "Seasonal style: if it fits, buy it, as the same cut may not return. Fit and price could not be checked online."
+     },
+     "sources": [
+      "https://www.hermes.com/uk/en/product/pants-H6E0430DD9B40/",
+      "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-463"
+     ],
+     "evidenced_weight_pct": 30,
+     "quality_score_0_5": 3.5,
+     "evidence_flag": "spec only; cut and drape missing",
+     "rankable": false
+    },
+    {
+     "name": "High-waisted wide pants in double wool and silk satin (H6H0447D5)",
+     "why_core": "The current FW26 dress trouser: high waist, wide leg, in a wool-silk double satin, the house's dressier tailored option.",
+     "price_usd": null,
+     "price_source": "hermes.com product pages returned an access error to fetches on 2026-12-01 (not bypassed); Hermès ready-to-wear is sold only in Hermès stores and on hermes.com, so no US retailer lists it. No current US price found in press or resale.",
+     "spec_sheet": {
+      "composition": "60% wool, 40% silk double satin (hermes.com product title)",
+      "mill": "not named",
+      "made_in": "not found",
+      "construction": "high waist, wide leg (title); details not available",
+      "disclosure": 1,
+      "sources": [
+       "https://www.hermes.com/uk/en/product/high-waisted-wide-pants-H6H0447D50236/"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec (brand title only)",
+       "evidence": "60/40 wool-silk double satin per product title; luxurious fibre mix but weight and mill unknown, and a 40% silk satin face can shine and mark with wear.",
+       "sources": [
+        "https://www.hermes.com/uk/en/product/high-waisted-wide-pants-H6H0447D50236/"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "REQUIRED criterion, no evidence found.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "New FW26 style; no owner reports."
+     },
+     "guidance": {
+      "fit_notes": "No piece-specific fit data. Brand-level owner reports (PurseForum, n about 4): Hermès ready-to-wear sizing is inconsistent between seasons (one owner wears a 36 in one leather coat and a 42 in another); one owner found a piece about two sizes large; one sized down one on a coat. Try on in a boutique.",
+      "care": null,
+      "weight_or_warmth": "Double wool-silk satin; dressy, mid-weight (not published).",
+      "lining": null,
+      "alteration": "Brand-level owner reports (PurseForum, about 4 posters): Hermès charges for alterations, results are inconsistent, and some designs cannot be shortened; one paid about EUR 300 per dress for sleeve or hem work in Paris. Ask the boutique before buying.",
+      "repair": "Hermès lists a maintenance and repair service on hermes.com (scope for ready-to-wear not confirmed; carried from the Hermès cashmere file, checked 2026-12-01).",
+      "where_to_try": "Hermès boutiques only (store locator on hermes.com); Hermès does not sell ready-to-wear through Bergdorf, Saks, Neiman or Nordstrom.",
+      "returns": "hermes.com: free returns within 30 days (carried from the Hermès cashmere file, checked 2026-12-01; not re-read here because hermes.com blocked fetches).",
+      "caveat": "A satin-faced dress trouser: beautiful for evening, but silk-rich faces show wear at seat and knees.",
+      "length_and_rise": "High waist, wide leg (title); inseam not found."
+     },
+     "sources": [
+      "https://www.hermes.com/uk/en/product/high-waisted-wide-pants-H6H0447D50236/"
+     ],
+     "evidenced_weight_pct": 30,
+     "quality_score_0_5": 3.5,
+     "evidence_flag": "spec only; cut and drape missing",
+     "rankable": false
+    }
+   ],
+   "brand_quality_score_0_5": 3.5,
+   "piece_spread": 0.0,
+   "pieces_in_mean": 2,
+   "brand_quality_note": "Not enough evidence to score: Hermès women's trousers are seasonal, sold only in Hermès stores, and no editor, retailer or owner evidence on any named style was found; only fibre content is known. One brand-level owner calls Hermès tailored pants quiet workhorses if they fit your build.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": "No Hermès trouser listing with a verifiable retail price found; Vestiaire US shows 771 Hermès women's trousers (first 60: most $1,200 to $3,900 asking, a few vintage under $700) without retail. TRR blocked fetches.",
+    "resale_score": null,
+    "demand_score": null,
+    "insider_score": null,
+    "fullprice_score": 8,
+    "staying_power": 3,
+    "since_year": null,
+    "taste_score": 9,
+    "tackiness_penalty": 0,
+    "evidence": {
+     "resale": {
+      "note": "No market data with retail; null and dropped.",
+      "sources": [
+       "https://us.vestiairecollective.com/women-clothing/trousers/hermes/"
+      ]
+     },
+     "demand": {
+      "note": "Measured separately (category desirability file): in 0 of 9 dated trouser lists.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Measured separately.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Own stores and site only; no third-party sale channel; not on The Outnet (carried from the Hermès cashmere file); sample sales mentioned by a PurseForum poster. Holiday period.",
+      "sources": [
+       "/home/claude/w/research_v3/cashmere_knit_v3_hermes.json",
+       "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-463"
+      ]
+     },
+     "staying_power": {
+      "note": "Women's trousers carry seasonal codes (SS26, FW26); no permanent women's trouser identified.",
+      "sources": [
+       "https://www.hermes.com/uk/en/product/pants-H6E0430DD9B40/",
+       "https://www.hermes.com/uk/en/product/high-waisted-wide-pants-H6H0447D50236/"
+      ]
+     },
+     "taste": {
+      "note": "Plain tailored trousers; no branding mentioned in titles (images not checked).",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "notes": "hermes.com and TRR blocked fetches; nothing bypassed."
+   },
+   "red_team": "Price unknown; no permanent women's trouser (the permanent Palerme and Saint Germain appear to be menswear). Owners report inconsistent Hermès sizing across seasons and paid, sometimes refused, alterations. Silk-rich satin face on piece 2 is a wear risk.",
+   "positive_evidence": [
+    "Pure wool and wool-silk cloths",
+    "One owner endorses Hermès tailored pants as practical workhorses"
+   ],
+   "confidence": "low",
+   "status": "not_enough_evidence"
+  }
+ ]
+}

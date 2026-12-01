@@ -1,0 +1,906 @@
+{
+ "checked": "2026-12-01",
+ "items": [
+  {
+   "cat": "trousers",
+   "b": "The Row",
+   "n": "Dender pant, wool gabardine wide leg",
+   "smallest_size": "US 0 (Mytheresa)",
+   "petite_option": null,
+   "model": "model 178 cm wears US 2 (Mytheresa)",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide",
+   "hem": null,
+   "alteration": "moderate",
+   "alter_note": "Shorten wide leg several inches; hem silk lining with shell.",
+   "sources": [
+    "https://www.modaoperandi.com/women/p/the-row/dender-pant/707617",
+    "https://www.mytheresa.com/us/en/women/the-row-dender-wool-wide-leg-pants-blue-p01149350"
+   ],
+   "confidence": "medium",
+   "note": "Mytheresa: fits large, try one size smaller; floor-skimming break, non-stretch. No inseam published anywhere checked; FWRD failed to load.",
+   "rise_note": "high rise (Mytheresa); just below natural waist (Moda)"
+  },
+  {
+   "cat": "trousers",
+   "b": "Loro Piana",
+   "n": "Becker Pants, virgin wool-silk barathea",
+   "smallest_size": "IT 36 (brand page, range 36 to 52)",
+   "petite_option": null,
+   "model": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": "finished",
+   "alteration": "easy",
+   "alter_note": "Plain straight hem; shorten to shoe height.",
+   "sources": [
+    "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html"
+   ],
+   "confidence": "medium",
+   "note": "Brand page: straight hem, regular fit; no inseam or model. Copy also says slim silhouette.",
+   "rise_note": "mid-rise (brand)"
+  },
+  {
+   "cat": "trousers",
+   "b": "Max Mara",
+   "n": "Catullo wide-leg cuffed trousers, 100% virgin wool",
+   "smallest_size": null,
+   "petite_option": null,
+   "model": "model 180 cm (5'11\") wears UK 8 (Selfridges)",
+   "inseam_in": [
+    34.5
+   ],
+   "rise_in": 13,
+   "leg": "wide",
+   "hem": "finished (turned-up cuffs)",
+   "alteration": "moderate",
+   "alter_note": "Cut about 8 in and re-make the turn-up cuff.",
+   "sources": [
+    "https://www.selfridges.com/US/en/cat/max-mara-catullo-wide-leg-high-rise-virgin-wool-trousers_R03966063/"
+   ],
+   "confidence": "high",
+   "note": "Selfridges: inside leg 88 cm, rise 33 cm, leg opening 76.5 cm at UK 8; true to size. Smallest size not shown.",
+   "measured_on": "UK 8"
+  },
+  {
+   "cat": "trousers",
+   "b": "Joseph",
+   "n": "Morissey Tailoring Wool Stretch Trousers",
+   "smallest_size": null,
+   "petite_option": null,
+   "model": "model 180 cm wears 36 (Selfridges); brand model wears FR 36/S",
+   "inseam_in": [
+    34
+   ],
+   "rise_in": 10.5,
+   "leg": "wide",
+   "hem": "finished",
+   "alteration": "moderate",
+   "alter_note": "Take up about 7 to 8 in; wide hem, lining-free.",
+   "sources": [
+    "https://www.selfridges.com/IE/en/cat/joseph-morrissey-relaxed-fit-high-rise-straight-stretch-wool-trousers_R03900894/",
+    "https://www.joseph-fashion.com/en/tailoring-wool-stretch-morissey-trousers-jp001469_1265.html"
+   ],
+   "confidence": "medium",
+   "note": "Selfridges: inside leg 87 cm, rise 27 cm, opening 57 cm at 36, true to size. Brand page calls rise mid, Selfridges high; smallest size not shown.",
+   "measured_on": "size 36 (Selfridges)",
+   "leg_note": "brand page says straight with gradual flare",
+   "hem_note": "brand: cut full length for optional tailoring"
+  },
+  {
+   "cat": "trousers",
+   "b": "Ralph Lauren Collection",
+   "n": "Dean Wool Gabardine Pant",
+   "smallest_size": "US 00 (brand selector; all sizes showed unavailable)",
+   "petite_option": null,
+   "model": "model 178 cm (5'10\") wears US 4",
+   "inseam_in": [
+    34.5
+   ],
+   "rise_in": 11.25,
+   "leg": "wide",
+   "hem": "finished",
+   "alteration": "moderate",
+   "alter_note": "Remove about 8 in of length; hem lining with shell.",
+   "sources": [
+    "https://www.ralphlauren.com/women-clothing-pants/dean-wool-gabardine-pant/100034124.html"
+   ],
+   "confidence": "high",
+   "note": "RL: 34.5 in inseam all sizes, leg opening 25 in at size 8, meant to hit below ankle.",
+   "measured_on": "US 8 (rise); inseam same all sizes"
+  },
+  {
+   "cat": "trousers",
+   "b": "Brunello Cucinelli",
+   "n": "Monili wool-blend wide-leg pants, elastic waist",
+   "smallest_size": "IT 34 / US 00 (Mytheresa)",
+   "petite_option": null,
+   "model": "model 178 cm wears IT 40 (Mytheresa)",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Straight hem shortening; elastic waist needs no waist work.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-wool-blend-wide-leg-pants-grey-p01186828"
+   ],
+   "confidence": "medium",
+   "note": "Mytheresa: true to size, elasticated waist, non-stretch cloth; no inseam published.",
+   "rise_note": "mid-rise"
+  },
+  {
+   "cat": "trousers",
+   "b": "Khaite",
+   "n": "Dugan high-rise tapered pants, 100% wool",
+   "smallest_size": "US 0 (brand and Mytheresa)",
+   "petite_option": null,
+   "model": "model 5'10\" wears 2 (brand); Mytheresa model 178 cm wears US 4",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "slim",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Hem tapered leg; keep opening width in mind.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/khaite-dugan-high-rise-wool-wide-leg-pants-black-p01107124",
+    "https://khaite.com/collections/new/products/dugan-pant-in-black-wool"
+   ],
+   "confidence": "medium",
+   "note": "Brand: true to size, side zip, wider at thigh then tapers to ankle; body chart only, no inseam.",
+   "leg_note": "tapered",
+   "rise_note": "brand says mid-rise; Mytheresa says high rise"
+  },
+  {
+   "cat": "trousers",
+   "b": "Toteme",
+   "n": "Straight Suit Trousers",
+   "smallest_size": "30 (Toteme, range 30 to 44)",
+   "petite_option": null,
+   "model": "model 181 cm wears 36 (Toteme); Liberty model 175.5 cm wears 8",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Shorten straight hem several inches.",
+   "sources": [
+    "https://toteme.com/en-us/products/straight-suit-trousers-black",
+    "https://www.libertylondon.com/uk/straight-suit-trousers-000843383.html"
+   ],
+   "confidence": "medium",
+   "note": "Toteme says true to size; garment measurement table shows only after size select, not readable. Liberty page also lacks inseam.",
+   "rise_note": "mid waist"
+  },
+  {
+   "cat": "trousers",
+   "b": "Celine",
+   "n": "Jazz Trousers (pleated, straight)",
+   "smallest_size": "34 (Celine, range 34 to 44)",
+   "petite_option": null,
+   "model": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Plain hem shortening.",
+   "sources": [
+    "https://www.celine.com/en-us/women/ready-to-wear/pants-and-shorts/jazz-trousers-RP12U650D.38NO.html"
+   ],
+   "confidence": "medium",
+   "note": "Celine: classic fit, true to size; no measurements. No inseam found on pages read; one targeted search tried where budget allowed.",
+   "rise_note": "mid-rise"
+  },
+  {
+   "cat": "trousers",
+   "b": "Saint Laurent",
+   "n": "Pleated wool gabardine wide-leg pants",
+   "smallest_size": "FR 34 / US 2 (Mytheresa)",
+   "petite_option": null,
+   "model": "model 178 cm wears FR 36 (Mytheresa)",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide",
+   "hem": "unfinished for tailoring",
+   "alteration": "easy",
+   "alter_note": "Sold unhemmed: tailor sets length to your shoe.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/saint-laurent-pleated-wool-gabardine-wide-leg-pants-brown-p01180553"
+   ],
+   "confidence": "high",
+   "note": "Mytheresa: fits small, take one size up; front pleats.",
+   "rise_note": "high rise"
+  },
+  {
+   "cat": "trousers",
+   "b": "Studio Nicholson",
+   "n": "Sperro Wool Tailored Pant, melton, double reverse pleats",
+   "smallest_size": "UK 4 / IT 36 (brand; UK 4 sold out)",
+   "petite_option": null,
+   "model": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "slim",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Shorten tapered hem; check opening stays balanced.",
+   "sources": [
+    "https://www.studionicholson.com/products/sperro-wool-tailored-pant-in-black"
+   ],
+   "confidence": "medium",
+   "note": "Brand page garment-measurement section empty; no model info. No inseam found on pages read; one targeted search tried where budget allowed.",
+   "leg_note": "gentle taper, double reverse pleats"
+  },
+  {
+   "cat": "trousers",
+   "b": "Theory",
+   "n": "Treeca Pant in Good Wool, slim cropped",
+   "smallest_size": "00 per a reviewer only (Nordstrom range not shown)",
+   "petite_option": null,
+   "model": null,
+   "inseam_in": [
+    26
+   ],
+   "rise_in": 10.5,
+   "leg": "slim",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "26 in crop is near full length at 5'0\"; maybe 1 in off.",
+   "sources": [
+    "https://www.nordstrom.com/s/theory-treeca-2-good-wool-crop-suit-pants-nordstrom-exclusive/4731435"
+   ],
+   "confidence": "high",
+   "note": "Nordstrom: leg opening 13 in; a 5'0\" reviewer wears size 2.",
+   "measured_on": "size 8 (front rise; back rise 15.5 in)"
+  },
+  {
+   "cat": "trousers",
+   "b": "Gabriela Hearst",
+   "n": "Norman Wide-leg Pant, RWS wool suiting, self-belt",
+   "smallest_size": "IT 34 (brand)",
+   "petite_option": null,
+   "model": "model 5'11\" wears IT 38 (brand)",
+   "inseam_in": [
+    34.3
+   ],
+   "rise_in": 10.6,
+   "leg": "wide",
+   "hem": null,
+   "alteration": "moderate",
+   "alter_note": "Take up about 7 to 8 in; keep self-belt waist.",
+   "sources": [
+    "https://gabrielahearst.com/products/norman-pant-black-recycled-virgin-wool"
+   ],
+   "confidence": "high",
+   "note": "Brand table (cm): leg opening 55 cm at IT 34. True to size.",
+   "inseam_note": "87 cm at IT 34/36, rising to 92 cm at IT 48",
+   "measured_on": "IT 34/36 (front rise 27 cm; 28 cm at IT 38)"
+  },
+  {
+   "cat": "trousers",
+   "b": "Prada",
+   "n": "Wool pants with fabric belt (wide leg, navy)",
+   "smallest_size": "36S (Prada GB page; S suffix offered 36 to 44)",
+   "petite_option": "short length (S-suffix sizes, not defined on page)",
+   "model": "model 180 cm wears 38 (Prada)",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Order S length; then a modest hem.",
+   "sources": [
+    "https://www.prada.com/gb/en/p/wool-pants/P286IH_1XMY_F0008_S_OOO"
+   ],
+   "confidence": "medium",
+   "note": "Prada navy wool pants with tonal fabric belt, menswear fit, unlined. Sizes 46 to 50 have no S variant. No inseam published."
+  },
+  {
+   "cat": "trousers",
+   "b": "ME+EM",
+   "n": "Wide Tux Man Pant (Forever tux family)",
+   "smallest_size": "US 0 / UK 4 (brand)",
+   "petite_option": "short length (30 in) and regular (32 in)",
+   "model": "model 175 cm wears US 4 (brand)",
+   "inseam_in": [
+    30,
+    32
+   ],
+   "rise_in": 10.3,
+   "leg": "wide",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Short 30 in still needs about 3 to 4 in off at 5'0\".",
+   "sources": [
+    "https://www.meandem.com/us/short-length-forever-wide-leg-tux-pant-black",
+    "https://www.meandem.com/us/regular-length-forever-wide-leg-tux-pant-black"
+   ],
+   "confidence": "medium",
+   "note": "Measured the Forever Wide-Leg Tux Pant (closest current match); no 'Wide Tux Man Pant' found. Regular page says two lengths only, no long. Brand: take usual size.",
+   "measured_on": "US 0 front rise (to 12.2 in at US 12)"
+  },
+  {
+   "cat": "trousers",
+   "b": "Victoria Beckham",
+   "n": "Alina Trouser (100% wool colourways)",
+   "smallest_size": "UK 4 (brand)",
+   "petite_option": null,
+   "model": "model 175 cm wears UK 8 (Selfridges); brand model wears UK 6",
+   "inseam_in": [
+    33
+   ],
+   "rise_in": 12,
+   "leg": "wide",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Take up about 6 in on a wide leg.",
+   "sources": [
+    "https://www.victoriabeckham.com/products/alina-trouser-in-dark-grey-melange-22388",
+    "https://www.selfridges.com/AE/en/cat/victoria-beckham-alina-wide-leg-high-rise-wool-trousers_R04305980/"
+   ],
+   "confidence": "medium",
+   "note": "Selfridges (Alina wool, colourway may differ): inside leg 84 cm, rise 31 cm, opening 61 cm at UK 8, true to size. Brand page: body chart only.",
+   "rise_note": "high waisted",
+   "measured_on": "UK 8 (Selfridges, Alina wide-leg high-rise wool)"
+  },
+  {
+   "cat": "trousers",
+   "b": "Weekend Max Mara",
+   "n": "Hateley stretch wool flannel trousers, elastic waist",
+   "smallest_size": "US 0 (brand, 0 to 16)",
+   "petite_option": null,
+   "model": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Shorten straight hem; elastic waist needs nothing.",
+   "sources": [
+    "https://us.weekendmaxmara.com/p-we5136046206003-wkdhateley-medium-grey",
+    "https://gb.weekendmaxmara.com/p-we5136025206028-hateley-navy"
+   ],
+   "confidence": "low",
+   "note": "Brand page: relaxed fit, straight leg; no measurements, rise or model. GB brand page and a Harrods Weekend wool trouser page also gave no measurements."
+  },
+  {
+   "cat": "trousers",
+   "b": "Bottega Veneta",
+   "n": "Wool grain de poudre straight pants",
+   "smallest_size": "IT 34 (brand; sold out online)",
+   "petite_option": null,
+   "model": "model 178 cm wears UK 8 (Selfridges)",
+   "inseam_in": [
+    31.5
+   ],
+   "rise_in": 14,
+   "leg": "straight",
+   "hem": null,
+   "alteration": "moderate",
+   "alter_note": "Take up about 4 to 5 in; re-cut back hem slit.",
+   "sources": [
+    "https://www.bottegaveneta.com/en-us/wool-grain-de-poudre-pants-double-black-A003XTV66I01010.html",
+    "https://www.selfridges.com/ES/en/product/bottega-veneta-grain-de-poudre-straight-leg-wool-trousers_R04604352/"
+   ],
+   "confidence": "medium",
+   "note": "Selfridges: inside leg 31.5 in, rise 14 in at UK 8, true to size, non-stretch (cm figures on page inconsistent). Brand page: mid waist, back slit.",
+   "hem_note": "brand lists a back slit",
+   "measured_on": "UK 8 (Selfridges)",
+   "rise_note": "mid waist (brand)"
+  },
+  {
+   "cat": "trousers",
+   "b": "Giuliva Heritage",
+   "n": "The Janice Trousers (wool)",
+   "smallest_size": "IT 36 (brand, virgin wool Janice); NAP houndstooth starts IT 38",
+   "petite_option": null,
+   "model": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": "unfinished for tailoring",
+   "alteration": "easy",
+   "alter_note": "Sold unhemmed: tailor sets length to your shoe.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/product/46376663162879103",
+    "https://giulivaheritage.com/products/janice-trousers-in-virgin-wool"
+   ],
+   "confidence": "high",
+   "note": "Brand: all trousers come unhemmed; pressed crease. NAP link is a houndstooth Janice on final sale.",
+   "rise_note": "medium waist (brand)"
+  },
+  {
+   "cat": "trousers",
+   "b": "Stella McCartney",
+   "n": "High-Rise Wide-Leg Wool Pants",
+   "smallest_size": "IT 34 / US 0 (brand)",
+   "petite_option": null,
+   "model": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "wide",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Shorten wide pleated leg.",
+   "sources": [
+    "https://www.stellamccartney.com/women/trousers-6402063CU7032011.html"
+   ],
+   "confidence": "medium",
+   "note": "Brand: true to size, regular fit, non-stretch, pleated; body chart only. No inseam found on pages read; one targeted search tried where budget allowed.",
+   "rise_note": "high rise"
+  },
+  {
+   "cat": "trousers",
+   "b": "The Frankie Shop",
+   "n": "Gelso pleated wide-leg trousers",
+   "smallest_size": "S (only size measured on Selfridges; Moda sizes hidden)",
+   "petite_option": null,
+   "model": "model 175 cm wears S (Moda Operandi)",
+   "inseam_in": [
+    33
+   ],
+   "rise_in": 14,
+   "leg": "wide",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Take up about 6 in on a wide leg.",
+   "sources": [
+    "https://modaoperandi.com/women/p/the-frankie-shop/gelso-trousers/544483",
+    "https://www.selfridges.com/GB/en/cat/frankie-shop-gelso-high-rise-pleated-woven-trousers_R03852338"
+   ],
+   "confidence": "medium",
+   "note": "Selfridges: inside leg 84 cm, rise 36 cm, opening 41 cm at S, model 178 cm in S. Moda: sold out, true to size.",
+   "measured_on": "size S (Selfridges)"
+  },
+  {
+   "cat": "trousers",
+   "b": "Reiss",
+   "n": "Coleta wool pinstripe wide-leg suit trouser",
+   "smallest_size": "US 0 (Reiss, Regular and Petite)",
+   "petite_option": "petite fit (Reiss Petite, for 5'3\" and under)",
+   "model": null,
+   "inseam_in": [
+    30,
+    32
+   ],
+   "rise_in": null,
+   "leg": "wide",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Petite still about 2 to 3 in long at 5'0\"; simple hem.",
+   "sources": [
+    "https://www.reiss.com/us/en/style/sv294265/915454"
+   ],
+   "confidence": "medium",
+   "note": "Coleta offered in Regular and Petite; Reiss size guide gives standard petite inside leg 30 in vs regular 32 in, petite 2 in shorter. Item page gives no own inside leg; a sibling Reiss petite wide-leg lists 28 in.",
+   "rise_note": "mid rise; petite rises 0.5 in shorter (Reiss guide)",
+   "inseam_note": "Reiss generic trouser guide: Petite 30 in, Regular 32 in; not item-specific"
+  },
+  {
+   "cat": "trousers",
+   "b": "Vince",
+   "n": "Ivy Pleated Pant",
+   "smallest_size": "XS (Rent the Runway)",
+   "petite_option": null,
+   "model": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": null,
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "35.5 in outseam lands near full length at 5'0\".",
+   "sources": [
+    "https://www.renttherunway.com/shop/designers/vince/ivy_pleated_pants"
+   ],
+   "confidence": "medium",
+   "note": "RTR: front pleats, cropped; split of reviews true to size vs large; a 5'1\" renter wore S and M. No inseam or rise.",
+   "length_note": "35.5 in waist to hem (RTR)"
+  },
+  {
+   "cat": "denim",
+   "b": "Khaite",
+   "n": "Kerrie Jean (Benson), rigid mid-rise barrel/bowed wide leg",
+   "smallest_size": "23 (brand)",
+   "petite_option": null,
+   "model": "model 5'10\" wears 26 (brand)",
+   "inseam_in": [
+    29
+   ],
+   "rise_in": 9.25,
+   "leg": "barrel",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "29 in is near full length at 5'0\"; small hem if any.",
+   "sources": [
+    "https://khaite.com/collections/denim/products/kerrie-jean-in-benson"
+   ],
+   "confidence": "high",
+   "note": "Brand: 29 in inseam all sizes; true to size.",
+   "leg_note": "bowed wide leg",
+   "measured_on": "size 23 (rise rises 1/4 in per size to 11.5 in at 32)"
+  },
+  {
+   "cat": "denim",
+   "b": "Citizens of Humanity",
+   "n": "Zurie High-Rise Straight",
+   "smallest_size": "23 (Net-a-Porter)",
+   "petite_option": null,
+   "model": "model 5'10\" wears 27 (brand)",
+   "inseam_in": [
+    31.75
+   ],
+   "rise_in": 11.25,
+   "leg": "straight",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Buy Ankle 27.5 in if available; else hem about 4 in.",
+   "sources": [
+    "https://citizensofhumanity.com/products/zurie-straight-lyon",
+    "https://www.net-a-porter.com/en-us/shop/product/citizens-of-humanity/clothing/straight-leg/zurie-high-rise-straight-leg-jeans/46376663162940664",
+    "https://www.harrods.com/en-gb/p/citizens-of-humanity-zurie-ankle-straight-jeans-000000000007646559"
+   ],
+   "confidence": "medium",
+   "note": "Brand: 31.75 in inseam, 11.25 in rise, 15.25 in opening, true to size; NAP says runs large. Known '30 and 33 in' not confirmed.",
+   "inseam_note": "Zurie Ankle variant 27.5 in (Harrods)"
+  },
+  {
+   "cat": "denim",
+   "b": "Re/Done",
+   "n": "70s High Rise Rigid Stove Pipe",
+   "smallest_size": "23 (Shopbop selector; 23 to 26 sold out)",
+   "petite_option": null,
+   "model": "model 5'9\" wears 24 (Shopbop)",
+   "inseam_in": [
+    27.5
+   ],
+   "rise_in": 11.75,
+   "leg": "straight",
+   "hem": "raw",
+   "alteration": "easy",
+   "alter_note": "27.5 in raw cuff roughly ankle length on 5'0\"; recut raw if needed.",
+   "sources": [
+    "https://www.shopbop.com/high-rise-rigid-stove-pipe/vp/v=1/1585501078.htm"
+   ],
+   "confidence": "high",
+   "note": "Shopbop: leg opening 15.75 in at 27; non-stretch.",
+   "leg_note": "stove pipe",
+   "measured_on": "size 27"
+  },
+  {
+   "cat": "denim",
+   "b": "Levi's Made in Japan",
+   "n": "Women's '70s 501 Jeans, Made in Japan, dark wash",
+   "smallest_size": "23 (Levi's)",
+   "petite_option": "multiple inseams (30, 32)",
+   "model": "model 5'9\" wears 25 x 32 (Levi's)",
+   "inseam_in": [
+    30,
+    32
+   ],
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Buy 30 in inseam; hem about 3 in, chain-stitch ideal.",
+   "sources": [
+    "https://www.levi.com/US/en_US/clothing/women/jeans/straight/1970s-501-original-womens-jeans/p/004TF0000"
+   ],
+   "confidence": "high",
+   "note": "Levi's: Made in Japan dark wash, non-stretch, fit rating leans slightly small.",
+   "rise_note": "mid rise"
+  },
+  {
+   "cat": "denim",
+   "b": "Agolde",
+   "n": "Ren High Rise Wide Leg (Chapter, rigid)",
+   "smallest_size": "23 (brand)",
+   "petite_option": "multiple inseams (25 petite, 27.5, 32)",
+   "model": "model 5'9\" wears 27 (brand)",
+   "inseam_in": [
+    25,
+    27.5,
+    32
+   ],
+   "rise_in": 12.25,
+   "leg": "wide",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Petite 25 in fits 5'0\" as is.",
+   "sources": [
+    "https://agolde.com/products/ren-high-rise-wide-leg-chapter"
+   ],
+   "confidence": "high",
+   "note": "Brand: leg opening 19.5 in; true to size; petite and 32 in sold as separate listings."
+  },
+  {
+   "cat": "denim",
+   "b": "Toteme",
+   "n": "Twisted Seam high-rise straight-leg jeans (the 'Original')",
+   "smallest_size": "23 (NAP); 25 at Harvey Nichols",
+   "petite_option": null,
+   "model": "model 172 cm wears 27 (Harvey Nichols)",
+   "inseam_in": [
+    27.5
+   ],
+   "rise_in": 11,
+   "leg": "straight",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "27.5 in is roughly full length at 5'0\"; hem only if pooling.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/twisted-seam-high-rise-straight-leg-jeans/1647597357658872",
+    "https://www.harveynichols.com/toteme/twisted-seam-straight-leg-jeans-961629-denm-worn-blue-485-140435/"
+   ],
+   "confidence": "medium",
+   "note": "Harvey Nichols: inside leg 70 cm, front rise 28 cm, size measured not stated, says true to size (known says runs small). NAP fit tab empty.",
+   "rise_note": "high rise"
+  },
+  {
+   "cat": "denim",
+   "b": "The Row",
+   "n": "Carlyl Jean (mid-rise slim straight), indigo/black",
+   "smallest_size": "23 (brand); 24 at La Garconne",
+   "petite_option": null,
+   "model": "model 180 cm wears 26 (La Garconne)",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Elongated leg; hem rigid cotton to ankle.",
+   "sources": [
+    "https://www.therow.com/products/carlyl-jean-indigo",
+    "https://lagarconne.com/products/fw25tr043-the-row-carlyl-jean",
+    "https://helenabyrne.substack.com/p/a-guide-to-the-row-denim"
+   ],
+   "confidence": "medium",
+   "note": "No inseam at brand or La Garconne. Byrne guide: slimmest Row cut, slightly low mid-rise; The Row pants run very large overall.",
+   "leg_note": "brand calls it both slim and straight",
+   "rise_note": "natural waist"
+  },
+  {
+   "cat": "denim",
+   "b": "Celine",
+   "n": "Straight Jeans 001 in cotton denim (Glacier Blue), mid-rise straight",
+   "smallest_size": "24 (brand)",
+   "petite_option": null,
+   "model": null,
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Standard jean hem.",
+   "sources": [
+    "https://www.celine.com/en-us/women/ready-to-wear/jeans/straight-jeans-001-in-cotton-denim-RP0Z7789D.GNQ2.html"
+   ],
+   "confidence": "medium",
+   "note": "Celine: true to size; no measurements. No inseam found on pages read; one targeted search tried where budget allowed.",
+   "rise_note": "mid-rise"
+  },
+  {
+   "cat": "denim",
+   "b": "Brunello Cucinelli",
+   "n": "Monili straight jeans, blue, mid-rise with elasticated waistband",
+   "smallest_size": "IT 34 / US 00 (Mytheresa)",
+   "petite_option": null,
+   "model": "model 178 cm wears IT 38 (Mytheresa)",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Standard jean hem.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/brunello-cucinelli-straight-jeans-blue-p01259010"
+   ],
+   "confidence": "medium",
+   "note": "Mytheresa: true to size, elastic waist, non-stretch denim. No inseam found on pages read; one targeted search tried where budget allowed.",
+   "rise_note": "mid-rise"
+  },
+  {
+   "cat": "denim",
+   "b": "Paige",
+   "n": "Sarah Straight (high-rise straight, stretch)",
+   "smallest_size": null,
+   "petite_option": null,
+   "model": "model 180 cm wears 26 (Selfridges)",
+   "inseam_in": [
+    28
+   ],
+   "rise_in": 11,
+   "leg": "straight",
+   "hem": "raw",
+   "alteration": "easy",
+   "alter_note": "28 in ankle crop is full length at 5'0\"; little or no hem.",
+   "sources": [
+    "https://paige.com/products/women-sarah-straight-ankle-familia?country=CR",
+    "https://www.selfridges.com/CA/en/cat/paige-sarah-straight-leg-high-rise-stretch-denim-jeans_R04078754/"
+   ],
+   "confidence": "medium",
+   "note": "Selfridges Sarah Straight: inside leg 71 cm, leg 38 cm at 26; hem finish varies by wash.",
+   "hem_note": "frayed hems on Selfridges version",
+   "measured_on": "size 26"
+  },
+  {
+   "cat": "denim",
+   "b": "Frame",
+   "n": "Le Jane Ankle, high-rise straight",
+   "smallest_size": "23 (Net-a-Porter)",
+   "petite_option": null,
+   "model": null,
+   "inseam_in": [
+    29
+   ],
+   "rise_in": 11.5,
+   "leg": "straight",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "29 in ankle crop is near full length; light hem.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/frame/clothing/straight-leg/plus-net-sustain-le-jane-ankle-cropped-high-rise-straight-leg-organic-jeans/1647597350108344",
+    "https://www.saintbernard.com/products/frame-womens-le-jane-ankle-jean"
+   ],
+   "confidence": "medium",
+   "note": "Inseam and rise from Saint Bernard retailer page (size not stated)."
+  },
+  {
+   "cat": "denim",
+   "b": "Still Here",
+   "n": "Childhood Jean (Milk / Classic Blue), high-rise straight",
+   "smallest_size": "23 (Shopbop)",
+   "petite_option": null,
+   "model": "model 5'9.5\" wears 24 (Shopbop)",
+   "inseam_in": [
+    29.5
+   ],
+   "rise_in": 11.5,
+   "leg": "straight",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Shorten about 2 in to ankle.",
+   "sources": [
+    "https://www.shopbop.com/childhood-milk-still-here/vp/v=1/1586573609.htm"
+   ],
+   "confidence": "high",
+   "note": "Shopbop: runs large, size down; leg opening 14.5 in at 25.",
+   "measured_on": "size 25"
+  },
+  {
+   "cat": "denim",
+   "b": "A.P.C.",
+   "n": "New Sailor Jeans, straight cropped",
+   "smallest_size": "24 (A.P.C.)",
+   "petite_option": null,
+   "model": "model 177 cm wears 26 (A.P.C.)",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "7/8 crop reads full length on 5'0\".",
+   "sources": [
+    "https://www.apc-us.com/collections/women-jeans/products/new-sailor-jeans-cohtd-f09131_ial",
+    "https://www.apcstore.com/products/new-sailor-jeans-ial-cohtd-f09131",
+    "https://www.incu.com/products/jean-new-sailor-ial-washed-indigo-cohtd-f09131ial-ind"
+   ],
+   "confidence": "medium",
+   "note": "A.P.C.: 7/8 length, one length, high rise, true to size; Incu says slightly flared hem. No inseam figure.",
+   "rise_note": "high rise (brand page)"
+  },
+  {
+   "cat": "denim",
+   "b": "Saint Laurent",
+   "n": "Faded straight jeans, mid-rise straight",
+   "smallest_size": "24 (Mytheresa)",
+   "petite_option": null,
+   "model": "model 178 cm wears 28 (Mytheresa)",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Standard jean hem; size up two first.",
+   "sources": [
+    "https://www.mytheresa.com/gb/en/women/saint-laurent-faded-straight-jeans-blue-p01128222"
+   ],
+   "confidence": "medium",
+   "note": "Mytheresa: fits small, try two sizes larger. No inseam.",
+   "rise_note": "mid-rise"
+  },
+  {
+   "cat": "denim",
+   "b": "Rag & Bone",
+   "n": "Nina High Rise Ankle (Exmoor wash)",
+   "smallest_size": "25 (Rent the Runway)",
+   "petite_option": null,
+   "model": null,
+   "inseam_in": [
+    26
+   ],
+   "rise_in": 9,
+   "leg": "slim",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "26 in ankle length is about full length at 5'0\".",
+   "sources": [
+    "https://www.renttherunway.com/shop/designers/rag_bone_jean/exmoor_nina_high_rise_ankle_jeans"
+   ],
+   "confidence": "medium",
+   "note": "RTR: one length, 35 in waist to hem; mostly true to size; 5'2\" renters wore 25. Size measured not stated.",
+   "leg_note": "skinny ankle"
+  },
+  {
+   "cat": "denim",
+   "b": "Acne Studios",
+   "n": "2021F Regular fit jeans (Trafalgar mid blue), mid-waist wide straight",
+   "smallest_size": "23 (brand)",
+   "petite_option": "multiple inseams (30, 32, 34)",
+   "model": "model 178 cm wears 27/34 (brand)",
+   "inseam_in": [
+    30,
+    32,
+    34
+   ],
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Buy 30 in length; hem about 2 to 3 in.",
+   "sources": [
+    "https://www.acnestudios.com/us/en/acne-studios-2021f-mid-blue-trafalgar/A00577-863.html"
+   ],
+   "confidence": "high",
+   "note": "Brand lists lengths 30, 32, 34; no rise figure.",
+   "leg_note": "wide straight, slight flare from knee",
+   "rise_note": "mid waist"
+  },
+  {
+   "cat": "denim",
+   "b": "Mother",
+   "n": "The Insider Crop Step Fray, high-rise cropped bootcut",
+   "smallest_size": "23 (Nordstrom)",
+   "petite_option": null,
+   "model": null,
+   "inseam_in": [
+    25.5
+   ],
+   "rise_in": 10,
+   "leg": "flare",
+   "hem": "raw",
+   "alteration": "not advised",
+   "alter_note": "25.5 in is near full length at 5'0\"; step hem cannot be lengthened.",
+   "sources": [
+    "https://www.nordstrom.com/s/mother-the-insider-high-waist-crop-step-fray-jeans-chalk/5321123"
+   ],
+   "confidence": "high",
+   "note": "Nordstrom: leg opening 15 in at 29; between sizes, size up. Sold out in that wash.",
+   "measured_on": "size 29 (back rise 14 in)",
+   "leg_note": "cropped bootcut",
+   "hem_note": "cutoff step hem"
+  },
+  {
+   "cat": "denim",
+   "b": "Moussy Vintage",
+   "n": "MV Wiley mid-rise straight (Fall '25)",
+   "smallest_size": null,
+   "petite_option": null,
+   "model": "model 5'10\" wears 25 (Moda Operandi)",
+   "inseam_in": null,
+   "rise_in": null,
+   "leg": "straight",
+   "hem": null,
+   "alteration": "easy",
+   "alter_note": "Standard jean hem.",
+   "sources": [
+    "https://www.modaoperandi.com/women/p/moussy-vintage/mv-wiley-straight/696462"
+   ],
+   "confidence": "low",
+   "note": "Moda: sold out, true to size, no measurements. No inseam found on pages read; one targeted search tried where budget allowed.",
+   "rise_note": "mid-rise"
+  }
+ ]
+}

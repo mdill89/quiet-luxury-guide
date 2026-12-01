@@ -1,0 +1,586 @@
+{
+ "category": "denim",
+ "checked_date": "2026-11-30",
+ "method_notes": "Market values: vintage_and_preowned, preowned, preowned_exists_not_assessed (luxury label with an obvious resale market but no data gathered under the 30-search cap; verdict null), no_meaningful_market (no era premium or collector market expected; verdict buy_new). Prices are asking prices of active listings or figures quoted in dated articles; no sold comps (eBay sold view requires sign-in; The RealReal does not show sold prices). Era labels: documented = dated production, ownership or material change; collector_opinion = enthusiast or critic view. current_retail_usd is copied from the matrix files.",
+ "brands": [
+  {
+   "brand": "Loro Piana",
+   "in_matrix": true,
+   "reference_item": "Brooke Jeans, Denim Silk, Light Blue Wash (FAP4055_W1EN), mid-rise straight",
+   "current_retail_usd": 1480,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "The Row",
+   "in_matrix": true,
+   "reference_item": "Carlyl Jean, Indigo, mid-rise straight",
+   "current_retail_usd": 950,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Khaite",
+   "in_matrix": true,
+   "reference_item": "Danielle Stretch Jean in Benson (stretch is 4 of 5 Danielle washes on khaite.com)",
+   "current_retail_usd": 620,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Levi's Made in Japan",
+   "in_matrix": true,
+   "reference_item": "Women's '70s 501 Jeans, Dark Wash (004TF0000)",
+   "current_retail_usd": 250,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Celine",
+   "in_matrix": true,
+   "reference_item": "Straight Jeans 001 in Cotton Denim, Glacier Blue (RP0Z7789D.GNQ2)",
+   "current_retail_usd": 1200,
+   "market": "preowned",
+   "best_eras": [
+    {
+     "era": "Phoebe Philo era, 2008 to 2018 ('Céline' label)",
+     "why": "Design lineage; denim was not singled out by sources.",
+     "label": "collector_opinion",
+     "sources": [
+      "https://www.wmagazine.com/story/old-celine-phoebe-philo-buy-shop"
+     ]
+    }
+   ],
+   "quality_vs_current": {
+    "rating": "unknown",
+    "basis": "No era comparison found. Current Celine jeans are made in Japan (matrix data).",
+    "sources": []
+   },
+   "desirability": {
+    "price_levels": [
+     "The RealReal: Celine high-rise flared jeans, Good, $148.50 (est. retail $1,240); era not stated"
+    ],
+    "price_vs_current_retail": "About 12% of the $1,200 current jean for the one example.",
+    "price_type": "Asking prices of active listings seen 2026-11-30, not sold prices. eBay sold view needed sign-in and The RealReal does not show sold prices publicly, so no sold comps were collected.",
+    "sources": [
+     "https://www.therealreal.com/products?keywords=Celine%20Phoebe%20Philo%20pants"
+    ]
+   },
+   "risks": [
+    "Era rarely stated; denim condition varies",
+    "Stretch content in some styles ages badly"
+   ],
+   "verdict": "either",
+   "verdict_era": "Any, pre-owned on price",
+   "reason": "No era quality reason found, but pre-owned Celine denim lists at a small fraction of retail, so buy pre-owned when the fit exists.",
+   "confidence": "low",
+   "sources": [
+    "https://www.therealreal.com/products?keywords=Celine%20Phoebe%20Philo%20pants",
+    "https://www.wmagazine.com/story/old-celine-phoebe-philo-buy-shop"
+   ]
+  },
+  {
+   "brand": "RRL (Ralph Lauren) women's",
+   "in_matrix": true,
+   "reference_item": "Straight Leg Fit Thompson Jean (648713), mid-rise straight",
+   "current_retail_usd": 295,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Iron Heart",
+   "in_matrix": true,
+   "reference_item": "IH-555S-21 21oz Selvedge Denim Slim Cut Jeans, Indigo (men's/unisex cut)",
+   "current_retail_usd": 382,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "A.P.C.",
+   "in_matrix": true,
+   "reference_item": "Women's Standard Jeans, raw indigo selvedge (F09081); US price taken from Petit Standard (W)",
+   "current_retail_usd": 340,
+   "market": "preowned",
+   "best_eras": [
+    {
+     "era": "Butler program pre-worn jeans",
+     "why": "A.P.C. takes back worn raw jeans, washes and repairs them, and resells them in its stores; trade-in gets 50% off a new raw pair.",
+     "label": "documented",
+     "sources": [
+      "https://apc-us.com/butler-program"
+     ]
+    }
+   ],
+   "quality_vs_current": {
+    "rating": "similar",
+    "basis": "Same jeans, already broken in; no quality difference claimed.",
+    "sources": [
+     "https://apc-us.com/butler-program"
+    ]
+   },
+   "desirability": {
+    "price_levels": [
+     "Butler jeans prices not published online; store-only",
+     "Trade-in: new classic raw pair at 50% off"
+    ],
+    "price_vs_current_retail": "unknown",
+    "price_type": "Brand program terms, no price.",
+    "sources": [
+     "https://apc-us.com/butler-program"
+    ]
+   },
+   "risks": [
+    "Store-only purchase; women's eligibility not stated",
+    "Fades and fit set by previous owner"
+   ],
+   "verdict": "either",
+   "verdict_era": "Butler pre-worn or new",
+   "reason": "Buy new raw if the client wants her own fades; Butler suits clients who want them broken in, and trading in old pairs halves the next one.",
+   "confidence": "low",
+   "sources": [
+    "https://apc-us.com/butler-program"
+   ]
+  },
+  {
+   "brand": "Toteme",
+   "in_matrix": true,
+   "reference_item": "Classic Cut high-rise straight-leg organic jeans",
+   "current_retail_usd": 330,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Acne Studios",
+   "in_matrix": true,
+   "reference_item": "Regular fit jeans - Mece (A00367-900), high-waist straight",
+   "current_retail_usd": 410,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Still Here",
+   "in_matrix": true,
+   "reference_item": "Childhood Jean (Milk), high-rise straight",
+   "current_retail_usd": 280,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Mother",
+   "in_matrix": true,
+   "reference_item": "The Rambler Zip Ankle (Night In Venice), high-rise straight",
+   "current_retail_usd": 238,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Re/Done",
+   "in_matrix": true,
+   "reference_item": "70s High Rise Rigid Stove Pipe Jeans",
+   "current_retail_usd": 265,
+   "market": "vintage_and_preowned",
+   "best_eras": [
+    {
+     "era": "Reworked or curated vintage Levi's (Re/Done marketplace)",
+     "why": "Re/Done's own vintage section sells original 1960s to 1980s Made in USA 501s.",
+     "label": "documented",
+     "sources": [
+      "https://shopredone.com/products/denim-drop-80s-levis-501-2"
+     ]
+    }
+   ],
+   "quality_vs_current": {
+    "rating": "unknown",
+    "basis": "Matrix reference is a new Re/Done jean made in Turkey ($265), not reworked vintage. No source compares the two.",
+    "sources": [
+     "https://shopredone.com/products/denim-drop-80s-levis-501-2"
+    ]
+   },
+   "desirability": {
+    "price_levels": [
+     "Re/Done vintage 80s 501: $435"
+    ],
+    "price_vs_current_retail": "The vintage 501 at $435 costs about 3.6x to 11x the $40 to $120 band Gear Patrol gives for comparable USA 501s.",
+    "price_type": "Reseller asking price.",
+    "sources": [
+     "https://shopredone.com/products/denim-drop-80s-levis-501-2",
+     "https://www.gearpatrol.com/style/vintage-levis/"
+    ]
+   },
+   "risks": [
+    "Paying a curation premium for the same jean found elsewhere",
+    "Sizing by measurement only"
+   ],
+   "verdict": "buy_vintage",
+   "verdict_era": "Original Made in USA 501 bought direct, not via Re/Done",
+   "reason": "Re/Done's vintage is the same jean a client can buy for a fraction elsewhere; buy the vintage 501 directly and skip the markup.",
+   "confidence": "medium",
+   "sources": [
+    "https://shopredone.com/products/denim-drop-80s-levis-501-2",
+    "https://www.gearpatrol.com/style/vintage-levis/"
+   ]
+  },
+  {
+   "brand": "Agolde",
+   "in_matrix": true,
+   "reference_item": "90's Pinch Waist High Rise Straight in Stage (rigid)",
+   "current_retail_usd": 238,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Frame",
+   "in_matrix": true,
+   "reference_item": "Le Jane Ankle, high-rise straight",
+   "current_retail_usd": 258,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Citizens of Humanity",
+   "in_matrix": true,
+   "reference_item": "Daphne Crop High Rise Stovepipe (Checkmate wash)",
+   "current_retail_usd": 218,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Madewell",
+   "in_matrix": true,
+   "reference_item": "The '90s Straight Jean, Norman wash (NM187, Candiani)",
+   "current_retail_usd": 128,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Levi's",
+   "in_matrix": true,
+   "reference_item": "501 Original Fit Women's Jeans (Shout Out Stone, 125010438)",
+   "current_retail_usd": 98,
+   "market": "vintage_and_preowned",
+   "best_eras": [
+    {
+     "era": "Pre-1971 'Big E' red tab",
+     "why": "Tab changed from capital E to lowercase in 1971.",
+     "label": "documented",
+     "sources": [
+      "https://www.gearpatrol.com/style/vintage-levis/"
+     ]
+    },
+    {
+     "era": "Pre-1984 redline selvedge 501",
+     "why": "501 used selvedge denim with a red line until 1984 (source also gives 1986 elsewhere).",
+     "label": "documented",
+     "sources": [
+      "https://www.gearpatrol.com/style/vintage-levis/"
+     ]
+    },
+    {
+     "era": "Made in USA 501, up to 2002/2003",
+     "why": "Levi's closed its last US factory around 2002 to 2003 (source gives both years).",
+     "label": "documented",
+     "sources": [
+      "https://www.gearpatrol.com/style/vintage-levis/"
+     ]
+    },
+    {
+     "era": "Vintage generally",
+     "why": "Older denim is heavier and more substantial than current mass-market 501s.",
+     "label": "collector_opinion",
+     "sources": [
+      "https://www.gearpatrol.com/style/vintage-levis/"
+     ]
+    }
+   ],
+   "quality_vs_current": {
+    "rating": "better",
+    "basis": "Collector opinion: vintage denim heavier and thicker; the author links Levi's Vintage Clothing reproductions to current quality complaints. Current reference 501 is made in Turkey.",
+    "sources": [
+     "https://www.gearpatrol.com/style/vintage-levis/"
+    ]
+   },
+   "desirability": {
+    "price_levels": [
+     "Gear Patrol (Mar 2024): standard Made in USA 501 about $40 to $120; 1967 to 1984 wearable pairs $50 to $100; pre-1984 $100 to $250; rare $250+",
+     "Re/Done marketplace: 80s Made in USA 501 listed at $435"
+    ],
+    "price_vs_current_retail": "Ordinary USA-made 501s are about 0.4x to 1.2x the $98 current 501; curated resellers charge 4x or more.",
+    "price_type": "Guide price bands (2024) and one reseller asking price.",
+    "sources": [
+     "https://www.gearpatrol.com/style/vintage-levis/",
+     "https://shopredone.com/products/denim-drop-80s-levis-501-2"
+    ]
+   },
+   "risks": [
+    "Men's cut: women need to size by measurements; Re/Done notes a 31-inch waist fit like women's 28",
+    "Rigid 100% cotton, possible shrinkage on older unsanforized pairs",
+    "Crotch blowouts, hem wear, short inseams",
+    "Big E and redline pairs attract fakes and reproductions; verify tab, selvedge, care tag"
+   ],
+   "verdict": "buy_vintage",
+   "verdict_era": "1980s to early-2000s Made in USA 501 (pre-1984 redline if budget allows)",
+   "reason": "A USA-made rigid 501 costs about the same as a new one and is the heavier denim the matrix is scoring for; pay collector prices only for redline or Big E.",
+   "confidence": "medium",
+   "sources": [
+    "https://shopredone.com/products/denim-drop-80s-levis-501-2",
+    "https://www.gearpatrol.com/style/vintage-levis/"
+   ]
+  },
+  {
+   "brand": "Abercrombie",
+   "in_matrix": true,
+   "reference_item": "Curve Love Mid Rise 90s Straight Jean (Vintage Comfort Stretch)",
+   "current_retail_usd": 90,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Rag & Bone",
+   "in_matrix": true,
+   "reference_item": "Harlow Ankle Straight Jean, mid-rise, Flexi Denim (WDD24F2934N5BL), black",
+   "current_retail_usd": 268,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Paige",
+   "in_matrix": true,
+   "reference_item": "Sarah Straight (high-rise straight, stretch)",
+   "current_retail_usd": null,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Brunello Cucinelli",
+   "in_matrix": true,
+   "reference_item": "Straight jeans, mid-rise, blue (Mytheresa P01143622)",
+   "current_retail_usd": 1800,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Everlane",
+   "in_matrix": true,
+   "reference_item": "The '90s Cheeky Jean (straight)",
+   "current_retail_usd": 128,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Gap",
+   "in_matrix": true,
+   "reference_item": "'90s Loose Jeans (#455514)",
+   "current_retail_usd": 79.95,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Good American",
+   "in_matrix": true,
+   "reference_item": "Good '90s Jeans (comfort stretch), Indigo1287",
+   "current_retail_usd": 158,
+   "market": "no_meaningful_market",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": "buy_new",
+   "verdict_era": null,
+   "reason": "No vintage or collector market with an era or quality premium was found or is expected for this label in this pass; secondhand copies trade as ordinary used clothing. Buy new.",
+   "confidence": "low",
+   "sources": []
+  },
+  {
+   "brand": "Moussy Vintage",
+   "in_matrix": true,
+   "reference_item": "MV Clarksville Rigid Straight-Leg Jeans, light wash",
+   "current_retail_usd": 370,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  },
+  {
+   "brand": "Saint Laurent",
+   "in_matrix": true,
+   "reference_item": "'70s Jeans, Dark Night Blue Rinse (Mytheresa P01207092; listed under straight, product copy calls it bootcut)",
+   "current_retail_usd": 1260,
+   "market": "preowned_exists_not_assessed",
+   "best_eras": [],
+   "quality_vs_current": null,
+   "desirability": null,
+   "risks": [],
+   "verdict": null,
+   "verdict_era": null,
+   "reason": "A pre-owned market clearly exists (luxury label sold on The RealReal, Vestiaire and similar), but no era evidence or price data was gathered in this pass within the 30-search budget. Not scored; do not read this as no market.",
+   "confidence": "none",
+   "sources": []
+  }
+ ]
+}

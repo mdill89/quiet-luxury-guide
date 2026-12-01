@@ -1,0 +1,581 @@
+{
+ "checked": "2026-12-01",
+ "items": [
+  {
+   "url": "https://www.therow.com/products/soft-margaux-10-deep-brown-ans-1",
+   "status": "ok",
+   "note": "Live US product page, add to bag shown.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 3650
+  },
+  {
+   "url": "https://www.therow.com/products/medium-n-s-park-tote-black-4",
+   "status": "ok",
+   "note": "Live, black variant in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1850
+  },
+  {
+   "url": "https://us.loropiana.com/en/woman/leather-goods/extra-pocket/extra-pocket-l19-FLW0200_5OAA.html",
+   "status": "ok",
+   "note": "Live, add to cart, Salty Capers colour.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 3650
+  },
+  {
+   "url": "https://us.loropiana.com/en/woman/leather-goods/cross-body-and-shoulder-bags/extra-bag-l27-FAN3462_706S.html",
+   "status": "ok",
+   "note": "Live, add to cart, Cinder Grey colour.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 4350
+  },
+  {
+   "url": "https://us.loropiana.com/en/woman/leather-goods/bucket/small-bale-bag-FAN8964_D0Q6.html",
+   "status": "ok",
+   "note": "Live, add to cart, Light Mastic colour.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 3450
+  },
+  {
+   "url": "https://www.loewe.com/usa/en/women/bags/puzzle?page=2",
+   "status": "not_product",
+   "note": "Puzzle category listing page 2, not a product page.",
+   "replacement": "https://www.loewe.com/usa/en/women/bags/puzzle/small-puzzle-edge-bag-in-classic-calfskin/A510P60X41-1100.html",
+   "replacement_status": "ok",
+   "price_usd": 3850
+  },
+  {
+   "url": "https://www.loewe.com/usa/en/women/bags/flamenco",
+   "status": "not_product",
+   "note": "Flamenco category listing, not a product page.",
+   "replacement": "https://www.loewe.com/usa/en/women/bags/flamenco/medium-flamenco-clutch-in-nappa-calfskin/A411FC1XD4-1100.html",
+   "replacement_status": "ok",
+   "price_usd": 3150
+  },
+  {
+   "url": "https://www.loewe.com/usa/en/women/bags/hammock",
+   "status": "not_product",
+   "note": "Hammock category listing, not a product page.",
+   "replacement": "https://www.loewe.com/usa/en/women/bags/hammock/small-hammock-bag-in-classic-calfskin/387.30.S35-2530.html",
+   "replacement_status": "ok",
+   "price_usd": 3250
+  },
+  {
+   "url": "https://www.bottegaveneta.com/en-us/medium-andiamo-fondant-766016VCPP12272.html",
+   "status": "ok",
+   "note": "Live, add to cart, Fondant colour.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 6200
+  },
+  {
+   "url": "https://www.bottegaveneta.com/en-us/small-jodie-black-690225VCPP01229.html",
+   "status": "ok",
+   "note": "Live, add to cart, black.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 4500
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/phoebe-philo-gig-leather-shoulder-bag-black-p01115025",
+   "status": "ok",
+   "note": "Live on Mytheresa US, add to bag.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 3600
+  },
+  {
+   "url": "https://www.24s.com/en-us/medium-16-bag-insatiny-calfskin-leather-celine_CELSEQKE",
+   "status": "sold_out",
+   "note": "Medium size, not Small; marked no longer available.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.24s.com/en-us/teen-triomphe-bag-in-shiny-calfskin-with-enamel-closure-celine_CEL7P793BCK",
+   "status": "ok",
+   "note": "Live on 24S US, no sold-out notice.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 4615
+  },
+  {
+   "url": "https://us.louisvuitton.com/eng-us/products/capucines-mm-capucines-nvprod5210011v/M24745",
+   "status": "sold_out",
+   "note": "Galet and Black colourways both out of stock.",
+   "replacement": "https://us.louisvuitton.com/eng-us/products/capucines-mm-capucines-nvprod5210011v/M12785",
+   "replacement_status": "ok",
+   "price_usd": 7700
+  },
+  {
+   "url": "https://us.louisvuitton.com/eng-us/products/alma-bb-epi-nvprod6380017v/M14853",
+   "status": "ok",
+   "note": "Live US page, price shown; stock not stated.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 2600
+  },
+  {
+   "url": "https://us.delvaux.com/en/products/handbags/brillant-pm-p-box-calf-black-dore-6",
+   "status": "sold_out",
+   "note": "No add to bag; back-in-stock signup only.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/delvaux-tempete-mm-leather-tote-bag-beige-p01063874",
+   "status": "ok",
+   "note": "Live on Mytheresa US, Sesame colour, add to bag.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 7700
+  },
+  {
+   "url": "https://www.maison-alaia.com/en-us/product/shoulder-bags/le-teckel-medium-bag-in-leather-AA1S06033CA212999.html",
+   "status": "ok",
+   "note": "Live US page; Notify me hint, stock unconfirmed.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 3050
+  },
+  {
+   "url": "https://www.maison-alaia.com/en-us/product/cross-body-bags/mina-25-bag-in-perforated-vienne-calfskin-AA1S06725I251999.html",
+   "status": "ok",
+   "note": "Live US page; Notify me hint, stock unconfirmed.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 2950
+  },
+  {
+   "url": "https://khaite.com/collections/handbags/products/lotus-medium-tote-in-black-pebbled-leather",
+   "status": "ok",
+   "note": "Live; Shopify feed shows available.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 2900
+  },
+  {
+   "url": "https://khaite.com/collections/handbags/products/cate-bag-in-tan-leather",
+   "status": "ok",
+   "note": "Live; Shopify feed shows available.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 4800
+  },
+  {
+   "url": "https://eng.polene-paris.com/products/numero-un-bruyere",
+   "status": "ok",
+   "note": "Live US store page, Textured Heather; stock not stated.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 580
+  },
+  {
+   "url": "https://eng.polene-paris.com/products/numero-neuf-textured-camel",
+   "status": "ok",
+   "note": "Live US store; feed shows available.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 610
+  },
+  {
+   "url": "https://eng.polene-paris.com/products/cyme-textured-camel",
+   "status": "sold_out",
+   "note": "Textured Camel out of stock, notify me only.",
+   "replacement": "https://eng.polene-paris.com/products/cyme-textured-black",
+   "replacement_status": "ok",
+   "price_usd": 620
+  },
+  {
+   "url": "https://miumiu.com/us/en/bags/miu_wander.mobile.html",
+   "status": "ok",
+   "note": "Live Wander hobo product page, USD price.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 2800
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/miu-miu-beau-leather-shoulder-bag-brown-p01106281",
+   "status": "ok",
+   "note": "Live; listed as Beau Large tote, add to bag.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 4500
+  },
+  {
+   "url": "https://www.bloomingdales.com/shop/product/saint-laurent-sac-de-jour-supple-small-handbag?ID=5031513",
+   "status": "ok",
+   "note": "Live Bloomingdale's page, add to bag.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 3800
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/saint-laurent-le-5-a-7-leather-shoulder-bag-black-p00555132",
+   "status": "wrong_product",
+   "note": "Page is Le 5 a 7 Mini, not standard Hobo.",
+   "replacement": "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/bags/shoulder-bags/le-5-a-7-leather-shoulder-bag/46376663163015090",
+   "replacement_status": "ok",
+   "price_usd": 2750
+  },
+  {
+   "url": "https://valextra.com/en-us/products/iside-top-handle-medium-bag-wbes0056028loc99nn",
+   "status": "ok",
+   "note": "Live US page; feed shows available.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 4550
+  },
+  {
+   "url": "https://valextra.com/en-us/products/brera-crossbody-micro-bag-wbbr0088028loc99nn",
+   "status": "sold_out",
+   "note": "Unavailable online, email-me-when-available only.",
+   "replacement": "https://valextra.com/en-us/products/brera-crossbody-micro-bag-wbbr0088028loc99pd",
+   "replacement_status": "ok",
+   "price_usd": 2580
+  },
+  {
+   "url": "https://www.markcross.com/products/grace-box-dover-box-black",
+   "status": "ok",
+   "note": "Live, add to bag; page shows Grace 18 size.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 2690
+  },
+  {
+   "url": "https://www.markcross.com/products/jane-vacchetta-black",
+   "status": "ok",
+   "note": "Live, add to bag, black.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 2450
+  },
+  {
+   "url": "https://www.net-a-porter.com/en-us/shop/product/metier/bags/tote-bags/incognito-36-leather-tote/1647597336411400",
+   "status": "sold_out",
+   "note": "Sold out on Net-a-Porter US.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://us.metier.com/products/private-eye-soft-grain-leather-black",
+   "status": "ok",
+   "note": "Live Metier US page, add to bag.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 5150
+  },
+  {
+   "url": "https://us.metier.com/products/verite-city-soft-grain-black",
+   "status": "ok",
+   "note": "Live Metier US page, add to bag.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 4850
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/gucci-gucci-bamboo-1947-medium-top-handle-bag-black-p01151157",
+   "status": "ok",
+   "note": "Live on Mytheresa US, add to bag.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 5850
+  },
+  {
+   "url": "https://www.farfetch.com/shopping/women/gucci-medium-jackie-1961-shoulder-bag-item-17408370.aspx",
+   "status": "sold_out",
+   "note": "Farfetch says currently out of stock.",
+   "replacement": "https://www.mytheresa.com/us/en/women/gucci-gucci-jackie-medium-leather-shoulder-bag-black-p00971147",
+   "replacement_status": "ok",
+   "price_usd": 4280
+  },
+  {
+   "url": "https://mansurgavriel.com/products/black-small-tote-flamma",
+   "status": "sold_out",
+   "note": "Black/Flamma shows waitlist only.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.mansurgavriel.com/products/everyday-soft-tote-black-flamma.json",
+   "status": "not_product",
+   "note": "Raw Shopify JSON feed, not a shoppable page.",
+   "replacement": "https://www.mansurgavriel.com/products/everyday-soft-tote-black-flamma",
+   "replacement_status": "ok",
+   "price_usd": 895
+  },
+  {
+   "url": "https://launer.com/s/traviata",
+   "status": "not_product",
+   "note": "Search results page, GBP pricing only.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://launer.com/p/3097-03",
+   "status": "non_us",
+   "note": "UK store, GBP 2,380, made to order.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.selfridges.com/GB/en/product/chloe-marcie-leather-shoulder-bag_R03988212/",
+   "status": "non_us",
+   "note": "Selfridges UK store page.",
+   "replacement": "https://chloe.com/us/hand-bag_cod45880664uw.html",
+   "replacement_status": "ok",
+   "price_usd": null
+  },
+  {
+   "url": "https://us.strathberry.com/collections/sale/products/the-strathberry-midi-tote-black",
+   "status": "ok",
+   "note": "Live US page, in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 875
+  },
+  {
+   "url": "https://us.strathberry.com/collections/ss23/products/mosaic-bag-oat",
+   "status": "sold_out",
+   "note": "Oat out of stock, restocking soon.",
+   "replacement": "https://us.strathberry.com/products/mosaic-bag-black",
+   "replacement_status": "ok",
+   "price_usd": 745
+  },
+  {
+   "url": "https://www.fendi.com/us-en/woman/bags/baguette-black-leather-bag-8br600at57f15zw",
+   "status": "ok",
+   "note": "Live US page; ships within 30 days (pre-order).",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 4100
+  },
+  {
+   "url": "https://fendi.com/us-en/man/peekaboo-iseeu-medium-black-selleria-bag-with-713-hand-sewn-topstitches-7va529arm1f0qa1",
+   "status": "not_product",
+   "note": "Redirects to men's bags category listing.",
+   "replacement": "https://www.fendi.com/us-en/woman/peekaboo-iseeu-medium-beige-leather-bag-8bn321a6v3f1ck0",
+   "replacement_status": "ok",
+   "price_usd": 6600
+  },
+  {
+   "url": "https://www.balenciaga.com/en-us/rodeo-handbag-medium-black-7897722AA4V1000.html",
+   "status": "ok",
+   "note": "Live US page, add to cart.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 4590
+  },
+  {
+   "url": "https://www.modaoperandi.com/women/p/ferragamo/medium-hug-bag-with-zippered-pocket/638003",
+   "status": "sold_out",
+   "note": "Moda Operandi says sold out.",
+   "replacement": "https://www.mytheresa.com/us/en/women/ferragamo-hug-leather-tote-bag-black-p01070496",
+   "replacement_status": "ok",
+   "price_usd": 3100
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/designers/savette",
+   "status": "not_product",
+   "note": "Savette designer category page on Mytheresa.",
+   "replacement": "https://www.mytheresa.com/us/en/women/savette-symmetry-pochette-leather-trimmed-tote-bag-black-p01019069",
+   "replacement_status": "ok",
+   "price_usd": 1390
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/customer-care/returns-exchanges",
+   "status": "not_product",
+   "note": "Mytheresa returns policy page, not a product.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/tods-timeless-medium-leather-tote-black-p00588246",
+   "status": "ok",
+   "note": "Live on Mytheresa US, add to bag.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 2495
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/tods-di-bag-folio-leather-shoulder-bag-black-p01155136",
+   "status": "ok",
+   "note": "Live on Mytheresa US; size not labelled Small.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 2125
+  },
+  {
+   "url": "https://www.nordstrom.com/s/bayswater-leather-satchel/5894437?page=2",
+   "status": "ok",
+   "note": "Live Nordstrom page, Cashmere Taupe, add to bag.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1695
+  },
+  {
+   "url": "https://www.modaoperandi.com/women/p/little-liffner/pushlock-pouch-2/714861",
+   "status": "sold_out",
+   "note": "Black sold out on Moda Operandi.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.net-a-porter.com/en-us/shop/product/liffner/bags/tote-bags/sprout-large-leather-tote/46376663162883546",
+   "status": "sold_out",
+   "note": "Net-a-Porter says currently unavailable.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://net-a-porter.com/en-us/shop/product/demellier/bags/tote-bags/new-york-midi-textured-leather-tote/1647597314673295",
+   "status": "sold_out",
+   "note": "Net-a-Porter says currently unavailable.",
+   "replacement": "https://www.net-a-porter.com/en-us/shop/product/demellier/bags/tote-bags/new-york-midi-textured-leather-tote/1647597314670248",
+   "replacement_status": "ok",
+   "price_usd": 595
+  },
+  {
+   "url": "https://us.loropiana.com/en/woman/knitwear/parksville-turtleneck-FRW1173_W000.html",
+   "status": "ok",
+   "note": "Live, 6 sizes available, Blue Navy.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 2250
+  },
+  {
+   "url": "https://us.loropiana.com/en/woman/knitwear/parksville-crewneck-FAM9054_100B.html",
+   "status": "ok",
+   "note": "Live, 5 sizes available, White Titanium.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 2250
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-cashmere-sweater-beige-p01186849",
+   "status": "ok",
+   "note": "Live crewneck on Mytheresa US, sizes in stock.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1450
+  },
+  {
+   "url": "https://shop.brunellocucinelli.com/en-ua/women/ready-to-wear/knitwear/cashmere-cardigan-242M12170206.html",
+   "status": "non_us",
+   "note": "Ukraine storefront, EUR price, shipping suspended.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.net-a-porter.com/en-us/shop/product/khaite/clothing/round-neck/mae-cashmere-sweater/46376663162956126",
+   "status": "ok",
+   "note": "Live on Net-a-Porter US, Brown, add to bag.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1580
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/khaite-scarlet-cashmere-blend-cardigan-grey-p00455302",
+   "status": "ok",
+   "note": "Live, some sizes low stock; listed cashmere-blend.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 2200
+  },
+  {
+   "url": "https://johnstonsofelgin.com/products/iris-classic-black-cashmere-cardigan",
+   "status": "non_us",
+   "note": "UK storefront, GBP price.",
+   "replacement": "https://johnstonsofelgin.com/en-us/products/iris-classic-black-cashmere-cardigan",
+   "replacement_status": "ok",
+   "price_usd": 995
+  },
+  {
+   "url": "https://johnstonsofelgin.com/en-us/products/lunan-classic-rose-pink-cashmere-crew-jumper",
+   "status": "ok",
+   "note": "Live US store; feed shows XS, M, L available.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 850
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/the-row-noler-cashmere-sweater-brown-p01149641",
+   "status": "ok",
+   "note": "Live, on sale 50% off, several sizes left.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 850
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/the-row-kensington-cashmere-turtleneck-sweater-black-p00558062",
+   "status": "ok",
+   "note": "Live, M low stock, L last piece.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 1290
+  },
+  {
+   "url": "https://www.barrie.com/en/products/round-neck-cashmere-jumper-briar-rose-pink-c159395753",
+   "status": "non_us",
+   "note": "France storefront, EUR 1,200.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://barrie.com/en/products/iconic-cashmere-cardigan-holly-c159201365",
+   "status": "non_us",
+   "note": "European storefront, EUR pricing.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": null
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/lisa-yang-mable-cashmere-sweater-blue-p01134482",
+   "status": "ok",
+   "note": "Live, sale 20% off, one size last piece.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 404
+  },
+  {
+   "url": "https://www.ralphlauren.com/women-clothing-sweaters/the-iconic-cable-knit-cashmere-sweater/0046014775.html",
+   "status": "ok",
+   "note": "Live; Fall Yellow sold out, other colours shown.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 498
+  },
+  {
+   "url": "https://www.ralphlauren.com/women-clothing-sweaters/cable-knit-cashmere-crewneck-cardigan/648888.html",
+   "status": "ok",
+   "note": "Live; Cream sold out, three other colours listed.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 498
+  },
+  {
+   "url": "https://www.mytheresa.com/us/en/women/toteme-cashmere-sweater-grey-p01136684",
+   "status": "ok",
+   "note": "Live, sale 30% off, some sizes sold out.",
+   "replacement": null,
+   "replacement_status": null,
+   "price_usd": 525
+  }
+ ]
+}

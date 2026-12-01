@@ -1,0 +1,1297 @@
+{
+ "checked": "2026-12-01",
+ "items": [
+  {
+   "cat": "trousers",
+   "b": "Ralph Lauren Collection",
+   "n": "Dean Wool Gabardine Pant",
+   "list_price": 1190,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.ralphlauren.com/women-clothing-pants/dean-wool-gabardine-pant/100034124.html",
+     "status": "sold_out",
+     "current_price_usd": 1190,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Cream and black: all sizes unavailable"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/designers/ralph-lauren-collection/clothing/pants",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only Dean linen pants ($1,090) listed, not gabardine"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/designer/ralph-lauren-collection/clothing/pants",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only Dean linen pants ($763, was $1,090) listed"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search page blank to bot; no product URL found"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/product/ralph-lauren-collection-dean-ii-wool-blend-pants-0400026616703.html",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only Dean II wool-blend ($1,190), a different style"
+    },
+    {
+     "store": "bloomingdales",
+     "url": "https://www.bloomingdales.com/shop/product/ralph-lauren-collection-dean-wool-gabardine-pants?ID=6330222",
+     "status": "ok",
+     "current_price_usd": 1190,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Full price in search grid; stock not verified"
+    }
+   ]
+  },
+  {
+   "cat": "denim",
+   "b": "Khaite",
+   "n": "Kerrie Jean (Benson), rigid mid-rise barrel/bowed wide leg",
+   "list_price": 640,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://khaite.com/collections/denim/products/kerrie-jean-in-benson",
+     "status": "ok",
+     "current_price_usd": 640,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Full price; only sizes 30 and 32"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/khaite-kerrie-mid-rise-wide-leg-jeans-blue-p00992498",
+     "status": "ok",
+     "current_price_usd": 640,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Full price; two Kerrie washes at $640"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/product/khaite/kerrie-distressed-low-rise-straight-leg-jeans/1647597349546286",
+     "status": "ok",
+     "current_price_usd": 640,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Distressed Kerrie wash; full price; sizes 26-29"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search page blank to bot; no product URL found"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/search?q=khaite+kerrie",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search shows Khaite but no Kerrie"
+    },
+    {
+     "store": "bloomingdales",
+     "url": "https://www.bloomingdales.com/shop/featured/khaite+kerrie",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search returned no Khaite items"
+    }
+   ]
+  },
+  {
+   "cat": "denim",
+   "b": "Citizens of Humanity",
+   "n": "Zurie High-Rise Straight",
+   "list_price": 260,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://citizensofhumanity.com/search?q=zurie",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Brand site search shows no Zurie"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/citizens-of-humanity-zurie-low-rise-straight-leg-jeans-blue-p01115559",
+     "status": "ok",
+     "current_price_usd": 350,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Blue wash at $350, above our list"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/product/citizens-of-humanity/clothing/straight-leg/zurie-high-rise-straight-leg-jeans/46376663162940664",
+     "status": "ok",
+     "current_price_usd": 130,
+     "was_price_usd": 260,
+     "on_sale": true,
+     "final_sale": null,
+     "note": "Black, 50% off; only sizes 31-33 left"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search page blank to bot; no product URL found"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/search?q=citizens+of+humanity+zurie",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search shows other CoH styles, no Zurie"
+    },
+    {
+     "store": "bloomingdales",
+     "url": "https://www.bloomingdales.com/shop/featured/citizens-of-humanity-zurie?ss=true",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search shows other CoH jeans, no Zurie"
+    }
+   ]
+  },
+  {
+   "cat": "denim",
+   "b": "Re/Done",
+   "n": "70s High Rise Rigid Stove Pipe",
+   "list_price": 265,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://shopredone.com/products/stove-pipe-rigid-182-medium-vain",
+     "status": "sold_out",
+     "current_price_usd": 185,
+     "was_price_usd": 265,
+     "on_sale": true,
+     "final_sale": true,
+     "note": "Rigid Medium Vain; marked final sale; sizes unavailable"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/designers/re-done/clothing/jeans",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Re/Done collection currently unavailable on US site"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/product/re-done/rigid-stove-pipe-high-rise-straight-leg-jeans/1125195",
+     "status": "ok",
+     "current_price_usd": 133,
+     "was_price_usd": 265,
+     "on_sale": true,
+     "final_sale": null,
+     "note": "Black, 50% off; only size 31 left"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search page blank to bot; no product URL found"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/product/re%2Fdone-70s-stove-pipe-straight-jeans-0400013871670.html",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only stretch 70s Stove Pipe ($99.37), not rigid"
+    },
+    {
+     "store": "bloomingdales",
+     "url": "https://www.bloomingdales.com/shop/product/p?ID=4622938",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only stretch 'Mid 70s' stove pipe found; not rigid"
+    }
+   ]
+  },
+  {
+   "cat": "denim",
+   "b": "Levi's Made in Japan",
+   "n": "Women's '70s 501 Jeans, Made in Japan, dark wash",
+   "list_price": 250,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.levi.com/US/en_US/clothing/women/jeans/straight/1970s-501-original-womens-jeans/p/004TF0000",
+     "status": "ok",
+     "current_price_usd": 250,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Full price; per-size stock not shown"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/designers/levis/clothing/jeans",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "No Levi's designer page on US site"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/designer/levis/clothing/jeans",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "No Levi's designer page on US site"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search page blank to bot; no product URL found"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/search?q=levis+70s+501+jeans",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only Levi's x Sacai jeans in search"
+    },
+    {
+     "store": "bloomingdales",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Levi's stocked; Made in Japan 501 not searched"
+    }
+   ]
+  },
+  {
+   "cat": "denim",
+   "b": "Agolde",
+   "n": "Ren High Rise Wide Leg (Chapter, rigid)",
+   "list_price": 248,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://agolde.com/products/ren-high-rise-wide-leg-chapter",
+     "status": "ok",
+     "current_price_usd": 248,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Full price; size 26 unavailable"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/agolde-ren-wide-leg-jeans-white-p01265858",
+     "status": "ok",
+     "current_price_usd": 330,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "White Ren wide-leg $330; Ren 32 blue $320; above list"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/product/agolde/clothing/wide-leg/ren-high-rise-wide-leg-jeans/1647597346691661",
+     "status": "sold_out",
+     "current_price_usd": 132,
+     "was_price_usd": 220,
+     "on_sale": true,
+     "final_sale": null,
+     "note": "Black, 40% off but sold out"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search page blank to bot; no product URL found"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/search?q=agolde+ren+wide+leg",
+     "status": "ok",
+     "current_price_usd": 238,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Ren High-Rise Jeans tile, full price; wash not shown"
+    },
+    {
+     "store": "bloomingdales",
+     "url": "https://www.bloomingdales.com/shop/product/agolde-ren-high-rise-wide-leg-jeans-in-lemon-zest?ID=5935940",
+     "status": "ok",
+     "current_price_usd": 77.4,
+     "was_price_usd": 258,
+     "on_sale": true,
+     "final_sale": null,
+     "note": "Lemon Zest wash 70% off; Chapter $248 full price"
+    }
+   ]
+  },
+  {
+   "cat": "dresses_day",
+   "b": "The Row",
+   "n": "Ribbed wool knit maxi dress (Danielas / ribbed-knit maxi family)",
+   "list_price": 2890,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.therow.com/search?q=danielas",
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "therow.com refused automated fetch; not checked"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/the-row-ribbed-knit-wool-maxi-dress-grey-p00855044",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "US page not found; not in US maxi listing"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/product/the-row/danielas-ribbed-wool-blend-maxi-dress/1647597317180980",
+     "status": "ok",
+     "current_price_usd": 867,
+     "was_price_usd": 2890,
+     "on_sale": true,
+     "final_sale": true,
+     "note": "Gray, 70% off; final sale; only M and L"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search page blank to bot; no product URL found"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/search?q=the+row+ribbed+maxi+dress",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search returned no The Row items"
+    },
+    {
+     "store": "bloomingdales",
+     "url": "https://www.bloomingdales.com/shop/all-designers?id=1001351",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "The Row not in designer index"
+    }
+   ]
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Loro Piana",
+   "n": "Nevis silk shirt dress (with separate silk slip)",
+   "list_price": 4695,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://us.loropiana.com/en/woman/dresses/nevis-dress-FAP8234_20H0.html",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "US Nevis URL redirects to dress list; Nevis not shown"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/loro-piana-nevis-silk-shirt-dress-beige-p01069289",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "US page errors; listed only on non-US sites"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/designer/loro-piana/clothing/dresses",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "No Nevis or silk shirt dress found in listing"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search page blank to bot; no product URL found"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/search?q=loro+piana+nevis+dress",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search returned no Loro Piana dresses"
+    },
+    {
+     "store": "bloomingdales",
+     "url": "https://www.bloomingdales.com/shop/all-designers?id=1001351",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Loro Piana not in designer index"
+    }
+   ]
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Brunello Cucinelli",
+   "n": "Monili-trim viscose-linen midi dress (lined)",
+   "list_price": 3900,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://shop.brunellocucinelli.com/en-us/search?q=dress%20with%20monili",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "US site search returned zero monili dresses"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-midi-dress-beige-p01143584",
+     "status": "ok",
+     "current_price_usd": 2730,
+     "was_price_usd": 3900,
+     "on_sale": true,
+     "final_sale": true,
+     "note": "Earth Brown, 30% off; final sale; blue $2,320 (was $2,900)"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/designer/brunello-cucinelli/clothing/dresses",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "No monili viscose-linen midi in dress listing"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search page blank to bot; no product URL found"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/product/brunello-cucinelli-viscose-and-linen-fluid-twill-dress-with-monili-0400027978839.html",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Viscose-linen monili dress $3,100 but unlined; different style"
+    },
+    {
+     "store": "bloomingdales",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Brand stocked; product search not run"
+    }
+   ]
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Alaïa",
+   "n": "Knitted pleated wool fit-and-flare midi dress",
+   "list_price": 4750,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.maison-alaia.com/us/dress_cod33002997tm.html",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Brand site shows no such dress in browsable listing"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/alaia-knitted-wool-midi-dress-grey-p01112242",
+     "status": "ok",
+     "current_price_usd": 4750,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Full price; all sizes available; 30-day returns"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/designer/alaia/clothing/dresses",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only other pleated knit midis ($3,450, $5,290)"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search page blank to bot; no product URL found"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/search?q=alaia+knit+pleated+midi+dress",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only Alaïa 3D sculpted knit midi ($4,450)"
+    },
+    {
+     "store": "bloomingdales",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Brand stocked; product search not run"
+    }
+   ]
+  },
+  {
+   "cat": "dresses_day",
+   "b": "Akris",
+   "n": "Double-face wool flannel sheath dress (jewel neck, midi, flared asymmetric hem)",
+   "list_price": null,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://akris.com/en-us/products/aa-sleeveless-sheath-dress-navy",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Similar double-face sheaths $2,190-$2,490; hem detail unconfirmed"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/designers/akris/clothing/dresses",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Akris dresses page not found on US site"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/designer/akris/clothing/dresses",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Akris dresses page not found on US site"
+    },
+    {
+     "store": "nordstrom",
+     "url": "https://www.nordstrom.com/s/double-face-wool-flannel-sheath-dress/8263662",
+     "status": "sold_out",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Page says sold out, no longer available"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/product/akris-double-faced-wool-sheath-dress-0400026229739.html",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "V-neck stretch double-face sheath, $1,794; different style"
+    },
+    {
+     "store": "bloomingdales",
+     "url": "https://www.bloomingdales.com/shop/all-designers?id=1001351",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Akris not in designer index"
+    }
+   ]
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Valentino",
+   "n": "Cady Couture silk sheath gown (slip-on)",
+   "list_price": 10500,
+   "stores": [
+    {
+     "store": "brand",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Brand site not checked; no URL found in search"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/valentino-cady-couture-gown-red-p01108295",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only VLogo zip-back column gown ($5,760, was $7,200)"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/designer/valentino-garavani/clothing/gowns",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Gowns listing URL errored; no match found"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search page blank to bot; no product URL found"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/product/valentino-garavani-cady-couture-long-dress-0400027959475.html",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only one-shoulder cape-sleeve Cady gowns, $11,200+"
+    },
+    {
+     "store": "bloomingdales",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Brand stocked; product search not run"
+    }
+   ]
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Carolina Herrera",
+   "n": "Kennedy Gown (silk faille one-shoulder bow trumpet gown)",
+   "list_price": 3490,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.carolinaherrera.com/us/en/search?q=kennedy",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Brand search for Kennedy returns fragrance only"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/designers/carolina-herrera/clothing/dresses",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "No Kennedy; nearest bow faille gown $3,990"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/product/carolina-herrera/clothing/gowns/one-sleeve-bow-detailed-layered-silk-crepe-and-faille-gown/46376663162962255",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Different one-sleeve crepe-and-faille bow gown"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search page blank to bot; no product URL found"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/search?q=carolina+herrera+one+shoulder+bow+gown",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only a floral one-shoulder ruffled gown"
+    },
+    {
+     "store": "bloomingdales",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Brand stocked; product search not run"
+    }
+   ]
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Alaïa",
+   "n": "Knit skater dress (fit-and-flare)",
+   "list_price": 2870,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.maison-alaia.com/us/dress_cod33002997tm.html",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Skater dress URL redirects to new-in listing"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/alaia-skater-minidress-white-p01018663",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only open-knit skater minidress variant, $4,250"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/designer/alaia/clothing/dresses",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "No skater dresses in dress listing"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search page blank to bot; no product URL found"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/product/ala%C3%AFa-stretch-knit-skater-minidress-0400016804960.html",
+     "status": "sold_out",
+     "current_price_usd": 3650,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Stretch-knit skater minidress sold out"
+    },
+    {
+     "store": "bloomingdales",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Brand stocked; product search not run"
+    }
+   ]
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Chanel",
+   "n": "Long silk dress with tweed trim",
+   "list_price": null,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.chanel.com/us/fashion/p/P81147V73897M9790/long-dress-silk-mixed-fibers/",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Chanel ready-to-wear sold in boutiques only"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/designers/chanel",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Chanel page lists zero products"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/designer/chanel",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "No Chanel designer page on US site"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search page blank to bot; not checked"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/search?q=chanel+long+silk+dress",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search shows only Chanel jewelry, no apparel"
+    },
+    {
+     "store": "bloomingdales",
+     "url": "https://www.bloomingdales.com/buy/chanel",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Chanel listed for beauty only"
+    }
+   ]
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Saint Laurent",
+   "n": "Long-sleeve silk-blend midi dress (oversized shoulder)",
+   "list_price": null,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.ysl.com/en-us/search?q=silk%20midi%20dress",
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "ysl.com refused automated fetch"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/saint-laurent-silk-blend-midi-dress-pink-p01110760",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "US page shows 'no longer online'"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/designer/saint-laurent/clothing/dresses",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "No long-sleeve oversized-shoulder silk-blend midi listed"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search page blank to bot; no product URL found"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/search?q=saint+laurent+silk+midi+dress",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search showed no Saint Laurent dresses"
+    },
+    {
+     "store": "bloomingdales",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Brand stocked; product search not run"
+    }
+   ]
+  },
+  {
+   "cat": "heels",
+   "b": "Manolo Blahnik",
+   "n": "BB 70 pump, kid leather",
+   "list_price": 865,
+   "stores": [
+    {
+     "store": "brand",
+     "url": "https://www.manoloblahnik.com/us/bb-70-11170.html",
+     "status": "ok",
+     "current_price_usd": 895,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Black kid suede at $895; free returns"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/manolo-blahnik-bb-leather-pumps-brown-p01262297",
+     "status": "ok",
+     "current_price_usd": 865,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Brown leather full price; 30-day returns"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/product/manolo-blahnik/shoes/mid-heel/bb-70-suede-pumps/46376663162877774",
+     "status": "ok",
+     "current_price_usd": 895,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Dark brown suede full price; few sizes"
+    },
+    {
+     "store": "nordstrom",
+     "url": "https://www.nordstrom.com/s/manolo-blahnik-bb-pointy-toe-pump-women/3209276",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only 105mm BB found, no longer available"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/product/manolo-blahnik-bb-70mm-leather-stiletto-pumps-0400001347745.html",
+     "status": "ok",
+     "current_price_usd": 975,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Leather BB 70mm $975 full price"
+    },
+    {
+     "store": "bloomingdales",
+     "url": "https://www.bloomingdales.com/shop/all-designers?id=1001351",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Manolo Blahnik not in designer index"
+    }
+   ]
+  },
+  {
+   "cat": "heels",
+   "b": "Gianvito Rossi",
+   "n": "Gianvito 70 leather pump",
+   "list_price": 850,
+   "stores": [
+    {
+     "store": "brand",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Brand search URL errored; price not verified"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/gianvito-rossi-gianvito-70-suede-pumps-black-p00203931",
+     "status": "ok",
+     "current_price_usd": 850,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Black suede full price; 30-day returns"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/product/gianvito-rossi/shoes/mid-heel/gianvito-70-leather-pumps/1647597321400062",
+     "status": "ok",
+     "current_price_usd": 850,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Black leather full price; most sizes"
+    },
+    {
+     "store": "nordstrom",
+     "url": "https://www.nordstrom.com/brands/gianvito-rossi--16898/women/shoes",
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Brand carried; Gianvito 70 URL not found, search blocked"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/product/gianvito-rossi-70mm-leather-pumps-0400027339021.html",
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Only cap-toe 70mm leather pump ($995)"
+    },
+    {
+     "store": "bloomingdales",
+     "url": "https://www.bloomingdales.com/shop/product/gianvito-rossi-womens-gianvito-70-pumps?ID=5203727",
+     "status": "ok",
+     "current_price_usd": 850,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Suede colours $850-$875, full price"
+    }
+   ]
+  },
+  {
+   "cat": "heels",
+   "b": "Roger Vivier",
+   "n": "Belle Vivier 45 pump (calf or suede)",
+   "list_price": 985,
+   "stores": [
+    {
+     "store": "brand",
+     "url": null,
+     "status": "no_match",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Brand search URL errored; price not verified"
+    },
+    {
+     "store": "mytheresa",
+     "url": "https://www.mytheresa.com/us/en/women/roger-vivier-belle-vivier-leather-pumps-black-p00244960",
+     "status": "ok",
+     "current_price_usd": 985,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": false,
+     "note": "Black leather full price; limited sizes"
+    },
+    {
+     "store": "net-a-porter",
+     "url": "https://www.net-a-porter.com/en-us/shop/product/roger-vivier/shoes/mid-heel/belle-vivier-45-suede-pumps/46376663162873003",
+     "status": "ok",
+     "current_price_usd": 597,
+     "was_price_usd": 995,
+     "on_sale": true,
+     "final_sale": null,
+     "note": "Brown suede 40% off; only IT 41 left"
+    },
+    {
+     "store": "nordstrom",
+     "url": null,
+     "status": "blocked",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Search page blank to bot; no product URL found"
+    },
+    {
+     "store": "saks",
+     "url": "https://www.saksfifthavenue.com/product/roger-vivier-belle-vivier-45mm-leather-pumps-0400089849845.html",
+     "status": "ok",
+     "current_price_usd": 682.5,
+     "was_price_usd": 975,
+     "on_sale": true,
+     "final_sale": null,
+     "note": "Black leather 30% off; stock by size not shown"
+    },
+    {
+     "store": "bloomingdales",
+     "url": "https://www.bloomingdales.com/shop/all-designers?id=1001351",
+     "status": "not_carried",
+     "current_price_usd": null,
+     "was_price_usd": null,
+     "on_sale": false,
+     "final_sale": null,
+     "note": "Roger Vivier not in designer index"
+    }
+   ]
+  }
+ ]
+}

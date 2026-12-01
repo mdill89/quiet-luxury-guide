@@ -1,0 +1,1516 @@
+{
+ "category": "boots",
+ "checked_date": "2026-11-30",
+ "method": "Step 8b REVISION weights: 0.25 resale + 0.25 demand (incl. hype) + 0.20 insider + 0.15 full-price + 0.15 taste. resale_score anchors: >=100%->10; 40-99%->pct/10; 25-40%->linear 2-4; <=25%->2. Resale from TRR asking prices vs TRR est. retail where earlier research had a usable sample, else Poshmark SOLD listings (sold price vs seller-stated original; listings in the 72-77.5% band dropped as dealer new-stock clusters). Category subset used when n>=8, else brand-level (flagged). Cross-check where both sources exist (Gucci, Khaite, Louboutin, Gianvito Rossi, Chanel flats) put them within about 10 points. Full-price and insider are brand-level unless stated. trend_volatility = momentum - staying_power >= 3. Score null only if resale missing (none here).",
+ "brands": [
+  {
+   "brand": "R.M. Williams",
+   "reference_item": "Comfort Craftsman boot, chestnut yearling leather, comfort rubber sole",
+   "resale_pct": 25,
+   "resale_score": 2.0,
+   "demand_score": 5,
+   "insider_score": 4,
+   "fullprice_score": 6,
+   "taste_score": 8,
+   "momentum": 5,
+   "staying_power": 9,
+   "since_year": 1966,
+   "since_year_source": "Brand calls it its best-selling boot since 1966 (brand claim, in research/boots.json)",
+   "trend_volatility": false,
+   "score": 4.65,
+   "evidence": {
+    "resale": {
+     "note": "25% of retail. Poshmark sold RMW women's n=41 (median 25%).",
+     "sources": [
+      "https://poshmark.com/brand/R.M._Williams-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. Australian Army parade boot since 2013; owned by Tattarang since 2020.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://en.wikipedia.org/wiki/R._M._Williams_(company)"
+     ]
+    },
+    "insider": {
+     "note": "Heritage credibility; not cited in women's quiet-luxury lists fetched.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "No markdown evidence collected; brand sells mostly direct. Neutral-positive, flagged.",
+     "sources": []
+    },
+    "taste": {
+     "note": "Plain Chelsea recognised by its one-piece upper and shape; small branded pull tab.",
+     "sources": []
+    }
+   },
+   "confidence": "medium",
+   "flags": [
+    "full-price score has no direct evidence"
+   ]
+  },
+  {
+   "brand": "Paraboot",
+   "reference_item": "Avoriaz women's ankle boot, Black Silk (smooth) leather",
+   "resale_pct": 38,
+   "resale_score": 3.73,
+   "demand_score": 4,
+   "insider_score": 4,
+   "fullprice_score": 5,
+   "taste_score": 7,
+   "momentum": 4,
+   "staying_power": 7,
+   "since_year": null,
+   "since_year_source": "brand signature boot; start year not found",
+   "trend_volatility": false,
+   "score": 4.53,
+   "evidence": {
+    "resale": {
+     "note": "38% of retail. Poshmark sold Paraboot n=23 after dropping 10 dealer listings at ~77% (median 38%).",
+     "sources": [
+      "https://poshmark.com/brand/Paraboot-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Cult French maker in menswear canon; not on women's quiet-luxury lists fetched.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Some women's colours on clearance at $347 on brand site (earlier research).",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Norwegian-welt silhouette; small branded heel label.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Thursday Boot Co.",
+   "reference_item": "Women's Duchess Chelsea boot, black full-grain leather",
+   "resale_pct": 51,
+   "resale_score": 5.1,
+   "demand_score": 4,
+   "insider_score": 1,
+   "fullprice_score": 4,
+   "taste_score": 8,
+   "momentum": 4,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 4.28,
+   "evidence": {
+    "resale": {
+     "note": "51% of retail. Poshmark sold Thursday n=26 (median 51%).",
+     "sources": [
+      "https://poshmark.com/brand/Thursday_Boot_Company-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. 8,822 reviews indicate steady DTC volume.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "Never cited.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "DTC with promotional events; no direct check this pass.",
+     "sources": []
+    },
+    "taste": {
+     "note": "Plain Chelsea.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "full-price score has no direct evidence; resale is vs a low list price"
+   ]
+  },
+  {
+   "brand": "Frye",
+   "reference_item": "Harness 8R women's boot, black oiled leather",
+   "resale_pct": 36,
+   "resale_score": 3.47,
+   "demand_score": 3,
+   "insider_score": 2,
+   "fullprice_score": 5,
+   "taste_score": 8,
+   "momentum": 3,
+   "staying_power": 7,
+   "since_year": null,
+   "since_year_source": "long-running heritage style; start year not found",
+   "trend_volatility": false,
+   "score": 3.97,
+   "evidence": {
+    "resale": {
+     "note": "36% of retail. Poshmark sold Frye boots n=14 (median 36%; Harness n=4 at 30%).",
+     "sources": [
+      "https://poshmark.com/brand/Frye-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not cited.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "$468 on brand site and Zappos with no markdown at check (earlier research).",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Harness ring hardware is a signature, not a logo.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "The Row",
+   "reference_item": "Zipped Boot 1, black calf leather",
+   "resale_pct": 53.6,
+   "resale_score": 5.36,
+   "demand_score": 8,
+   "insider_score": 10,
+   "fullprice_score": 5,
+   "taste_score": 10,
+   "momentum": 7,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 7.59,
+   "evidence": {
+    "resale": {
+     "note": "53.6% of retail. TRR The Row boots asking median 53.6% (n=40, range 24-89%).",
+     "sources": [
+      "https://www.therealreal.com/designers/the-row/women/shoes/boots"
+     ]
+    },
+    "demand": {
+     "note": "Lyst top 20 every quarter 2025-26 (#14 Q3-26); TRR 2026 most-searched brands.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "Defining quiet-luxury name (TRR, WWW lists).",
+     "sources": [
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/",
+      "https://www.whowhatwear.com/quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Mytheresa sale and Outnet presence; rarely on sale per WWW.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.theoutnet.com/en-tw/shop/mens/designers/the-row/shoes",
+      "https://whowhatwear.com/the-row-sale"
+     ]
+    },
+    "taste": {
+     "note": "No external branding.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Khaite",
+   "reference_item": "Marfa leather ankle boots, black",
+   "resale_pct": 49.4,
+   "resale_score": 4.94,
+   "demand_score": 7,
+   "insider_score": 8,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 7,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": true,
+   "score": 6.39,
+   "evidence": {
+    "resale": {
+     "note": "49.4% of retail. TRR Khaite boots asking median 49.4% (n=47); Poshmark sold Khaite boots n=20 at 54% agrees.",
+     "sources": [
+      "https://www.therealreal.com/designers/khaite/women/shoes/boots",
+      "https://poshmark.com/brand/KHAITE-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Khaite new at #20 Lyst Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "TRR singles out Khaite boots as high-end without logos; on WWW quiet-luxury lists.",
+     "sources": [
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/",
+      "https://www.whowhatwear.com/quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Mytheresa sale, NAP 30%.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Plain boot.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Gianvito Rossi",
+   "reference_item": "Sofia leather ankle boots, black (70mm)",
+   "resale_pct": 17,
+   "resale_score": 2.0,
+   "demand_score": 4,
+   "insider_score": 5,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 4.3,
+   "evidence": {
+    "resale": {
+     "note": "17% of retail. Brand-level: Poshmark sold GR n=26 (median 17%); TRR GR shoes asking ~25% (n=12).",
+     "sources": [
+      "https://poshmark.com/brand/Gianvito_Rossi-Women-Shoes?availability=sold_out",
+      "https://www.therealreal.com/designers/gianvito-rossi/women/shoes/shoes"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Plexi pump on TRR investment heels; boots not cited.",
+     "sources": [
+      "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+     ]
+    },
+    "fullprice": {
+     "note": "Many GR boots 20-40% off at Mytheresa; NAP 30-50%.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Plain boot.",
+     "sources": []
+    }
+   },
+   "confidence": "medium",
+   "flags": [
+    "resale brand-level (boots n=7 at 29%)"
+   ]
+  },
+  {
+   "brand": "Saint Laurent",
+   "reference_item": "Dylan leather Chelsea boots, black (95mm)",
+   "resale_pct": 30.0,
+   "resale_score": 2.67,
+   "demand_score": 7,
+   "insider_score": 4,
+   "fullprice_score": 6,
+   "taste_score": 8,
+   "momentum": 7,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": true,
+   "score": 5.32,
+   "evidence": {
+    "resale": {
+     "note": "30.0% of retail. TRR SL boots asking median 30% (n=35).",
+     "sources": [
+      "https://www.therealreal.com/designers/saint-laurent/women/shoes/boots"
+     ]
+    },
+    "demand": {
+     "note": "SL #1-5 Lyst through 2026; revenue -8% 2025.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://moodiedavittreport.com/kering-group-posts-slide-in-full-year-sales-and-profits-but-second-half-improvement-offers-positive-signals"
+     ]
+    },
+    "insider": {
+     "note": "SL shoes appear on WWW quiet-luxury shoes list; not a quiet-luxury brand.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: carried by Mytheresa but absent from its shoe sale on 2026-11-30.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/shoes",
+      "https://www.mytheresa.com/us/en/women/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Plain heeled Chelsea.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Celine",
+   "reference_item": "Triomphe Rangers Chelsea boot in suede calfskin",
+   "resale_pct": 33.0,
+   "resale_score": 3.07,
+   "demand_score": 7,
+   "insider_score": 7,
+   "fullprice_score": 7,
+   "taste_score": 4,
+   "momentum": 7,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": true,
+   "score": 5.57,
+   "evidence": {
+    "resale": {
+     "note": "33.0% of retail. TRR Celine boots asking median 33% (n=78).",
+     "sources": [
+      "https://www.therealreal.com/designers/celine/women/shoes/boots"
+     ]
+    },
+    "demand": {
+     "note": "Celine rising on Lyst: #20 Q1-26, #15 Q2-26, #10 Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "On WWW quiet-luxury brand list (updated 2026), Margaret loafer cited.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Celine shoes not carried by Mytheresa and not on its sale; no markdown evidence found.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/shoes",
+      "https://www.mytheresa.com/us/en/women/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Metal Triomphe logo hardware on the side: prominent logo hardware.",
+     "sources": []
+    }
+   },
+   "confidence": "medium",
+   "flags": [
+    "full-price inferred from non-wholesale and absence from sale lists"
+   ]
+  },
+  {
+   "brand": "Chloé",
+   "reference_item": "Susanna studded leather ankle boots, black",
+   "resale_pct": 16,
+   "resale_score": 2.0,
+   "demand_score": 7,
+   "insider_score": 3,
+   "fullprice_score": 3,
+   "taste_score": 6,
+   "momentum": 7,
+   "staying_power": 6,
+   "since_year": null,
+   "since_year_source": "house signature boot; start year not found",
+   "trend_volatility": false,
+   "score": 4.2,
+   "evidence": {
+    "resale": {
+     "note": "16% of retail. Poshmark sold Chloé ankle boots n=35 (median 16%).",
+     "sources": [
+      "https://poshmark.com/brand/Chloe-Women-Shoes-Ankle_Boots_&_Booties?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Chloé #9 Lyst Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists (Rebecca sandal on woman&home only).",
+     "sources": [
+      "https://www.womanandhome.com/us/fashion/best-quiet-luxury-shoes/"
+     ]
+    },
+    "fullprice": {
+     "note": "Mytheresa sale and NAP 30-70% (2026-11-30).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Studs and buckles: embellished statement, no logo.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Bottega Veneta",
+   "reference_item": "Lug leather ankle boots, black",
+   "resale_pct": 38.7,
+   "resale_score": 3.83,
+   "demand_score": 7,
+   "insider_score": 6,
+   "fullprice_score": 7,
+   "taste_score": 7,
+   "momentum": 7,
+   "staying_power": 4,
+   "since_year": 2020,
+   "since_year_source": "Peak coverage 2020-21 per earlier research (approximate)",
+   "trend_volatility": true,
+   "score": 6.01,
+   "evidence": {
+    "resale": {
+     "note": "38.7% of retail. TRR BV boots asking median 38.7% (n=36).",
+     "sources": [
+      "https://www.therealreal.com/designers/bottega-veneta/women/shoes/boots"
+     ]
+    },
+    "demand": {
+     "note": "BV #11 Lyst Q3-26; revenue flat 2025.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://moodiedavittreport.com/kering-group-posts-slide-in-full-year-sales-and-profits-but-second-half-improvement-offers-positive-signals"
+     ]
+    },
+    "insider": {
+     "note": "Logo-free positioning; BV mules on WWW quiet-luxury shoes list.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: carried by Mytheresa but absent from its shoe sale on 2026-11-30.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/shoes",
+      "https://www.mytheresa.com/us/en/women/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Chunky lug silhouette is the signature; trend-dated to 2020-21.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Prada",
+   "reference_item": "Monolith leather ankle boots with nylon pouch, black",
+   "resale_pct": 21,
+   "resale_score": 2.0,
+   "demand_score": 8,
+   "insider_score": 5,
+   "fullprice_score": 7,
+   "taste_score": 3,
+   "momentum": 8,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": "Monolith c.2019; not verified",
+   "trend_volatility": true,
+   "score": 5.0,
+   "evidence": {
+    "resale": {
+     "note": "21% of retail. Poshmark sold Prada ankle boots n=20 (median 21%; one Monolith at 35%).",
+     "sources": [
+      "https://poshmark.com/brand/Prada-Women-Shoes-Ankle_Boots_&_Booties?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Prada #1 Lyst Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.theindustry.fashion/miu-miu-powers-prada-group-growth-with-35-sales-surge/"
+     ]
+    },
+    "insider": {
+     "note": "Prada classics on Tatler list; Monolith boot not cited.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: carried by Mytheresa but absent from its shoe sale on 2026-11-30.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/shoes",
+      "https://www.mytheresa.com/us/en/women/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Nylon pouch with enamel triangle logo plus lug sole: prominent logo hardware, trend-led.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Blundstone",
+   "reference_item": "#500 Original Chelsea boot (stout brown)",
+   "resale_pct": 54,
+   "resale_score": 5.4,
+   "demand_score": 4,
+   "insider_score": 2,
+   "fullprice_score": 6,
+   "taste_score": 7,
+   "momentum": 5,
+   "staying_power": 7,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 4.7,
+   "evidence": {
+    "resale": {
+     "note": "54% of retail. Poshmark sold Blundstone n=23 (median 54%).",
+     "sources": [
+      "https://poshmark.com/brand/Blundstone-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Utility brand; not cited.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Zappos $209.95 with no markdown at check (earlier research).",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Brand name printed on pull tab: small visible branding.",
+     "sources": []
+    }
+   },
+   "confidence": "medium",
+   "flags": [
+    "resale is vs a low list price"
+   ]
+  },
+  {
+   "brand": "Dr. Martens Made in England",
+   "reference_item": "1460 Vintage Made in England boot, black Quilon leather",
+   "resale_pct": 27,
+   "resale_score": 2.27,
+   "demand_score": 4,
+   "insider_score": 1,
+   "fullprice_score": 5,
+   "taste_score": 6,
+   "momentum": 4,
+   "staying_power": 9,
+   "since_year": 1960,
+   "since_year_source": "https://en.wikipedia.org/wiki/Dr._Martens",
+   "trend_volatility": false,
+   "score": 3.42,
+   "evidence": {
+    "resale": {
+     "note": "27% of retail. Brand-level: Poshmark sold Dr. Martens n=15 (median 27%); no MIE subset.",
+     "sources": [
+      "https://poshmark.com/brand/Dr._Martens-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Subculture icon, not quiet-luxury.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "UK retailer had it at GBP 175 vs 219 RRP (20% off) at check.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Yellow welt stitch and heel loop are signature elements; heel loop carries a wordmark.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "resale is all Dr. Martens, not Made in England"
+   ]
+  },
+  {
+   "brand": "Tricker's",
+   "reference_item": "Paula Chelsea boot, black Ecopel leather",
+   "resale_pct": 30,
+   "resale_score": 2.67,
+   "demand_score": 2,
+   "insider_score": 4,
+   "fullprice_score": 5,
+   "taste_score": 9,
+   "momentum": 2,
+   "staying_power": 6,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 4.07,
+   "evidence": {
+    "resale": {
+     "note": "30% of retail. Poshmark sold Tricker's n=18 (median 30%).",
+     "sources": [
+      "https://poshmark.com/brand/Tricker's-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Northampton heritage, menswear canon; not on women's lists.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "No markdown evidence collected.",
+     "sources": []
+    },
+    "taste": {
+     "note": "Plain Chelsea.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "full-price score has no direct evidence"
+   ]
+  },
+  {
+   "brand": "Crockett & Jones",
+   "reference_item": "Poppy Chelsea boot, black calf (617 last)",
+   "resale_pct": 15,
+   "resale_score": 2.0,
+   "demand_score": 2,
+   "insider_score": 4,
+   "fullprice_score": 5,
+   "taste_score": 9,
+   "momentum": 2,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 3.9,
+   "evidence": {
+    "resale": {
+     "note": "15% of retail. Poshmark sold C&J boots n=8 (median 15%).",
+     "sources": [
+      "https://poshmark.com/brand/Crockett_&_Jones-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Menswear canon; not on women's lists.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "No markdown evidence collected.",
+     "sources": []
+    },
+    "taste": {
+     "note": "Plain Chelsea.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "full-price score has no direct evidence"
+   ]
+  },
+  {
+   "brand": "Grenson",
+   "reference_item": "Nanette hiker boot, black leather",
+   "resale_pct": 22,
+   "resale_score": 2.0,
+   "demand_score": 2,
+   "insider_score": 2,
+   "fullprice_score": 2,
+   "taste_score": 8,
+   "momentum": 2,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 2.9,
+   "evidence": {
+    "resale": {
+     "note": "22% of retail. Poshmark sold Grenson n=44 (median 22%).",
+     "sources": [
+      "https://poshmark.com/brand/Grenson-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not cited.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Retailer at GBP 130 vs 325 RRP (60% off) at check.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Hiker styling, no prominent logo.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Clarks Originals",
+   "reference_item": "Women's Desert Boot, suede",
+   "resale_pct": 29,
+   "resale_score": 2.53,
+   "demand_score": 4,
+   "insider_score": 3,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 4,
+   "staying_power": 9,
+   "since_year": 1949,
+   "since_year_source": "https://en.wikipedia.org/wiki/Desert_boot",
+   "trend_volatility": false,
+   "score": 4.03,
+   "evidence": {
+    "resale": {
+     "note": "29% of retail. Poshmark sold Clarks ankle boots n=20 (median 29%).",
+     "sources": [
+      "https://poshmark.com/brand/Clarks-Women-Shoes-Ankle_Boots_&_Booties?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Design classic; not on quiet-luxury lists.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Zappos $112 vs $140 MSRP at check.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Recognised by silhouette and crepe sole; no logo.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Sam Edelman",
+   "reference_item": "Petty Chelsea bootie",
+   "resale_pct": 30,
+   "resale_score": 2.67,
+   "demand_score": 4,
+   "insider_score": 1,
+   "fullprice_score": 2,
+   "taste_score": 8,
+   "momentum": 4,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 3.37,
+   "evidence": {
+    "resale": {
+     "note": "30% of retail. Brand-level: Poshmark sold Sam Edelman n=18 (median 30%).",
+     "sources": [
+      "https://poshmark.com/brand/Sam_Edelman-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. Long-running bestseller (1,605 Zappos reviews).",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "Never cited.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Mass/off-price distribution.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Plain Chelsea with small hardware.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "resale brand-level (boots n=6)"
+   ]
+  },
+  {
+   "brand": "Stuart Weitzman",
+   "reference_item": "The 5050 over-the-knee boot (icon); ankle reference noted: 5050 Bold bootie",
+   "resale_pct": 25.6,
+   "resale_score": 2.08,
+   "demand_score": 3,
+   "insider_score": 2,
+   "fullprice_score": 2,
+   "taste_score": 8,
+   "momentum": 2,
+   "staying_power": 6,
+   "since_year": 1993,
+   "since_year_source": "https://www.yahoo.com/lifestyle/history-stuart-weitzman-man-brand-162230216.html",
+   "trend_volatility": false,
+   "score": 3.17,
+   "evidence": {
+    "resale": {
+     "note": "25.6% of retail. TRR SW boots asking median 25.6% (n=57; 7,728 items listed).",
+     "sources": [
+      "https://www.therealreal.com/designers/stuart-weitzman/women/shoes/boots"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. Classic 5050 appears discontinued at Zappos in favour of variants.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "30-40% retailer markdowns; brand site heavy discounting.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Recognisable silhouette, no logo.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Hermès",
+   "reference_item": "Jumping boot (riding boot)",
+   "resale_pct": 57.1,
+   "resale_score": 5.71,
+   "demand_score": 7,
+   "insider_score": 10,
+   "fullprice_score": 9,
+   "taste_score": 8,
+   "momentum": 6,
+   "staying_power": 8,
+   "since_year": null,
+   "since_year_source": "equestrian house signature; start year not found",
+   "trend_volatility": false,
+   "score": 7.73,
+   "evidence": {
+    "resale": {
+     "note": "57.1% of retail. TRR Jumping boot asking median 57.1% (n=7); all Hermès women's boots 53.5% (n=76). Poshmark sold Hermès boots n=2 at ~42%.",
+     "sources": [
+      "https://www.therealreal.com/designers/hermes/women/shoes/boots",
+      "https://poshmark.com/brand/Hermes-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Hermès +5.5% 2025 in a declining market; not in Lyst top 20.",
+     "sources": [
+      "https://leatherbiz.com/News/174314"
+     ]
+    },
+    "insider": {
+     "note": "Benchmark discretion house.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment",
+      "https://www.womanandhome.com/us/fashion/best-quiet-luxury-shoes/"
+     ]
+    },
+    "fullprice": {
+     "note": "No public sales; twice-yearly Paris sample sales.",
+     "sources": [
+      "https://finance.yahoo.com/news/10-brands-never-sale-110003779.html"
+     ]
+    },
+    "taste": {
+     "note": "Strap-and-buckle equestrian design is the signature; no logo print.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Loro Piana",
+   "reference_item": "Open Walk ankle boot (women's, beaver-fur lined version)",
+   "resale_pct": 29,
+   "resale_score": 2.53,
+   "demand_score": 5,
+   "insider_score": 10,
+   "fullprice_score": 8,
+   "taste_score": 9,
+   "momentum": 5,
+   "staying_power": 6,
+   "since_year": null,
+   "since_year_source": "brand signature boot; start year not found",
+   "trend_volatility": false,
+   "score": 6.43,
+   "evidence": {
+    "resale": {
+     "note": "29% of retail. Brand-level: Poshmark sold LP shoes n=13 (median 29%); boots n=1.",
+     "sources": [
+      "https://poshmark.com/brand/Loro_Piana-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Defining quiet-luxury label (TRR, SCMP).",
+     "sources": [
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/",
+      "https://www.scmp.com/magazines/style/fashion/trends/article/3281717/how-build-wardrobe-classic-timeless-essentials-women-covet-brunello-cucinelli-loro-piana-and-row"
+     ]
+    },
+    "fullprice": {
+     "note": "Not on Mytheresa or NAP sale pages; inferred.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Unbranded, recognised by shape and materials.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "resale brand-level (boots n=1)"
+   ]
+  },
+  {
+   "brand": "Brunello Cucinelli",
+   "reference_item": "Monili leather Chelsea boots, black",
+   "resale_pct": 50.0,
+   "resale_score": 5.0,
+   "demand_score": 6,
+   "insider_score": 9,
+   "fullprice_score": 5,
+   "taste_score": 7,
+   "momentum": 5,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 6.35,
+   "evidence": {
+    "resale": {
+     "note": "50.0% of retail. TRR BC boots asking median 50% (n=82).",
+     "sources": [
+      "https://www.therealreal.com/designers/brunello-cucinelli/women/shoes/boots"
+     ]
+    },
+    "demand": {
+     "note": "Revenue +11.5% at constant FX in 2025 to EUR 1.4bn. Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://en.ilsole24ore.com/art/brunello-cucinelli-2025-double-digit-increases-in-revenues-and-profitability-AIwtyqUB",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Core quiet-luxury name (SCMP piece).",
+     "sources": [
+      "https://www.scmp.com/magazines/style/fashion/trends/article/3281717/how-build-wardrobe-classic-timeless-essentials-women-covet-brunello-cucinelli-loro-piana-and-row"
+     ]
+    },
+    "fullprice": {
+     "note": "On Mytheresa sale and NAP at 50% (2026-11-30).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Monili bead trim is a signature, not a logo.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Isabel Marant",
+   "reference_item": "Dicker suede ankle boots, brown",
+   "resale_pct": 30.8,
+   "resale_score": 2.77,
+   "demand_score": 3,
+   "insider_score": 2,
+   "fullprice_score": 3,
+   "taste_score": 6,
+   "momentum": 3,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": "2010s cult boot; start year not found",
+   "trend_volatility": false,
+   "score": 3.19,
+   "evidence": {
+    "resale": {
+     "note": "30.8% of retail. TRR IM boots asking median 30.8% (n=48).",
+     "sources": [
+      "https://www.therealreal.com/designers/isabel-marant/women/shoes/boots"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. Dicker appears to be being cleared.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Mytheresa 30% off; brand on Mytheresa sale.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "2010s slouch silhouette with buckle; trend-dated.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Toteme",
+   "reference_item": "Leather ankle boots (Bark), black",
+   "resale_pct": 32,
+   "resale_score": 2.93,
+   "demand_score": 4,
+   "insider_score": 8,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 4,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 5.28,
+   "evidence": {
+    "resale": {
+     "note": "32% of retail. Poshmark sold Toteme boots n=13 (median 32%).",
+     "sources": [
+      "https://poshmark.com/brand/Toteme-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20; falling in Q2-26 highlights.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "On TRR and WWW quiet-luxury brand lists; Toteme shoes on WWW quiet-luxury shoes list.",
+     "sources": [
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/",
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Mytheresa sale and NAP sale designer filter.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Plain boot.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Paris Texas",
+   "reference_item": "Bettina 25 leather ankle boots, brown",
+   "resale_pct": 28,
+   "resale_score": 2.4,
+   "demand_score": 4,
+   "insider_score": 2,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 3.8,
+   "evidence": {
+    "resale": {
+     "note": "28% of retail. Poshmark sold Paris Texas boots n=13 after dropping dealer cluster (median 28%).",
+     "sources": [
+      "https://poshmark.com/brand/Paris_Texas-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not cited.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Mytheresa 20-40% and NAP 30-50%; dealer new stock ~27% off.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Plain boot.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Aeyde",
+   "reference_item": "Caspar leather Chelsea boots, black",
+   "resale_pct": 38,
+   "resale_score": 3.73,
+   "demand_score": 4,
+   "insider_score": 6,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 5,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 4.93,
+   "evidence": {
+    "resale": {
+     "note": "38% of retail. Poshmark sold Aeyde boots n=10 (median 38%; summary-level read).",
+     "sources": [
+      "https://poshmark.com/brand/aeyde-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. WWW 2026 NYC It shoe brand.",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/shoes/popular-nyc-shoe-brands-2026"
+     ]
+    },
+    "insider": {
+     "note": "WWW 2026 understated-luxury framing.",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/shoes/popular-nyc-shoe-brands-2026"
+     ]
+    },
+    "fullprice": {
+     "note": "NAP 40-70% off.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Plain Chelsea.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Christian Louboutin",
+   "reference_item": "La Pigalle leather ankle boots, black (100mm)",
+   "resale_pct": 47.8,
+   "resale_score": 4.78,
+   "demand_score": 5,
+   "insider_score": 4,
+   "fullprice_score": 7,
+   "taste_score": 8,
+   "momentum": 5,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 5.5,
+   "evidence": {
+    "resale": {
+     "note": "47.8% of retail. TRR CL boots asking median 47.8% (n=30).",
+     "sources": [
+      "https://www.therealreal.com/designers/christian-louboutin/women/shoes/boots"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. UK turnover -7%.",
+     "sources": [
+      "https://fashionunited.uk/news/business/christian-louboutin-uk-navigates-challenging-retail-landscape-in-fy25/2025123085521"
+     ]
+    },
+    "insider": {
+     "note": "Pigalle pump on Tatler list; boots not cited.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: carried by Mytheresa but absent from its shoe sale on 2026-11-30.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/shoes",
+      "https://www.mytheresa.com/us/en/women/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Red sole signature; plain upper.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "By Far",
+   "reference_item": "Sofia black leather ankle boot",
+   "resale_pct": 34,
+   "resale_score": 3.2,
+   "demand_score": 4,
+   "insider_score": 3,
+   "fullprice_score": 3,
+   "taste_score": 8,
+   "momentum": 4,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 4.05,
+   "evidence": {
+    "resale": {
+     "note": "34% of retail. Poshmark sold By Far ankle boots n=34 (median 34%).",
+     "sources": [
+      "https://poshmark.com/brand/BY_FAR-Women-Shoes-Ankle_Boots_&_Booties?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Molly flat on WWW quiet-luxury shoes list.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "On Mytheresa sale; brand discounts at checkout.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Plain boot.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Larroudé",
+   "reference_item": "Milan Flat Bootie, black water-resistant leather",
+   "resale_pct": 30,
+   "resale_score": 2.67,
+   "demand_score": 2,
+   "insider_score": 3,
+   "fullprice_score": 2,
+   "taste_score": 9,
+   "momentum": 2,
+   "staying_power": 2,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 3.42,
+   "evidence": {
+    "resale": {
+     "note": "30% of retail. Poshmark sold Larroudé boots n=9 (median 30%).",
+     "sources": [
+      "https://poshmark.com/brand/Larroude-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. Entire boot range 60% off.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "Mini Annie sandal on WWW quiet-luxury shoes list only.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Boot range at 60% off on brand site.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Plain bootie.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Vince",
+   "reference_item": "Rue leather Chelsea boots, black",
+   "resale_pct": 17,
+   "resale_score": 2.0,
+   "demand_score": 2,
+   "insider_score": 3,
+   "fullprice_score": 1,
+   "taste_score": 9,
+   "momentum": 2,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 3.1,
+   "evidence": {
+    "resale": {
+     "note": "17% of retail. Poshmark sold Vince ankle boots n=25 (median 17%).",
+     "sources": [
+      "https://poshmark.com/brand/Vince-Women-Shoes-Ankle_Boots_&_Booties?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Vince sandals on WWW quiet-luxury shoes list.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "NAP shown 70% off; boots mainly through DSW.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Plain Chelsea.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  }
+ ]
+}

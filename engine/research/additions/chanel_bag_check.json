@@ -1,0 +1,167 @@
+{
+ "brand": "Chanel",
+ "category": "handbags",
+ "checked_date": "2026-11-30",
+ "reference_item": "Classic 11.12 Handbag (Medium Classic Flap), grained calfskin ('caviar'). Resale sample is the same item (Fashionphile 'Caviar Quilted Medium Double Flap'); chevron, metallic and iridescent caviar variants excluded.",
+ "criteria_updates": {
+  "Leather": {
+   "score": 3.5,
+   "basis": "spec + proxy",
+   "anchor_before_mill_penalty": 4.0,
+   "gates_applied": [
+    "coated/corrected-grain gate (max 3): NOT fired; no credible source establishes a coating or a buffed (corrected) surface, see caviar_finish_finding",
+    "leather-type-undisclosed gate (max 3.5): not fired; Chanel discloses grained calfskin",
+    "tannery undisclosed: minus 0.5 (mill rule revision)"
+   ],
+   "evidence": "Unchanged at 3.5. Brand discloses grained calfskin only. Resale and retailer sources describe caviar as calf given a treated, pebbled finish; one leather-conservator blog says it carries a heavier finish layer than lambskin (unsourced). Fashionphile close-ups (item 1862762, read at 2x) show a fine, fairly regular pebble with a semi-gloss sheen, consistent with a pressed grain on a finished surface; worn units show the grain flattening at corners ('leather smoothing' noted on 1 of 27 resale units), which fits a pressed grain. Two to three PurseForum owners describe some batches as patent-like or plasticky. Anchor set at 4 rather than 4.5 because the surface is evidently finished, not 'uncoated or lightly finished'. Tannery: Chanel has owned Tanneries Haas (a veal/calf specialist named in the rubric as a top tannery) since completing the purchase in 2018, after years as a client, but no source ties caviar to Haas, so the tannery penalty stands (same treatment as Brunello Cucinelli/Cariaggi). If a credible source confirms caviar is pigment-coated or buffed before embossing, the gate fires and Leather drops to 3; if Haas supply is confirmed, it rises to 4.",
+   "sources": [
+    "https://www.fashionphile.com/blogs/academy/caviar-vs-grain-de-poudre",
+    "https://saclab.com/?p=27475",
+    "https://shineyourlightblog.com/?p=12147",
+    "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-black-1862762",
+    "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-beige-1836762",
+    "https://forum.purseblog.com/threads/caring-for-chanel-caviar-leather.34932/page-34",
+    "https://forum.purseblog.com/threads/chanels-rise-stall-defects-difficulties-deflection-formerly-the-19-tote-saga-thread.1054427/page-2",
+    "https://laconceria.it/en/news/tanning-chanel-large-operations-acquires-colomer-spain-and-concludes-its-acquisition-of-haas-france-that-invests-10-million",
+    "https://www.chanel.com/us/fashion/care-instructions/small-leather-goods/"
+   ]
+  },
+  "Construction": {
+   "score": 4.0,
+   "basis": "proxy + independent press",
+   "proxy": "Fashionphile resale close-ups read at 2x (items 1862762 and others), WWD factory report, The Week atelier report",
+   "evidence": "Up from 3.5. The previous 3.5 mixed construction with defect anecdotes (cracked stitching, faded plating); under the one-report-counts-once rule those now sit in Durability and Finishing only. Photos show turned-edge construction (body and flap edges folded and piped, no painted panel edges), dense, even quilting stitch over padding, full leather lining (heat-stamped 'Made in France' on the unit examined), and a chain interlaced with leather. Independent press corroborates the build: WWD (Apr 2025) toured the Verneuil-en-Halatte atelier and reports about 180 steps, about 30 people, about 20 leather pieces, and a sew-then-turn method; The Week reports teams of four, about 200 operations, computer-guided quilting machines, hand-threaded chain leather and hand-assembled clasp tab, and lab tests for abrasion and hardware sheen. This is above the 3 anchor (painted edges, standard build) and comparable to the Loro Piana Extra Pocket (turned edges, leather lining, scored 4). Not 5: hardware is plated (plating wear visible on 4 of 27 resale units), quilting is machine-made, and stitch density is not measurable at web resolution.",
+   "sources": [
+    "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-black-1862762",
+    "https://www.yahoo.com/lifestyle/inside-factory-makes-10-000-050000907.html",
+    "https://theweek.com/chanel-handbags/90000/inside-chanels-very-special-handbag-atelier"
+   ]
+  },
+  "Durability": {
+   "score": 3.5,
+   "basis": "owner_report + proxy (resale condition notes)",
+   "evidence": "Unchanged at 3.5, now on a much broader base. Resale: 27 Fashionphile units (20 sold, 7 active). 18 of 20 sold units graded Excellent; corner wear (incl. faint) on 10 of 27, edge wear on 9 of 27, popped or frayed stitches on 5 of 27 (2 exterior, 1 interior, 2 handle incl. one handle tear), plating wear or tarnish on 4 of 27, stretched pockets 2, interior bubbling 1, recoloured (painted/dyed) 2. Owners: caviar described as hard-wearing in long-term reports (caviar Boy several years without corner wear; caviar Boy 2.5 years in perfect condition; jumbo/reissue owner whose bags survived rain and rough use), against a caviar GST that dried out and faded, gold hardware fading within months on a reissue (Chanel replaced lock and chain), and tarnished rivets on a jumbo under a year old. Chanel runs a repair workshop and repairs via Paris, though some owners report repairs refused as normal wear. Net: lighter corner wear than the Loro Piana bag (37% vs 70% of units) and a repair program, offset by recurring plating wear and stitch flags. Basis is no longer anecdotal for resale (n=27) but forum long-term reports remain few.",
+   "sources": [
+    "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-black-1947488",
+    "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-black-1496815",
+    "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-beige-1382379",
+    "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-black-2017549",
+    "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-beige-1994999",
+    "https://forum.purseblog.com/threads/chanel-medium-flap-in-caviar-wear-and-tear.1039270",
+    "https://forum.purseblog.com/threads/caring-for-chanel-caviar-leather.34932/page-34",
+    "https://forum.purseblog.com/threads/quality-getting-worse-probably-no-more-chanel.967553/page-28",
+    "https://forum.purseblog.com/threads/chanels-rise-stall-defects-difficulties-deflection-formerly-the-19-tote-saga-thread.1054427/page-2",
+    "https://theweek.com/chanel-handbags/90000/inside-chanels-very-special-handbag-atelier"
+   ]
+  },
+  "Finishing and consistency": {
+   "score": 3.0,
+   "basis": "owner_report + proxy",
+   "evidence": "Up from 2.5. The 2.5 rested on two PurseForum threads read without a sample size. True size of the well-known complaints: the main thread ('Quality getting worse, probably no more Chanel') runs 67 pages since June 2017. Five pages sampled (1, 28, 45, 60, 67) held about 26 firsthand defect reports from roughly 50 distinct posters, about 5 per page, which extrapolates to roughly 300 to 350 firsthand reports over 9.5 years across all Chanel products (bags, SLGs, RTW). About 8 of the 26 concern the Classic Flap family (loose threads, misaligned flap stitching, cracked or uneven stitching, a tear at a corner, poor finish on a new medium flap); 4 explicitly concern caviar. A second thread (Rise & Stall, p.2) adds plasticky-finish complaints, mostly on 19/22 bags, not the Classic Flap. These are self-selected complaint threads with no denominator against Chanel's very large production. Resale finishing flags are moderate: stitch issues on 5 of 27 units, glue residue 1 of 27. Positive: brand close-ups and resale photos show even quilting alignment and clean turned edges; several posters in the same threads report flawless bags, and one lambskin exchanger reports cleaner stitches and aligned flap on the replacement. Many reports, multiple threads and years, so not purely anecdotal, but frequency cannot be established without a denominator; anchor 3 (occasional finishing complaints) fits better than 2 to 2.5, which would need a demonstrated high rate.",
+   "sources": [
+    "https://forum.purseblog.com/threads/quality-getting-worse-probably-no-more-chanel.967553/",
+    "https://forum.purseblog.com/threads/quality-getting-worse-probably-no-more-chanel.967553/page-28",
+    "https://forum.purseblog.com/threads/quality-getting-worse-probably-no-more-chanel.967553/page-45",
+    "https://forum.purseblog.com/threads/quality-getting-worse-probably-no-more-chanel.967553/page-60",
+    "https://forum.purseblog.com/threads/quality-getting-worse-probably-no-more-chanel.967553/page-67",
+    "https://forum.purseblog.com/threads/chanels-rise-stall-defects-difficulties-deflection-formerly-the-19-tote-saga-thread.1054427/page-2",
+    "https://forum.purseblog.com/threads/chanel-question-the-quality.346498/",
+    "https://forum.purseblog.com/threads/chanel-classic-flap-leather-quality-after-price-increase.1033975",
+    "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-white-2023383"
+   ]
+  }
+ },
+ "caviar_finish_finding": {
+  "question": "Is caviar a coated or corrected-grain finish?",
+  "answer": "Not established either way by any credible primary source. Best reading: a calfskin with a pressed (embossed/plated) pebble on a finished surface; whether the grain layer is buffed (corrected) first is unknown.",
+  "evidence": [
+   "Chanel: product pages say only grained calfskin; the US leather-goods care page covers lambskin and refers caviar questions to client care. No process disclosure.",
+   "Fashionphile academy: calfskin treated with a pebbled finish; no process detail, no source.",
+   "SACLAB: treated finish that adds structure and scratch resistance; no process detail.",
+   "Leather-conservator blog (shineyourlightblog): heavier, more resilient finish layer than lambskin; author's experience, no citation.",
+   "Authentication blogs (Rome Station): real caviar grain is pressed in rather than printed; implies embossing, not a source on coating.",
+   "Owner reports: 2 to 3 PurseForum posters describe some batches as patent-like or plasticky; resale notes 'leather smoothing' at worn areas on 1 of 27 units.",
+   "Close-up photos: regular fine pebble with semi-gloss sheen, consistent with pressed grain plus finish."
+  ],
+  "gate_decision": "Coated/corrected gate not fired (evidence is 'treated finish', not 'coated' or 'corrected'). Anchor held at 4, not 4.5, because the finish is clearly more than light. A confirmed coating would cap Leather at 3."
+ },
+ "review_sample": {
+  "sources": [
+   "PurseForum 'Quality getting worse' thread, pages 1, 28, 45, 60, 67 (of 67)",
+   "PurseForum 'Chanel's Rise & Stall' p.2; 'Chanel question the quality'; 'Medium flap in caviar wear and tear'; 'Caring for Chanel caviar' p.34; 'Classic flap leather quality after price increase'",
+   "Fashionphile condition notes: 20 sold + 7 active Caviar Quilted Medium Double Flap units"
+  ],
+  "n": 97,
+  "n_breakdown": {
+   "forum_posters_read": 70,
+   "forum_firsthand_defect_reports": 31,
+   "resale_condition_notes": 27
+  },
+  "defect_mentions": {
+   "stitching_loose_cracked_uneven_forum": 9,
+   "hardware_plating_fade_or_tarnish_forum": 3,
+   "plasticky_or_patent_like_finish_forum": 3,
+   "leather_tear_or_crack_forum": 3,
+   "popped_or_frayed_stitches_resale": 5,
+   "plating_wear_or_tarnish_resale": 4,
+   "handle_tear_resale": 1,
+   "glue_residue_resale": 1,
+   "interior_bubbling_resale": 1,
+   "recoloured_painted_resale": 2,
+   "edge_paint_cracking": 0
+  },
+  "routine_wear_in_resale": {
+   "corner_wear_incl_faint": 10,
+   "edge_wear": 9,
+   "graded_excellent_of_sold": "18 of 20",
+   "graded_very_good_of_active": "6 of 7"
+  },
+  "long_term_positive": 3,
+  "long_term_negative": 2,
+  "basis": "Forum defect threads are self-selected (no denominator); extrapolation to ~300-350 reports assumes the 5 sampled pages are typical. Resale notes are a proxy.",
+  "notes": "Only about 4 of the forum defect reports explicitly name caviar and about 8 name the Classic Flap family; the rest are other Chanel bags, SLGs or RTW and inform brand-level consistency only. Reddit blocked; Cloudflare blocked the browser on PurseForum (not bypassed); one long-term thread ('Your oldest classic flap or boy') could not be read. Sold-unit sample skews Excellent because search engines surfaced mostly Excellent listings; active units were added to balance."
+ },
+ "resale_retention_pct": 67,
+ "resale_source": "Fashionphile sold listings, Caviar Quilted Medium Double Flap, n=20 (sold price as listed; sale dates not shown, item IDs suggest roughly 2021 to 2026): median $7,863 vs $11,700 current est. retail shown by Fashionphile = 67% (70% vs the $11,300 in handbags.json). Recent IDs only (n=12): also 67%. Active listings during a Cyber Monday promotion, n=20: median ask $7,595 = 65%. Older sold units were bought when retail was lower, so retention vs then-retail is higher. Replaces the SACLAB 74% (EU retail, unworn) figure as the item-level US number.",
+ "resale_sources": [
+  "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-black-1947488",
+  "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-black-1921722",
+  "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-black-1878559",
+  "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-black-1809330",
+  "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-black-1690106",
+  "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-black-1689109",
+  "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-black-1564072",
+  "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-black-1496815",
+  "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-black-1111057",
+  "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-black-1084443",
+  "https://www.fashionphile.com/p/chanel-caviar-quilted-medium-double-flap-black-915262",
+  "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-beige-1878780",
+  "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-beige-1625403",
+  "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-beige-1902643",
+  "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-beige-1787025",
+  "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-beige-1805926",
+  "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-beige-clair-1811743",
+  "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-beige-1419025",
+  "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-beige-1391232",
+  "https://www.fashionphile.com/products/chanel-caviar-quilted-medium-double-flap-beige-1382379",
+  "https://www.fashionphile.com/search?q=chanel%20caviar%20quilted%20medium%20double%20flap"
+ ],
+ "positive_evidence": [
+  "Independent factory reporting (WWD 2025; The Week) documents about 180 to 200 operations, sew-and-turn construction, hand-threaded chains, hand-assembled clasp tab, and lab abrasion and hardware tests.",
+  "Turned edges and full leather lining visible in resale close-ups; 'Made in France' on the unit examined.",
+  "18 of 20 sold resale units graded Excellent; corner wear on 37% of units vs 70% on the Loro Piana Extra Pocket sample.",
+  "Long-term caviar owners report little or no corner wear after 2.5+ years.",
+  "Chanel owns calf tannery Haas (supply link to caviar unconfirmed) and runs an in-house repair workshop."
+ ],
+ "negative_evidence": [
+  "67-page complaint thread since 2017 (~5 firsthand defect reports per page sampled), roughly a third about the Classic Flap family.",
+  "Stitch flags (popped, frayed, loose) on 5 of 27 resale units; plating wear on 4 of 27.",
+  "Some owners describe caviar batches as plasticky; Chanel sometimes refuses repairs as normal wear.",
+  "Caviar finish process undisclosed; a finished, pressed grain rather than an aniline calf.",
+  "Fashionphile now shows $11,700 est. retail vs $11,300 in handbags.json, suggesting a further 2026 increase (not verified on chanel.com)."
+ ],
+ "made_in": "France on the resale unit examined (heat stamp); brand page silent; Verneuil-en-Halatte atelier per WWD",
+ "confidence": "medium",
+ "searches_used": 7,
+ "notes": "Same check as Loro Piana Extra Pocket: photo-based Construction, defects counted once under Durability (with consistency echoes in Finishing), anecdotal evidence not allowed to push below 3, resale on 15 to 25+ units. Changes vs handbags.json: Leather 3.5 -> 3.5, Construction 3.5 -> 4, Durability 3.5 -> 3.5, Finishing 2.5 -> 3, resale 74% -> 67% (item-level US sold). Price check: Fashionphile est. retail $11,700 hints the $11,300 entry price is stale."
+}

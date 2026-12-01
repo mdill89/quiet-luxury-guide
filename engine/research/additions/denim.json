@@ -1,0 +1,1034 @@
+{
+ "category": "Denim",
+ "checked_date": "2026-11-30",
+ "brands": [
+  {
+   "insufficient_evidence": true,
+   "brand": "Rag & Bone",
+   "line": "rag & bone women's denim (Harlow)",
+   "reference_item": "Harlow Ankle Straight Jean, mid-rise, Flexi Denim (WDD24F2934N5BL), black",
+   "item_type": "straight 5-pocket jean (ankle)",
+   "price_usd": 268,
+   "price_source": "https://www.rag-bone.com/p/harlow-ankle-straight-jean-WDD24F2934N5BL.html",
+   "price_note": "Full retail $268 on rag-bone.com (promo $201 at check, Cyber Monday). The Harlow is cut in several fabrics: the listing also shows Harlow Straight in Rigid Denim at $278 (65% off at check) and Vintage Stretch at $268; only the Flexi version exposed a composition to our tools. A Harlow mid-rise in Turkish comfort-stretch (99% cotton, 1% elastane) is sold at Incu (AUD).",
+   "made_in": "unknown (\"Imported\")",
+   "maker": "unknown",
+   "specs": "43% viscose, 33% cotton, 17% lyocell, 5% polyester, 2% elastane; high stretch; zip fly; dagger button and rivets; faux leather logo patch; rb embroidery on back pocket",
+   "spec_sheet": {
+    "composition": "43% viscose, 33% cotton, 17% lyocell, 5% polyester, 2% elastane",
+    "cotton_pct": 33,
+    "stretch_pct": 2,
+    "other_fibers": "60% cellulosic (viscose + lyocell), 5% polyester",
+    "recycled_share": "none stated",
+    "fiber_detail": "not stated",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "selvedge": "no",
+    "made_in": "Imported (country not stated)",
+    "construction": "Zip fly, dagger button, rivets, 5 pockets, faux-leather patch (brand copy); no seam or hem spec",
+    "disclosure": 1,
+    "sources": [
+     "https://www.rag-bone.com/p/harlow-ankle-straight-jean-WDD24F2934N5BL.html",
+     "https://www.rag-bone.com/womens/jeans/",
+     "https://incu.com/products/wdd23s2934b7lo-blu"
+    ]
+   },
+   "gates_applied": [
+    "Denim: viscose/lyocell over 20% (60% combined) -> Fabric max 2.5 (non-binding: anchor score 1.5 is lower)",
+    "Denim: mill undisclosed -> max 4"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 1.5,
+     "basis": "spec",
+     "evidence": "Two-thirds cellulosic and synthetic fibres with only a third cotton, sold as high-stretch shaping denim. This is the rubric's low anchor for jeans that bag out; the rigid and 99/1 Harlow variants would likely score higher but their specs were not readable.",
+     "sources": [
+      "https://www.rag-bone.com/p/harlow-ankle-straight-jean-WDD24F2934N5BL.html"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Brand lists rivets and a zip fly, but there is no seam, hem or pocketing spec and no review backing the rivets (brief requirement). Null.",
+     "sources": [
+      "https://www.rag-bone.com/p/harlow-ankle-straight-jean-WDD24F2934N5BL.html"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports found; brand page shows no reviews. Brand offers to fix or replace product that does not reasonably hold up (repair policy, not wear evidence).",
+     "sources": [
+      "https://www.rag-bone.com/p/harlow-ankle-straight-jean-WDD24F2934N5BL.html"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No reviews. Null.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "rag-bone.com (no reviews)"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No review base located."
+   },
+   "red_team": "Fabric varies widely within one style name, so \"Harlow\" is not one product. Heavy promotions (25% sitewide, rigid Harlow 65% off). Faux leather patch on a $268 jean.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "status": "insufficient_evidence",
+   "notes": "Excluded until a rigid or 99/1 Harlow spec plus construction evidence is captured; consider re-basing on the rigid Harlow.",
+   "desirability": {
+    "profile": "quiet_luxury_revision (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Q3-26 top 20; broad promotional selling.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.rag-bone.com/womens/jeans/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Harlow is a long-running named fit stocked by Harrods and Selfridges; no editorial list fetched.",
+    "icon_sources": [
+     "https://incu.com/products/wdd23s2934b7lo-blu"
+    ],
+    "icon_score": 3,
+    "insider_recognition_evidence": "",
+    "insider_score": null,
+    "full_price_discipline_evidence": "Sitewide 25% promo; rigid Harlow at 65% off at check.",
+    "full_price_sources": [
+     "https://www.rag-bone.com/womens/jeans/"
+    ],
+    "full_price_score": 2,
+    "taste_discretion_evidence": "Faux-leather logo patch, rb embroidery on back pocket, signature dagger button.",
+    "taste_discretion_score": 4,
+    "score": 3.5,
+    "score_if_resale_floor": 2.8,
+    "hype_profile_score": 3.6,
+    "momentum": 3,
+    "staying_power": 5,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "No resale data. Insider not sourced."
+   }
+  },
+  {
+   "insufficient_evidence": true,
+   "brand": "Paige",
+   "line": "PAIGE Sarah",
+   "reference_item": "Sarah Straight (high-rise straight, stretch)",
+   "item_type": "straight 5-pocket jean",
+   "price_usd": null,
+   "price_source": "https://paige.com/products/women-sarah-straight-ankle-familia?country=CR",
+   "price_note": "US full retail NOT verified: paige.com sits behind a Vercel browser-verification checkpoint (not bypassed); the Costa Rica storefront shows unformatted local-currency prices; Nordstrom Rack listings are off-price and sold out. Price left null.",
+   "made_in": "unknown (\"Imported\")",
+   "maker": "unknown (PAIGE VINTAGE fabric name only)",
+   "specs": "98% cotton / 2% elastane (Selfridges, Nordstrom Rack); zip fly with button; five pockets; some washes add organic cotton",
+   "spec_sheet": {
+    "composition": "98% cotton, 2% elastane",
+    "cotton_pct": 98,
+    "stretch_pct": 2,
+    "recycled_share": "some washes blend organic cotton; no %",
+    "fiber_detail": "not stated",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "selvedge": "no",
+    "made_in": "Imported",
+    "construction": "Zip fly, button, five pockets; no seam/hem/rivet spec",
+    "disclosure": 1,
+    "sources": [
+     "https://www.selfridges.com/SA/en/product/paige-sarah-straight-leg-high-rise-stretch-denim-jeans_R03889823/",
+     "https://www.nordstromrack.com/s/paige-sarah-high-waist-ankle-straight-leg-jeans-provocateur/7745749",
+     "https://paige.com/products/women-sarah-straight-ankle-familia?country=CR"
+    ]
+   },
+   "gates_applied": [
+    "Denim: elastane 2% is not over 2% -> no stretch cap",
+    "Denim: mill undisclosed -> max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Near-rigid cotton with 2% elastane; a lone owner says it has little stretch and gives a bit with wear. Decent mill denim, no premium evidence.",
+     "sources": [
+      "https://www.selfridges.com/SA/en/product/paige-sarah-straight-leg-high-rise-stretch-denim-jeans_R03889823/",
+      "https://www.nordstromrack.com/s/paige-sarah-high-waist-ankle-straight-leg-jeans-provocateur/7745749"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only zip fly and 5-pocket listed. Null.",
+     "sources": [
+      "https://www.selfridges.com/SA/en/product/paige-sarah-straight-leg-high-rise-stretch-denim-jeans_R03889823/",
+      "https://www.nordstromrack.com/s/paige-sarah-high-waist-ankle-straight-leg-jeans-provocateur/7745749"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "One short-term review only. Null.",
+     "sources": [
+      "https://www.nordstromrack.com/s/paige-sarah-high-waist-ankle-straight-leg-jeans-provocateur/7745749"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No review base. Null.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "https://www.nordstromrack.com/s/paige-sarah-high-waist-ankle-straight-leg-jeans-provocateur/7745749"
+    ],
+    "n": 1,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Single Rack review. Anecdotal."
+   },
+   "red_team": "Heavy off-price presence (many Sarah washes on Nordstrom Rack). US full price not verifiable this pass.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "status": "insufficient_evidence",
+   "notes": "Excluded: only materials evidenced and no US price. Brand site needs a human to pass the checkpoint.",
+   "desirability": {
+    "profile": "quiet_luxury_revision (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Q3-26 top 20; many Sarah washes at Nordstrom Rack.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.nordstromrack.com/s/paige-sarah-high-waist-ankle-straight-leg-jeans-provocateur/7745749"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Not on fetched editorial lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "insider_recognition_evidence": "",
+    "insider_score": null,
+    "full_price_discipline_evidence": "Off-price staple at Nordstrom Rack; final-sale markdowns on brand storefront.",
+    "full_price_sources": [
+     "https://www.nordstromrack.com/s/paige-sarah-high-waist-ankle-straight-leg-jeans-provocateur/7745749",
+     "https://paige.com/products/women-sarah-straight-ankle-familia?country=CR"
+    ],
+    "full_price_score": 2,
+    "taste_discretion_evidence": "",
+    "taste_discretion_score": null,
+    "score": 3.2,
+    "score_if_resale_floor": 2.5,
+    "hype_profile_score": 3.3,
+    "momentum": 3,
+    "staying_power": 5,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "Taste not verified from photos (null)."
+   }
+  },
+  {
+   "insufficient_evidence": false,
+   "brand": "Brunello Cucinelli",
+   "line": "Brunello Cucinelli women's denim",
+   "reference_item": "Straight jeans, mid-rise, blue (Mytheresa P01143622)",
+   "item_type": "straight 5-pocket jean",
+   "price_usd": 1800,
+   "price_source": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-straight-jeans-blue-p01143622",
+   "price_note": "Mytheresa US full price $1,800 (duties included), checked 2026-11-30. Brand US store not readable to our tools (client error). A pink high-rise straight is $1,595, now 30% off at Mytheresa.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "99% cotton / 1% elastane; zip fly with button; monili bead detail at belt loops; brass details; mid-rise straight; retailer calls the fabric non-stretchy despite 1% elastane",
+   "spec_sheet": {
+    "composition": "99% cotton, 1% elastane; brass details; bronze hardware",
+    "cotton_pct": 99,
+    "stretch_pct": 1,
+    "recycled_share": "none stated",
+    "fiber_detail": "not stated",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "selvedge": "unknown",
+    "made_in": "Italy",
+    "construction": "Zip fly, button, monili at belt loops, five pockets; sibling (pink high-rise straight) lists 100% cotton pocket lining",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/brunello-cucinelli-straight-jeans-blue-p01143622",
+     "https://www.mytheresa.com/us/en/women/brunello-cucinelli-high-rise-straight-jeans-pink-p00746331"
+    ]
+   },
+   "gates_applied": [
+    "Denim: mill undisclosed -> Fabric max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Italian-made, essentially rigid cotton denim with 1% elastane; no mill, weight or selvedge disclosed for an $1,800 jean.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/brunello-cucinelli-straight-jeans-blue-p01143622"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "proxy",
+     "evidence": "Pocketing proxy from the sibling style: 100% cotton pocket lining and brass hardware (flag: sibling, not the blue reference). Zip fly and monili trims are cosmetic. Standard on the evidence.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/brunello-cucinelli-high-rise-straight-jeans-pink-p00746331",
+      "https://www.mytheresa.com/us/en/women/brunello-cucinelli-straight-jeans-blue-p01143622"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports found. Null.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No reviews. Null.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Mytheresa (no reviews)"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No review base located."
+   },
+   "red_team": "Price unsupported by disclosed denim specs; retailer copy contradicts itself (non-stretchy vs 1% elastane). Markdowns exist at Mytheresa on other BC jeans.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "status": "verified",
+   "calibration_check": "Step 7 presumption covers knitwear, coats and trousers, not denim. Fabric 3 kept on the evidence (no mill or weight).",
+   "notes": "Verified only on the narrow rule using a sibling pocketing proxy; treat as low confidence.",
+   "desirability": {
+    "profile": "quiet_luxury_revision (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Q3-26 top 20; steady luxury retail presence.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Not on fetched lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "insider_recognition_evidence": "",
+    "insider_score": null,
+    "full_price_discipline_evidence": "Reference at full price; sibling pink jean 30% off at Mytheresa.",
+    "full_price_sources": [
+     "https://www.mytheresa.com/us/en/women/brunello-cucinelli-straight-jeans-blue-p01143622",
+     "https://www.mytheresa.com/us/en/women/brunello-cucinelli-high-rise-straight-jeans-pink-p00746331"
+    ],
+    "full_price_score": 5,
+    "taste_discretion_evidence": "No external logo; monili bead detail at belt loops is a recognizable house signature.",
+    "taste_discretion_score": 8,
+    "score": 5.8,
+    "score_if_resale_floor": 4.1,
+    "hype_profile_score": 3.9,
+    "momentum": 4,
+    "staying_power": 6,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "No resale data for BC denim. Insider not sourced this pass."
+   }
+  },
+  {
+   "insufficient_evidence": true,
+   "brand": "Everlane",
+   "line": "Everlane women's denim",
+   "reference_item": "The '90s Cheeky Jean (straight)",
+   "item_type": "straight 5-pocket jean (high rise)",
+   "price_usd": 128,
+   "price_source": "https://www.everlane.com/products/womens-90s-cheeky-straight-jean-vintage-mid-blue",
+   "price_note": "Full retail $128 per everlane.com; at check (2026-11-30) at least two colorways were $26 final sale (80% off) and the site ran 40% off everything for Black Friday.",
+   "made_in": "Vietnam and USA (Saitex factories, per brand page)",
+   "maker": "Saitex (garment factory); denim mill not named",
+   "specs": "100% organic cotton, rigid; some washes described as Japanese non-stretch denim; button fly; 11 in rise",
+   "spec_sheet": {
+    "composition": "100% organic cotton",
+    "cotton_pct": 100,
+    "stretch_pct": 0,
+    "recycled_share": "none stated",
+    "fiber_detail": "organic cotton; one wash described as premium Japanese denim",
+    "mill": "unknown (Japanese origin claimed for some washes)",
+    "weight_spec": "unknown",
+    "selvedge": "unknown",
+    "made_in": "Saitex Vietnam and Saitex Los Angeles",
+    "construction": "Button fly, 5-pocket; no seam/hem/rivet spec",
+    "disclosure": 2,
+    "sources": [
+     "https://www.everlane.com/products/womens-90s-cheeky-straight-jean-vintage-mid-blue",
+     "https://www.everlane.com/products/womens-90s-cheeky-straight-jean-deep-atlantic"
+    ]
+   },
+   "gates_applied": [
+    "Denim: mill undisclosed -> Fabric max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Rigid 100% organic cotton, Japanese denim claimed on some washes; no mill or weight named.",
+     "sources": [
+      "https://www.everlane.com/products/womens-90s-cheeky-straight-jean-vintage-mid-blue",
+      "https://www.everlane.com/products/womens-90s-cheeky-straight-jean-deep-atlantic"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only button fly listed; no structural evidence read. Null.",
+     "sources": [
+      "https://www.everlane.com/products/womens-90s-cheeky-straight-jean-vintage-mid-blue"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "3,045 reviews (4.25 average) exist but were not served in a minable form; the fetched snippets were fit-focused with no wear reports. Null.",
+     "sources": [
+      "https://www.everlane.com/products/womens-90s-cheeky-straight-jean-vintage-mid-blue",
+      "https://www.everlane.com/products/womens-90s-cheeky-straight-jean-deep-atlantic"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Fetched snippets mention size-to-size waist inconsistency (1) and baggy seat (1); too few to score.",
+     "sources": [
+      "https://www.everlane.com/products/womens-90s-cheeky-straight-jean-vintage-mid-blue"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "https://www.everlane.com/products/womens-90s-cheeky-straight-jean-vintage-mid-blue",
+     "https://www.everlane.com/products/womens-90s-cheeky-straight-jean-deep-atlantic"
+    ],
+    "n": 4,
+    "defect_mentions": {
+     "sizing inconsistency": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Only a handful of the 3,045 reviews surfaced. Anecdotal; worth a dedicated mining pass."
+   },
+   "red_team": "Deep clearance (80% off, final sale) on core colorways suggests heavy markdown dependence.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "status": "insufficient_evidence",
+   "notes": "Excluded: only Fabric evidenced. A review-mining pass on the 3,045 reviews would likely lift it to provisional.",
+   "desirability": {
+    "profile": "quiet_luxury_revision (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Large review base (3,045) shows sustained volume; not on Lyst.",
+    "demand_sources": [
+     "https://www.everlane.com/products/womens-90s-cheeky-straight-jean-vintage-mid-blue",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Not on fetched lists.",
+    "icon_sources": [],
+    "icon_score": 3,
+    "insider_recognition_evidence": "",
+    "insider_score": null,
+    "full_price_discipline_evidence": "80% off final sale colorways and 40% off sitewide at check.",
+    "full_price_sources": [
+     "https://www.everlane.com/products/womens-90s-cheeky-straight-jean-vintage-mid-blue",
+     "https://www.everlane.com/products/womens-90s-cheeky-straight-jean-deep-atlantic",
+     "https://www.everlane.com/collections/womens-jeans"
+    ],
+    "full_price_score": 1,
+    "taste_discretion_evidence": "",
+    "taste_discretion_score": null,
+    "score": 3.5,
+    "score_if_resale_floor": 2.6,
+    "hype_profile_score": 4.3,
+    "momentum": 3,
+    "staying_power": 5,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "Taste not photo-verified (null)."
+   }
+  },
+  {
+   "insufficient_evidence": true,
+   "brand": "Gap",
+   "line": "Gap denim",
+   "reference_item": "'90s Loose Jeans (#455514)",
+   "item_type": "loose straight 5-pocket jean",
+   "price_usd": 79.95,
+   "price_source": "https://www.gap.com/browse/product.do?pid=455514",
+   "price_note": "Full retail $79.95 on gap.com (50% off at checkout at check). Flag: gap.com files the '90s Loose under Men > Jeans with a women's fit tip; no separate women's '90s Loose was found. The women's High Rise '90s Slim Straight (#545806, $89.95) is 83% cotton/11% recycled polyester.",
+   "made_in": "unknown (\"Imported\")",
+   "maker": "unknown",
+   "specs": "100% regenerative cotton, 13 oz rigid denim, no stretch; button fly; distressed wash",
+   "spec_sheet": {
+    "composition": "100% regenerative cotton",
+    "cotton_pct": 100,
+    "stretch_pct": 0,
+    "recycled_share": "none",
+    "fiber_detail": "regenerative cotton",
+    "mill": "unknown",
+    "weight_spec": "13 oz (369 g)",
+    "selvedge": "no",
+    "made_in": "Imported",
+    "construction": "Button fly, 5-pocket; no seam/hem/rivet spec",
+    "disclosure": 1,
+    "sources": [
+     "https://www.gap.com/browse/product.do?pid=455514",
+     "https://www.gap.com/browse/product.do?pid=823053002"
+    ]
+   },
+   "gates_applied": [
+    "Denim: mill undisclosed -> Fabric max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Rigid 13 oz all-cotton denim is a genuinely substantial build at this price; mill unnamed.",
+     "sources": [
+      "https://www.gap.com/browse/product.do?pid=455514"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "No structural spec; one 2-star owner criticises shallow pockets and a frayed hem (design rather than failure). Null.",
+     "sources": [
+      "https://www.gap.com/browse/product.do?pid=823053002"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "699 ratings at 4.6 but visible reviews are short-term (one says they will last forever, a prediction). Null.",
+     "sources": [
+      "https://www.gap.com/browse/product.do?pid=823053002"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "Too few readable reviews. Null.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "https://www.gap.com/browse/product.do?pid=455514",
+     "https://www.gap.com/browse/product.do?pid=823053002"
+    ],
+    "n": 3,
+    "defect_mentions": {
+     "shallow pockets": 1,
+     "frayed hem": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Anecdotal."
+   },
+   "red_team": "Permanently promotional. Gender filing of the reference is ambiguous.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "status": "insufficient_evidence",
+   "notes": "Excluded: only Fabric evidenced. Consider a women's-filed Gap jean if one with 100% cotton exists.",
+   "desirability": {
+    "profile": "quiet_luxury_revision (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "699 ratings at 4.6; not on Lyst.",
+    "demand_sources": [
+     "https://www.gap.com/browse/product.do?pid=455514"
+    ],
+    "demand_score": 6,
+    "icon_evidence": "Not on fetched lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "insider_recognition_evidence": "",
+    "insider_score": null,
+    "full_price_discipline_evidence": "50% off at checkout.",
+    "full_price_sources": [
+     "https://www.gap.com/browse/product.do?pid=455514"
+    ],
+    "full_price_score": 1,
+    "taste_discretion_evidence": "",
+    "taste_discretion_score": null,
+    "score": 4.1,
+    "score_if_resale_floor": 2.9,
+    "hype_profile_score": 4.5,
+    "momentum": 4,
+    "staying_power": 4,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "Taste not photo-verified (null)."
+   }
+  },
+  {
+   "insufficient_evidence": false,
+   "brand": "Good American",
+   "line": "Good American Good '90s",
+   "reference_item": "Good '90s Jeans (comfort stretch), Indigo1287",
+   "item_type": "relaxed straight 5-pocket jean",
+   "price_usd": 158,
+   "price_source": "https://www.goodamerican.com/search/suggest.json?q=good%2090s%20jean&resources[type]=product&resources[limit]=3",
+   "price_note": "Compare-at (full) price $158 on goodamerican.com; shown at $94.99 markdown, final sale, at check. A rigid Good '90s Relaxed (75% regenerative / 25% recycled cotton) is $168 full.",
+   "made_in": "unknown",
+   "maker": "unknown",
+   "specs": "81% cotton, 18% lyocell (CLY), 1% elastane; gap-proof waistband; reinforced belt loops; zip fly; clean hem (rigid sibling)",
+   "spec_sheet": {
+    "composition": "81% cotton, 18% lyocell, 1% elastane",
+    "cotton_pct": 81,
+    "stretch_pct": 1,
+    "other_fibers": "18% lyocell",
+    "recycled_share": "none on this wash; rigid sibling 25% recycled cotton; Selfridges version 20% recycled cotton",
+    "fiber_detail": "not stated",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "selvedge": "no",
+    "made_in": "unknown",
+    "construction": "Reinforced belt loops, gap-proof waistband, zip fly, classic 5-pocket, clean hem (brand copy on Good '90s rigid sibling)",
+    "disclosure": 1,
+    "sources": [
+     "https://www.goodamerican.com/search/suggest.json?q=good%2090s%20jean&resources[type]=product&resources[limit]=3",
+     "https://www.selfridges.com/NL/en/cat/good-american-good-90s-straight-leg-high-rise-stretch-denim-jeans_R04070241/"
+    ]
+   },
+   "gates_applied": [
+    "Denim: lyocell 18% is under the 20% threshold -> no cap",
+    "Denim: mill undisclosed -> max 4"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Comfort-stretch blend with nearly a fifth lyocell: soft but not a premium denim build. Composition differs by wash (the Selfridges Good '90s is 79/20 recycled/1).",
+     "sources": [
+      "https://www.goodamerican.com/search/suggest.json?q=good%2090s%20jean&resources[type]=product&resources[limit]=3",
+      "https://www.selfridges.com/NL/en/cat/good-american-good-90s-straight-leg-high-rise-stretch-denim-jeans_R04070241/"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Brand specifies reinforced belt loops and a clean (finished) hem plus zip fly and 5-pocket build (stated on the rigid Good '90s sibling, flagged). Standard.",
+     "sources": [
+      "https://www.goodamerican.com/search/suggest.json?q=good%2090s%20jean&resources[type]=product&resources[limit]=3"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Brand claims shape retention after many washes (marketing, not owner evidence). No owner reports gathered. Null.",
+     "sources": [
+      "https://www.goodamerican.com/search/suggest.json?q=good%2090s%20jean&resources[type]=product&resources[limit]=3"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No reviews gathered. Null.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "goodamerican.com product feed (no reviews)"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No review base located."
+   },
+   "red_team": "Product tags show dozens of promotion events since 2024 and markdown-plus-final-sale at check; composition varies by wash under one name.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "status": "verified",
+   "notes": "Verified on the narrow rule via brand construction specs only.",
+   "desirability": {
+    "profile": "quiet_luxury_revision (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Q3-26 top 20; style tagged low stock in several washes.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.goodamerican.com/search/suggest.json?q=good%2090s%20jean&resources[type]=product&resources[limit]=3"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Who What Wear first-time review of the brand exists (not fetched).",
+    "icon_sources": [],
+    "icon_score": 3,
+    "insider_recognition_evidence": "",
+    "insider_score": null,
+    "full_price_discipline_evidence": "Markdown $94.99 from $158; product tags list about 25 promo events 2024-2026.",
+    "full_price_sources": [
+     "https://www.goodamerican.com/search/suggest.json?q=good%2090s%20jean&resources[type]=product&resources[limit]=3"
+    ],
+    "full_price_score": 1,
+    "taste_discretion_evidence": "",
+    "taste_discretion_score": null,
+    "score": 3.5,
+    "score_if_resale_floor": 2.6,
+    "hype_profile_score": 4.3,
+    "momentum": 4,
+    "staying_power": 4,
+    "since_year": 2024,
+    "since_year_source": "earliest promo tag on the Good 90s feed is 2024 (weak): https://www.goodamerican.com/search/suggest.json?q=good%2090s%20jean&resources[type]=product&resources[limit]=3",
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "Taste not photo-verified (null)."
+   }
+  },
+  {
+   "insufficient_evidence": false,
+   "brand": "Moussy Vintage",
+   "line": "MOUSSY VINTAGE (MV) straight",
+   "reference_item": "MV Clarksville Rigid Straight-Leg Jeans, light wash",
+   "item_type": "straight 5-pocket jean",
+   "price_usd": 370,
+   "price_source": "https://www.modaoperandi.com/women/p/moussy-vintage/mv-clarksville-straight/689280",
+   "price_note": "Moda Operandi full price $370 (at check $111, 70% off, final sale, sold out). Brand US site not checked; retailer price used and flagged.",
+   "made_in": "Japan",
+   "maker": "unknown",
+   "specs": "100% cotton rigid non-stretch; button fly; cut-off hem; made in Japan",
+   "spec_sheet": {
+    "composition": "100% cotton",
+    "cotton_pct": 100,
+    "stretch_pct": 0,
+    "recycled_share": "none stated",
+    "fiber_detail": "not stated",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "selvedge": "unknown",
+    "made_in": "Japan",
+    "construction": "Button fly; raw cut-off hem (retailer)",
+    "disclosure": 2,
+    "sources": [
+     "https://www.modaoperandi.com/women/p/moussy-vintage/mv-clarksville-straight/689280"
+    ]
+   },
+   "gates_applied": [
+    "Denim: mill undisclosed -> Fabric max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Rigid all-cotton denim made in Japan; mill and weight not disclosed.",
+     "sources": [
+      "https://www.modaoperandi.com/women/p/moussy-vintage/mv-clarksville-straight/689280"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Hem type is a raw cut-off (design choice that will fray) with button fly. No seam or rivet spec. Standard at best.",
+     "sources": [
+      "https://www.modaoperandi.com/women/p/moussy-vintage/mv-clarksville-straight/689280"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner reports gathered. Null.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No reviews. Null.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Moda Operandi (no reviews)"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No review base located."
+   },
+   "red_team": "70% markdown at a major retailer. Raw hem is styling, not durability.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "status": "verified",
+   "notes": "Verified narrowly on retailer hem spec; low confidence.",
+   "desirability": {
+    "profile": "quiet_luxury_revision (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Many MV straight styles at Moda Operandi; not on Lyst.",
+    "demand_sources": [
+     "https://www.modaoperandi.com/women/p/moussy-vintage/mv-clarksville-straight/689280",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Not on fetched lists.",
+    "icon_sources": [],
+    "icon_score": 2,
+    "insider_recognition_evidence": "",
+    "insider_score": null,
+    "full_price_discipline_evidence": "70% off at Moda Operandi.",
+    "full_price_sources": [
+     "https://www.modaoperandi.com/women/p/moussy-vintage/mv-clarksville-straight/689280"
+    ],
+    "full_price_score": 2,
+    "taste_discretion_evidence": "",
+    "taste_discretion_score": null,
+    "score": 3.2,
+    "score_if_resale_floor": 2.5,
+    "hype_profile_score": 3.3,
+    "momentum": 3,
+    "staying_power": 5,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "Taste not photo-verified (null)."
+   }
+  },
+  {
+   "insufficient_evidence": false,
+   "brand": "Saint Laurent",
+   "line": "Saint Laurent women's denim",
+   "reference_item": "'70s Jeans, Dark Night Blue Rinse (Mytheresa P01207092; listed under straight, product copy calls it bootcut)",
+   "item_type": "straight/slight bootcut 5-pocket jean, rigid",
+   "price_usd": 1260,
+   "price_source": "https://www.mytheresa.com/us/en/women/saint-laurent-70s-straight-jeans-blue-p01207092",
+   "price_note": "Mytheresa US $1,260 (duties incl.), checked 2026-11-30. Flag: URL and category say straight, copy says bootcut. Net-a-Porter US lists a Straight High-Rise Cropped jean at $1,150 but with no composition. ysl.com not checked.",
+   "made_in": "Italy",
+   "maker": "unknown",
+   "specs": "100% cotton rigid; pocket lining 65% polyester / 35% cotton; zip fly with button; calf-leather logo patch at back",
+   "spec_sheet": {
+    "composition": "100% cotton; pocket lining 65% polyester, 35% cotton; patch 100% calf leather",
+    "cotton_pct": 100,
+    "stretch_pct": 0,
+    "recycled_share": "none stated",
+    "fiber_detail": "not stated",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "selvedge": "unknown",
+    "made_in": "Italy",
+    "construction": "Zip fly, button, five pockets, poly-cotton pocketing, leather logo patch",
+    "disclosure": 2,
+    "sources": [
+     "https://www.mytheresa.com/us/en/women/saint-laurent-70s-straight-jeans-blue-p01207092",
+     "https://www.mytheresa.com/us/en/women/saint-laurent-clyde-straight-jeans-blue-p01207082",
+     "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/cropped-high-rise-straight-leg-jeans/46376663163020881"
+    ]
+   },
+   "gates_applied": [
+    "Denim: mill undisclosed -> Fabric max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3.5,
+     "basis": "spec",
+     "evidence": "Rigid 100% cotton denim, made in Italy; no mill or weight.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/saint-laurent-70s-straight-jeans-blue-p01207092"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Pocketing is a standard 65/35 poly-cotton (not heavy cotton twill); zip fly; no rivet, seam or hem spec. Standard.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/saint-laurent-70s-straight-jeans-blue-p01207092",
+      "https://www.mytheresa.com/us/en/women/saint-laurent-clyde-straight-jeans-blue-p01207082"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner reports gathered. Null.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No reviews. Null.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "Mytheresa, Net-a-Porter (no reviews)"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No review base located."
+   },
+   "red_team": "Item naming is inconsistent across retailers (straight vs bootcut). $1,260 with poly-cotton pocket bags and no mill named.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "status": "verified",
+   "notes": "Verified narrowly on the pocketing spec.",
+   "desirability": {
+    "profile": "quiet_luxury_revision (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Saint Laurent ranked #5 in Lyst Index Q3-26 (brand-level; not denim-specific).",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 8,
+    "icon_evidence": "No denim-specific editorial list fetched.",
+    "icon_sources": [],
+    "icon_score": 3,
+    "insider_recognition_evidence": "",
+    "insider_score": null,
+    "full_price_discipline_evidence": "Reference at full price at Mytheresa and Net-a-Porter at check; brand denim does appear in seasonal sales (not quantified).",
+    "full_price_sources": [
+     "https://www.mytheresa.com/us/en/women/saint-laurent-70s-straight-jeans-blue-p01207092",
+     "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/straight-leg/cropped-high-rise-straight-leg-jeans/46376663163020881"
+    ],
+    "full_price_score": 5,
+    "taste_discretion_evidence": "Calf-leather logo patch at back waistband (small discreet mark).",
+    "taste_discretion_score": 6,
+    "score": 6.6,
+    "score_if_resale_floor": 4.5,
+    "hype_profile_score": 6.2,
+    "momentum": 8,
+    "staying_power": 6,
+    "since_year": null,
+    "since_year_source": null,
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "Brand-level demand flagged; no resale %."
+   }
+  }
+ ],
+ "topups": [
+  {
+   "brand": "Loro Piana",
+   "reference_item": "Brooke Jeans, Denim Silk (FAP4055_W1EN)",
+   "price_usd": 1480,
+   "price_source": "https://us.loropiana.com/en/woman/trousers-and-shorts/brooke-jeans-FAP4055_W1EN.html",
+   "criteria": {
+    "Construction": {
+     "score": 3.5,
+     "basis": "proxy",
+     "evidence": "Close-up product photos on the brand page show a double-needle topstitched J-fly with a bar tack at its base, bar-tacked belt loops, a metal shank button, a small rivet or tack at the coin-pocket edge, and double-stitched back patch pockets with a yoke. Hem and side-seam type not visible. Better than standard, short of felled seams or chain-stitched hems on the evidence.",
+     "sources": [
+      "https://us.loropiana.com/en/woman/trousers-and-shorts/brooke-jeans-FAP4055_W1EN.html"
+     ]
+    }
+   },
+   "status_after_topup": "verified",
+   "confidence": "low",
+   "notes": "Status moves from insufficient_evidence to verified on the narrow rule (Fabric 3 plus photo construction proxy). Durability and Finishing still null. The 41% silk fabric remains the main quality question."
+  },
+  {
+   "brand": "The Row",
+   "reference_item": "Carlyl Jean, Indigo (6516W4257IND)",
+   "price_usd": 950,
+   "price_source": "https://www.therow.com/products/carlyl-jean-indigo",
+   "criteria": {
+    "Construction": {
+     "score": 3,
+     "basis": "proxy",
+     "evidence": "Brand flat-lay photos (only two served) show contrast double-needle topstitching on pockets and fly, bar tacks at belt loops and fly base, no visible front-pocket rivets, and a folded hem with a single contrast row. Standard 5-pocket build; no chain-stitch roping or felled seams visible.",
+     "sources": [
+      "https://www.therow.com/products/carlyl-jean-indigo"
+     ]
+    }
+   },
+   "status_after_topup": "verified",
+   "confidence": "low",
+   "notes": "Brand copy now calls the Carlyl a mid-rise elongated slim jean (not straight); flag for reference fit. Still $950 at check."
+  },
+  {
+   "brand": "Celine",
+   "reference_item": "Straight Jeans 001 in Cotton Denim, Glacier Blue (RP0Z7789D.GNQ2)",
+   "price_usd": 1200,
+   "price_source": "https://www.celine.com/en-us/women/ready-to-wear/jeans/straight-jeans-001-in-cotton-denim-RP0Z7789D.GNQ2.html",
+   "criteria": {
+    "Construction": {
+     "score": 3.5,
+     "basis": "proxy",
+     "evidence": "Brand photo confirms copper rivets at both front-pocket corners and the coin pocket (matching the brand spec), bar-tacked belt loops, button closure and double-needle topstitching. Rivets are photo-confirmed rather than review-backed (flag). Hem and pocket-bag not visible.",
+     "sources": [
+      "https://www.celine.com/en-us/women/ready-to-wear/jeans/straight-jeans-001-in-cotton-denim-RP0Z7789D.GNQ2.html"
+     ]
+    }
+   },
+   "status_after_topup": "verified",
+   "confidence": "low",
+   "notes": "Moves to verified on materials plus photo construction proxy. Price unchanged at $1,200."
+  },
+  {
+   "brand": "Acne Studios",
+   "reference_item": "Regular fit jeans - Mece (A00367-900)",
+   "price_usd": null,
+   "price_source": "https://www.acnestudios.com/us/en/mece-ash-black/A00367-900.html?g=woman",
+   "criteria": {
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "Reference page now returns \"cannot find the page\" on the US site (2026-11-30), so no photos to read. Null.",
+     "sources": [
+      "https://www.acnestudios.com/us/en/mece-ash-black/A00367-900.html?g=woman"
+     ]
+    }
+   },
+   "status_after_topup": "insufficient_evidence",
+   "confidence": "low",
+   "notes": "Reference appears discontinued on acnestudios.com US; re-base on a current core straight (e.g. the 1977 or 2021 fits) next pass. Previous $410 price can no longer be confirmed."
+  }
+ ]
+}

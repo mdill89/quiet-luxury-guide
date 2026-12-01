@@ -1,0 +1,3006 @@
+{
+ "category": "trousers",
+ "job": "trousers_a",
+ "checked_date": "2026-12-01",
+ "method_notes": "rubric_v3 weights Cloth 30, Cut and drape 25, Construction 20, Durability 15, Finishing and consistency 10. Brand copy alone caps construction at 3.5; cut is scored only from on-body photos, retailer fit data, editor try-ons or owner reports, never from brand copy descriptions alone; brand-published garment measurements count as spec data capped at 3.5; brand-styled photos alone cap cut at 4. Cloth: rubric.md anchors, composition gates as hard caps, mill undisclosed minus 0.5. Desirability: 8b components carried and re-checked where new evidence was found; resale null and dropped; score_preview is a weighted mean over present components with taste penalty.",
+ "brands": [
+  {
+   "brand": "Loro Piana",
+   "pieces": [
+    {
+     "name": "Becker Pants, virgin wool-silk barathea (FRW1315)",
+     "why_core": "LP's sharpest classic tailored trouser in its own woven cloth; the v2 reference and the house's dress-trouser archetype (darted crease, horn button, covered-button welts).",
+     "price_usd": 2400,
+     "price_source": "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html",
+     "spec_sheet": {
+      "composition": "83% virgin wool, 17% silk barathea; cashmere zibeline side panel; pockets lined in silk; no full lining stated",
+      "mill": "Loro Piana (house is a vertically integrated weaver; cloth not separately attributed on page)",
+      "made_in": "Italy",
+      "construction": "Zip fly, metal hook and horn button; darts with pressed crease; welt back pockets with fabric-covered buttons",
+      "disclosure": 2,
+      "sources": [
+       "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4.5,
+       "basis": "spec+in-house mill",
+       "evidence": "Dense wool-silk barathea from a house that weaves its own cloth. Not 5: weight unstated and a 17% silk face can shine at wear points.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html"
+       ]
+      },
+      "Cut and drape": {
+       "score": 4,
+       "basis": "photo (brand on-body)",
+       "evidence": "Brand on-body image read in refinement pass: slim straight leg, crease unbroken to a clean break, flat waistband with no fly pull. Held at 4 because it is brand-styled imagery only, with no editor try-on or owner fit report; brand copy calls it both slim and regular fit.",
+       "sources": [
+        "https://media.loropiana.com/PRODUCTS/HYBRIS/FRW/FRW1315/8000/L3/E2CD6DC0-1742-4B94-ACE7-CE4AF25BC119_FRW1315_8000_MEDIUM.jpg",
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand copy (cap 3.5)",
+       "evidence": "Silk pocketing, horn button with hook, covered-button welts. Inlays, waistband build and hand work not disclosed.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports found on this or a sibling LP trouser.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand page shows 4.7/5 with no count and no text reviews; one unverified Trustpilot report of unnamed LP pants losing stitching within two weeks. Too thin to score.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html",
+        "https://se.trustpilot.com/review/www.loropiana.com"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html",
+       "https://se.trustpilot.com/review/www.loropiana.com"
+      ],
+      "n": 1,
+      "defect_mentions": {
+       "seam failure (style unknown)": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Anecdotal (n under 20); brand star rating has no count or text."
+     },
+     "guidance": {
+      "fit_notes": "Mid rise, straight leg with pressed crease; brand copy says both slim and regular fit, so expect a closer leg than LP's pleated styles. Try before buying.",
+      "care": "Professional dry cleaning; brand asks not to wear two days running so the fibres recover; store folded with cedar.",
+      "weight_or_warmth": "Mid-weight barathea; three-season. Weight not published.",
+      "lining": "Pockets lined in silk; body lining not stated.",
+      "length_and_rise": "Mid rise; straight hem; inseam not published.",
+      "alteration": "Plain straight hem is simple to shorten; waist alteration possible via centre-back seam in principle, inlay not disclosed.",
+      "repair": "Not published; a good tailor can re-stitch seams and replace hooks.",
+      "where_to_try": "Loro Piana boutiques (store locator on us.loropiana.com; NYC Madison Avenue flagship, not re-verified this pass). Department-store stock of these exact styles not verified.",
+      "returns": "Free returns within 30 days of receipt on us.loropiana.com; complimentary shipping (seen 2026-12-01 on Kelsey page).",
+      "caveat": "Beautiful dress cloth, but 17% silk can shine at seat and knees with heavy wear; not a daily workhorse at $2,400."
+     },
+     "sources": [
+      "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html",
+      "https://media.loropiana.com/PRODUCTS/HYBRIS/FRW/FRW1315/8000/L3/E2CD6DC0-1742-4B94-ACE7-CE4AF25BC119_FRW1315_8000_MEDIUM.jpg"
+     ],
+     "quality_preview": {
+      "quality_1_5": 4.07,
+      "quality_1_10": 8.13,
+      "evidenced_weight_pct": 75
+     }
+    },
+    {
+     "name": "Kelsey Pants, wool-cashmere melton (FRW1546)",
+     "why_core": "Recurring LP pattern: offered on the US site in several cloths (wool-cashmere melton in two colours, Pecora Nera) and priced at the house's entry point for wool trousers.",
+     "price_usd": 2150,
+     "price_source": "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html",
+     "spec_sheet": {
+      "composition": "90% wool, 10% cashmere melton; unlined",
+      "mill": "Loro Piana house cloth (not separately attributed)",
+      "made_in": "Italy",
+      "construction": "Zip with horn buttons; straight pockets with ticket pocket; back welt pockets; belt loops; unlined",
+      "disclosure": 2,
+      "sources": [
+       "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html",
+       "https://us.loropiana.com/en/c/woman/trousers-and-shorts"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4.5,
+       "basis": "spec+in-house mill",
+       "evidence": "Wool-cashmere melton from LP's own cloth range: dense, warm and soft. Not 5: melton is a felted winter cloth that keeps a softer crease than a worsted, and weight is unstated.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only brand copy (high rise, straight leg, ankle length, regular fit). No try-on, retailer fit note or owner fit report found; not scored from copy.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand copy (cap 3.5)",
+       "evidence": "Horn buttons, ticket pocket, back welts, belt loops; unlined (normal for melton). Internals undisclosed.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand page shows 4.8/5 with no count or text. Not scored.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Star rating without count or text not counted."
+     },
+     "guidance": {
+      "fit_notes": "High rise, straight leg, ankle length (brand). Sizes IT 36 to 52.",
+      "care": "Professional dry cleaning; brand asks not to wear two days running so the fibres recover; store folded with cedar.",
+      "weight_or_warmth": "Melton: warm winter trouser; unlined, so may feel scratchy on bare skin for sensitive wearers (not reported, a property of melton).",
+      "lining": "Unlined.",
+      "length_and_rise": "High rise; ankle length by design, so do not expect to lengthen much.",
+      "alteration": "Ankle length leaves little to let down; shortening is easy.",
+      "repair": "Not published; standard tailor repairs.",
+      "where_to_try": "Loro Piana boutiques (store locator on us.loropiana.com; NYC Madison Avenue flagship, not re-verified this pass). Department-store stock of these exact styles not verified.",
+      "returns": "Free returns within 30 days of receipt on us.loropiana.com; complimentary shipping (seen 2026-12-01 on Kelsey page).",
+      "caveat": "A cosy winter trouser rather than a sharp one; ankle length suits a loafer, not a heel."
+     },
+     "sources": [
+      "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html",
+      "https://us.loropiana.com/en/c/woman/trousers-and-shorts"
+     ],
+     "quality_preview": {
+      "quality_1_5": 4.1,
+      "quality_1_10": 8.2,
+      "evidenced_weight_pct": 50
+     }
+    },
+    {
+     "name": "Hector Pants, Wish wool-cashmere, pleated (FRW0337)",
+     "why_core": "LP's pleated tailored trouser in Wish wool, the house's own premium wool; two Hector listings on the US site.",
+     "price_usd": 2250,
+     "price_source": "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html",
+     "spec_sheet": {
+      "composition": "90% virgin wool (Wish), 10% cashmere; pockets lined in silk",
+      "mill": "Loro Piana house cloth (Wish is an LP fibre name; micron not stated)",
+      "made_in": "Italy",
+      "construction": "Waist pleats; zip fly with concealed metal hook and horn button; welt pockets; horn-button back pocket; belt loops",
+      "disclosure": 2,
+      "sources": [
+       "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html",
+       "https://us.loropiana.com/en/c/woman/trousers-and-shorts"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4.5,
+       "basis": "spec+in-house mill",
+       "evidence": "Wish wool with cashmere in a mouline stripe; house cloth. Not 5: weight and micron unstated; cashmere content softens the crease.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand copy only (high rise, waist pleats, straight leg). No independent fit data found.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand copy (cap 3.5)",
+       "evidence": "Concealed hook, horn buttons, silk pocketing, pleats. Internals undisclosed.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand page rating is 3.4/5, notably lower than siblings, but with no count or text; flagged, not scored.",
+       "sources": [
+        "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "3.4/5 star rating with unknown count; reason unknown."
+     },
+     "guidance": {
+      "fit_notes": "High rise with front pleats, straight leg, regular fit (brand). The pleats add room at the hip, kinder than the flat-front Becker for a fuller figure.",
+      "care": "Professional dry cleaning; brand asks not to wear two days running so the fibres recover; store folded with cedar.",
+      "weight_or_warmth": "Not published; wool-cashmere suiting, likely three-season.",
+      "lining": "Pockets in silk; body lining not stated.",
+      "length_and_rise": "High rise; inseam not published.",
+      "alteration": "Straight hem shortens easily; pleated front limits how far the waist can be taken in without rebalancing pleats.",
+      "repair": "Not published.",
+      "where_to_try": "Loro Piana boutiques (store locator on us.loropiana.com; NYC Madison Avenue flagship, not re-verified this pass). Department-store stock of these exact styles not verified.",
+      "returns": "Free returns within 30 days of receipt on us.loropiana.com; complimentary shipping (seen 2026-12-01 on Kelsey page).",
+      "caveat": "The brand's own page shows a weak 3.4 rating with no explanation; try on rather than order blind."
+     },
+     "sources": [
+      "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html"
+     ],
+     "quality_preview": {
+      "quality_1_5": 4.1,
+      "quality_1_10": 8.2,
+      "evidenced_weight_pct": 50
+     }
+    }
+   ],
+   "brand_quality_note": "Best cloth in the group (LP weaves its own), but nothing beyond the brand's own page and photos supports cut, construction or wear. Becker is the best-evidenced and most classic; Hector carries an unexplained 3.4 rating.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 10,
+    "fullprice_score": 8,
+    "staying_power": 7,
+    "since_year": 1924,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "No trouser resale market data; null and dropped.",
+      "sources": []
+     },
+     "demand": {
+      "note": "EUR 2.4bn sales 2023 with controlled production; not in Lyst top 20 (carried from desirability_8b).",
+      "sources": [
+       "https://fashionunited.com/news/fashion/loro-pianas-quiet-ascent-to-become-lvmhs-hermes/2025031465003"
+      ]
+     },
+     "insider": {
+      "note": "Defining quiet-luxury house (Luxe Digital, SCMP).",
+      "sources": [
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "No public sales; rare modest clearance per 2025 blog; not on The Outnet. All three pieces at full price on us.loropiana.com on 2026-12-01 (holiday period).",
+      "sources": [
+       "https://apartstyle.com/post/does-loro-piana-have-sales",
+       "https://theoutnet.com/en-us/designers",
+       "https://us.loropiana.com/en/c/woman/trousers-and-shorts"
+      ]
+     },
+     "staying_power": {
+      "note": "Brand since 1924 (founding-year proxy); trouser patterns recur across seasons (Kelsey in several cloths).",
+      "sources": [
+       "https://us.loropiana.com/en/c/woman/trousers-and-shorts"
+      ]
+     },
+     "taste": {
+      "note": "No exterior branding on any of the three trousers.",
+      "sources": [
+       "https://us.loropiana.com/en/woman/trousers-and-shorts/becker-pants-FRW1315_8000.html",
+       "https://us.loropiana.com/en/woman/trousers-and-shorts/kelsey-pants-FRW1546_51CL.html",
+       "https://us.loropiana.com/en/woman/trousers-and-shorts/hector-pants-FRW0337_F8FN.html"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "score_preview": 7.88,
+    "score_note": "Weighted over present components (resale null, dropped); taste penalty applied only if taste <= 5."
+   },
+   "red_team": "July 2025 Milan court placed LP under judicial administration over unauthorised subcontractors (jackets, not trousers): Made in Italy does not prove in-house make. Hector shows a 3.4/5 brand rating. One Trustpilot seam-failure report on unnamed pants. Prices of $2,150 to $2,400 buy cloth, not proven construction.",
+   "positive_evidence": "House-woven cloth with full composition and Italian origin on every page; free 30-day returns; no sales culture.",
+   "confidence": "medium",
+   "status": "ranked",
+   "brand_quality_preview": {
+    "mean_1_10": 8.18,
+    "spread": 0.07,
+    "note": "Mean of evidenced weighted averages per piece; null criteria excluded, so compare with evidenced_weight_pct."
+   },
+   "cut_evidenced_pieces": 1
+  },
+  {
+   "brand": "Brunello Cucinelli",
+   "pieces": [
+    {
+     "name": "Flared sartorial trousers, virgin wool flannel (252M038PP9106)",
+     "why_core": "BC's 'sartorial' trouser family (flared, baggy, pleated) is the house's tailored core each season; this is the all-wool flannel version.",
+     "price_usd": 2400,
+     "price_source": "https://shop.brunellocucinelli.com/en-us/women/ready-to-wear/pants/flared-sartorial-trousers-252M038PP9106C006.html",
+     "spec_sheet": {
+      "composition": "100% virgin wool flannel; lining not stated",
+      "mill": "not named",
+      "made_in": "Italy (Solomeo, per brand page)",
+      "construction": "One pleat; zip and button; back welt pockets; nickel-free monili embroidery",
+      "disclosure": 2,
+      "sources": [
+       "https://shop.brunellocucinelli.com/en-us/women/ready-to-wear/pants/flared-sartorial-trousers-252M038PP9106C006.html",
+       "https://shop.brunellocucinelli.com/en-us/women/ready-to-wear/pants/sartorial-baggy-trousers-252MG908P8995C040.html"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Pure worsted virgin wool flannel, the right winter trouser cloth. Anchor 4.5, minus 0.5 for undisclosed mill.",
+       "sources": [
+        "https://shop.brunellocucinelli.com/en-us/women/ready-to-wear/pants/flared-sartorial-trousers-252M038PP9106C006.html"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand copy only (regular at hip, flared leg, pleat). No retailer fit note, try-on or owner report found for this style.",
+       "sources": [
+        "https://shop.brunellocucinelli.com/en-us/women/ready-to-wear/pants/flared-sartorial-trousers-252M038PP9106C006.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand copy (cap 3.5)",
+       "evidence": "Pleat, zip and button, back welts; sibling sartorial style uses an elastic waist. No lining, inlay or hand-finishing detail.",
+       "sources": [
+        "https://shop.brunellocucinelli.com/en-us/women/ready-to-wear/pants/flared-sartorial-trousers-252M038PP9106C006.html",
+        "https://shop.brunellocucinelli.com/en-us/women/ready-to-wear/pants/sartorial-baggy-trousers-252MG908P8995C040.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner wear reports found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews on the brand site.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://shop.brunellocucinelli.com/en-us/women/ready-to-wear/pants/flared-sartorial-trousers-252M038PP9106C006.html"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None found."
+     },
+     "guidance": {
+      "fit_notes": "Regular through the hip, opening to a flare (brand). Retailer notes on sibling BC wide-legs: one runs large (size down), another runs slightly long.",
+      "care": "Dry clean only at a specialist; low iron (brand).",
+      "weight_or_warmth": "Flannel: warm, autumn-winter.",
+      "lining": "Not stated.",
+      "length_and_rise": "Rise and inseam not published.",
+      "alteration": "Flared hem must be shortened from the bottom, keeping the flare; a tailor can do it. Monili trim near the waist or pocket would complicate waist work.",
+      "repair": "Not published by brand.",
+      "where_to_try": "Brunello Cucinelli boutiques (NYC Madison Avenue and others per brand store locator); Bergdorf Goodman and Neiman Marcus carry the brand (general knowledge, not re-verified this pass).",
+      "returns": "Free returns or exchanges within 30 days on the US brand site; free shipping (seen 2026-12-01).",
+      "caveat": "Lovely cloth, but the monili beading is a visible house signature; skip it if you want a completely plain trouser."
+     },
+     "sources": [
+      "https://shop.brunellocucinelli.com/en-us/women/ready-to-wear/pants/flared-sartorial-trousers-252M038PP9106C006.html",
+      "https://shop.brunellocucinelli.com/en-us/women/ready-to-wear/pants/sartorial-baggy-trousers-252MG908P8995C040.html"
+     ],
+     "quality_preview": {
+      "quality_1_5": 3.8,
+      "quality_1_10": 7.6,
+      "evidenced_weight_pct": 50
+     }
+    },
+    {
+     "name": "Monili wool-blend wide-leg pants, elastic waist (P01186828)",
+     "why_core": "BC's best-known trouser look is the soft wide-leg with monili trim and an easy waist; this is the current core version at Mytheresa US.",
+     "price_usd": 3000,
+     "price_source": "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-wool-blend-wide-leg-pants-grey-p01186828",
+     "spec_sheet": {
+      "composition": "51% wool, 49% viscose; lining 65% acetate, 35% polyamide",
+      "mill": "not named",
+      "made_in": "Italy",
+      "construction": "Elasticated waistband in non-stretch cloth; zip fly with button and hook; side slit and back pockets; monili trim; lined",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-wool-blend-wide-leg-pants-grey-p01186828"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 2.5,
+       "basis": "spec + gate",
+       "evidence": "Half viscose at $3,000. Composition gate: cellulosic over 30% caps Cloth at 2.5. Mill undisclosed.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-wool-blend-wide-leg-pants-grey-p01186828"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit data",
+       "evidence": "Mytheresa: true to size, mid rise, wide leg, elastic back in a non-stretch cloth; model 5'10\" in IT 40. Sibling BC wide-leg at Mytheresa flagged as running large; NAP notes a BC pleated wide-leg runs slightly long. No try-on describing how it hangs, so not above 3.5.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-wool-blend-wide-leg-pants-grey-p01186828",
+        "https://www.mytheresa.com/us/en/women/brunello-cucinelli-wide-leg-pants-white-p00837399",
+        "https://www.net-a-porter.com/en-us/shop/product/brunello-cucinelli/clothing/wide-leg/striped-pleated-wool-blend-wide-leg-pants/1647597313286874"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "retailer copy",
+       "evidence": "Lined, zip with button and hook, but the waist is elasticated rather than built. Standard build for a soft trouser.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-wool-blend-wide-leg-pants-grey-p01186828"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews on Mytheresa.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-wool-blend-wide-leg-pants-grey-p01186828"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "fit_notes": "True to size per Mytheresa; mid rise; elasticated waist gives comfort without stretch in the cloth. Sizes IT 34 to 54.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Not published; viscose makes it drapier and less warm than all-wool.",
+      "lining": "Acetate-polyamide lined.",
+      "length_and_rise": "Mid rise; long wide leg.",
+      "alteration": "Hem easy; elastic waist is replaceable by a tailor.",
+      "repair": "Not published.",
+      "where_to_try": "Brunello Cucinelli boutiques (NYC Madison Avenue and others per brand store locator); Bergdorf Goodman and Neiman Marcus carry the brand (general knowledge, not re-verified this pass).",
+      "returns": "Mytheresa US returns per its policy (not checked this pass).",
+      "caveat": "Half viscose at $3,000: comfortable and drapey, but you are paying for the name and the beading, not the cloth. The all-wool flannel sartorial style is the better buy."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-wool-blend-wide-leg-pants-grey-p01186828",
+      "https://www.mytheresa.com/us/en/women/brunello-cucinelli-wide-leg-pants-white-p00837399",
+      "https://www.net-a-porter.com/en-us/shop/product/brunello-cucinelli/clothing/wide-leg/striped-pleated-wool-blend-wide-leg-pants/1647597313286874"
+     ],
+     "quality_preview": {
+      "quality_1_5": 2.97,
+      "quality_1_10": 5.93,
+      "evidenced_weight_pct": 75
+     }
+    }
+   ],
+   "brand_quality_note": "Split brand: the all-wool flannel sartorial trouser is good cloth; the signature soft monili wide-leg is half viscose at a higher price. Buy the wool, skip the blend. Cut is evidenced only by retailer fit notes.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 9,
+    "fullprice_score": 4,
+    "staying_power": 7,
+    "since_year": 1978,
+    "taste_score": 8,
+    "evidence": {
+     "resale": {
+      "note": "No trouser resale data; dropped.",
+      "sources": []
+     },
+     "demand": {
+      "note": "2025 revenue +11.5% to EUR 1.41bn; not in Lyst top 20 (desirability_8b).",
+      "sources": []
+     },
+     "insider": {
+      "note": "Luxe Digital quiet-luxury list.",
+      "sources": [
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "Confirmed 2026-12-01 (holiday sale period): a BC pleated wool-blend wide-leg at 60% off, final sale, on NAP US; 8b counted about a dozen BC pants at 40 to 60% off on NAP; on The Outnet.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/brunello-cucinelli/clothing/wide-leg/striped-pleated-wool-blend-wide-leg-pants/1647597313286874",
+       "https://theoutnet.com/en-us/designers"
+      ]
+     },
+     "staying_power": {
+      "note": "Since 1978; sartorial trouser family recurs.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Monili bead trim is a signature non-logo detail (8 anchor).",
+      "sources": [
+       "https://shop.brunellocucinelli.com/en-us/women/ready-to-wear/pants/flared-sartorial-trousers-252M038PP9106C006.html",
+       "https://www.mytheresa.com/us/en/women/brunello-cucinelli-monili-wool-blend-wide-leg-pants-grey-p01186828"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "score_preview": 6.75,
+    "score_note": "Weighted over present components (resale null, dropped); taste penalty applied only if taste <= 5."
+   },
+   "red_team": "Signature monili wide-leg is 49% viscose at $3,000 and has an elastic waist; heavy markdowns (60% off) at NAP undermine full price; no independent fit, construction or wear evidence for any BC women's trouser.",
+   "positive_evidence": "All-wool flannel option made in Solomeo; free 30-day returns and exchanges on the brand site; generous size range (to IT 54).",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_preview": {
+    "mean_1_10": 6.76,
+    "spread": 1.67,
+    "note": "Mean of evidenced weighted averages per piece; null criteria excluded, so compare with evidenced_weight_pct."
+   },
+   "cut_evidenced_pieces": 1
+  },
+  {
+   "brand": "The Row",
+   "pieces": [
+    {
+     "name": "Gala pant, double-faced cady, pull-on wide leg",
+     "why_core": "The Row's most famous trouser: top tested pick in Who What Wear's best tailored trousers (updated Sep 2026), a 2025 WWW feature on its following, and offered in cady, wool-cashmere flannel, crepe and silk versions.",
+     "price_usd": 1090,
+     "price_source": "https://www.mytheresa.com/us/en/women/the-row-gala-cady-wide-leg-pants-white-p01160375",
+     "spec_sheet": {
+      "composition": "69% triacetate, 31% polyester double-faced cady (wool-cashmere 90/10 flannel version $1,250 at NAP)",
+      "mill": "not named",
+      "made_in": "Italy",
+      "construction": "Pull-on; slim gathered elastic waist; no pockets (WWW); no zip",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/the-row-gala-cady-wide-leg-pants-white-p01160375",
+       "https://www.net-a-porter.com/en-us/shop/product/the-row/clothing/wide-leg/gala-wool-and-cashmere-blend-flannel-wide-leg-pants/1647597345738007",
+       "https://whowhatwear.com/fashion/pants-trousers/best-tailored-trousers"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 2,
+       "basis": "spec + gate",
+       "evidence": "Synthetic cady: polyester over 30% caps Cloth at 2 (triacetate over 30% would cap at 2.5). Mytheresa calls it semi-sheer. The wool-cashmere flannel Gala would clear these gates.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/the-row-gala-cady-wide-leg-pants-white-p01160375",
+        "https://www.net-a-porter.com/en-us/shop/product/the-row/clothing/wide-leg/gala-wool-and-cashmere-blend-flannel-wide-leg-pants/1647597345738007"
+       ]
+      },
+      "Cut and drape": {
+       "score": 4,
+       "basis": "editor wear test + retailer fit + owner",
+       "evidence": "WWW editor wore it for hours: stayed put despite elastic, fluid and silky, hangs loose through the leg, generous cut, puddles on the floor even for tall wearers. Mytheresa: sits low on the hips, true to size. One owner (2018 pair) says hem length must be exact or it looks floppy. Strong drape, but the very long, low-slung cut is unforgiving to hem.",
+       "sources": [
+        "https://whowhatwear.com/fashion/pants-trousers/best-tailored-trousers",
+        "https://www.mytheresa.com/us/en/women/the-row-gala-cady-wide-leg-pants-white-p01160375",
+        "https://heymrss.substack.com/p/if-not-the-row-gala-what-then"
+       ]
+      },
+      "Construction": {
+       "score": 2.5,
+       "basis": "editor + retailer copy",
+       "evidence": "Simple pull-on build: thin elastic waist, no pockets, no adjustable waistband (WWW). One owner had the elastic replaced when it began to pinch (anecdotal).",
+       "sources": [
+        "https://whowhatwear.com/fashion/pants-trousers/best-tailored-trousers",
+        "https://heymrss.substack.com/p/if-not-the-row-gala-what-then"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Single owner report (elastic replaced after weight change, worn only a handful of times). Anecdotal; not scored.",
+       "sources": [
+        "https://heymrss.substack.com/p/if-not-the-row-gala-what-then"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No review sample; Thingtesting has zero reviews.",
+       "sources": [
+        "https://thingtesting.com/brands/the-row/products/41804"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://whowhatwear.com/fashion/pants-trousers/best-tailored-trousers",
+       "https://www.whowhatwear.com/fashion/pants-trousers/the-row-gala-pants-alternatives",
+       "https://heymrss.substack.com/p/if-not-the-row-gala-what-then",
+       "https://thingtesting.com/brands/the-row/products/41804"
+      ],
+      "n": 1,
+      "defect_mentions": {
+       "elastic pinching / replaced": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "One owner since 2018 (anecdotal); WWW tested for hours, not months; the WWW alternatives piece did not try the Gala itself."
+     },
+     "guidance": {
+      "fit_notes": "Generous cut; WWW editor took S and found it fit; Mytheresa says true to size. Sits low on the hip on a thin elastic waist; very long (puddles).",
+      "care": "Dry clean only (Mytheresa).",
+      "weight_or_warmth": "Light and fluid; cady is cool, not warm. Semi-sheer in white.",
+      "lining": "Not listed.",
+      "length_and_rise": "Low rise; very long leg, will need hemming for most women.",
+      "alteration": "Must be hemmed precisely to your shoe; elastic can be replaced by a tailor.",
+      "repair": "Elastic replacement by a tailor (owner report).",
+      "where_to_try": "The Row's own stores (NYC Upper East Side, Los Angeles) and Bergdorf Goodman (general knowledge, not re-verified this pass); stock is thin and sizes sell out (WWW).",
+      "returns": "Mytheresa or NAP returns per retailer policy (not checked this pass); markdowns at NAP are often final sale.",
+      "caveat": "Utterly comfortable and elegant on, but it is a $1,090 synthetic pull-on with no pockets; for longevity choose the wool-cashmere Gala at $1,250."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/the-row-gala-cady-wide-leg-pants-white-p01160375",
+      "https://www.net-a-porter.com/en-us/shop/product/the-row/clothing/wide-leg/gala-wool-and-cashmere-blend-flannel-wide-leg-pants/1647597345738007",
+      "https://whowhatwear.com/fashion/pants-trousers/best-tailored-trousers",
+      "https://www.whowhatwear.com/fashion/pants-trousers/the-row-gala-pants-alternatives",
+      "https://heymrss.substack.com/p/if-not-the-row-gala-what-then"
+     ],
+     "quality_preview": {
+      "quality_1_5": 2.8,
+      "quality_1_10": 5.6,
+      "evidenced_weight_pct": 75
+     }
+    },
+    {
+     "name": "Dender pant, wool gabardine wide leg",
+     "why_core": "The Row's tailored wool wide-leg carried as the v2 reference; zip-front counterpart to the Gala, fully silk-lined.",
+     "price_usd": 1450,
+     "price_source": "https://www.modaoperandi.com/women/p/the-row/dender-pant/707617",
+     "spec_sheet": {
+      "composition": "100% wool gabardine; lining 100% silk (Moda Operandi)",
+      "mill": "not named",
+      "made_in": "Italy",
+      "construction": "Zip fly with button and hook; full silk lining; belt loops",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/the-row-dender-wool-wide-leg-pants-blue-p01149350",
+       "https://www.modaoperandi.com/women/p/the-row/dender-pant/707617"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Pure wool gabardine, dense and crease-holding. Anchor 4.5, minus 0.5 for undisclosed mill.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/the-row-dender-wool-wide-leg-pants-blue-p01149350",
+        "https://www.modaoperandi.com/women/p/the-row/dender-pant/707617"
+       ]
+      },
+      "Cut and drape": {
+       "score": 4,
+       "basis": "retailer fit data + retailer photo",
+       "evidence": "Mytheresa: high rise, wide leg, runs large (size down one), no stretch; detail image (refinement pass) shows a clean flat front with the crease falling straight, no drag at fly or hip. No try-on or owner report, so held at 4.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/the-row-dender-wool-wide-leg-pants-blue-p01149350",
+        "https://www.mytheresa.com/image/1094/1238/100/44/P01149350_d1.jpg"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "retailer copy (cap 3.5)",
+       "evidence": "Full silk lining protects the seat and helps it hang; zip with button and hook. Inlays and waistband build undisclosed.",
+       "sources": [
+        "https://www.modaoperandi.com/women/p/the-row/dender-pant/707617"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner wear reports found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/the-row-dender-wool-wide-leg-pants-blue-p01149350",
+       "https://www.modaoperandi.com/women/p/the-row/dender-pant/707617"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "fit_notes": "Runs large: size down one (Mytheresa). High rise, wide leg, no stretch.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Gabardine: mid-weight, three-season.",
+      "lining": "Fully lined in silk.",
+      "length_and_rise": "High rise; long wide leg.",
+      "alteration": "Silk lining must be hemmed along with the shell; any good tailor can.",
+      "repair": "Not published.",
+      "where_to_try": "The Row's own stores (NYC Upper East Side, Los Angeles) and Bergdorf Goodman (general knowledge, not re-verified this pass); stock is thin and sizes sell out (WWW).",
+      "returns": "Mytheresa US returns per its policy (not checked).",
+      "caveat": "Size down; at $725 in the current Mytheresa sale (50% off, 2026-12-01) it is the better-value Row trouser."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/the-row-dender-wool-wide-leg-pants-blue-p01149350",
+      "https://www.modaoperandi.com/women/p/the-row/dender-pant/707617",
+      "https://www.mytheresa.com/image/1094/1238/100/44/P01149350_d1.jpg"
+     ],
+     "quality_preview": {
+      "quality_1_5": 3.87,
+      "quality_1_10": 7.73,
+      "evidenced_weight_pct": 75
+     }
+    }
+   ],
+   "brand_quality_note": "Cut is The Row's real strength (editor-tested Gala drape; clean Dender line), but the famous Gala is synthetic. Buy the Dender or the wool-cashmere Gala; the cady Gala is a comfort piece, not a lifetime trouser.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 8,
+    "insider_score": 10,
+    "fullprice_score": 7,
+    "staying_power": 8,
+    "since_year": 2006,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "No trouser resale data; dropped.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Lyst top 20 Q4-25 to Q3-26; Gala top tested pick at WWW (Sep 2026); WWW notes sizes are hard to find.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://whowhatwear.com/fashion/pants-trousers/best-tailored-trousers",
+       "https://www.whowhatwear.com/fashion/pants-trousers/best-tailored-trousers-for-women"
+      ]
+     },
+     "insider": {
+      "note": "Core quiet-luxury name (WWW, Luxe Digital, BoF).",
+      "sources": [
+       "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+      ]
+     },
+     "fullprice": {
+      "note": "Lowered from 9: Dender at 50% off on Mytheresa US on 2026-12-01 (holiday sale period); NAP had no Row items on sale during Cyber Weekend; not on The Outnet.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/the-row-dender-wool-wide-leg-pants-blue-p01149350"
+      ]
+     },
+     "staying_power": {
+      "note": "Gala sold since at least 2018 (owner report); brand since 2006.",
+      "sources": [
+       "https://heymrss.substack.com/p/if-not-the-row-gala-what-then"
+      ]
+     },
+     "taste": {
+      "note": "No exterior branding.",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_preview": 8.44,
+    "score_note": "Weighted over present components (resale null, dropped); taste penalty applied only if taste <= 5."
+   },
+   "red_team": "Best-known trouser is 69% triacetate / 31% polyester, semi-sheer, no pockets, at $1,090. Wool styles vary in composition (Everhart is 50% viscose per v2). Dender at half price on Mytheresa now. No wear or QC data for any Row trouser.",
+   "positive_evidence": "Only brand in this job with an editor wear test of its core trouser; consistent Italian make; Dender all-wool and fully silk-lined.",
+   "confidence": "medium",
+   "status": "ranked",
+   "brand_quality_preview": {
+    "mean_1_10": 6.67,
+    "spread": 2.13,
+    "note": "Mean of evidenced weighted averages per piece; null criteria excluded, so compare with evidenced_weight_pct."
+   },
+   "cut_evidenced_pieces": 2
+  },
+  {
+   "brand": "Theory",
+   "pieces": [
+    {
+     "name": "Treeca Pant in Good Wool (N0201217), slim cropped",
+     "why_core": "Treeca is Theory's signature trouser block, sold for years in many cloths (Good Wool, Sleek Flannel, Admiral Crepe, pleated, full-length); Good Wool is the house's flagship wool.",
+     "price_usd": 215,
+     "price_source": "https://www.theory.com/treeca-pant-in-good-wool/N0201217.html",
+     "spec_sheet": {
+      "composition": "94% wool, 6% elastane; lining not stated",
+      "mill": "Copy names Tollegno 1900 (Biella), but the same page's traceability lists fabric production in Turkey: unresolved contradiction",
+      "made_in": "Morocco (traceability); copy says Imported",
+      "construction": "Hook-and-zip, angled slash pockets, belt loops",
+      "disclosure": 3,
+      "sources": [
+       "https://www.theory.com/treeca-pant-in-good-wool/N0201217.html",
+       "https://www.theory.com/good-wool-by-theory.html"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Traceable Australian merino with 6% elastane. Named Biella mill would merit more, but the page's own traceability says the fabric is made in Turkey, so the mill claim is unverified.",
+       "sources": [
+        "https://www.theory.com/treeca-pant-in-good-wool/N0201217.html",
+        "https://www.theory.com/good-wool-by-theory.html"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3,
+       "basis": "owner reports (anecdotal) + retailer",
+       "evidence": "Slim, cropped Treeca block, true to size per brand (model 5'11\" in size 2). In about 14 Nordstrom reviews of the Good Wool sibling, fit comments conflict (some say small, some large). Anecdotal sample; no try-on of drape. Neutral 3.",
+       "sources": [
+        "https://www.theory.com/treeca-pant-in-good-wool/N0201217.html",
+        "https://www.nordstrom.com/s/theory-treeca-2-good-wool-crop-suit-pants-nordstrom-exclusive/4731435"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "brand copy",
+       "evidence": "Standard factory build: hook-and-zip, slash pockets, belt loops. No lining or inlay detail.",
+       "sources": [
+        "https://www.theory.com/treeca-pant-in-good-wool/N0201217.html"
+       ]
+      },
+      "Durability": {
+       "score": 2.5,
+       "basis": "owner reports (anecdotal)",
+       "evidence": "Sibling Treeca 2 Good Wool: one reviewer reports a rear seam split after about a year; no pilling or shine mentions. Anecdotal, so at most half a point below 3.",
+       "sources": [
+        "https://www.nordstrom.com/s/theory-treeca-2-good-wool-crop-suit-pants-nordstrom-exclusive/4731435"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 2.5,
+       "basis": "owner reports (anecdotal)",
+       "evidence": "About 6 of 17 visible reviews across sibling listings report seams or pocket seams opening, several within a few wears; one see-through complaint at Rack. Sample under 20, so capped at half a point below 3 despite the cluster.",
+       "sources": [
+        "https://www.nordstrom.com/s/theory-treeca-2-good-wool-crop-suit-pants-nordstrom-exclusive/4731435",
+        "https://www.nordstrom.com/s/theory-stretch-wool-trousers/7729061",
+        "https://www.nordstromrack.com/s/theory-treeca-2-stretch-wool-gabardine-pants/8210496"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.nordstrom.com/s/theory-treeca-2-good-wool-crop-suit-pants-nordstrom-exclusive/4731435",
+       "https://www.nordstrom.com/s/theory-stretch-wool-trousers/7729061",
+       "https://www.nordstromrack.com/s/theory-treeca-2-stretch-wool-gabardine-pants/8210496"
+      ],
+      "n": 17,
+      "defect_mentions": {
+       "seam failure": 6,
+       "sizing": 3,
+       "sheerness": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 1,
+      "notes": "Sibling listings, n under 20: anecdotal. Theory.com shows a reviews heading but no reviews."
+     },
+     "guidance": {
+      "fit_notes": "Slim leg, cropped; brand says true to size, but owners disagree, so try two sizes. A hint of stretch.",
+      "care": "Dry clean; do not wash; cool iron (brand).",
+      "weight_or_warmth": "Light, all-season.",
+      "lining": "Not stated.",
+      "length_and_rise": "Cropped length; rise and inseam not published for this cloth.",
+      "alteration": "Cropped, so little length to let down; waist can be taken in by a tailor.",
+      "repair": "Seam repairs are simple tailor jobs; owners report needing them.",
+      "where_to_try": "Theory stores (several in Manhattan), Bloomingdale's and Nordstrom carry Treeca styles (seen on retailer pages).",
+      "returns": "Complimentary shipping and returns on theory.com, but items 40% off or more are final sale (exchange for size only), which included this pant on 2026-12-01.",
+      "caveat": "Easy, affordable office trouser, but owners report seams opening; check seams on arrival and buy at full-price-returnable terms if you can."
+     },
+     "sources": [
+      "https://www.theory.com/treeca-pant-in-good-wool/N0201217.html",
+      "https://www.theory.com/good-wool-by-theory.html",
+      "https://www.nordstrom.com/s/theory-treeca-2-good-wool-crop-suit-pants-nordstrom-exclusive/4731435",
+      "https://www.nordstrom.com/s/theory-stretch-wool-trousers/7729061",
+      "https://www.nordstromrack.com/s/theory-treeca-2-stretch-wool-gabardine-pants/8210496"
+     ],
+     "quality_preview": {
+      "quality_1_5": 3.02,
+      "quality_1_10": 6.05,
+      "evidenced_weight_pct": 100
+     }
+    },
+    {
+     "name": "Treeca Pull-On Pant in Admiral Crepe",
+     "why_core": "The pull-on Treeca in Admiral Crepe is Theory's long-running easy-waist trouser, stocked at Bloomingdale's with the deepest review sample in this job (27).",
+     "price_usd": 255,
+     "price_source": "https://www.bloomingdales.com/shop/product/theory-admiral-crepe-treeca-pull-on-pant?ID=3786660",
+     "spec_sheet": {
+      "composition": "70% triacetate, 30% polyester",
+      "mill": "not named",
+      "made_in": "Imported (country not named)",
+      "construction": "Pull-on elastic waistband",
+      "disclosure": 1,
+      "sources": [
+       "https://www.bloomingdales.com/shop/product/theory-admiral-crepe-treeca-pull-on-pant?ID=3786660"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 2.5,
+       "basis": "spec + gate",
+       "evidence": "Triacetate-polyester crepe: cellulosic over 30% caps at 2.5 (polyester at 30% caps at 3). Owners praise feel and drape.",
+       "sources": [
+        "https://www.bloomingdales.com/shop/product/theory-admiral-crepe-treeca-pull-on-pant?ID=3786660"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer measurements + owner reviews",
+       "evidence": "Bloomingdale's: 9 in rise, 27 in inseam, 14 in leg opening (size 0), true to size; 4.8/5 from 27 reviews, with visible reviews praising fit and comfort; a 4 ft 11 reviewer found it full-length rather than cropped. All visible reviews are labelled incentivized, so held at 3.5.",
+       "sources": [
+        "https://www.bloomingdales.com/shop/product/theory-admiral-crepe-treeca-pull-on-pant?ID=3786660"
+       ]
+      },
+      "Construction": {
+       "score": 2.5,
+       "basis": "retailer copy",
+       "evidence": "Simple pull-on build with elastic waist; no zip or waistband construction.",
+       "sources": [
+        "https://www.bloomingdales.com/shop/product/theory-admiral-crepe-treeca-pull-on-pant?ID=3786660"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Visible reviews are 1 to 12 months old with no wear comments.",
+       "sources": [
+        "https://www.bloomingdales.com/shop/product/theory-admiral-crepe-treeca-pull-on-pant?ID=3786660"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No defect mentions in 8 visible reviews of 27; incentivized sample, not scored.",
+       "sources": [
+        "https://www.bloomingdales.com/shop/product/theory-admiral-crepe-treeca-pull-on-pant?ID=3786660"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.bloomingdales.com/shop/product/theory-admiral-crepe-treeca-pull-on-pant?ID=3786660"
+      ],
+      "n": 27,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "4.8/5 (23 five-star); all visible reviews labelled incentivized (sweepstakes entries)."
+     },
+     "guidance": {
+      "fit_notes": "True to size; slim, cropped (27 in inseam), lowish 9 in rise; elastic waist is very comfortable.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Light crepe, all-season, travels well.",
+      "lining": "Not stated.",
+      "length_and_rise": "Rise 9 in, inseam 27 in, leg opening 14 in (size 0).",
+      "alteration": "Cropped, so cannot be lengthened; hem shortening easy.",
+      "repair": "Elastic replacement by any tailor.",
+      "where_to_try": "Theory stores (several in Manhattan), Bloomingdale's and Nordstrom carry Treeca styles (seen on retailer pages).",
+      "returns": "Bloomingdale's: free shipping and free returns (page header; exact window not checked).",
+      "caveat": "A comfortable synthetic travel pant, not a tailored wool trouser; the review praise is incentivized."
+     },
+     "sources": [
+      "https://www.bloomingdales.com/shop/product/theory-admiral-crepe-treeca-pull-on-pant?ID=3786660"
+     ],
+     "quality_preview": {
+      "quality_1_5": 2.83,
+      "quality_1_10": 5.67,
+      "evidenced_weight_pct": 75
+     }
+    }
+   ],
+   "brand_quality_note": "Theory is a good-value comfort trouser, not a luxury one: decent merino with stretch, standard build, and a cluster of seam-failure reports. Provenance claim (Biella mill vs Turkish fabric) is contradicted by its own page.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 3,
+    "insider_score": 3,
+    "fullprice_score": 1,
+    "staying_power": 6,
+    "since_year": 1997,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Dropped.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Fast Retailing Global Brands revenue fell 2.3% in FY2026 amid Theory restructuring; not in Lyst top 20 (8b).",
+      "sources": []
+     },
+     "insider": {
+      "note": "Office workhorse; not on quiet-luxury lists.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Reference at 59% off and final sale on theory.com on 2026-12-01 (Cyber Monday); on The Outnet and Nordstrom Rack.",
+      "sources": [
+       "https://www.theory.com/treeca-pant-in-good-wool/N0201217.html",
+       "https://www.nordstromrack.com/s/theory-treeca-2-stretch-wool-gabardine-pants/8210496"
+      ]
+     },
+     "staying_power": {
+      "note": "Treeca block sold across many cloths and listings for years (multiple style codes); raised from 5 to 6 on that continuity.",
+      "sources": [
+       "https://www.theory.com/treeca-pant-in-good-wool/N0201217.html",
+       "https://www.bloomingdales.com/shop/product/theory-admiral-crepe-treeca-pull-on-pant?ID=3786660"
+      ]
+     },
+     "taste": {
+      "note": "No exterior branding.",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_preview": 3.75,
+    "score_note": "Weighted over present components (resale null, dropped); taste penalty applied only if taste <= 5."
+   },
+   "red_team": "Seam failures cluster in sibling reviews; Biella-mill claim contradicted by traceability (Turkey fabric, Morocco make); near-permanent discounting; best-reviewed style is synthetic and its reviews are incentivized.",
+   "positive_evidence": "Most transparent supply chain in the job (fibre, fabric, garment countries); measurements published at Bloomingdale's; widely available to try in person.",
+   "confidence": "medium",
+   "status": "ranked",
+   "brand_quality_preview": {
+    "mean_1_10": 5.86,
+    "spread": 0.38,
+    "note": "Mean of evidenced weighted averages per piece; null criteria excluded, so compare with evidenced_weight_pct."
+   },
+   "cut_evidenced_pieces": 2
+  },
+  {
+   "brand": "Toteme",
+   "pieces": [
+    {
+     "name": "Straight Suit Trousers (Garderob, 252-WRB0296-FB0026)",
+     "why_core": "Permanent Garderob trouser and the one editors cite (WWW best tailored trousers picks it); v2 reference.",
+     "price_usd": 540,
+     "price_source": "https://toteme.com/en-us/products/straight-suit-trousers-black",
+     "spec_sheet": {
+      "composition": "55% recycled polyester (RCS), 45% wool (RWS); lining not stated",
+      "mill": "not named",
+      "made_in": "Portugal; maker Pedro Portuguesa Lda (brand traceability)",
+      "construction": "Hook and zip fly, belt loops, side and back pockets; no pleats; pressed crease",
+      "disclosure": 2,
+      "sources": [
+       "https://toteme.com/en-us/products/straight-suit-trousers-black",
+       "https://toteme.com/en-us/products/straight-suit-trousers-black.json"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 2,
+       "basis": "spec + gate",
+       "evidence": "Majority recycled polyester; polyester over 30% caps Cloth at 2.",
+       "sources": [
+        "https://toteme.com/en-us/products/straight-suit-trousers-black"
+       ]
+      },
+      "Cut and drape": {
+       "score": 4,
+       "basis": "brand photo + editor description + retailer fit",
+       "evidence": "Brand back view (refinement pass): clean seat, crease straight to the floor, no twist; WWW praises the clean unpleated line and creased front; mid rise, straight leg. Sizing conflicts: Toteme and WWW say true to size, Mytheresa says runs small. Brand-styled photo is the main drape evidence, so 4.",
+       "sources": [
+        "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_SS25_GARDEROB_TROUSERS_STRAIGHT_SUIT_TROUSERS_252-WRB0296-FB0026_BLACK_057_5c290ad8-55d3-44be-a612-da3ffdfb4052.jpg",
+        "https://www.whowhatwear.com/fashion/pants-trousers/best-tailored-trousers-for-women",
+        "https://toteme.com/en-us/products/straight-suit-trousers-black",
+        "https://www.mytheresa.com/us/en/women/toteme-straight-wool-blend-pants-black-p00825762"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "brand copy",
+       "evidence": "Standard build with named Portuguese maker; no lining or inlay detail.",
+       "sources": [
+        "https://toteme.com/en-us/products/straight-suit-trousers-black"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner wear reports found. Polyester-majority cloth resists creasing but can shine; not reported.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No usable review sample.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/toteme-straight-wool-blend-pants-black-p00825762"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://toteme.com/en-us/products/straight-suit-trousers-black",
+       "https://www.mytheresa.com/us/en/women/toteme-straight-wool-blend-pants-black-p00825762",
+       "https://www.whowhatwear.com/fashion/pants-trousers/best-tailored-trousers-for-women"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "No owner reviews; WWW is an editor pick, not a wear test."
+     },
+     "guidance": {
+      "fit_notes": "Mid rise, straight leg, long length that pools on the shoe. Toteme says true to size; Mytheresa says size up. Sizes 30 to 44.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Mid-weight; three-season.",
+      "lining": "Not stated.",
+      "length_and_rise": "Mid rise; long; inseam not published.",
+      "alteration": "Plain hem and centre-back seam, easy for any tailor.",
+      "repair": "Standard tailor repairs.",
+      "where_to_try": "Toteme's own NYC stores (SoHo; not re-verified this pass); Net-a-Porter and Nordstrom carry the brand online.",
+      "returns": "toteme.com US: 14-day returns from receipt, $10 return fee deducted; orders Nov 21 to Dec 16 returnable to Jan 15; final sale items not returnable (seen 2026-12-01).",
+      "caveat": "Beautiful line, but you are paying $540 for a mostly polyester cloth."
+     },
+     "sources": [
+      "https://toteme.com/en-us/products/straight-suit-trousers-black",
+      "https://toteme.com/en-us/products/straight-suit-trousers-black.json",
+      "https://www.mytheresa.com/us/en/women/toteme-straight-wool-blend-pants-black-p00825762",
+      "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_SS25_GARDEROB_TROUSERS_STRAIGHT_SUIT_TROUSERS_252-WRB0296-FB0026_BLACK_057_5c290ad8-55d3-44be-a612-da3ffdfb4052.jpg",
+      "https://www.whowhatwear.com/fashion/pants-trousers/best-tailored-trousers-for-women"
+     ],
+     "quality_preview": {
+      "quality_1_5": 2.93,
+      "quality_1_10": 5.87,
+      "evidenced_weight_pct": 75
+     }
+    },
+    {
+     "name": "Pleated tapered trousers, recycled wool-blend (NAP 1647597325595247)",
+     "why_core": "Toteme's pleated tapered trouser is the second Garderob staple; the charcoal melange was sold out in four of five sizes at NAP US on 2026-12-01.",
+     "price_usd": null,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/pleated-recycled-woven-tapered-pants/1647597325595247",
+     "spec_sheet": {
+      "composition": "55% recycled polyester, 45% wool",
+      "mill": "not named",
+      "made_in": "not stated on NAP page",
+      "construction": "Front pleats; high waist; tapered leg",
+      "disclosure": 1,
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/pleated-recycled-woven-tapered-pants/1647597325595247"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 2,
+       "basis": "spec + gate",
+       "evidence": "Same majority-polyester blend; capped at 2. A wool-polyamide pleated straight-leg sibling (70% wool, 25% polyamide) would also cap at 3.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/pleated-recycled-woven-tapered-pants/1647597325595247",
+        "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/pleated-wool-blend-straight-leg-pants/1647597354778293"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit data",
+       "evidence": "NAP: true to size, high rise, slim through the leg tapering at the hem, mid-weight, no stretch; model 5'11\" in DK 36. No try-on or owner report.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/pleated-recycled-woven-tapered-pants/1647597325595247"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No construction detail beyond pleats.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/pleated-recycled-woven-tapered-pants/1647597325595247"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/pleated-recycled-woven-tapered-pants/1647597325595247"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "fit_notes": "True to size; high rise; slim taper (NAP). Pleats give room at the hip.",
+      "care": "Not stated on NAP; Toteme wool blends are dry clean.",
+      "weight_or_warmth": "Mid-weight, no stretch.",
+      "lining": "Not stated.",
+      "length_and_rise": "High rise; tapered ankle.",
+      "alteration": "Tapered hem can be shortened; hard to widen.",
+      "repair": "Standard tailor repairs.",
+      "where_to_try": "Toteme's own NYC stores (SoHo; not re-verified this pass); Net-a-Porter and Nordstrom carry the brand online.",
+      "returns": "NAP US policy (not checked); markdowns are often final sale.",
+      "caveat": "Price not shown on NAP when checked; similar Toteme pleat trousers were $540 full and $216 final sale on toteme.com."
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/pleated-recycled-woven-tapered-pants/1647597325595247",
+      "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/pleated-wool-blend-straight-leg-pants/1647597354778293"
+     ],
+     "quality_preview": {
+      "quality_1_5": 2.68,
+      "quality_1_10": 5.36,
+      "evidenced_weight_pct": 55
+     }
+    }
+   ],
+   "brand_quality_note": "Toteme sells cut, not cloth: clean, well-proportioned lines on majority-polyester blends. Cloth gate keeps it low regardless of how well it hangs.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 8,
+    "fullprice_score": 3,
+    "staying_power": 6,
+    "since_year": 2014,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Dropped.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Turnover +34% FY to Apr-2024; Lyst trend negative in 2026 (8b); pleated tapered sold out in most sizes at NAP US.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/pleated-recycled-woven-tapered-pants/1647597325595247"
+      ]
+     },
+     "insider": {
+      "note": "WWW and Luxe Digital quiet-luxury lists.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Lowered from 4: toteme.com itself showed pleat, cropped and evening trousers at 40 to 60% off final sale on 2026-12-01 (holiday period); NAP pleated wool-blend straight-leg at 40% off; on The Outnet.",
+      "sources": [
+       "https://toteme.com/en-us/products/straight-suit-trousers-black",
+       "https://www.net-a-porter.com/en-us/shop/product/toteme/clothing/straight-leg/pleated-wool-blend-straight-leg-pants/1647597354778293"
+      ]
+     },
+     "staying_power": {
+      "note": "Garderob permanent line.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No branding.",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_preview": 6.31,
+    "score_note": "Weighted over present components (resale null, dropped); taste penalty applied only if taste <= 5."
+   },
+   "red_team": "Both core trousers are 55% polyester at about $540; RCS/RWS badges market sustainability while the synthetic share is high; deep markdowns on the brand's own site; sizing advice conflicts between retailers.",
+   "positive_evidence": "Names its Portuguese maker; consistently clean cut in photos and editor picks; high demand at NAP.",
+   "confidence": "medium",
+   "status": "ranked",
+   "brand_quality_preview": {
+    "mean_1_10": 5.62,
+    "spread": 0.51,
+    "note": "Mean of evidenced weighted averages per piece; null criteria excluded, so compare with evidenced_weight_pct."
+   },
+   "cut_evidenced_pieces": 2
+  },
+  {
+   "brand": "Ralph Lauren Collection",
+   "pieces": [
+    {
+     "name": "Dean Wool Gabardine Pant",
+     "why_core": "Collection's permanent high-rise wide-leg gabardine trouser (v2 reference); the classic RL Collection tailored trouser shape.",
+     "price_usd": 1190,
+     "price_source": "https://www.ralphlauren.com/women-clothing-pants/dean-wool-gabardine-pant/100034124.html",
+     "spec_sheet": {
+      "composition": "100% wool gabardine; lining 91% silk, 9% elastane (full silk-satin lining)",
+      "mill": "unnamed Italian mill ('Italian materials')",
+      "made_in": "Portugal per Neiman Marcus; brand says Imported",
+      "construction": "Full silk-satin lining; extended waist tab with hook-and-bar and interior stay button; on-seam pockets; back darts; front and back creases",
+      "disclosure": 2,
+      "sources": [
+       "https://www.ralphlauren.com/women-clothing-pants/dean-wool-gabardine-pant/100034124.html",
+       "https://www.neimanmarcus.com/p/ralph-lauren-collection-modern-wool-wide-leg-trousers-prod272470055"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Pure wool gabardine from an Italian mill, crease-holding. Anchor 4.5, minus 0.5 for undisclosed mill.",
+       "sources": [
+        "https://www.ralphlauren.com/women-clothing-pants/dean-wool-gabardine-pant/100034124.html",
+        "https://www.neimanmarcus.com/p/ralph-lauren-collection-modern-wool-wide-leg-trousers-prod272470055"
+       ]
+      },
+      "Cut and drape": {
+       "score": 4,
+       "basis": "brand measurements + brand photo",
+       "evidence": "Published fit data: high rise (11.25 in, size 8), fitted at waist and hip, slightly wider leg (25 in opening), 34.5 in inseam to fall below the ankle. Brand on-body photo (refinement pass): long fluid leg with straight crease; slight pocket gape with a hand inserted. Brand-only evidence, so 4.",
+       "sources": [
+        "https://www.ralphlauren.com/women-clothing-pants/dean-wool-gabardine-pant/100034124.html",
+        "https://dtcralphlauren.scene7.com/is/image/PoloGSI/s7-AI290956804001_alternate1?$rl_4x5_zoom$"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand copy (cap 3.5)",
+       "evidence": "Fully silk-lined with extended tab, hook-and-bar and stay button: above standard, but no inlay or hand-work data.",
+       "sources": [
+        "https://www.ralphlauren.com/women-clothing-pants/dean-wool-gabardine-pant/100034124.html",
+        "https://www.neimanmarcus.com/p/ralph-lauren-collection-modern-wool-wide-leg-trousers-prod272470055"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews on brand or Neiman pages.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No review sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.ralphlauren.com/women-clothing-pants/dean-wool-gabardine-pant/100034124.html",
+       "https://www.neimanmarcus.com/p/ralph-lauren-collection-modern-wool-wide-leg-trousers-prod272470055"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "No reviews."
+     },
+     "guidance": {
+      "fit_notes": "High rise, fitted at waist and hip, slightly wide leg; long. Model 5'10\" in US 4.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Gabardine, mid-weight, three-season.",
+      "lining": "Fully lined in silk satin.",
+      "length_and_rise": "Rise 11.25 in (size 8); inseam 34.5 in in all sizes, so most women will hem.",
+      "alteration": "Generous 34.5 in inseam to hem to your shoe; lining must be hemmed with shell.",
+      "repair": "Not published.",
+      "where_to_try": "Ralph Lauren Madison Avenue women's flagship (NYC) and Neiman Marcus carry Collection (Neiman listing seen); Bergdorf not verified.",
+      "returns": "Free shipping and returns on ralphlauren.com (policy terms not read this pass); Collection excluded from the Cyber Monday 30% offer.",
+      "caveat": "Made in Portugal, not Italy, which the brand page hides behind 'Imported'; plan on hemming."
+     },
+     "sources": [
+      "https://www.ralphlauren.com/women-clothing-pants/dean-wool-gabardine-pant/100034124.html",
+      "https://www.neimanmarcus.com/p/ralph-lauren-collection-modern-wool-wide-leg-trousers-prod272470055",
+      "https://dtcralphlauren.scene7.com/is/image/PoloGSI/s7-AI290956804001_alternate1?$rl_4x5_zoom$"
+     ],
+     "quality_preview": {
+      "quality_1_5": 3.87,
+      "quality_1_10": 7.73,
+      "evidenced_weight_pct": 75
+     }
+    },
+    {
+     "name": "Stamford Wool Gabardine Pant, belted cuffed straight leg",
+     "why_core": "Collection's belted high-rise straight trouser in gabardine, sold across seasons (v2 sibling); sold out in all sizes on 2026-12-01.",
+     "price_usd": 1090,
+     "price_source": "https://www.ralphlauren.com/women-clothing-pants/stamford-wool-gabardine-pant/0044515435.html",
+     "spec_sheet": {
+      "composition": "Wool shell and self-belt; belt backing leather; lining not listed",
+      "mill": "not named",
+      "made_in": "Portugal",
+      "construction": "Zip fly with hook-and-bar; self-belt; cuffed hem",
+      "disclosure": 2,
+      "sources": [
+       "https://www.ralphlauren.com/women-clothing-pants/stamford-wool-gabardine-pant/0044515435.html"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Wool gabardine (percentage not stated). Anchor 4 for wool gabardine with incomplete composition, minus 0.5 for undisclosed mill.",
+       "sources": [
+        "https://www.ralphlauren.com/women-clothing-pants/stamford-wool-gabardine-pant/0044515435.html"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "brand measurements (cap 3.5)",
+       "evidence": "High rise (11.75 in, size 8), straight leg with 18.75 in opening, 34.5 in inseam, cuffed. Brand data only; no photo read, try-on or reviews.",
+       "sources": [
+        "https://www.ralphlauren.com/women-clothing-pants/stamford-wool-gabardine-pant/0044515435.html"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "brand copy",
+       "evidence": "Hook-and-bar zip fly, cuffs, self-belt; lining not listed.",
+       "sources": [
+        "https://www.ralphlauren.com/women-clothing-pants/stamford-wool-gabardine-pant/0044515435.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.ralphlauren.com/women-clothing-pants/stamford-wool-gabardine-pant/0044515435.html"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "fit_notes": "High rise, straight leg, cuffed; model 5'10\" in US 2.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Gabardine, three-season.",
+      "lining": "Not listed.",
+      "length_and_rise": "Rise 11.75 in (size 8); inseam 34.5 in.",
+      "alteration": "Cuffed hem must be re-made when shortening: a tailor job, not a quick hem.",
+      "repair": "Not published.",
+      "where_to_try": "Ralph Lauren Madison Avenue women's flagship (NYC) and Neiman Marcus carry Collection (Neiman listing seen); Bergdorf not verified.",
+      "returns": "Free shipping and returns on ralphlauren.com (terms not read).",
+      "caveat": "Cuffs make hemming fussier; sold out at check."
+     },
+     "sources": [
+      "https://www.ralphlauren.com/women-clothing-pants/stamford-wool-gabardine-pant/0044515435.html"
+     ],
+     "quality_preview": {
+      "quality_1_5": 3.37,
+      "quality_1_10": 6.73,
+      "evidenced_weight_pct": 75
+     }
+    }
+   ],
+   "brand_quality_note": "Proper wool gabardine, full silk lining on the Dean and the most complete published measurements in the job. Portuguese make at Italian-made prices.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 7,
+    "fullprice_score": 4,
+    "staying_power": 8,
+    "since_year": 1967,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Dropped.",
+      "sources": []
+     },
+     "demand": {
+      "note": "RL Lyst top 10 through 2026 but Polo-led (8b); Stamford sold out in all sizes on brand site 2026-12-01.",
+      "sources": [
+       "https://www.ralphlauren.com/women-clothing-pants/stamford-wool-gabardine-pant/0044515435.html"
+      ]
+     },
+     "insider": {
+      "note": "RL named on quiet-luxury lists (brand-level).",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Brand site excludes Collection from its Cyber Monday 30% offer (2026-12-01), but NAP sale had 40 RLC items at 30 to 70% off and Collection is on The Outnet (8b). Held at 4.",
+      "sources": [
+       "https://www.ralphlauren.com/women-clothing-pants/dean-wool-gabardine-pant/100034124.html",
+       "https://www.ralphlauren.com/women-clothing-pants/stamford-wool-gabardine-pant/0044515435.html"
+      ]
+     },
+     "staying_power": {
+      "note": "Brand since 1967; Dean and Stamford recur.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No exterior branding.",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_preview": 6.5,
+    "score_note": "Weighted over present components (resale null, dropped); taste penalty applied only if taste <= 5."
+   },
+   "red_team": "Made in Portugal at $1,090 to $1,190; brand page says only 'Imported'. Purple Label menswear is Italian hand-tailored, so the women's Collection trouser is a step below the house's best. Off-price presence at NAP sale and The Outnet.",
+   "positive_evidence": "Full silk lining and stay-button waist on the Dean; rise, inseam and leg opening published; generous inseam for hemming; Collection held out of brand promotions.",
+   "confidence": "medium",
+   "status": "ranked",
+   "brand_quality_preview": {
+    "mean_1_10": 7.23,
+    "spread": 1.0,
+    "note": "Mean of evidenced weighted averages per piece; null criteria excluded, so compare with evidenced_weight_pct."
+   },
+   "cut_evidenced_pieces": 2
+  },
+  {
+   "brand": "Max Mara",
+   "pieces": [
+    {
+     "name": "Pleated high-rise wide-leg trousers, virgin wool with stretch (Mytheresa P01217144)",
+     "why_core": "Max Mara's main-line trouser is the high-waisted pressed wool trouser in the 6206 stretch-wool cloth, sold in straight and pleated wide-leg cuts to wear with its coats; this pleated wide-leg is the current version with retailer fit data.",
+     "price_usd": 895,
+     "price_source": "https://www.mytheresa.com/us/en/women/max-mara-wool-blend-wide-leg-pants-grey-p01217144",
+     "spec_sheet": {
+      "composition": "97% virgin wool, 3% elastane",
+      "mill": "not named",
+      "made_in": "Italy (Mytheresa)",
+      "construction": "Front pleats; zip, hook and button; side welt pockets; unhemmed for tailoring",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/max-mara-wool-blend-wide-leg-pants-grey-p01217144",
+       "https://us.maxmara.com/p-1136146206006-mxmextra-medium-grey"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Virgin wool with 3% elastane; Italian made. Anchor 4 (good wool, a little stretch softens the crease), minus 0.5 for undisclosed mill.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/max-mara-wool-blend-wide-leg-pants-grey-p01217144",
+        "https://us.maxmara.com/p-1136146206006-mxmextra-medium-grey"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit data",
+       "evidence": "Mytheresa: true to size, high rise, pleated wide leg, slight stretch, delivered unhemmed so it is cut to your shoe; model 5'8\" in US 4. Brand copy on the straight sibling: regular fit, pressed crease. No try-on describing drape.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/max-mara-wool-blend-wide-leg-pants-grey-p01217144",
+        "https://us.maxmara.com/p-1136146206006-mxmextra-medium-grey"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "retailer + brand copy (cap 3.5)",
+       "evidence": "Zip with hook and button, welt pockets, pleats; straight sibling adds an extended waistband tab and stitched back darts. Internals undisclosed.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/max-mara-wool-blend-wide-leg-pants-grey-p01217144",
+        "https://us.maxmara.com/p-1136146206006-mxmextra-medium-grey"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner wear reports found.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "One Trustpilot report (unnamed pants: hooks and buttons came off after a few wears). Anecdotal; not scored.",
+       "sources": [
+        "https://nz.trustpilot.com/review/www.maxmara.com"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://nz.trustpilot.com/review/www.maxmara.com"
+      ],
+      "n": 1,
+      "defect_mentions": {
+       "hardware loss": 1
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Brand Trustpilot 1.8/5 (460 reviews) mostly service; one trouser hardware complaint."
+     },
+     "guidance": {
+      "fit_notes": "True to size (Mytheresa); high rise; close at the waist; slight stretch. Sizes US 0 to 16.",
+      "care": "Professional dry clean only (mild perchloroethylene); cool iron; do not wet clean (brand).",
+      "weight_or_warmth": "Mid-weight wool, three-season.",
+      "lining": "Not stated.",
+      "length_and_rise": "High rise; sold unhemmed.",
+      "alteration": "Arrives unhemmed: you must have it hemmed, which also means it can be made exactly right for your shoe. Nordstrom offers alteration appointments on Max Mara trousers.",
+      "repair": "Not published; brand after-sales complaints on Trustpilot.",
+      "where_to_try": "Max Mara boutiques (NYC Madison Avenue and others per brand locator); Nordstrom stocks main-line trousers with in-store alteration appointments (Nordstrom pages).",
+      "returns": "Free shipping and returns on us.maxmara.com (terms not read); Mytheresa per its policy.",
+      "caveat": "Budget a tailor visit: it comes unhemmed. The straight version on the brand site carries a small logo at the back waist."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/max-mara-wool-blend-wide-leg-pants-grey-p01217144",
+      "https://us.maxmara.com/p-1136146206006-mxmextra-medium-grey",
+      "https://nz.trustpilot.com/review/www.maxmara.com"
+     ],
+     "quality_preview": {
+      "quality_1_5": 3.5,
+      "quality_1_10": 7.0,
+      "evidenced_weight_pct": 75
+     }
+    },
+    {
+     "name": "Catullo wide-leg cuffed trousers, 100% virgin wool",
+     "why_core": "Pure-wool high-rise wide-leg with turn-ups, the classic Max Mara coat-companion shape; Selfridges publishes full measurements.",
+     "price_usd": null,
+     "price_source": "https://www.selfridges.com/US/en/cat/max-mara-catullo-wide-leg-high-rise-virgin-wool-trousers_R03966063/",
+     "spec_sheet": {
+      "composition": "100% virgin wool, brushed, mid-weight, no stretch",
+      "mill": "not named",
+      "made_in": "not stated",
+      "construction": "Cuffed hems; high rise",
+      "disclosure": 1,
+      "sources": [
+       "https://www.selfridges.com/US/en/cat/max-mara-catullo-wide-leg-high-rise-virgin-wool-trousers_R03966063/"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Pure virgin wool, brushed mid-weight. Anchor 4.5, minus 0.5 for undisclosed mill.",
+       "sources": [
+        "https://www.selfridges.com/US/en/cat/max-mara-catullo-wide-leg-high-rise-virgin-wool-trousers_R03966063/"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer measurements",
+       "evidence": "Selfridges: true to size; rise 13 in (UK 8, a genuinely high rise), inside leg 34.5 in, leg opening 30 in (very wide), cuffed. Model 5'11\" in UK 8. No try-on.",
+       "sources": [
+        "https://www.selfridges.com/US/en/cat/max-mara-catullo-wide-leg-high-rise-virgin-wool-trousers_R03966063/"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only cuffs and rise described.",
+       "sources": [
+        "https://www.selfridges.com/US/en/cat/max-mara-catullo-wide-leg-high-rise-virgin-wool-trousers_R03966063/"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.selfridges.com/US/en/cat/max-mara-catullo-wide-leg-high-rise-virgin-wool-trousers_R03966063/"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "fit_notes": "True to size; very high 13 in rise sits at the natural waist or above; very wide leg.",
+      "care": "Specialist dry clean only.",
+      "weight_or_warmth": "Brushed mid-weight wool, autumn-winter.",
+      "lining": "Not stated.",
+      "length_and_rise": "Rise 13 in, inside leg 34.5 in (UK 8).",
+      "alteration": "Cuffed: shortening means re-making the turn-up, a tailor job.",
+      "repair": "Not published.",
+      "where_to_try": "Max Mara boutiques (NYC Madison Avenue and others per brand locator); Nordstrom stocks main-line trousers with in-store alteration appointments (Nordstrom pages).",
+      "returns": "Selfridges US per its policy (not checked).",
+      "caveat": "US price not found this pass; long 34.5 in leg with cuffs needs a proper tailor."
+     },
+     "sources": [
+      "https://www.selfridges.com/US/en/cat/max-mara-catullo-wide-leg-high-rise-virgin-wool-trousers_R03966063/"
+     ],
+     "quality_preview": {
+      "quality_1_5": 3.77,
+      "quality_1_10": 7.55,
+      "evidenced_weight_pct": 55
+     }
+    }
+   ],
+   "brand_quality_note": "Solid Italian virgin wool with little or no stretch and trousers sold unhemmed for a proper fit. Evidence is spec and retailer data only; no wear or try-on reports.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 5,
+    "insider_score": 7,
+    "fullprice_score": 4,
+    "staying_power": 8,
+    "since_year": 1951,
+    "taste_score": 8,
+    "evidence": {
+     "resale": {
+      "note": "Dropped.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Group revenue about EUR 2bn in 2024, +5% (8b); several Mytheresa sizes low stock.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/max-mara-wool-blend-wide-leg-pants-grey-p01217144"
+      ]
+     },
+     "insider": {
+      "note": "Quiet-luxury lists; coat-led reputation.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Baden 30% off at Nordstrom 2026-12-01 (holiday); NAP sale had 273 Max Mara items mostly 30% off; on The Outnet (8b).",
+      "sources": [
+       "https://www.nordstrom.com/s/baden-virgin-wool-twill-wide-leg-pants/8336869"
+      ]
+     },
+     "staying_power": {
+      "note": "House since 1951; pressed wool trouser recurs.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Lowered from 9 to 8: brand page notes a Max Mara logo at the back of the waist on the high-waisted trouser.",
+      "sources": [
+       "https://us.maxmara.com/p-1136146206006-mxmextra-medium-grey"
+      ]
+     }
+    },
+    "confidence": "medium",
+    "score_preview": 6.06,
+    "score_note": "Weighted over present components (resale null, dropped); taste penalty applied only if taste <= 5."
+   },
+   "red_team": "Made-in not disclosed on the US brand page; Trustpilot 1.8/5 with poor after-sales and one trouser hardware failure; style names rotate, so the 'core' trouser is a shape, not a fixed SKU; regular 30% markdowns.",
+   "positive_evidence": "Pure or near-pure Italian virgin wool across the line; sold unhemmed so length is right; Nordstrom alteration service; sizes to US 16.",
+   "confidence": "medium",
+   "status": "ranked",
+   "dropped_pieces": "Baden virgin wool twill wide-leg (Nordstrom, $995, 100% virgin wool, Italy; 30% off on 2026-12-01) dropped: only Cloth evidenced (30% of weight). Kept as full-price evidence.",
+   "brand_quality_preview": {
+    "mean_1_10": 7.28,
+    "spread": 0.55,
+    "note": "Mean of evidenced weighted averages per piece; null criteria excluded, so compare with evidenced_weight_pct."
+   },
+   "cut_evidenced_pieces": 2
+  },
+  {
+   "brand": "Weekend Max Mara",
+   "pieces": [
+    {
+     "name": "Hateley stretch wool flannel trousers, elastic waist (WE5136046206)",
+     "why_core": "Weekend's permanent easy-waist wool flannel trouser, sold in four colours; the line's signature comfort trouser and the only one with clear repeat listings. One core piece only.",
+     "price_usd": 395,
+     "price_source": "https://us.weekendmaxmara.com/p-we5136046206003-wkdhateley-medium-grey",
+     "spec_sheet": {
+      "composition": "99% virgin wool, 1% elastane flannel",
+      "mill": "not named",
+      "made_in": "not stated",
+      "construction": "Elasticated waist; wing pockets; flap-and-button back patch pockets; pressed crease",
+      "disclosure": 1,
+      "sources": [
+       "https://us.weekendmaxmara.com/p-we5136046206003-wkdhateley-medium-grey",
+       "https://harrods.com/en-it/p/weekend-max-mara-virgin-wool-straight-trousers-000000000007639683"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Near-pure virgin wool flannel. Anchor 4, minus 0.5 for undisclosed mill.",
+       "sources": [
+        "https://us.weekendmaxmara.com/p-we5136046206003-wkdhateley-medium-grey"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit data + sibling rental reviews",
+       "evidence": "Brand: relaxed, straight leg with crease. Harrods (same cloth and pocket spec): high rise, straight, elastic waist, slightly cropped; model 178 cm in IT 40. Sibling Weekend trouser at Rent the Runway (119 reviews, 51 fit votes): 31 true to size, 19 runs large, hips often big, so expect a roomy hip.",
+       "sources": [
+        "https://us.weekendmaxmara.com/p-we5136046206003-wkdhateley-medium-grey",
+        "https://harrods.com/en-it/p/weekend-max-mara-virgin-wool-straight-trousers-000000000007639683",
+        "https://www.renttherunway.com/shop/designers/weekend_max_mara/ebe_brown_plaid_trousers"
+       ]
+      },
+      "Construction": {
+       "score": 2.5,
+       "basis": "brand copy",
+       "evidence": "Elastic waist replaces a built waistband; patch back pockets. Simpler than tailored.",
+       "sources": [
+        "https://us.weekendmaxmara.com/p-we5136046206003-wkdhateley-medium-grey"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner wear reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews on brand site.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/weekend_max_mara/ebe_brown_plaid_trousers"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "RTR data is for a seasonal sibling (Ebe, wool-cotton), used only for brand fit tendency."
+     },
+     "guidance": {
+      "fit_notes": "Relaxed, straight, high rise, elastic waist; Weekend trousers tend to run roomy in the hip (RTR sibling), so consider sizing down if between sizes.",
+      "care": "Professional dry clean only; cool iron (brand).",
+      "weight_or_warmth": "Wool flannel: warm, autumn-winter.",
+      "lining": "Not stated.",
+      "length_and_rise": "High rise; slightly cropped (Harrods).",
+      "alteration": "Easy hem; elastic waist is tailor-replaceable.",
+      "repair": "Not published.",
+      "where_to_try": "Weekend Max Mara stores and Max Mara boutiques; Nordstrom carries Max Mara group lines (Weekend stock at Nordstrom not verified this pass).",
+      "returns": "Free returns within 14 days of delivery on us.weekendmaxmara.com (seen 2026-12-01).",
+      "caveat": "Main-line-quality wool at less than half the price, but it is an elastic-waist comfort trouser, not a tailored one."
+     },
+     "sources": [
+      "https://us.weekendmaxmara.com/p-we5136046206003-wkdhateley-medium-grey",
+      "https://harrods.com/en-it/p/weekend-max-mara-virgin-wool-straight-trousers-000000000007639683",
+      "https://www.renttherunway.com/shop/designers/weekend_max_mara/ebe_brown_plaid_trousers"
+     ],
+     "quality_preview": {
+      "quality_1_5": 3.23,
+      "quality_1_10": 6.47,
+      "evidenced_weight_pct": 75
+     }
+    }
+   ],
+   "brand_quality_note": "Best value wool in this job: near-pure virgin wool flannel at $395. The saving is in construction (elastic waist, patch pockets), not cloth.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 4,
+    "insider_score": 4,
+    "fullprice_score": 3,
+    "staying_power": 5,
+    "since_year": null,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Dropped.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Diffusion line; no line-specific data (8b). 119 RTR reviews on one trouser show real wear audience.",
+      "sources": [
+       "https://www.renttherunway.com/shop/designers/weekend_max_mara/ebe_brown_plaid_trousers"
+      ]
+     },
+     "insider": {
+      "note": "Not on quiet-luxury lists separately.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "On The Outnet (8b); brand site showing accessories on sale 2026-12-01.",
+      "sources": [
+       "https://us.weekendmaxmara.com/p-we5136046206003-wkdhateley-medium-grey"
+      ]
+     },
+     "staying_power": {
+      "note": "Low data; launch year not verified.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Plain trouser, no branding.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_preview": 4.56,
+    "score_note": "Weighted over present components (resale null, dropped); taste penalty applied only if taste <= 5."
+   },
+   "red_team": "Made-in not disclosed; elastic waist and patch pockets at $395; no owner wear data on the core style.",
+   "positive_evidence": "99% virgin wool; four colourways; free 14-day returns; comfort waist suits older buyers.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_preview": {
+    "mean_1_10": 6.47,
+    "spread": 0.0,
+    "note": "Mean of evidenced weighted averages per piece; null criteria excluded, so compare with evidenced_weight_pct."
+   },
+   "cut_evidenced_pieces": 1
+  },
+  {
+   "brand": "Joseph",
+   "pieces": [
+    {
+     "name": "Coleman Long Gabardine Stretch Trousers",
+     "why_core": "Joseph's best-known permanent trouser (Foundations), the most-listed style family on the US site alongside Tafira, sold for years in many colours.",
+     "price_usd": 485,
+     "price_source": "https://joseph-fashion.com/en-us/products/coleman-long-gabardine-stretch-trousers-black-jf0096460010",
+     "spec_sheet": {
+      "composition": "53% viscose, 42% cotton, 5% elastane; lining 63% viscose, 37% polyester (Selfridges, earlier Coleman)",
+      "mill": "not named",
+      "made_in": "not stated",
+      "construction": "Side pockets, belt loops, zip fly; lined (Selfridges)",
+      "disclosure": 1,
+      "sources": [
+       "https://joseph-fashion.com/en-us/products/coleman-long-gabardine-stretch-trousers-black-jf0096460010",
+       "https://www.selfridges.com/AU/en/cat/joseph-coleman-slim-mid-rise-stretch-gabardine-trousers_R03900860/"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 2.5,
+       "basis": "spec + gate",
+       "evidence": "Majority viscose stretch 'gabardine', not wool; viscose over 30% caps at 2.5. Brand claims heavyweight hand and good stretch recovery (copy).",
+       "sources": [
+        "https://joseph-fashion.com/en-us/products/coleman-long-gabardine-stretch-trousers-black-jf0096460010",
+        "https://www.next.co.uk/style/SU442153/AD5316"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer measurements + brand length options",
+       "evidence": "Slim, mid rise, offered in Regular and Shorter lengths (outer leg 101-104 cm vs 97-101 cm). Selfridges (earlier Coleman): rise 9 in, inside leg 27 in, leg opening 14 in, true to size, midweight slight stretch. No try-on or owner reviews.",
+       "sources": [
+        "https://joseph-fashion.com/en-us/products/coleman-long-gabardine-stretch-trousers-black-jf0096460010",
+        "https://www.selfridges.com/AU/en/cat/joseph-coleman-slim-mid-rise-stretch-gabardine-trousers_R03900860/"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "brand + retailer copy",
+       "evidence": "Standard build, lined in viscose-polyester; no inlay data.",
+       "sources": [
+        "https://joseph-fashion.com/en-us/products/coleman-long-gabardine-stretch-trousers-black-jf0096460010",
+        "https://www.selfridges.com/AU/en/cat/joseph-coleman-slim-mid-rise-stretch-gabardine-trousers_R03900860/"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports; stretch-recovery claim is copy.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews at brand, Next UK or Selfridges.",
+       "sources": [
+        "https://www.next.co.uk/style/SU442153/AD5316"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://joseph-fashion.com/en-us/products/coleman-long-gabardine-stretch-trousers-black-jf0096460010",
+       "https://www.next.co.uk/style/SU442153/AD5316",
+       "https://www.selfridges.com/AU/en/cat/joseph-coleman-slim-mid-rise-stretch-gabardine-trousers_R03900860/"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "fit_notes": "Slim, mid rise; true to size (Selfridges). Two lengths, a real help for shorter women.",
+      "care": "Dry clean; low iron (brand).",
+      "weight_or_warmth": "Mid to heavy weight stretch cotton-viscose; all-season.",
+      "lining": "Lined (viscose-polyester) per Selfridges.",
+      "length_and_rise": "Mid rise about 9 in; Regular and Shorter lengths.",
+      "alteration": "Simple hem; slim leg cannot be let out much.",
+      "repair": "Standard tailor.",
+      "where_to_try": "Joseph's US presence is thin: buy online (joseph-fashion.com, NAP); US stores and department-store stock not verified this pass.",
+      "returns": "joseph-fashion.com advertises complimentary 60-day worldwide returns (asterisked; terms not read).",
+      "caveat": "Called gabardine but it is mostly viscose with stretch: comfortable and practical, not a wool trouser."
+     },
+     "sources": [
+      "https://joseph-fashion.com/en-us/products/coleman-long-gabardine-stretch-trousers-black-jf0096460010",
+      "https://www.selfridges.com/AU/en/cat/joseph-coleman-slim-mid-rise-stretch-gabardine-trousers_R03900860/",
+      "https://www.next.co.uk/style/SU442153/AD5316",
+      "https://joseph-fashion.com/en-us/collections/trousers"
+     ],
+     "quality_preview": {
+      "quality_1_5": 2.97,
+      "quality_1_10": 5.93,
+      "evidenced_weight_pct": 75
+     }
+    },
+    {
+     "name": "Morissey Tailoring Wool Stretch Trousers",
+     "why_core": "Joseph's permanent (Foundations) wool tailoring trouser, sold in several colours and cuts (straight, pleated, flared) over seasons.",
+     "price_usd": 665,
+     "price_source": "https://joseph-fashion.com/en-us/collections/trousers",
+     "spec_sheet": {
+      "composition": "99% virgin wool, 1% elastane (Selfridges)",
+      "mill": "not named",
+      "made_in": "not stated",
+      "construction": "High rise; pressed creases; pleated version at NAP",
+      "disclosure": 1,
+      "sources": [
+       "https://www.selfridges.com/IE/en/cat/joseph-morrissey-relaxed-fit-high-rise-straight-stretch-wool-trousers_R03900894/",
+       "https://www.net-a-porter.com/en-sg/shop/product/joseph/clothing/straight-leg/morissey-pleated-stretch-wool-twill-straight-leg-pants/1647597339937906",
+       "https://joseph-fashion.com/en-us/collections/trousers"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Near-pure virgin wool, midweight, slight stretch. Anchor 4, minus 0.5 for undisclosed mill.",
+       "sources": [
+        "https://www.selfridges.com/IE/en/cat/joseph-morrissey-relaxed-fit-high-rise-straight-stretch-wool-trousers_R03900894/"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer measurements + editor note",
+       "evidence": "Selfridges: true to size; rise 10.5 in, inside leg 34 in, leg opening 22 in (size 36), high rise, wide straight leg. NAP editors: sharply pressed creases, leg flares subtly and pools at the heel. No try-on or owner reports.",
+       "sources": [
+        "https://www.selfridges.com/IE/en/cat/joseph-morrissey-relaxed-fit-high-rise-straight-stretch-wool-trousers_R03900894/",
+        "https://www.net-a-porter.com/en-sg/shop/product/joseph/clothing/straight-leg/morissey-pleated-stretch-wool-twill-straight-leg-pants/1647597339937906"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Not described.",
+       "sources": [
+        "https://www.selfridges.com/IE/en/cat/joseph-morrissey-relaxed-fit-high-rise-straight-stretch-wool-trousers_R03900894/"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.selfridges.com/IE/en/cat/joseph-morrissey-relaxed-fit-high-rise-straight-stretch-wool-trousers_R03900894/",
+       "https://www.net-a-porter.com/en-sg/shop/product/joseph/clothing/straight-leg/morissey-pleated-stretch-wool-twill-straight-leg-pants/1647597339937906"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "fit_notes": "True to size; high rise; wide straight leg that pools at the heel.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Mid-weight wool, three-season.",
+      "lining": "Not stated.",
+      "length_and_rise": "Rise 10.5 in, inside leg 34 in (size 36).",
+      "alteration": "Long 34 in leg: easy to hem to your shoe.",
+      "repair": "Standard tailor.",
+      "where_to_try": "Joseph's US presence is thin: buy online (joseph-fashion.com, NAP); US stores and department-store stock not verified this pass.",
+      "returns": "joseph-fashion.com advertises complimentary 60-day worldwide returns (asterisked; terms not read).",
+      "caveat": "The wool Joseph to buy; NAP price ($725) is above the brand's US price ($665)."
+     },
+     "sources": [
+      "https://www.selfridges.com/IE/en/cat/joseph-morrissey-relaxed-fit-high-rise-straight-stretch-wool-trousers_R03900894/",
+      "https://www.net-a-porter.com/en-sg/shop/product/joseph/clothing/straight-leg/morissey-pleated-stretch-wool-twill-straight-leg-pants/1647597339937906",
+      "https://joseph-fashion.com/en-us/collections/trousers"
+     ],
+     "quality_preview": {
+      "quality_1_5": 3.5,
+      "quality_1_10": 7.0,
+      "evidenced_weight_pct": 55
+     }
+    }
+   ],
+   "brand_quality_note": "Choose the wool Morissey over the famous Coleman, which is majority viscose. Fit data is good (two lengths, measurements); nothing on wear or finishing.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 3,
+    "insider_score": 5,
+    "fullprice_score": 3,
+    "staying_power": 6,
+    "since_year": 1972,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Dropped.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Not in Lyst top 20 (8b); Morissey low stock in several sizes at NAP.",
+      "sources": [
+       "https://www.net-a-porter.com/en-sg/shop/product/joseph/clothing/straight-leg/morissey-pleated-stretch-wool-twill-straight-leg-pants/1647597339937906"
+      ]
+     },
+     "insider": {
+      "note": "London insider label; not on current quiet-luxury lists.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Coleman at Next UK half price (GBP 147 from 295) 2026-12-01; NAP sale 127 Joseph items 30-70% off; on The Outnet (8b).",
+      "sources": [
+       "https://www.next.co.uk/style/SU442153/AD5316"
+      ]
+     },
+     "staying_power": {
+      "note": "Coleman sold since at least Jan 2025 per Next price history and long before by many archived style codes.",
+      "sources": [
+       "https://www.next.co.uk/style/SU442153/AD5316"
+      ]
+     },
+     "taste": {
+      "note": "No branding.",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_preview": 4.62,
+    "score_note": "Weighted over present components (resale null, dropped); taste penalty applied only if taste <= 5."
+   },
+   "red_team": "Signature 'gabardine' is 53% viscose at $485; made-in never disclosed; sold at half price through Next UK; thin US retail presence.",
+   "positive_evidence": "Two lengths on the Coleman; wool Morissey near-pure virgin wool with published measurements; 60-day returns advertised.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_preview": {
+    "mean_1_10": 6.46,
+    "spread": 1.07,
+    "note": "Mean of evidenced weighted averages per piece; null criteria excluded, so compare with evidenced_weight_pct."
+   },
+   "cut_evidenced_pieces": 2
+  },
+  {
+   "brand": "Khaite",
+   "pieces": [
+    {
+     "name": "August Pant, wool-cashmere shirting, reverse pleats",
+     "why_core": "Recurring Khaite tailored trouser (black wool and charcoal/storm colourways across seasons); v2 reference.",
+     "price_usd": 1580,
+     "price_source": "https://khaite.com/collections/pants/products/august-pant-in-black-wool",
+     "spec_sheet": {
+      "composition": "90% virgin wool, 8% cashmere, 2% elastane",
+      "mill": "unnamed Italian mill",
+      "made_in": "United States (fabric Italy)",
+      "construction": "Paired reverse pleats; belt loops; on-seam pockets; back welt pockets",
+      "disclosure": 2,
+      "sources": [
+       "https://khaite.com/collections/pants/products/august-pant-in-black-wool",
+       "https://khaite.com/products/august-pant-in-storm"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Italian wool-cashmere, but shirting weight: soft and drapey, less crease-holding and seat-resistant than gabardine or flannel. Anchor 4, minus 0.5 for undisclosed mill.",
+       "sources": [
+        "https://khaite.com/collections/pants/products/august-pant-in-black-wool"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand only: mid rise, sits slightly lower at the front, true to size (model 5'10\" in 2); size guide gives body, not garment, measurements. No retailer, editor or owner fit data found.",
+       "sources": [
+        "https://khaite.com/collections/pants/products/august-pant-in-black-wool"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "brand copy",
+       "evidence": "Reverse pleats, on-seam pockets, back welts, belt loops; no lining or waistband detail.",
+       "sources": [
+        "https://khaite.com/collections/pants/products/august-pant-in-black-wool"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://khaite.com/collections/pants/products/august-pant-in-black-wool"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "fit_notes": "True to size (brand); mid rise that dips at the front; menswear pleats.",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Shirting weight: light, not warm.",
+      "lining": "Not stated.",
+      "length_and_rise": "Mid rise; inseam not published.",
+      "alteration": "Hem simple; pleated front limits waist changes.",
+      "repair": "Not published.",
+      "where_to_try": "Khaite's own stores (NYC SoHo; brand site shows in-store stock lookup); Bergdorf and Saks stock not verified this pass.",
+      "returns": "khaite.com: free US shipping and returns within 14 days of delivery, unworn with tags (seen 2026-12-01).",
+      "caveat": "Light shirting-weight cloth at $1,580: drapes beautifully but will not hold a crease or resist wear like gabardine."
+     },
+     "sources": [
+      "https://khaite.com/collections/pants/products/august-pant-in-black-wool",
+      "https://khaite.com/products/august-pant-in-storm",
+      "https://khaite.com/collections/pants"
+     ],
+     "quality_preview": {
+      "quality_1_5": 3.3,
+      "quality_1_10": 6.6,
+      "evidenced_weight_pct": 50
+     }
+    },
+    {
+     "name": "Hunter Pant, black virgin wool, narrow low-slung",
+     "why_core": "Most-repeated Khaite trouser name on the US site (five versions: wool, wool-cashmere, satin, cotton, leather).",
+     "price_usd": 1680,
+     "price_source": "https://khaite.com/collections/pants/products/hunter-pant-in-black-wool",
+     "spec_sheet": {
+      "composition": "100% virgin wool, midweight textured suiting",
+      "mill": "unnamed Italian mill",
+      "made_in": "not stated",
+      "construction": "Button waistband; inset side pockets; single back flap pocket",
+      "disclosure": 2,
+      "sources": [
+       "https://khaite.com/collections/pants/products/hunter-pant-in-black-wool",
+       "https://khaite.com/collections/pants"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Pure virgin wool midweight Italian suiting. Anchor 4.5, minus 0.5 for undisclosed mill.",
+       "sources": [
+        "https://khaite.com/collections/pants/products/hunter-pant-in-black-wool"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand only: sits low on the waist, narrow leg, runs large (size down one). No independent fit data.",
+       "sources": [
+        "https://khaite.com/collections/pants/products/hunter-pant-in-black-wool"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "brand copy",
+       "evidence": "Button waistband, inset pockets, back flap pocket. Lining and internals not stated.",
+       "sources": [
+        "https://khaite.com/collections/pants/products/hunter-pant-in-black-wool"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://khaite.com/collections/pants/products/hunter-pant-in-black-wool"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "fit_notes": "Runs large: size down one (brand). Low on the waist; narrow leg. Sizes 0 to 12 only.",
+      "care": "Dry clean.",
+      "weight_or_warmth": "Midweight, three-season.",
+      "lining": "Not stated.",
+      "length_and_rise": "Low rise; inseam not published.",
+      "alteration": "Narrow leg cannot be let out; hem easy.",
+      "repair": "Not published.",
+      "where_to_try": "Khaite's own stores (NYC SoHo; brand site shows in-store stock lookup); Bergdorf and Saks stock not verified this pass.",
+      "returns": "khaite.com: free US shipping and returns within 14 days of delivery, unworn with tags (seen 2026-12-01).",
+      "caveat": "A low-slung, narrow fashion trouser; size range stops at 12."
+     },
+     "sources": [
+      "https://khaite.com/collections/pants/products/hunter-pant-in-black-wool",
+      "https://khaite.com/collections/pants"
+     ],
+     "quality_preview": {
+      "quality_1_5": 3.6,
+      "quality_1_10": 7.2,
+      "evidenced_weight_pct": 50
+     }
+    },
+    {
+     "name": "Dugan high-rise tapered pants, 100% wool (Mytheresa)",
+     "why_core": "All-wool, Italian-made Khaite tailoring still sold at full price at Mytheresa US; the v1 reference and the brand's purest wool option.",
+     "price_usd": 1290,
+     "price_source": "https://www.mytheresa.com/us/en/women/khaite-dugan-high-rise-wool-wide-leg-pants-black-p01107124",
+     "spec_sheet": {
+      "composition": "100% wool",
+      "mill": "not named",
+      "made_in": "Italy",
+      "construction": "Concealed side zip",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/khaite-dugan-high-rise-wool-wide-leg-pants-black-p01107124"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 4,
+       "basis": "spec",
+       "evidence": "Pure wool, Italian made. Anchor 4.5, minus 0.5 for undisclosed mill.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/khaite-dugan-high-rise-wool-wide-leg-pants-black-p01107124"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit data",
+       "evidence": "Mytheresa: true to size, high rise, tapered leg, no stretch; model 5'10\" in US 4. Concealed side zip gives a clean flat front. No try-on.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/khaite-dugan-high-rise-wool-wide-leg-pants-black-p01107124"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "retailer copy",
+       "evidence": "Concealed side zip; little else disclosed.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/khaite-dugan-high-rise-wool-wide-leg-pants-black-p01107124"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/khaite-dugan-high-rise-wool-wide-leg-pants-black-p01107124"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "fit_notes": "True to size; high rise; tapered; side zip (Mytheresa).",
+      "care": "Dry clean only.",
+      "weight_or_warmth": "Not stated.",
+      "lining": "Not stated.",
+      "length_and_rise": "High rise.",
+      "alteration": "Side-zip trousers are harder to alter at the waist; hem easy.",
+      "repair": "Not published.",
+      "where_to_try": "Online at Mytheresa US; not listed on khaite.com at check.",
+      "returns": "Mytheresa US per its policy (not checked).",
+      "caveat": "Side zip is fiddly for less nimble hands."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/khaite-dugan-high-rise-wool-wide-leg-pants-black-p01107124"
+     ],
+     "quality_preview": {
+      "quality_1_5": 3.57,
+      "quality_1_10": 7.13,
+      "evidenced_weight_pct": 75
+     }
+    }
+   ],
+   "brand_quality_note": "Good Italian wool in the core styles, but no independent fit, wear or finishing evidence for any Khaite trouser; cut is evidenced only by one retailer fit note. Several Khaite trousers are viscose, velvet or leather, and a past wool-blend (Maarte) was 54% polyamide.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 6,
+    "insider_score": 8,
+    "fullprice_score": 4,
+    "staying_power": 5,
+    "since_year": 2016,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Dropped.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Lyst #20 Q3-26, denim-led (8b); August sold out in sizes 0 and 12; Hunter in 10 and 12.",
+      "sources": [
+       "https://khaite.com/collections/pants/products/august-pant-in-black-wool",
+       "https://khaite.com/collections/pants/products/hunter-pant-in-black-wool"
+      ]
+     },
+     "insider": {
+      "note": "WWW and Luxe Digital lists.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "No markdowns on khaite.com trousers at check (2026-12-01); NAP sale had 396 Khaite items, on The Outnet (8b).",
+      "sources": [
+       "https://khaite.com/collections/pants"
+      ]
+     },
+     "staying_power": {
+      "note": "Brand since 2016; style names recur only a few seasons.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No branding.",
+      "sources": []
+     }
+    },
+    "confidence": "medium",
+    "score_preview": 6.38,
+    "score_note": "Weighted over present components (resale null, dropped); taste penalty applied only if taste <= 5."
+   },
+   "red_team": "Price climb ($1,290 Dugan to $1,580 to $1,980 for wool styles); US-made from Italian cloth while copy leads with 'Italian'; Maarte wool-blend was 54% polyamide; size range ends at 12; no independent fit evidence.",
+   "positive_evidence": "Pure or near-pure Italian wool in core styles; candid brand fit advice (Hunter runs large); free US returns.",
+   "confidence": "low",
+   "status": "ranked",
+   "cut_note": "Cut evidenced on 1 of 3 pieces (retailer fit data only).",
+   "brand_quality_preview": {
+    "mean_1_10": 6.98,
+    "spread": 0.6,
+    "note": "Mean of evidenced weighted averages per piece; null criteria excluded, so compare with evidenced_weight_pct."
+   },
+   "cut_evidenced_pieces": 1
+  },
+  {
+   "brand": "Gabriela Hearst",
+   "pieces": [
+    {
+     "name": "Rhein Flare Pant, wool-cashmere flannel",
+     "why_core": "GH's most-repeated trouser: 11 Rhein listings on page one of the US site (flannel, recycled wool, corduroy, houndstooth, suede).",
+     "price_usd": 1290,
+     "price_source": "https://gabrielahearst.com/products/rhein-pant-dark-navy-wool-cashmere-flannel",
+     "spec_sheet": {
+      "composition": "Wool-cashmere flannel per listing (no percentages); size guide says 100% virgin wool; copy calls it recycled: unresolved",
+      "mill": "not named (described as water-conserving since 1974)",
+      "made_in": "Italy",
+      "construction": "Front and back leg seams; flared leg",
+      "disclosure": 1,
+      "sources": [
+       "https://gabrielahearst.com/products/rhein-pant-dark-navy-wool-cashmere-flannel"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec (contradictory)",
+       "evidence": "Italian wool-cashmere flannel, but the page contradicts itself on composition (blend vs 100% virgin wool vs recycled). Anchor 4 given the ambiguity, minus 0.5 for undisclosed mill. If recycled wool exceeds 30%, the 3.5 gate applies anyway.",
+       "sources": [
+        "https://gabrielahearst.com/products/rhein-pant-dark-navy-wool-cashmere-flannel"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3,
+       "basis": "brand measurements (contradictory)",
+       "evidence": "Size 38 garment data: front rise 21 cm (about 8.3 in, low), inseam 88 cm, leg opening 73 cm; true to size, slim hip, seamed flare. Copy calls it both high-rise and low-slung, and the 21 cm rise reads low. Brand data only, and internally inconsistent: 3.",
+       "sources": [
+        "https://gabrielahearst.com/products/rhein-pant-dark-navy-wool-cashmere-flannel"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "brand copy",
+       "evidence": "Front and back leg seaming for the flare; pockets and closure not described.",
+       "sources": [
+        "https://gabrielahearst.com/products/rhein-pant-dark-navy-wool-cashmere-flannel"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://gabrielahearst.com/products/rhein-pant-dark-navy-wool-cashmere-flannel"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "fit_notes": "True to size; slim through the hip, flared leg; rise looks low on the published measurement despite 'high-rise' copy. Try on.",
+      "care": "Not stated on page; flannel normally dry clean.",
+      "weight_or_warmth": "Flannel: warm.",
+      "lining": "Not stated.",
+      "length_and_rise": "Front rise 21 cm, inseam 88 cm (size 38).",
+      "alteration": "Flared, seamed leg: hem must keep the flare; skilled tailor.",
+      "repair": "Not published.",
+      "where_to_try": "Gabriela Hearst store on Madison Avenue, NYC (not re-verified this pass); Bergdorf stock not verified.",
+      "returns": "Complimentary domestic shipping and returns advertised on gabrielahearst.com (policy terms not read).",
+      "caveat": "Listing contradicts itself on fibre and rise; confirm label and fit in store. Pre-order (Dec 10 delivery) at check."
+     },
+     "sources": [
+      "https://gabrielahearst.com/products/rhein-pant-dark-navy-wool-cashmere-flannel",
+      "https://gabrielahearst.com/collections/pants"
+     ],
+     "quality_preview": {
+      "quality_1_5": 3.2,
+      "quality_1_10": 6.4,
+      "evidenced_weight_pct": 75
+     }
+    },
+    {
+     "name": "Norman Wide-leg Pant, RWS wool suiting, self-belt",
+     "why_core": "Six Norman listings on the US site page one, in several wools and colours: GH's wide-leg counterpart to the Rhein.",
+     "price_usd": 1350,
+     "price_source": "https://gabrielahearst.com/products/norman-pant-black-recycled-virgin-wool",
+     "spec_sheet": {
+      "composition": "100% RWS wool per page; product name says recycled virgin wool (share not stated)",
+      "mill": "not named",
+      "made_in": "Italy, at a family-owned factory founded as a tailor shop in 1957 (brand)",
+      "construction": "Self-belt; zip fly; two pockets",
+      "disclosure": 2,
+      "sources": [
+       "https://gabrielahearst.com/products/norman-pant-black-recycled-virgin-wool"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec (ambiguous)",
+       "evidence": "Soft Italian wool suiting; 'recycled virgin wool' naming is unexplained and the recycled share is unknown. Anchor 4, minus 0.5 for undisclosed mill.",
+       "sources": [
+        "https://gabrielahearst.com/products/norman-pant-black-recycled-virgin-wool"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "brand garment measurements (cap 3.5)",
+       "evidence": "Full garment chart: size 38 front rise 28 cm (11 in), inseam 88 cm (34.6 in), leg opening 57 cm; true to size; high rise, slim top, straight wide leg, soft drape. Brand data only.",
+       "sources": [
+        "https://gabrielahearst.com/products/norman-pant-black-recycled-virgin-wool"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "brand copy",
+       "evidence": "Self-belt, zip fly, two pockets; factory named by history, not by name. No lining or inlay data.",
+       "sources": [
+        "https://gabrielahearst.com/products/norman-pant-black-recycled-virgin-wool"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://gabrielahearst.com/products/norman-pant-black-recycled-virgin-wool"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "fit_notes": "True to size; high rise (11 in at size 38) and long inseam; sizes IT 34 to 48 with full measurements.",
+      "care": "Not listed; wool suiting normally dry clean.",
+      "weight_or_warmth": "Soft suiting; three-season.",
+      "lining": "Not stated.",
+      "length_and_rise": "Front rise 27 to 31 cm, inseam 87 to 92 cm across sizes.",
+      "alteration": "Long inseam to hem; straight leg alters easily.",
+      "repair": "Not published.",
+      "where_to_try": "Gabriela Hearst store on Madison Avenue, NYC (not re-verified this pass); Bergdorf stock not verified.",
+      "returns": "Complimentary domestic shipping and returns advertised on gabrielahearst.com (policy terms not read).",
+      "caveat": "Published measurements are generous and useful; the 'recycled virgin wool' label is confusing, ask the boutique."
+     },
+     "sources": [
+      "https://gabrielahearst.com/products/norman-pant-black-recycled-virgin-wool",
+      "https://gabrielahearst.com/collections/pants"
+     ],
+     "quality_preview": {
+      "quality_1_5": 3.37,
+      "quality_1_10": 6.73,
+      "evidenced_weight_pct": 75
+     }
+    }
+   ],
+   "brand_quality_note": "Italian-made, well-measured trousers (Norman has the most complete garment chart in the job), but fibre labelling is inconsistent and nothing independent supports cut, wear or finishing. The v2 Vesta (all-wool, $1,400) remains an option.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 3,
+    "insider_score": 5,
+    "fullprice_score": 2,
+    "staying_power": 4,
+    "since_year": 2015,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Dropped.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Not in Lyst top 20 (8b).",
+      "sources": []
+     },
+     "insider": {
+      "note": "Known for sustainability and Bergdorf-level positioning; not on current quiet-luxury lists (8b).",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "No markdowns on gabrielahearst.com pants page 1 at check (2026-12-01), but Vesta variants up to 70% off at The Outnet (v2). Held at 2.",
+      "sources": [
+       "https://gabrielahearst.com/collections/pants"
+      ]
+     },
+     "staying_power": {
+      "note": "Rhein, Norman and Vesta recur across seasons and cloths.",
+      "sources": [
+       "https://gabrielahearst.com/collections/pants"
+      ]
+     },
+     "taste": {
+      "note": "Raised from 8 to 9: no branding on trousers.",
+      "sources": [
+       "https://gabrielahearst.com/products/rhein-pant-dark-navy-wool-cashmere-flannel",
+       "https://gabrielahearst.com/products/norman-pant-black-recycled-virgin-wool"
+      ]
+     }
+    },
+    "confidence": "low",
+    "score_preview": 4.19,
+    "score_note": "Weighted over present components (resale null, dropped); taste penalty applied only if taste <= 5."
+   },
+   "red_team": "Composition contradictions on the brand's own pages (blend vs 100% virgin vs recycled); Rhein rise listed as both high and low; heavy off-price at The Outnet; no reviews anywhere.",
+   "positive_evidence": "Italian make with a described family factory; full garment measurements; no logos.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_preview": {
+    "mean_1_10": 6.57,
+    "spread": 0.33,
+    "note": "Mean of evidenced weighted averages per piece; null criteria excluded, so compare with evidenced_weight_pct."
+   },
+   "cut_evidenced_pieces": 2
+  },
+  {
+   "brand": "Studio Nicholson",
+   "pieces": [
+    {
+     "name": "Sperro Wool Tailored Pant, melton, double reverse pleats",
+     "why_core": "SN's current wool tailoring trouser (AW26), a new-season evolution of the Acuna double-pleat pant; v2 reference.",
+     "price_usd": 515,
+     "price_source": "https://www.studionicholson.com/products/sperro-wool-tailored-pant-in-black",
+     "spec_sheet": {
+      "composition": "100% virgin wool melton (v2, brand Fabric & Care tab)",
+      "mill": "not named",
+      "made_in": "Portugal (v2, brand tab)",
+      "construction": "Double reverse pleats; pressed creases; bar-and-tab plus zip closure; slant pockets; buttoned back welts",
+      "disclosure": 2,
+      "sources": [
+       "https://www.studionicholson.com/products/sperro-wool-tailored-pant-in-black",
+       "https://www.studionicholson.com/collections/the-sperro"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Pure wool melton: dense and durable but a heavy felted cloth that keeps a softer crease. Anchor 4, minus 0.5 for undisclosed mill.",
+       "sources": [
+        "https://www.studionicholson.com/products/sperro-wool-tailored-pant-in-black"
+       ]
+      },
+      "Cut and drape": {
+       "score": 4,
+       "basis": "brand photo",
+       "evidence": "Brand side image (refinement pass): leg falls cleanly from the double pleats, crease straight, slight taper, no seat drag. Brand-styled photo only, so 4. No measurements published.",
+       "sources": [
+        "https://cdn.shopify.com/s/files/1/1070/4650/files/SPERROSNW-1367MELTONTAILORINGBLACK4.jpg",
+        "https://www.studionicholson.com/products/sperro-wool-tailored-pant-in-black"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "brand copy (cap 3.5)",
+       "evidence": "Bar-and-tab with zip, buttoned welts, double reverse pleats: a proper trouser build on paper.",
+       "sources": [
+        "https://www.studionicholson.com/products/sperro-wool-tailored-pant-in-black"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.studionicholson.com/products/sperro-wool-tailored-pant-in-black"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "fit_notes": "Gentle taper, double pleats give hip room; no fit advice or measurements published. Sizes UK 4 to 16 (some sold out).",
+      "care": "Not shown on page text; melton normally dry clean.",
+      "weight_or_warmth": "Melton: heavy and warm, winter only.",
+      "lining": "Not stated.",
+      "length_and_rise": "Not published.",
+      "alteration": "Tapered hem shortens easily; pleats limit waist work.",
+      "repair": "Not published.",
+      "where_to_try": "Studio Nicholson stores are in London and other non-US cities; US availability is mainly online (brand site, La Garconne). In-person US try-on not verified.",
+      "returns": "studionicholson.com: international returns via prepaid label at GBP 10 deducted from refund; 14-day window (UK terms shown, US terms not separately verified).",
+      "caveat": "Price converted from GBP 395 (1 GBP = 1.3048 USD, ECB 2026-11-30); US landed cost may differ. Styles rotate each season."
+     },
+     "sources": [
+      "https://www.studionicholson.com/products/sperro-wool-tailored-pant-in-black",
+      "https://www.studionicholson.com/collections/the-sperro",
+      "https://cdn.shopify.com/s/files/1/1070/4650/files/SPERROSNW-1367MELTONTAILORINGBLACK4.jpg"
+     ],
+     "quality_preview": {
+      "quality_1_5": 3.67,
+      "quality_1_10": 7.33,
+      "evidenced_weight_pct": 75
+     }
+    },
+    {
+     "name": "Dordoni Volume Pant, peached Italian cotton twill",
+     "why_core": "SN calls the Dordoni its best-selling women's pant, available every season, the anchor of its continuity range.",
+     "price_usd": 424,
+     "price_source": "https://www.studionicholson.com/products/dordoni-volume-pant-in-tan-aw24w",
+     "spec_sheet": {
+      "composition": "100% cotton peached twill (brand blog, Incu); cloth described as Italian",
+      "mill": "not named",
+      "made_in": "not stated",
+      "construction": "Deep front pleats; concealed zip fly with hook and bar; two side seam pockets; two back welt pockets",
+      "disclosure": 1,
+      "sources": [
+       "https://www.studionicholson.com/products/dordoni-volume-pant-in-tan-aw24w",
+       "https://www.studionicholson.com/blogs/features/the-importance-of-the-volume-pant",
+       "https://incu.com/products/snw145-blk-blk"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3,
+       "basis": "spec",
+       "evidence": "Italian peached cotton twill: soft, decent cloth, but cotton creases and does not hold a tailored line like wool. Anchor 3 (acceptable, unspecified mill); no composition gate applies.",
+       "sources": [
+        "https://www.studionicholson.com/products/dordoni-volume-pant-in-tan-aw24w",
+        "https://www.studionicholson.com/blogs/features/the-importance-of-the-volume-pant"
+       ]
+      },
+      "Cut and drape": {
+       "score": 3.5,
+       "basis": "retailer fit data + brand",
+       "evidence": "Incu: true to size, voluminous high-waisted wide leg; brand: drop crotch, gently curved leg, cropped, designed to flatter many heights. No try-on or owner reports.",
+       "sources": [
+        "https://incu.com/products/snw145-blk-blk",
+        "https://www.studionicholson.com/products/dordoni-volume-pant-in-tan-aw24w",
+        "https://www.studionicholson.com/blogs/features/the-importance-of-the-volume-pant"
+       ]
+      },
+      "Construction": {
+       "score": 3,
+       "basis": "brand copy",
+       "evidence": "Concealed zip with hook and bar, side seam and back welt pockets, deep pleats: standard.",
+       "sources": [
+        "https://www.studionicholson.com/products/dordoni-volume-pant-in-tan-aw24w"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.studionicholson.com/products/dordoni-volume-pant-in-tan-aw24w",
+       "https://incu.com/products/snw145-blk-blk"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "None."
+     },
+     "guidance": {
+      "fit_notes": "True to size (Incu); high waist, deep pleats, drop crotch, cropped wide leg. Sizes UK 4 to 14.",
+      "care": "Dry clean only per Incu.",
+      "weight_or_warmth": "Cotton twill; spring to autumn.",
+      "lining": "Not stated.",
+      "length_and_rise": "High waist; cropped.",
+      "alteration": "Cropped, so cannot lengthen.",
+      "repair": "Standard tailor.",
+      "where_to_try": "Studio Nicholson stores are in London and other non-US cities; US availability is mainly online (brand site, La Garconne). In-person US try-on not verified.",
+      "returns": "studionicholson.com: international returns via prepaid label at GBP 10 deducted from refund; 14-day window (UK terms shown, US terms not separately verified).",
+      "caveat": "A soft cotton volume pant, not a wool trouser; the drop crotch is a fashion shape that may not suit everyone. Price converted from GBP 325."
+     },
+     "sources": [
+      "https://www.studionicholson.com/products/dordoni-volume-pant-in-tan-aw24w",
+      "https://www.studionicholson.com/blogs/features/the-importance-of-the-volume-pant",
+      "https://incu.com/products/snw145-blk-blk"
+     ],
+     "quality_preview": {
+      "quality_1_5": 3.17,
+      "quality_1_10": 6.33,
+      "evidenced_weight_pct": 75
+     }
+    }
+   ],
+   "brand_quality_note": "Honest, well-cut minimalist trousers at the lowest prices in the job; the bestseller is cotton, the wool tailoring rotates every season.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": 3,
+    "insider_score": 4,
+    "fullprice_score": 4,
+    "staying_power": 5,
+    "since_year": 2010,
+    "taste_score": 9,
+    "evidence": {
+     "resale": {
+      "note": "Dropped.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Not in Lyst top 20 (8b); Dordoni is the brand's best-seller (brand claim).",
+      "sources": [
+       "https://www.studionicholson.com/blogs/features/the-importance-of-the-volume-pant"
+      ]
+     },
+     "insider": {
+      "note": "Respected minimalist label; not on quiet-luxury lists (8b).",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Lowered from 5: Acuna wool pant (Sperro's predecessor) at 60% off final sale at La Garconne US; NAP sale 37 SN items 20 to 50% off (8b).",
+      "sources": [
+       "https://lagarconne.com/products/fw25sn007-studio-nicholson-acuna-double-pleat-front-pant"
+      ]
+     },
+     "staying_power": {
+      "note": "Raised from 4: Dordoni sold every season as a continuity style.",
+      "sources": [
+       "https://www.studionicholson.com/blogs/features/the-importance-of-the-volume-pant"
+      ]
+     },
+     "taste": {
+      "note": "No branding.",
+      "sources": []
+     }
+    },
+    "confidence": "low",
+    "score_preview": 4.44,
+    "score_note": "Weighted over present components (resale null, dropped); taste penalty applied only if taste <= 5."
+   },
+   "red_team": "Wool tailoring rotates seasonally (Bosworth gone, Acuna replaced by Sperro); some 'tailored' styles are cotton-polyamide; no US price on brand site; deep off-price at US stockists.",
+   "positive_evidence": "Clear construction details (bar-and-tab, buttoned welts); Portuguese make disclosed for Sperro; low prices relative to the group.",
+   "confidence": "low",
+   "status": "ranked",
+   "brand_quality_preview": {
+    "mean_1_10": 6.83,
+    "spread": 1.0,
+    "note": "Mean of evidenced weighted averages per piece; null criteria excluded, so compare with evidenced_weight_pct."
+   },
+   "cut_evidenced_pieces": 2
+  }
+ ]
+}

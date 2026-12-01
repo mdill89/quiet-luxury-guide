@@ -1,0 +1,2418 @@
+{
+ "category": "tees_and_tops",
+ "job": "tees_b",
+ "checked_date": "2026-12-01",
+ "method_note": "Second-pass brands. Same rules as tees_and_tops.json plus Revision 2026-12-01 (2): outcome criteria shrunk by n; brand copy caps construction and fit at 3.5 and fit copy alone leaves fit null; owner remarks about unnamed styles are not scored against a named piece. Full-price checks made during Cyber Week 2026. Access failures: Revolve returned HTTP/2 protocol errors in the browser; Nordstrom search rendered but product pages stayed blank; Wardrobe.NYC, Bassike and The Iconic product HTML failed in WebFetch (Shopify JSON endpoints worked); HerRoom reviews did not load. No bot pages were bypassed.",
+ "weights": {
+  "Fabric": 30,
+  "Fit and cut": 20,
+  "Construction": 15,
+  "Durability": 25,
+  "Finishing and consistency": 10
+ },
+ "brands": [
+  {
+   "brand": "Lady White Co.",
+   "pieces": [
+    {
+     "name": "Our T-Shirt (LW-101, short sleeve crew)",
+     "why_core": "The brand's standard tee, sold singly and as a 2-pack in every season; the tee editors test and rank. Unisex in practice: it is a men's block (S to XL) that women buy in S.",
+     "price_usd": 70,
+     "price_source": "https://ladywhiteco.com/products/our-t-shirt-abyss",
+     "spec_sheet": {
+      "composition": "100% US cotton (North Carolina grown per brand)",
+      "mill": "unknown (knit in Los Angeles)",
+      "made_in": "USA: knit, cut and sewn in Los Angeles",
+      "construction": "Tubular (no side seams), double-needle bound collar, preshrunk",
+      "disclosure": 3,
+      "sources": [
+       "https://ladywhiteco.com/products/our-t-shirt-abyss",
+       "https://www.gearpatrol.com/style/best-white-t-shirts/"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 4.0,
+       "basis": "editor_test+spec",
+       "evidence": "Brand: 100% US (North Carolina) cotton knit into a dry, midweight six-ounce tubular jersey, preshrunk, crisp at first and softening with washing. Heddels measured 1.81 g per linear inch after washing, in its heavy band (over 1.6), and Gear Patrol also lists 6 oz. Heddels scored see-through-ness and found no fault with this tee, which implies acceptable opacity in white (inferred, not a stated opacity verdict). Cotton grade (Supima etc.) and yarn are not disclosed, so 4 rather than 5.",
+       "sources": [
+        "https://ladywhiteco.com/products/our-t-shirt-abyss",
+        "https://www.heddels.com/?p=128272",
+        "https://www.gearpatrol.com/style/best-white-t-shirts/"
+       ]
+      },
+      "Fit and cut": {
+       "score": 3.5,
+       "basis": "editor_tryon",
+       "evidence": "Two independent editor try-ons praise the pattern: Heddels says the shoulder seam sits right, the body is slim but not restrictive, length neither long nor short, true to size; Gear Patrol calls the fit flattering, neither too slim nor loose. Both testers are men on a men's block; the smallest size is S and there is no women's try-on or size note, so the 4 anchor is not reached for this buyer.",
+       "sources": [
+        "https://www.heddels.com/?p=128272",
+        "https://www.heddels.com/?p=125495",
+        "https://www.gearpatrol.com/style/best-white-t-shirts/"
+       ]
+      },
+      "Construction": {
+       "score": 4.5,
+       "basis": "editor_teardown",
+       "evidence": "Heddels close inspection: flawless build, even overlocked edges with no raw edges, straight tags, even and sturdy ribbing, double-needle collar, well-aligned shoulder stitching; tube-knit body so no side seams to twist. Gear Patrol notes a heavy ribbed neckline. One hands-on expert source plus brand spec (bound collar, tubular).",
+       "sources": [
+        "https://www.heddels.com/?p=128272",
+        "https://www.heddels.com/?p=125495",
+        "https://www.gearpatrol.com/style/best-white-t-shirts/",
+        "https://ladywhiteco.com/products/our-t-shirt-abyss"
+       ]
+      },
+      "Durability": {
+       "score": 3.02,
+       "basis": "editor_wash_test(shrunk)",
+       "evidence": "Heddels washed and tumble-dried 3 times: 2.8% shrinkage and 4.1% weight loss (for scale, in the same test Uniqlo Supima shrank 2.23% and lost 4.35%; American Apparel shrank 7.25%). Moderate, unremarkable shrink for a preshrunk cotton; no long-term wear reports for this tee. Raw 3.5 on one 3-wash test; shrunk with n=1 to about 3.0. Thingtesting owners (n=5, mixed products) are positive but none speaks to this tee's wash behaviour.",
+       "sources": [
+        "https://www.heddels.com/?p=128272",
+        "https://www.heddels.com/?p=125495",
+        "https://thingtesting.com/brands/lady-white-co/reviews"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": 3.05,
+       "basis": "editor_inspection(shrunk)",
+       "evidence": "Heddels found no QC fault (straight tags, even ribbing, minimal branding). Single source; no sizing-consistency data. Raw 4, shrunk with n=1 to about 3.0.",
+       "sources": [
+        "https://www.heddels.com/?p=128272"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Heddels Great White T-Shirt Review (3-wash lab test, 2019)",
+       "Gear Patrol best white tees",
+       "The Quality Edit (purchase, no wear test)",
+       "Thingtesting brand reviews (n=5, mostly other products)"
+      ],
+      "n": 2,
+      "defect_mentions": {
+       "shrinkage_complaint": 0,
+       "collar_stretching": 0,
+       "see_through": 0,
+       "fit_complaint": 0
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Men's sizing, S to XL; a woman's usual M is likely their S (inference, no women's size note found). Slim-regular body, shoulder seam at the shoulder, mid-hip length on a man.",
+      "care": "No care text on brand page; preshrunk. Heddels tumble-dried it 3 times with 2.8% shrink.",
+      "weight_or_warmth": "Midweight, 6 oz tubular jersey; measured heavy (1.81 g per linear inch).",
+      "alteration": "Body hem can be shortened; tubular body has no side seams to take in, so narrowing is awkward.",
+      "repair": null,
+      "where_to_try": "Lady White stores are in Los Angeles; no NYC store or department-store stockist found in this pass (menswear shops such as Canoe Club, Glasswing stock it online).",
+      "returns": null,
+      "caveat": "Crisp and dry at first, softens with washing; it is a men's tee, so check sleeve length and shoulder width on a woman's frame.",
+      "stretch_or_rigid": "All-cotton jersey, no elastane.",
+      "opacity": "No fault found by Heddels in a test that included see-through-ness (inferred opaque); no women's owner report.",
+      "shrinkage_after_washing": "2.8% after 3 hot wash and tumble cycles (Heddels).",
+      "length_options": "One length."
+     },
+     "sources": [
+      "https://ladywhiteco.com/products/our-t-shirt-abyss",
+      "https://ladywhiteco.com/collections/t-shirts",
+      "https://www.heddels.com/?p=128272",
+      "https://www.heddels.com/?p=125495",
+      "https://www.gearpatrol.com/style/best-white-t-shirts/",
+      "https://thequalityedit.com/articles/whats-in-the-perfect-tshirt-lady-white-co-review",
+      "https://thingtesting.com/brands/lady-white-co/reviews"
+     ],
+     "piece_quality_1_10": 7.27,
+     "piece_evidenced_weight": 100
+    },
+    {
+     "name": "Rugby T-Shirt (LW-T130)",
+     "why_core": "The brand's heaviest permanent tee, in five colours; chosen as the second core piece because it is the other style the brand is known for. Boxy men's block.",
+     "price_usd": 100,
+     "price_source": "https://ladywhiteco.com/products/rugby-t-shirt-white",
+     "spec_sheet": {
+      "composition": "100% US cotton",
+      "mill": "unknown",
+      "made_in": "USA: knit, cut and sewn in Los Angeles",
+      "construction": "Set-in high collar, boxy wide body, preshrunk",
+      "disclosure": 2,
+      "sources": [
+       "https://ladywhiteco.com/products/rugby-t-shirt-white"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Brand: custom ten-ounce rugby jersey, heaviest in the range, 100% US cotton, preshrunk, smooth face and stiff structured drape. Weight is measurable and very high (about 339 gsm if oz per sq yd), almost certainly opaque, but no independent wear or opacity report and the stiffness that suits a menswear rugby may feel heavy on a woman. Brand copy beyond composition caps at 3.5.",
+       "sources": [
+        "https://ladywhiteco.com/products/rugby-t-shirt-white"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand copy only (boxy, wide, high collar). No try-on found. Null.",
+       "sources": [
+        "https://ladywhiteco.com/products/rugby-t-shirt-white"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Set-in collar, knit, cut and sewn in Los Angeles (brand). No build inspection found; same factory as the Our T-Shirt that Heddels found flawless, but that does not transfer to a different pattern. Brand copy only.",
+       "sources": [
+        "https://ladywhiteco.com/products/rugby-t-shirt-white"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "One Thingtesting owner recommends the 10oz rugby but says nothing about washing. Null.",
+       "sources": [
+        "https://thingtesting.com/brands/lady-white-co/reviews"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Thingtesting (1 owner, no wash detail)"
+      ],
+      "n": 1,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Boxy, wide men's cut (brand). No women's fit evidence.",
+      "care": null,
+      "weight_or_warmth": "Very heavy 10 oz jersey with a stiff drape.",
+      "alteration": "Hem can be shortened.",
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "Stiff and heavy; closer to a sweatshirt than a fine tee, which many women will find too much in warm weather.",
+      "stretch_or_rigid": "Rigid-feeling heavy cotton.",
+      "opacity": "Unreported; weight makes sheerness unlikely (inference).",
+      "shrinkage_after_washing": null,
+      "length_options": "One length."
+     },
+     "sources": [
+      "https://ladywhiteco.com/products/rugby-t-shirt-white",
+      "https://thingtesting.com/brands/lady-white-co/reviews"
+     ],
+     "piece_quality_1_10": 6.67,
+     "piece_evidenced_weight": 45
+    }
+   ],
+   "brand_quality_note": "The best-measured tee among the new brands: independent lab data on weight (heavy), shrink (2.8%) and build (flawless) for the Our T-Shirt. The catch for this buyer is that every test was on men; it is a men's block with no women's sizing.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": null,
+    "insider_score": 6,
+    "fullprice_score": 9,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 10,
+    "evidence": {
+     "resale": {
+      "note": "No resale market for plain tees; dropped for the category.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Not stocked at Bergdorf, Saks, Net-a-Porter or Mytheresa in this pass; sold through menswear boutiques. No women's luxury demand signal. Null.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Heddels best overall white tee and a Gear Patrol pick; respected in menswear, absent from women's quiet-luxury lists.",
+      "sources": [
+       "https://www.heddels.com/?p=125495",
+       "https://www.gearpatrol.com/style/best-white-t-shirts/"
+      ]
+     },
+     "fullprice": {
+      "note": "All tees at full price on the brand site during Cyber Week; only a multi-buy $10 per shirt saving. Off-price channels not checked.",
+      "sources": [
+       "https://ladywhiteco.com/collections/t-shirts",
+       "https://ladywhiteco.com/products/our-t-shirt-abyss"
+      ]
+     },
+     "staying_power": {
+      "note": "Founding year not verified this pass. Null.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No visible branding.",
+      "sources": [
+       "https://www.heddels.com/?p=128272"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "All evidence is from male testers and a 2019 test; Heddels measured moderate, not low, shrink; no long-term owner wear reports; no US department-store try-on.",
+   "positive_evidence": "Measured heavy fabric weight, tubular body, flawless editor inspection, made in USA with disclosed cotton origin.",
+   "confidence": "low",
+   "status": "ranked",
+   "computed": {
+    "criteria_mean": {
+     "Fabric": 3.75,
+     "Fit and cut": 3.5,
+     "Construction": 3.75,
+     "Durability": 3.02,
+     "Finishing and consistency": 3.05
+    },
+    "evidenced_weight_pct": 100,
+    "quality_1_10": 6.89,
+    "piece_quality_spread": null,
+    "note": "Same method as tees_and_tops.json. Durability and Finishing scores are shrunk toward an assumed category median of 3.0 with score = 3 + (raw - 3) * n / (n + 20); raw values are in the evidence text. Status needs at least 50% of quality weight evidenced."
+   }
+  },
+  {
+   "brand": "Wardrobe.NYC",
+   "pieces": [
+    {
+     "name": "Classic T-Shirt",
+     "why_core": "The brand's permanent relaxed tee, sold in several neutrals at full price while most other tees are marked down.",
+     "price_usd": 250,
+     "price_source": "https://www.wardrobe.nyc/search?q=t-shirt",
+     "spec_sheet": {
+      "composition": "100% BCI cotton",
+      "mill": "unknown",
+      "made_in": "Portugal",
+      "construction": "Ribbed neck trim; no other detail",
+      "disclosure": 2,
+      "sources": [
+       "https://wardrobe.nyc/products/classic-t-shirt-w1001r05wht",
+       "https://www.selfridges.com/FR/en/product/wardrobe-nyc-classic-round-neck-cotton-jersey-t-shirt_R04275758/"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "100% BCI cotton jersey, made in Portugal. Brand calls it medium weight; Selfridges calls the same Classic T-shirt light with a little stretch (conflict). No gsm, yarn or opacity report. Ordinary disclosed composition at $250.",
+       "sources": [
+        "https://wardrobe.nyc/products/classic-t-shirt-w1001r05wht",
+        "https://www.selfridges.com/FR/en/product/wardrobe-nyc-classic-round-neck-cotton-jersey-t-shirt_R04275758/"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy only: relaxed, off the body, low-hip, true to size, S is 25 in long (Selfridges). No independent fit report. Null.",
+       "sources": [
+        "https://wardrobe.nyc/products/classic-t-shirt-w1001r05wht",
+        "https://www.selfridges.com/FR/en/product/wardrobe-nyc-classic-round-neck-cotton-jersey-t-shirt_R04275758/"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Ribbed neck trim per Selfridges; no build detail. Null.",
+       "sources": [
+        "https://www.selfridges.com/FR/en/product/wardrobe-nyc-classic-round-neck-cotton-jersey-t-shirt_R04275758/"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wash or wear report found. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "none found"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Relaxed, sits off the body, low-hip length; true to size; S about 25 in long (brand, Selfridges).",
+      "care": "Hand wash cold, lay flat (brand); Selfridges lists hand wash for this tee and specialist dry clean for a padded-shoulder variant.",
+      "weight_or_warmth": "Medium weight per brand, light per Selfridges.",
+      "alteration": "Hem can be shortened.",
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "Hand-wash care for a $250 everyday tee, and no owner evidence that it is worth it.",
+      "stretch_or_rigid": "Slight stretch per Selfridges; no elastane listed.",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": "One length; fitted and cropped long-sleeve variants exist."
+     },
+     "sources": [
+      "https://wardrobe.nyc/products/classic-t-shirt-w1001r05wht",
+      "https://www.wardrobe.nyc/search?q=t-shirt",
+      "https://www.selfridges.com/FR/en/product/wardrobe-nyc-classic-round-neck-cotton-jersey-t-shirt_R04275758/"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 30
+    },
+    {
+     "name": "Fitted T-Shirt",
+     "why_core": "The brand's second recurring tee block (fitted), carried in black and khaki.",
+     "price_usd": 170,
+     "price_source": "https://wardrobe.nyc/products/fitted-t-shirt-w10170ckhaki",
+     "spec_sheet": {
+      "composition": "100% cotton (Italian lightweight jersey)",
+      "mill": "unknown (Italian fabric)",
+      "made_in": "Portugal",
+      "construction": "Ribbed crew",
+      "disclosure": 2,
+      "sources": [
+       "https://wardrobe.nyc/products/fitted-t-shirt-w10170ckhaki"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "100% Italian lightweight cotton jersey, made in Portugal (brand). Light weight, no opacity report.",
+       "sources": [
+        "https://wardrobe.nyc/products/fitted-t-shirt-w10170ckhaki"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy only: fitted, true to size. Null.",
+       "sources": [
+        "https://wardrobe.nyc/products/fitted-t-shirt-w10170ckhaki"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Ribbed crew; no build detail. Null.",
+       "sources": [
+        "https://wardrobe.nyc/products/fitted-t-shirt-w10170ckhaki"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "none found"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Fitted, true to size (brand).",
+      "care": "Hand wash cold or dry clean, lay flat (brand).",
+      "weight_or_warmth": "Lightweight.",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "Marked down to $42 from $170 on the brand site in Cyber Week, which says more about demand than quality.",
+      "stretch_or_rigid": null,
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": null
+     },
+     "sources": [
+      "https://wardrobe.nyc/products/fitted-t-shirt-w10170ckhaki"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 30
+    }
+   ],
+   "brand_quality_note": "Composition and origin only (cotton, Portugal); no fit, wash or opacity evidence anywhere. Not enough evidence to rank.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": null,
+    "insider_score": null,
+    "fullprice_score": 2,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 10,
+    "evidence": {
+     "resale": {
+      "note": "Dropped for category.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Many tee colourways sold out; Selfridges stocks it. No luxury sell-through data. Null.",
+      "sources": [
+       "https://www.wardrobe.nyc/search?q=t-shirt",
+       "https://www.selfridges.com/FR/en/product/wardrobe-nyc-classic-round-neck-cotton-jersey-t-shirt_R04275758/"
+      ]
+     },
+     "insider": {
+      "note": "Not checked beyond retailer presence. Null.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Brand site in Cyber Week: Classic T-shirt white at $250 full price, but Fitted tee $42 from $170, long sleeves $43 to $67 from $175 to $270 (about 75% off). Deep markdowns.",
+      "sources": [
+       "https://www.wardrobe.nyc/search?q=t-shirt",
+       "https://wardrobe.nyc/products/fitted-t-shirt-w10170ckhaki"
+      ]
+     },
+     "staying_power": {
+      "note": "Not verified.",
+      "sources": []
+     },
+     "taste": {
+      "note": "No exterior branding seen.",
+      "sources": [
+       "https://www.selfridges.com/FR/en/product/wardrobe-nyc-classic-round-neck-cotton-jersey-t-shirt_R04275758/"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "Sheerness and weight unreported; hand-wash care; deep sitewide markdowns.",
+   "positive_evidence": "Made in Portugal, simple logo-free design.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "computed": {
+    "criteria_mean": {
+     "Fabric": 3.0,
+     "Fit and cut": null,
+     "Construction": null,
+     "Durability": null,
+     "Finishing and consistency": null
+    },
+    "evidenced_weight_pct": 30,
+    "quality_1_10": 6.0,
+    "piece_quality_spread": null,
+    "note": "Same method as tees_and_tops.json. Durability and Finishing scores are shrunk toward an assumed category median of 3.0 with score = 3 + (raw - 3) * n / (n + 20); raw values are in the evidence text. Status needs at least 50% of quality weight evidenced."
+   }
+  },
+  {
+   "brand": "Bassike",
+   "pieces": [
+    {
+     "name": "Classic Heritage T-Shirt",
+     "why_core": "The 'Heritage' tee family is the brand's long-running core (short and long sleeve, curved hem, boyfriend variants); this is the plain short-sleeve version, tagged core.",
+     "price_usd": 130,
+     "price_source": "https://www.bassike.com/products/classic-heritage-t-shirt-r26wjt213-white (store JSON lists 130 in AUD; the US storefront showed the same figures with a $ sign, so the USD price is uncertain)",
+     "spec_sheet": {
+      "composition": "100% organic cotton",
+      "mill": "unknown",
+      "made_in": "Australia (designed and made)",
+      "construction": "120 gsm single jersey; heritage neck bind; contrast topstitching at back neck",
+      "disclosure": 3,
+      "sources": [
+       "https://www.bassike.com/products/classic-heritage-t-shirt-r26wjt213-white",
+       "https://www.bassike.com/search/suggest.json?q=classic%20t-shirt%20white&resources[type]=product&resources[limit]=10"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec+anecdotal",
+       "evidence": "Brand: 120 gsm single jersey, 100% organic cotton, designed and made in Australia. 120 gsm is light for a tee (Lady White is about 200). Two owners of unnamed Bassike tees disagree on opacity: one calls the fabric soft and transparent, one says not too sheer. Not piece-specific, so opacity stays unresolved; light weight alone puts it at 3.",
+       "sources": [
+        "https://www.bassike.com/products/classic-heritage-t-shirt-r26wjt213-white",
+        "https://ensemblemagazine.co.nz/articles/best-white-tshirts",
+        "https://www.inkl.com/news/serving-the-tee-fashion-workers-on-where-they-found-their-favourite-t-shirts"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy only (regular fit, slightly shorter length). Owner fit remarks found are about unnamed Bassike tees (loose but not too roomy; some styles run long), so they are not scored against this piece. Null.",
+       "sources": [
+        "https://www.bassike.com/products/classic-heritage-t-shirt-r26wjt213-white",
+        "https://ensemblemagazine.co.nz/articles/best-white-tshirts",
+        "https://www.inkl.com/news/serving-the-tee-fashion-workers-on-where-they-found-their-favourite-t-shirts"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Heritage neck bind with contrast topstitch at back neck (brand). Brand copy only.",
+       "sources": [
+        "https://www.bassike.com/products/classic-heritage-t-shirt-r26wjt213-white"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "One owner of an unnamed Bassike organic tee says it washes well and lasts; not piece-specific. Null.",
+       "sources": [
+        "https://www.inkl.com/news/serving-the-tee-fashion-workers-on-where-they-found-their-favourite-t-shirts"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand product tags show composition errors on several tee listings (a poly-wool-viscose blend tagged on cotton tees), a data-quality issue, not a garment defect. No QC reports. Null.",
+       "sources": [
+        "https://www.bassike.com/search/suggest.json?q=classic%20t-shirt%20white&resources[type]=product&resources[limit]=10"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Ensemble magazine contributor (unnamed Bassike tee)",
+       "inkl / fashion workers piece (unnamed Bassike tee)"
+      ],
+      "n": 2,
+      "defect_mentions": {
+       "see_through": 1
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Regular fit, slightly shorter length (brand); model 177 cm wears S. Owners say some Bassike tees run long.",
+      "care": null,
+      "weight_or_warmth": "Light, 120 gsm.",
+      "alteration": "Hem can be shortened; one owner trims hers.",
+      "repair": null,
+      "where_to_try": "Bassike has US stores (see brand store locator); not verified for NYC in this pass.",
+      "returns": null,
+      "caveat": "Light jersey; one owner describes Bassike cotton as transparent, so plan a nude layer under white.",
+      "stretch_or_rigid": "Cotton jersey, no elastane.",
+      "opacity": "Conflicting owner reports for unnamed Bassike tees (one transparent, one not too sheer).",
+      "shrinkage_after_washing": null,
+      "length_options": "Short and long sleeve; curved-hem and boyfriend variants."
+     },
+     "sources": [
+      "https://www.bassike.com/products/classic-heritage-t-shirt-r26wjt213-white",
+      "https://www.bassike.com/search/suggest.json?q=classic%20t-shirt%20white&resources[type]=product&resources[limit]=10",
+      "https://www.bassike.com/search/suggest.json?q=heritage%20t-shirt&resources[type]=product&resources[limit]=10",
+      "https://ensemblemagazine.co.nz/articles/best-white-tshirts",
+      "https://www.inkl.com/news/serving-the-tee-fashion-workers-on-where-they-found-their-favourite-t-shirts"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 45
+    },
+    {
+     "name": "Everyday Midweight T-Shirt",
+     "why_core": "The brand's heavier everyday women's tee, added July 2026 to the permanent range; chosen as the midweight alternative to the Heritage.",
+     "price_usd": 150,
+     "price_source": "https://www.bassike.com/products/everday-midweight-t-shirt-pc27wjt62-white (AUD in store JSON; USD uncertain)",
+     "spec_sheet": {
+      "composition": "100% organic cotton",
+      "mill": "unknown",
+      "made_in": null,
+      "construction": "Midweight jersey, crew neck, straight hem",
+      "disclosure": 2,
+      "sources": [
+       "https://www.bassike.com/products/everday-midweight-t-shirt-pc27wjt62-white"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "100% organic cotton midweight jersey (brand); no gsm, no origin stated for this style. Soft but structured per brand.",
+       "sources": [
+        "https://www.bassike.com/products/everday-midweight-t-shirt-pc27wjt62-white"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy only (relaxed, though tags say regular). Null.",
+       "sources": [
+        "https://www.bassike.com/products/everday-midweight-t-shirt-pc27wjt62-white"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Crew neck, straight hem; no build detail. Null.",
+       "sources": [
+        "https://www.bassike.com/products/everday-midweight-t-shirt-pc27wjt62-white"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "none"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Relaxed (brand); model 178 cm wears S.",
+      "care": null,
+      "weight_or_warmth": "Midweight (no gsm).",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "New style with no owner history.",
+      "stretch_or_rigid": null,
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": null
+     },
+     "sources": [
+      "https://www.bassike.com/products/everday-midweight-t-shirt-pc27wjt62-white"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 30
+    }
+   ],
+   "brand_quality_note": "One of only three brands here that publishes gsm (120, light) and it is made in Australia from organic cotton. Owner evidence is about unnamed Bassike tees and splits on sheerness. Not enough evidence to rank.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": null,
+    "insider_score": null,
+    "fullprice_score": 6,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 10,
+    "evidence": {
+     "resale": {
+      "note": "Dropped for category.",
+      "sources": []
+     },
+     "demand": {
+      "note": "No US luxury retailer check made. Null.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Named as a favourite by Australian and NZ fashion workers; not checked against US lists. Null.",
+      "sources": [
+       "https://ensemblemagazine.co.nz/articles/best-white-tshirts",
+       "https://www.inkl.com/news/serving-the-tee-fashion-workers-on-where-they-found-their-favourite-t-shirts"
+      ]
+     },
+     "fullprice": {
+      "note": "Cyber Week: core Heritage short sleeve at full price; a Midweight Heritage long sleeve 33% off and final sale, a Boyfriend Heritage 25% off.",
+      "sources": [
+       "https://www.bassike.com/search/suggest.json?q=heritage%20t-shirt&resources[type]=product&resources[limit]=10",
+       "https://www.bassike.com/collections/womens-t-shirts-tanks"
+      ]
+     },
+     "staying_power": {
+      "note": "Heritage tee family runs across seasons (codes SS19 to PC27 in the catalogue); exact launch year not verified.",
+      "sources": [
+       "https://www.bassike.com/search/suggest.json?q=classic%20t-shirt%20white&resources[type]=product&resources[limit]=10"
+      ]
+     },
+     "taste": {
+      "note": "Logo-free.",
+      "sources": [
+       "https://www.bassike.com/products/classic-heritage-t-shirt-r26wjt213-white"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "Light 120 gsm; one owner says transparent; listing data errors on composition.",
+   "positive_evidence": "Published gsm, organic cotton, made in Australia, owners in two outlets call it a long-lasting favourite.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "computed": {
+    "criteria_mean": {
+     "Fabric": 3.0,
+     "Fit and cut": null,
+     "Construction": 3.0,
+     "Durability": null,
+     "Finishing and consistency": null
+    },
+    "evidenced_weight_pct": 45,
+    "quality_1_10": 6.0,
+    "piece_quality_spread": null,
+    "note": "Same method as tees_and_tops.json. Durability and Finishing scores are shrunk toward an assumed category median of 3.0 with score = 3 + (raw - 3) * n / (n + 20); raw values are in the evidence text. Status needs at least 50% of quality weight evidenced."
+   }
+  },
+  {
+   "brand": "Lemaire",
+   "pieces": [
+    {
+     "name": "Organic cotton jersey T-shirt (women's short sleeve)",
+     "why_core": "The plain women's jersey tee carried by Net-a-Porter and Mytheresa in several colours; the brand's basic tee.",
+     "price_usd": 280,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/lemaire/clothing/t-shirts/organic-cotton-jersey-t-shirt/46376663162892896 (full price; on sale at $168 during Cyber Week)",
+     "spec_sheet": {
+      "composition": "100% organic cotton jersey",
+      "mill": "unknown",
+      "made_in": "Portugal (Mytheresa)",
+      "construction": "Dropped shoulder; no detail",
+      "disclosure": 2,
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/lemaire/clothing/t-shirts/organic-cotton-jersey-t-shirt/46376663162892896",
+       "https://www.mytheresa.com/us/en/women/lemaire-cotton-jersey-t-shirt-white-p01089315"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "100% organic cotton jersey (NAP), lightweight, slightly stretchy (Mytheresa); made in Portugal (Mytheresa). No gsm, yarn or opacity report.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/lemaire/clothing/t-shirts/organic-cotton-jersey-t-shirt/46376663162892896",
+        "https://www.mytheresa.com/us/en/women/lemaire-cotton-jersey-t-shirt-white-p01089315"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Retailer copy only: true to size, slightly loose, dropped shoulders, scooped or crew neck, hip length (NAP, Mytheresa). No fit bar or try-on. Null.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/lemaire/clothing/t-shirts/organic-cotton-jersey-t-shirt/46376663162892896",
+        "https://www.mytheresa.com/us/en/women/lemaire-cotton-jersey-t-shirt-white-p01089315"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No build detail. Null.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wash or wear report found. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "none found"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size, slightly loose with dropped shoulders, hip length (NAP, Mytheresa); 5 ft 10 models wear XS to S.",
+      "care": "Machine wash 30C (Mytheresa).",
+      "weight_or_warmth": "Lightweight.",
+      "alteration": "Hem only.",
+      "repair": null,
+      "where_to_try": "Net-a-Porter and Mytheresa online; Lemaire has no NYC store confirmed in this pass.",
+      "returns": null,
+      "caveat": "No owner evidence at all; light jersey at $280.",
+      "stretch_or_rigid": "Slight stretch, no elastane listed.",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": null
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/lemaire/clothing/t-shirts/organic-cotton-jersey-t-shirt/46376663162892896",
+      "https://www.mytheresa.com/us/en/women/lemaire-cotton-jersey-t-shirt-white-p01089315"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 30
+    },
+    {
+     "name": "Rib T-shirt in rib jersey (LJ1016)",
+     "why_core": "Brand calls it a wardrobe staple; carried from 24W through 26W, tagged women's and unisex.",
+     "price_usd": null,
+     "price_source": "https://www.lemaire.fr/products/rib-t-shirt-wh048-lj1016-ts0002-lj1016-wh048 (EUR 190; no US price found)",
+     "spec_sheet": {
+      "composition": "Cotton (percentages not stated)",
+      "mill": "unknown",
+      "made_in": null,
+      "construction": "Mid-weight rib jersey, self-rib collar, flat-lock shoulder seams",
+      "disclosure": 2,
+      "sources": [
+       "https://www.lemaire.fr/products/rib-t-shirt-wh048-lj1016-ts0002-lj1016-wh048",
+       "https://www.lemaire.fr/search/suggest.json?q=t-shirt&resources[type]=product&resources[limit]=10"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Mid-weight cotton jersey knit in a flexible rib (brand); percentages and origin not stated. Rib knits are typically more opaque than plain jersey, but no report. ",
+       "sources": [
+        "https://www.lemaire.fr/products/rib-t-shirt-wh048-lj1016-ts0002-lj1016-wh048"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy only: loose, slightly fitted at hips, open crew, dropped shoulder; model 176 cm wears S. Null.",
+       "sources": [
+        "https://www.lemaire.fr/products/rib-t-shirt-wh048-lj1016-ts0002-lj1016-wh048"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Self-rib collar and flat-lock shoulder finishing (brand). Brand copy only.",
+       "sources": [
+        "https://www.lemaire.fr/products/rib-t-shirt-wh048-lj1016-ts0002-lj1016-wh048"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "none found"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Loose with slight shaping at hips, open crew, dropped shoulders (brand).",
+      "care": null,
+      "weight_or_warmth": "Mid-weight rib.",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "Rib tees cling more than plain jersey; no try-on evidence.",
+      "stretch_or_rigid": "Rib stretch.",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": null
+     },
+     "sources": [
+      "https://www.lemaire.fr/products/rib-t-shirt-wh048-lj1016-ts0002-lj1016-wh048",
+      "https://www.lemaire.fr/search/suggest.json?q=t-shirt&resources[type]=product&resources[limit]=10"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 45
+    }
+   ],
+   "brand_quality_note": "Spec sheets only. Lemaire describes a compact cotton jersey for its men's boxy tee but not for women's tees. Not enough evidence to rank.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": null,
+    "insider_score": null,
+    "fullprice_score": 4,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 10,
+    "evidence": {
+     "resale": {
+      "note": "Dropped for category.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Stocked at Net-a-Porter and Mytheresa; NAP shows low stock in several sizes. No sell-through data. Null.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/lemaire/clothing/t-shirts/organic-cotton-jersey-t-shirt/46376663162892896"
+      ]
+     },
+     "insider": {
+      "note": "Not researched for tees. Null.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "NAP 40% off ($168 from $280) during Cyber Week.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/lemaire/clothing/t-shirts/organic-cotton-jersey-t-shirt/46376663162892896"
+      ]
+     },
+     "staying_power": {
+      "note": "Rib tee carried 2024 to 2026.",
+      "sources": [
+       "https://www.lemaire.fr/products/rib-t-shirt-wh048-lj1016-ts0002-lj1016-wh048"
+      ]
+     },
+     "taste": {
+      "note": "Logo-free.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/lemaire/clothing/t-shirts/organic-cotton-jersey-t-shirt/46376663162892896"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "Nothing independent found; on sale at NAP.",
+   "positive_evidence": "Made in Portugal; staple rib tee kept across seasons.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "computed": {
+    "criteria_mean": {
+     "Fabric": 3.0,
+     "Fit and cut": null,
+     "Construction": 3.0,
+     "Durability": null,
+     "Finishing and consistency": null
+    },
+    "evidenced_weight_pct": 45,
+    "quality_1_10": 6.0,
+    "piece_quality_spread": null,
+    "note": "Same method as tees_and_tops.json. Durability and Finishing scores are shrunk toward an assumed category median of 3.0 with score = 3 + (raw - 3) * n / (n + 20); raw values are in the evidence text. Status needs at least 50% of quality weight evidenced."
+   }
+  },
+  {
+   "brand": "Max Mara",
+   "pieces": [
+    {
+     "name": "Madia cotton jersey T-shirt (Max Mara main line)",
+     "why_core": "The plain main-line cotton crew tee carried at Mytheresa and on the brand site in five colours.",
+     "price_usd": 325,
+     "price_source": "https://www.mytheresa.com/us/en/women/max-mara-madia-cotton-jersey-t-shirt-white-p01194141",
+     "spec_sheet": {
+      "composition": "100% cotton",
+      "mill": "unknown",
+      "made_in": "China (Mytheresa)",
+      "construction": "Crew neck; no detail",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/max-mara-madia-cotton-jersey-t-shirt-white-p01194141",
+       "https://ca.maxmara.com/p-1941035806004-maser-navy"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "100% cotton jersey with slight stretch (Mytheresa); made in China. No weight, yarn or opacity data.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/max-mara-madia-cotton-jersey-t-shirt-white-p01194141"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Retailer copy: true to size, straight, hip length; model 175 cm wears S. Null.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/max-mara-madia-cotton-jersey-t-shirt-white-p01194141"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Crew neck; no detail. Null.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "none found"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size, straight, hip length (Mytheresa).",
+      "care": "Machine wash 30C.",
+      "weight_or_warmth": null,
+      "alteration": "Hem only.",
+      "repair": null,
+      "where_to_try": "Max Mara Madison Avenue boutique and department stores carry the line; this tee's in-store availability not verified.",
+      "returns": null,
+      "caveat": "$325 for a China-made plain cotton tee with no published fabric detail.",
+      "stretch_or_rigid": "Slight stretch.",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": null
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/max-mara-madia-cotton-jersey-t-shirt-white-p01194141",
+      "https://ca.maxmara.com/p-1941035806004-maser-navy"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 30
+    },
+    {
+     "name": "Weekend Max Mara Multif basic T-shirt",
+     "why_core": "Weekend Max Mara's long-running basic stretch tee; the version most Max Mara buyers actually wear casually.",
+     "price_usd": null,
+     "price_source": "https://en.zalando.de/weekend-maxmara-multif-basic-t-shirt-pink-mw721e080-j11.html (EUR 65 before 20% off; GBP 65 for the stretch jersey basic at https://gb.weekendmaxmara.com/p-we5971016106001-wkdmultia-white; no US price found)",
+     "spec_sheet": {
+      "composition": "94% cotton, 6% elastane",
+      "mill": "unknown",
+      "made_in": null,
+      "construction": "Jersey; no detail",
+      "disclosure": 1,
+      "sources": [
+       "https://en.zalando.de/weekend-maxmara-multif-basic-t-shirt-pink-mw721e080-j11.html"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "94% cotton, 6% elastane jersey (Zalando). Check against the rubric.md v2 composition gate for elastane in tees; no weight or opacity data.",
+       "sources": [
+        "https://en.zalando.de/weekend-maxmara-multif-basic-t-shirt-pink-mw721e080-j11.html"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy: regular, straight, normal length; model 177 cm wears S. Zalando showed no fit bar and no reviews. Null.",
+       "sources": [
+        "https://en.zalando.de/weekend-maxmara-multif-basic-t-shirt-pink-mw721e080-j11.html"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No detail. Null.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Zalando (no reviews shown)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Regular, straight (Zalando).",
+      "care": null,
+      "weight_or_warmth": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "Stretch blend; no evidence on how it ages.",
+      "stretch_or_rigid": "Stretch (6% elastane).",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": null
+     },
+     "sources": [
+      "https://en.zalando.de/weekend-maxmara-multif-basic-t-shirt-pink-mw721e080-j11.html",
+      "https://gb.weekendmaxmara.com/p-we5971016106001-wkdmultia-white"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 30
+    }
+   ],
+   "brand_quality_note": "Tees are not what Max Mara is known for; the main-line tee is made in China and no owner evidence exists for either piece. Not enough evidence to rank.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": null,
+    "insider_score": null,
+    "fullprice_score": 7,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 10,
+    "evidence": {
+     "resale": {
+      "note": "Dropped for category.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Brand demand rests on coats; not measured for tees. Null.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Null for tees.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Madia at full price on Mytheresa; Weekend Multif 20% off on Zalando; a Weekend fine-rib tee on sale on the Canadian site. Cyber Week.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/max-mara-madia-cotton-jersey-t-shirt-white-p01194141",
+       "https://en.zalando.de/weekend-maxmara-multif-basic-t-shirt-pink-mw721e080-j11.html",
+       "https://ca.maxmara.com/p-1941035806004-maser-navy"
+      ]
+     },
+     "staying_power": {
+      "note": "Not verified.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Plain tees listed are logo-free; printed and logo tees also sold.",
+      "sources": [
+       "https://ca.maxmara.com/p-1941035806004-maser-navy"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "Made in China at $325; stretch blend in Weekend; no evidence.",
+   "positive_evidence": "Easy to try in person in the US.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "computed": {
+    "criteria_mean": {
+     "Fabric": 3.0,
+     "Fit and cut": null,
+     "Construction": null,
+     "Durability": null,
+     "Finishing and consistency": null
+    },
+    "evidenced_weight_pct": 30,
+    "quality_1_10": 6.0,
+    "piece_quality_spread": null,
+    "note": "Same method as tees_and_tops.json. Durability and Finishing scores are shrunk toward an assumed category median of 3.0 with score = 3 + (raw - 3) * n / (n + 20); raw values are in the evidence text. Status needs at least 50% of quality weight evidenced."
+   }
+  },
+  {
+   "brand": "Proenza Schouler White Label",
+   "pieces": [
+    {
+     "name": "Reeva Tee (White Label)",
+     "why_core": "The only recurring White Label tee: sold in white, black and two marled colours on the brand site and at Net-a-Porter. White Label has no plain classic crew tee, so this is effectively its one core tee.",
+     "price_usd": 250,
+     "price_source": "https://www.proenzaschouler.com/search/suggest.json?q=white%20label%20jersey%20tee&resources[type]=product&resources[limit]=10",
+     "spec_sheet": {
+      "composition": "100% cotton (organic per NAP)",
+      "mill": "unknown",
+      "made_in": null,
+      "construction": "Cropped crew with cinched waist",
+      "disclosure": 1,
+      "sources": [
+       "https://www.proenzaschouler.com/search/suggest.json?q=white%20label%20jersey%20tee&resources[type]=product&resources[limit]=10",
+       "https://www.net-a-porter.com/en-us/shop/product/proenza-schouler-white-label/clothing/t-shirts/reeva-organic-cotton-jersey-t-shirt/46376663163026093"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "100% cotton (brand); NAP names it organic cotton jersey. No weight, origin or opacity data.",
+       "sources": [
+        "https://www.proenzaschouler.com/search/suggest.json?q=white%20label%20jersey%20tee&resources[type]=product&resources[limit]=10",
+        "https://www.net-a-porter.com/en-us/shop/product/proenza-schouler-white-label/clothing/t-shirts/reeva-organic-cotton-jersey-t-shirt/46376663163026093"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy only: cropped, crew, cinched waist; model wears XS. Null.",
+       "sources": [
+        "https://www.proenzaschouler.com/search/suggest.json?q=white%20label%20jersey%20tee&resources[type]=product&resources[limit]=10"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No detail. Null.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Brand listing calls the black colourway both tee and top; no garment QC data. Null.",
+       "sources": [
+        "https://www.proenzaschouler.com/search/suggest.json?q=white%20label%20jersey%20tee&resources[type]=product&resources[limit]=10"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "none found"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Cropped with a cinched waist (brand); model wears XS.",
+      "care": null,
+      "weight_or_warmth": null,
+      "alteration": "Not practical (cropped, cinched).",
+      "repair": null,
+      "where_to_try": "Proenza Schouler store in NYC (brand); Net-a-Porter online.",
+      "returns": null,
+      "caveat": "A cropped, cinched shape is a fashion piece, not a classic tee for this buyer.",
+      "stretch_or_rigid": null,
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": "Cropped only."
+     },
+     "sources": [
+      "https://www.proenzaschouler.com/search/suggest.json?q=white%20label%20jersey%20tee&resources[type]=product&resources[limit]=10",
+      "https://www.proenzaschouler.com/products/reeva-tee-white-1",
+      "https://www.net-a-porter.com/en-us/shop/product/proenza-schouler-white-label/clothing/t-shirts/reeva-organic-cotton-jersey-t-shirt/46376663163026093"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 30
+    },
+    {
+     "name": "Short Sleeve T-Shirt in Tissue Jersey (main-line Core, not White Label)",
+     "why_core": "Included for context: Proenza's long-running core tee (tissue tees sold since at least the 2014 seasons per Lagarconne listings) and the tee the label is known for. Flagged because it is main line, not White Label; tagged slowseller and on sale.",
+     "price_usd": 185,
+     "price_source": "https://www.proenzaschouler.com/products/short-sleeve-t-shirt-r2144020-jc010-100-r2144020-jc010-100 (compare-at $185; selling at $110 in Cyber Week)",
+     "spec_sheet": {
+      "composition": "100% cotton",
+      "mill": "unknown",
+      "made_in": null,
+      "construction": "Tissue jersey, crew neck, straight hem",
+      "disclosure": 1,
+      "sources": [
+       "https://www.proenzaschouler.com/products/short-sleeve-t-shirt-r2144020-jc010-100-r2144020-jc010-100"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "100% cotton tissue jersey with melange effect (brand), dry clean only. Tissue weight is sheer by design; listed shipping weight 113 g (rounded, not a fabric measure). No owner opacity report found, but a tissue jersey cannot reach the opaque anchor.",
+       "sources": [
+        "https://www.proenzaschouler.com/products/short-sleeve-t-shirt-r2144020-jc010-100-r2144020-jc010-100",
+        "https://lagarconne.com/products/tps02wps14-proenza-schouler-tissue-tee"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Model measurements only. Null.",
+       "sources": [
+        "https://www.proenzaschouler.com/products/short-sleeve-t-shirt-r2144020-jc010-100-r2144020-jc010-100"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No detail. Null.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "none found"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Model 5 ft 9 wears S (brand).",
+      "care": "Dry clean only (brand), unusual for a tee.",
+      "weight_or_warmth": "Tissue weight.",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": "Proenza Schouler NYC store.",
+      "returns": null,
+      "caveat": "Sheer by design and dry clean only.",
+      "stretch_or_rigid": null,
+      "opacity": "Tissue jersey: expect sheer in white (by fabric type; no owner report).",
+      "shrinkage_after_washing": null,
+      "length_options": null
+     },
+     "sources": [
+      "https://www.proenzaschouler.com/products/short-sleeve-t-shirt-r2144020-jc010-100-r2144020-jc010-100",
+      "https://lagarconne.com/products/tps02wps14-proenza-schouler-tissue-tee"
+     ],
+     "piece_quality_1_10": 5.0,
+     "piece_evidenced_weight": 30
+    }
+   ],
+   "brand_quality_note": "White Label has one real tee, and it is a cropped fashion shape; the main-line tissue tee is sheer by design. Not enough evidence to rank, and a poor fit for a classic-tee buyer.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": null,
+    "insider_score": null,
+    "fullprice_score": 3,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 10,
+    "evidence": {
+     "resale": {
+      "note": "Dropped for category.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Reeva sold out at NAP at 50% off; tissue tee tagged slowseller internally. Null.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/proenza-schouler-white-label/clothing/t-shirts/reeva-organic-cotton-jersey-t-shirt/46376663163026093",
+       "https://www.proenzaschouler.com/products/short-sleeve-t-shirt-r2144020-jc010-100-r2144020-jc010-100"
+      ]
+     },
+     "insider": {
+      "note": "Null.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Brand site: Reeva marled colours $150 from $250 (40% off); tissue tee $110 from $185; NAP Reeva 50% off. Cyber Week.",
+      "sources": [
+       "https://www.proenzaschouler.com/search/suggest.json?q=white%20label%20jersey%20tee&resources[type]=product&resources[limit]=10",
+       "https://www.proenzaschouler.com/products/short-sleeve-t-shirt-r2144020-jc010-100-r2144020-jc010-100",
+       "https://www.net-a-porter.com/en-us/shop/product/proenza-schouler-white-label/clothing/t-shirts/reeva-organic-cotton-jersey-t-shirt/46376663163026093"
+      ]
+     },
+     "staying_power": {
+      "note": "Tissue tee family since about 2014 (Lagarconne SKUs); Reeva recent.",
+      "sources": [
+       "https://lagarconne.com/products/tps02wps14-proenza-schouler-tissue-tee"
+      ]
+     },
+     "taste": {
+      "note": "Logo-free.",
+      "sources": [
+       "https://www.proenzaschouler.com/search/suggest.json?q=white%20label%20jersey%20tee&resources[type]=product&resources[limit]=10"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "Heavy discounting, slowseller tag, sheer tissue fabric, dry-clean-only tee.",
+   "positive_evidence": "None beyond composition.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "computed": {
+    "criteria_mean": {
+     "Fabric": 2.75,
+     "Fit and cut": null,
+     "Construction": null,
+     "Durability": null,
+     "Finishing and consistency": null
+    },
+    "evidenced_weight_pct": 30,
+    "quality_1_10": 5.5,
+    "piece_quality_spread": null,
+    "note": "Same method as tees_and_tops.json. Durability and Finishing scores are shrunk toward an assumed category median of 3.0 with score = 3 + (raw - 3) * n / (n + 20); raw values are in the evidence text. Status needs at least 50% of quality weight evidenced."
+   }
+  },
+  {
+   "brand": "Ninety Percent",
+   "pieces": [
+    {
+     "name": "Signature Compact Cotton Boxy T-shirt",
+     "why_core": "Tagged Signature, Essentials and wardrobe staples on the brand site; the brand's flagship tee.",
+     "price_usd": null,
+     "price_source": "https://ninetypercent.com/products/signature-t-shirt-in-white-pf25 (GBP 22 in Cyber Week after a 20 Nov price change; regular price not shown; no US price found)",
+     "spec_sheet": {
+      "composition": "100% organic cotton (compact yarn per title)",
+      "mill": "unknown",
+      "made_in": "Bangladesh per tag on sibling Signature styles; not stated for this style",
+      "construction": "Crew neck, short sleeve",
+      "disclosure": 2,
+      "sources": [
+       "https://ninetypercent.com/products/signature-t-shirt-in-white-pf25",
+       "https://ninetypercent.com/search/suggest.json?q=tee&resources[type]=product&resources[limit]=10"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "100% organic cotton in a compact-spun jersey (product title 'Compact Cotton'); compact yarn is a real smoothness and pilling advantage. Sibling Signature styles are tagged made in Bangladesh and described as interlock; this style's knit and gsm are not stated. Spec only, so 3.5 at most.",
+       "sources": [
+        "https://ninetypercent.com/products/signature-t-shirt-in-white-pf25",
+        "https://ninetypercent.com/search/suggest.json?q=tee&resources[type]=product&resources[limit]=10"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy only: subtly boxy, below the hip, true to size; model wears UK 8. Null.",
+       "sources": [
+        "https://ninetypercent.com/products/signature-t-shirt-in-white-pf25"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No detail. Null.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "none found"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Subtly boxy, below hip, true to size (brand).",
+      "care": null,
+      "weight_or_warmth": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "Priced like a mid-market basic; no independent evidence.",
+      "stretch_or_rigid": null,
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": null
+     },
+     "sources": [
+      "https://ninetypercent.com/products/signature-t-shirt-in-white-pf25",
+      "https://ninetypercent.com/search/suggest.json?q=tee&resources[type]=product&resources[limit]=10"
+     ],
+     "piece_quality_1_10": 7.0,
+     "piece_evidenced_weight": 30
+    },
+    {
+     "name": "Drew lightweight cotton fitted T-shirt",
+     "why_core": "Long-running essentials tee (listed since Feb 2023), tagged wardrobe staple.",
+     "price_usd": null,
+     "price_source": "https://ninetypercent.com/products/drew-t-shirt-in-white (GBP 19)",
+     "spec_sheet": {
+      "composition": "100% organic cotton",
+      "mill": "unknown",
+      "made_in": null,
+      "construction": "Topstitched hems",
+      "disclosure": 1,
+      "sources": [
+       "https://ninetypercent.com/products/drew-t-shirt-in-white"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Lightweight 100% organic cotton (brand); no gsm, knit or origin.",
+       "sources": [
+        "https://ninetypercent.com/products/drew-t-shirt-in-white"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy only: slim. Null.",
+       "sources": [
+        "https://ninetypercent.com/products/drew-t-shirt-in-white"
+       ]
+      },
+      "Construction": {
+       "score": 2.5,
+       "basis": "spec",
+       "evidence": "Topstitched hems (brand); nothing else. Brand copy only.",
+       "sources": [
+        "https://ninetypercent.com/products/drew-t-shirt-in-white"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "none found"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Slim (brand).",
+      "care": null,
+      "weight_or_warmth": "Lightweight.",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "Light and slim; sheerness unknown.",
+      "stretch_or_rigid": null,
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": null
+     },
+     "sources": [
+      "https://ninetypercent.com/products/drew-t-shirt-in-white"
+     ],
+     "piece_quality_1_10": 5.67,
+     "piece_evidenced_weight": 45
+    }
+   ],
+   "brand_quality_note": "A mid-market organic basics brand at GBP 19 to 22 a tee; compact yarn is a plus but there is no evidence beyond the brand site. Not enough evidence to rank, and arguably a benchmark rather than a designer brand.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": null,
+    "insider_score": null,
+    "fullprice_score": null,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 10,
+    "evidence": {
+     "resale": {
+      "note": "Dropped.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Null.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Null.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Tags show a 20 Nov price change and two tees with compare-at markdowns (Oversized and V-neck about 40% off); unclear whether the GBP 19 to 22 core prices are reduced. Null.",
+      "sources": [
+       "https://ninetypercent.com/search/suggest.json?q=tee&resources[type]=product&resources[limit]=10"
+      ]
+     },
+     "staying_power": {
+      "note": "Drew listed since 2023.",
+      "sources": [
+       "https://ninetypercent.com/products/drew-t-shirt-in-white"
+      ]
+     },
+     "taste": {
+      "note": "Logo-free.",
+      "sources": [
+       "https://ninetypercent.com/products/signature-t-shirt-in-white-pf25"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "Mid-market price point, Bangladesh origin on sibling styles, no evidence.",
+   "positive_evidence": "Compact organic cotton disclosed.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "computed": {
+    "criteria_mean": {
+     "Fabric": 3.25,
+     "Fit and cut": null,
+     "Construction": 2.5,
+     "Durability": null,
+     "Finishing and consistency": null
+    },
+    "evidenced_weight_pct": 45,
+    "quality_1_10": 6.0,
+    "piece_quality_spread": null,
+    "note": "Same method as tees_and_tops.json. Durability and Finishing scores are shrunk toward an assumed category median of 3.0 with score = 3 + (raw - 3) * n / (n + 20); raw values are in the evidence text. Status needs at least 50% of quality weight evidenced."
+   }
+  },
+  {
+   "brand": "Citizens of Humanity",
+   "pieces": [
+    {
+     "name": "Kai Baby Tee",
+     "why_core": "The women's plain tee carried across Spring, Summer, Fall and Holiday 2026 (brand tags); none of the women's tees is tagged best seller, so this is the most persistent plain one.",
+     "price_usd": 98,
+     "price_source": "https://citizensofhumanity.com/products/kai-baby-tee-soft-white",
+     "spec_sheet": {
+      "composition": "Cotton jersey (no percentages)",
+      "mill": "unknown",
+      "made_in": null,
+      "construction": "Crew neck, relaxed sleeves",
+      "disclosure": 1,
+      "sources": [
+       "https://citizensofhumanity.com/products/kai-baby-tee-soft-white"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Lightweight, super-soft cotton jersey (brand); no percentages, gsm or origin.",
+       "sources": [
+        "https://citizensofhumanity.com/products/kai-baby-tee-soft-white"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy only: true to size, crew, relaxed sleeves. Null.",
+       "sources": [
+        "https://citizensofhumanity.com/products/kai-baby-tee-soft-white"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No detail. Null.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "Listing copy describes a washed black shade on the white product (copy error). No garment QC data. Null.",
+       "sources": [
+        "https://citizensofhumanity.com/products/kai-baby-tee-soft-white"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "none found"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size (brand).",
+      "care": null,
+      "weight_or_warmth": "Lightweight.",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": "Citizens of Humanity stores (brand); not verified for this style.",
+      "returns": null,
+      "caveat": "Lightweight; no opacity evidence.",
+      "stretch_or_rigid": null,
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": null
+     },
+     "sources": [
+      "https://citizensofhumanity.com/products/kai-baby-tee-soft-white",
+      "https://citizensofhumanity.com/search/suggest.json?q=womens%20t-shirt%20white&resources[type]=product&resources[limit]=10"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 30
+    },
+    {
+     "name": "Cape Tee",
+     "why_core": "Plain women's crew tee in organic cotton, tagged US made; the second plain tee in the current range.",
+     "price_usd": 118,
+     "price_source": "https://citizensofhumanity.com/search/suggest.json?q=womens%20t-shirt%20white&resources[type]=product&resources[limit]=10",
+     "spec_sheet": {
+      "composition": "Organic cotton jersey",
+      "mill": "unknown",
+      "made_in": "USA (US MADE tag)",
+      "construction": null,
+      "disclosure": 1,
+      "sources": [
+       "https://citizensofhumanity.com/search/suggest.json?q=womens%20t-shirt%20white&resources[type]=product&resources[limit]=10"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Lightweight organic cotton jersey; tagged US made (brand). No gsm.",
+       "sources": [
+        "https://citizensofhumanity.com/search/suggest.json?q=womens%20t-shirt%20white&resources[type]=product&resources[limit]=10"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy only: true to size. Null.",
+       "sources": [
+        "https://citizensofhumanity.com/search/suggest.json?q=womens%20t-shirt%20white&resources[type]=product&resources[limit]=10"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No detail. Null.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "none found"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "True to size (brand).",
+      "care": null,
+      "weight_or_warmth": "Lightweight.",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "Tees are a side line for a denim brand.",
+      "stretch_or_rigid": null,
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": null
+     },
+     "sources": [
+      "https://citizensofhumanity.com/search/suggest.json?q=womens%20t-shirt%20white&resources[type]=product&resources[limit]=10"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 30
+    }
+   ],
+   "brand_quality_note": "A denim brand's lightweight tee side line; composition is barely disclosed. Not enough evidence to rank.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": null,
+    "insider_score": null,
+    "fullprice_score": 7,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 10,
+    "evidence": {
+     "resale": {
+      "note": "Dropped.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Null.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Null.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "No compare-at markdowns on women's tees on the brand site in Cyber Week; retailers and off-price not checked (Revolve blocked this browser).",
+      "sources": [
+       "https://citizensofhumanity.com/search/suggest.json?q=womens%20t-shirt%20white&resources[type]=product&resources[limit]=10"
+      ]
+     },
+     "staying_power": {
+      "note": "Null.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Logo-free.",
+      "sources": [
+       "https://citizensofhumanity.com/products/kai-baby-tee-soft-white"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "Minimal disclosure; lightweight; no evidence.",
+   "positive_evidence": "US-made organic option.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "computed": {
+    "criteria_mean": {
+     "Fabric": 3.0,
+     "Fit and cut": null,
+     "Construction": null,
+     "Durability": null,
+     "Finishing and consistency": null
+    },
+    "evidenced_weight_pct": 30,
+    "quality_1_10": 6.0,
+    "piece_quality_spread": null,
+    "note": "Same method as tees_and_tops.json. Durability and Finishing scores are shrunk toward an assumed category median of 3.0 with score = 3 + (raw - 3) * n / (n + 20); raw values are in the evidence text. Status needs at least 50% of quality weight evidenced."
+   }
+  },
+  {
+   "brand": "Hanro",
+   "pieces": [
+    {
+     "name": "Cotton Seamless Short Sleeve Shirt (style 71630 / 1630)",
+     "why_core": "Hanro's long-running Cotton Seamless line (HerRoom history back to at least 2016), sold at Nordstrom, Harrods and HerRoom; the tee Hanro buyers wear alone or as a layer.",
+     "price_usd": 110,
+     "price_source": "https://shop.hanrousa.com/products/cotton-seamless-fitted-cotton-round-neck-top-white-71630-101",
+     "spec_sheet": {
+      "composition": "100% mercerised cotton (pima per Harrods)",
+      "mill": "Hanro European mills (HerRoom)",
+      "made_in": "Portugal (HerRoom); brand US page says imported",
+      "construction": "Seamless sides (XL has side seams), laser-cut hem, satin-trimmed crew",
+      "disclosure": 3,
+      "sources": [
+       "https://shop.hanrousa.com/products/cotton-seamless-fitted-cotton-round-neck-top-white-71630-101",
+       "https://www.hanro.com/en-eu/shirt-kurzarm-black-071630-070019.html",
+       "https://harrods.com/en-gb/p/hanro-cotton-seamless-t-shirt-000000000002912858",
+       "https://www.herroom.com/hanro-1630-cotton-seamless-short-sleeve-tee.html"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "100% mercerised cotton (brand), pima per Harrods; newer mercerisation process; made in Portugal per HerRoom. Mercerised pima is a genuine fibre-and-finish upgrade (lustre, smoothness), but weight and opacity are unreported. Spec only.",
+       "sources": [
+        "https://shop.hanrousa.com/products/cotton-seamless-fitted-cotton-round-neck-top-white-71630-101",
+        "https://www.hanro.com/en-eu/shirt-kurzarm-black-071630-070019.html",
+        "https://harrods.com/en-gb/p/hanro-cotton-seamless-t-shirt-000000000002912858",
+        "https://www.herroom.com/hanro-1630-cotton-seamless-short-sleeve-tee.html"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "HerRoom gives garment measurements (S: 22 in centre front, 25 in centre back, 26 in hem) and a fitter's tip to size up for D cup and above; that is retailer advice, not owner fit data. HerRoom's 4 reviews (rating 60/100) did not load. Null.",
+       "sources": [
+        "https://www.herroom.com/hanro-1630-cotton-seamless-short-sleeve-tee.html"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Seamless sides (except XL), laser-cut hemless bottom, flat satin neck trim (brand, HerRoom). Distinctive, but brand copy only.",
+       "sources": [
+        "https://shop.hanrousa.com/products/cotton-seamless-fitted-cotton-round-neck-top-white-71630-101",
+        "https://www.hanro.com/en-eu/shirt-kurzarm-black-071630-070019.html",
+        "https://www.herroom.com/hanro-1630-cotton-seamless-short-sleeve-tee.html"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wash or wear report found; brand allows hot machine wash to 60C. Null.",
+       "sources": [
+        "https://shop.hanrousa.com/products/cotton-seamless-fitted-cotton-round-neck-top-white-71630-101"
+       ]
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "HerRoom notes XL was discontinued in 2016 and size XL has side seams (brand). No QC reports. Null.",
+       "sources": [
+        "https://www.herroom.com/hanro-1630-cotton-seamless-short-sleeve-tee.html",
+        "https://www.hanro.com/en-eu/shirt-kurzarm-black-071630-070019.html"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "HerRoom (4 reviews, text did not load)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Fitted with a longer back (S: 22 in front, 25 in back). Size up for D cup and above (HerRoom fitter).",
+      "care": "Machine wash up to 60C, no bleach, no tumble dry, may dry clean (brand).",
+      "weight_or_warmth": "Fine, close-fitting; underwear-adjacent.",
+      "alteration": "Not alterable (seamless, raw-cut hem).",
+      "repair": null,
+      "where_to_try": "Nordstrom carries the line (search results 2026-12-01); Bloomingdale's carries other Hanro tees.",
+      "returns": null,
+      "caveat": "Close, body-skimming fit closer to a fine layering top than a classic tee.",
+      "stretch_or_rigid": "Cotton knit with natural stretch.",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": "Short and long sleeve."
+     },
+     "sources": [
+      "https://shop.hanrousa.com/products/cotton-seamless-fitted-cotton-round-neck-top-white-71630-101",
+      "https://www.hanro.com/en-eu/shirt-kurzarm-black-071630-070019.html",
+      "https://harrods.com/en-gb/p/hanro-cotton-seamless-t-shirt-000000000002912858",
+      "https://www.herroom.com/hanro-1630-cotton-seamless-short-sleeve-tee.html",
+      "https://www.nordstrom.com/sr?keyword=hanro%20cotton%20seamless%20short%20sleeve"
+     ],
+     "piece_quality_1_10": 7.0,
+     "piece_evidenced_weight": 45
+    },
+    {
+     "name": "Cotton Sensation short sleeve T-shirt",
+     "why_core": "Hanro's stretch-cotton daywear tee at Selfridges; the other recurring Hanro tee line.",
+     "price_usd": null,
+     "price_source": "https://www.selfridges.com/US/en/cat/hanro-cotton-sensation-cotton-jersey-t-shirt_R00122976/ (no price shown)",
+     "spec_sheet": {
+      "composition": "92% cotton, 8% elastane",
+      "mill": null,
+      "made_in": null,
+      "construction": "Scoop neck, tonal stitching",
+      "disclosure": 1,
+      "sources": [
+       "https://www.selfridges.com/US/en/cat/hanro-cotton-sensation-cotton-jersey-t-shirt_R00122976/"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "92% cotton, 8% elastane, lightweight and stretchy (Selfridges). Check rubric.md v2 elastane gate.",
+       "sources": [
+        "https://www.selfridges.com/US/en/cat/hanro-cotton-sensation-cotton-jersey-t-shirt_R00122976/"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy: fitted, true to size, S 25 in long, scoop neck (Selfridges). Null.",
+       "sources": [
+        "https://www.selfridges.com/US/en/cat/hanro-cotton-sensation-cotton-jersey-t-shirt_R00122976/"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Tonal stitching; no detail. Null.",
+       "sources": [
+        "https://www.selfridges.com/US/en/cat/hanro-cotton-sensation-cotton-jersey-t-shirt_R00122976/"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "none"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Fitted, true to size (Selfridges).",
+      "care": "Machine wash.",
+      "weight_or_warmth": "Lightweight, stretchy.",
+      "alteration": null,
+      "repair": null,
+      "where_to_try": null,
+      "returns": null,
+      "caveat": "Stretch blend.",
+      "stretch_or_rigid": "Stretch (8% elastane).",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": null
+     },
+     "sources": [
+      "https://www.selfridges.com/US/en/cat/hanro-cotton-sensation-cotton-jersey-t-shirt_R00122976/"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 30
+    }
+   ],
+   "brand_quality_note": "Good fibre and finish (mercerised pima, Portugal, seamless sides) but no owner evidence could be read: Nordstrom product pages rendered blank in the browser and HerRoom's reviews did not load. Not enough evidence to rank.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": null,
+    "insider_score": null,
+    "fullprice_score": 6,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 10,
+    "evidence": {
+     "resale": {
+      "note": "Dropped.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Null.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Null.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Seamless tee at full $110 at Hanro USA and HerRoom; several Hanro tees marked Cyber Deal on Nordstrom search results.",
+      "sources": [
+       "https://shop.hanrousa.com/products/cotton-seamless-fitted-cotton-round-neck-top-white-71630-101",
+       "https://www.herroom.com/hanro-1630-cotton-seamless-short-sleeve-tee.html",
+       "https://www.nordstrom.com/sr?keyword=hanro%20cotton%20seamless%20short%20sleeve"
+      ]
+     },
+     "staying_power": {
+      "note": "Cotton Seamless on sale since at least 2016 (HerRoom notes). Founding year of brand not verified.",
+      "sources": [
+       "https://www.herroom.com/hanro-1630-cotton-seamless-short-sleeve-tee.html"
+      ]
+     },
+     "taste": {
+      "note": "Small logo tab at neck in product photos; discreet.",
+      "sources": [
+       "https://www.nordstrom.com/sr?keyword=hanro%20cotton%20seamless%20short%20sleeve"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "HerRoom rating of 60/100 on 4 reviews hints at mixed owner views that could not be read.",
+   "positive_evidence": "Mercerised pima, made in Portugal, hot-wash-safe.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "computed": {
+    "criteria_mean": {
+     "Fabric": 3.25,
+     "Fit and cut": null,
+     "Construction": 3.5,
+     "Durability": null,
+     "Finishing and consistency": null
+    },
+    "evidenced_weight_pct": 45,
+    "quality_1_10": 6.67,
+    "piece_quality_spread": null,
+    "note": "Same method as tees_and_tops.json. Durability and Finishing scores are shrunk toward an assumed category median of 3.0 with score = 3 + (raw - 3) * n / (n + 20); raw values are in the evidence text. Status needs at least 50% of quality weight evidenced."
+   }
+  },
+  {
+   "brand": "Bottega Veneta",
+   "pieces": [
+    {
+     "name": "Cotton jersey T-shirt (oversized crew, Artigiana embroidery)",
+     "why_core": "The plain women's cotton tee at Mytheresa; BV has no long-running permanent tee, so this is the closest current equivalent.",
+     "price_usd": 750,
+     "price_source": "https://www.mytheresa.com/us/en/women/bottega-veneta-cotton-jersey-t-shirt-white-p01151725",
+     "spec_sheet": {
+      "composition": "100% cotton body; polyester embroidery",
+      "mill": "unknown",
+      "made_in": "Italy",
+      "construction": "Dropped shoulder, oversized; embroidered back-neck logo",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/bottega-veneta-cotton-jersey-t-shirt-white-p01151725"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "100% cotton jersey, non-stretch, made in Italy (Mytheresa). No weight, yarn or opacity data.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/bottega-veneta-cotton-jersey-t-shirt-white-p01151725"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy: oversized, dropped shoulder, below hip, true to size; model 174 cm wears XS. Null.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/bottega-veneta-cotton-jersey-t-shirt-white-p01151725"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Embroidered logo at back neck; no build detail. Null.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/bottega-veneta-cotton-jersey-t-shirt-white-p01151725"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "none found"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Oversized, dropped shoulder, below hip; true to size (Mytheresa).",
+      "care": "Dry clean only (Mytheresa).",
+      "weight_or_warmth": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": "Bottega Veneta Madison Avenue boutique; Bergdorf Goodman carries BV ready-to-wear (tee availability not verified).",
+      "returns": null,
+      "caveat": "Dry clean only and $750, with nothing published about the cloth.",
+      "stretch_or_rigid": "Non-stretch.",
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": null
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/bottega-veneta-cotton-jersey-t-shirt-white-p01151725"
+     ],
+     "piece_quality_1_10": 6.0,
+     "piece_evidenced_weight": 30
+    },
+    {
+     "name": "Intrecciato embroidered cotton-jersey T-shirt",
+     "why_core": "The house-signature tee (Intrecciato panel at back) at Net-a-Porter; the BV tee a buyer would recognise.",
+     "price_usd": 950,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/bottega-veneta/clothing/t-shirts/intrecciato-embroidered-cotton-jersey-t-shirt/46376663163101396",
+     "spec_sheet": {
+      "composition": "Cotton jersey (no percentages)",
+      "mill": null,
+      "made_in": null,
+      "construction": "Intrecciato weave at back",
+      "disclosure": 1,
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/bottega-veneta/clothing/t-shirts/intrecciato-embroidered-cotton-jersey-t-shirt/46376663163101396"
+      ]
+     },
+     "criteria": {
+      "Fabric": {
+       "score": null,
+       "basis": null,
+       "evidence": "Page says cotton jersey but lists no composition or origin. Null.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/bottega-veneta/clothing/t-shirts/intrecciato-embroidered-cotton-jersey-t-shirt/46376663163101396"
+       ]
+      },
+      "Fit and cut": {
+       "score": null,
+       "basis": null,
+       "evidence": "Copy: relaxed. Null.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/bottega-veneta/clothing/t-shirts/intrecciato-embroidered-cotton-jersey-t-shirt/46376663163101396"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Intrecciato weave panel at back; no detail. Null.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/bottega-veneta/clothing/t-shirts/intrecciato-embroidered-cotton-jersey-t-shirt/46376663163101396"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence. Null.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "NAP Details and Care section empty. Null.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/bottega-veneta/clothing/t-shirts/intrecciato-embroidered-cotton-jersey-t-shirt/46376663163101396"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "none found"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "fit_notes": "Relaxed (NAP).",
+      "care": null,
+      "weight_or_warmth": null,
+      "alteration": null,
+      "repair": null,
+      "where_to_try": "BV boutiques.",
+      "returns": null,
+      "caveat": "Signature detail is at the back; front is plain.",
+      "stretch_or_rigid": null,
+      "opacity": null,
+      "shrinkage_after_washing": null,
+      "length_options": null
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/bottega-veneta/clothing/t-shirts/intrecciato-embroidered-cotton-jersey-t-shirt/46376663163101396"
+     ],
+     "piece_quality_1_10": null,
+     "piece_evidenced_weight": 0
+    }
+   ],
+   "brand_quality_note": "Seasonal designer tees at $750 to $950 with almost no published fabric data and dry-clean care. Not enough evidence to rank.",
+   "desirability": {
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_score": null,
+    "demand_score": null,
+    "insider_score": null,
+    "fullprice_score": 9,
+    "staying_power": null,
+    "since_year": null,
+    "taste_score": 8,
+    "evidence": {
+     "resale": {
+      "note": "Dropped.",
+      "sources": []
+     },
+     "demand": {
+      "note": "Brand-wide demand strong but not measured for tees. Null.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Null.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Both tees at full price at Mytheresa and NAP during Cyber Week.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/bottega-veneta-cotton-jersey-t-shirt-white-p01151725",
+       "https://www.net-a-porter.com/en-us/shop/product/bottega-veneta/clothing/t-shirts/intrecciato-embroidered-cotton-jersey-t-shirt/46376663163101396"
+      ]
+     },
+     "staying_power": {
+      "note": "No permanent tee identified.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Small embroidered back-neck logo; Intrecciato panel recognisable to insiders.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/bottega-veneta-cotton-jersey-t-shirt-white-p01151725",
+       "https://www.net-a-porter.com/en-us/shop/product/bottega-veneta/clothing/t-shirts/intrecciato-embroidered-cotton-jersey-t-shirt/46376663163101396"
+      ]
+     }
+    },
+    "confidence": "low"
+   },
+   "red_team": "No fabric disclosure; dry clean only; seasonal styles.",
+   "positive_evidence": "Made in Italy; full-price discipline.",
+   "confidence": "low",
+   "status": "not_enough_evidence",
+   "computed": {
+    "criteria_mean": {
+     "Fabric": 3.0,
+     "Fit and cut": null,
+     "Construction": null,
+     "Durability": null,
+     "Finishing and consistency": null
+    },
+    "evidenced_weight_pct": 30,
+    "quality_1_10": 6.0,
+    "piece_quality_spread": null,
+    "note": "Same method as tees_and_tops.json. Durability and Finishing scores are shrunk toward an assumed category median of 3.0 with score = 3 + (raw - 3) * n / (n + 20); raw values are in the evidence text. Status needs at least 50% of quality weight evidenced."
+   }
+  }
+ ]
+}

@@ -1,0 +1,980 @@
+{
+ "category": "Tees and tops",
+ "checked_date": "2026-11-30",
+ "brands": [
+  {
+   "insufficient_evidence": false,
+   "brand": "Éterne",
+   "line": "Éterne core (Cotton Modal jersey)",
+   "reference_item": "Fitted Crewneck Short Sleeve T-Shirt, Cotton Modal, Ivory",
+   "item_type": "crew tee (slim, fitted)",
+   "price_usd": 105,
+   "price_source": "https://eterne.com/products/fitted-crewneck-short-sleeve-t-shirt-1",
+   "price_note": "Full retail on eterne.com (US), checked 2026-11-30. Same style in Moss and Poppy sits in the archive sale at $28 (compare-at $95), so some colorways are deeply discounted during the Black Friday 70%-off event.",
+   "made_in": "USA",
+   "maker": "unknown",
+   "specs": "50% cotton / 50% modal jersey; made in USA; slim fit; machine wash cold, tumble dry low; cotton type, mill and gsm not disclosed",
+   "spec_sheet": {
+    "composition": "50% cotton, 50% modal",
+    "recycled_share": "none stated",
+    "fiber_detail": "cotton type not stated",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "USA (brand Fabric tab)",
+    "construction": "Fitted crew; brand copy gives no stitching or binding detail. Photo read: narrow rib crew neckband, turned sleeve cuff, turned hem; stitch type not legible.",
+    "disclosure": 2,
+    "sources": [
+     "https://eterne.com/products/fitted-crewneck-short-sleeve-t-shirt-1"
+    ]
+   },
+   "gates_applied": [
+    "Tees: modal over 15% (50%) -> Fabric max 3 (binding at anchor 3)",
+    "Tees: cotton type undisclosed -> max 4 (superseded by modal cap)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Half modal, half cotton of unstated variety: soft drape, but a modal-heavy jersey is the rubric's capped case and nothing supports a long-staple or named-mill score.",
+     "sources": [
+      "https://eterne.com/products/fitted-crewneck-short-sleeve-t-shirt-1"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "proxy",
+     "evidence": "Proxy from brand close-up product photo (ivory, front): neat narrow rib neckband lying flat, turned sleeve cuffs and hem with no visible puckering. Stitch type and density not legible, so standard construction.",
+     "sources": [
+      "https://eterne.com/products/fitted-crewneck-short-sleeve-t-shirt-1"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports found; brand site shows no reviews and the FWRD listing could not be opened. Null.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No review base. Null.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "eterne.com (no on-page reviews)",
+     "FWRD ETEF-WS216 (page blocked to our tools)",
+     "targeted search (no owner reports)"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No review base."
+   },
+   "red_team": "Price of $105 for a 50% modal jersey is driven by brand positioning, not fiber. Made-in-USA is a genuine plus. Site runs a 70%-off Black Friday event and archive colorways at $28 (from $95), which undercuts full-price positioning.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "status": "verified",
+   "notes": "Verified on the narrow rule (materials and a construction proxy evidenced) but Durability and Finishing are null, so confidence is low. Modal-blend tees are typically softer but less abrasion-resistant than all-cotton jersey; no owner data to confirm either way.",
+   "desirability": {
+    "profile": "quiet_luxury_revision (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Labelled best-seller on brand site (tag on the ivory SKU); stocked by FWRD and Moda Operandi; not in Lyst Q3-26 top 20 or brand highlights we fetched.",
+    "demand_sources": [
+     "https://eterne.com/search/suggest.json?q=fitted%20crewneck&resources[type]=product&resources[limit]=10",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Not found on the editorial best-white-tee lists fetched (CNN Underscored).",
+    "icon_sources": [
+     "https://amp.cnn.com/cnn/cnn-underscored/reviews/best-white-t-shirts-for-women"
+    ],
+    "icon_score": 2,
+    "insider_recognition_evidence": "",
+    "insider_score": null,
+    "full_price_discipline_evidence": "Core ivory at full price, but site-wide Black Friday sale up to 70% and older colorways of this exact style at $28.",
+    "full_price_sources": [
+     "https://eterne.com/search/suggest.json?q=fitted%20crewneck&resources[type]=product&resources[limit]=10"
+    ],
+    "full_price_score": 4,
+    "taste_discretion_evidence": "No external logo visible on product photos.",
+    "taste_discretion_score": 10,
+    "score": 6.1,
+    "score_if_resale_floor": 4.2,
+    "hype_profile_score": 3.9,
+    "momentum": 4,
+    "staying_power": 2,
+    "since_year": 2024,
+    "since_year_source": "Shopify product image upload timestamp for the ivory SKU dates to Sept 2024 (weak proxy): https://eterne.com/search/suggest.json?q=fitted%20crewneck&resources[type]=product&resources[limit]=10",
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "No tee resale market; resale left null and score re-weighted. Insider recognition not sourced this pass (null)."
+   }
+  },
+  {
+   "insufficient_evidence": false,
+   "brand": "Skims",
+   "line": "Skims Cotton Jersey",
+   "reference_item": "Cotton Jersey T-Shirt (short sleeve crew), Bone",
+   "item_type": "crew tee (fitted, cropped to natural waist)",
+   "price_usd": 48,
+   "price_source": "https://skims.com/products/cotton-jersey-t-shirt-bone",
+   "price_note": "Full retail $48 on skims.com, shown reduced to $24 during the Black Friday event (checked 2026-11-30).",
+   "made_in": "unknown (\"Imported\")",
+   "maker": "unknown",
+   "specs": "90% cotton / 10% elastane; fitted crew; pickstitch detail at sleeves and hem; machine wash cold, tumble dry low",
+   "spec_sheet": {
+    "composition": "90% cotton, 10% elastane",
+    "recycled_share": "none stated",
+    "fiber_detail": "cotton type not stated",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "unknown (Imported)",
+    "construction": "Fitted crew neck; pickstitch detail along sleeves and hem (brand copy). One editorial review describes it as double-lined; brand page does not say so.",
+    "disclosure": 1,
+    "sources": [
+     "https://skims.com/products/cotton-jersey-t-shirt-bone",
+     "https://refinery29.com/en-us/skims-cotton-jersey-tshirt-review"
+    ]
+   },
+   "gates_applied": [
+    "Tees: cotton type undisclosed -> Fabric max 4 (non-binding)",
+    "Elastane 10% is not a gated fiber for tees (gate covers synthetic or modal over 15%)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Cotton with 10% elastane in a body-hugging jersey. Testers call it soft; CNN testers found the white sheer enough to show a bra, while Refinery29 editors called the thickness good. Decent, not premium.",
+     "sources": [
+      "https://skims.com/products/cotton-jersey-t-shirt-bone",
+      "https://amp.cnn.com/cnn/cnn-underscored/reviews/best-white-t-shirts-for-women",
+      "https://refinery29.com/en-us/skims-cotton-jersey-tshirt-review"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Brand specifies pickstitch detailing at sleeves and hem and a fitted crew; no binding, taping or stitch-density detail. Standard construction.",
+     "sources": [
+      "https://skims.com/products/cotton-jersey-t-shirt-bone"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Only short-term tester notes (CNN: held up through several washes and dries). No 6+ month owner reports found. Null under Step 4.",
+     "sources": [
+      "https://amp.cnn.com/cnn/cnn-underscored/reviews/best-white-t-shirts-for-women"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No QC or defect reports either way in the small sample. Null.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "https://amp.cnn.com/cnn/cnn-underscored/reviews/best-white-t-shirts-for-women",
+     "https://refinery29.com/en-us/skims-cotton-jersey-tshirt-review"
+    ],
+    "n": 6,
+    "defect_mentions": {
+     "sheer/see-through": 1,
+     "sleeves pull": 1
+    },
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "Editorial tester panels only (counted as about 6 tester opinions); brand reviews not served to our tools. Anecdotal."
+   },
+   "red_team": "Price is moderate but the core value proposition is fit and stretch, not fiber. Sheerness flagged by one test panel. Deep and frequent promotional pricing (50% off at check).",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "status": "verified",
+   "notes": "Stretch-led fit tee. Verified on materials plus brand construction spec only; durability unknown.",
+   "desirability": {
+    "profile": "quiet_luxury_revision (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Skims appears in the Lyst Q3-26 brand highlights (+1) though not in the top 20; strong mass demand, item-level evidence limited.",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 7,
+    "icon_evidence": "Included in CNN Underscored best white tees for women test and a dedicated Refinery29 review.",
+    "icon_sources": [
+     "https://amp.cnn.com/cnn/cnn-underscored/reviews/best-white-t-shirts-for-women",
+     "https://refinery29.com/en-us/skims-cotton-jersey-tshirt-review"
+    ],
+    "icon_score": 4,
+    "insider_recognition_evidence": "",
+    "insider_score": null,
+    "full_price_discipline_evidence": "Reference item at 50% off on brand site at check.",
+    "full_price_sources": [
+     "https://skims.com/products/cotton-jersey-t-shirt-bone"
+    ],
+    "full_price_score": 2,
+    "taste_discretion_evidence": "Plain fitted tee; no external logo noted in brand copy or reviews (not photo-verified).",
+    "taste_discretion_score": 9,
+    "score": 6.2,
+    "score_if_resale_floor": 4.3,
+    "hype_profile_score": 5.9,
+    "momentum": 7,
+    "staying_power": 3,
+    "since_year": null,
+    "since_year_source": "unknown",
+    "trend_volatility": true,
+    "confidence": "low",
+    "notes": "No resale data; insider recognition not sourced (null)."
+   }
+  },
+  {
+   "insufficient_evidence": false,
+   "brand": "Jil Sander+",
+   "line": "Jil Sander (+ basics; the US site now lists the pack under Jil Sander Women, Tops and T-shirts)",
+   "reference_item": "3-Pack Short-Sleeved T-Shirt Set, white (J02GC0161J45048100), women's",
+   "item_type": "crew tee (sold only as a 3-pack)",
+   "price_usd": 163.33,
+   "price_source": "https://www.jilsander.com/en-us/3-pack-short-sleeved-t-shirt-set/J02GC0161J45048100.html",
+   "price_note": "Pack of three at $490 full retail on jilsander.com US (checked 2026-11-30); price per tee = $490 / 3 = $163.33. Not sold singly.",
+   "made_in": "Portugal",
+   "maker": "unknown",
+   "specs": "100% cotton; relaxed fit, slightly dropped shoulder; crew neck; embroidered Jil Sander monogram; hand wash; organic claim not on the US women's page (Mr Porter titles the men's set organic cotton jersey)",
+   "spec_sheet": {
+    "composition": "100% cotton",
+    "recycled_share": "none stated",
+    "fiber_detail": "cotton type not stated on US women's page; organic per Mr Porter title for the men's equivalent (flag)",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "Portugal (brand page)",
+    "construction": "Crew neck, relaxed body with slightly dropped shoulder; embroidered monogram. Photo read: narrow rib neckband, opaque dense-looking jersey; stitch type not legible.",
+    "disclosure": 2,
+    "sources": [
+     "https://www.jilsander.com/en-us/3-pack-short-sleeved-t-shirt-set/J02GC0161J45048100.html",
+     "https://www.mrporter.com/en-ro/mens/product/jil-sander/clothing/plain-t-shirts/set-of-three-organic-cotton-jersey-t-shirt/1647597295413316"
+    ]
+   },
+   "gates_applied": [
+    "Tees: cotton type undisclosed -> Fabric max 4 (non-binding at 3.5)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3.5,
+     "basis": "proxy",
+     "evidence": "All-cotton jersey, Portuguese made; brand close-up photos show an opaque, substantial-looking white with clean drape (proxy). No variety, mill or gsm disclosed, so it cannot reach 4+.",
+     "sources": [
+      "https://www.jilsander.com/en-us/3-pack-short-sleeved-t-shirt-set/J02GC0161J45048100.html"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "proxy",
+     "evidence": "Proxy from brand product photos: narrow rib collar sits flat and symmetric, shoulder seam dropped cleanly; stitch detail not legible. Standard construction on the evidence.",
+     "sources": [
+      "https://www.jilsander.com/en-us/3-pack-short-sleeved-t-shirt-set/J02GC0161J45048100.html"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner wear reports located (search returned only retailer listings). Null.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No review base. Null.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "jilsander.com (no reviews)",
+     "Mr Porter, Mytheresa, Selfridges listings (no review text served)",
+     "targeted search"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No review base."
+   },
+   "red_team": "Per-tee price ($163) is luxury-level with no disclosed cotton grade or mill. Care label says hand wash. Mr Porter has the men's organic set at 50% off (sold out); brand site has 30-40% markdowns on other categories now, though the tee pack is full price.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "status": "verified",
+   "notes": "Line naming: the brief calls it Jil Sander+; the US site no longer brands the pack as \"+\", flag. Reference changed from \"organic cotton 3-pack\" wording because the US women's page does not claim organic.",
+   "desirability": {
+    "profile": "quiet_luxury_revision (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Not in Lyst Q3-26 top 20 or highlights we fetched; pack is stocked widely (Mr Porter, Mytheresa, Selfridges, End).",
+    "demand_sources": [
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+     "https://www.mrporter.com/en-ro/mens/product/jil-sander/clothing/plain-t-shirts/set-of-three-organic-cotton-jersey-t-shirt/1647597295413316"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Not found on fetched best-tee editorial lists; the pack is a recurring retailer staple (listing evidence only).",
+    "icon_sources": [
+     "https://www.mrporter.com/en-ro/mens/product/jil-sander/clothing/plain-t-shirts/set-of-three-organic-cotton-jersey-t-shirt/1647597295413316"
+    ],
+    "icon_score": 3,
+    "insider_recognition_evidence": "",
+    "insider_score": null,
+    "full_price_discipline_evidence": "Pack at full price on brand site at check; men's set marked 50% at Mr Porter; brand runs seasonal sales (30-40% on other items now).",
+    "full_price_sources": [
+     "https://www.jilsander.com/en-us/3-pack-short-sleeved-t-shirt-set/J02GC0161J45048100.html",
+     "https://www.jilsander.com/en-us/search?q=pack",
+     "https://www.mrporter.com/en-ro/mens/product/jil-sander/clothing/plain-t-shirts/set-of-three-organic-cotton-jersey-t-shirt/1647597295413316"
+    ],
+    "full_price_score": 5,
+    "taste_discretion_evidence": "Small embroidered Jil Sander monogram per brand copy (small discreet mark).",
+    "taste_discretion_score": 6,
+    "score": 4.8,
+    "score_if_resale_floor": 3.5,
+    "hype_profile_score": 3.6,
+    "momentum": 4,
+    "staying_power": 5,
+    "since_year": null,
+    "since_year_source": "unknown",
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "Insider recognition not sourced this pass (null). No resale data."
+   }
+  },
+  {
+   "insufficient_evidence": false,
+   "brand": "Madewell",
+   "line": "Madewell core tees",
+   "reference_item": "Northside Vintage Tee (J8526)",
+   "item_type": "crew tee (slightly shrunken vintage fit)",
+   "price_usd": 28,
+   "price_source": "https://www.madewell.com/p/J8526",
+   "price_note": "Full retail $28 on madewell.com, shown at $19.50 (30% off) at check, 2026-11-30.",
+   "made_in": "unknown (\"Imported\", Fair Trade Certified factory)",
+   "maker": "unknown",
+   "specs": "100% cotton (heather grey is cotton/poly); slim classic cut; machine wash",
+   "spec_sheet": {
+    "composition": "100% cotton (solid colors); light heather grey cotton/polyester",
+    "recycled_share": "none stated",
+    "fiber_detail": "cotton type not stated",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "unknown (Imported; Fair Trade Certified factory)",
+    "construction": "Crewneck, slim classic cut; no stitch or binding detail published",
+    "disclosure": 1,
+    "sources": [
+     "https://www.madewell.com/p/J8526"
+    ]
+   },
+   "gates_applied": [
+    "Tees: cotton type undisclosed -> Fabric max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Plain cotton of unstated type; owners repeatedly describe it as light and thin but not see-through. Decent cotton, nothing premium.",
+     "sources": [
+      "https://www.madewell.com/p/J8526",
+      "https://www.zappos.com/product/review/9425726",
+      "https://www.zappos.com/product/review/9425726/page/2"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "No construction spec or close-up read; one owner notes the rolled sleeve cuffs stay put, which is not enough to score. Null.",
+     "sources": [
+      "https://www.zappos.com/product/review/9425726"
+     ]
+    },
+    "Durability": {
+     "score": 3.5,
+     "basis": "owner_report",
+     "evidence": "Review mining (Zappos pages 1-2, n=50): 2 shrinkage complaints vs 3 explicit no-shrink reports; 0 holes, 0 twist, 0 pilling, 0 collar stretch; 2 note colors not fading; 1 owner still wears tees bought 2-3 years earlier.",
+     "sources": [
+      "https://www.zappos.com/product/review/9425726",
+      "https://www.zappos.com/product/review/9425726/page/2"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Sizing inconsistency is the main complaint: 3 of 50 report different fits across colors or reorders; 1 thin-fabric complaint.",
+     "sources": [
+      "https://www.zappos.com/product/review/9425726",
+      "https://www.zappos.com/product/review/9425726/page/2"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "https://www.zappos.com/product/review/9425726",
+     "https://www.zappos.com/product/review/9425726/page/2"
+    ],
+    "n": 50,
+    "defect_mentions": {
+     "shrinkage": 2,
+     "sizing inconsistent across colors/orders": 3,
+     "thin fabric": 1
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "50 of 66 Zappos reviews read. Most reviews are short-term."
+   },
+   "red_team": "Always-on promotions (30% off at check). Heather grey switches to a poly blend. No decline reports found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "status": "provisional",
+   "notes": "Provisional: Construction not evidenced.",
+   "desirability": {
+    "profile": "quiet_luxury_revision (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Steady mass-market staple (66 Zappos reviews from 2020-2026, multiple repeat buyers); not on Lyst lists.",
+    "demand_sources": [
+     "https://www.zappos.com/product/review/9425726",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 5,
+    "icon_evidence": "Not on fetched editorial lists.",
+    "icon_sources": [
+     "https://amp.cnn.com/cnn/cnn-underscored/reviews/best-white-t-shirts-for-women"
+    ],
+    "icon_score": 2,
+    "insider_recognition_evidence": "",
+    "insider_score": null,
+    "full_price_discipline_evidence": "30% off at check; owners mention buying on sale.",
+    "full_price_sources": [
+     "https://www.madewell.com/p/J8526",
+     "https://www.zappos.com/product/review/9425726/page/2"
+    ],
+    "full_price_score": 2,
+    "taste_discretion_evidence": "Plain tee, no external logo.",
+    "taste_discretion_score": 10,
+    "score": 5.5,
+    "score_if_resale_floor": 4.0,
+    "hype_profile_score": 3.9,
+    "momentum": 4,
+    "staying_power": 5,
+    "since_year": 2020,
+    "since_year_source": "earliest Zappos review dated 2020: https://www.zappos.com/product/review/9425726",
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "Insider recognition not sourced (null). No resale data."
+   }
+  },
+  {
+   "insufficient_evidence": false,
+   "brand": "Petit Bateau",
+   "line": "Petit Bateau women's L'Iconique",
+   "reference_item": "Women's Iconic Crew Neck T-Shirt (short sleeve)",
+   "item_type": "crew tee (fitted, 1x1 rib)",
+   "price_usd": 50.89,
+   "price_source": "https://www.laredoute.co.uk/ppdp/prod-350345403.aspx",
+   "price_note": "US brand site (petit-bateau.us) unreachable from our tools (robots and tunnel errors). Price converted from La Redoute UK full price GBP 39.00 at the ECB 2026-11-30 rate 1 GBP = 1.3048 USD = $50.89. Flag: not a US retail price.",
+   "made_in": "unknown",
+   "maker": "unknown",
+   "specs": "100% organic-farming cotton; OEKO-TEX Standard 100; 1x1 rib (per long-sleeve sibling); fitted; logo print on hem (sibling)",
+   "spec_sheet": {
+    "composition": "100% cotton (organic farming)",
+    "recycled_share": "none stated",
+    "fiber_detail": "organic cotton; staple/variety not stated",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "unknown",
+    "construction": "Crew neck, 1x1 rib jersey, fitted; logo print on hem (from long-sleeve sibling listing). No seam or binding detail.",
+    "disclosure": 1,
+    "sources": [
+     "https://www.laredoute.co.uk/ppdp/prod-350345403.aspx",
+     "https://www.laredoute.co.uk/ppdp/prod-350345667.aspx"
+    ]
+   },
+   "gates_applied": [
+    "Tees: cotton type undisclosed (organic only) -> Fabric max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Organic cotton 1x1 rib, OEKO-TEX certified; owners call it soft and well made, but no variety or weight disclosed.",
+     "sources": [
+      "https://www.laredoute.co.uk/ppdp/prod-350345403.aspx",
+      "https://www.laredoute.co.uk/ppdp/prod-350345667.aspx"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "No construction spec or usable close-up. Null.",
+     "sources": []
+    },
+    "Durability": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "Small visible sample: two owners say it keeps its shape through frequent machine washing; one owns six and wears them often. No defect reports.",
+     "sources": [
+      "https://www.laredoute.co.uk/ppdp/prod-350345403.aspx",
+      "https://www.laredoute.co.uk/ppdp/prod-350345667.aspx"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3.5,
+     "basis": "anecdotal",
+     "evidence": "One reviewer found the grey fabric poorer than the navy (color-to-color inconsistency); one notes medium and large fit almost the same.",
+     "sources": [
+      "https://www.laredoute.co.uk/ppdp/prod-350345403.aspx",
+      "https://www.laredoute.co.uk/ppdp/prod-350345667.aspx"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "https://www.laredoute.co.uk/ppdp/prod-350345403.aspx",
+     "https://www.laredoute.co.uk/ppdp/prod-350345667.aspx"
+    ],
+    "n": 9,
+    "defect_mentions": {
+     "fabric varies by color": 1,
+     "size grading narrow": 1
+    },
+    "long_term_positive": 1,
+    "long_term_negative": 0,
+    "notes": "Only 9 of about 87 La Redoute reviews visible (4.4 and 4.8 averages); includes long-sleeve sibling (flagged). Anecdotal."
+   },
+   "red_team": "US price not verifiable. La Redoute shows 10-15% markdowns. No decline reports found.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "status": "provisional",
+   "notes": "Provisional: Construction null. Evidence partly from the long-sleeve sibling (flagged).",
+   "desirability": {
+    "profile": "quiet_luxury_revision (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Steady heritage basics demand (87 La Redoute reviews across two listings); not on Lyst lists.",
+    "demand_sources": [
+     "https://www.laredoute.co.uk/ppdp/prod-350345403.aspx",
+     "https://www.laredoute.co.uk/ppdp/prod-350345667.aspx",
+     "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+    ],
+    "demand_score": 4,
+    "icon_evidence": "Not on fetched editorial best-tee lists.",
+    "icon_sources": [
+     "https://amp.cnn.com/cnn/cnn-underscored/reviews/best-white-t-shirts-for-women"
+    ],
+    "icon_score": 2,
+    "insider_recognition_evidence": "",
+    "insider_score": null,
+    "full_price_discipline_evidence": "10-15% off at La Redoute UK at check.",
+    "full_price_sources": [
+     "https://www.laredoute.co.uk/ppdp/prod-350345403.aspx",
+     "https://www.laredoute.co.uk/ppdp/prod-350345667.aspx"
+    ],
+    "full_price_score": 4,
+    "taste_discretion_evidence": "Small logo print at the hem (sibling listing).",
+    "taste_discretion_score": 6,
+    "score": 4.5,
+    "score_if_resale_floor": 3.4,
+    "hype_profile_score": 3.3,
+    "momentum": 3,
+    "staying_power": 6,
+    "since_year": null,
+    "since_year_source": "brand heritage only; item start year not found",
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "Insider recognition not sourced (null). No resale data."
+   }
+  },
+  {
+   "insufficient_evidence": true,
+   "brand": "Kule",
+   "line": "Kule (brand closing)",
+   "reference_item": "The Modern Tee",
+   "item_type": "crew tee (fitted, cropped 22.5 in at XS)",
+   "price_usd": 95,
+   "price_source": "https://www.thecoolhour.com/products/kule-the-modern-tee-black/",
+   "price_note": "Kule's own site now shows only a founder letter announcing the brand's final chapter; no products are sold there (checked 2026-11-30). $95 is the last retailer full price found (The Cool Hour); Garmentory lists it on sale. Not a brand US price.",
+   "made_in": "Portugal (retailer)",
+   "maker": "unknown",
+   "specs": "100% cotton lightweight stretch jersey (retailer); Portuguese cotton (brand page cached copy)",
+   "spec_sheet": {
+    "composition": "100% cotton (retailer)",
+    "recycled_share": "none stated",
+    "fiber_detail": "brand copy cites Portuguese cotton, soft and light; variety not stated",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "Portugal (retailer)",
+    "construction": "unknown",
+    "disclosure": 2,
+    "sources": [
+     "https://www.thecoolhour.com/products/kule-the-modern-tee-black/",
+     "https://kule.com/products/the-modern-navy",
+     "https://www.kule.com/"
+    ]
+   },
+   "gates_applied": [
+    "Tees: cotton type undisclosed -> Fabric max 4 (non-binding)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Light all-cotton jersey, Portuguese; nothing beyond decent cotton documented.",
+     "sources": [
+      "https://www.thecoolhour.com/products/kule-the-modern-tee-black/",
+      "https://kule.com/products/the-modern-navy"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "No spec or close-up available; brand store is closed. Null.",
+     "sources": []
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "No owner reports found. Null.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No reviews. Null.",
+     "sources": []
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "kule.com (closed)",
+     "The Cool Hour",
+     "Garmentory"
+    ],
+    "n": 0,
+    "defect_mentions": {},
+    "long_term_positive": 0,
+    "long_term_negative": 0,
+    "notes": "No review base."
+   },
+   "red_team": "Brand is winding down (founder letter on kule.com); no current core line to score and no ongoing US retail.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "low",
+   "status": "insufficient_evidence",
+   "notes": "Excluded: brand no longer sells a core line (site shows a closing letter). Recommend dropping Kule from the matrix.",
+   "desirability": {
+    "profile": "quiet_luxury_revision (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Brand closing; product only at third-party retailers, some on sale.",
+    "demand_sources": [
+     "https://www.kule.com/",
+     "https://www.garmentory.com/sale/kule/tops-tees-short-sleeve/3255562-kule-the-modern-tee-cream-slash-navy"
+    ],
+    "demand_score": 1,
+    "icon_evidence": "Brand page says the Modern tee was featured in Vogue (brand claim).",
+    "icon_sources": [
+     "https://kule.com/products/the-modern-navy"
+    ],
+    "icon_score": 3,
+    "insider_recognition_evidence": "",
+    "insider_score": null,
+    "full_price_discipline_evidence": "Garmentory sale listing; no brand store.",
+    "full_price_sources": [
+     "https://www.garmentory.com/sale/kule/tops-tees-short-sleeve/3255562-kule-the-modern-tee-cream-slash-navy"
+    ],
+    "full_price_score": 2,
+    "taste_discretion_evidence": "Plain tee, no external logo.",
+    "taste_discretion_score": 10,
+    "score": 3.7,
+    "score_if_resale_floor": 3.0,
+    "hype_profile_score": 1.7,
+    "momentum": 1,
+    "staying_power": 3,
+    "since_year": null,
+    "since_year_source": "unknown",
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "Brand closing; desirability for reference only."
+   }
+  },
+  {
+   "insufficient_evidence": false,
+   "brand": "Gap",
+   "line": "Gap women's core tees",
+   "reference_item": "Modern Crewneck T-Shirt (#540635)",
+   "item_type": "crew tee (stretch-to-fit, slim)",
+   "price_usd": 29.95,
+   "price_source": "https://www.gap.com/browse/product.do?pid=540635002",
+   "price_note": "Full retail $29.95 on gap.com (checked 2026-11-30) with 50% off at checkout during Cyber Monday.",
+   "made_in": "unknown (\"Imported\")",
+   "maker": "unknown",
+   "specs": "58% cotton / 38% modal / 4% elastane; slim stretch fit; machine wash; printed neck label",
+   "spec_sheet": {
+    "composition": "58% cotton, 38% modal, 4% elastane",
+    "recycled_share": "none stated",
+    "fiber_detail": "cotton type not stated",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "unknown (Imported)",
+    "construction": "Photo read (flat lay): self-fabric neckband with visible topstitch, coverstitched sleeve and body hems, printed (tagless) neck label.",
+    "disclosure": 1,
+    "sources": [
+     "https://www.gap.com/browse/product.do?pid=540635002"
+    ]
+   },
+   "gates_applied": [
+    "Tees: modal over 15% (38%) -> Fabric max 3 (binding: anchor would be 3; scored 2.5 on decline reports)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 2.5,
+     "basis": "spec",
+     "evidence": "Cotton-modal-elastane blend (38% modal) gated at 3; scored 2.5 because 3 long-time buyers in the sample report the current fabric is thinner than earlier versions.",
+     "sources": [
+      "https://www.gap.com/browse/product.do?pid=540635002"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "proxy",
+     "evidence": "Proxy from brand flat-lay photo: bound self-fabric neck with topstitch, coverstitched hems, tagless print label. Standard mass construction.",
+     "sources": [
+      "https://www.gap.com/browse/product.do?pid=540635002"
+     ]
+    },
+    "Durability": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Review mining (gap.com, n=20: 10 most recent + 10 lowest rated of 1,723): 1 collar stretched after first wash; 3 report thinner fabric than older buys; 2 long-time owners (one buying for 10-20 years) praise older versions; recent buyers say it washes and dries well. Overall 4.67 from 2,084 ratings, only 95 one- or two-star.",
+     "sources": [
+      "https://www.gap.com/browse/product.do?pid=540635002"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Sample shows sizing variance between colors (1), a QC stain on arrival (1) and fabric changes over time (3). Sleeve-length change drew 4 complaints (design, not QC).",
+     "sources": [
+      "https://www.gap.com/browse/product.do?pid=540635002"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "https://www.gap.com/browse/product.do?pid=540635002"
+    ],
+    "n": 20,
+    "defect_mentions": {
+     "collar stretched after wash": 1,
+     "fabric thinner than before": 3,
+     "sizing varies by color": 1,
+     "QC stain": 1
+    },
+    "long_term_positive": 2,
+    "long_term_negative": 0,
+    "notes": "Lowest-rated sort over-samples negatives by design; recent sort mostly positive. Single source (brand-moderated) so basis is owner_report from one site."
+   },
+   "red_team": "Quality-decline signal: several long-time buyers say the fabric got thinner in 2024-2025. Permanently promotional pricing.",
+   "resale_retention_pct": null,
+   "resale_source": null,
+   "confidence": "medium",
+   "status": "verified",
+   "notes": "Brand calls it its signature bestseller.",
+   "desirability": {
+    "profile": "quiet_luxury_revision (Step 8b REVISION weights: resale 25, demand 25, insider 20, full-price 15, taste 15)",
+    "resale_pct": null,
+    "resale_source": null,
+    "resale_level": null,
+    "resale_score": null,
+    "demand_evidence": "Brand-described signature bestseller; 2,084 ratings; reviewers ask for restocks.",
+    "demand_sources": [
+     "https://www.gap.com/browse/product.do?pid=540635002"
+    ],
+    "demand_score": 6,
+    "icon_evidence": "Not on fetched editorial lists.",
+    "icon_sources": [
+     "https://amp.cnn.com/cnn/cnn-underscored/reviews/best-white-t-shirts-for-women"
+    ],
+    "icon_score": 2,
+    "insider_recognition_evidence": "",
+    "insider_score": null,
+    "full_price_discipline_evidence": "50% off at checkout at check; site-wide promotions are routine.",
+    "full_price_sources": [
+     "https://www.gap.com/browse/product.do?pid=540635002"
+    ],
+    "full_price_score": 1,
+    "taste_discretion_evidence": "No external logo; printed label inside only.",
+    "taste_discretion_score": 10,
+    "score": 5.7,
+    "score_if_resale_floor": 4.0,
+    "hype_profile_score": 4.5,
+    "momentum": 4,
+    "staying_power": 7,
+    "since_year": null,
+    "since_year_source": "owner reports buying the Modern T for 10-20 years: https://www.gap.com/browse/product.do?pid=540635002",
+    "trend_volatility": false,
+    "confidence": "low",
+    "notes": "Insider recognition not sourced (null). No resale data."
+   }
+  }
+ ],
+ "topups": [
+  {
+   "brand": "Toteme",
+   "old_reference_item": "Curved Seam organic cotton T-shirt",
+   "reference_item": "Classic tee white (Garderob permanent line, style 252-WRT0529-FB0419)",
+   "price_usd": 230,
+   "price_source": "https://toteme.com/en-us/products/classic-tee-white",
+   "price_note": "Full retail on toteme.com US, checked 2026-11-30; Garderob is the brand's permanent collection.",
+   "spec_sheet": {
+    "composition": "67% Lenzing lyocell, 33% organic OCS cotton",
+    "recycled_share": "none stated",
+    "fiber_detail": "OCS cotton certified by Control Union (licence 1154443); Lenzing-branded lyocell",
+    "mill": "unknown (fiber supplier Lenzing named; garment maker Texmade-Têxteis, Lda)",
+    "weight_spec": "unknown (brand calls it light, washed jersey)",
+    "made_in": "Portugal",
+    "construction": "Relaxed fit, dropped shoulders; no stitching detail",
+    "disclosure": 3,
+    "sources": [
+     "https://toteme.com/en-us/products/classic-tee-white"
+    ]
+   },
+   "gates_applied": [
+    "Tees: modal over 15% gate applied by analogy to lyocell (67%), both regenerated cellulose -> Fabric max 3. Flag: rubric names modal, not lyocell."
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 3,
+     "basis": "spec",
+     "evidence": "Majority Lenzing lyocell with organic cotton: soft, drapey, light washed jersey. It is a cellulosic-led blend, not long-staple cotton, so gated at 3. The old Curved Seam score (3) rested on organic cotton; same number, different reason.",
+     "sources": [
+      "https://toteme.com/en-us/products/classic-tee-white"
+     ]
+    },
+    "Construction": {
+     "score": null,
+     "basis": null,
+     "evidence": "New reference has no stitching or binding spec; product photos show a narrow self-fabric crew but stitch detail is not legible. Curved Seam construction evidence does not transfer. Null.",
+     "sources": [
+      "https://toteme.com/en-us/products/classic-tee-white"
+     ]
+    },
+    "Durability": {
+     "score": null,
+     "basis": null,
+     "evidence": "Prior evidence was a general owner comment about Toteme tees, not this item. No Classic tee wear reports found. Null.",
+     "sources": []
+    },
+    "Finishing and consistency": {
+     "score": null,
+     "basis": null,
+     "evidence": "No reviews on brand page. Null.",
+     "sources": []
+    }
+   },
+   "status_after_topup": "insufficient_evidence",
+   "confidence": "low",
+   "notes": "Big finding: the permanent Toteme tee is two-thirds lyocell at $230, and pricier than the discontinued Curved Seam. Status drops from verified to insufficient_evidence because the old construction and wear evidence belonged to a different garment."
+  },
+  {
+   "brand": "Uniqlo",
+   "old_reference_item": "Women's Supima Cotton Crew Neck T-Shirt (E468503), clearance",
+   "reference_item": "SUPIMA Cotton T-Shirt (E455365-000), unisex in-line crew",
+   "price_usd": 24.9,
+   "price_source": "https://www.uniqlo.com/us/api/commerce/v5/en/products/E455365-000/price-groups/00/details",
+   "price_note": "Base $24.90, no promo, on uniqlo.com US API (checked 2026-11-30). It is the only Supima crew returned by the US catalog search; it is unisex with men's sizing (flag: no women-cut Supima crew is currently in line).",
+   "spec_sheet": {
+    "composition": "100% Supima cotton",
+    "recycled_share": "none stated",
+    "fiber_detail": "Supima (US ELS cotton)",
+    "mill": "unknown",
+    "weight_spec": "unknown",
+    "made_in": "Cambodia and Vietnam",
+    "construction": "Regular fit, snug neckline (brand copy)",
+    "disclosure": 2,
+    "sources": [
+     "https://www.uniqlo.com/us/api/commerce/v5/en/products/E455365-000/price-groups/00/details",
+     "https://www.uniqlo.com/us/api/commerce/v5/en/products?q=supima%20cotton%20t-shirt&limit=40"
+    ]
+   },
+   "gates_applied": [
+    "none (cotton type disclosed)"
+   ],
+   "criteria": {
+    "Fabric": {
+     "score": 4,
+     "basis": "spec",
+     "evidence": "Supima ELS cotton disclosed; mill and weight not. Unchanged at 4.",
+     "sources": [
+      "https://www.uniqlo.com/us/api/commerce/v5/en/products/E455365-000/price-groups/00/details"
+     ]
+    },
+    "Construction": {
+     "score": 3,
+     "basis": "owner_report",
+     "evidence": "Unchanged at 3: brand describes a snug neckline; one reviewer likes the thin neckband; no seam or collar failures in 50 reviews read. Nothing above standard documented.",
+     "sources": [
+      "https://www.uniqlo.com/us/api/commerce/v5/en/products/E455365-000/reviews?limit=25&offset=0"
+     ]
+    },
+    "Durability": {
+     "score": 4,
+     "basis": "owner_report",
+     "evidence": "Review mining (n=50 of 1,391; 4.7 average): 0 holes, 0 twist, 0 pilling, 0 collar stretch; 2 explicit no-shrink, 2 no-fade; long-term: 1 owner at 8 months and 1 at 3-4 years positive, 1 owner since 2016 says the material used to be better. Score 4 kept.",
+     "sources": [
+      "https://www.uniqlo.com/us/api/commerce/v5/en/products/E455365-000/reviews?limit=25&offset=0",
+      "https://www.uniqlo.com/us/api/commerce/v5/en/products/E455365-000/reviews?limit=25&offset=25"
+     ]
+    },
+    "Finishing and consistency": {
+     "score": 4,
+     "basis": "owner_report",
+     "evidence": "No QC defects in the 50-review sample (was 3.5 on the old item for thinness and see-through complaints). Caveat: 43 of 50 reviewers are men, so women's fit feedback is thin.",
+     "sources": [
+      "https://www.uniqlo.com/us/api/commerce/v5/en/products/E455365-000/reviews?limit=25&offset=0",
+      "https://www.uniqlo.com/us/api/commerce/v5/en/products/E455365-000/reviews?limit=25&offset=25"
+     ]
+    }
+   },
+   "review_sample": {
+    "sources": [
+     "uniqlo.com US reviews API, offsets 0 and 25"
+    ],
+    "n": 50,
+    "defect_mentions": {
+     "material worse than before (long-term owner)": 1
+    },
+    "long_term_positive": 2,
+    "long_term_negative": 1,
+    "notes": "Reviewer mix 43 male, 5 female, 2 undisclosed."
+   },
+   "status_after_topup": "verified",
+   "confidence": "medium",
+   "notes": "Reference now a live in-line item at a verifiable full price. Unisex sizing is a fit caveat for a women's matrix."
+  }
+ ]
+}

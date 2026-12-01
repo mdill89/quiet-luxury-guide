@@ -1,0 +1,245 @@
+{
+ "category": "coats",
+ "checked_date": "2026-12-01",
+ "brands": [
+  {
+   "brand": "Hermès",
+   "pieces": [
+    {
+     "name": "Coat in double-sided baby cashmere (H6E0104DB, carried over from H4H0104DB)",
+     "why_core": "The plain double-faced baby-cashmere coat is the archetypal Hermès coat; the same style number (0104DB) appears under a Fall-Winter 2024 code and a Spring-Summer 2026 code on hermes.com, so it has been carried over at least four seasons, unusual for Hermès ready-to-wear.",
+     "price_usd": null,
+     "price_source": "hermes.com product pages returned an access error to fetches on 2026-12-01 (not bypassed); Hermès ready-to-wear is sold only in Hermès stores and on hermes.com, so no US retailer lists it. No current US price found in press or resale. For scale only: resale sellers cite retail of $8,500 and $8,635 for older Hermès cashmere coats (eBay titles, unverified, different styles).",
+     "spec_sheet": {
+      "composition": "100% cashmere, double-sided baby cashmere (hermes.com product title)",
+      "cloth_weight": "not found",
+      "mill": "not named",
+      "lining": "none expected for double-faced cloth (not confirmed)",
+      "interlining": "not found",
+      "construction": "double-faced cloth; seams and edge finish not documented",
+      "made_in": "not found (resale listings of Hermès cashmere coats show France)",
+      "disclosure": 1,
+      "sources": [
+       "https://www.hermes.com/us/en/product/cashmere-coat-H6E0104DB5H/",
+       "https://www.hermes.com/us/en/product/cashmere-coat-H4H0104DBMV40/"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec (brand title only)",
+       "evidence": "100% double-faced baby cashmere per hermes.com product title. Grade, weight and mill not published. Two PurseForum posters report Hermès cashmere coats pilling heavily (one within three months) and a third says they do not wear well, but none names this style, so the reports are kept in the note and caveat, not scored here.",
+       "sources": [
+        "https://www.hermes.com/us/en/product/cashmere-coat-H6E0104DB5H/",
+        "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-463",
+        "https://forum.purseblog.com/threads/do-you-feel-that-the-disparity-in-quality-is-not-noticeable.1069309"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "REQUIRED criterion, no evidence: product page and images could not be read; no editor try-on, retailer fit data or owner fit report for this style found.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No construction detail available; product page blocked.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner report tied to this style. Brand-level cashmere-coat pilling reports (n=3) noted in the caveat.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "PurseForum unpopular-opinion thread p.463",
+       "PurseForum quality-disparity thread"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Brand-level only (not this style): 3 posters say Hermès cashmere coats pilled or wore badly; 0 positive long-term coat reports found. A dedicated PurseForum thread on Hermès cashmere-coat wear and tear exists but could not be read (site error)."
+     },
+     "guidance": {
+      "fit_notes": "No piece-specific fit data. Brand-level owner reports (PurseForum, n about 4): Hermès ready-to-wear sizing is inconsistent between seasons (one owner wears a 36 in one leather coat and a 42 in another); one owner found a piece about two sizes large; one sized down one on a coat. Try on in a boutique.",
+      "care": null,
+      "weight_or_warmth": "Double-faced cashmere: warm for its weight, usually unlined (not confirmed for this style).",
+      "lining": "Double-faced, likely unlined (not confirmed).",
+      "alteration": "Brand-level owner reports (PurseForum, about 4 posters): Hermès charges for alterations, results are inconsistent, and some designs cannot be shortened; one paid about EUR 300 per dress for sleeve or hem work in Paris. Ask the boutique before buying.",
+      "repair": "Hermès lists a maintenance and repair service on hermes.com (scope for ready-to-wear not confirmed; carried from the Hermès cashmere file, checked 2026-12-01).",
+      "where_to_try": "Hermès boutiques only (store locator on hermes.com); Hermès does not sell ready-to-wear through Bergdorf, Saks, Neiman or Nordstrom.",
+      "returns": "hermes.com: free returns within 30 days (carried from the Hermès cashmere file, checked 2026-12-01; not re-read here because hermes.com blocked fetches).",
+      "caveat": "Unproven at this price: owners on PurseForum report Hermès cashmere coats pilling fast, and the price could not be confirmed. Buy only after trying it on and checking the cloth face in person."
+     },
+     "sources": [
+      "https://www.hermes.com/us/en/product/cashmere-coat-H6E0104DB5H/",
+      "https://www.hermes.com/us/en/product/cashmere-coat-H4H0104DBMV40/",
+      "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-463",
+      "https://forum.purseblog.com/threads/do-you-feel-that-the-disparity-in-quality-is-not-noticeable.1069309"
+     ],
+     "evidenced_weight_pct": 30,
+     "quality_score_0_5": 3.5,
+     "evidence_flag": "spec only (composition from product title); cut and drape missing",
+     "rankable": false
+    },
+    {
+     "name": "Coat in double-sided cashmere with shawl collar (H6H0113DA)",
+     "why_core": "Current Fall-Winter 2026 version of the house's double-faced cashmere coat with a shawl collar, offered in several colours on hermes.com US; the dressier counterpart to piece 1.",
+     "price_usd": null,
+     "price_source": "hermes.com product pages returned an access error to fetches on 2026-12-01 (not bypassed); Hermès ready-to-wear is sold only in Hermès stores and on hermes.com, so no US retailer lists it. No current US price found in press or resale.",
+     "spec_sheet": {
+      "composition": "100% cashmere, double-sided (hermes.com product title)",
+      "cloth_weight": "not found",
+      "mill": "not named",
+      "lining": "not found",
+      "interlining": "not found",
+      "construction": "shawl collar, double-faced cloth (title and URL); other details not available",
+      "made_in": "not found",
+      "disclosure": 1,
+      "sources": [
+       "https://www.hermes.com/us/en/product/cashmere-coat-with-shawl-collar-H6H0113DA02/",
+       "https://www.hermes.com/us/en/product/cashmere-coat-with-shawl-collar-H6H0113DAA3/"
+      ]
+     },
+     "criteria": {
+      "Cloth": {
+       "score": 3.5,
+       "basis": "spec (brand title only)",
+       "evidence": "100% double-faced cashmere per product title; grade, weight and mill not published. Brand-level pilling reports kept in the note, not scored.",
+       "sources": [
+        "https://www.hermes.com/us/en/product/cashmere-coat-with-shawl-collar-H6H0113DA02/",
+        "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-463"
+       ]
+      },
+      "Cut and drape": {
+       "score": null,
+       "basis": null,
+       "evidence": "REQUIRED criterion, no evidence found for this style.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No style-specific owner reports.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "New FW26 style; no owner reports."
+     },
+     "guidance": {
+      "fit_notes": "No piece-specific fit data. Brand-level owner reports (PurseForum, n about 4): Hermès ready-to-wear sizing is inconsistent between seasons (one owner wears a 36 in one leather coat and a 42 in another); one owner found a piece about two sizes large; one sized down one on a coat. Try on in a boutique.",
+      "care": null,
+      "weight_or_warmth": "Double-faced cashmere, warm for its weight (weight not published).",
+      "lining": null,
+      "alteration": "Brand-level owner reports (PurseForum, about 4 posters): Hermès charges for alterations, results are inconsistent, and some designs cannot be shortened; one paid about EUR 300 per dress for sleeve or hem work in Paris. Ask the boutique before buying.",
+      "repair": "Hermès lists a maintenance and repair service on hermes.com (scope for ready-to-wear not confirmed; carried from the Hermès cashmere file, checked 2026-12-01).",
+      "where_to_try": "Hermès boutiques only (store locator on hermes.com); Hermès does not sell ready-to-wear through Bergdorf, Saks, Neiman or Nordstrom.",
+      "returns": "hermes.com: free returns within 30 days (carried from the Hermès cashmere file, checked 2026-12-01; not re-read here because hermes.com blocked fetches).",
+      "caveat": "A new season's style with no wear record; same pilling concern as the house's other cashmere coats."
+     },
+     "sources": [
+      "https://www.hermes.com/us/en/product/cashmere-coat-with-shawl-collar-H6H0113DA02/",
+      "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-463"
+     ],
+     "evidenced_weight_pct": 30,
+     "quality_score_0_5": 3.5,
+     "evidence_flag": "spec only; cut and drape missing",
+     "rankable": false
+    }
+   ],
+   "brand_quality_score_0_5": 3.5,
+   "piece_spread": 0.0,
+   "pieces_in_mean": 2,
+   "brand_quality_note": "Not enough evidence to score: only the composition (100% double-faced cashmere) is known for each coat; cut, construction, durability and finishing are unevidenced because hermes.com blocked fetches, Hermès sells no ready-to-wear through retailers, and no editor or owner review of a named Hermès coat was found. The only owner signal is negative and brand-level: three PurseForum posters say Hermès cashmere coats pill or wear badly.",
+   "desirability": {
+    "resale_pct": 52,
+    "resale_source": "eBay, 2 Hermès cashmere coats with seller-stated retail: $5,499 asking vs $8,635 (new with tags, 64%) and $3,500 vs $8,500 (used, 41%); retail figures are seller claims, styles differ from the pieces scored. Vestiaire US shows 60 Hermès women's coats asking mostly $3,000 to $7,800 but no retail figures. Thin.",
+    "resale_score": 5.2,
+    "demand_score": null,
+    "insider_score": null,
+    "fullprice_score": 8,
+    "staying_power": 4,
+    "since_year": 2024,
+    "taste_score": 9,
+    "tackiness_penalty": 0,
+    "evidence": {
+     "resale": {
+      "note": "Seller-stated retail on 2 eBay listings gives 41 to 64% (median 52%); TRR blocked fetches. Strong asking prices on Vestiaire (most $3,000 to $7,800) are consistent with good retention but carry no retail figure.",
+      "sources": [
+       "https://www.ebay.com/itm/336449443554",
+       "https://www.ebay.com/itm/287339588342",
+       "https://us.vestiairecollective.com/women-clothing/coats/hermes/"
+      ]
+     },
+     "demand": {
+      "note": "Measured separately (category desirability file): in 0 of 10 dated coat lists.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Measured separately (category desirability file).",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Hermès ready-to-wear is sold only in its own stores and site; no third-party sale channel; not on The Outnet (carried from the Hermès cashmere file). A PurseForum poster expects finds at future Hermès sample sales, so some clearance exists. Checked during holiday sales.",
+      "sources": [
+       "/home/claude/w/research_v3/cashmere_knit_v3_hermes.json",
+       "https://forum.purseblog.com/threads/whats-your-unpopular-hermes-opinion.1028569/page-463"
+      ]
+     },
+     "staying_power": {
+      "note": "The double-sided baby-cashmere coat style 0104DB appears under 2024 and 2026 season codes; most Hermès coats are seasonal.",
+      "sources": [
+       "https://www.hermes.com/us/en/product/cashmere-coat-H4H0104DBMV40/",
+       "https://www.hermes.com/us/en/product/cashmere-coat-H6E0104DB5H/"
+      ]
+     },
+     "taste": {
+      "note": "Plain double-faced cashmere coats; no exterior branding mentioned in titles or resale descriptions (images not checked).",
+      "sources": [
+       "https://mightychic.com/product/hermes-double-sided-cashmere-coat-blanc-cordage/"
+      ]
+     }
+    },
+    "confidence": "low",
+    "notes": "Holiday sale period. hermes.com and TRR blocked fetches; nothing bypassed."
+   },
+   "red_team": "Price unknown. Three brand-level owner reports of fast pilling on Hermès cashmere coats, none positive. Hermès charges for alterations and owners report inconsistent sizing between seasons. Ready-to-wear is reported by owners as an afterthought next to leather goods. Resale figures rest on two seller-stated retail prices.",
+   "positive_evidence": [
+    "100% double-faced cashmere in both pieces",
+    "Baby-cashmere coat carried over across at least four seasons",
+    "No third-party discount channel"
+   ],
+   "confidence": "low",
+   "status": "not_enough_evidence"
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "category": "cashmere_knit",
+ "checked_date": "2026-12-01",
+ "brands": [
+  {
+   "brand": "Phoebe Philo",
+   "brand_quality_score_0_5": 3.25,
+   "piece_spread": 0.08,
+   "pieces_in_mean": 2,
+   "pieces": [
+    {
+     "name": "Crewneck Sweater, 100% cashmere (EK114-KS0114)",
+     "piece_no": 1,
+     "why_core": "The house's only pure-cashmere plain crewneck on 2026-12-01, offered in three colours (cream, black, khaki); the basic sweater a buyer would choose.",
+     "item_type": "crewneck",
+     "price_usd": 1500,
+     "price_source": "https://us.phoebephilo.com/products/crewneck-sweater-cream-cashmere (checked 2026-12-01; khaki and black same price)",
+     "spec_sheet": {
+      "composition": "100% cashmere",
+      "fiber_detail": "grade, micron and staple not stated",
+      "mill": "not named",
+      "made_in": "Italy",
+      "construction": "tonal rib at neck, cuffs, hem and side seams; linking or fully fashioned not stated",
+      "garment_weight_g": null,
+      "weight_descriptor": "light (brand: light and airy, lofty hand)",
+      "ply": null,
+      "gauge": null,
+      "weight_spec_v2": "unknown (gauge and ply not stated)",
+      "disclosure": 2,
+      "sources": [
+       "https://us.phoebephilo.com/products/crewneck-sweater-cream-cashmere"
+      ]
+     },
+     "criteria": {
+      "Fiber": {
+       "score": 3.5,
+       "basis": "spec (gate: fiber grade undisclosed, max 3.5)",
+       "evidence": "100% cashmere, made in Italy; grade, micron and staple not disclosed, so capped at 3.5.",
+       "sources": [
+        "https://us.phoebephilo.com/products/crewneck-sweater-cream-cashmere"
+       ]
+      },
+      "Yarn and knit": {
+       "score": 3,
+       "basis": "brand copy (cap 3.5)",
+       "evidence": "Brand describes a light, airy, lofty knit with tonal rib at neck, cuffs, hem and side seams. No ply, gauge or garment weight published; the only spec given points to a light, open knit, so scored below the cap.",
+       "sources": [
+        "https://us.phoebephilo.com/products/crewneck-sweater-cream-cashmere"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports of pilling, holes, stretching or shrinkage found for this or any Phoebe Philo knit (searched pilling, softness, owner reviews); brand and Mytheresa host no reviews.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or resale condition sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {
+       "pilling": 0,
+       "holes": 0,
+       "stretching": 0,
+       "shrinkage": 0
+      },
+      "defect_rates": {
+       "pilling": "0/0",
+       "holes": "0/0",
+       "stretching": "0/0",
+       "shrinkage": "0/0"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "No owner sample of any kind; zero counts mean no data, not zero defects."
+     },
+     "guidance": {
+      "weight_or_warmth": "Light (brand: light and airy, lofty).",
+      "softness_itch": "No owner reports; pure cashmere, grade undisclosed.",
+      "pilling": "Unknown; no reports. Lofty, light cashmere knits as a type tend to pill at friction points.",
+      "fit_notes": "Relaxed, mannish fit (brand); usual size, model wears S. Only size L in stock in cream on 2026-12-01.",
+      "care": "Not stated on the page; Mytheresa lists dry clean for the house's wool-cashmere sweater. Follow the care label.",
+      "alteration": null,
+      "repair": "No repair, alteration or aftercare service published (FAQ only points to the care label). A good tailor can do routine work.",
+      "where_to_try": "Dover Street Market New York (160 Lexington Ave) and Dover Street Market Los Angeles are the only US stockists on the brand's locations page; no Bergdorf, Saks, Neiman or Nordstrom listed. Online: us.phoebephilo.com and Mytheresa (213 Phoebe Philo items on 2026-12-01).",
+      "returns": "14-day return window from delivery, registered at return.phoebephilo.com; unworn with tags and original packaging; complimentary returns; no exchanges; refund to original payment within up to 10 working days; orders delivered 5 to 24 December get 30 days (us.phoebephilo.com FAQs, checked 2026-12-01).",
+      "caveat": "$1,500 for a cashmere crew with no published weight, ply or fibre grade and no wear record.",
+      "sources": [
+       "https://us.phoebephilo.com/products/crewneck-sweater-cream-cashmere",
+       "https://us.phoebephilo.com/pages/faqs",
+       "https://us.phoebephilo.com/pages/shops"
+      ]
+     },
+     "sources": [
+      "https://us.phoebephilo.com/products/crewneck-sweater-cream-cashmere",
+      "https://us.phoebephilo.com/pages/faqs",
+      "https://us.phoebephilo.com/pages/shops"
+     ],
+     "evidenced_weight_pct": 60,
+     "quality_score_0_5": 3.29,
+     "rule_flags": [
+      "fiber_grade_undisclosed_cap_3.5"
+     ],
+     "rankable": true,
+     "evidence_flag": "brand_spec_only"
+    },
+    {
+     "name": "V Neck Sweater, grey wool-cashmere (EK153-KW0110)",
+     "piece_no": 2,
+     "why_core": "The house's plain wool-cashmere sweater, the price-entry knit ($1,350) and the one Mytheresa also stocks in a near-identical beige version; most house knits are wool-cashmere blends like this.",
+     "item_type": "v-neck",
+     "price_usd": 1350,
+     "price_source": "https://us.phoebephilo.com/products/v-neck-sweater-grey-wool-cashmere (checked 2026-12-01; all sizes Notify me)",
+     "spec_sheet": {
+      "composition": "71% wool, 29% cashmere",
+      "fiber_detail": "grade not stated",
+      "mill": "not named",
+      "made_in": "Italy",
+      "construction": "short V neck, rib cuffs, hem, neck and sides, reinforced shoulder and elbow patches",
+      "garment_weight_g": null,
+      "weight_descriptor": "midweight (brand)",
+      "ply": null,
+      "gauge": null,
+      "weight_spec_v2": "midweight (descriptor only)",
+      "disclosure": 2,
+      "sources": [
+       "https://us.phoebephilo.com/products/v-neck-sweater-grey-wool-cashmere",
+       "https://www.mytheresa.com/us/en/women/phoebe-philo-wool-and-cashmere-sweater-beige-p01134835"
+      ]
+     },
+     "criteria": {
+      "Fiber": {
+       "score": 3,
+       "basis": "spec (gate: not 100% cashmere, max 3)",
+       "evidence": "71% wool, 29% cashmere, made in Italy. Wool-dominant blend; gate caps at 3. A near-identical beige house sweater at Mytheresa ($1,350) is 72/28 with polyamide and elastane in the trims.",
+       "sources": [
+        "https://us.phoebephilo.com/products/v-neck-sweater-grey-wool-cashmere",
+        "https://www.mytheresa.com/us/en/women/phoebe-philo-wool-and-cashmere-sweater-beige-p01134835"
+       ]
+      },
+      "Yarn and knit": {
+       "score": 3.5,
+       "basis": "brand copy (cap 3.5)",
+       "evidence": "Midweight knit with reinforced patches at shoulders and elbows and rib at cuffs, hem, neck and sides (brand). The patches are a wear-minded detail. No ply or gauge published.",
+       "sources": [
+        "https://us.phoebephilo.com/products/v-neck-sweater-grey-wool-cashmere"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner reports of pilling, holes, stretching or shrinkage found for this or any Phoebe Philo knit (searched pilling, softness, owner reviews); brand and Mytheresa host no reviews.",
+       "sources": []
+      },
+      "Finishing and consistency": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner or resale condition sample.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/phoebe-philo-wool-and-cashmere-sweater-beige-p01134835"
+      ],
+      "n": 0,
+      "defect_mentions": {
+       "pilling": 0,
+       "holes": 0,
+       "stretching": 0,
+       "shrinkage": 0
+      },
+      "defect_rates": {
+       "pilling": "0/0",
+       "holes": "0/0",
+       "stretching": "0/0",
+       "shrinkage": "0/0"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Retailer fit data only (Mytheresa sibling: true to size, relaxed, dropped shoulder, hip length, model 175 cm in XS). No owner reports."
+     },
+     "guidance": {
+      "weight_or_warmth": "Midweight (brand).",
+      "softness_itch": "No reports; 71% wool may feel less soft than pure cashmere next to skin.",
+      "pilling": "Unknown; no reports.",
+      "fit_notes": "Gently oversized (brand); usual size, model wears S. Mytheresa sibling: true to size, dropped shoulder, falls to the hip.",
+      "care": "Dry clean (Mytheresa, sibling style).",
+      "alteration": null,
+      "repair": "No repair, alteration or aftercare service published (FAQ only points to the care label). A good tailor can do routine work.",
+      "where_to_try": "Dover Street Market New York (160 Lexington Ave) and Dover Street Market Los Angeles are the only US stockists on the brand's locations page; no Bergdorf, Saks, Neiman or Nordstrom listed. Online: us.phoebephilo.com and Mytheresa (213 Phoebe Philo items on 2026-12-01). Mytheresa stocks a sibling beige wool-cashmere sweater.",
+      "returns": "14-day return window from delivery, registered at return.phoebephilo.com; unworn with tags and original packaging; complimentary returns; no exchanges; refund to original payment within up to 10 working days; orders delivered 5 to 24 December get 30 days (us.phoebephilo.com FAQs, checked 2026-12-01).",
+      "caveat": "Mostly wool at a cashmere price; buy for the cut and the elbow patches, not the fibre.",
+      "sources": [
+       "https://us.phoebephilo.com/products/v-neck-sweater-grey-wool-cashmere",
+       "https://www.mytheresa.com/us/en/women/phoebe-philo-wool-and-cashmere-sweater-beige-p01134835",
+       "https://us.phoebephilo.com/pages/faqs",
+       "https://us.phoebephilo.com/pages/shops"
+      ]
+     },
+     "sources": [
+      "https://us.phoebephilo.com/products/v-neck-sweater-grey-wool-cashmere",
+      "https://www.mytheresa.com/us/en/women/phoebe-philo-wool-and-cashmere-sweater-beige-p01134835",
+      "https://us.phoebephilo.com/pages/faqs",
+      "https://us.phoebephilo.com/pages/shops"
+     ],
+     "evidenced_weight_pct": 60,
+     "quality_score_0_5": 3.21,
+     "rule_flags": [
+      "not_100pct_cashmere_cap_3"
+     ],
+     "rankable": true,
+     "evidence_flag": "brand_spec_only"
+    }
+   ],
+   "brand_quality_note": "No owner, editor or specialist evidence exists for Phoebe Philo knitwear; both pieces are scored on brand composition and description alone, with durability and finishing null. The pure-cashmere crew is capped by undisclosed fibre grade and a light, lofty knit; the V-neck is a wool-dominant blend capped at 3. Most of the house's knit line is wool or wool-cashmere blends, some with polyester (Easy V-neck 13% polyester at $1,450; grey Crewneck Jumper 68% wool, 2% polyester at $2,500).",
+   "desirability": {
+    "brand": "Phoebe Philo",
+    "resale_score": null,
+    "resale_pct": null,
+    "demand_score": 5.5,
+    "insider_score": 4,
+    "fullprice_score": 7,
+    "taste_score": 9,
+    "tackiness_penalty": 0,
+    "momentum": 7,
+    "staying_power": 2,
+    "since_year": 2023,
+    "since_year_source": "Label launch Oct 2023 (first drop); pure-cashmere crewneck is from the fifth drop (2026).",
+    "trend_volatility": true,
+    "score": null,
+    "score_excl_resale_normalized": 5.41,
+    "evidence": {
+     "resale": {
+      "note": "No Phoebe Philo knitwear resale listings found; TRR designer page failed to load. Null.",
+      "sources": [
+       "https://www.therealreal.com/designers/phoebe-philo/women/clothing/coats"
+      ]
+     },
+     "demand": {
+      "note": "Lyst Q2-26 hottest brands #18 (new entry); Q3-26 hottest product #6 is the Peak sunglasses, not knitwear. Revenue GBP 11.2m in 2024, forecast GBP 32m for 2025. Pure-cashmere crew sold down to one size in cream on 2026-12-01. No knit in Lyst product lists.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+       "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+       "https://fashionunited.com/news/business/phoebe-philo-forecasts-threefold-revenue-increase-in-2025-as-growth-accelerates/2026010669849",
+       "https://us.phoebephilo.com/products/crewneck-sweater-cream-cashmere"
+      ]
+     },
+     "insider": {
+      "note": "Designer is a cult figure, but no source names Phoebe Philo as a reference for cashmere knitwear; credited modestly for house standing only.",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "No markdowns on Mytheresa US or the brand site on 2026-12-01 (holiday period); private subscriber sale Nov 2025, depth not reported.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/designers/phoebe-philo",
+       "https://fashionunited.com/news/business/phoebe-philos-secret-sale-highlights-luxurys-quiet-struggle-with-excess-stock/2025112969418"
+      ]
+     },
+     "taste": {
+      "note": "Plain knits with no external logo.",
+      "sources": [
+       "https://us.phoebephilo.com/products/crewneck-sweater-cream-cashmere",
+       "https://us.phoebephilo.com/products/v-neck-sweater-grey-wool-cashmere"
+      ]
+     },
+     "staying_power": {
+      "note": "Label three years old; knit styles rotate by drop.",
+      "sources": []
+     },
+     "momentum": {
+      "note": "New Lyst top-20 brand entry in 2026 and revenue roughly tripling.",
+      "sources": [
+       "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+       "https://fashionunited.com/news/business/phoebe-philo-forecasts-threefold-revenue-increase-in-2025-as-growth-accelerates/2026010669849"
+      ]
+     }
+    },
+    "confidence": "low",
+    "notes": "score left null because resale is null; score_excl_resale_normalized weights the five present components (25/20/15/10/10)."
+   },
+   "red_team": "Pure cashmere is the exception in this knit line; blends with polyester sell at $1,450 to $2,500. No fibre grade, ply, gauge or weight on any page; no care instructions on the brand pages. Zero wear reports. Sizes sell out by drop. Two US try-on points; 14-day returns, no exchanges.",
+   "positive_evidence": [
+    "Italian make and full composition on every knit page",
+    "Reinforced shoulder and elbow patches on the V-neck",
+    "No exterior branding"
+   ],
+   "confidence": "low",
+   "status": "ranked",
+   "owner_evidence_note": "Explicitly thin: n=0 owner reports for both pieces."
+  }
+ ]
+}

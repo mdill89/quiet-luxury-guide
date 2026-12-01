@@ -1,0 +1,2807 @@
+{
+ "category": "flats_loafers",
+ "job": "flats_loafers_a",
+ "checked_date": "2026-12-01",
+ "weights": {
+  "Upper and lining leather": 20,
+  "Construction": 25,
+  "Comfort and wear": 30,
+  "Durability": 15,
+  "Finishing and silhouette": 10
+ },
+ "method_notes": "Rubric v3 with both 2026-12-01 revisions. Quality per piece = 2 x weighted mean of evidenced criteria (null re-weighted). A piece enters the brand mean only with >=50% of quality weight evidenced and comfort evidenced (comfort is required). Comfort counted only with an editor wear test or 3+ owner reports on that exact piece; complaints about sibling styles are moved to the piece they concern. Outcome criteria (comfort, durability) use shrinkage: median + (raw - median) * n/(n+20), rounded to 0.25; category medians from research/flats_loafers.json: comfort 3.75 (12 brands), durability 3.0 (11 brands). Expert or editor wear tests are not shrunk but are held within 0.5 of the raw call when they test a sibling. Complaints reported as rates with n. Brand copy alone caps construction or upper at 3.5; construction undisclosed = null. Finishing and silhouette combines photo-based leather finish, last/silhouette and detailing from research/refinement/flats_loafers.json with QC reports. Desirability: resale, full-price, staying power and taste carried from research/desirability_8b/flats_loafers.json; demand and insider replaced by demand_cat and insider_cat from research_v3/shoe_desirability_cat.json; weights 20/25/20/15/10/10; taste penalty only when taste <=5 (10-point scale). Full-price checks were made 2026-11-30 during the Black Friday / Cyber Monday sale period. Nordstrom product pages rendered (rating breakdown, review tags) and were used; Hermes.com and Reddit were not fetched; no bot pages bypassed.",
+ "brands": [
+  {
+   "brand": "Loro Piana",
+   "pieces": [
+    {
+     "name": "Summer Charms Walk loafer (suede)",
+     "why_core": "The White Sole Summer Walk family has been sold since about 2005 and is the shoe most associated with the house; the Charms Walk is the current women's version.",
+     "price_usd": 1190,
+     "price_source": "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html (brand US site, entry suede colourway, checked 2026-11-30; other suede colourways $1,575)",
+     "spec_sheet": {
+      "upper": "suede (brand: 'silky suede'); tannery not named",
+      "lining": "leather",
+      "insole": "leather",
+      "sole": "moulded white rubber cup sole",
+      "construction": "undisclosed; product close-ups show no stitch channel or sidewall stitch, consistent with a cemented unit sole (photo proxy)",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html",
+       "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4.5,
+       "basis": "expert+spec",
+       "evidence": "Hands-on reviewer found the suede even, blemish-free and well judged in thickness (men's sibling); women's model is fully leather-lined with a leather insole. Tannery unnamed, so not 5.",
+       "sources": [
+        "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/",
+        "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html"
+       ]
+      },
+      "Construction": {
+       "score": 2.5,
+       "basis": "proxy",
+       "evidence": "Judged as a soft moccasin on a cup sole: neat upper work, but the moulded rubber unit appears cemented and cannot be resoled conventionally. Brand states no method; expert could not verify Blake claims.",
+       "sources": [
+        "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html",
+        "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/"
+       ]
+      },
+      "Comfort and wear": {
+       "score": 4.0,
+       "basis": "expert_wear_sibling",
+       "evidence": "Expert wear test (men's Summer Walk, same sole unit): comfortable out of the box with no pinching or chafing, though no more so than other unlined summer loafers. No women's owner sample found; held at 4 rather than 4.5 because the test is of the men's sibling.",
+       "sources": [
+        "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/"
+       ]
+      },
+      "Durability": {
+       "score": 3.0,
+       "basis": "anecdotal",
+       "evidence": "Expert: upper strong, rubber sole not built for daily city wear. A reader's 2014 pair still looked new apart from a yellowed sole. Suede stretches. n=3 (all men's); shrunk to the category median.",
+       "sources": [
+        "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/",
+        "https://styleforum.net/threads/loro-piana-walking-shoes-thoughts-reviews.346260/post-12050951"
+       ],
+       "n": 3,
+       "raw_before_shrinkage": 3.0
+      },
+      "Finishing and silhouette": {
+       "score": 4.0,
+       "basis": "expert+photo",
+       "evidence": "Tight, even stitching and neat trimming (expert); silhouette is soft but sporty and slightly blunt on the thick white sole (photo). Detailing 4-4.5, silhouette 3.",
+       "sources": [
+        "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/",
+        "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Gentleman's Gazette (expert, men's)",
+       "Styleforum thread (2 posts, men's)"
+      ],
+      "n": 3,
+      "defect_mentions": {
+       "suede stretching": "2/3",
+       "sole yellowing": "1/3"
+      },
+      "defect_rates_note": "n=3; rates shown for transparency only, not scored.",
+      "long_term_positive": 1,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "heel_note": "Very low cup sole; exact height not published.",
+      "toe_box_room": "Roomy, soft moccasin toe with no stiffener (expert, men's).",
+      "cushioning": "Leather insole on a rubber cup sole; comfortable from first wear per expert.",
+      "break_in": "None reported.",
+      "sizing_advice": "Runs large and the suede stretches; boutique staff advise sizing down (expert report).",
+      "slip_risk": "Low: rubber sole grips on pavement and polished floors.",
+      "resolable": "No. Moulded rubber unit; a cobbler cannot resole it in the usual way.",
+      "rubber_half_sole_option": "Not needed (already rubber).",
+      "fit_notes": "Soft, close fit that relaxes with wear.",
+      "care": "Suede: brush and protect; white sole yellows with age.",
+      "repair": "Send to a Loro Piana boutique for brand repair; options for the sole are limited.",
+      "where_to_try": "Loro Piana boutiques (Madison Avenue, NYC, and other US flagships); not wholesaled to Nordstrom or Mytheresa for shoes.",
+      "returns": null,
+      "caveat": "Lovely suede and instant comfort, but the sole is the life of the shoe and it cannot be replaced."
+     },
+     "sources": [
+      "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html",
+      "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/",
+      "https://styleforum.net/threads/loro-piana-walking-shoes-thoughts-reviews.346260/post-12050951"
+     ],
+     "quality_1_10": 7.15,
+     "evidenced_weight": 1.0,
+     "comfort_evidenced": true,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Rebecca ballet flat (calfskin)",
+     "why_core": "Rebecca is a named, multi-colour permanent women's line on the US site (its own category page), the house's main ballet flat.",
+     "price_usd": 975,
+     "price_source": "https://us.loropiana.com/en/shoes/woman/rebecca/rebecca-ballet-flat-FAR1164_F8B8.html (calfskin $975; other skins $1,000-1,225; checked 2026-12-01)",
+     "spec_sheet": {
+      "upper": "calfskin (also suede goatskin, cashmere wool)",
+      "lining": null,
+      "insole": null,
+      "sole": null,
+      "construction": "undisclosed",
+      "made_in": null,
+      "disclosure": 1,
+      "sources": [
+       "https://us.loropiana.com/en/shoes/woman/rebecca/rebecca-ballet-flat-FAR1164_F8B8.html"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Brand lists calfskin only; lining, insole and sole not disclosed. Brand copy alone caps at 3.5.",
+       "sources": [
+        "https://us.loropiana.com/en/shoes/woman/rebecca/rebecca-ballet-flat-FAR1164_F8B8.html"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No editor test or owner reports found. Brand copy calls it structured; not scored.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up assessment done this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": "Pointed toe (brand), so expect a slimmer toe box than the Summer Walk.",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "slip_risk": null,
+      "resolable": null,
+      "rubber_half_sole_option": null,
+      "where_to_try": "Loro Piana boutiques.",
+      "returns": null,
+      "caveat": "Nothing independent is known about how it wears; try it on in a boutique."
+     },
+     "sources": [
+      "https://us.loropiana.com/en/shoes/woman/rebecca/rebecca-ballet-flat-FAR1164_F8B8.html"
+     ],
+     "quality_1_10": 7.0,
+     "evidenced_weight": 0.2,
+     "comfort_evidenced": false,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality": {
+    "mean_1_10": 7.15,
+    "spread": 0.0,
+    "pieces_in_mean": [
+     "Summer Charms Walk loafer (suede)"
+    ],
+    "pieces_excluded": [
+     "Rebecca ballet flat (calfskin)"
+    ],
+    "rule": "piece enters the mean only with >=50% of quality weight evidenced AND comfort evidenced (comfort is required)"
+   },
+   "status": "ranked",
+   "brand_quality_note": "Only the Summer Walk has usable evidence: superb suede and instant comfort on a sole that cannot be resoled. The Rebecca flat is unevidenced.",
+   "desirability": {
+    "resale_pct": 30,
+    "resale_source": "https://poshmark.com/brand/Loro_Piana-Women-Shoes?availability=sold_out; https://www.therealreal.com/designers/loro-piana/women/shoes/flats",
+    "resale_score": 2.67,
+    "demand_score": 1.0,
+    "insider_score": 8,
+    "fullprice_score": 8,
+    "staying_power": 6,
+    "taste_score": 7,
+    "since_year": null,
+    "evidence": {
+     "resale": {
+      "note": "30% of retail. Poshmark sold LP flats n=12 (median 30%); TRR asking on 2 Summer Charms Walk listings was 55-78% (n=2). Asking vs sold gap is large; brand-flats level.",
+      "sources": [
+       "https://poshmark.com/brand/Loro_Piana-Women-Shoes?availability=sold_out",
+       "https://www.therealreal.com/designers/loro-piana/women/shoes/flats"
+      ]
+     },
+     "demand": {
+      "note": "Within-category (research_v3/shoe_desirability_cat.json): Named in 0 of 14 (mostly sold in its own stores). Summer Walk icon named in the brief; not source-verified in this pass. Demand is understated for the same reason as Hermès.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Within-category insider_cat from research_v3/shoe_desirability_cat.json; icons: Summer Walk",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Brand-level: LP shoes absent from Mytheresa and NAP sale pages on 2026-11-30 (LP not carried in Mytheresa shoes); no public-sale evidence found. Inferred from absence, not a stated policy.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/sale/shoes",
+       "https://www.mytheresa.com/us/en/women/shoes",
+       "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+      ]
+     },
+     "taste": {
+      "note": "Unbranded suede moccasin recognized by its silhouette; small metal charms add a discreet signature detail.",
+      "sources": [
+       "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html"
+      ]
+     }
+    },
+    "score": 4.88,
+    "tackiness_penalty": 0,
+    "carried_from": "research/desirability_8b/flats_loafers.json (resale, full-price, staying power, taste) + research_v3/shoe_desirability_cat.json (demand_cat, insider_cat); re-weighted to rubric v3",
+    "confidence": "medium",
+    "note": "demand_cat is understated because Loro Piana sells shoes mainly in its own stores, which retailer edit lists do not cover (see source file note)."
+   },
+   "red_team": "Price ladder from about $725-1,000 (men's, 2023) to $1,190-1,575 (women's, 2026). Brand discloses no construction. No sole-separation reports found; women's owner evidence absent.",
+   "positive_evidence": "Expert hands-on rates materials and stitching highly; reader pair from 2014 still in good shape.",
+   "confidence": "low"
+  },
+  {
+   "brand": "The Row",
+   "pieces": [
+    {
+     "name": "Soft Leather Loafer",
+     "why_core": "The unstructured lamb slipper-loafer has been the label's signature flat for several seasons and is carried by every major luxury retailer.",
+     "price_usd": 1250,
+     "price_source": "https://www.modaoperandi.com/women/p/the-row/soft-loafer/708161 (Moda Operandi; same at Net-a-Porter US; checked 2026-11-30)",
+     "spec_sheet": {
+      "upper": "lambskin nappa",
+      "lining": "lambskin",
+      "insole": "leather",
+      "sole": "hand-painted calfskin leather",
+      "construction": "undisclosed; thin leather sole",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://www.modaoperandi.com/women/p/the-row/soft-loafer/708161"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4.0,
+       "basis": "spec+photo",
+       "evidence": "Lamb on lamb with a calf sole; lustrous, even nappa in retailer photos. Soft skins trade abrasion resistance for feel; tannery unnamed.",
+       "sources": [
+        "https://www.modaoperandi.com/women/p/the-row/soft-loafer/708161",
+        "https://cdn.modaoperandi.com/assets/images/products/1060207/708161/large_the-row-brown-soft-loafer.jpg?_v=1774380443"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Method undisclosed.",
+       "sources": [
+        "https://www.modaoperandi.com/women/p/the-row/soft-loafer/708161"
+       ]
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only one owner report on this piece (still tight after sizing down). Blister reports concern the Ava flat and are moved there. Under the 3-report threshold, so not scored.",
+       "sources": [
+        "https://theglamandglitter.com/2026/02/the-row-loafers-and-the-affordable-options/"
+       ],
+       "n": 1
+      },
+      "Durability": {
+       "score": 3.0,
+       "basis": "anecdotal",
+       "evidence": "One blogger owning several pairs says they hold up (n=1); shrunk to the median.",
+       "sources": [
+        "https://theglamandglitter.com/2026/02/the-row-loafers-and-the-affordable-options/"
+       ],
+       "n": 1,
+       "raw_before_shrinkage": 4.0
+      },
+      "Finishing and silhouette": {
+       "score": 4.0,
+       "basis": "photo",
+       "evidence": "Long, low, slim line on a very thin sole (silhouette 4.5); clean apron seam and edges (4); blogger notes inconsistent sizing.",
+       "sources": [
+        "https://cdn.modaoperandi.com/assets/images/products/1060207/708161/large_the-row-brown-soft-loafer.jpg?_v=1774380443",
+        "https://theglamandglitter.com/2026/02/the-row-loafers-and-the-affordable-options/"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "theglamandglitter.com (owner)"
+      ],
+      "n": 1,
+      "defect_mentions": {
+       "tight after sizing down": "1/1"
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "heel_note": "Thin sole, essentially flat (photo).",
+      "toe_box_room": "Softly squared toe; close fit.",
+      "cushioning": "Little: thin leather sole, no stated padding.",
+      "break_in": "Unknown for this piece.",
+      "sizing_advice": "Inconsistent per owner; try in person. The Row's Canal loafer runs a full size large at Mytheresa, so do not assume one rule across styles.",
+      "slip_risk": "Higher when new: smooth leather sole on polished floors.",
+      "resolable": "Probably, by a cobbler (leather sole), but method unknown.",
+      "rubber_half_sole_option": "Yes in principle: a thin rubber half-sole on the leather forepart improves grip.",
+      "where_to_try": "The Row, 17 East 71st Street, NYC; Bergdorf Goodman; Net-a-Porter and Moda Operandi online.",
+      "returns": null,
+      "caveat": "A beautiful slipper, but thin-soled and soft: closer to a house shoe than a city walker."
+     },
+     "sources": [
+      "https://www.modaoperandi.com/women/p/the-row/soft-loafer/708161",
+      "https://theglamandglitter.com/2026/02/the-row-loafers-and-the-affordable-options/",
+      "https://cdn.modaoperandi.com/assets/images/products/1060207/708161/large_the-row-brown-soft-loafer.jpg?_v=1774380443"
+     ],
+     "quality_1_10": 7.33,
+     "evidenced_weight": 0.45,
+     "comfort_evidenced": false,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Ava ballet flat",
+     "why_core": "The plain lamb ballerina is a long-running The Row flat restocked in core colours.",
+     "price_usd": null,
+     "price_source": "https://www.mytheresa.com/ca/en/women/the-row-ava-leather-ballet-flats-black-p00409170 (Mytheresa Canada CA$1,160 incl. duties; no USD price confirmed this pass)",
+     "spec_sheet": {
+      "upper": "polished lambskin",
+      "lining": "leather",
+      "insole": "leather",
+      "sole": "leather",
+      "construction": "undisclosed",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/ca/en/women/the-row-ava-leather-ballet-flats-black-p00409170"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4.0,
+       "basis": "spec",
+       "evidence": "Lamb upper, full leather lining, insole and sole (retailer). Soft and delicate; tannery unnamed.",
+       "sources": [
+        "https://www.mytheresa.com/ca/en/women/the-row-ava-leather-ballet-flats-black-p00409170"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "One writer got blisters on a first 1.3-mile walk (n=1). Below threshold; not scored.",
+       "sources": [
+        "https://emiliapetrarca.substack.com/p/my-conspiracy-theory-about-the-row"
+       ],
+       "n": 1
+      },
+      "Durability": {
+       "score": 3.0,
+       "basis": "anecdotal",
+       "evidence": "Same writer saw scuffed soles after that one walk (n=1); shrunk to median.",
+       "sources": [
+        "https://emiliapetrarca.substack.com/p/my-conspiracy-theory-about-the-row"
+       ],
+       "n": 1,
+       "raw_before_shrinkage": 2.0
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up assessment.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Emilia Petrarca Substack"
+      ],
+      "n": 1,
+      "defect_mentions": {
+       "blisters": "1/1",
+       "sole scuffing": "1/1"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": "Round ballerina toe.",
+      "cushioning": "Unstated; thin leather sole.",
+      "break_in": "May rub at first (single report).",
+      "sizing_advice": "Fits slightly large; Mytheresa suggests a half size down.",
+      "slip_risk": "Higher: smooth leather sole.",
+      "resolable": "Leather sole; a cobbler can likely add a half-sole.",
+      "rubber_half_sole_option": "Recommended before city wear.",
+      "where_to_try": "The Row NYC; Bergdorf Goodman.",
+      "returns": null,
+      "caveat": "Pretty and minimal, with almost no cushioning; not a walking shoe."
+     },
+     "sources": [
+      "https://www.mytheresa.com/ca/en/women/the-row-ava-leather-ballet-flats-black-p00409170",
+      "https://emiliapetrarca.substack.com/p/my-conspiracy-theory-about-the-row"
+     ],
+     "quality_1_10": 7.14,
+     "evidenced_weight": 0.35,
+     "comfort_evidenced": false,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality": {
+    "mean_1_10": null,
+    "spread": null,
+    "pieces_in_mean": [],
+    "pieces_excluded": [
+     "Soft Leather Loafer",
+     "Ava ballet flat"
+    ],
+    "rule": "piece enters the mean only with >=50% of quality weight evidenced AND comfort evidenced (comfort is required)"
+   },
+   "status": "not_enough_evidence",
+   "brand_quality_note": "Not enough evidence to rank: construction is undisclosed and no piece has three or more owner reports or an editor wear test. What exists suggests fine lamb leather on thin, unpadded soles.",
+   "desirability": {
+    "resale_pct": 33,
+    "resale_source": "https://poshmark.com/brand/The_Row-Women-Shoes-Flats_&_Loafers?availability=sold_out; https://www.therealreal.com/designers/the-row/women/shoes/boots",
+    "resale_score": 3.07,
+    "demand_score": 6.0,
+    "insider_score": 8.5,
+    "fullprice_score": 5,
+    "staying_power": 6,
+    "taste_score": 10,
+    "since_year": null,
+    "evidence": {
+     "resale": {
+      "note": "33% of retail. Poshmark sold The Row flats n=38 (median 33%). Earlier TRR asking sample was 74% but n=2; TRR The Row boots asking median 54% (n=40). Brand-flats level.",
+      "sources": [
+       "https://poshmark.com/brand/The_Row-Women-Shoes-Flats_&_Loafers?availability=sold_out",
+       "https://www.therealreal.com/designers/the-row/women/shoes/boots"
+      ]
+     },
+     "demand": {
+      "note": "Within-category (research_v3/shoe_desirability_cat.json): Named in 6 of 14. The Eel loafer was #4 Lyst hottest product in Q3-25, one quarter before the window, so it is not counted. A quiet-luxury insider favorite.",
+      "sources": [
+       "https://www.whowhatwear.com/uk/best-designer-shoes",
+       "https://www.whowhatwear.com/best-loafers-for-women",
+       "https://whowhatwear.com/fashion/designer-flat-shoes",
+       "https://www.marieclaire.com/fashion/g32099099/best-loafers-for-women/",
+       "https://www.whowhatwear.com/fashion/shoes/best-gathered-loafers",
+       "https://www.whowhatwear.com/uk/best-loafers-for-women",
+       "https://www.lyst.co.uk/the-lyst-index/q3-25/"
+      ]
+     },
+     "insider": {
+      "note": "Within-category insider_cat from research_v3/shoe_desirability_cat.json; icons: Soft/Eel loafer, Canal loafer",
+      "sources": [
+       "https://www.whowhatwear.com/uk/best-designer-shoes",
+       "https://www.whowhatwear.com/best-loafers-for-women",
+       "https://whowhatwear.com/fashion/designer-flat-shoes",
+       "https://www.marieclaire.com/fashion/g32099099/best-loafers-for-women/",
+       "https://www.whowhatwear.com/fashion/shoes/best-gathered-loafers",
+       "https://www.whowhatwear.com/uk/best-loafers-for-women",
+       "https://www.lyst.co.uk/the-lyst-index/q3-25/"
+      ]
+     },
+     "fullprice": {
+      "note": "Shoes on Mytheresa sale (2026-11-30) and The Row stocked at The Outnet (off-price); WWW notes the brand rarely goes on sale. Seasonal-retailer-sale level.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/sale/shoes",
+       "https://www.theoutnet.com/en-tw/shop/mens/designers/the-row/shoes",
+       "https://whowhatwear.com/the-row-sale"
+      ]
+     },
+     "taste": {
+      "note": "No external branding; recognized by shape and leather.",
+      "sources": [
+       "research/desirability.json (shoes; sources inside)"
+      ]
+     }
+    },
+    "score": 6.16,
+    "tackiness_penalty": 0,
+    "carried_from": "research/desirability_8b/flats_loafers.json (resale, full-price, staying power, taste) + research_v3/shoe_desirability_cat.json (demand_cat, insider_cat); re-weighted to rubric v3",
+    "confidence": "medium"
+   },
+   "red_team": "Durability complaints in the earlier file came from a sibling sandal and the Ava; they are now kept only against the piece concerned. Maker undisclosed. Core styles rotate (Ava, Soft, Canal, Enzo).",
+   "positive_evidence": "Photo evidence shows the cleanest, slimmest line in the set; full lamb lining.",
+   "confidence": "low"
+  },
+  {
+   "brand": "Prada",
+   "pieces": [
+    {
+     "name": "Brushed leather penny loafer (low heel, rubber sole)",
+     "why_core": "The classic brushed-leather penny loafer with the triangle logo is the Prada flat most cited by editors (named in 5 of 14 category lists); one WWW UK editor has owned it about five years.",
+     "price_usd": 1320,
+     "price_source": "https://www.mytheresa.com/us/en/women/prada-leather-penny-loafers-black-p01125540 (Mytheresa US, duties included, checked 2026-12-01)",
+     "spec_sheet": {
+      "upper": "brushed (spazzolato) calf",
+      "lining": "leather",
+      "insole": "leather",
+      "sole": "rubber, low stacked heel about 25 mm",
+      "construction": "undisclosed; monoblock rubber sole (prada.com)",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/prada-leather-penny-loafers-black-p01125540",
+       "https://www.prada.com/au/en/p/brushed-leather-loafers/1D329N_055_F0002_F_DD25"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Calf with full leather lining and insole, but spazzolato is a heavy glossy finish that hides the grain; tannery unnamed.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/prada-leather-penny-loafers-black-p01125540",
+        "https://www.aol.com/why-prada-brushed-leather-loafer-140000792.html"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed; rubber monoblock sole suggests a cemented build but this is not confirmed.",
+       "sources": [
+        "https://www.prada.com/au/en/p/brushed-leather-loafers/1D329N_055_F0002_F_DD25"
+       ]
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner sample of 3+ or editor wear test found for this model. A resale guide's general note on Prada loafers (snug when new, blisters if worn long too soon) is not specific to this piece.",
+       "sources": [
+        "https://www.fashionphile.com/blogs/academy/a-guide-to-prada-shoes"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up assessment of this model.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": 25,
+      "toe_box_room": "Almond toe; fuller and more padded than old-school pennies (editor).",
+      "cushioning": "Leather insole; padding level not stated.",
+      "break_in": "Expect some: brushed calf is stiff when new (general Prada note).",
+      "sizing_advice": "Fits slightly large; Mytheresa suggests a half size down.",
+      "slip_risk": "Low: rubber sole.",
+      "resolable": "Unclear: monoblock rubber sole is usually replaced whole, if at all.",
+      "rubber_half_sole_option": "Not needed.",
+      "where_to_try": "Prada boutiques (Fifth Avenue and SoHo, NYC); Nordstrom and Saks carry Prada loafers.",
+      "returns": null,
+      "caveat": "The shine is a coating: it wipes clean and resists rain but creases into fine lines rather than ageing like plain calf."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/prada-leather-penny-loafers-black-p01125540",
+      "https://www.prada.com/au/en/p/brushed-leather-loafers/1D329N_055_F0002_F_DD25",
+      "https://www.aol.com/why-prada-brushed-leather-loafer-140000792.html"
+     ],
+     "quality_1_10": 7.0,
+     "evidenced_weight": 0.2,
+     "comfort_evidenced": false,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Monolith brushed leather loafer (lug sole)",
+     "why_core": "Prada's best-known loafer of the 2020s, sold continuously since at least 2021; included because buyers will ask about it, though it is a trend shape.",
+     "price_usd": 1320,
+     "price_source": "https://www.mytheresa.com/us/en/women/prada-monolith-brushed-leather-loafers-black-p00587735 (Mytheresa US incl. duties, first pass)",
+     "spec_sheet": {
+      "upper": "brushed calf",
+      "lining": "leather",
+      "insole": "removable leather-covered",
+      "sole": "expanded rubber lug, 55 mm",
+      "construction": "undisclosed; moulded lug unit",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/prada-monolith-brushed-leather-loafers-black-p00587735"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Calf with leather lining under a heavy glossy finish.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/prada-monolith-brushed-leather-loafers-black-p00587735"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only an aggregated resale-guide note (n=1). Not scored.",
+       "sources": [
+        "https://www.fashionphile.com/blogs/academy/a-guide-to-prada-shoes"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 2.5,
+       "basis": "photo",
+       "evidence": "Neat stitching and sealed edges (3.5) but a deliberately massive 55 mm lug and coated surface (silhouette 2, leather finish 2.5).",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/6b/P00587735.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Fashionphile guide (aggregated)"
+      ],
+      "n": 1,
+      "defect_mentions": {
+       "snug/blisters when new": "1/1"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": 55,
+      "toe_box_room": "Blunt, roomy toe.",
+      "cushioning": "Removable leather-covered insole on thick foam rubber.",
+      "break_in": "Snug at first per resale guide.",
+      "sizing_advice": "Mytheresa suggests a half size down on Prada loafers.",
+      "slip_risk": "Low grip risk, but the weight and height raise trip risk.",
+      "resolable": "No (moulded lug).",
+      "rubber_half_sole_option": "Not applicable.",
+      "where_to_try": "Prada boutiques; Nordstrom, Saks.",
+      "returns": null,
+      "caveat": "Heavy and high; not a good choice for an older walker who values balance."
+     },
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/prada-monolith-brushed-leather-loafers-black-p00587735",
+      "https://www.fashionphile.com/blogs/academy/a-guide-to-prada-shoes"
+     ],
+     "quality_1_10": 6.33,
+     "evidenced_weight": 0.3,
+     "comfort_evidenced": false,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality": {
+    "mean_1_10": null,
+    "spread": null,
+    "pieces_in_mean": [],
+    "pieces_excluded": [
+     "Brushed leather penny loafer (low heel, rubber sole)",
+     "Monolith brushed leather loafer (lug sole)"
+    ],
+    "rule": "piece enters the mean only with >=50% of quality weight evidenced AND comfort evidenced (comfort is required)"
+   },
+   "status": "not_enough_evidence",
+   "brand_quality_note": "Not enough evidence to rank. Materials are good calf under a coated finish; neither loafer has a usable comfort sample. For an older buyer the low penny loafer is the only sensible Prada choice.",
+   "desirability": {
+    "resale_pct": 24,
+    "resale_source": "https://poshmark.com/brand/Prada-Women-Shoes-Flats_&_Loafers?availability=sold_out; https://www.therealreal.com/designers/prada/women/shoes/pumps",
+    "resale_score": 2.0,
+    "demand_score": 5.5,
+    "insider_score": 8,
+    "fullprice_score": 7,
+    "staying_power": 5,
+    "taste_score": 4,
+    "since_year": null,
+    "evidence": {
+     "resale": {
+      "note": "24% of retail. Poshmark sold Prada loafers/Monolith n=9 (median 24%); all Prada flats n=19 (21%). TRR Prada pumps asking 24% (n=35) agrees.",
+      "sources": [
+       "https://poshmark.com/brand/Prada-Women-Shoes-Flats_&_Loafers?availability=sold_out",
+       "https://www.therealreal.com/designers/prada/women/shoes/pumps"
+      ]
+     },
+     "demand": {
+      "note": "Within-category (research_v3/shoe_desirability_cat.json): Named in 5 of 14. A WWW UK editor has owned the brushed loafer for about five years and says it goes with everything.",
+      "sources": [
+       "https://www.whowhatwear.com/uk/best-designer-shoes",
+       "https://www.whowhatwear.com/best-loafers-for-women",
+       "https://whowhatwear.com/fashion/designer-flat-shoes",
+       "https://www.whowhatwear.com/fashion/shoes/best-gathered-loafers",
+       "https://www.whowhatwear.com/uk/best-loafers-for-women"
+      ]
+     },
+     "insider": {
+      "note": "Within-category insider_cat from research_v3/shoe_desirability_cat.json; icons: Prada brushed-leather loafer",
+      "sources": [
+       "https://www.whowhatwear.com/uk/best-designer-shoes",
+       "https://www.whowhatwear.com/best-loafers-for-women",
+       "https://whowhatwear.com/fashion/designer-flat-shoes",
+       "https://www.whowhatwear.com/fashion/shoes/best-gathered-loafers",
+       "https://www.whowhatwear.com/uk/best-loafers-for-women"
+      ]
+     },
+     "fullprice": {
+      "note": "Brand-level: Prada carried by Mytheresa but absent from its shoe sale (2026-11-30). Prada does operate outlets (not verified this pass).",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/shoes",
+       "https://www.mytheresa.com/us/en/women/sale/shoes"
+      ]
+     },
+     "taste": {
+      "note": "Chunky lug sole plus enamel triangle logo plaque on the vamp: prominent logo hardware.",
+      "sources": [
+       "research/desirability.json (shoes; sources inside)"
+      ]
+     }
+    },
+    "score": 4.58,
+    "tackiness_penalty": -0.75,
+    "carried_from": "research/desirability_8b/flats_loafers.json (resale, full-price, staying power, taste) + research_v3/shoe_desirability_cat.json (demand_cat, insider_cat); re-weighted to rubric v3",
+    "confidence": "medium"
+   },
+   "red_team": "Prada Group quality complaints found (CNN Dec 2025) concern Miu Miu apparel, not shoes, and are not counted. No loafer-specific defect reports found.",
+   "positive_evidence": "Retailer spec shows full leather lining and insole and a grippy rubber sole on the classic penny.",
+   "confidence": "low"
+  },
+  {
+   "brand": "Gucci",
+   "pieces": [
+    {
+     "name": "Horsebit 1953 loafer (calf)",
+     "why_core": "The house's founding loafer shape, in continuous production since 1953 and named in 10 of 14 category lists, the clear category icon.",
+     "price_usd": 1090,
+     "price_source": "https://www.net-a-porter.com/en-us/shop/product/gucci/shoes/loafers/horsebit-1953-leather-loafers/1647597356260672 (Net-a-Porter US; also $1,090 at Bloomingdale's and Saks per PureWow; Nordstrom women's listing $1,050, checked 2026-12-01)",
+     "spec_sheet": {
+      "upper": "calf, hand-sewn moc toe",
+      "lining": "textile (modern version, fibre unstated; leather on older pairs)",
+      "insole": "leather, no heel padding",
+      "sole": "thin leather sole, glued heel",
+      "construction": "Blake-stitched (teardown)",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://www.gentlemansgazette.com/is-it-worth-gucci-loafers/",
+       "https://www.net-a-porter.com/en-us/shop/product/gucci/shoes/loafers/horsebit-1953-leather-loafers/1647597356260672"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.0,
+       "basis": "expert",
+       "evidence": "Teardown rates the calf very good, but the lining is textile; synthetic-lining gate caps at 3.",
+       "sources": [
+        "https://www.gentlemansgazette.com/is-it-worth-gucci-loafers/"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "expert",
+       "evidence": "Blake on a thin leather sole cut short at the toe, glued heel; resoleable through Gucci (2-3 months).",
+       "sources": [
+        "https://www.gentlemansgazette.com/is-it-worth-gucci-loafers/",
+        "https://www.styleforum.net/threads/gucci-1953-horsebit-loafer.384113/"
+       ]
+      },
+      "Comfort and wear": {
+       "score": 3.5,
+       "basis": "editor_wear",
+       "evidence": "PureWow senior editor (own pair): toe box roomy enough for socks, leather softens with wear. Teardown: very flexible and comfortable from the start, but no heel padding and a thin sole, which limits long walks. Nordstrom women's listing has only 1 review (1 star, not used).",
+       "sources": [
+        "https://www.aol.com/articles/15-most-comfortable-women-loafers-100000624.html",
+        "https://www.gentlemansgazette.com/is-it-worth-gucci-loafers/",
+        "https://www.nordstrom.com/s/horsebit-1953-loafer-women/8320371"
+       ]
+      },
+      "Durability": {
+       "score": 2.75,
+       "basis": "anecdotal",
+       "evidence": "On this model: thin sole limits life; toe scuffing on dark colours 2/8, short or thin sole 2/8, insole peeling 1/8, one defective pair replaced 1/8 (n=8). A sole-crumbling report on the Brixton sibling is excluded. Shrunk toward median.",
+       "sources": [
+        "https://www.styleforum.net/threads/gucci-1953-horsebit-loafer.384113/",
+        "https://forum.purseblog.com/threads/gucci-loafer-fail-help.960496/"
+       ],
+       "n": 8,
+       "raw_before_shrinkage": 2.25
+      },
+      "Finishing and silhouette": {
+       "score": 3.5,
+       "basis": "expert+photo",
+       "evidence": "Slim, low 1953 last and even hand-stained calf (4); uneven moc stitch density and puckering in teardown and NAP close-up (3).",
+       "sources": [
+        "https://www.gentlemansgazette.com/is-it-worth-gucci-loafers/",
+        "https://www.net-a-porter.com/variants/images/1647597356260672/cu/w2000_q60.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Styleforum 1953 thread",
+       "PurseForum",
+       "Gentleman's Gazette teardown",
+       "PureWow editor"
+      ],
+      "n": 8,
+      "defect_mentions": {
+       "toe scuffing": "2/8",
+       "thin or short sole": "2/8",
+       "insole peeling": "1/8",
+       "defective pair": "1/8"
+      },
+      "long_term_positive": 2,
+      "long_term_negative": 2,
+      "notes": "Rates on a small, partly men's sample; teardown is 2018."
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "heel_note": "Low glued leather heel; exact height not published for the women's 1953.",
+      "toe_box_room": "Roomy for a loafer (editor wears with socks).",
+      "cushioning": "Minimal: thin leather sole, no heel padding.",
+      "break_in": "Little; flexible from the start.",
+      "sizing_advice": "Gucci loafers commonly run large; many owners size a half down. Try in store.",
+      "slip_risk": "Higher when new: thin smooth leather sole.",
+      "resolable": "Yes (Blake): Gucci resoles in about 2-3 months, or a skilled cobbler.",
+      "rubber_half_sole_option": "Yes. A cobbler can add a thin rubber half-sole and toe taps; recommended on a sole this thin.",
+      "where_to_try": "Gucci boutiques (Fifth Avenue, NYC); Bergdorf Goodman, Saks, Bloomingdale's, Nordstrom.",
+      "returns": "Nordstrom: free returns, no fixed window shown on the product page.",
+      "caveat": "Iconic and light on the foot, but the textile lining and thin sole are not what $1,090 used to buy; add a rubber half-sole."
+     },
+     "sources": [
+      "https://www.gentlemansgazette.com/is-it-worth-gucci-loafers/",
+      "https://www.net-a-porter.com/en-us/shop/product/gucci/shoes/loafers/horsebit-1953-leather-loafers/1647597356260672",
+      "https://www.aol.com/articles/15-most-comfortable-women-loafers-100000624.html",
+      "https://www.styleforum.net/threads/gucci-1953-horsebit-loafer.384113/"
+     ],
+     "quality_1_10": 6.33,
+     "evidenced_weight": 1.0,
+     "comfort_evidenced": true,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Jordaan horsebit loafer (women's, calf)",
+     "why_core": "The slimmer, almond-toe horsebit loafer that Gucci has sold since the mid-2010s; Nordstrom's most-reviewed women's Gucci loafer.",
+     "price_usd": 1090,
+     "price_source": "https://www.nordstrom.com/s/gucci-jordaan-bit-loafer-women/7839283 (Nordstrom, checked 2026-12-01)",
+     "spec_sheet": {
+      "upper": "smooth calfskin",
+      "lining": "leather",
+      "insole": null,
+      "sole": "leather",
+      "heel_mm": 13,
+      "construction": "undisclosed",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://www.nordstrom.com/s/gucci-jordaan-bit-loafer-women/7839283"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Calfskin upper with leather lining and leather sole (retailer spec); tannery unnamed. Retailer copy only, so capped at 3.5.",
+       "sources": [
+        "https://www.nordstrom.com/s/gucci-jordaan-bit-loafer-women/7839283"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed for the women's Jordaan.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 4.0,
+       "basis": "owner_report",
+       "evidence": "Nordstrom women's: n=31, 87% four or five stars, 10% two stars; comfort is the top-tagged praise and owners say the soft leather moulds to the foot. Complaints are sizing inconsistency and narrowness for some. Shrunk with n=31.",
+       "sources": [
+        "https://www.nordstrom.com/s/gucci-jordaan-bit-loafer-women/7839283"
+       ],
+       "n": 31,
+       "raw_before_shrinkage": 4.25
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Two reports of worn or damaged pairs received, which is a QC issue, not wear. No long-term reports.",
+       "sources": [
+        "https://www.nordstrom.com/s/gucci-jordaan-bit-loafer-women/7839283"
+       ]
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up assessment of the women's Jordaan.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Nordstrom women's Jordaan (31)"
+      ],
+      "n": 31,
+      "defect_mentions": {
+       "sizing inconsistent": "several (count not shown)",
+       "narrow": "1+",
+       "worn or damaged on arrival": "2/31"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Men's Jordaan on Nordstrom (n=81, 4.3) is not counted against this piece."
+     },
+     "guidance": {
+      "heel_height_mm": 13,
+      "toe_box_room": "Almond toe; narrow for some feet.",
+      "cushioning": "Leather insole, no stated padding.",
+      "break_in": "Little; owners say the leather moulds quickly.",
+      "sizing_advice": "Nordstrom shoppers call it true to size, but several needed a half size down; Mytheresa advises a half size down. Try both.",
+      "slip_risk": "Higher when new: leather sole.",
+      "resolable": "Leather sole, so a cobbler can resole or half-sole; method undisclosed.",
+      "rubber_half_sole_option": "Yes, recommended.",
+      "where_to_try": "Gucci boutiques; Nordstrom, Saks, Bloomingdale's.",
+      "returns": "Nordstrom: free returns.",
+      "caveat": "Comfortable from the start for most, but sizing varies pair to pair; check fit in person."
+     },
+     "sources": [
+      "https://www.nordstrom.com/s/gucci-jordaan-bit-loafer-women/7839283"
+     ],
+     "quality_1_10": 7.6,
+     "evidenced_weight": 0.5,
+     "comfort_evidenced": true,
+     "in_brand_mean": true
+    }
+   ],
+   "brand_quality": {
+    "mean_1_10": 6.96,
+    "spread": 1.27,
+    "pieces_in_mean": [
+     "Horsebit 1953 loafer (calf)",
+     "Jordaan horsebit loafer (women's, calf)"
+    ],
+    "pieces_excluded": [],
+    "rule": "piece enters the mean only with >=50% of quality weight evidenced AND comfort evidenced (comfort is required)"
+   },
+   "status": "ranked",
+   "brand_quality_note": "The Jordaan rates higher than the 1953 on owner comfort; the 1953 is the icon but now has a textile lining and a thin, short sole. Buy the Jordaan for walking, the 1953 for the name, and half-sole either.",
+   "desirability": {
+    "resale_pct": 42,
+    "resale_source": "https://poshmark.com/brand/Gucci-Women-Shoes-Flats_&_Loafers?availability=sold_out; https://www.therealreal.com/designers/gucci/women/shoes/pumps",
+    "resale_score": 4.2,
+    "demand_score": 9.5,
+    "insider_score": 9.5,
+    "fullprice_score": 6,
+    "staying_power": 8,
+    "taste_score": 6,
+    "since_year": 1953,
+    "evidence": {
+     "resale": {
+      "note": "42% of retail. Poshmark sold Gucci loafers n=18 (median 42%); all flats n=29 (41%). Old TRR 'up to 80%' claim (2017-19) not reused. TRR Gucci pumps asking median 43% (n=20) agrees.",
+      "sources": [
+       "https://poshmark.com/brand/Gucci-Women-Shoes-Flats_&_Loafers?availability=sold_out",
+       "https://www.therealreal.com/designers/gucci/women/shoes/pumps"
+      ]
+     },
+     "demand": {
+      "note": "Within-category (research_v3/shoe_desirability_cat.json): Named in 10 of 14, the clear leader. The Horsebit loafer (1953) is named by InStyle. Luxury London calls the Princetown one of its best-selling shoes.",
+      "sources": [
+       "https://www.whowhatwear.com/uk/best-designer-shoes",
+       "https://www.net-a-porter.com/porter/article-74d7d8988c53bb6b/fashion/fashion-memo/best-loafers-for-women",
+       "https://www.whowhatwear.com/best-loafers-for-women",
+       "https://www.marieclaire.com/fashion/g32099099/best-loafers-for-women/",
+       "https://www.net-a-porter.com/porter/article-5395e41f6e7285eb/",
+       "https://www.whowhatwear.com/fashion/shoes/best-gathered-loafers",
+       "https://www.whowhatwear.com/fashion/shoes/best-brown-loafers-for-women",
+       "https://luxurylondon.co.uk/style/accessories/best-womens-loafers/",
+       "https://www.whowhatwear.com/uk/best-loafers-for-women",
+       "https://marieclaire.com.au/shopping/best-loafers-women",
+       "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+      ]
+     },
+     "insider": {
+      "note": "Within-category insider_cat from research_v3/shoe_desirability_cat.json; icons: Gucci Horsebit loafer (Jordaan, 1953), Princetown",
+      "sources": [
+       "https://www.whowhatwear.com/uk/best-designer-shoes",
+       "https://www.net-a-porter.com/porter/article-74d7d8988c53bb6b/fashion/fashion-memo/best-loafers-for-women",
+       "https://www.whowhatwear.com/best-loafers-for-women",
+       "https://www.marieclaire.com/fashion/g32099099/best-loafers-for-women/",
+       "https://www.net-a-porter.com/porter/article-5395e41f6e7285eb/",
+       "https://www.whowhatwear.com/fashion/shoes/best-gathered-loafers",
+       "https://www.whowhatwear.com/fashion/shoes/best-brown-loafers-for-women",
+       "https://luxurylondon.co.uk/style/accessories/best-womens-loafers/",
+       "https://www.whowhatwear.com/uk/best-loafers-for-women",
+       "https://marieclaire.com.au/shopping/best-loafers-women",
+       "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+      ]
+     },
+     "fullprice": {
+      "note": "Brand-level: carried by Mytheresa but absent from its shoe sale (2026-11-30); Gucci outlets exist (not verified this pass).",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/shoes",
+       "https://www.mytheresa.com/us/en/women/sale/shoes"
+      ]
+     },
+     "taste": {
+      "note": "Horsebit is house hardware rather than a wordmark; reads as visible branded hardware, scored between discreet hardware and signature design.",
+      "sources": [
+       "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment"
+      ]
+     }
+    },
+    "score": 7.42,
+    "tackiness_penalty": 0,
+    "carried_from": "research/desirability_8b/flats_loafers.json (resale, full-price, staying power, taste) + research_v3/shoe_desirability_cat.json (demand_cat, insider_cat); re-weighted to rubric v3",
+    "confidence": "medium"
+   },
+   "red_team": "Lining downgraded from leather to textile while price rose about 63% since 2018 (teardown). A sole-crumbling report concerns the Brixton, not the 1953, and is excluded. Gucci revenue fell 22% in 2025 (desirability file).",
+   "positive_evidence": "Large Nordstrom sample on the women's Jordaan is strongly positive on comfort; editors keep the 1953 for years.",
+   "confidence": "medium"
+  },
+  {
+   "brand": "Church's",
+   "pieces": [
+    {
+     "name": "Pembrey W loafer (polished fumé calf)",
+     "why_core": "Listed by Church's as a women's 'icon'; the house's main women's loafer. Church's women's range has no other long-running loafer with evidence, so one piece is used.",
+     "price_usd": 1150,
+     "price_source": "https://church-footwear.com/us/en/p/polished-fume-loafer/DD0046_9EM_F0ADY (Church's US site listing, checked 2026-12-01; Net-a-Porter US $1,100)",
+     "spec_sheet": {
+      "upper": "polished fumé (binder-finished) calf",
+      "lining": "unlined",
+      "insole": "leather",
+      "sole": "leather, stacked heel",
+      "construction": "Blake (retailer)",
+      "made_in": "unconfirmed (one reviewer says England; retailer says imported)",
+      "disclosure": 2,
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/product/church-s/shoes/loafers/pembrey-w-leather-loafers/1647597348664287",
+       "https://church-footwear.com/us/en/p/polished-fume-loafer/DD0046_9EM_F0ADY"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.0,
+       "basis": "spec+photo",
+       "evidence": "Polished fumé is a glossy corrected-type coating with no visible grain (NAP close-up); unlined.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/church-s/shoes/loafers/pembrey-w-leather-loafers/1647597348664287",
+        "https://www.net-a-porter.com/variants/images/1647597348664287/cu/w2000_q60.jpg",
+        "https://theshoesnobblog.com/downfall-of-churchs-shoes/"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Blake with leather insole and leather sole; resoleable on a Blake machine. Not Goodyear like the men's classics. Retailer spec only.",
+       "sources": [
+        "https://www.net-a-porter.com/en-us/shop/product/church-s/shoes/loafers/pembrey-w-leather-loafers/1647597348664287"
+       ]
+      },
+      "Comfort and wear": {
+       "score": 4.0,
+       "basis": "owner_report",
+       "evidence": "Zappos (n=5): 4 of 5 rate comfort 5/5, none negative; true to size, snug for narrow feet. Shrunk with n=5.",
+       "sources": [
+        "https://www.zappos.com/product/review/9032965"
+       ],
+       "n": 5,
+       "raw_before_shrinkage": 4.5
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Only brand-level complaints (soles wearing through, cracking) exist; none concern the Pembrey, so not scored.",
+       "sources": [
+        "https://theshoesnobblog.com/downfall-of-churchs-shoes/"
+       ]
+      },
+      "Finishing and silhouette": {
+       "score": 3.0,
+       "basis": "photo+owner",
+       "evidence": "Even stitch rows and sealed edges (3.5) on a sturdy, ordinary college-penny last (3); coated leather looks plastic in close-up (2). One of 5 owners said it looked cheap after a few wears.",
+       "sources": [
+        "https://www.net-a-porter.com/variants/images/1647597348664287/cu/w2000_q60.jpg",
+        "https://www.zappos.com/product/review/9032965"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Zappos Pembrey (5)"
+      ],
+      "n": 5,
+      "defect_mentions": {
+       "cheap-looking finish": "1/5"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "heel_note": "Low stacked leather heel.",
+      "toe_box_room": "Rounded, slightly upturned toe; snug for narrow feet.",
+      "cushioning": "Leather insole, thick leather sole; unlined upper.",
+      "break_in": "Owners report little; coated calf is stiff at first.",
+      "sizing_advice": "True to size (Zappos owners).",
+      "slip_risk": "Moderate: leather sole until scuffed or half-soled.",
+      "resolable": "Yes (Blake); Church's and good cobblers resole.",
+      "rubber_half_sole_option": "Yes.",
+      "where_to_try": "Church's boutique, Madison Avenue NYC; Net-a-Porter and Zappos online.",
+      "returns": null,
+      "caveat": "Comfortable and resoleable, but the shiny coated leather is the weak point: it creases and scuffs rather than ageing well."
+     },
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/product/church-s/shoes/loafers/pembrey-w-leather-loafers/1647597348664287",
+      "https://www.zappos.com/product/review/9032965",
+      "https://church-footwear.com/us/en/p/polished-fume-loafer/DD0046_9EM_F0ADY"
+     ],
+     "quality_1_10": 7.0,
+     "evidenced_weight": 0.85,
+     "comfort_evidenced": true,
+     "in_brand_mean": true
+    }
+   ],
+   "brand_quality": {
+    "mean_1_10": 7.0,
+    "spread": 0.0,
+    "pieces_in_mean": [
+     "Pembrey W loafer (polished fumé calf)"
+    ],
+    "pieces_excluded": [],
+    "rule": "piece enters the mean only with >=50% of quality weight evidenced AND comfort evidenced (comfort is required)"
+   },
+   "status": "ranked",
+   "brand_quality_note": "One core women's loafer: honest Blake build and good owner comfort on a small sample, let down by coated leather. The men's Goodyear reputation does not carry over to the women's Pembrey.",
+   "desirability": {
+    "resale_pct": 15,
+    "resale_source": "https://poshmark.com/brand/Church's-Women-Shoes?availability=sold_out",
+    "resale_score": 2.0,
+    "demand_score": 1.0,
+    "insider_score": 4.5,
+    "fullprice_score": 4,
+    "staying_power": 5,
+    "taste_score": 9,
+    "since_year": null,
+    "evidence": {
+     "resale": {
+      "note": "15% of retail. Poshmark sold Church's flats n=9 (median 15%); all Church's n=18 (19%).",
+      "sources": [
+       "https://poshmark.com/brand/Church's-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Within-category (research_v3/shoe_desirability_cat.json): Named in 0 of 14 women's lists checked.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Within-category insider_cat from research_v3/shoe_desirability_cat.json; icons: ",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "On NAP sale at 40% off (2026-11-30); earlier research saw the Pembrey at $660 vs $1,100.",
+      "sources": [
+       "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+      ]
+     },
+     "taste": {
+      "note": "Unbranded penny loafer; polished binder finish is the only visible signature.",
+      "sources": [
+       "research/desirability.json (shoes; sources inside)"
+      ]
+     }
+    },
+    "score": 3.55,
+    "tackiness_penalty": 0,
+    "carried_from": "research/desirability_8b/flats_loafers.json (resale, full-price, staying power, taste) + research_v3/shoe_desirability_cat.json (demand_cat, insider_cat); re-weighted to rubric v3",
+    "confidence": "medium"
+   },
+   "red_team": "Prada-owned since 1999; long-running decline threads and a 40-50% price rise in 2021 (brand-level, not counted against the Pembrey's score).",
+   "positive_evidence": "All Zappos owners who rated comfort rated it highly; true to size.",
+   "confidence": "low"
+  },
+  {
+   "brand": "Hermès",
+   "pieces": [
+    {
+     "name": "Oran sandal (box calf)",
+     "why_core": "Hermès's best-known flat, sold for decades and Fashionphile's most-shopped shoe in 2026; included because the brief names it, though it is a flat slide rather than a closed flat.",
+     "price_usd": 700,
+     "price_source": "https://glamourandgains.com/hermes-oran-sandals-review/ (owner blog, Jan-Mar 2025: about $700 to over $1,000 by material after a price rise; $660 in Dec 2022 per https://petiteinparis.com/hermes-oran-sandals-review-are-they-worth-it; hermes.com not fetched, so approximate)",
+     "spec_sheet": {
+      "upper": "box calfskin (also Epsom, woolskin, suede goatskin)",
+      "lining": null,
+      "insole": "padded leather",
+      "sole": "leather-based (owner); sole design updated recently",
+      "construction": "undisclosed",
+      "made_in": "Italy (owner blog)",
+      "disclosure": 1,
+      "sources": [
+       "https://glamourandgains.com/hermes-oran-sandals-review/",
+       "https://www.fashionphile.com/blogs/academy/hermes-oran-sandal-guide",
+       "https://fashionjackson.com/my-honest-review-of-the-hermes-oran-sandals/amp"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "owner+spec",
+       "evidence": "Box calf, which an owner finds more scratch-resistant than lamb; lining and tannery unknown.",
+       "sources": [
+        "https://glamourandgains.com/hermes-oran-sandals-review/",
+        "https://www.fashionphile.com/blogs/academy/hermes-oran-sandal-guide"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 3.75,
+       "basis": "owner_report",
+       "evidence": "Three independent owners (multi-season to five years): comfortable for all-day city walking once broken in; one had blisters on the sides for the first two weeks, another found the leather stiff at first; no arch support. Shrunk with n=3.",
+       "sources": [
+        "https://fashionjackson.com/my-honest-review-of-the-hermes-oran-sandals/amp",
+        "https://petiteinparis.com/hermes-oran-sandals-review-are-they-worth-it",
+        "https://glamourandgains.com/hermes-oran-sandals-review/"
+       ],
+       "n": 3,
+       "raw_before_shrinkage": 4.0
+      },
+      "Durability": {
+       "score": 3.0,
+       "basis": "owner_report",
+       "evidence": "Two owners wearing pairs several times a week over several summers to five years report they still look very good. n=2, shrunk to median.",
+       "sources": [
+        "https://fashionjackson.com/my-honest-review-of-the-hermes-oran-sandals/amp",
+        "https://petiteinparis.com/hermes-oran-sandals-review-are-they-worth-it"
+       ],
+       "n": 2,
+       "raw_before_shrinkage": 4.0
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up assessment.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "fashionjackson.com owner (3 pairs)",
+       "petiteinparis.com owner (5 years)",
+       "glamourandgains.com owner"
+      ],
+      "n": 3,
+      "defect_mentions": {
+       "break-in blisters": "1/3",
+       "stiff at first": "1/3"
+      },
+      "long_term_positive": 2,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "heel_note": "Flat.",
+      "toe_box_room": "Open toe; owners find it a little wide with a high-cut strap.",
+      "cushioning": "Padded leather insole; no arch support.",
+      "break_in": "One to two weeks; the H strap loosens and moulds.",
+      "sizing_advice": "French sizing, true to size for narrow and average feet; wide feet go up a half size.",
+      "slip_risk": "Backless slide: heel can lift and catch, and a leather sole is slick when new. A real fall risk on stairs or uneven ground.",
+      "resolable": "Hermès handles repairs through its stores (general policy); sole repair specifics not confirmed.",
+      "rubber_half_sole_option": "A cobbler can add a thin rubber sole to a leather sole; not confirmed for the current Oran.",
+      "where_to_try": "Hermès boutiques only (Madison Avenue, NYC, and other US stores); sizing differs by leather, so try in person.",
+      "returns": null,
+      "caveat": "Comfortable and durable for a slide, but backless with no arch support: a summer errand shoe, not a walking shoe for unsteady feet."
+     },
+     "sources": [
+      "https://fashionjackson.com/my-honest-review-of-the-hermes-oran-sandals/amp",
+      "https://petiteinparis.com/hermes-oran-sandals-review-are-they-worth-it",
+      "https://glamourandgains.com/hermes-oran-sandals-review/",
+      "https://www.fashionphile.com/blogs/academy/hermes-oran-sandal-guide"
+     ],
+     "quality_1_10": 7.0,
+     "evidenced_weight": 0.65,
+     "comfort_evidenced": true,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Paris loafer (goatskin)",
+     "why_core": "The long-running Hermès women's loafer with the H cut-out, the brand's core closed flat.",
+     "price_usd": 1450,
+     "price_source": "https://baguseek.com/complete-guide-to-hermes-loafers (BagUSeek guide, prices observed April 2026: about $1,450-1,500; $1,300 in July 2025)",
+     "spec_sheet": {
+      "upper": "goatskin (calf on some colours)",
+      "lining": "goatskin",
+      "insole": "goatskin",
+      "sole": "rubber with leather heel (resale listing)",
+      "heel_mm": 17,
+      "construction": "undisclosed",
+      "made_in": "Italy (resale listing)",
+      "disclosure": 2,
+      "sources": [
+       "https://www.1stdibs.com/fashion/accessories/shoes/hermes-paris-loafers/id-v_19209512",
+       "https://baguseek.com/complete-guide-to-hermes-loafers"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4.0,
+       "basis": "spec",
+       "evidence": "Goatskin upper with full goatskin lining and insole; an owner says it creases very easily.",
+       "sources": [
+        "https://www.1stdibs.com/fashion/accessories/shoes/hermes-paris-loafers/id-v_19209512",
+        "https://glamourandgains.com/hermes-loafers-womens/"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "One owner needed no break-in but had heel rub without socks (n=1); a 2026 guide summarises community views as narrow and polarising. Under threshold; not scored.",
+       "sources": [
+        "https://glamourandgains.com/hermes-loafers-womens/",
+        "https://baguseek.com/complete-guide-to-hermes-loafers"
+       ],
+       "n": 1
+      },
+      "Durability": {
+       "score": 3.0,
+       "basis": "proxy",
+       "evidence": "Resale condition notes show vamp creasing, sole scuffs and one pair with misshapen uppers; no long-term owner reports.",
+       "sources": [
+        "https://www.fashionphile.com/p/hermes-goatskin-womens-paris-loafers-41-acajou-1414112",
+        "https://www.therealreal.com/products/details/HERMES-PARIS-LEATHER-LOAFERS-PJQIF"
+       ]
+      },
+      "Finishing and silhouette": {
+       "score": 4.5,
+       "basis": "photo",
+       "evidence": "Slim, low almond toe on a thin sole; crisp painted edge piping and cleanly set H hardware.",
+       "sources": [
+        "https://www.fashionphile.com/cdn/shop/files/a1a9b96a690e5481a6d274b4b96a6cd4.jpg?v=1753270862&width=1946"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "glamourandgains.com owner",
+       "BagUSeek guide",
+       "Fashionphile and TheRealReal condition notes"
+      ],
+      "n": 1,
+      "defect_mentions": {
+       "easy creasing": "1/1 owner + resale notes"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": 17,
+      "toe_box_room": "Narrow; poor match for a wide forefoot.",
+      "cushioning": "Thin sole; not stated.",
+      "break_in": "Little (single owner).",
+      "sizing_advice": "Narrow and inconsistent; try in a boutique.",
+      "slip_risk": "Low to moderate: rubber sole.",
+      "resolable": "Hermès repairs through its stores.",
+      "rubber_half_sole_option": "Not needed.",
+      "where_to_try": "Hermès boutiques only.",
+      "returns": null,
+      "caveat": "Exquisite finish, but narrow and soft goatskin creases fast; the guide steers comfort-first buyers to the Royal."
+     },
+     "sources": [
+      "https://baguseek.com/complete-guide-to-hermes-loafers",
+      "https://glamourandgains.com/hermes-loafers-womens/",
+      "https://www.fashionphile.com/p/hermes-goatskin-womens-paris-loafers-41-acajou-1414112"
+     ],
+     "quality_1_10": 7.56,
+     "evidenced_weight": 0.45,
+     "comfort_evidenced": false,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Royal loafer",
+     "why_core": "Fringed Hermès loafer sold in many colours each season; the guide recommends it over the Paris for comfort.",
+     "price_usd": 1500,
+     "price_source": "https://baguseek.com/complete-guide-to-hermes-loafers (about $1,500, observed April 2026; hermes.com not fetched)",
+     "spec_sheet": {
+      "upper": "goatskin or suede goatskin (resale listing titles)",
+      "lining": null,
+      "insole": null,
+      "sole": "rubber",
+      "construction": "undisclosed",
+      "made_in": null,
+      "disclosure": 1,
+      "sources": [
+       "https://baguseek.com/complete-guide-to-hermes-loafers",
+       "https://www.fashionphile.com/products/hermes-goatskin-womens-royal-loafers-41-naturel-1494994"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Goatskin or suede goatskin; lining unknown.",
+       "sources": [
+        "https://www.fashionphile.com/products/hermes-goatskin-womens-royal-loafers-41-naturel-1494994"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "Guide summarises owners as positive after a short break-in, but gives no count; not scored.",
+       "sources": [
+        "https://baguseek.com/complete-guide-to-hermes-loafers"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up assessment.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "BagUSeek guide (aggregated)"
+      ],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": "Near true to size but narrow (guide).",
+      "cushioning": null,
+      "break_in": "Short (guide).",
+      "sizing_advice": "Close to true to size; narrow.",
+      "slip_risk": "Low: rubber sole.",
+      "resolable": "Hermès repairs through its stores.",
+      "rubber_half_sole_option": "Not needed.",
+      "where_to_try": "Hermès boutiques only.",
+      "returns": null,
+      "caveat": "Probably the most walkable Hermès loafer, but no independent wear evidence yet."
+     },
+     "sources": [
+      "https://baguseek.com/complete-guide-to-hermes-loafers"
+     ],
+     "quality_1_10": 7.0,
+     "evidenced_weight": 0.2,
+     "comfort_evidenced": false,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality": {
+    "mean_1_10": 7.0,
+    "spread": 0.0,
+    "pieces_in_mean": [
+     "Oran sandal (box calf)"
+    ],
+    "pieces_excluded": [
+     "Paris loafer (goatskin)",
+     "Royal loafer"
+    ],
+    "rule": "piece enters the mean only with >=50% of quality weight evidenced AND comfort evidenced (comfort is required)"
+   },
+   "status": "ranked",
+   "brand_quality_note": "Ranked on the Oran only. The Paris loafer has the finest finishing in the set but too little wear evidence; the Royal is unevidenced. Narrow fits throughout.",
+   "desirability": {
+    "resale_pct": 32,
+    "resale_source": "https://poshmark.com/brand/Hermes-Women-Shoes?availability=sold_out; https://www.fashionphile.com/p/hermes-goatskin-womens-paris-loafers-41-acajou-1414112",
+    "resale_score": 2.93,
+    "demand_score": 1.0,
+    "insider_score": 9,
+    "fullprice_score": 9,
+    "staying_power": 6,
+    "taste_score": 5,
+    "since_year": null,
+    "evidence": {
+     "resale": {
+      "note": "32% of retail. Brand-level: Poshmark sold Hermès shoes n=23 (median 32%; flats subset n=5 at 27%). One Fashionphile Paris loafer sold at 50%. TRR Hermès boots asking 54% (n=76).",
+      "sources": [
+       "https://poshmark.com/brand/Hermes-Women-Shoes?availability=sold_out",
+       "https://www.fashionphile.com/p/hermes-goatskin-womens-paris-loafers-41-acajou-1414112"
+      ]
+     },
+     "demand": {
+      "note": "Within-category (research_v3/shoe_desirability_cat.json): Named in 0 of 14: Hermès sells shoes only through its own stores, so retailer and affiliate edits do not cover it. TRR (2024) says the flat Oran holds resale value. Paris loafer icon named in the brief; not source-verified in this pass. A low demand_cat here reflects list coverage, not low demand.",
+      "sources": [
+       "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+      ]
+     },
+     "insider": {
+      "note": "Within-category insider_cat from research_v3/shoe_desirability_cat.json; icons: Hermès Oran, Paris loafer",
+      "sources": [
+       "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in"
+      ]
+     },
+     "fullprice": {
+      "note": "No public sales; twice-yearly Paris sample sales only (Yahoo Finance). Not wholesaled to Mytheresa or NAP.",
+      "sources": [
+       "https://finance.yahoo.com/news/10-brands-never-sale-110003779.html",
+       "https://www.mytheresa.com/us/en/women/shoes"
+      ]
+     },
+     "taste": {
+      "note": "H-shaped metal hardware on the vamp: a logo-form buckle, moderate visibility.",
+      "sources": [
+       "research/desirability.json (shoes; sources inside)"
+      ]
+     }
+    },
+    "score": 4.84,
+    "tackiness_penalty": -0.25,
+    "carried_from": "research/desirability_8b/flats_loafers.json (resale, full-price, staying power, taste) + research_v3/shoe_desirability_cat.json (demand_cat, insider_cat); re-weighted to rubric v3",
+    "confidence": "medium",
+    "note": "demand_cat is understated: Hermès shoes are sold only in its own stores, outside retailer edit lists."
+   },
+   "red_team": "Women's shoes are made in Italy, not France. Paris loafer price rose about $1,300 (Jul 2025) to $1,450+ (2026). A PurseForum thread on sole scuffing could not be fetched. Oran price rose from $660 (2022) to about $700+ (2025).",
+   "positive_evidence": "Multi-year owners of the Oran report durable leather and all-day comfort after break-in.",
+   "confidence": "low"
+  },
+  {
+   "brand": "Ferragamo",
+   "pieces": [
+    {
+     "name": "Varina ballet flat (calf / patent cap)",
+     "why_core": "The low bow ballerina sold since the 2000s alongside the Vara pump; Ferragamo's core flat and its most-reviewed women's flat at Nordstrom.",
+     "price_usd": 780,
+     "price_source": "https://www.nordstrom.com/s/ferragamo-varina-leather-flat-women/2950723 (Nordstrom, checked 2026-12-01; Mytheresa US lists $850)",
+     "spec_sheet": {
+      "upper": "calf / nappa with patent cap",
+      "lining": "leather",
+      "insole": "leather",
+      "sole": "rubber on the current version (older pairs leather)",
+      "widths": "B and C at Nordstrom",
+      "construction": "undisclosed",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/ferragamo-varina-leather-ballet-flats-black-p01090792",
+       "https://www.nordstrom.com/s/ferragamo-varina-leather-flat-women/2950723"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Calf upper with full leather lining and leather insole; tannery unnamed.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/ferragamo-varina-leather-ballet-flats-black-p01090792"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Attachment method undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 3.75,
+       "basis": "owner_report",
+       "evidence": "Nordstrom (n=82): 88% four or five stars, 9% one or two; comfort is the second most-tagged praise (18 tags) and shoppers call it true to size. Zappos (24 of 53 read) is split, about 7 comfortable vs 8 citing narrowness, pinching or a stiff heel, and about 5 mention break-in. Combined raw 3.75, n about 106.",
+       "sources": [
+        "https://www.nordstrom.com/s/ferragamo-varina-leather-flat-women/2950723",
+        "https://www.zappos.com/product/review/7688370"
+       ],
+       "n": 106,
+       "raw_before_shrinkage": 3.75
+      },
+      "Durability": {
+       "score": 3.25,
+       "basis": "owner_report",
+       "evidence": "Zappos: about 4 of 24 repeat buyers describe years of wear; 1 of 24 had a sole chip after the first wear; no peeling or cracking. Shrunk with n=24.",
+       "sources": [
+        "https://www.zappos.com/product/review/7688370"
+       ],
+       "n": 24,
+       "raw_before_shrinkage": 3.5
+      },
+      "Finishing and silhouette": {
+       "score": 3.5,
+       "basis": "photo",
+       "evidence": "Neat contrast piping and cleanly turned edges (4); pretty but conventional, slightly broad round toe (3.5); good plain calf surface (3.5).",
+       "sources": [
+        "https://www.mytheresa.com/image/1094/1238/100/28/P01090792_d2.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Nordstrom Varina (82, rating breakdown and tags)",
+       "Zappos Varina (24 of 53 read)"
+      ],
+      "n": 106,
+      "defect_mentions": {
+       "narrow or pinching (Zappos)": "about 8/24",
+       "sole chip": "1/24",
+       "slippery sole (older leather-sole version)": "2/24"
+      },
+      "long_term_positive": 4,
+      "long_term_negative": 0,
+      "notes": "Nordstrom one/two-star share is 9% of 82 (about 7 reviews); reasons not itemised."
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "heel_note": "Very low; Ferragamo does not state the height on retailer pages read.",
+      "toe_box_room": "Round toe; narrow in the standard B width. Nordstrom stocks a C (wider) width, rare at this level.",
+      "cushioning": "Leather insole; thin sole.",
+      "break_in": "Some owners need a few wears at the heel.",
+      "sizing_advice": "True to size (Nordstrom); go to the C width rather than up a size if your foot is wide.",
+      "slip_risk": "Low on the current rubber sole; older leather-sole pairs were slippery.",
+      "resolable": "Ferragamo boutiques offer repair; a cobbler can replace a worn rubber sole.",
+      "rubber_half_sole_option": "Not needed on the current version.",
+      "where_to_try": "Ferragamo boutiques (Fifth Avenue, NYC); Nordstrom, Saks, Neiman Marcus, Bloomingdale's.",
+      "returns": "Nordstrom: free returns.",
+      "caveat": "Reliable and offered in a wider width, but the B width pinches many feet; try the C."
+     },
+     "sources": [
+      "https://www.nordstrom.com/s/ferragamo-varina-leather-flat-women/2950723",
+      "https://www.zappos.com/product/review/7688370",
+      "https://www.mytheresa.com/us/en/women/ferragamo-varina-leather-ballet-flats-black-p01090792"
+     ],
+     "quality_1_10": 7.1,
+     "evidenced_weight": 0.75,
+     "comfort_evidenced": true,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Maryan Gancini moc-toe loafer",
+     "why_core": "Ferragamo's long-running soft moccasin loafer with the Gancini bit; editors report owning pairs for over five years.",
+     "price_usd": 1090,
+     "price_source": "https://www.nordstrom.com/s/ferragamo-maryan-soft-loafer/8979946 (Nordstrom regular price, suede; on 40% Cyber Sale markdown at check, 2026-12-01; PureWow lists leather at $980)",
+     "spec_sheet": {
+      "upper": "calf suede or calf leather",
+      "lining": "leather",
+      "insole": null,
+      "sole": "leather, slight stacked heel",
+      "widths": "C",
+      "construction": "undisclosed (resoled several times by an editor, so repairable)",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://www.nordstrom.com/s/ferragamo-maryan-soft-loafer/8979946",
+       "https://www.aol.com/articles/15-most-comfortable-women-loafers-100000624.html"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec+editor",
+       "evidence": "Calf suede or leather with leather lining and sole (retailer); editors describe very soft leather.",
+       "sources": [
+        "https://www.nordstrom.com/s/ferragamo-maryan-soft-loafer/8979946",
+        "https://www.aol.com/articles/15-most-comfortable-women-loafers-100000624.html"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Method undisclosed; repairability shown by repeated resoling (see Durability).",
+       "sources": [
+        "https://www.aol.com/articles/15-most-comfortable-women-loafers-100000624.html"
+       ]
+      },
+      "Comfort and wear": {
+       "score": 4.0,
+       "basis": "editor_wear",
+       "evidence": "Two PureWow editors who own pairs: no break-in, very soft leather, true to size; some other reviewers say they run big. Editor long-term ownership, not a structured test.",
+       "sources": [
+        "https://www.aol.com/articles/15-most-comfortable-women-loafers-100000624.html"
+       ]
+      },
+      "Durability": {
+       "score": 3.25,
+       "basis": "editor_longterm",
+       "evidence": "One editor has worn hers frequently for over five years; another has had hers resoled several times with uppers still in good shape. n=2, shrunk.",
+       "sources": [
+        "https://www.aol.com/articles/15-most-comfortable-women-loafers-100000624.html"
+       ],
+       "n": 2,
+       "raw_before_shrinkage": 4.5
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up assessment.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "PureWow editors (2)",
+       "Nordstrom (0 reviews)"
+      ],
+      "n": 2,
+      "defect_mentions": {},
+      "long_term_positive": 2,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "heel_note": "Slight stacked heel.",
+      "toe_box_room": "Soft moc toe; C width (medium-wide) at Nordstrom.",
+      "cushioning": "Soft unstructured upper; padding not stated.",
+      "break_in": "None reported by editors.",
+      "sizing_advice": "True to size per editors and brand; some say it runs big, so narrow feet may go a half size down.",
+      "slip_risk": "Moderate: leather sole.",
+      "resolable": "Yes, resoled several times by one editor.",
+      "rubber_half_sole_option": "Yes.",
+      "where_to_try": "Ferragamo boutiques; Nordstrom.",
+      "returns": "Nordstrom: free returns.",
+      "caveat": "Soft and long-lived for editors, but the leather sole needs a rubber half-sole for wet pavements."
+     },
+     "sources": [
+      "https://www.nordstrom.com/s/ferragamo-maryan-soft-loafer/8979946",
+      "https://www.aol.com/articles/15-most-comfortable-women-loafers-100000624.html"
+     ],
+     "quality_1_10": 7.35,
+     "evidenced_weight": 0.65,
+     "comfort_evidenced": true,
+     "in_brand_mean": true
+    }
+   ],
+   "brand_quality": {
+    "mean_1_10": 7.22,
+    "spread": 0.25,
+    "pieces_in_mean": [
+     "Varina ballet flat (calf / patent cap)",
+     "Maryan Gancini moc-toe loafer"
+    ],
+    "pieces_excluded": [],
+    "rule": "piece enters the mean only with >=50% of quality weight evidenced AND comfort evidenced (comfort is required)"
+   },
+   "status": "ranked",
+   "brand_quality_note": "Two solid, comfortable flats with real owner and editor evidence and a wider width option. Construction is undisclosed throughout.",
+   "desirability": {
+    "resale_pct": 15,
+    "resale_source": "https://poshmark.com/brand/Salvatore_Ferragamo-Women-Shoes?availability=sold_out",
+    "resale_score": 2.0,
+    "demand_score": 1.0,
+    "insider_score": 6,
+    "fullprice_score": 3,
+    "staying_power": 6,
+    "taste_score": 6,
+    "since_year": 2000,
+    "evidence": {
+     "resale": {
+      "note": "15% of retail. Brand-level: Poshmark sold Ferragamo shoes n=15 (median 15%); flats subset n=4 (6%) too small; Varina pair n=2 in active listings ~53%.",
+      "sources": [
+       "https://poshmark.com/brand/Salvatore_Ferragamo-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Within-category (research_v3/shoe_desirability_cat.json): Named in 0 of 14 dated lists. Vara is on TRR's list (heel version), and InStyle cites Ferragamo's flats.",
+      "sources": [
+       "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+       "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+      ]
+     },
+     "insider": {
+      "note": "Within-category insider_cat from research_v3/shoe_desirability_cat.json; icons: Vara/Varina",
+      "sources": [
+       "https://realstyle.therealreal.com/top-20-designer-heels-to-invest-in",
+       "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+      ]
+     },
+     "fullprice": {
+      "note": "Ferragamo shoes on Mytheresa sale (2026-11-30); extensive outlet network (not verified this pass).",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/sale/shoes"
+      ]
+     },
+     "taste": {
+      "note": "Grosgrain Vara bow with small metal plaque: discreet logo hardware.",
+      "sources": [
+       "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment"
+      ]
+     }
+    },
+    "score": 3.5,
+    "tackiness_penalty": 0,
+    "carried_from": "research/desirability_8b/flats_loafers.json (resale, full-price, staying power, taste) + research_v3/shoe_desirability_cat.json (demand_cat, insider_cat); re-weighted to rubric v3",
+    "confidence": "medium"
+   },
+   "red_team": "A 2025 strategy blog alleges perceived quality decline (opinion, no shoe defects). A five-pair Varina owner prefers the old sole. Heavy markdowns at check (Maryan 40% off) show weak full-price discipline.",
+   "positive_evidence": "Large Nordstrom sample positive; editor pairs lasting 5+ years with resoles.",
+   "confidence": "medium"
+  },
+  {
+   "brand": "Tod's",
+   "pieces": [
+    {
+     "name": "Gommino driving shoe (calf or suede)",
+     "why_core": "Tod's founding product, sold since the late 1970s and the brand's named icon; Tod's women's range has no second flat of comparable standing with evidence, so one piece is used.",
+     "price_usd": 995,
+     "price_source": "https://www.mytheresa.com/us/en/women/tods-gommino-leather-driving-shoes-black-p01073506 (Mytheresa US full retail, shown 30% off; tods.com did not load; first pass)",
+     "spec_sheet": {
+      "upper": "calf or suede",
+      "lining": "undyed leather",
+      "insole": "leather sock over rubber wedge",
+      "sole": "leather with rubber pebbles",
+      "construction": "hand-sewn moc vamp (not a full moccasin); pebble sole, not resoleable",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/tods-gommino-leather-driving-shoes-black-p01073506",
+       "https://www.gentlemansgazette.com/tods-mocs-is-it-worth-it/",
+       "https://www.nordstrom.com/s/gommini-driving-shoe-women/5845553"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4.0,
+       "basis": "spec+photo",
+       "evidence": "Calf with full undyed leather lining that does not bleed; even, fine-grained calf in close-up.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/tods-gommino-leather-driving-shoes-black-p01073506",
+        "https://www.gentlemansgazette.com/tods-mocs-is-it-worth-it/",
+        "https://www.mytheresa.com/image/1094/1238/100/02/P01073506_d3.jpg"
+       ]
+      },
+      "Construction": {
+       "score": 3.0,
+       "basis": "expert",
+       "evidence": "Judged as a driver: hand-sewn vamp but a rubber wedge under the sock and a pebble sole that cannot be repaired once worn through (men's sibling teardown).",
+       "sources": [
+        "https://www.gentlemansgazette.com/tods-mocs-is-it-worth-it/"
+       ]
+      },
+      "Comfort and wear": {
+       "score": 4.0,
+       "basis": "owner_report",
+       "evidence": "Nordstrom women's (n=62): 94% four or five stars, 3% one star; reviewers call them very comfortable and say they stretch to the foot; one says little support, one says not comfortable. Shrunk with n=62.",
+       "sources": [
+        "https://www.nordstrom.com/s/gommini-driving-shoe-women/5845553"
+       ],
+       "n": 62,
+       "raw_before_shrinkage": 4.0
+      },
+      "Durability": {
+       "score": 3.0,
+       "basis": "anecdotal",
+       "evidence": "Expert: thin sole wears fast and shape loosens. Counter-reports: soles fine after airports and cobblestones (one Nordstrom owner), 3 years of near-daily mostly indoor wear (Permanent Style, men's). One pair arrived with a hole at the stitching (QC). Raw 2.75, n about 10, shrunk.",
+       "sources": [
+        "https://www.gentlemansgazette.com/tods-mocs-is-it-worth-it/",
+        "https://www.permanentstyle.com/2012/01/how-great-things-age-tods-driving-shoes.html",
+        "https://www.nordstrom.com/s/gommini-driving-shoe-women/5845553"
+       ],
+       "n": 10,
+       "raw_before_shrinkage": 2.75
+      },
+      "Finishing and silhouette": {
+       "score": 3.5,
+       "basis": "expert+photo",
+       "evidence": "Tight hand-sewn moc seam with pronounced vertical lines (3.5); casual, broad driver shape (3); good calf (4).",
+       "sources": [
+        "https://www.gentlemansgazette.com/tods-mocs-is-it-worth-it/",
+        "https://www.mytheresa.com/image/1094/1238/100/02/P01073506_d3.jpg"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Nordstrom women's Gommino (62; first page read)",
+       "Gentleman's Gazette (men's, expert)",
+       "Permanent Style (men's, 3-year owner)"
+      ],
+      "n": 62,
+      "defect_mentions": {
+       "one-star share": "3% of 62",
+       "hole at stitching on arrival": "1 of about 8 read",
+       "little support": "1 of about 8 read"
+      },
+      "long_term_positive": 2,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "heel_note": "Flat; pebbles wrap the heel.",
+      "toe_box_room": "Broad, soft, roomy.",
+      "cushioning": "Rubber wedge under a leather sock: cushier than a thin-soled loafer.",
+      "break_in": "Minimal; softens and stretches.",
+      "sizing_advice": "Conflicting: Nordstrom says true to size, Mytheresa says half size down, some owners go half up in suede. Try both.",
+      "slip_risk": "Moderate: pebbles grip on pavement, but leather shows between them and is slick on wet stone or polished floors.",
+      "resolable": "No. The pebble sole is part of the shoe; once worn through, it is done.",
+      "rubber_half_sole_option": "Not practical on a pebble sole.",
+      "where_to_try": "Tod's boutique, Madison Avenue NYC; Bloomingdale's (City Gommino); Nordstrom (women's sold out at check).",
+      "returns": null,
+      "caveat": "Very comfortable for errands and travel, but a driving shoe: the sole wears out on pavement and cannot be replaced."
+     },
+     "sources": [
+      "https://www.nordstrom.com/s/gommini-driving-shoe-women/5845553",
+      "https://www.gentlemansgazette.com/tods-mocs-is-it-worth-it/",
+      "https://www.permanentstyle.com/2012/01/how-great-things-age-tods-driving-shoes.html",
+      "https://www.mytheresa.com/us/en/women/tods-gommino-leather-driving-shoes-black-p01073506"
+     ],
+     "quality_1_10": 7.1,
+     "evidenced_weight": 1.0,
+     "comfort_evidenced": true,
+     "in_brand_mean": true
+    }
+   ],
+   "brand_quality": {
+    "mean_1_10": 7.1,
+    "spread": 0.0,
+    "pieces_in_mean": [
+     "Gommino driving shoe (calf or suede)"
+    ],
+    "pieces_excluded": [],
+    "rule": "piece enters the mean only with >=50% of quality weight evidenced AND comfort evidenced (comfort is required)"
+   },
+   "status": "ranked",
+   "brand_quality_note": "One true core flat. High owner comfort on a large sample; the deduction is the non-repairable pebble sole, not the leather.",
+   "desirability": {
+    "resale_pct": 22,
+    "resale_source": "https://poshmark.com/brand/Tod's-Women-Shoes?availability=sold_out",
+    "resale_score": 2.0,
+    "demand_score": 3.5,
+    "insider_score": 6.5,
+    "fullprice_score": 3,
+    "staying_power": 7,
+    "taste_score": 8,
+    "since_year": 1979,
+    "evidence": {
+     "resale": {
+      "note": "22% of retail. Poshmark sold Tod's flats n=16 (median 22%; Gommino subset n=3 at 43%).",
+      "sources": [
+       "https://poshmark.com/brand/Tod's-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Within-category (research_v3/shoe_desirability_cat.json): Named in 3 of 14.",
+      "sources": [
+       "https://www.marieclaire.com/fashion/g32099099/best-loafers-for-women/",
+       "https://luxurylondon.co.uk/style/accessories/best-womens-loafers/",
+       "https://marieclaire.com.au/shopping/best-loafers-women"
+      ]
+     },
+     "insider": {
+      "note": "Within-category insider_cat from research_v3/shoe_desirability_cat.json; icons: Gommino",
+      "sources": [
+       "https://www.marieclaire.com/fashion/g32099099/best-loafers-for-women/",
+       "https://luxurylondon.co.uk/style/accessories/best-womens-loafers/",
+       "https://marieclaire.com.au/shopping/best-loafers-women"
+      ]
+     },
+     "fullprice": {
+      "note": "On Mytheresa sale 20-30% and NAP 30-40% (2026-11-30).",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/sale/shoes",
+       "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+      ]
+     },
+     "taste": {
+      "note": "Recognized by the 133-pebble sole; no external logo on the plain version.",
+      "sources": [
+       "https://tods.com/ca-en/History-of-Tods"
+      ]
+     }
+    },
+    "score": 4.53,
+    "tackiness_penalty": 0,
+    "carried_from": "research/desirability_8b/flats_loafers.json (resale, full-price, staying power, taste) + research_v3/shoe_desirability_cat.json (demand_cat, insider_cat); re-weighted to rubric v3",
+    "confidence": "medium"
+   },
+   "red_team": "Price about doubled versus the $495 cited for the men's version years earlier, with no construction change reported. Tod's 2025 sales declined. Durability evidence is mostly men's.",
+   "positive_evidence": "Nordstrom women's sample n=62 at 4.7 average with only 3% one-star.",
+   "confidence": "medium"
+  },
+  {
+   "brand": "Carmina",
+   "pieces": [
+    {
+     "name": "Full-strap penny loafer 1875 (Madison last, Goodyear)",
+     "why_core": "Carmina's women's Goodyear-welted loafers on the Madison last are its permanent core range (several colours and leathers every season).",
+     "price_usd": 410,
+     "price_source": "https://www.carminashoemaker.com/en/tassel-loafers-women-navy-suede-1875 (EUR 376 incl. Spanish VAT at 1 EUR = 1.0891 USD, x-rates 2026-12-01; ex-VAT export about $338 before US duty)",
+     "spec_sheet": {
+      "upper": "Charles F. Stead calf suede (named tannery)",
+      "lining": "kid leather",
+      "insole": "leather (men's cutaway, same factory)",
+      "sole": "Alfil leather sole with micro rubber inserts (brand wording inconsistent)",
+      "construction": "Goodyear welt (brand); cork filler, composite counter (men's cutaway)",
+      "made_in": "Spain (Inca, Mallorca)",
+      "disclosure": 3,
+      "sources": [
+       "https://www.carminashoemaker.com/en/tassel-loafers-women-navy-suede-1875",
+       "https://www.gentlemansgazette.com/carmina-shoe-review/"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4.5,
+       "basis": "spec",
+       "evidence": "Named tannery (Charles F. Stead suede) and full kid lining.",
+       "sources": [
+        "https://www.carminashoemaker.com/en/tassel-loafers-women-navy-suede-1875"
+       ]
+      },
+      "Construction": {
+       "score": 4.5,
+       "basis": "spec+expert",
+       "evidence": "Goodyear welt stated by brand; men's cutaway from the same factory shows leather insole, solid leather heel and taped seams, with cork filler and composite counter. Fully resoleable.",
+       "sources": [
+        "https://www.carminashoemaker.com/en/tassel-loafers-women-navy-suede-1875",
+        "https://www.gentlemansgazette.com/carmina-shoe-review/"
+       ]
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No women's owner sample of 3+ on this model. Brand says the Madison last is roomy at toe and instep; men's reviewers report a stiff break-in.",
+       "sources": [
+        "https://www.carminashoemaker.com/en/tassel-loafers-women-navy-suede-1875",
+        "https://www.gentlemansgazette.com/carmina-shoe-review/"
+       ]
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No women's long-term reports on this model; men's teardown predicts long life (inference only).",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": 4.0,
+       "basis": "expert+photo",
+       "evidence": "Neat close-edge stitching and clean welt (men's teardown, same factory); rounded, fuller Madison toe, well proportioned but not sleek.",
+       "sources": [
+        "https://www.gentlemansgazette.com/carmina-shoe-review/",
+        "https://www.carminashoemaker.com/cdnassets/women_split_toe_penny_loafer_navy_suede_1875_l.webp"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "heel_note": "Low leather stacked heel.",
+      "toe_box_room": "Roomy at toe and instep (brand, Madison last).",
+      "cushioning": "Cork-filled Goodyear footbed that moulds over weeks; no added padding.",
+      "break_in": "Expect a stiff first weeks (men's reports).",
+      "sizing_advice": "UK sizing; a women's owner found the chart off by about half a size and had heel slip until tongue pads were fitted. Owners on an aggregator also report running large and heel slip.",
+      "slip_risk": "Moderate: leather sole with small rubber inserts.",
+      "resolable": "Yes, fully (Goodyear); any good cobbler or the factory.",
+      "rubber_half_sole_option": "Yes; commenters recommend a thin rubber half-sole or toe taps.",
+      "where_to_try": "Carmina's US presence is limited; buying is mostly online from Spain (try-on not verified in the US this pass).",
+      "returns": null,
+      "caveat": "The best-built shoe here for the money, but you buy it online from Spain, sizing is tricky, and it needs breaking in."
+     },
+     "sources": [
+      "https://www.carminashoemaker.com/en/tassel-loafers-women-navy-suede-1875",
+      "https://www.gentlemansgazette.com/carmina-shoe-review/"
+     ],
+     "quality_1_10": 8.82,
+     "evidenced_weight": 0.55,
+     "comfort_evidenced": false,
+     "in_brand_mean": false
+    },
+    {
+     "name": "Horsebit loafer (Xim/Drac family)",
+     "why_core": "Carmina's women's horsebit loafers are a long-running line and the model with the only women's owner review found.",
+     "price_usd": 338,
+     "price_source": "https://www.carminashoemaker.com (cheapest women's core loafers EUR 310 incl. VAT per earlier pass, converted at 1.0891; varies by model)",
+     "spec_sheet": {
+      "upper": "calf; the EUR 310 models use Varik calf, which the brand describes as calf with a synthetic coating",
+      "lining": "leather",
+      "sole": "leather",
+      "construction": "Blake on the cheapest models (brand); others Goodyear",
+      "made_in": "Spain",
+      "disclosure": 2,
+      "sources": [
+       "https://www.carminashoemaker.com/en/tassel-loafers-women-navy-suede-1875"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Coated (Varik) calf on the entry models; leather lining.",
+       "sources": [
+        "https://www.carminashoemaker.com/en/tassel-loafers-women-navy-suede-1875"
+       ]
+      },
+      "Construction": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Blake on entry models, resoleable; brand copy only, so capped at 3.5.",
+       "sources": [
+        "https://www.carminashoemaker.com/en/tassel-loafers-women-navy-suede-1875"
+       ]
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "One women's owner (1845 Drac) wears them almost daily and finds them comfortable after fixing heel slip with tongue pads (n=1). Under threshold; not scored.",
+       "sources": [
+        "https://cal1.lr.ggtyler.dev/r/goodyearwelt/comments/quupxl/womens_carmina_horsebit_loafers_1845_drac_first"
+       ],
+       "n": 1
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "Same owner reports only some scratches after near-daily wear (n=1).",
+       "sources": [
+        "https://cal1.lr.ggtyler.dev/r/goodyearwelt/comments/quupxl/womens_carmina_horsebit_loafers_1845_drac_first"
+       ],
+       "n": 1
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No assessment.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "r/goodyearwelt women's owner (1845 Drac)"
+      ],
+      "n": 1,
+      "defect_mentions": {
+       "heel slip from sizing": "1/1"
+      },
+      "long_term_positive": 1,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": "Comfortable early for one owner.",
+      "sizing_advice": "UK sizes; chart may be about half a size off; tongue pads fix heel slip.",
+      "slip_risk": "Moderate: leather sole.",
+      "resolable": "Yes.",
+      "rubber_half_sole_option": "Yes.",
+      "where_to_try": "Online from Spain.",
+      "returns": null,
+      "caveat": "Check whether the model is Goodyear or the coated-leather Blake version before buying."
+     },
+     "sources": [
+      "https://cal1.lr.ggtyler.dev/r/goodyearwelt/comments/quupxl/womens_carmina_horsebit_loafers_1845_drac_first",
+      "https://www.carminashoemaker.com/en/tassel-loafers-women-navy-suede-1875"
+     ],
+     "quality_1_10": 6.56,
+     "evidenced_weight": 0.45,
+     "comfort_evidenced": false,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality": {
+    "mean_1_10": null,
+    "spread": null,
+    "pieces_in_mean": [],
+    "pieces_excluded": [
+     "Full-strap penny loafer 1875 (Madison last, Goodyear)",
+     "Horsebit loafer (Xim/Drac family)"
+    ],
+    "rule": "piece enters the mean only with >=50% of quality weight evidenced AND comfort evidenced (comfort is required)"
+   },
+   "status": "not_enough_evidence",
+   "brand_quality_note": "Not enough evidence to rank: the build is the best documented in this set (named tannery, Goodyear, own factory), but there is no women's comfort sample. Do not assume menswear comfort carries over.",
+   "desirability": {
+    "resale_pct": 29,
+    "resale_source": "https://poshmark.com/brand/Carmina-Women-Shoes?availability=sold_out",
+    "resale_score": 2.53,
+    "demand_score": 1.0,
+    "insider_score": 4.5,
+    "fullprice_score": null,
+    "staying_power": 4,
+    "taste_score": 9,
+    "since_year": null,
+    "evidence": {
+     "resale": {
+      "note": "29% of retail. Poshmark sold 'Carmina' shoes n=40 (median 29%); brand identity on Poshmark not confirmed.",
+      "sources": [
+       "https://poshmark.com/brand/Carmina-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Within-category (research_v3/shoe_desirability_cat.json): Named in 0 of 14.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Within-category insider_cat from research_v3/shoe_desirability_cat.json; icons: ",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "No markdown or outlet evidence collected; neutral score, flagged.",
+      "sources": []
+     },
+     "taste": {
+      "note": "Unbranded penny loafer.",
+      "sources": []
+     }
+    },
+    "score": 3.48,
+    "tackiness_penalty": 0,
+    "carried_from": "research/desirability_8b/flats_loafers.json (resale, full-price, staying power, taste) + research_v3/shoe_desirability_cat.json (demand_cat, insider_cat); re-weighted to rubric v3",
+    "confidence": "medium",
+    "note": "Full-price discipline set to null: the earlier file used a neutral placeholder without a check (rubric v3 requires null)."
+   },
+   "red_team": "Not every Carmina women's loafer is Goodyear; entry models are Blake in coated Varik calf. Men's reviewers report weak customer service on returns. Construction and finishing partly borrowed from a men's teardown of the same factory.",
+   "positive_evidence": "Named tannery, kid lining, Goodyear welt and own factory at about a third of the price of the Italian luxury loafers.",
+   "confidence": "low"
+  },
+  {
+   "brand": "Sarah Flint",
+   "pieces": [
+    {
+     "name": "Natalie flat 10 mm (vachetta calf)",
+     "why_core": "The brand's best-selling flat, sold in many leathers since the label's early years; owners report buying it repeatedly.",
+     "price_usd": 375,
+     "price_source": "https://www.sarahflint.com/products/natalie-black-vachettak (brand US site full retail; shown on final sale, checked 2026-11-30)",
+     "spec_sheet": {
+      "upper": "vegetable-tanned calf (vachetta)",
+      "lining": "leather",
+      "insole": "leather with 3 mm extra padding",
+      "sole": "leather with full rubber forepart",
+      "heel_mm": 10,
+      "construction": "undisclosed; resoled once by a long-term owner",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://www.sarahflint.com/products/natalie-black-vachettak",
+       "https://www.sarahflint.com/pages/faq"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Veg-tanned calf with full leather lining and leather insole; tannery not named.",
+       "sources": [
+        "https://www.sarahflint.com/products/natalie-black-vachettak"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Method undisclosed; resoling by a 7-year owner shows repairability only.",
+       "sources": [
+        "https://www.sarahflint.com/pages/faq",
+        "https://sasforshort.com/sarah-flint-review/"
+       ]
+      },
+      "Comfort and wear": {
+       "score": 3.75,
+       "basis": "owner_report",
+       "evidence": "Brand-site visible reviews (8, moderated) are mostly comfortable after break-in, but 3 of 8 report a stiff heel counter, blisters or cuts; two long-term blog owners (both affiliate-linked) praise comfort and arch support and walk long distances in them. Raw 3.5, n=10, shrunk.",
+       "sources": [
+        "https://www.sarahflint.com/products/natalie-black-vachettak",
+        "https://sasforshort.com/sarah-flint-review/",
+        "https://witwhimsy.com/sarah-flint-shoes-review"
+       ],
+       "n": 10,
+       "raw_before_shrinkage": 3.5
+      },
+      "Durability": {
+       "score": 3.0,
+       "basis": "owner_report",
+       "evidence": "7-year owner: among her most-worn pairs, resoled once; a second owner says her Sarah Flint shoes hold up; one brand-site reviewer says soles wear quickly. n=3, shrunk.",
+       "sources": [
+        "https://sasforshort.com/sarah-flint-review/",
+        "https://witwhimsy.com/sarah-flint-shoes-review",
+        "https://www.sarahflint.com/products/natalie-black-vachettak"
+       ],
+       "n": 3,
+       "raw_before_shrinkage": 3.5
+      },
+      "Finishing and silhouette": {
+       "score": 4.0,
+       "basis": "photo",
+       "evidence": "Slim pointed last with a low topline and close heel cup (4.5); fine piping, finished sole edge (4); slight surface waviness in the vachetta (3.5).",
+       "sources": [
+        "https://www.sarahflint.com/cdn/shop/products/Natalie_Black.png?v=1772137293&width=1946"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "sarahflint.com Natalie (725 reviews, about 4.65; 8 visible read, moderated)",
+       "sasforshort.com 7-year owner (affiliate)",
+       "witwhimsy.com owner of 3 pairs (affiliate)"
+      ],
+      "n": 10,
+      "defect_mentions": {
+       "stiff heel, blisters or cuts": "3/10",
+       "fast sole wear": "1/10"
+      },
+      "long_term_positive": 2,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": 10,
+      "toe_box_room": "Pointed toe; owners report a wider toe box than most pointed flats.",
+      "cushioning": "3 mm extra padding in a leather insole; long-term owner praises arch support.",
+      "break_in": "Stiff heel counter for the first wears; some blisters.",
+      "sizing_advice": "True to size in leather; brand suggests a half size up for wide feet. Fabric versions run big.",
+      "slip_risk": "Low: rubber forepart on the leather sole.",
+      "resolable": "Yes (owner had it resoled).",
+      "rubber_half_sole_option": "Already has a rubber forepart.",
+      "where_to_try": "Sarah Flint showrooms (NYC and other US cities) and the brand site; not widely in department stores.",
+      "returns": null,
+      "caveat": "Comfortable once the heel softens, but frequent 25-46% sales mean you rarely need to pay full price."
+     },
+     "sources": [
+      "https://www.sarahflint.com/products/natalie-black-vachettak",
+      "https://sasforshort.com/sarah-flint-review/",
+      "https://witwhimsy.com/sarah-flint-shoes-review"
+     ],
+     "quality_1_10": 7.13,
+     "evidenced_weight": 0.75,
+     "comfort_evidenced": true,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Judy loafer (pebbled calf)",
+     "why_core": "Sarah Flint's main loafer, built on its best-selling Alysia last and offered in several leathers.",
+     "price_usd": 425,
+     "price_source": "https://www.sarahflint.com/products/judy-loafer-black-pebbled-leather (brand US site regular price; 25% off at check, 2026-12-01)",
+     "spec_sheet": {
+      "upper": "pebbled calf",
+      "lining": "leather",
+      "insole": "leather, cushioned, 6 mm extra padding",
+      "sole": "leather with full rubber forepart",
+      "heel_mm": 15,
+      "construction": "undisclosed",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://www.sarahflint.com/products/judy-loafer-black-pebbled-leather"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Calf upper, leather lining and insole; one reviewer thought the pebbled leather looked a little artificial.",
+       "sources": [
+        "https://www.sarahflint.com/products/judy-loafer-black-pebbled-leather"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 4.0,
+       "basis": "owner_report",
+       "evidence": "Brand-site reviews (13, 4.85; 10 visible): 8 of 10 call it comfortable, 1 snug at the front, 2 mention needing to soften or stretch. Brand-moderated, so shrunk with n=10.",
+       "sources": [
+        "https://www.sarahflint.com/products/judy-loafer-black-pebbled-leather"
+       ],
+       "n": 10,
+       "raw_before_shrinkage": 4.25
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No reviews mention durability.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up assessment.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "sarahflint.com Judy (13, 10 visible)"
+      ],
+      "n": 10,
+      "defect_mentions": {
+       "snug at front": "1/10",
+       "needs stretching": "2/10",
+       "leather looks artificial": "1/10"
+      },
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": 15,
+      "toe_box_room": "Almond toe; snug at the front for some.",
+      "cushioning": "6 mm extra padding, the most cushioned loafer in this set by spec.",
+      "break_in": "Short; a couple of owners needed stretch time.",
+      "sizing_advice": "Brand says true to size; 3 of 10 reviewers suggest a half size up for width.",
+      "slip_risk": "Low: rubber forepart.",
+      "resolable": "Leather sole with rubber forepart; a cobbler can replace the forepart.",
+      "rubber_half_sole_option": "Already fitted.",
+      "where_to_try": "Sarah Flint showrooms; brand site.",
+      "returns": null,
+      "caveat": "Well padded and grippy, but the evidence is the brand's own moderated reviews."
+     },
+     "sources": [
+      "https://www.sarahflint.com/products/judy-loafer-black-pebbled-leather"
+     ],
+     "quality_1_10": 7.6,
+     "evidenced_weight": 0.5,
+     "comfort_evidenced": true,
+     "in_brand_mean": true
+    }
+   ],
+   "brand_quality": {
+    "mean_1_10": 7.37,
+    "spread": 0.47,
+    "pieces_in_mean": [
+     "Natalie flat 10 mm (vachetta calf)",
+     "Judy loafer (pebbled calf)"
+    ],
+    "pieces_excluded": [],
+    "rule": "piece enters the mean only with >=50% of quality weight evidenced AND comfort evidenced (comfort is required)"
+   },
+   "status": "ranked",
+   "brand_quality_note": "Comfort-led design (padding, rubber forepart) with consistent owner praise, mainly from brand-moderated and affiliate sources. Construction undisclosed.",
+   "desirability": {
+    "resale_pct": 30,
+    "resale_source": "https://poshmark.com/brand/Sarah_Flint-Women-Shoes?availability=sold_out",
+    "resale_score": 2.67,
+    "demand_score": 1.0,
+    "insider_score": 4,
+    "fullprice_score": 3,
+    "staying_power": 3,
+    "taste_score": 9,
+    "since_year": null,
+    "evidence": {
+     "resale": {
+      "note": "30% of retail. Poshmark sold Sarah Flint flats n=11 (median 30%).",
+      "sources": [
+       "https://poshmark.com/brand/Sarah_Flint-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Within-category (research_v3/shoe_desirability_cat.json): Named in 0 of 14; on InStyle's 2023 timeless-designers list with no icon.",
+      "sources": [
+       "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+      ]
+     },
+     "insider": {
+      "note": "Within-category insider_cat from research_v3/shoe_desirability_cat.json; icons: ",
+      "sources": [
+       "https://malaysia.news.yahoo.com/15-luxury-shoe-designers-stand-175516421.html"
+      ]
+     },
+     "fullprice": {
+      "note": "Frequent brand-site discounting (25-46% off) and the Natalie on final sale at check (earlier research).",
+      "sources": [
+       "research/desirability.json (shoes; sources inside)"
+      ]
+     },
+     "taste": {
+      "note": "Plain unbranded ballet flat.",
+      "sources": []
+     }
+    },
+    "score": 3.23,
+    "tackiness_penalty": 0,
+    "carried_from": "research/desirability_8b/flats_loafers.json (resale, full-price, staying power, taste) + research_v3/shoe_desirability_cat.json (demand_cat, insider_cat); re-weighted to rubric v3",
+    "confidence": "medium"
+   },
+   "red_team": "Both long-term blog reviews carry affiliate links or brand discount codes. Brand-site reviews are moderated. Frequent deep discounting.",
+   "positive_evidence": "Spec sheet better than most direct-to-consumer peers: full leather lining, padded insole, rubber forepart.",
+   "confidence": "medium"
+  },
+  {
+   "brand": "Le Monde Béryl",
+   "pieces": [
+    {
+     "name": "Luna slipper",
+     "why_core": "The brand began with a single signature slipper and the Luna is its permanent, most-stocked flat (leather, suede, patent, mesh).",
+     "price_usd": 535,
+     "price_source": "https://lemondeberyl.com/products/luna-slipper-black-leather (brand site, leather GBP 410 at 1 GBP = 1.3048 USD, x-rates 2026-12-01; La Garçonne suede $470; Bergdorf mesh $490 per Town & Country)",
+     "spec_sheet": {
+      "upper": "lambskin, goat suede, patent or mesh",
+      "lining": null,
+      "insole": "cushioned calf leather",
+      "sole": "leather with rubber heel (suede version)",
+      "heel_mm": 8,
+      "construction": "undisclosed; deconstructed slipper",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://lemondeberyl.com/products/luna-slipper-black-leather",
+       "https://lagarconne.com/products/ss24lb005-le-monde-beryl-suede-luna-slipper"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.0,
+       "basis": "spec",
+       "evidence": "Soft lambskin or goat suede with a calf insole; lining and tannery undisclosed. Soft skins trade abrasion resistance for feel.",
+       "sources": [
+        "https://lemondeberyl.com/products/luna-slipper-black-leather",
+        "https://lagarconne.com/products/ss24lb005-le-monde-beryl-suede-luna-slipper"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": 4.0,
+       "basis": "editor_wear",
+       "evidence": "Town & Country editor wore the mesh Luna: very comfortable and well made; the mesh took a little getting used to; size down. Mesh sibling of the same slipper, so held at 4.",
+       "sources": [
+        "https://www.aol.com/lifestyle/t-c-tried-true-mesh-130000819.html"
+       ]
+      },
+      "Durability": {
+       "score": 3.0,
+       "basis": "editor",
+       "evidence": "Same editor calls the sole durable (n=1); brand care guide treats leather-sole wear as expected and suggests adding rubber. Shrunk to median.",
+       "sources": [
+        "https://www.aol.com/lifestyle/t-c-tried-true-mesh-130000819.html",
+        "https://lemondeberyl.com/pages/care-guide"
+       ],
+       "n": 1,
+       "raw_before_shrinkage": 4.0
+      },
+      "Finishing and silhouette": {
+       "score": 4.0,
+       "basis": "photo",
+       "evidence": "Very low, glove-close slipper with a clean throat (4.5); neat piping and seams (4); fine even lambskin (4).",
+       "sources": [
+        "https://lemondeberyl.com/cdn/shop/files/LUN-LEA-BLA-02.jpg?v=1732096513"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Town & Country editor (mesh Luna)"
+      ],
+      "n": 1,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0,
+      "notes": "Who What Wear UK says many of its team own the brand, but gives no wear notes."
+     },
+     "guidance": {
+      "heel_height_mm": 8,
+      "toe_box_room": "Softly squared, unstructured toe; the soft upper gives.",
+      "cushioning": "Cushioned calf insole on a thin sole.",
+      "break_in": "Minimal (editor).",
+      "sizing_advice": "Runs large in wear; editor and brand advise sizing down (brand also says it fits small in some styles, so try).",
+      "slip_risk": "Higher on the leather sole when new; suede version has a rubber heel.",
+      "resolable": "Leather sole; brand suggests a cobbler add rubber soles.",
+      "rubber_half_sole_option": "Yes, recommended by the brand.",
+      "where_to_try": "Bergdorf Goodman; Net-a-Porter, Mytheresa, La Garçonne online; brand shop in London.",
+      "returns": null,
+      "caveat": "A slipper-soft shoe with almost no structure: lovely for town, not supportive for long walks."
+     },
+     "sources": [
+      "https://lemondeberyl.com/products/luna-slipper-black-leather",
+      "https://lagarconne.com/products/ss24lb005-le-monde-beryl-suede-luna-slipper",
+      "https://www.aol.com/lifestyle/t-c-tried-true-mesh-130000819.html"
+     ],
+     "quality_1_10": 7.07,
+     "evidenced_weight": 0.75,
+     "comfort_evidenced": true,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Ballet Mary Jane (leather)",
+     "why_core": "The strapped ballerina is a recurring core style across seasons and colours (Who What Wear UK, 2025).",
+     "price_usd": 541,
+     "price_source": "https://whowhatwear.com/fashion/shoes/best-le-monde-beryl-shoes (GBP 415 at 1.3048 USD, x-rates 2026-12-01; no USD retail confirmed)",
+     "spec_sheet": {
+      "upper": "leather",
+      "lining": null,
+      "insole": null,
+      "sole": null,
+      "construction": "undisclosed",
+      "made_in": null,
+      "disclosure": 1,
+      "sources": [
+       "https://whowhatwear.com/fashion/shoes/best-le-monde-beryl-shoes"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": null,
+       "basis": null,
+       "evidence": "No spec read for this model.",
+       "sources": []
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No assessment.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": null,
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "slip_risk": "The strap holds the foot, which helps against heel slip.",
+      "resolable": null,
+      "rubber_half_sole_option": null,
+      "where_to_try": "Bergdorf Goodman; online retailers.",
+      "returns": null,
+      "caveat": "A strap makes a slipper more secure on the foot, but nothing is known yet about how this one wears."
+     },
+     "sources": [
+      "https://whowhatwear.com/fashion/shoes/best-le-monde-beryl-shoes"
+     ],
+     "quality_1_10": null,
+     "evidenced_weight": 0.0,
+     "comfort_evidenced": false,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality": {
+    "mean_1_10": 7.07,
+    "spread": 0.0,
+    "pieces_in_mean": [
+     "Luna slipper"
+    ],
+    "pieces_excluded": [
+     "Ballet Mary Jane (leather)"
+    ],
+    "rule": "piece enters the mean only with >=50% of quality weight evidenced AND comfort evidenced (comfort is required)"
+   },
+   "status": "ranked",
+   "brand_quality_note": "Ranked on the Luna only, on thin evidence (one editor wear test, photos). Soft, pretty and comfortable for short distances; construction undisclosed.",
+   "desirability": {
+    "resale_pct": 44,
+    "resale_source": "https://poshmark.com/brand/Le_Monde_Beryl-Women-Shoes?availability=sold_out",
+    "resale_score": 4.4,
+    "demand_score": 5.5,
+    "insider_score": 6.5,
+    "fullprice_score": 4,
+    "staying_power": 3,
+    "taste_score": 9,
+    "since_year": null,
+    "evidence": {
+     "resale": {
+      "note": "44% of retail. Poshmark sold LMB shoes n=24 (median 44%), strong for the price tier.",
+      "sources": [
+       "https://poshmark.com/brand/Le_Monde_Beryl-Women-Shoes?availability=sold_out"
+      ]
+     },
+     "demand": {
+      "note": "Within-category (research_v3/shoe_desirability_cat.json): Named in 5 of 14. Editor own-wardrobe: a WWW UK editor has worn a pair for years and says the quality has never let her down. A specialist ballet-flat maker.",
+      "sources": [
+       "https://www.whowhatwear.com/uk/best-designer-shoes",
+       "https://whowhatwear.com/fashion/designer-flat-shoes",
+       "https://www.net-a-porter.com/porter/article-5395e41f6e7285eb/",
+       "https://www.whowhatwear.com/fashion/shoes/best-brown-loafers-for-women",
+       "https://www.whowhatwear.com/best-ballet-flats"
+      ]
+     },
+     "insider": {
+      "note": "Within-category insider_cat from research_v3/shoe_desirability_cat.json; icons: ",
+      "sources": [
+       "https://www.whowhatwear.com/uk/best-designer-shoes",
+       "https://whowhatwear.com/fashion/designer-flat-shoes",
+       "https://www.net-a-porter.com/porter/article-5395e41f6e7285eb/",
+       "https://www.whowhatwear.com/fashion/shoes/best-brown-loafers-for-women",
+       "https://www.whowhatwear.com/best-ballet-flats"
+      ]
+     },
+     "fullprice": {
+      "note": "On Mytheresa sale 20% and NAP 20-60% (2026-11-30).",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/sale/shoes",
+       "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+      ]
+     },
+     "taste": {
+      "note": "Unbranded slipper recognized by shape and materials.",
+      "sources": []
+     }
+    },
+    "score": 5.36,
+    "tackiness_penalty": 0,
+    "carried_from": "research/desirability_8b/flats_loafers.json (resale, full-price, staying power, taste) + research_v3/shoe_desirability_cat.json (demand_cat, insider_cat); re-weighted to rubric v3",
+    "confidence": "medium"
+   },
+   "red_team": "No construction disclosure. Care guide frames sole wear and surface marks as expected. Only one hands-on test found, on the mesh variant.",
+   "positive_evidence": "Editor found it very comfortable and well made; resale holds about 44% of retail, strong for the price tier.",
+   "confidence": "low"
+  }
+ ]
+}

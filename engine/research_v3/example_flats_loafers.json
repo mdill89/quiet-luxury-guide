@@ -1,0 +1,259 @@
+{
+ "category": "flats_loafers",
+ "brands": [
+  {
+   "brand": "Loro Piana",
+   "pieces": [
+    {
+     "name": "Summer Charms Walk loafer (suede)",
+     "why_core": "The White Sole Summer Walk family has been sold since about 2005 and is the shoe most associated with the house; the Charms Walk is the current women's version.",
+     "price_usd": 1190,
+     "price_source": "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html (brand US site, entry suede colourway, checked 2026-11-30; other suede colourways $1,575)",
+     "spec_sheet": {
+      "upper": "suede (brand: 'silky suede'); tannery not named",
+      "lining": "leather",
+      "insole": "leather",
+      "sole": "moulded white rubber cup sole",
+      "construction": "undisclosed; product close-ups show no stitch channel or sidewall stitch, consistent with a cemented unit sole (photo proxy)",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html",
+       "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 4.5,
+       "basis": "expert+spec",
+       "evidence": "Hands-on reviewer found the suede even, blemish-free and well judged in thickness (men's sibling); women's model is fully leather-lined with a leather insole. Tannery unnamed, so not 5.",
+       "sources": [
+        "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/",
+        "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html"
+       ]
+      },
+      "Construction": {
+       "score": 2.5,
+       "basis": "proxy",
+       "evidence": "Judged as a soft moccasin on a cup sole: neat upper work, but the moulded rubber unit appears cemented and cannot be resoled conventionally. Brand states no method; expert could not verify Blake claims.",
+       "sources": [
+        "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html",
+        "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/"
+       ]
+      },
+      "Comfort and wear": {
+       "score": 4.0,
+       "basis": "expert_wear_sibling",
+       "evidence": "Expert wear test (men's Summer Walk, same sole unit): comfortable out of the box with no pinching or chafing, though no more so than other unlined summer loafers. No women's owner sample found; held at 4 rather than 4.5 because the test is of the men's sibling.",
+       "sources": [
+        "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/"
+       ]
+      },
+      "Durability": {
+       "score": 3.0,
+       "basis": "anecdotal",
+       "evidence": "Expert: upper strong, rubber sole not built for daily city wear. A reader's 2014 pair still looked new apart from a yellowed sole. Suede stretches. n=3 (all men's); shrunk to the category median.",
+       "sources": [
+        "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/",
+        "https://styleforum.net/threads/loro-piana-walking-shoes-thoughts-reviews.346260/post-12050951"
+       ],
+       "n": 3,
+       "raw_before_shrinkage": 3.0
+      },
+      "Finishing and silhouette": {
+       "score": 4.0,
+       "basis": "expert+photo",
+       "evidence": "Tight, even stitching and neat trimming (expert); silhouette is soft but sporty and slightly blunt on the thick white sole (photo). Detailing 4-4.5, silhouette 3.",
+       "sources": [
+        "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/",
+        "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html"
+       ]
+      }
+     },
+     "review_sample": {
+      "sources": [
+       "Gentleman's Gazette (expert, men's)",
+       "Styleforum thread (2 posts, men's)"
+      ],
+      "n": 3,
+      "defect_mentions": {
+       "suede stretching": "2/3",
+       "sole yellowing": "1/3"
+      },
+      "defect_rates_note": "n=3; rates shown for transparency only, not scored.",
+      "long_term_positive": 1,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "heel_note": "Very low cup sole; exact height not published.",
+      "toe_box_room": "Roomy, soft moccasin toe with no stiffener (expert, men's).",
+      "cushioning": "Leather insole on a rubber cup sole; comfortable from first wear per expert.",
+      "break_in": "None reported.",
+      "sizing_advice": "Runs large and the suede stretches; boutique staff advise sizing down (expert report).",
+      "slip_risk": "Low: rubber sole grips on pavement and polished floors.",
+      "resolable": "No. Moulded rubber unit; a cobbler cannot resole it in the usual way.",
+      "rubber_half_sole_option": "Not needed (already rubber).",
+      "fit_notes": "Soft, close fit that relaxes with wear.",
+      "care": "Suede: brush and protect; white sole yellows with age.",
+      "repair": "Send to a Loro Piana boutique for brand repair; options for the sole are limited.",
+      "where_to_try": "Loro Piana boutiques (Madison Avenue, NYC, and other US flagships); not wholesaled to Nordstrom or Mytheresa for shoes.",
+      "returns": null,
+      "caveat": "Lovely suede and instant comfort, but the sole is the life of the shoe and it cannot be replaced."
+     },
+     "sources": [
+      "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html",
+      "https://www.gentlemansgazette.com/loro-piana-billionaire-loafer-review/",
+      "https://styleforum.net/threads/loro-piana-walking-shoes-thoughts-reviews.346260/post-12050951"
+     ],
+     "quality_1_10": 7.15,
+     "evidenced_weight": 1.0,
+     "comfort_evidenced": true,
+     "in_brand_mean": true
+    },
+    {
+     "name": "Rebecca ballet flat (calfskin)",
+     "why_core": "Rebecca is a named, multi-colour permanent women's line on the US site (its own category page), the house's main ballet flat.",
+     "price_usd": 975,
+     "price_source": "https://us.loropiana.com/en/shoes/woman/rebecca/rebecca-ballet-flat-FAR1164_F8B8.html (calfskin $975; other skins $1,000-1,225; checked 2026-12-01)",
+     "spec_sheet": {
+      "upper": "calfskin (also suede goatskin, cashmere wool)",
+      "lining": null,
+      "insole": null,
+      "sole": null,
+      "construction": "undisclosed",
+      "made_in": null,
+      "disclosure": 1,
+      "sources": [
+       "https://us.loropiana.com/en/shoes/woman/rebecca/rebecca-ballet-flat-FAR1164_F8B8.html"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Brand lists calfskin only; lining, insole and sole not disclosed. Brand copy alone caps at 3.5.",
+       "sources": [
+        "https://us.loropiana.com/en/shoes/woman/rebecca/rebecca-ballet-flat-FAR1164_F8B8.html"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No editor test or owner reports found. Brand copy calls it structured; not scored.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No wear reports.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up assessment done this pass.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": null,
+      "toe_box_room": "Pointed toe (brand), so expect a slimmer toe box than the Summer Walk.",
+      "cushioning": null,
+      "break_in": null,
+      "sizing_advice": null,
+      "slip_risk": null,
+      "resolable": null,
+      "rubber_half_sole_option": null,
+      "where_to_try": "Loro Piana boutiques.",
+      "returns": null,
+      "caveat": "Nothing independent is known about how it wears; try it on in a boutique."
+     },
+     "sources": [
+      "https://us.loropiana.com/en/shoes/woman/rebecca/rebecca-ballet-flat-FAR1164_F8B8.html"
+     ],
+     "quality_1_10": 7.0,
+     "evidenced_weight": 0.2,
+     "comfort_evidenced": false,
+     "in_brand_mean": false
+    }
+   ],
+   "brand_quality": {
+    "mean_1_10": 7.15,
+    "spread": 0.0,
+    "pieces_in_mean": [
+     "Summer Charms Walk loafer (suede)"
+    ],
+    "pieces_excluded": [
+     "Rebecca ballet flat (calfskin)"
+    ],
+    "rule": "piece enters the mean only with >=50% of quality weight evidenced AND comfort evidenced (comfort is required)"
+   },
+   "status": "ranked",
+   "brand_quality_note": "Only the Summer Walk has usable evidence: superb suede and instant comfort on a sole that cannot be resoled. The Rebecca flat is unevidenced.",
+   "desirability": {
+    "resale_pct": 30,
+    "resale_source": "https://poshmark.com/brand/Loro_Piana-Women-Shoes?availability=sold_out; https://www.therealreal.com/designers/loro-piana/women/shoes/flats",
+    "resale_score": 2.67,
+    "demand_score": 1.0,
+    "insider_score": 8,
+    "fullprice_score": 8,
+    "staying_power": 6,
+    "taste_score": 7,
+    "since_year": null,
+    "evidence": {
+     "resale": {
+      "note": "30% of retail. Poshmark sold LP flats n=12 (median 30%); TRR asking on 2 Summer Charms Walk listings was 55-78% (n=2). Asking vs sold gap is large; brand-flats level.",
+      "sources": [
+       "https://poshmark.com/brand/Loro_Piana-Women-Shoes?availability=sold_out",
+       "https://www.therealreal.com/designers/loro-piana/women/shoes/flats"
+      ]
+     },
+     "demand": {
+      "note": "Within-category (research_v3/shoe_desirability_cat.json): Named in 0 of 14 (mostly sold in its own stores). Summer Walk icon named in the brief; not source-verified in this pass. Demand is understated for the same reason as Hermès.",
+      "sources": []
+     },
+     "insider": {
+      "note": "Within-category insider_cat from research_v3/shoe_desirability_cat.json; icons: Summer Walk",
+      "sources": []
+     },
+     "fullprice": {
+      "note": "Brand-level: LP shoes absent from Mytheresa and NAP sale pages on 2026-11-30 (LP not carried in Mytheresa shoes); no public-sale evidence found. Inferred from absence, not a stated policy.",
+      "sources": [
+       "https://www.mytheresa.com/us/en/women/sale/shoes",
+       "https://www.mytheresa.com/us/en/women/shoes",
+       "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+      ]
+     },
+     "taste": {
+      "note": "Unbranded suede moccasin recognized by its silhouette; small metal charms add a discreet signature detail.",
+      "sources": [
+       "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html"
+      ]
+     }
+    },
+    "score": 4.88,
+    "tackiness_penalty": 0,
+    "carried_from": "research/desirability_8b/flats_loafers.json (resale, full-price, staying power, taste) + research_v3/shoe_desirability_cat.json (demand_cat, insider_cat); re-weighted to rubric v3",
+    "confidence": "medium",
+    "note": "demand_cat is understated because Loro Piana sells shoes mainly in its own stores, which retailer edit lists do not cover (see source file note)."
+   },
+   "red_team": "Price ladder from about $725-1,000 (men's, 2023) to $1,190-1,575 (women's, 2026). Brand discloses no construction. No sole-separation reports found; women's owner evidence absent.",
+   "positive_evidence": "Expert hands-on rates materials and stitching highly; reader pair from 2014 still in good shape.",
+   "confidence": "low"
+  }
+ ]
+}

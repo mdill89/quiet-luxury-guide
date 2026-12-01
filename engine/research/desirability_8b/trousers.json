@@ -1,0 +1,1014 @@
+{
+ "category": "trousers",
+ "profile": "Quiet luxury, Step 8b REVISION (resale 25 null; demand 25, insider 20, full-price 15, taste 15, re-normalized over 75)",
+ "checked_date": "2026-11-30",
+ "method_notes": "Full-price and insider evidence is mostly brand-level (flagged per note). NAP sale counts were read during NAP's Cyber Weekend event (2026-11-30), so counts reflect a peak-promotion moment. The Outnet presence = brand listed in The Outnet women's designer A-Z on 2026-11-30. Taste scored on the reference item: 10 only where brand copy or a photo proxy confirms no exterior branding; 9 = plain item, branding not described, not photo-verified; jeans default 8 (standard trims, branding not described in copy, not photo-verified). since_year is a brand-founding proxy unless stated; proxies marked 'general knowledge, not verified this pass' should be checked before publication.",
+ "brands": [
+  {
+   "brand": "Loro Piana",
+   "reference_item": "Becker Pants (FRW1315)",
+   "resale_score": null,
+   "demand_score": 6,
+   "insider_score": 10,
+   "fullprice_score": 8,
+   "taste_score": 9,
+   "momentum": 6,
+   "staying_power": 7,
+   "since_year": 1924,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 8.07,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Brand-level: EUR 2.4bn sales 2023, controlled production. Not in Lyst top 20; no trouser demand signal.",
+     "sources": [
+      "https://fashionunited.com/news/fashion/loro-pianas-quiet-ascent-to-become-lvmhs-hermes/2025031465003",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Defining quiet-luxury name (Luxe Digital list; SCMP 'original quiet luxury').",
+     "sources": [
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.scmp.com/magazines/style/fashion/article/3313664/why-loro-piana-has-reason-celebrate-it-turns-100-original-quiet-luxury-brand-prized-those-know"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level, flagged: no public sales per rubric reference; rare modest clearance and outlets per a 2025 blog; not on The Outnet.",
+     "sources": [
+      "https://apartstyle.com/post/does-loro-piana-have-sales",
+      "/home/claude/w/rubric.md (Step 8b example: Loro Piana holds no public sales)",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Tailored trouser; no exterior branding described in brand or retailer copy; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Brand-level.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Brunello Cucinelli",
+   "reference_item": "Flared sartorial trousers, wool flannel (252M038PP9106)",
+   "resale_score": null,
+   "demand_score": 6,
+   "insider_score": 9,
+   "fullprice_score": 4,
+   "taste_score": 8,
+   "momentum": 6,
+   "staying_power": 7,
+   "since_year": 1978,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 6.8,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Brand-level: 2025 revenue +11.5% to a record EUR 1.41bn. Not in Lyst top 20.",
+     "sources": [
+      "https://fashionunited.com/news/business/cucinelli-record-2025-revenue-of-1-41-billion-euros-up-11-5-percent/2026011269957",
+      "https://insideretail.asia/2026/01/16/how-brunello-cucinelli-made-restraint-a-luxury-advantage/",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Luxe Digital quiet-luxury list; restraint-as-advantage coverage.",
+     "sources": [
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://insideretail.asia/2026/01/16/how-brunello-cucinelli-made-restraint-a-luxury-advantage/"
+     ]
+    },
+    "fullprice": {
+     "note": "Flagged contradiction: NAP sale had 201 BC items at check, mostly 40-60% off, including about a dozen wide-leg and tapered pants at 40-60%; BC listed on The Outnet; first-pass trouser research already found a $2,600 sibling at 40% off.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/brunello-cucinelli",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Plain trouser, but the house's monili bead trim appears on core trousers (red-team note), a signature non-logo detail; reference not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Brand-level.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "The Row",
+   "reference_item": "Dender pant, wool twill",
+   "resale_score": null,
+   "demand_score": 8,
+   "insider_score": 10,
+   "fullprice_score": 9,
+   "taste_score": 9,
+   "momentum": 7,
+   "staying_power": 8,
+   "since_year": 2006,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 8.93,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Lyst top 20 every quarter Q4-25 to Q3-26; TRR top-ten most-searched. The Row Gala pant top tested pick on WWW best tailored trousers (Sep 2026).",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "WWW and Luxe Digital quiet-luxury lists; BoF quiet-luxury profile.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.businessoffashion.com/articles/luxury/the-row-quiet-luxury"
+     ]
+    },
+    "fullprice": {
+     "note": "Zero The Row items in NAP sale during Cyber Weekend; not on The Outnet; historic 16% discount share (BoF, c.2019).",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/the-row",
+      "https://theoutnet.com/en-us/designers",
+      "https://www.businessoffashion.com/articles/luxury/the-row-quiet-luxury"
+     ]
+    },
+    "taste": {
+     "note": "Tailored trouser; no exterior branding described in brand or retailer copy; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Lyst 4 of 4 quarters, slipping.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Theory",
+   "reference_item": "Treeca Pant in Good Wool (N0201217)",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 3,
+   "fullprice_score": 1,
+   "taste_score": 9,
+   "momentum": 2,
+   "staying_power": 5,
+   "since_year": 1997,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 3.8,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Theory sits in Fast Retailing Global Brands, whose FY2026 revenue fell 2.3% amid Theory 'structural reforms'. Not in Lyst top 20.",
+     "sources": [
+      "https://fashionunited.com/news/business/uniqlo-international-drives-fast-retailings-16-6-percent-revenue-growth-in-fy2026/2026100875091",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists fetched; office-wear workhorse.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Reference trouser 59% off on theory.com at check (red-team note); listed on The Outnet.",
+     "sources": [
+      "https://theoutnet.com/en-us/designers",
+      "https://www.theory.com/treeca-pant-in-good-wool/N0201217.html"
+     ]
+    },
+    "taste": {
+     "note": "Tailored trouser; no exterior branding described in brand or retailer copy; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Declining brand trend; long-running Treeca line.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Toteme",
+   "reference_item": "Straight suit trousers black (Garderob)",
+   "resale_score": null,
+   "demand_score": 6,
+   "insider_score": 8,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 5,
+   "staying_power": 6,
+   "since_year": 2014,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 6.73,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Turnover +34% FY to Apr-2024; Lyst trend negative in 2026.",
+     "sources": [
+      "https://www.largestcompanies.com/company/Toteme-AB-1668612/closing-figures-and-key-ratios",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "WWW and Luxe Digital lists; trend driver per WWW.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "NAP sale 346 Toteme items; tailored pants at 30-40% off (pleated wool tapered $560 at 30%); on The Outnet.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/toteme",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Tailored trouser; no exterior branding described in brand or retailer copy; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "See tees.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Massimo Dutti",
+   "reference_item": "100% wool suit pants (5050/516)",
+   "resale_score": null,
+   "demand_score": 7,
+   "insider_score": 4,
+   "fullprice_score": 5,
+   "taste_score": 9,
+   "momentum": 8,
+   "staying_power": 5,
+   "since_year": 1985,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": true,
+   "score": 6.2,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Lyst #16 Q4-25, #18 Q1-26, #10 Q2-26 (biggest riser, searches +43% QoQ), #13 Q3-26.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "#15 on WWW affordable quiet-luxury list; not in main lists.",
+     "sources": [
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Inditex seasonal-sale model (Zara evidence: markdowns concentrated in seasonal sales); not quantified for Massimo Dutti this pass.",
+     "sources": [
+      "/home/claude/w/research/additions/trousers.json"
+     ]
+    },
+    "taste": {
+     "note": "Tailored trouser; no exterior branding described in brand or retailer copy; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Momentum spike from Q2-26; trend_volatility flag.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Ralph Lauren Collection",
+   "reference_item": "Dean Wool Gabardine Pant",
+   "resale_score": null,
+   "demand_score": 6,
+   "insider_score": 7,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 6,
+   "staying_power": 8,
+   "since_year": 1967,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 6.47,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Ralph Lauren Lyst #4 Q4-25 to #8 Q3-26, but demand is Polo-led, not Collection.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "'Ralph Lauren' named in WWW and Luxe Digital quiet-luxury lists (brand-level, not Collection-specific).",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "NAP sale 40 RLC items, 30-70% off (Greer pleated wool pants 70%); listed on The Outnet; RL site ran a 30%-off select styles promo (coats additions).",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/ralph-lauren-collection",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Tailored trouser; no exterior branding described in brand or retailer copy; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Durable house, Lyst every quarter (brand-level).",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Max Mara",
+   "reference_item": "High-waisted wool trousers (1136146206)",
+   "resale_score": null,
+   "demand_score": 5,
+   "insider_score": 7,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 5,
+   "staying_power": 8,
+   "since_year": 1951,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 6.13,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Group revenue about EUR 2bn in 2024, +5% (Milano Finanza). Not in Lyst top 20.",
+     "sources": [
+      "https://www.milanofinanza.it/news/max-mara-il-gigante-silenzioso-cresciuto-tra-arte-e-culto-del-femminile-202512031820422221",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "WWW and Luxe Digital quiet-luxury lists; called a 'silent giant'. Coat-led reputation.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.milanofinanza.it/news/max-mara-il-gigante-silenzioso-cresciuto-tra-arte-e-culto-del-femminile-202512031820422221"
+     ]
+    },
+    "fullprice": {
+     "note": "NAP sale 273 Max Mara items, mostly 30% off, including several wool trousers; listed on The Outnet.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/max-mara",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Tailored trouser; no exterior branding described in brand or retailer copy; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Steady house.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Weekend Max Mara",
+   "reference_item": "Stretch wool flannel trousers (WE5136046206)",
+   "resale_score": null,
+   "demand_score": 4,
+   "insider_score": 4,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": "unknown",
+   "trend_volatility": false,
+   "score": 4.8,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Diffusion line; no line-specific demand data.",
+     "sources": [
+      "https://www.milanofinanza.it/news/max-mara-il-gigante-silenzioso-cresciuto-tra-arte-e-culto-del-femminile-202512031820422221"
+     ]
+    },
+    "insider": {
+     "note": "Not named separately in quiet-luxury lists; borrows Max Mara halo.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Listed on The Outnet (off-price).",
+     "sources": [
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Plain trouser with elastic waist; no exterior branding described.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Low data.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Joseph",
+   "reference_item": "Coleman Long Gabardine Stretch Trousers",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 5,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 6,
+   "since_year": 1972,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 4.73,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20; no growth data.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Long-standing London insider label (coats research); not on current quiet-luxury lists.",
+     "sources": [
+      "/home/claude/w/research/additions/coats.json"
+     ]
+    },
+    "fullprice": {
+     "note": "NAP sale 127 Joseph items, 30-70% off; New Coleman gabardine at 40% off; on The Outnet; Black Friday messaging on brand site.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/joseph",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Tailored trouser; no exterior branding described in brand or retailer copy; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Long-running Coleman line.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Khaite",
+   "reference_item": "August Pant",
+   "resale_score": null,
+   "demand_score": 6,
+   "insider_score": 8,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 7,
+   "staying_power": 5,
+   "since_year": 2016,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 6.73,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Lyst #20 Q3-26 entry, denim-led.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "WWW and Luxe Digital lists.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "NAP sale 396 Khaite items (Rae crepe pants 30% off); on The Outnet.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/khaite",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Tailored trouser; no exterior branding described in brand or retailer copy; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "See tees.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Gabriela Hearst",
+   "reference_item": "Vesta Flare Pant, virgin wool",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 5,
+   "fullprice_score": 2,
+   "taste_score": 8,
+   "momentum": 2,
+   "staying_power": 4,
+   "since_year": 2015,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 4.33,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20; new president appointed Jan 2026; no growth data.",
+     "sources": [
+      "https://fashionunited.com/news/people/gabriela-hearst-names-michele-cohen-as-president/2026011570026",
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Flagged: reputation as a quiet-luxury name, but absent from WWW, Luxe Digital and WWW affordable lists fetched.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "NAP sale 303 GH items, 20-70% off; Vesta variants up to 70% at The Outnet (red-team).",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/gabriela-hearst",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Plain flare, but custom waistband hardware (brand copy) is a visible signature.",
+     "sources": [
+      "https://gabrielahearst.com/products/vesta-pant-spice-virgin-wool"
+     ]
+    },
+    "momentum_staying": {
+     "note": "Weak.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Studio Nicholson",
+   "reference_item": "Sperro Wool Tailored Pant",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 4,
+   "fullprice_score": 5,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 4,
+   "since_year": 2010,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 4.87,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not on quiet-luxury lists fetched; respected minimalist trouser specialist (unverified canon).",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "NAP sale 37 items, 20-50% off; not listed on The Outnet. Styles rotate seasonally.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/studio-nicholson",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Tailored trouser; no exterior branding described in brand or retailer copy; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Reference is a new-season evolution; low continuity.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Vince",
+   "reference_item": "High Waist Wide Leg Trouser",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 3,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 2,
+   "staying_power": 4,
+   "since_year": 2002,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 4.2,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "No demand signals.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not on lists.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "On The Outnet.",
+     "sources": [
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Tailored trouser; no exterior branding described in brand or retailer copy; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Low.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "The Frankie Shop",
+   "reference_item": "Layton pleated wool-blend suit pants",
+   "resale_score": null,
+   "demand_score": 5,
+   "insider_score": 5,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 5,
+   "staying_power": 5,
+   "since_year": 2014,
+   "since_year_source": "brand journal 'celebrating 10 years' page (not fetched; proxy)",
+   "trend_volatility": false,
+   "score": 5.4,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Store expansion (Milan opening, FashionNetwork) and insider buzz (Refinery29); no figures.",
+     "sources": [
+      "https://us.fashionnetwork.com/news/The-frankie-shop-opens-milan-store,1869182.html",
+      "https://www.refinery29.com/en-us/the-frankie-shop-fashion-insider-brand-gaelle-drevet"
+     ]
+    },
+    "insider": {
+     "note": "#5 on WWW affordable quiet-luxury list.",
+     "sources": [
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "NAP sale 76 items, 20-70% off (grain de poudre pants 60%); listed on The Outnet.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/designer/the-frankie-shop",
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Tailored trouser; no exterior branding described in brand or retailer copy; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "About a decade.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Aritzia",
+   "reference_item": "Babaton Agency Pant",
+   "resale_score": null,
+   "demand_score": 4,
+   "insider_score": 4,
+   "fullprice_score": 5,
+   "taste_score": 9,
+   "momentum": 4,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": "unknown",
+   "trend_volatility": false,
+   "score": 5.2,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20; no figures fetched.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "#10 on WWW affordable quiet-luxury list.",
+     "sources": [
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Not checked; not on The Outnet. Placeholder mid.",
+     "sources": [
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Tailored trouser; no exterior branding described in brand or retailer copy; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Agency Pant is a long-running name (per brand) but fabric varies.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Sézane",
+   "reference_item": "Izia Trousers",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 3,
+   "fullprice_score": 6,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 5,
+   "since_year": 2013,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 4.8,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Brand slowing pace (Aug 2026); no trouser demand.",
+     "sources": [
+      "https://insideretail.com.au/business/sezane-founder-announces-a-brand-refreshment-as-the-brand-slows-down-its-pace-202608"
+     ]
+    },
+    "insider": {
+     "note": "Not on lists.",
+     "sources": [
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://luxe.digital/lifestyle/style/best-quiet-luxury-brands",
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Rare sales but Archives sale Nov 2025.",
+     "sources": [
+      "https://www.marieclaire.com/fashion/winter-fashion/sezane-archives-sale-november-2025"
+     ]
+    },
+    "taste": {
+     "note": "Tailored trouser; no exterior branding described in brand or retailer copy; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "See tees.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "COS",
+   "reference_item": "Slim Tailored Wool Trousers",
+   "resale_score": null,
+   "demand_score": 6,
+   "insider_score": 4,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 5,
+   "staying_power": 6,
+   "since_year": 2007,
+   "since_year_source": "brand founding year (proxy, general knowledge, not verified this pass)",
+   "trend_volatility": false,
+   "score": 5.47,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Lyst #3 Q4-25, #10 Q1-26, then out; COS wide-leg trouser on WWW tested list (2026).",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "#2 WWW affordable quiet-luxury list.",
+     "sources": [
+      "https://www.whowhatwear.com/affordable-quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Seasonal sales; reference coat 50% off final sale (brand-level).",
+     "sources": [
+      "/home/claude/w/research/additions/coats.json"
+     ]
+    },
+    "taste": {
+     "note": "Tailored trouser; no exterior branding described in brand or retailer copy; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Fading.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Giuliva Heritage",
+   "reference_item": "The Elsa Trousers, wool",
+   "resale_score": null,
+   "demand_score": 3,
+   "insider_score": 6,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 3,
+   "since_year": 2017,
+   "since_year_source": "first collection 2017 per NAP Porter",
+   "trend_volatility": false,
+   "score": 5.2,
+   "evidence": {
+    "resale": {
+     "note": "No resale market for this category; resale left null and score re-weighted over demand 25, insider 20, full-price 15, taste 15.",
+     "sources": []
+    },
+    "demand": {
+     "note": "Not in Lyst top 20; niche.",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://fashionunited.com/news/fashion/lyst-index-chanel-to-zara-the-new-desirability-ranking/2026042972058",
+      "https://www.lyst.co.uk/the-lyst-index/Q2-26/",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "NAP Porter feature (FW25) presents it as understated, trend-proof menswear tailoring for women; not on quiet-luxury lists.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/porter/article-b4631ccb0344d9ff/fashion/GiulivaHeritageFW25"
+     ]
+    },
+    "fullprice": {
+     "note": "Many trousers tagged Archive Sale on brand site (red-team); not on The Outnet.",
+     "sources": [
+      "https://theoutnet.com/en-us/designers"
+     ]
+    },
+    "taste": {
+     "note": "Tailored trouser; no exterior branding described in brand or retailer copy; not photo-verified.",
+     "sources": []
+    },
+    "momentum_staying": {
+     "note": "Young brand.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  }
+ ]
+}

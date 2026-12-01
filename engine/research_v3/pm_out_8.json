@@ -1,0 +1,898 @@
+{
+ "checked": "2026-12-01",
+ "items": [
+  {
+   "cat": "dresses_evening",
+   "b": "Naeem Khan",
+   "n": "Pearl-Embellished Crepe Gown (long-sleeve column)",
+   "length_cm": null,
+   "length_from": null,
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "US 2 (sample size only; sold out)",
+   "petite_option": null,
+   "fit": "Column silhouette, fully lined; no fit note given.",
+   "model": null,
+   "alteration": "hard",
+   "alter_note": "Pearl embellishment likely near hem and cuffs; hemming a beaded column needs a specialist.",
+   "note": "Moda Operandi page sold out, $4,995, shows only 'Sample size 2'; length described as maxi hem, no measurements.",
+   "sources": [
+    "https://www.modaoperandi.com/women/p/naeem-khan/pearl-embellished-crepe-gown/657219"
+   ],
+   "confidence": "low"
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Badgley Mischka",
+   "n": "Black Puff Sleeves Gown (Badgley Mischka; 3/4-sleeve square-neck crepe column)",
+   "only": "sleeve_cm",
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "note": "RTR lists 3/4 puff sleeves but no sleeve measurement. Also on RTR: sizes 0-16, Regular 58 in (147.3 cm) and Long 61 in (154.9 cm) shoulder to hem; Petite appears in selector without a length. Retail $695. Fit: 113 of 161 reviews true to size.",
+   "sources": [
+    "https://renttherunway.com/shop/designers/badgley_mischka/black_puff_sleeves_gown"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Badgley Mischka",
+   "n": "Lace Cap Sleeve Gown (Badgley Mischka; embroidered lace A-line, sweetheart neck)",
+   "length_cm": 132.1,
+   "length_from": "shoulder",
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "US 0",
+   "petite_option": null,
+   "fit": "Mostly true to size; reviewers flag long length and small in chest.",
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Lace A-line skirt; hem shortening may need lace edge reworked to keep scallop.",
+   "note": "RTR: 52 in shoulder to hem; sizes 0-14; retail $990; reviews: 112 TTS, 30 small, 38 large; 22 say long in length. No sleeve measurement (cap sleeves).",
+   "sources": [
+    "https://renttherunway.com/shop/designers/badgley_mischka/lace_cap_sleeve_gown"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Khaite",
+   "n": "Catto one-shoulder crepe maxi (internal corset)",
+   "length_cm": null,
+   "length_from": null,
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "US 0",
+   "petite_option": null,
+   "fit": "True to size; fitted; internal boned corset; non-stretch.",
+   "model": "178 cm (5'10\") wearing US 4",
+   "alteration": "moderate",
+   "alter_note": "Straight crepe column with slit; hem shortens cleanly but slit height stays fixed.",
+   "note": "Mytheresa: slit length 51 cm (20 in); sizes US 0-12; no overall length published.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/khaite-catto-crepe-maxi-dress-black-p01046164"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Khaite",
+   "n": "Malik maxi dress (viscose with silk organza hem)",
+   "length_cm": null,
+   "length_from": null,
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "XS (US 4)",
+   "petite_option": null,
+   "fit": "True to size; designed for loose fit; stretchy fabric.",
+   "model": "178 cm (5'10\") wearing XS",
+   "alteration": "hard",
+   "alter_note": "Silk organza hem band; shortening means removing and reattaching the band.",
+   "note": "Mytheresa sizes XS/US 4 to L/US 10; smallest size is XS which Mytheresa equates to US 4. No length published.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/khaite-malik-maxi-dress-black-p01046193"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Khaite",
+   "n": "Roxanne crepe midi (draped turtleneck, belted)",
+   "length_cm": null,
+   "length_from": null,
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "US 0",
+   "petite_option": null,
+   "fit": "True to size; cinched waist, adjustable; non-stretch.",
+   "model": "175 cm (5'9\") wearing US 2",
+   "alteration": "moderate",
+   "alter_note": "Midi crepe with slit; shortening is straightforward but raises the slit's relative height.",
+   "note": "Mytheresa: slit length 46 cm (18 in); sizes US 0-12; sleeveless; no overall length published.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/khaite-roxanne-crepe-midi-dress-black-p01183361"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Self-Portrait",
+   "n": "Black 3D Lace Tier Dress",
+   "only": "sleeve_cm",
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "note": "RTR lists short sleeves, no sleeve measurement. Also on RTR: 53 in (134.6 cm) shoulder to hem, regular; UK 4/US 0 to UK 14/US 10; retail $520; reviews 120 TTS, 69 small. Input URL points to a different Self-Portrait dress (polka-dot linen midi).",
+   "sources": [
+    "https://www.renttherunway.com/shop/designers/selfportrait/black_3d_lace_tier_dress"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Self-Portrait",
+   "n": "Lace Illusion Midi Dress (Self-Portrait; long-sleeve sheer lace midi)",
+   "length_cm": 127.0,
+   "length_from": "shoulder",
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "US 0",
+   "petite_option": null,
+   "fit": "Runs small, size up; no stretch; fits A to C cups.",
+   "model": "Knee to tea length on a 5'6\" model (RTR)",
+   "alteration": "moderate",
+   "alter_note": "Lace with sheer panels; hem can be taken up along lace motif.",
+   "note": "RTR: 50 in shoulder to hem; sizes 0-8 regular; long sheer sleeves, no measurement.",
+   "sources": [
+    "https://www.renttherunway.com/shop/designers/selfportrait/lace_illusion_midi_dress"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Giambattista Valli",
+   "n": "Gathered floral silk chiffon gown (puffed shoulders)",
+   "length_cm": null,
+   "length_from": null,
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "IT 38",
+   "petite_option": null,
+   "fit": "True to size; fitted bust and waist, loose at hip.",
+   "model": "180 cm (5'11\") wearing IT 38",
+   "alteration": "moderate",
+   "alter_note": "Fluid silk chiffon gown; layered chiffon hem is doable but must be done per layer.",
+   "note": "Net-a-Porter: IT 38-46 (IT 38 sold out); no length published.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/giambattista-valli/clothing/gowns/gathered-floral-print-silk-chiffon-gown/1647597353840769"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Giambattista Valli",
+   "n": "Regal Garden shift (printed cotton-blend crepe, cocktail)",
+   "length_cm": 83.8,
+   "length_from": "shoulder",
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "IT 40 (US 4)",
+   "petite_option": null,
+   "fit": "True to size; fitted bust (A to C), room in waist and hips.",
+   "model": "Mini to mid-thigh on a 5'6\" model (RTR)",
+   "alteration": "easy",
+   "alter_note": "Lined shift with straight hem; shortening is simple, though seaming details limit it.",
+   "note": "RTR: 33 in shoulder to hem; IT 40-46; sleeveless; no stretch.",
+   "sources": [
+    "https://www.renttherunway.com/shop/designers/giambattista_valli/regal_garden_shift"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Giambattista Valli",
+   "n": "Long-sleeve floral silk chiffon maxi (V-neck, A-line)",
+   "length_cm": 152.4,
+   "length_from": "shoulder",
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "IT 40",
+   "petite_option": null,
+   "fit": "One review says runs small.",
+   "model": "5'11\" wearing size 40 (RTR)",
+   "alteration": "moderate",
+   "alter_note": "Silk chiffon A-line; hem is easy to take up but cuffs need care.",
+   "note": "RTR 'Floral Maxi Dress': 60 in shoulder to hem; sizes 40-44; retail $5,100; currently unavailable.",
+   "sources": [
+    "https://renttherunway.com/shop/designers/giambattista_valli/floral_maxi_dress"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Akris",
+   "n": "Cloud Silk Gown (jewel-neck silk column)",
+   "length_cm": null,
+   "length_from": null,
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": null,
+   "petite_option": null,
+   "fit": "True to size (Nordstrom).",
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Silk column with side slit; hem shortens fine, slit sits relatively higher afterwards.",
+   "note": "Nordstrom page: sleeveless, jewel neck, side slit, 100% silk; no length, sizes or model given.",
+   "sources": [
+    "https://www.nordstrom.com/s/cloud-silk-gown/8517809"
+   ],
+   "confidence": "low"
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Akris",
+   "n": "Sheer silk georgette shift (short sleeve, slip-lined)",
+   "length_cm": null,
+   "length_from": null,
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": null,
+   "petite_option": null,
+   "fit": "True to size; loose shift.",
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Georgette over slip; both layers must be shortened separately.",
+   "note": "Nordstrom page sold out; short sleeves, side slits; no measurements.",
+   "sources": [
+    "https://www.nordstrom.com/s/sheer-silk-georgette-shift-dress/7961890"
+   ],
+   "confidence": "low"
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Akris",
+   "n": "Fuego Negro print gown in silk crêpe",
+   "length_cm": null,
+   "length_from": null,
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "US 2",
+   "petite_option": null,
+   "fit": "Fitted bodice, A-line skirt.",
+   "model": null,
+   "alteration": "hard",
+   "alter_note": "Asymmetric layered panels at hem; shortening changes the panel proportions.",
+   "note": "Akris US, FW26, $7,760; US 2-16 (DE 32-46), US 2 shown as notify me. No length, sleeve or model info. Product URL slug says panel gown in printed georgette.",
+   "sources": [
+    "https://akris.com/en-us/collections/long-sleeve-dress",
+    "https://akris.com/en-us/products/fw26-panel-gown-in-printed-georgette-coffe-vicuna"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Bottega Veneta",
+   "n": "Gathered crepe-jersey maxi dress (long sleeves, high neck)",
+   "length_cm": null,
+   "length_from": null,
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "IT 36 (US 0)",
+   "petite_option": null,
+   "fit": "True to size; cinched waist; slightly stretchy.",
+   "model": "175 cm (5'9\") wearing IT 40",
+   "alteration": "moderate",
+   "alter_note": "Asymmetric hem on jersey; shortening must keep the asymmetry.",
+   "note": "Mytheresa: floor-sweeping length, no measurement; IT 36-48.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/bottega-veneta-asymmetric-gathered-maxi-dress-green-p01151694"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Bottega Veneta",
+   "n": "Draped column gown (zipped shoulder)",
+   "length_cm": null,
+   "length_from": null,
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "IT 36 (US 0)",
+   "petite_option": null,
+   "fit": "Runs large; size down one. Fitted, slightly stretchy.",
+   "model": "174 cm (5'8.5\") wearing IT 38",
+   "alteration": "moderate",
+   "alter_note": "Unlined column; hem easy but the long slit will sit proportionally higher.",
+   "note": "Mytheresa (blue 'Abyss'): slit 87 cm (34.5 in), zipped shoulder, mockneck; IT 36-48.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/bottega-veneta-draped-gown-blue-p01099469"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Rachel Gilbert",
+   "n": "Minah Gown (Rachel Gilbert; strapless sculpted satin column with slit)",
+   "only": "sleeve_cm",
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "note": "Strapless gown, so no sleeve; sleeve_cm not applicable. Not fetched further.",
+   "sources": [],
+   "confidence": "high"
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "Rachel Gilbert",
+   "n": "Reina Gown (Rachel Gilbert; cowl-neck open-back satin gown)",
+   "length_cm": 144.8,
+   "length_from": "shoulder",
+   "length_size": null,
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "US 2",
+   "petite_option": null,
+   "fit": "Mostly true to size; some say runs big.",
+   "model": "5'9.5\" wearing size 4 (RTR)",
+   "alteration": "moderate",
+   "alter_note": "Stretch satin, likely bias drape; hem needs careful handling to avoid twisting.",
+   "note": "RTR: 57 in shoulder to hem; sizes 2-14 regular; retail $995; reviewers 5'2\" to 6'0\".",
+   "sources": [
+    "https://www.renttherunway.com/shop/designers/rachel_gilbert/reina_gown"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "ML Monique Lhuillier",
+   "n": "Black Lace Tower Gown (ML Monique Lhuillier diffusion line; long-sleeve illusion lace column)",
+   "only": "sleeve_cm",
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "note": "RTR lists long sleeves, no measurement. Also: Regular 58 in (147.3 cm), Long 61 in (154.9 cm) shoulder to hem; Petite option in selector without a length; sizes 0-12 and 14W-20W.",
+   "sources": [
+    "https://www.renttherunway.com/shop/designers/ml_monique_lhuillier/black_lace_tower_gown"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "dresses_evening",
+   "b": "ML Monique Lhuillier",
+   "n": "Silver Mikado Gown (ML Monique Lhuillier; strapless boned ball gown with pockets)",
+   "length_cm": 142.2,
+   "length_from": "shoulder",
+   "length_size": "Petite",
+   "sleeve_cm": null,
+   "sleeve_from": null,
+   "smallest_size": "US 0",
+   "petite_option": "RTR Petite length 56 in (under 5'2\"); Regular 58 in; Long 61 in",
+   "fit": "True to size; very fitted waist; boned bodice; no stretch.",
+   "model": null,
+   "alteration": "moderate",
+   "alter_note": "Full faille skirt with front slit; hemming a full skirt is labor-heavy but feasible.",
+   "note": "RTR: Petite 56 in (142.2 cm), Regular 58 in (147.3 cm), Long 61 in (154.9 cm) shoulder to hem; sizes 0-16; strapless, front slit; currently unavailable.",
+   "sources": [
+    "https://www.renttherunway.com/shop/designers/ml_monique_lhuillier/silver_mikado_gown"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "heels",
+   "b": "Manolo Blahnik",
+   "n": "Carolyne 50 slingback",
+   "heel_mm": 50,
+   "smallest_size": "EU 34",
+   "half_sizes": true,
+   "sizing_direction": "true to size",
+   "fit": "True to size; open slingback.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Mytheresa: 5 cm heel at EU 38; EU 34-43, half sizes EU 36.5-41.5 (no 34.5 or 35.5).",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/manolo-blahnik-carolyne-leather-slingback-pumps-beige-p01262198"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "heels",
+   "b": "Manolo Blahnik",
+   "n": "Maysale 50 buckle pump, suede",
+   "heel_mm": 50,
+   "smallest_size": "EU 34",
+   "half_sizes": true,
+   "sizing_direction": "true to size",
+   "fit": "True to size; slightly narrow.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Mytheresa: 5 cm heel at EU 38; EU 34-43, half sizes EU 36.5-41.5 only.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/manolo-blahnik-maysale-suede-pumps-brown-p01262196"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "heels",
+   "b": "Gianvito Rossi",
+   "n": "Gianvito 85 leather pump",
+   "heel_mm": 85,
+   "smallest_size": "EU 35",
+   "half_sizes": true,
+   "sizing_direction": "true to size",
+   "fit": "True to size per Mytheresa.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Mytheresa: 8.5 cm heel at EU 38; EU 35-43, half sizes 36.5-41.5; no EU 34 or 35.5 listed.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/gianvito-rossi-gianvito-leather-pumps-blue-p01256993"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "heels",
+   "b": "Roger Vivier",
+   "n": "Viv' In The City 85 pump",
+   "heel_mm": 85,
+   "smallest_size": "EU 34",
+   "half_sizes": true,
+   "sizing_direction": "true to size",
+   "fit": "True to size.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Mytheresa: 8.5 cm heel at EU 38; EU 34-42, half sizes 35.5-40.5.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/roger-vivier-viv-in-the-city-85-leather-pumps-black-p01216685"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "heels",
+   "b": "Prada",
+   "n": "Leather slingback 85",
+   "heel_mm": 85,
+   "smallest_size": "EU 34",
+   "half_sizes": true,
+   "sizing_direction": "half size down",
+   "fit": "Fits slightly large; try a half size smaller.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Mytheresa: 8.5 cm heel at EU 38; EU 34-42.5 with every half size, including 34.5.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/prada-leather-slingback-pumps-black-p01070824"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "heels",
+   "b": "Chanel",
+   "n": "Two-tone cap-toe slingback (lambskin and patent calf)",
+   "heel_mm": 65,
+   "smallest_size": null,
+   "half_sizes": true,
+   "sizing_direction": "true to size",
+   "fit": "Generally true to size; wider feet may go half up.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Fashionphile guide: heel about 2.6 in (66 mm); says the shoe does not stretch much; resale examples include 36.5 and 37.5 so half sizes exist. Chanel.com product pages did not load details; official size range not confirmed.",
+   "sources": [
+    "https://www.fashionphile.com/blogs/academy/chanel-slingbacks-fit-guide"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "heels",
+   "b": "Gucci",
+   "n": "Horsebit leather loafer pump 60",
+   "heel_mm": 60,
+   "smallest_size": "EU 35",
+   "half_sizes": true,
+   "sizing_direction": "half size down",
+   "fit": "Fits slightly large; try a half size smaller.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Mytheresa: 6 cm heel at EU 38; EU 35-42 with half sizes 35.5-41.5.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/gucci-horsebit-leather-loafer-pumps-black-p01063111"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "heels",
+   "b": "Saint Laurent",
+   "n": "Jeanne 90 leather slingback",
+   "heel_mm": 90,
+   "smallest_size": "EU 34",
+   "half_sizes": true,
+   "sizing_direction": "half size down",
+   "fit": "Fits slightly large; try a half size smaller.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Mytheresa (URL says 75 but page is Jeanne 90): 9 cm heel at EU 38; EU 34-42, every half size 34.5-41.5.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/saint-laurent-jeanne-75-leather-slingback-pumps-black-p01086680"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "heels",
+   "b": "Hermès",
+   "n": "Nicoletta 70 pump",
+   "heel_mm": 70,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": null,
+   "fit": null,
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Not found on Hermès or retailers within search budget; hermes.com product pages refused fetch. Heel height kept from input.",
+   "sources": [],
+   "confidence": "low"
+  },
+  {
+   "cat": "heels",
+   "b": "Hermès",
+   "n": "Jackie 50 pump",
+   "heel_mm": 50,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": null,
+   "fit": null,
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Hermès CN page: 5 cm heel, velvet with crystal Hapi buckle colourway, no longer available; size list not shown, no fit advice.",
+   "sources": [
+    "https://www.hermes.cn/cn/en/product/jackie-50-pump-H242040Zv02360"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "heels",
+   "b": "Christian Louboutin",
+   "n": "Kate 70 pump",
+   "heel_mm": 70,
+   "smallest_size": "IT 35",
+   "half_sizes": true,
+   "sizing_direction": "half size up",
+   "fit": "Brand: runs small, take a half size up.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Louboutin CA page (patent Kate 70): 70 mm, runs small, half up. Size range from Net-a-Porter So Kate 70 sibling: IT 35-42 with half sizes 36.5-41.5. Mytheresa Kate 100 lists EU 34-43 with half sizes and says fits slightly small.",
+   "sources": [
+    "https://us.christianlouboutin.com/ca_en/kate-black-3191451bk01.html",
+    "https://www.net-a-porter.com/en-us/shop/product/christian-louboutin/shoes/mid-heel/so-kate-70mm-patent-leather-pumps/1647597338998343",
+    "https://www.mytheresa.com/us/en/women/christian-louboutin-kate-nappa-pumps-white-p00766665"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "heels",
+   "b": "Christian Louboutin",
+   "n": "Kate 85 pump, lamb nappa",
+   "heel_mm": 85,
+   "smallest_size": "EU 34",
+   "half_sizes": true,
+   "sizing_direction": "true to size",
+   "fit": "Brand says true to size; narrow toe per retailers.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Louboutin US: 85 mm, 'runs true to size', $945, sizes not shown (notify me). Note conflict: the patent Kate 70 page says runs small. Smallest size and half sizes taken from Mytheresa Kate 100 (EU 34-43, all halves).",
+   "sources": [
+    "https://us.christianlouboutin.com/us_en/kate-black-3191415bk01.html",
+    "https://www.mytheresa.com/us/en/women/christian-louboutin-kate-nappa-pumps-white-p00766665"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "heels",
+   "b": "Sarah Flint",
+   "n": "Perfect Round Toe Pump 70, suede",
+   "heel_mm": 70,
+   "smallest_size": "IT 34",
+   "half_sizes": true,
+   "sizing_direction": "true to size",
+   "fit": "Brand: true to size; several reviewers went half up.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Brand: 70 mm (2.75 in) inset block heel; IT 34-43 with halves from 34.5; no width options; on sale $201.75 final sale.",
+   "sources": [
+    "https://sarahflint.com/products/perfect-round-toe-pump-70-black-suede"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "heels",
+   "b": "Sarah Flint",
+   "n": "Perfect Kitten Pump 50, calf",
+   "heel_mm": 50,
+   "smallest_size": "IT 34",
+   "half_sizes": true,
+   "sizing_direction": "true to size",
+   "fit": "True to size; initially snug, stretches in width.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Brand: 50 mm (2 in) kitten heel; IT 34-43 with half sizes; no width options.",
+   "sources": [
+    "https://www.sarahflint.com/products/perfect-kitten-pump-50-black-calf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "heels",
+   "b": "Ferragamo",
+   "n": "Vara 70 bow pump (Carla 70), kid leather",
+   "heel_mm": 70,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": "true to size",
+   "fit": "Reviews (low Vara): mostly true to size; runs narrow.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Ferragamo page did not render specs (meta mismatch: carla/erre). Zappos reviews are for the low-heel Vara, citing width options B, C, D, AAA and N; not confirmed for the 70.",
+   "sources": [
+    "https://www.ferragamo.com/shop/us/en/women/shoes/pumps/carla-70-20-795026",
+    "https://www.zappos.com/product/review/7688381"
+   ],
+   "confidence": "low"
+  },
+  {
+   "cat": "heels",
+   "b": "Jimmy Choo",
+   "n": "Romy 60 suede pump",
+   "heel_mm": 60,
+   "smallest_size": "EU 34",
+   "half_sizes": true,
+   "sizing_direction": "true to size",
+   "fit": "True to size.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Mytheresa: 6 cm heel at EU 38; EU 34-43, every half size 34.5-41.5.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/jimmy-choo-romy-60-suede-pumps-burgundy-p01071181"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "heels",
+   "b": "Tom Ford",
+   "n": "Padlock leather pump (pointed toe, ankle strap with padlock and key, 110mm)",
+   "heel_mm": 110,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": "true to size",
+   "fit": "True to size; slightly narrow.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Mytheresa EU: 11 cm heel at EU 38; size list not shown.",
+   "sources": [
+    "https://www.mytheresa.com/eu/en/women/tom-ford-padlock-leather-pumps-black-p00550881"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "heels",
+   "b": "Tom Ford",
+   "n": "85 patent-leather pump (pointed toe, ankle strap)",
+   "heel_mm": 85,
+   "smallest_size": "IT 36",
+   "half_sizes": true,
+   "sizing_direction": null,
+   "fit": null,
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Net-a-Porter: named Vertigo 85; IT 36-42 with halves 36.5-41.5; no fit note; $1,350, on sale $810.",
+   "sources": [
+    "https://www.net-a-porter.com/en-us/shop/product/tom-ford/shoes/mid-heel/85-patent-leather-pumps/46376663163051938"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "heels",
+   "b": "Valentino Garavani",
+   "n": "Rockstud ankle-strap pump 100, leather",
+   "heel_mm": 100,
+   "smallest_size": "EU 35",
+   "half_sizes": true,
+   "sizing_direction": "true to size",
+   "fit": "Mytheresa: true to size, narrow at toe.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Mytheresa: 10 cm heel at EU 38; EU 35-42 with halves 35.5-41.5. Conflicts with Nordstrom note (runs small, half up) in input.",
+   "sources": [
+    "https://www.mytheresa.com/us/en/women/valentino-garavani-rockstud-leather-pumps-black-p01179761"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "heels",
+   "b": "Stuart Weitzman",
+   "n": "Stuart 85 pump",
+   "heel_mm": 85,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": null,
+   "fit": "No fit advice on brand page.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Brand: 3.4 in (85 mm) stiletto, measured on size 6; only medium width shown now; sizes not rendered. On sale $153.",
+   "sources": [
+    "https://www.stuartweitzman.com/products/stuart-85-pump/SA273.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "heels",
+   "b": "Stuart Weitzman",
+   "n": "Stuart Power Slingback 75",
+   "heel_mm": 70,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": "true to size",
+   "fit": "Brand says true to size.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Nordstrom: 2 3/4 in heel (70 mm) despite the 75 name; only M width shown; sizes not rendered; $346.50 sale.",
+   "sources": [
+    "https://www.nordstrom.com/s/stuart-weitzman-stuart-power-slingback-75-pump-women/8746498"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "heels",
+   "b": "Larroudé",
+   "n": "Ari platform pump 114 (1.5in platform, ankle strap), velvet",
+   "heel_mm": 114,
+   "smallest_size": "US 5",
+   "half_sizes": true,
+   "sizing_direction": null,
+   "fit": "One reviewer: true to size.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Brand: 4.5 in block heel (114 mm) with 1.5 in (38 mm) platform, so about 76 mm net pitch; US 5-11 with half sizes; $158 sale.",
+   "sources": [
+    "https://larroude.com/collections/pumps/products/black-ari-pump-velvet"
+   ],
+   "confidence": "high"
+  },
+  {
+   "cat": "heels",
+   "b": "Bottega Veneta",
+   "n": "Allegra square-toe pump 90 (curved block heel), leather",
+   "heel_mm": 90,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": "true to size",
+   "fit": "Brand: true to size; one reviewer: large, heel slip, slightly wide.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Nordstrom: no heel measurement or sizes rendered; $1,200; one 2-star review. Heel height kept from input.",
+   "sources": [
+    "https://www.nordstrom.com/s/lucy-square-toe-pump-women/8867385"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "heels",
+   "b": "Malone Souliers",
+   "n": "Marion 85 leather slingback pump (buckle)",
+   "heel_mm": 85,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": "half size up",
+   "fit": "Runs small; take a half size up.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Harrods: 8.5 cm stiletto; buckled slingback; out of stock; sizes not listed.",
+   "sources": [
+    "https://www.harrods.com/en-jo/p/malone-souliers-leather-marion-slingback-pumps-85-000000000007827370"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "heels",
+   "b": "Casadei",
+   "n": "Blade calf pump (stainless-steel blade heel, 115mm)",
+   "heel_mm": 115,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": null,
+   "fit": null,
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Level Shoes US: 11.5 cm heel; out of stock; sizes not listed; $703.",
+   "sources": [
+    "https://us.levelshoes.com/casadei-blade-pumps-pink-calf-leather-women-stiletto-heels-751ptg.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "heels",
+   "b": "Casadei",
+   "n": "Superblade Jolly 80 pump (steel blade heel, pointed)",
+   "heel_mm": 80,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": null,
+   "fit": null,
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Casadei: stainless-steel blade heel 80 mm (3.1 in); sizes and price not rendered.",
+   "sources": [
+    "https://www.casadei.com/en/shoes/pumps/superblade-jolly-pump-etruria-1F940X080MC13132618.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "heels",
+   "b": "Dior",
+   "n": "J'Adior slingback pump 100, embroidered cotton",
+   "heel_mm": 100,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": null,
+   "fit": "No fit advice on page.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Dior CA (black floral-embroidered cotton): 10 cm comma heel; sizes not rendered.",
+   "sources": [
+    "https://www.dior.com/en_ca/fashion/products/KCP867DQB_S09X"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "cat": "heels",
+   "b": "Dior",
+   "n": "J'Adior slingback pump 65 (comma heel), technical fabric",
+   "heel_mm": 65,
+   "smallest_size": null,
+   "half_sizes": null,
+   "sizing_direction": "true to size",
+   "fit": "True to size; wider feet go half up.",
+   "petite_option": null,
+   "alteration": "not advised",
+   "alter_note": "Heel height cannot be changed; a cobbler can only add grips or pads.",
+   "note": "Dior CA (embroidered cotton Plan de Paris colourway, not technical fabric): 6.5 cm comma heel; true to size, half up for wide feet; sizes not rendered.",
+   "sources": [
+    "https://dior.com/en_ca/fashion/products/KCP866KPY_S15W"
+   ],
+   "confidence": "medium"
+  }
+ ]
+}

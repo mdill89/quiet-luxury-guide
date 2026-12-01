@@ -1,0 +1,866 @@
+{
+ "category": "flats_loafers",
+ "checked_date": "2026-11-30",
+ "method": "Step 8b REVISION weights: 0.25 resale + 0.25 demand (incl. hype) + 0.20 insider + 0.15 full-price + 0.15 taste. resale_score anchors: >=100%->10; 40-99%->pct/10; 25-40%->linear 2-4; <=25%->2. Resale from TRR asking prices vs TRR est. retail where earlier research had a usable sample, else Poshmark SOLD listings (sold price vs seller-stated original; listings in the 72-77.5% band dropped as dealer new-stock clusters). Category subset used when n>=8, else brand-level (flagged). Cross-check where both sources exist (Gucci, Khaite, Louboutin, Gianvito Rossi, Chanel flats) put them within about 10 points. Full-price and insider are brand-level unless stated. trend_volatility = momentum - staying_power >= 3. Score null only if resale missing (none here).",
+ "brands": [
+  {
+   "brand": "Loro Piana",
+   "reference_item": "Summer Charms Walk Loafer, suede (women's)",
+   "resale_pct": 30,
+   "resale_score": 2.67,
+   "demand_score": 5,
+   "insider_score": 10,
+   "fullprice_score": 8,
+   "taste_score": 7,
+   "momentum": 5,
+   "staying_power": 6,
+   "since_year": null,
+   "since_year_source": "Summer Walk family is long-running but no start year found this pass",
+   "trend_volatility": false,
+   "score": 6.17,
+   "evidence": {
+    "resale": {
+     "note": "30% of retail. Poshmark sold LP flats n=12 (median 30%); TRR asking on 2 Summer Charms Walk listings was 55-78% (n=2). Asking vs sold gap is large; brand-flats level.",
+     "sources": [
+      "https://poshmark.com/brand/Loro_Piana-Women-Shoes?availability=sold_out",
+      "https://www.therealreal.com/designers/loro-piana/women/shoes/flats"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. LVMH-owned; no shoe waitlist or sell-out evidence found.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "Named a defining quiet-luxury label by TRR and in SCMP's quiet-wardrobe piece alongside Brunello Cucinelli and The Row.",
+     "sources": [
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/",
+      "https://www.scmp.com/magazines/style/fashion/trends/article/3281717/how-build-wardrobe-classic-timeless-essentials-women-covet-brunello-cucinelli-loro-piana-and-row"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: LP shoes absent from Mytheresa and NAP sale pages on 2026-11-30 (LP not carried in Mytheresa shoes); no public-sale evidence found. Inferred from absence, not a stated policy.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.mytheresa.com/us/en/women/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Unbranded suede moccasin recognized by its silhouette; small metal charms add a discreet signature detail.",
+     "sources": [
+      "https://us.loropiana.com/en/shoes/woman/white-sole/summer-charms-walk-loafer-FSW0234_W948.html"
+     ]
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "The Row",
+   "reference_item": "Soft Leather Loafer",
+   "resale_pct": 33,
+   "resale_score": 3.07,
+   "demand_score": 8,
+   "insider_score": 10,
+   "fullprice_score": 5,
+   "taste_score": 10,
+   "momentum": 7,
+   "staying_power": 6,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 7.02,
+   "evidence": {
+    "resale": {
+     "note": "33% of retail. Poshmark sold The Row flats n=38 (median 33%). Earlier TRR asking sample was 74% but n=2; TRR The Row boots asking median 54% (n=40). Brand-flats level.",
+     "sources": [
+      "https://poshmark.com/brand/The_Row-Women-Shoes-Flats_&_Loafers?availability=sold_out",
+      "https://www.therealreal.com/designers/the-row/women/shoes/boots"
+     ]
+    },
+    "demand": {
+     "note": "Lyst top 20 every quarter 2025-26 but sliding (#7 Q4-25, #11, #12, #14 Q3-26); TRR 2026 top-ten most-searched brand; Fisherman sandal +120% search growth (Grazia, June 2025).",
+     "sources": [
+      "https://fashionista.com/2026/02/lyst-index-q4-2025-top-popular-brands-products-polo-ralph-lauren",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://graziamagazine.com/us/?p=103316",
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "The defining quiet-luxury name: TRR and WWW quiet-luxury brand lists; WWW 2026 NYC shoe brands; TRR singles out its leather loafers.",
+     "sources": [
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/",
+      "https://www.whowhatwear.com/quiet-luxury-brands",
+      "https://www.whowhatwear.com/fashion/shoes/popular-nyc-shoe-brands-2026"
+     ]
+    },
+    "fullprice": {
+     "note": "Shoes on Mytheresa sale (2026-11-30) and The Row stocked at The Outnet (off-price); WWW notes the brand rarely goes on sale. Seasonal-retailer-sale level.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.theoutnet.com/en-tw/shop/mens/designers/the-row/shoes",
+      "https://whowhatwear.com/the-row-sale"
+     ]
+    },
+    "taste": {
+     "note": "No external branding; recognized by shape and leather.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Prada",
+   "reference_item": "Monolith brushed leather loafers",
+   "resale_pct": 24,
+   "resale_score": 2.0,
+   "demand_score": 9,
+   "insider_score": 5,
+   "fullprice_score": 7,
+   "taste_score": 4,
+   "momentum": 9,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": "Monolith line believed c.2019; not verified this pass",
+   "trend_volatility": true,
+   "score": 5.4,
+   "evidence": {
+    "resale": {
+     "note": "24% of retail. Poshmark sold Prada loafers/Monolith n=9 (median 24%); all Prada flats n=19 (21%). TRR Prada pumps asking 24% (n=35) agrees.",
+     "sources": [
+      "https://poshmark.com/brand/Prada-Women-Shoes-Flats_&_Loafers?availability=sold_out",
+      "https://www.therealreal.com/designers/prada/women/shoes/pumps"
+     ]
+    },
+    "demand": {
+     "note": "Prada #1 Lyst Q3-26 (top 10 all four quarters). Group revenue +9% in 2025 but Prada-brand retail -1%; Miu Miu drove growth.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.theindustry.fashion/miu-miu-powers-prada-group-growth-with-35-sales-surge/"
+     ]
+    },
+    "insider": {
+     "note": "Prada brushed-leather pumps are on Tatler's 2026 investment-classics list; Prada is not on the quiet-luxury brand lists fetched.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment",
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/",
+      "https://www.whowhatwear.com/quiet-luxury-brands"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: Prada carried by Mytheresa but absent from its shoe sale (2026-11-30). Prada does operate outlets (not verified this pass).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/shoes",
+      "https://www.mytheresa.com/us/en/women/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Chunky lug sole plus enamel triangle logo plaque on the vamp: prominent logo hardware.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Gucci",
+   "reference_item": "Horsebit 1953 leather loafers",
+   "resale_pct": 42,
+   "resale_score": 4.2,
+   "demand_score": 7,
+   "insider_score": 5,
+   "fullprice_score": 6,
+   "taste_score": 6,
+   "momentum": 7,
+   "staying_power": 8,
+   "since_year": 1953,
+   "since_year_source": "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment",
+   "trend_volatility": false,
+   "score": 5.6,
+   "evidence": {
+    "resale": {
+     "note": "42% of retail. Poshmark sold Gucci loafers n=18 (median 42%); all flats n=29 (41%). Old TRR 'up to 80%' claim (2017-19) not reused. TRR Gucci pumps asking median 43% (n=20) agrees.",
+     "sources": [
+      "https://poshmark.com/brand/Gucci-Women-Shoes-Flats_&_Loafers?availability=sold_out",
+      "https://www.therealreal.com/designers/gucci/women/shoes/pumps"
+     ]
+    },
+    "demand": {
+     "note": "Gucci #4 Lyst Q3-26 and top 5 through 2026, but Gucci revenue fell 22% in 2025 (-19% comparable). Horsebit platform loafers on Grazia's 2025 most-popular list.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://moodiedavittreport.com/kering-group-posts-slide-in-full-year-sales-and-profits-but-second-half-improvement-offers-positive-signals",
+      "https://graziamagazine.com/us/?p=103316"
+     ]
+    },
+    "insider": {
+     "note": "Horsebit loafer is on Tatler's 2026 investment-classics list (since 1953); Gucci absent from quiet-luxury brand lists fetched.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment"
+     ]
+    },
+    "fullprice": {
+     "note": "Brand-level: carried by Mytheresa but absent from its shoe sale (2026-11-30); Gucci outlets exist (not verified this pass).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/shoes",
+      "https://www.mytheresa.com/us/en/women/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Horsebit is house hardware rather than a wordmark; reads as visible branded hardware, scored between discreet hardware and signature design.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment"
+     ]
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Church's",
+   "reference_item": "Pembrey W polished fumé leather loafer",
+   "resale_pct": 15,
+   "resale_score": 2.0,
+   "demand_score": 3,
+   "insider_score": 4,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 4.0,
+   "evidence": {
+    "resale": {
+     "note": "15% of retail. Poshmark sold Church's flats n=9 (median 15%); all Church's n=18 (19%).",
+     "sources": [
+      "https://poshmark.com/brand/Church's-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. Prada Group does not break out Church's.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "https://www.theindustry.fashion/miu-miu-powers-prada-group-growth-with-35-sales-surge/"
+     ]
+    },
+    "insider": {
+     "note": "Heritage Northampton maker with menswear-canon standing; not named in women's quiet-luxury lists fetched. Reputation-based, flagged.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "On NAP sale at 40% off (2026-11-30); earlier research saw the Pembrey at $660 vs $1,100.",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Unbranded penny loafer; polished binder finish is the only visible signature.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Hermès",
+   "reference_item": "Paris loafer (goatskin)",
+   "resale_pct": 32,
+   "resale_score": 2.93,
+   "demand_score": 7,
+   "insider_score": 10,
+   "fullprice_score": 9,
+   "taste_score": 5,
+   "momentum": 6,
+   "staying_power": 6,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 6.58,
+   "evidence": {
+    "resale": {
+     "note": "32% of retail. Brand-level: Poshmark sold Hermès shoes n=23 (median 32%; flats subset n=5 at 27%). One Fashionphile Paris loafer sold at 50%. TRR Hermès boots asking 54% (n=76).",
+     "sources": [
+      "https://poshmark.com/brand/Hermes-Women-Shoes?availability=sold_out",
+      "https://www.fashionphile.com/p/hermes-goatskin-womens-paris-loafers-41-acajou-1414112"
+     ]
+    },
+    "demand": {
+     "note": "Hermès revenue +5.5% to EUR 16bn in 2025 while LVMH and Kering fell; Oran sandal was Fashionphile's most-shopped shoe in 2026. Not in Lyst top 20.",
+     "sources": [
+      "https://leatherbiz.com/News/174314",
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "Benchmark discretion house; Oran sandal on Tatler investment and woman&home quiet-luxury lists.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment",
+      "https://www.womanandhome.com/us/fashion/best-quiet-luxury-shoes/"
+     ]
+    },
+    "fullprice": {
+     "note": "No public sales; twice-yearly Paris sample sales only (Yahoo Finance). Not wholesaled to Mytheresa or NAP.",
+     "sources": [
+      "https://finance.yahoo.com/news/10-brands-never-sale-110003779.html",
+      "https://www.mytheresa.com/us/en/women/shoes"
+     ]
+    },
+    "taste": {
+     "note": "H-shaped metal hardware on the vamp: a logo-form buckle, moderate visibility.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Ferragamo",
+   "reference_item": "Varina leather ballet flat",
+   "resale_pct": 15,
+   "resale_score": 2.0,
+   "demand_score": 3,
+   "insider_score": 5,
+   "fullprice_score": 3,
+   "taste_score": 6,
+   "momentum": 3,
+   "staying_power": 6,
+   "since_year": 2000,
+   "since_year_source": "Tatler dates Varina to the 2000s (decade only): https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment",
+   "trend_volatility": false,
+   "score": 3.6,
+   "evidence": {
+    "resale": {
+     "note": "15% of retail. Brand-level: Poshmark sold Ferragamo shoes n=15 (median 15%); flats subset n=4 (6%) too small; Varina pair n=2 in active listings ~53%.",
+     "sources": [
+      "https://poshmark.com/brand/Salvatore_Ferragamo-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Revenue fell 5.7% in FY2025 to EUR 977m. Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://fashionunited.com/news/business/salvatore-ferragamos-fy25-revenues-decline-by-5-7-percent/2026031171117",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Vara pump (1978) and Varina flat (2000s) both on Tatler's 2026 investment-classics list.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment"
+     ]
+    },
+    "fullprice": {
+     "note": "Ferragamo shoes on Mytheresa sale (2026-11-30); extensive outlet network (not verified this pass).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Grosgrain Vara bow with small metal plaque: discreet logo hardware.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment"
+     ]
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Tod's",
+   "reference_item": "Gommino leather driving shoe",
+   "resale_pct": 22,
+   "resale_score": 2.0,
+   "demand_score": 3,
+   "insider_score": 6,
+   "fullprice_score": 3,
+   "taste_score": 8,
+   "momentum": 3,
+   "staying_power": 7,
+   "since_year": 1979,
+   "since_year_source": "Tod's history page dates the Gommino to the late 1970s ('70s on timeline; 1979 commonly cited, not verified): https://tods.com/ca-en/History-of-Tods",
+   "trend_volatility": false,
+   "score": 4.1,
+   "evidence": {
+    "resale": {
+     "note": "22% of retail. Poshmark sold Tod's flats n=16 (median 22%; Gommino subset n=3 at 43%).",
+     "sources": [
+      "https://poshmark.com/brand/Tod's-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Tod's 2025 sales declined with losses rising (modaes headline). Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.modaes.com/global/companies/tods-struggles-in-china-as-sales-decline-in-2025-and-losses-soar",
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Tod's loafers on woman&home and WWW quiet-luxury shoe lists (2023).",
+     "sources": [
+      "https://www.womanandhome.com/us/fashion/best-quiet-luxury-shoes/",
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "On Mytheresa sale 20-30% and NAP 30-40% (2026-11-30).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Recognized by the 133-pebble sole; no external logo on the plain version.",
+     "sources": [
+      "https://tods.com/ca-en/History-of-Tods"
+     ]
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Carmina",
+   "reference_item": "Full Strap Penny Loafers 1875 Madison (calf suede)",
+   "resale_pct": 29,
+   "resale_score": 2.53,
+   "demand_score": 2,
+   "insider_score": 3,
+   "fullprice_score": 5,
+   "taste_score": 9,
+   "momentum": 2,
+   "staying_power": 4,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 3.83,
+   "evidence": {
+    "resale": {
+     "note": "29% of retail. Poshmark sold 'Carmina' shoes n=40 (median 29%); brand identity on Poshmark not confirmed.",
+     "sources": [
+      "https://poshmark.com/brand/Carmina-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. Niche menswear-led maker.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not cited in any women's quiet-luxury source fetched; menswear forum reputation only.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "No markdown or outlet evidence collected; neutral score, flagged.",
+     "sources": []
+    },
+    "taste": {
+     "note": "Unbranded penny loafer.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "Poshmark 'Carmina' brand page not confirmed as the Mallorca maker; full-price score has no direct evidence"
+   ]
+  },
+  {
+   "brand": "Sarah Flint",
+   "reference_item": "Natalie flat 10mm (black vachetta)",
+   "resale_pct": 30,
+   "resale_score": 2.67,
+   "demand_score": 3,
+   "insider_score": 3,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 3.82,
+   "evidence": {
+    "resale": {
+     "note": "30% of retail. Poshmark sold Sarah Flint flats n=11 (median 30%).",
+     "sources": [
+      "https://poshmark.com/brand/Sarah_Flint-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not cited in quiet-luxury lists fetched.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes",
+      "https://resources.therealreal.com/quiet-luxury-brands-to-know/"
+     ]
+    },
+    "fullprice": {
+     "note": "Frequent brand-site discounting (25-46% off) and the Natalie on final sale at check (earlier research).",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Plain unbranded ballet flat.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Le Monde Béryl",
+   "reference_item": "Luna Slipper",
+   "resale_pct": 44,
+   "resale_score": 4.4,
+   "demand_score": 4,
+   "insider_score": 4,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 4,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 4.85,
+   "evidence": {
+    "resale": {
+     "note": "44% of retail. Poshmark sold LMB shoes n=24 (median 44%), strong for the price tier.",
+     "sources": [
+      "https://poshmark.com/brand/Le_Monde_Beryl-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Stocked at Mytheresa and NAP; not named in quiet-luxury lists fetched. Partly reputation-based.",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "On Mytheresa sale 20% and NAP 20-60% (2026-11-30).",
+     "sources": [
+      "https://www.mytheresa.com/us/en/women/sale/shoes",
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Unbranded slipper recognized by shape and materials.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Aeyde",
+   "reference_item": "Aldous loafer",
+   "resale_pct": 24,
+   "resale_score": 2.0,
+   "demand_score": 4,
+   "insider_score": 6,
+   "fullprice_score": 3,
+   "taste_score": 9,
+   "momentum": 5,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 4.5,
+   "evidence": {
+    "resale": {
+     "note": "24% of retail. Poshmark sold Aeyde flats/loafers n=13 (median 24%; summary-level read).",
+     "sources": [
+      "https://poshmark.com/brand/aeyde-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. Named one of five NYC It shoe brands (WWW, Jan 2026).",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/shoes/popular-nyc-shoe-brands-2026"
+     ]
+    },
+    "insider": {
+     "note": "WWW 2026 calls it understated luxury; Aeyde slingbacks on WWW quiet-luxury shoes list.",
+     "sources": [
+      "https://www.whowhatwear.com/fashion/shoes/popular-nyc-shoe-brands-2026",
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "NAP sale tiles at 40-70% off (2026-11-30).",
+     "sources": [
+      "https://www.net-a-porter.com/en-us/shop/sale/shoes"
+     ]
+    },
+    "taste": {
+     "note": "Minimal loafer without external logo.",
+     "sources": []
+    }
+   },
+   "confidence": "low"
+  },
+  {
+   "brand": "Margaux",
+   "reference_item": "The Demi (nappa)",
+   "resale_pct": 31,
+   "resale_score": 2.8,
+   "demand_score": 3,
+   "insider_score": 2,
+   "fullprice_score": 4,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 3.8,
+   "evidence": {
+    "resale": {
+     "note": "31% of retail. Poshmark sold Margaux shoes n=36 (median 31%).",
+     "sources": [
+      "https://poshmark.com/brand/Margaux-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. DTC brand.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Not cited in quiet-luxury lists fetched.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Demi on 20% brand-site sale at check (earlier research).",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Plain ballet flat.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Everlane",
+   "reference_item": "Made in Italy Loafer (nappa)",
+   "resale_pct": 26,
+   "resale_score": 2.13,
+   "demand_score": 3,
+   "insider_score": 2,
+   "fullprice_score": 2,
+   "taste_score": 9,
+   "momentum": 3,
+   "staying_power": 2,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 3.33,
+   "evidence": {
+    "resale": {
+     "note": "26% of retail. Poshmark sold Everlane flats n=24 (median 26%; loafers n=6 at 21%).",
+     "sources": [
+      "https://poshmark.com/brand/Everlane-Women-Shoes-Flats_&_Loafers?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Mass DTC; not cited in quiet-luxury lists fetched.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "50% brand discounting seen in earlier research.",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Plain unbranded loafer.",
+     "sources": []
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Sam Edelman",
+   "reference_item": "Loraine loafer",
+   "resale_pct": 35,
+   "resale_score": 3.33,
+   "demand_score": 4,
+   "insider_score": 1,
+   "fullprice_score": 2,
+   "taste_score": 5,
+   "momentum": 4,
+   "staying_power": 3,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 3.08,
+   "evidence": {
+    "resale": {
+     "note": "35% of retail. Poshmark sold Sam Edelman flats n=8 (median 35%); active Loraine listings ~33%.",
+     "sources": [
+      "https://poshmark.com/brand/Sam_Edelman-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26. High-volume mass brand (Caleres).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Never cited in quiet-luxury coverage fetched.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "Permanent discounting (Zappos $89.97 vs $149.95; DSW/off-price distribution).",
+     "sources": [
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "taste": {
+     "note": "Bit hardware that imitates the Gucci horsebit: prominent, derivative hardware.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "Resale % is of a list price that is itself rarely paid (permanent 40% off), so it overstates value retention"
+   ]
+  },
+  {
+   "brand": "Chanel",
+   "reference_item": "Cap-toe ballet flats, lambskin (G02819)",
+   "resale_pct": 62,
+   "resale_score": 6.2,
+   "demand_score": 10,
+   "insider_score": 6,
+   "fullprice_score": 9,
+   "taste_score": 6,
+   "momentum": 9,
+   "staying_power": 9,
+   "since_year": null,
+   "since_year_source": "two-tone cap-toe ballerina is long-running; start year not found this pass",
+   "trend_volatility": false,
+   "score": 7.5,
+   "evidence": {
+    "resale": {
+     "note": "62% of retail. Poshmark sold Chanel ballet flats n=15 (median 62%); TRR asking on recent ballet flats ranges 42-133% of retail with several above retail; Fashionphile pair 81%.",
+     "sources": [
+      "https://poshmark.com/brand/Chanel-Women-Shoes-Flats_&_Loafers?availability=sold_out",
+      "https://www.therealreal.com/designers/chanel/women/shoes/flats"
+     ]
+    },
+    "demand": {
+     "note": "Chanel #2 Lyst Q3-26; Chanel Ballet Flats #9 hottest product Lyst Q3-26; ballet-flat searches +751% (Fashionphile 2026).",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/",
+      "research/desirability.json (shoes; sources inside)"
+     ]
+    },
+    "insider": {
+     "note": "Investment-classic status (Tatler two-tone slingback); a logo house rather than a quiet-luxury label.",
+     "sources": [
+      "https://www.tatlerasia.com/style/fashion/classic-luxury-shoes-worth-the-investment"
+     ]
+    },
+    "fullprice": {
+     "note": "Classics not discounted; quiet VIP-first seasonal markdown on select seasonal items only (Asia Economy, Aug 2026). Not wholesaled online.",
+     "sources": [
+      "https://view.asiae.co.kr/en/article/2026073114344032809",
+      "https://finance.yahoo.com/news/10-brands-never-sale-110003779.html"
+     ]
+    },
+    "taste": {
+     "note": "Two-tone cap toe is a signature design, but an interlocking CC is stitched on the toe: small visible logo.",
+     "sources": [
+      "https://www.therealreal.com/designers/chanel/women/shoes/flats"
+     ]
+    }
+   },
+   "confidence": "medium"
+  },
+  {
+   "brand": "Crockett & Jones",
+   "reference_item": "Lucy penny loafer, black calf",
+   "resale_pct": 15,
+   "resale_score": 2.0,
+   "demand_score": 2,
+   "insider_score": 4,
+   "fullprice_score": 5,
+   "taste_score": 9,
+   "momentum": 2,
+   "staying_power": 5,
+   "since_year": null,
+   "since_year_source": "not found",
+   "trend_volatility": false,
+   "score": 3.9,
+   "evidence": {
+    "resale": {
+     "note": "15% of retail. Poshmark sold C&J flats n=8 (median 15%).",
+     "sources": [
+      "https://poshmark.com/brand/Crockett_&_Jones-Women-Shoes?availability=sold_out"
+     ]
+    },
+    "demand": {
+     "note": "Not in Lyst top 20 brands Q4-25 to Q3-26.",
+     "sources": [
+      "https://www.lyst.co.uk/the-lyst-index/Q3-26/"
+     ]
+    },
+    "insider": {
+     "note": "Menswear expert canon (Northampton Goodyear welts); not in women's quiet-luxury lists fetched.",
+     "sources": [
+      "https://whowhatwear.com/quiet-luxury-shoes"
+     ]
+    },
+    "fullprice": {
+     "note": "No markdown evidence collected; neutral score, flagged.",
+     "sources": []
+    },
+    "taste": {
+     "note": "Unbranded penny loafer.",
+     "sources": []
+    }
+   },
+   "confidence": "low",
+   "flags": [
+    "full-price score has no direct evidence"
+   ]
+  }
+ ]
+}
