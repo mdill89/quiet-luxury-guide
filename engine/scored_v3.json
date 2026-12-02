@@ -15891,8 +15891,20 @@
    "q": 7.25,
    "pieces": [
     {
-     "name": "Ava ballet flat",
-     "price": null,
+     "name": "Stella slipper ballet flat (nappa)",
+     "price": 920.0,
+     "price_converted": false,
+     "q": null,
+     "q1": null,
+     "q2": null,
+     "coverage": 0.2,
+     "n": 0.0,
+     "heel_mm": null,
+     "band": null
+    },
+    {
+     "name": "Ava Mary Jane flat",
+     "price": 820.0,
      "price_converted": false,
      "q": null,
      "q1": null,
@@ -15904,9 +15916,9 @@
     }
    ],
    "spread": 0,
-   "price": null,
-   "price_min": null,
-   "price_max": null,
+   "price": 920,
+   "price_min": 820.0,
+   "price_max": 920.0,
    "des": 6.16,
    "des_comp": {
     "resale": 3.07,

@@ -368,20 +368,101 @@
      "in_brand_mean": false
     },
     {
-     "name": "Ava ballet flat",
-     "why_core": "The plain lamb ballerina is a long-running The Row flat restocked in core colours.",
-     "price_usd": null,
-     "price_source": "https://www.mytheresa.com/ca/en/women/the-row-ava-leather-ballet-flats-black-p00409170 (Mytheresa Canada CA$1,160 incl. duties; no USD price confirmed this pass)",
+     "name": "Stella slipper ballet flat (nappa)",
+     "why_core": "The Row's current signature ballet flat: a seamless slipper with a centre front seam, restocked each season and the flat fashion editors and celebrities wear on repeat.",
+     "price_usd": 920,
+     "price_source": "https://lagarconne.com/products/pf25tr055-the-row-stella-slipper-black (La Garconne US $920; Moda Operandi $920; checked 2026-12-01)",
+     "spec_sheet": {
+      "upper": "nappa leather (lamb or goat by colourway; retailers differ)",
+      "lining": "leather (shearling on the winter version)",
+      "insole": "leather",
+      "sole": "flexible rubber-coated sole (thermoplastic polyurethane per 24S)",
+      "construction": "undisclosed; slipper construction with a single centre front seam",
+      "made_in": "Italy",
+      "disclosure": 2,
+      "sources": [
+       "https://lagarconne.com/products/pf25tr055-the-row-stella-slipper-black",
+       "https://www.mytheresa.com/us/en/women/the-row-leather-slip-on-shoes-black-p01049303",
+       "https://www.24s.com/en-us/stella-leather-slippers-the-row_ROWW993R"
+      ]
+     },
+     "criteria": {
+      "Upper and lining leather": {
+       "score": 3.5,
+       "basis": "spec",
+       "evidence": "Nappa upper with full leather lining (retailers). Spec only, so capped at 3.5.",
+       "sources": [
+        "https://www.mytheresa.com/us/en/women/the-row-leather-slip-on-shoes-black-p01049303"
+       ]
+      },
+      "Construction": {
+       "score": null,
+       "basis": null,
+       "evidence": "Undisclosed.",
+       "sources": []
+      },
+      "Comfort and wear": {
+       "score": null,
+       "basis": null,
+       "evidence": "No owner wear reports found; the rubber sole removes the Ava's thin-leather-sole problem on paper. Not scored.",
+       "sources": []
+      },
+      "Durability": {
+       "score": null,
+       "basis": null,
+       "evidence": "No evidence.",
+       "sources": []
+      },
+      "Finishing and silhouette": {
+       "score": null,
+       "basis": null,
+       "evidence": "No close-up assessment.",
+       "sources": []
+      }
+     },
+     "review_sample": {
+      "sources": [],
+      "n": 0,
+      "defect_mentions": {},
+      "long_term_positive": 0,
+      "long_term_negative": 0
+     },
+     "guidance": {
+      "heel_height_mm": 10,
+      "toe_box_room": "Oval, soft toe; low-cut vamp.",
+      "cushioning": "Unstated; flexible rubber sole.",
+      "break_in": "Unknown.",
+      "sizing_advice": "Fits large: Mytheresa recommends a full size down, and the next size down for half sizes.",
+      "slip_risk": "Lower than a leather sole (rubber).",
+      "resolable": "Unknown (rubber sole).",
+      "rubber_half_sole_option": "Not needed.",
+      "where_to_try": "The Row, 17 East 71st Street, NYC; Bergdorf Goodman.",
+      "returns": null,
+      "caveat": "A slipper, not a structured ballerina: the low vamp can slip at the heel on a narrow foot."
+     },
+     "sources": [
+      "https://lagarconne.com/products/pf25tr055-the-row-stella-slipper-black",
+      "https://www.mytheresa.com/us/en/women/the-row-leather-slip-on-shoes-black-p01049303",
+      "https://www.whowhatwear.com/fashion/shoes/the-row-stella-ballet-flats"
+     ],
+     "url": "https://lagarconne.com/products/pf25tr055-the-row-stella-slipper-black"
+    },
+    {
+     "name": "Ava Mary Jane flat",
+     "why_core": "The Row's Mary Jane flat: a strap with a buckle and a concealed 10 mm wedge, often listed by retailers as a ballet flat.",
+     "price_usd": 820,
+     "price_source": "https://www.mytheresa.com/us/en/women/the-row-ava-leather-ballet-flats-black-p00409170 (Mytheresa US $820)",
      "spec_sheet": {
       "upper": "polished lambskin",
       "lining": "leather",
       "insole": "leather",
       "sole": "leather",
-      "construction": "undisclosed",
+      "construction": "undisclosed; Mary Jane strap with buckle, concealed wedge about 10 mm (Net-a-Porter)",
       "made_in": "Italy",
       "disclosure": 2,
       "sources": [
-       "https://www.mytheresa.com/ca/en/women/the-row-ava-leather-ballet-flats-black-p00409170"
+       "https://www.mytheresa.com/ca/en/women/the-row-ava-leather-ballet-flats-black-p00409170",
+       "https://www.net-a-porter.com/en-us/shop/product/the-row/shoes/ballet-flats/ava-leather-mary-jane-ballet-flats/17957409490770020"
       ]
      },
      "criteria": {
@@ -438,8 +519,8 @@
       "long_term_negative": 0
      },
      "guidance": {
-      "heel_height_mm": null,
-      "toe_box_room": "Round ballerina toe.",
+      "heel_height_mm": 10,
+      "toe_box_room": "Rounded square toe; Mary Jane strap.",
       "cushioning": "Unstated; thin leather sole.",
       "break_in": "May rub at first (single report).",
       "sizing_advice": "Fits slightly large; Mytheresa suggests a half size down.",
@@ -466,7 +547,8 @@
     "pieces_in_mean": [],
     "pieces_excluded": [
      "Soft Leather Loafer",
-     "Ava ballet flat"
+     "Ava Mary Jane flat",
+     "Stella slipper ballet flat (nappa)"
     ],
     "rule": "piece enters the mean only with >=50% of quality weight evidenced AND comfort evidenced (comfort is required)"
    },
